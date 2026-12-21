@@ -16,6 +16,7 @@
   <object Name="Club" Load="Merge">
     <part Name="Render" DisplayName="gourdin"/>
     <part Name="Description" Short="Le bois a été taillé en forme de bulbe."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Wrench" Load="Merge">
     <part Name="Render" DisplayName="clé à molette"/>
@@ -28,6 +29,7 @@
   <object Name="Staff" Load="Merge">
     <part Name="Render" DisplayName="bâton"/>
     <part Name="Description" Short="Ce bois de sorcière à demi sauvage porte mille entailles le long de sa silhouette déformée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Walking Stick" Load="Merge">
     <part Name="Render" DisplayName="canne"/>
@@ -141,6 +143,7 @@
   <object Name="Dagger" Load="Merge">
     <part Name="Render" DisplayName="{{w|bronze}} poignard"/>
     <part Name="Description" Short="Le bronze de cloche est taillé en pointe et sa poignée est enveloppée de cuir."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Desert Kris" Load="Merge">
     <part Name="Render" DisplayName="Kris du désert"/>
@@ -227,6 +230,7 @@
   <object Name="Hand Axe" Load="Merge">
     <part Name="Render" DisplayName="hache à main"/>
     <part Name="Description" Short="Un bord d'axe est habillé de poils de brins."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Iron Vinereaper" Load="Merge">
     <part Name="Render" DisplayName="serpe à vigne en fer"/>
@@ -563,6 +567,7 @@
   <object Name="Wooden Arrow" Load="Merge">
     <part Name="Render" DisplayName="flèche de bois"/>
     <part Name="Description" Short="Un manche étroit garni de plumes d'oiseaux est terminé par une tête en bois."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileWoodenArrow" Load="Merge">
     <part Name="Render" DisplayName="{{w|flèche de bois}}"/>
@@ -1261,6 +1266,7 @@
   <object Name="Cloth Robe" Load="Merge">
     <part Name="Render" DisplayName="robe de tissu"/>
     <part Name="Description" Short="Des particules de la fibre de la laine de chèvre, tirées des bâtonnets de schiste coupés par des eons, font des rayures rouges sur le vêtement."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Wool Kilt" Load="Merge">
     <part Name="Render" DisplayName="{{tartan|de laine}}"/>
@@ -1290,7 +1296,7 @@
   <object Name="Leather Armor" Load="Merge">
     <part Name="Render" DisplayName="armure en cuir"/>
     <part Name="Description" Short="Le cuir de chèvre bouilli était coupé en cuirasse et monté avec des cordeaux et des boucles de fer. Il sent le cire d’abeille."/>
-    <xtagGrammar adjunctNoun="costume" massNoun="true"/>
+    <xtagGrammar adjunctNoun="costume" massNoun="true" gender="f"/>
   </object>
   <object Name="Vine-Weave Tunic" Load="Merge">
     <part Name="Render" DisplayName="{{y-g-g-y-y sequence|à la vigne}} la tunique"/>
@@ -3311,6 +3317,7 @@
   <object Name="Torch" Load="Merge">
     <part Name="Render" DisplayName="torche"/>
     <part Name="Description" Short="Une longueur de brinestalk est enveloppée dans un tissu trempé d'huile."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Glowsphere" Load="Merge">
     <part Name="Render" DisplayName="{{Y|gloucesphère}}"/>
@@ -3319,6 +3326,7 @@
   <object Name="Bandage" Load="Merge">
     <part Name="Render" DisplayName="bandeau"/>
     <part Name="Description" Short="C'est une gaze de soie de ver, enveloppée dans une tige de bois et adaptée à des saignements intenses."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Empty Booster" Load="Merge">
     <part Name="Render" DisplayName="{{K|vide}} injecteur"/>
@@ -3727,6 +3735,7 @@
   <object Name="Waterskin" Load="Merge">
     <part Name="Render" DisplayName="peau d'eau"/>
     <part Name="Description" Short="La vessie de chèvre est nouée au fond et suspendue par une corde faite à partir d’intestins."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Oilskin" Load="Merge">
     <part Name="Render" DisplayName="peau à huile"/>
@@ -3740,6 +3749,7 @@
   <object Name="Canteen" Load="Merge">
     <part Name="Render" DisplayName="cantine"/>
     <part Name="Description" Short="Un pot d'aluminium a été recouvert d'un tissu vert d'olivier pour la conservation de l'eau."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Phial" Load="Merge">
     <part Name="Render" DisplayName="la phialle"/>

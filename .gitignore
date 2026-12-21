@@ -20,6 +20,8 @@ __pycache__/
 # .NET build artifacts
 tools/runtime/obj/
 tools/runtime/bin/
+tests/**/obj/
+tests/**/bin/
 
 # Keep private translation scripts local, but track validation and tests.
 *.py

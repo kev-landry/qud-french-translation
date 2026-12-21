@@ -1,0 +1,159 @@
+# Gender of French nouns: noun <TAB> m|f
+#
+# Used when a game object does not state its gender itself with
+# <xtagGrammar gender="m|f"/> in the object tables. The noun looked up is the first
+# word of the displayed name, without colour markup: "hache" for "hache à main".
+# Upper and lower case are equivalent. One entry per noun; a hyphenated noun is
+# listed whole ("poisson-lueur").
+#
+# A noun found neither here nor on the object is treated as masculine and written
+# to Player.log; `tools/dev.sh gender-misses` lists these nouns.
+#
+# Only list a word here when it is a noun with a single gender. Adjectives and
+# materials placed before a noun ("acier") do not belong in this file.
+
+# --- Adjunct nouns (xtagGrammar adjunctNoun: "une paire de gants") ---
+copie	f
+costume	m
+ensemble	m
+exemple	m
+groupe	m
+morceau	m
+paire	f
+pièce	f
+pile	f
+portion	f
+tube	m
+
+# --- Objects ---
+anneau	m
+arc	m
+arme	f
+armure	f
+artefact	m
+balle	f
+bandeau	m
+bâton	m
+batterie	f
+boîte	f
+botte	f
+bouclier	m
+bouteille	f
+bracelet	m
+canon	m
+cantine	f
+cape	f
+carte	f
+casque	m
+ceinture	f
+cellule	f
+chaise	f
+chaussure	f
+collier	m
+console	f
+corps	m
+coupe	f
+couteau	m
+dague	f
+disque	m
+éclairage	m
+épée	f
+étagère	f
+flèche	f
+fusil	m
+gant	m
+gourdin	m
+grenade	f
+hache	f
+lame	f
+lampe	f
+lance	f
+lit	m
+livre	m
+manteau	m
+marteau	m
+masque	m
+massue	f
+objet	m
+pantalon	m
+peau	f
+pierre	f
+pistolet	m
+poignard	m
+porte	f
+revolver	m
+robe	f
+sac	m
+statue	f
+table	f
+torche	f
+tourelle	f
+viande	f
+
+# --- Creatures ---
+abeille	f
+amibe	f
+androïde	m
+araignée	f
+babouin	m
+bête	f
+cafard	m
+chasseur	m
+chat	m
+chauve-souris	f
+chien	m
+coléoptère	m
+corbeau-lueur	m
+crabe	m
+créature	f
+croc	m
+dépouilleur	m
+fourmi	f
+golem	m
+grenouille	f
+limace	f
+mouche	f
+oiseau	m
+ours	m
+phalène-lueur	f
+poisson	m
+poisson-lueur	m
+rat	m
+robot	m
+salamandre	f
+sangsue	f
+scarabée	m
+serpent	m
+singe	m
+tortue	f
+ver	m
+
+# --- Plants and terrain ---
+arbre	m
+champignon	m
+fenêtre	f
+feuille	f
+marécage	m
+mur	m
+plafond	m
+plante	f
+racine	f
+rocher	m
+sol	m
+vigne	f
+
+# --- Body parts ---
+aile	f
+bras	m
+cadavre	m
+carapace	f
+corne	f
+crâne	m
+dent	f
+fourrure	f
+langue	f
+main	f
+œil	m
+pied	m
+queue	f
+tête	f

@@ -361,6 +361,7 @@
   <object Name="Cave Spider" Load="Merge">
     <part Name="Render" DisplayName="araignée de grotte"/>
     <part Name="Description" Short="=pronouns.Subjective= =verb:are:afterpronoun= Avec des membres épineux et nerveux. Des morceaux de =pronouns.possessive= soie de maison sont collés à =pronouns.possessive= sous-cheveux."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="CaveSpider_Bite" Load="Merge">
     <part Name="Render" DisplayName="les dents"/>
@@ -381,6 +382,7 @@
   <object Name="Croc" Load="Merge">
     <part Name="Render" DisplayName="croc"/>
     <part Name="Description" Short="=pronouns.Possessive= Des écailles crevantes et fissurées ressemblent à des pierres marquées."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Croc Corpse" Load="Merge">
     <part Name="Render" DisplayName="{{g|croc}} corps mort"/>
@@ -393,6 +395,7 @@
   <object Name="Dog" Load="Merge">
     <part Name="Render" DisplayName="chien sauvage"/>
     <part Name="Description" Short="=pronouns.Subjective= =verb:are:afterpronoun= un paquet de poils emêlés."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Dog Corpse" Load="Merge">
     <part Name="Render" DisplayName="corps de chien"/>
@@ -420,6 +423,7 @@
   <object Name="Giant Beetle" Load="Merge">
     <part Name="Render" DisplayName="coléoptère géant"/>
     <part Name="Description" Short="Une élytre noire brillante sur le dos d'un insecte de la taille d'une chèvre."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Giant Beetle Corpse" Load="Merge">
     <part Name="Render" DisplayName="corps de coléoptère géant"/>
@@ -448,6 +452,7 @@
   <object Name="Glowfish" Load="Merge">
     <part Name="Render" DisplayName="poisson-lueur"/>
     <part Name="Description" Short="Des taches lumineuses flottent sous la surface de l'eau."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Glowfish Corpse" Load="Merge">
     <part Name="Render" DisplayName="corps de poisson-lueur"/>
@@ -456,6 +461,7 @@
   <object Name="Glowpad" Load="Merge">
     <part Name="Render" DisplayName="nénuphar-lueur"/>
     <part Name="Description" Short="Un disque de feuille brille à travers des veines lumineuses."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Goat" Load="Merge">
     <part Name="Render" DisplayName="une chèvre"/>
@@ -505,6 +511,7 @@
   <object Name="Salamander" Load="Merge">
     <part Name="Render" DisplayName="{{R|salamandre}}"/>
     <part Name="Description" Short="Des taches ovoïdes, rouge et corail et citrine, dispersées comme une chaîne d'îles à travers =pronouns.possessive= le dos et le cou."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Salamander Corpse" Load="Merge">
     <part Name="Render" DisplayName="corps de salamandre"/>
@@ -548,6 +555,7 @@
     <part Name="Render" DisplayName="claquemâchoire"/>
     <part Name="Description" Short="Des chaussettes de peau de robe tendue sur le muscle tendu. =pronouns.subjective= =verb:stand:afterpronoun=, mais =pronouns.subjective= =verb:look:afterpronoun= prêt à tomber sur quatre pieds. =pronouns.Possessive= museau gronde et =pronouns.possessive= oreilles frémissent. =pronouns.Subjective= =verb:bark:afterpronoun=, et =pronouns.possessive= peau de tribu du hyène répond."/>
     <xtagTextFragments YounglingNoise="*heh*,*heheh*,*heheheh*" Activity="chasse et récolte, raids de villages, hurlement à la lune des scarabées, retirer la viande des os" VillageActivity="dormir dans nos litos et s'asseoir dans nos chaises, se reposer, lire des livres, éplucher et manger de la mousse, hurler à la lune, retirer la viande des os jetés" NeedsItemFor="Pour ma propre collection, pour apaiser ma cupidité, à cause de sa valeur commerciale, pour inspirer mon art, pour inspirer ma poésie, pour hurler sans raison, comme quelque chose à hurler, pour être ma muse, pour aider avec les travaux agricoles, pour les jeux que nous jouons sous la lune des scarabées" SacredThing="l'acte de procréer, la philosophie, la terre cultivée des autres, hurler à la lune des scarabées, gronder, retirer la viande des os, l'alcool, les grains de la terre, les fruits de pierre, l'art, la poésie, les repas chauds, le pain et le vin, la poterie, la peinture" ArableLand="Des villages sans défense, des fermiers désespérés, les maisons des créatures sédentaires." ValuedOre="Viande et os, viande fraîche, traces"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Snapjaw Corpse" Load="Merge">
     <part Name="Render" DisplayName="corps du claquemâchoire"/>
@@ -565,6 +573,7 @@
   </object>
   <object Name="Snapjaw Brute" Load="Merge">
     <part Name="Render" DisplayName="brute claquemâchoire"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Snapjaw Warrior" Load="Merge">
     <part Name="Render" DisplayName="guerrier des claquemâchoires"/>
@@ -597,6 +606,7 @@
     <part Name="Render" DisplayName="cigale mécanique"/>
     <part Name="Description" Short="Une élytre noire brillante sur le dos d'un insecte de la taille d'une chèvre."/>
     <builder Name="Roboticized" NamePrefix="" DescriptionPostfix="Il y a un tic aigu et persistant qui émane vers l'extérieur."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Issachari Raider" Load="Merge">
     <part Name="Render" DisplayName="Raider Issachari"/>
@@ -648,6 +658,7 @@
   <object Name="Glowmoth" Load="Merge">
     <part Name="Render" DisplayName="phalène-lueur"/>
     <part Name="Description" Short="Une pluie de poussière dérive dans une masse de lumière et des ailes miroirantes la frappent dans le vide."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Glowmoth_Gaze" Load="Merge">
     <part Name="Render" DisplayName="le regard"/>

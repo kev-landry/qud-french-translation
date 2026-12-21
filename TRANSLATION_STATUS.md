@@ -7,7 +7,7 @@
 - Valeurs de chronique procédurale : **5770**
 - Erreurs structurelles : **0**
 - Complément grammatical : `Genders.fr.xml`
-- Articles et accords dynamiques : `VariableReplacers.fr.cs`
+- Articles, élisions et contractions : fournisseur de langue `Translator.fr.cs`, données dans `GRAMMAR/`
 - Messages construits à l’exécution : `COQFR.dll` et `COQFR/Patterns.json`
 
 | Fichier | Valeurs | Taille |

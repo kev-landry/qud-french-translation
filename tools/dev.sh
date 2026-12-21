@@ -3,19 +3,21 @@
 #
 #   tools/dev.sh status      show paths, install state and available tools
 #   tools/dev.sh export [SHA]  cache the pinned English export or a specific revision
-#   tools/dev.sh check       check syntax, tables and runtime patterns against the baseline
+#   tools/dev.sh check       check syntax, grammar tests, tables and runtime patterns against the baseline
 #   tools/dev.sh install     check syntax, then copy the mod into the game's Mods folder
+#   tools/dev.sh smoke       compile the mod's C# sources against the game assemblies
 #   tools/dev.sh build       rebuild COQFR.dll with the .NET SDK (not installed in the repo)
 #   tools/dev.sh run         start the game through Steam
 #   tools/dev.sh log [-f]    show what the game logged about the mod (-f: follow)
 #   tools/dev.sh misses      list unique French string table misses by context
+#   tools/dev.sh gender-misses  list the nouns whose grammatical gender was guessed in game
 #   tools/dev.sh debug on|off  switch the translation debug options (game must be closed)
 #   tools/dev.sh uninstall   remove the development copy from the Mods folder
 #
 # Environment overrides:
 #   QUD_DIR       game install directory
 #   QUD_DATA_DIR  game user data directory (contains Mods/, Player.log, build_log.txt)
-#   DOTNET        dotnet executable to use for `build`
+#   DOTNET        dotnet executable to use for `check`, `smoke` and `build`
 #
 # The development copy registers before the Steam Workshop copy (the game scans
 # the local Mods folder first and skips a second mod with the same ID), so there
@@ -107,9 +109,24 @@ sys.exit(1 if errors else 0)
 PY
 }
 
+# French grammar tests, run without the game. They need the .NET SDK.
+check_grammar() {
+  [ -n "$(find_csc)" ] || fail ".NET SDK not found: the grammar tests need it. Install the SDK or set DOTNET."
+  # The output is captured so that the result line is the same in a terminal, in a
+  # pipe and in CI; dotnet's own terminal output can leave nothing on success.
+  local output
+  if output="$("$DOTNET" test "$ROOT/tests/FrenchGrammar.Tests" --nologo --verbosity quiet 2>&1)"; then
+    printf '%s\n' "$output" | grep -E '^Passed!' | sed 's/^/Grammar tests: /' || say "Grammar tests: passed."
+  else
+    printf '%s\n' "$output"
+    fail "grammar tests failed."
+  fi
+}
+
 cmd_check() {
   check_syntax
   python3 -I -m unittest discover -s "$ROOT/tests" -p 'test_merge3.py'
+  check_grammar
   cmd_export
   python3 -I "$ROOT/tools/check_tables.py" "$EXPORT_DIR" "$ROOT/languages/lang-fr" \
     --baseline "$ROOT/tools/check-baseline.jsonl"
@@ -133,6 +150,37 @@ cmd_install() {
   fi
   say "Mod copied to: $TARGET"
   say "Tables only changed: use the 'reload' wish in game. C# or DLL changed: restart the game."
+}
+
+# Compiles the sources the game compiles when it loads the mod, to catch compilation
+# errors without starting the game. Nothing is installed and the output is discarded.
+# The game uses its own bundled Roslyn, which stops at C# 9.
+cmd_smoke() {
+  local csc source sources ref count=0
+  [ -d "$MANAGED" ] || fail "game not found: $MANAGED (set QUD_DIR)."
+  csc="$(find_csc)"
+  [ -n "$csc" ] || fail ".NET SDK not found. Install the SDK or set DOTNET to the dotnet executable."
+  # The game compiles every file whose extension is .cs, whatever its case.
+  sources="$(find "$ROOT/languages" -type f -iname '*.cs')" || fail "could not list the sources under $ROOT/languages."
+  [ -n "$sources" ] || fail "no C# source found under $ROOT/languages."
+  mkdir -p "$BUILD_DIR"
+  {
+    printf '%s\n' -nologo -target:library -deterministic -nostdlib -langversion:9 -warnaserror-
+    printf -- '-out:"%s"\n' "$BUILD_DIR/smoke.dll"
+    for ref in mscorlib netstandard System System.Core System.Xml System.Runtime System.Memory \
+               Assembly-CSharp 0Harmony Newtonsoft.Json UnityEngine.CoreModule; do
+      [ -f "$MANAGED/$ref.dll" ] || fail "missing reference: $MANAGED/$ref.dll"
+      printf -- '-r:"%s"\n' "$MANAGED/$ref.dll"
+    done
+    while IFS= read -r source; do
+      printf '"%s"\n' "$source"
+      count=$((count + 1))
+    done < <(printf '%s\n' "$sources" | sort)
+    say "Smoke: compiling $count source file(s) as C# 9 against $MANAGED" >&2
+  } > "$BUILD_DIR/smoke.rsp"
+  "$DOTNET" "$csc" -noconfig "@$BUILD_DIR/smoke.rsp"
+  rm -f "$BUILD_DIR/smoke.dll"
+  say "Smoke: compilation succeeded. This does not replace an in-game check (tools/dev.sh log)."
 }
 
 cmd_build() {
@@ -170,7 +218,7 @@ cmd_run() {
 
 cmd_log() {
   local player="$QUD_DATA_DIR/Player.log" build="$QUD_DATA_DIR/build_log.txt"
-  local filter='\[QudFR\]|MODWARN|MODERROR|String table miss|coq-french|CoQ-fr-dev|error CS|Exception'
+  local filter='\[QudFR\]|MODWARN|MODERROR|String table miss|coq-french|CoQ-fr-dev|error CS|Exception|failed test'
   if [ "${1:-}" = "-f" ]; then
     [ -f "$player" ] || fail "no $player yet: start the game once."
     tail -n 0 -F "$player" | grep --line-buffered -E "$filter"
@@ -215,6 +263,48 @@ if not misses:
 PY
 }
 
+# The French language provider logs each noun whose gender is neither set on the
+# blueprint (xtagGrammar gender) nor found in GRAMMAR/genders.tsv, once per blueprint
+# and game session. This groups those lines by noun: the count is the number of
+# distinct blueprints that display the noun, not how often it was displayed.
+cmd_gender_misses() {
+  local player="$QUD_DATA_DIR/Player.log"
+  [ -f "$player" ] || fail "no $player yet: start the game once."
+  python3 -I - "$player" <<'PY'
+from collections import defaultdict
+import re
+import sys
+
+pattern = re.compile(r'\[QudFR\] Gender fallback: blueprint="([^"]*)" noun="([^"]*)" name="(.*)"\s*$')
+nouns = defaultdict(dict)
+adjuncts = {}
+with open(sys.argv[1], encoding="utf-8-sig", errors="replace") as log:
+    for line in log:
+        match = pattern.search(line)
+        if not match:
+            continue
+        blueprint, noun, name = match.groups()
+        if blueprint:
+            nouns[noun.lower()][blueprint] = name
+        else:
+            # An adjunct noun ("paire"), or an object that has no blueprint.
+            adjuncts[noun.lower()] = name
+for noun, blueprints in sorted(nouns.items(), key=lambda item: (-len(item[1]), item[0])):
+    examples = ", ".join(f"{blueprint} ({name})" for blueprint, name in sorted(blueprints.items())[:3])
+    more = f", +{len(blueprints) - 3} more" if len(blueprints) > 3 else ""
+    print(f'{len(blueprints):4}  {noun or "(no word)"}: {examples}{more}')
+for noun, name in sorted(adjuncts.items()):
+    print(f'   -  {noun or "(no word)"}: adjunct noun or object without blueprint ({name})')
+total = sum(len(blueprints) for blueprints in nouns.values())
+print(f"Gender fallbacks in this game session: {len(nouns)} noun(s) on {total} blueprint(s), "
+      f"{len(adjuncts)} other noun(s). Counts are distinct blueprints, not how often a name was shown.")
+if nouns or adjuncts:
+    print("Read the displayed name first: when it starts with an adjective, a material or a preposition,")
+    print("the name needs fixing in the object tables. Otherwise add the noun to")
+    print('languages/lang-fr/GRAMMAR/genders.tsv, or gender="m|f" to the xtagGrammar of the blueprint.')
+PY
+}
+
 # Options written by `debug on`: advanced options, the translation debug group,
 # and logging of string table misses to Player.log.
 cmd_debug() {
@@ -251,7 +341,7 @@ cmd_status() {
     say "Workshop copy : present; skipped by the game while the dev copy exists"
   fi
   csc="$(find_csc)"
-  say ".NET SDK      : $([ -n "$csc" ] && echo "$csc" || echo "not found; only needed for build")"
+  say ".NET SDK      : $([ -n "$csc" ] && echo "$csc" || echo "not found; needed for check, smoke and build")"
   say "Rebuilt DLL   : $([ -f "$BUILT_DLL" ] && echo "$BUILT_DLL" || echo 'none')"
 }
 
@@ -268,11 +358,13 @@ case "${1:-status}" in
   status)    cmd_status ;;
   export)    shift; cmd_export "$@" ;;
   check)     cmd_check ;;
+  smoke)     cmd_smoke ;;
   install)   shift; cmd_install "$@" ;;
   build)     cmd_build ;;
   run)       cmd_run ;;
   log)       shift; cmd_log "$@" ;;
   misses)    cmd_misses ;;
+  gender-misses) cmd_gender_misses ;;
   debug)     shift; cmd_debug "$@" ;;
   uninstall) cmd_uninstall ;;
   -h|--help|help) sed -n '2,/^$/p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//' ;;

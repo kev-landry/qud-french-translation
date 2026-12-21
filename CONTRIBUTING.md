@@ -45,6 +45,7 @@ Une vérification automatique se lance, puis un mainteneur relit et fusionne.
 | Manuel du jeu | `Manual.fr.xml` |
 | Chroniques procédurales (histoire des sultans) | `HistorySpice.jsonc` |
 | Factions | `Factions.fr.xml` |
+| Genre des noms, élisions (« le hibou », « l’homme ») | `GRAMMAR/genders.tsv`, `GRAMMAR/elision.tsv` |
 
 Astuce : cherchez un morceau du texte que vous voyez en jeu avec la recherche
 GitHub (en haut à gauche, *Search this repository*).
@@ -63,6 +64,26 @@ GitHub (en haut à gauche, *Search this repository*).
 - Dans `Naming.fr.xml`, ne touchez pas aux fragments `prefix`, `infix` et
   `postfix` : ce sont des syllabes pour générer des noms, pas des mots.
 - Ne modifiez pas `COQFR/`, `CODE/` ni `tools/` sans en parler d’abord dans une Issue.
+
+**Articles et genre des noms**
+
+Le jeu ajoute lui-même l’article devant le nom d’un objet ou d’une créature :
+« la hache à main », « l’automate », « un fouilleur », « des fouilleurs ».
+
+- N’écrivez pas d’article dans un nom (`DisplayName`), et gardez tels quels les
+  jetons `=object.the.name=`, `=object.a.name=`, `=object.t=`…
+- Le genre d’un nom se déclare dans la table de l’objet, avec
+  `<xtagGrammar gender="f"/>` (`m` ou `f`). Les objets dérivés en héritent.
+  À défaut, le jeu cherche le premier mot du nom dans `GRAMMAR/genders.tsv`,
+  puis retient le masculin.
+- `GRAMMAR/elision.tsv` liste les exceptions à l’élision, surtout les mots à
+  « h » aspiré : « le hibou », « la hache », mais « l’homme ».
+- Après « de » ou « à », ajoutez `|de` ou `|au` au jeton, qui se charge de la
+  contraction : `=object.the.name|de=` donne « du fouilleur », « de la hache »,
+  « de l’automate », « des fouilleurs », « d’Agolgot » ; `=object.the.name|au=`
+  donne « au fouilleur », « à la hache », « aux fouilleurs ». Un seul des deux
+  par jeton. Après un article partitif, `|de` le remplace : « du sable » devient
+  « de sable ».
 
 **Cohérence**
 
@@ -94,7 +115,8 @@ powershell -ExecutionPolicy Bypass -File .\tools\Validate-Mod.ps1
 
 ### Vérifier une traduction sous Linux
 
-Depuis la racine du dépôt, avec Bash, Git et CPython 3.11 ou plus récent :
+Depuis la racine du dépôt, avec Bash, Git, CPython 3.11 ou plus récent et le
+SDK .NET 10 (pour les tests de grammaire) :
 
 ```bash
 tools/dev.sh check
@@ -112,6 +134,18 @@ puis `tools/dev.sh run`. Ne copiez pas le dépôt entier dans `Mods`.
 
 Pour repérer les chaînes manquantes, activez `tools/dev.sh debug on` jeu fermé,
 jouez, puis lancez `tools/dev.sh misses`. La commande regroupe les occurrences
-par contexte et identifiant. `tools/dev.sh help` liste les autres commandes.
+par contexte et identifiant.
+
+Pour repérer les noms dont le genre n’est déclaré nulle part, jouez, puis lancez
+`tools/dev.sh gender-misses` : la commande liste les noms que le jeu a traités
+au masculin faute de donnée, classés par nombre d’objets distincts concernés.
+Regardez d’abord le nom affiché : s’il commence par un adjectif, une matière ou
+une préposition, c’est le nom qu’il faut corriger dans la table, pas le lexique.
+
+Après une modification du code C# de `CODE/`, `tools/dev.sh smoke` le compile
+avec les bibliothèques du jeu installé, sans lancer le jeu. En jeu, le souhait
+`frgrammar` fait passer de vrais objets par les articles, les contractions et la
+forme possédée ; le détail est dans `tools/dev.sh log`.
+`tools/dev.sh help` liste les autres commandes.
 
 Pour les mises à jour du jeu, consultez la [procédure de recalage des tables](docs/updating-to-a-new-game-version.md).

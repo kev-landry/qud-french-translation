@@ -863,9 +863,14 @@
   <string Context="MakeAndList Alternate Separator" ID="; " Value="; "/>
   <string Context="MakeAndList NoSerialComma Separator" ID=" " Value=" "/>
   <string Context="MakeAndList Final And" ID="and" Value="et"/>
+  <string Context="MakeOrList Default two-word join" ID=" or " Value=" ou "/>
+  <string Context="MakeOrList Default Separator" ID=", " Value=", "/>
+  <string Context="MakeOrList Alternate Separator" ID="; " Value="; "/>
+  <string Context="MakeOrList NoSerialComma Separator" ID=" " Value=" "/>
+  <string Context="MakeOrList Final Or" ID="or" Value="ou"/>
   <string Context="GameObject.GetDisplayName Indicate hidden" ID="hidden =name=">caché =name=</string>
   <string Context="GameObject.GetDisplayName adjunct noun post" ID="=name= =adjunctNoun=">=name= =adjunctNoun=</string>
-  <string Context="GameObject.GetDisplayName adjunct noun pre" ID="=adjunctNoun= of =name=">=adjunctNoun= de =name=</string>
+  <string Context="GameObject.GetDisplayName adjunct noun pre" ID="=adjunctNoun= of =name=">=adjunctNoun= =name|de=</string>
   <string Context="GameObject.GetDisplayName prepend article-like (indefinite)" ID="=article|spaceAfter==name=">=article|spaceAfter==name=</string>
   <string Context="GameObject.GetDisplayName prepend article-like (definite)" ID="=article|spaceAfter==name=">=article|spaceAfter==name=</string>
   <string Context="Translator Base - generic surface zone name" ID="surface">surface</string>

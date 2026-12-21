@@ -1,0 +1,80 @@
+# Words that depart from the regular elision rule: word <TAB> yes|no
+#
+#   yes   "le", "la" and "de" elide before the word:   l’…, d’…
+#   no    they do not:                                 le …, la …, de …
+#
+# The regular rule needs no entry: a vowel elides, "h" is mute and elides
+# ("l’homme"), "y" before a vowel does not ("le yaourt"), a consonant or a digit
+# does not. Only exceptions are listed here, mostly words with an aspirated "h".
+#
+# The word looked up is the first word of the name, without colour markup. Upper
+# and lower case are equivalent. Each form is listed as it is written, plural
+# included. A hyphenated word follows its first part unless it is listed itself:
+# "haut-parleur" follows "haut".
+
+# --- Aspirated h ---
+hache	no
+haches	no
+hachette	no
+hachettes	no
+haie	no
+haies	no
+haine	no
+hallebarde	no
+hallebardes	no
+halo	no
+halos	no
+halte	no
+hamac	no
+hamacs	no
+hameau	no
+hameaux	no
+hanche	no
+hanches	no
+hangar	no
+hangars	no
+harnais	no
+harpe	no
+harpes	no
+harpon	no
+harpons	no
+hasard	no
+haut	no
+haute	no
+hautes	no
+hauteur	no
+hauteurs	no
+hauts	no
+heaume	no
+heaumes	no
+hérisson	no
+hérissons	no
+héros	no
+heurt	no
+heurts	no
+hibou	no
+hiboux	no
+hiérarchie	no
+hiérarchies	no
+honte	no
+horde	no
+hordes	no
+hors	no
+houe	no
+houes	no
+huit	no
+huitième	no
+hurlement	no
+hurlements	no
+hurleur	no
+hurleurs	no
+hutte	no
+huttes	no
+
+# --- Other words that do not elide ---
+onze	no
+onzième	no
+oui	no
+
+# --- Words in y that elide ---
+yeux	yes

@@ -43,11 +43,6 @@
 {"context": "HistoricEvent InitializeRegion religion-based newName 75%", "new": "the =generatedName= =idol|randomMeaningfulWord|title==spice:commonPhrases.yard.!random|title|initLower="}
 {"context": "HistoricEvent NewGovernment profaneThing", "new": "those who =spice:commonPhrases.profane.!random= the king"}
 {"context": "HistoricEvent NewGovernment profaneThing", "new": "those who =spice:commonPhrases.profane.!random= the queen"}
-{"context": "MakeOrList Default two-word join", "new": " or "}
-{"context": "MakeOrList Default Separator", "new": ", "}
-{"context": "MakeOrList Alternate Separator", "new": "; "}
-{"context": "MakeOrList NoSerialComma Separator", "new": " "}
-{"context": "MakeOrList Final Or", "new": "or"}
 {"context": "Core AbandonHope DeathReason", "new": "You abandoned all hope.", "previous": [{"context": "Core Death Reason Abandon Hope", "value": "Vous avez abandonné tout espoir."}, {"context": "Core DeathReason Abandoned Hope", "value": "Vous avez abandonné tout espoir."}]}
 {"context": "Core AbandonHope Accomplishment", "new": "On the =day= of =month=, you abandoned all hope.", "previous": [{"context": "Journal Accomplishment Abandon Hope", "value": "Le =day= de =month=, vous avez abandonné tout espoir."}, {"context": "Core Abandon Mural", "value": "Le =day= de =month=, vous avez abandonné tout espoir."}]}
 {"context": "CommonUIStrings MenuOption MoveUp", "new": "Move Up"}

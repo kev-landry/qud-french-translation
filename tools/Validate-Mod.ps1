@@ -63,11 +63,14 @@ foreach ($file in $xmlFiles) {
     }
 
     if ($root.Name -eq 'strings') {
+      $frenchPostProcessor = [regex]'\|(?:de|au)(?=[|=])'
       foreach ($node in $root.SelectNodes('string')) {
         $source = $node.GetAttribute('ID')
         $translation = if ($node.HasAttribute('Value')) { $node.GetAttribute('Value') } else { $node.InnerText }
         $sourceTokens = [regex]::Matches($source, '(?<!=)=[A-Za-z^][^=]*?=(?!=)') | ForEach-Object Value | Sort-Object -Unique
-        $translatedTokens = [regex]::Matches($translation, '(?<!=)=[A-Za-z^][^=]*?=(?!=)') | ForEach-Object Value | Sort-Object -Unique
+        # One French post-processor, |de or |au, may be added to a token: =object.the.name|de=.
+        # Same rule as T1 in tools/check_tables.py.
+        $translatedTokens = [regex]::Matches($translation, '(?<!=)=[A-Za-z^][^=]*?=(?!=)') | ForEach-Object { $frenchPostProcessor.Replace($_.Value, '', 1) } | Sort-Object -Unique
         foreach ($token in $sourceTokens) {
           if ($token -notin $translatedTokens) {
             $errors.Add("$($file.Name) : jeton $token absent de la traduction de '$source'")

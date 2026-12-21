@@ -2,7 +2,8 @@
 """Checks that tools/Validate-Mod.ps1 does not perform, runnable without the game.
 
   T1  token multiset parity between a string ID (English source) and its value,
-      including adjacent tokens such as =article|spaceAfter==name=
+      including adjacent tokens such as =article|spaceAfter==name=; one French
+      post-processor, |de or |au, may be added to a token
   T2  literal text changed between two adjacent tokens (e.g. an added space)
   B1  boolean exported as U+25B6 true/false but translated (vrai, faux, ...)
   K1  attribute that the export does not mark as translatable but whose value
@@ -11,6 +12,8 @@
   M1  unbalanced {{ }} colour markup in a translated value
   N1  exported line breaks missing entirely from the translation
   A1  leading French article in a display name
+  G1  grammatical gender that the game ignores: xtagGrammar attribute not spelled
+      "gender" in lower case, or value that is neither "m" nor "f"
   R1  unknown runtime route
   S1  canonical example matched by an earlier rule
 
@@ -33,11 +36,21 @@ from table_xml import structural_slots
 ENGINE_LOOKUPS = re.compile(r"part\[Name=ArmsOnEquip\]#\d+/@(BaseHands|BaseHand|BaseArm|Category)$")
 BOOLEAN = {"true", "false"}
 ARTICLE = re.compile(r"^(?:(?:le|la|les|un|une|des)\s|l['’])", re.I)
+# Post-processors that only exist in French (VariableReplacers.fr.cs): a translation
+# may add one of them to a token, as in =object.the.name|de=. Two on the same token
+# would apply one after the other ("à du fouilleur") and are reported.
+# tools/Validate-Mod.ps1 applies the same rule.
+FRENCH_POSTPROCESSORS = re.compile(r"\|(?:de|au)(?=[|=])")
+# Read by the French language provider. The game looks the attribute up under this
+# exact name, so another spelling ("Gender") or another value is ignored in game.
+GENDER = re.compile(r"/xtagGrammar\[\]#\d+/@(gender)$", re.I)
+GENDERS = {"m", "f"}
 LABELS = {
     "T1": "token multiset mismatch", "T2": "literal changed between adjacent tokens",
     "B1": "translated boolean", "E1": "engine lookup field translated",
     "K1": "non-translatable attribute edited", "M1": "unbalanced colour markup",
     "N1": "lost line breaks", "A1": "leading article in DisplayName",
+    "G1": "invalid grammatical gender",
     "R1": "unknown route", "S1": "shadowed rule example",
 }
 
@@ -62,17 +75,24 @@ def glue(text):
     return [text[a[1]:b[0]] for a, b in zip(spans, spans[1:]) if b[0] - a[1] <= 1]
 
 
+def source_tokens(value):
+    """Tokens of a translated value as the English source writes them."""
+    return [FRENCH_POSTPROCESSORS.sub("", token, count=1) for token in TOKEN.findall(value)]
+
+
 def check_strings(export, lang, findings):
     exported = string_keys(export.get("strings", []))
     for name, context, ident, value in string_entries(lang.get("strings", [])):
         if not value.strip():
             continue
         location = {"file": name, "context": context, "id": ident}
-        source, target = Counter(TOKEN.findall(ident)), Counter(TOKEN.findall(value))
+        source = Counter(TOKEN.findall(ident))
+        tokens = source_tokens(value)
+        target = Counter(tokens)
         if source != target:
             findings["T1"].append({**location, "missing": sorted((source - target).elements()),
                                    "extra": sorted((target - source).elements())})
-        elif TOKEN.findall(ident) == TOKEN.findall(value) and glue(ident) != glue(value) \
+        elif TOKEN.findall(ident) == tokens and glue(ident) != glue(value) \
                 and any(g == "" for g in glue(ident)):
             findings["T2"].append({**location, "value": value})
         # Compare with the source: a few English IDs are unbalanced themselves.
@@ -94,6 +114,9 @@ def check_structural(export, lang, findings):
                 location = {"file": os.path.basename(path), "key": key}
                 if key.endswith("/@DisplayName") and ARTICLE.match(visible_name(value)):
                     findings["A1"].append({**location, "value": value})
+                gender = GENDER.search(key)
+                if gender and (gender.group(1) != "gender" or value not in GENDERS):
+                    findings["G1"].append({**location, "value": value})
                 if key.endswith("/@Load") or key not in source:
                     continue
                 original = source[key]

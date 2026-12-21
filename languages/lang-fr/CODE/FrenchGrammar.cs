@@ -1,0 +1,389 @@
+using System.Text;
+
+namespace LanguagesOfQudFrench
+{
+    public enum FrenchGender
+    {
+        Masculine,
+        Feminine,
+    }
+
+    /// <summary>
+    /// French article, elision and contraction rules.
+    ///
+    /// This file has no reference to the game, so that tests/FrenchGrammar.Tests can
+    /// compile and run it without a game install. Everything that depends on a word
+    /// (its gender, whether it elides) comes from a <see cref="FrenchLexicon"/>; the
+    /// rules here are the regular ones only.
+    ///
+    /// Names may carry the game's colour markup, which is skipped when looking for the
+    /// first word:
+    ///   {{shader|text}}   shader section, possibly nested
+    ///   &amp;X, ^x            foreground and background colour codes
+    ///   &amp;&amp;, ^^            literal ampersand and caret
+    ///
+    /// Articles are returned with their separator, as the engine does for English
+    /// ("the "): "le ", "la ", "les ", and "l’" without a space. Generated text uses the
+    /// typographic apostrophe; both apostrophes are recognised in input.
+    /// </summary>
+    public static class FrenchGrammar
+    {
+        public const char Apostrophe = '\u2019';
+
+        private const string Vowels = "aàâäáãåæeéèêëiîïíìoôöóòõœuùûüú";
+
+        private static readonly char[] MarkupCharacters = { '{', '&', '^' };
+
+        public static bool IsApostrophe(char c)
+        {
+            return c == Apostrophe || c == '\'';
+        }
+
+        // ------------------------------------------------------------------
+        // Visible text
+        // ------------------------------------------------------------------
+
+        /// <summary>
+        /// Index of the first character at or after <paramref name="index"/> that is not
+        /// colour markup, or <c>text.Length</c> when only markup remains.
+        /// </summary>
+        public static int SkipMarkup(string text, int index)
+        {
+            while (index < text.Length)
+            {
+                char c = text[index];
+                char next = index + 1 < text.Length ? text[index + 1] : '\0';
+                if (c == '{' && next == '{')
+                {
+                    // The shader name runs up to the pipe; the text follows it.
+                    int pipe = text.IndexOf('|', index + 2);
+                    if (pipe < 0) return text.Length;
+                    index = pipe + 1;
+                }
+                else if (c == '}' && next == '}')
+                {
+                    index += 2;
+                }
+                else if ((c == '&' || c == '^') && next != '\0' && next != c)
+                {
+                    index += 2;
+                }
+                else
+                {
+                    return index;
+                }
+            }
+            return index;
+        }
+
+        /// <summary>
+        /// <paramref name="text"/> as displayed: colour markup removed, "&amp;&amp;" and "^^"
+        /// reduced to the character they show.
+        /// </summary>
+        public static string Visible(string text)
+        {
+            if (string.IsNullOrEmpty(text)) return "";
+            if (text.IndexOfAny(MarkupCharacters) < 0) return text;
+
+            StringBuilder visible = new StringBuilder(text.Length);
+            int index = 0;
+            while ((index = SkipMarkup(text, index)) < text.Length)
+            {
+                char c = text[index];
+                bool escaped = (c == '&' || c == '^') && index + 1 < text.Length && text[index + 1] == c;
+                visible.Append(c);
+                index += escaped ? 2 : 1;
+            }
+            return visible.ToString();
+        }
+
+        /// <summary>
+        /// The first visible word of <paramref name="text"/>: letters, digits and inner
+        /// hyphens ("chauve-souris"), wherever the colour markup falls
+        /// ("{{r|phalène}}-lueur"). Leading symbols and punctuation are skipped.
+        /// Returns an empty string when there is no word.
+        /// </summary>
+        public static string FirstWord(string text)
+        {
+            string visible = Visible(text);
+            int start = 0;
+            while (start < visible.Length && !char.IsLetterOrDigit(visible[start])) start++;
+            int end = start;
+            while (end < visible.Length && IsWordCharacter(visible, end)) end++;
+            if (start == 0 && end == visible.Length) return visible;
+            return visible.Substring(start, end - start);
+        }
+
+        private static bool IsWordCharacter(string text, int index)
+        {
+            char c = text[index];
+            if (char.IsLetterOrDigit(c)) return true;
+            return c == '-'
+                && index > 0 && char.IsLetter(text[index - 1])
+                && index + 1 < text.Length && char.IsLetter(text[index + 1]);
+        }
+
+        // ------------------------------------------------------------------
+        // Elision
+        // ------------------------------------------------------------------
+
+        /// <summary>
+        /// Whether "le", "la" and "de" elide before <paramref name="text"/>: "l’automate",
+        /// "d’Agolgot", but "le hibou".
+        ///
+        /// Regular rule: a vowel elides, and so does "h" (mute by default). "y" followed
+        /// by a vowel is a semi-vowel and does not ("le yaourt"). A digit does not.
+        /// Words that depart from the rule are listed in the lexicon, either way
+        /// ("hache" does not elide, "yeux" does). For a hyphenated word the lexicon is
+        /// asked for the whole word, then for its first part ("haut-parleur" follows
+        /// "haut").
+        /// </summary>
+        public static bool Elides(string text, FrenchLexicon lexicon)
+        {
+            return WordElides(FirstWord(text), lexicon);
+        }
+
+        /// <summary>
+        /// Same as <see cref="Elides"/>, for a word already extracted with
+        /// <see cref="FirstWord"/>.
+        /// </summary>
+        public static bool WordElides(string word, FrenchLexicon lexicon)
+        {
+            if (word.Length == 0) return false;
+
+            if (lexicon != null)
+            {
+                bool listed;
+                if (lexicon.TryGetElision(word, out listed)) return listed;
+                int hyphen = word.IndexOf('-');
+                if (hyphen > 0 && lexicon.TryGetElision(word.Substring(0, hyphen), out listed)) return listed;
+            }
+
+            char first = char.ToLowerInvariant(word[0]);
+            if (first == 'h') return true;
+            if (first == 'y') return word.Length == 1 || !IsVowel(word[1]);
+            return IsVowel(first);
+        }
+
+        private static bool IsVowel(char c)
+        {
+            return Vowels.IndexOf(char.ToLowerInvariant(c)) >= 0;
+        }
+
+        // ------------------------------------------------------------------
+        // Articles
+        // ------------------------------------------------------------------
+
+        /// <summary>"le ", "la ", "l’" or "les ".</summary>
+        public static string DefiniteArticle(FrenchGender gender, bool plural, bool elides)
+        {
+            if (plural) return "les ";
+            if (elides) return "l\u2019";
+            return gender == FrenchGender.Feminine ? "la " : "le ";
+        }
+
+        /// <summary>"un ", "une " or "des ".</summary>
+        public static string IndefiniteArticle(FrenchGender gender, bool plural)
+        {
+            if (plural) return "des ";
+            return gender == FrenchGender.Feminine ? "une " : "un ";
+        }
+
+        /// <summary>
+        /// Article of an uncountable quantity: "du sable", "de la viande", "de l’eau",
+        /// and "des " in the plural.
+        /// </summary>
+        public static string PartitiveArticle(FrenchGender gender, bool plural, bool elides)
+        {
+            if (plural) return "des ";
+            if (elides) return "de l\u2019";
+            return gender == FrenchGender.Feminine ? "de la " : "du ";
+        }
+
+        /// <summary>
+        /// Whether a space is needed between <paramref name="prefix"/> and the word that
+        /// follows it. None after an elided article ("l’"), after a hyphen, or when the
+        /// prefix already ends with white space or is empty. Markup that closes the
+        /// prefix is looked through: "{{r|l’}}" takes no space either.
+        /// </summary>
+        public static bool NeedsSpaceAfter(string prefix)
+        {
+            if (string.IsNullOrEmpty(prefix)) return false;
+            int end = prefix.Length;
+            while (end >= 2 && prefix[end - 1] == '}' && prefix[end - 2] == '}') end -= 2;
+            return end > 0 && NeedsSpaceAfter(prefix[end - 1]);
+        }
+
+        public static bool NeedsSpaceAfter(char last)
+        {
+            return last != '-' && !IsApostrophe(last) && !char.IsWhiteSpace(last);
+        }
+
+        /// <summary>
+        /// Tidies an article that the engine read from the game data. The engine
+        /// appends a space to it, whatever it holds:
+        ///   "l' "    -> "l’"     an elided article takes no space, and the
+        ///                        typographic apostrophe
+        ///   "the  "  -> "the "   the engine stores some articles with their own
+        ///                        separator (a region named "The Oasis")
+        /// Anything else is returned unchanged, including an English possessive
+        /// ("the snapjaws' ").
+        /// </summary>
+        public static string ImposedArticle(string article)
+        {
+            if (article == null) return "";
+            int end = article.Length;
+            while (end >= 2 && article[end - 1] == ' ' && article[end - 2] == ' ') end--;
+
+            bool elided = end >= 3 && article[end - 1] == ' ' && IsApostrophe(article[end - 2])
+                && (article[end - 3] == 'l' || article[end - 3] == 'L' || article[end - 3] == 'd' || article[end - 3] == 'D')
+                && (end == 3 || article[end - 4] == ' ');
+            if (elided) return article.Substring(0, end - 2) + Apostrophe;
+            return end == article.Length ? article : article.Substring(0, end);
+        }
+
+        public static string Capitalize(string value)
+        {
+            if (string.IsNullOrEmpty(value) || !char.IsLower(value[0])) return value;
+            return char.ToUpperInvariant(value[0]) + value.Substring(1);
+        }
+
+        // ------------------------------------------------------------------
+        // Contractions
+        // ------------------------------------------------------------------
+
+        /// <summary>
+        /// "de" followed by a noun phrase:
+        ///   le fouilleur    -> du fouilleur
+        ///   les fouilleurs  -> des fouilleurs
+        ///   la hache        -> de la hache
+        ///   l’automate      -> de l’automate
+        ///   Mehmet, Agolgot -> de Mehmet, d’Agolgot
+        /// "de" takes the place of an indefinite plural or partitive article:
+        ///   des fouilleurs  -> de fouilleurs
+        ///   du sable        -> de sable
+        ///   de la viande    -> de viande
+        ///   de l’eau        -> d’eau
+        /// An empty phrase is returned unchanged.
+        /// </summary>
+        public static string De(string phrase, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(phrase)) return "";
+            int start = SkipMarkup(phrase, 0);
+            int next;
+            if (StartsWithWord(phrase, start, "le", out next)) return ReplaceWord(phrase, start, 2, "du");
+            if (StartsWithWord(phrase, start, "les", out next)) return ReplaceWord(phrase, start, 3, "des");
+            if (StartsWithWord(phrase, start, "la", out next)) return "de " + phrase;
+            if (StartsWithElidedArticle(phrase, start)) return "de " + WithTypographicApostrophe(phrase, start + 1);
+
+            // Where the noun starts once the article is taken out, and the markup found
+            // inside the article, which is kept.
+            int noun = -1;
+            string markup = "";
+            if (StartsWithWord(phrase, start, "des", out next) || StartsWithWord(phrase, start, "du", out next))
+            {
+                int articleEnd = start + (phrase[start + 1] == 'u' ? 2 : 3);
+                markup = phrase.Substring(articleEnd, next - 1 - articleEnd);
+                noun = next;
+            }
+            else if (StartsWithWord(phrase, start, "de", out next))
+            {
+                markup = phrase.Substring(start + 2, next - 3 - start);
+                int afterLa;
+                if (StartsWithWord(phrase, next, "la", out afterLa))
+                {
+                    markup += phrase.Substring(next + 2, afterLa - 3 - next);
+                    noun = afterLa;
+                }
+                else if (StartsWithElidedArticle(phrase, next))
+                {
+                    noun = next + 2;
+                }
+            }
+
+            if (noun < 0) return (Elides(phrase, lexicon) ? "d\u2019" : "de ") + phrase;
+            string rest = phrase.Substring(noun);
+            return phrase.Substring(0, start) + (Elides(rest, lexicon) ? "d\u2019" + markup : "de" + markup + " ") + rest;
+        }
+
+        /// <summary>
+        /// "à" followed by a noun phrase:
+        ///   le fouilleur    -> au fouilleur
+        ///   les fouilleurs  -> aux fouilleurs
+        ///   la hache        -> à la hache
+        ///   l’automate      -> à l’automate
+        ///   Mehmet          -> à Mehmet
+        /// An empty phrase is returned unchanged.
+        /// </summary>
+        public static string A(string phrase)
+        {
+            if (string.IsNullOrEmpty(phrase)) return "";
+            int start = SkipMarkup(phrase, 0);
+            int next;
+            if (StartsWithWord(phrase, start, "le", out next)) return ReplaceWord(phrase, start, 2, "au");
+            if (StartsWithWord(phrase, start, "les", out next)) return ReplaceWord(phrase, start, 3, "aux");
+            if (StartsWithElidedArticle(phrase, start)) return "à " + WithTypographicApostrophe(phrase, start + 1);
+            return "à " + phrase;
+        }
+
+        /// <summary>
+        /// Reads back the possessor from the English possessive the game builds with
+        /// Grammar.MakePossessive: "Mehmet's" gives "Mehmet", "les fouilleurs'" gives
+        /// "les fouilleurs". Closing colour markup stays in place:
+        /// "{{B|Mehmet's}}" gives "{{B|Mehmet}}". Returns false for anything else.
+        /// </summary>
+        public static bool TryStripEnglishPossessive(string value, out string possessor)
+        {
+            possessor = null;
+            if (string.IsNullOrEmpty(value)) return false;
+
+            int end = value.Length;
+            while (end >= 2 && value[end - 1] == '}' && value[end - 2] == '}') end -= 2;
+
+            int nameEnd;
+            if (end >= 3 && value[end - 1] == 's' && value[end - 2] == '\'') nameEnd = end - 2;
+            else if (end >= 3 && value[end - 1] == '\'' && value[end - 2] == 's') nameEnd = end - 1;
+            else return false;
+
+            possessor = value.Substring(0, nameEnd) + value.Substring(end);
+            return true;
+        }
+
+        // Whether the word stands at this position, followed by a space: next is then
+        // the index after that space. Markup may sit between the word and the space
+        // ("{{r|le}} fouilleur").
+        //
+        // Only lower-case articles are matched. A capitalised "Le" opens a proper name,
+        // whose article may contract ("Le Havre") or not ("Le Gall"): telling them
+        // apart needs data that does not exist yet. Templates are expected to
+        // capitalise after contracting, not before.
+        private static bool StartsWithWord(string phrase, int start, string word, out int next)
+        {
+            next = -1;
+            int end = start + word.Length;
+            if (end >= phrase.Length || string.CompareOrdinal(phrase, start, word, 0, word.Length) != 0) return false;
+            int space = SkipMarkup(phrase, end);
+            if (space >= phrase.Length || phrase[space] != ' ') return false;
+            next = space + 1;
+            return true;
+        }
+
+        private static bool StartsWithElidedArticle(string phrase, int start)
+        {
+            return start >= 0 && start + 1 < phrase.Length && phrase[start] == 'l' && IsApostrophe(phrase[start + 1]);
+        }
+
+        private static string WithTypographicApostrophe(string phrase, int index)
+        {
+            if (phrase[index] == Apostrophe) return phrase;
+            return phrase.Substring(0, index) + Apostrophe + phrase.Substring(index + 1);
+        }
+
+        // The replacement stays where the article was, inside any markup around it:
+        // "{{r|le qudzu}}" becomes "{{r|du qudzu}}".
+        private static string ReplaceWord(string phrase, int start, int length, string replacement)
+        {
+            return phrase.Substring(0, start) + replacement + phrase.Substring(start + length);
+        }
+    }
+}

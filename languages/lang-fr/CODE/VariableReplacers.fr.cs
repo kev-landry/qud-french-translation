@@ -1,206 +1,85 @@
-using System;
-using System.Collections.Generic;
-using System.Text.RegularExpressions;
-using XRL;
-using XRL.Language;
-using XRL.World;
-using XRL.World.Text;
 using XRL.World.Text.Attributes;
 using XRL.World.Text.Delegates;
 
 namespace LanguagesOfQudFrench
 {
-    [HasModSensitiveStaticCache]
-    public static class FrenchReplacerBootstrap
-    {
-        [ModSensitiveCacheInit]
-        public static void Init()
-        {
-            UnityEngine.Debug.Log("[QudFR] French variable replacers loaded (Lang=fr, Override=true).");
-        }
-    }
-
-    // Handles the articles in runtime-composed object references such as
-    // "=the.name=" and "=a.name=". The object names themselves come from the
-    // translated XML tables. French gender cannot be inferred perfectly, so the
-    // curated table wins over conservative suffix heuristics.
+    /// <summary>
+    /// Text tokens that only exist, or behave differently, when French is the active
+    /// language. The game registers this class for Lang="fr" only.
+    ///
+    /// Articles and names are not redefined here: the native tokens (=object.the.name=,
+    /// =object.t=, =object.a.name=, …) call the French language provider and keep all
+    /// their parameters (withTitles, long, single, asIfKnown, …).
+    ///
+    /// The examples are run in game by the "testlangreplacers" wish.
+    /// </summary>
     [HasVariableReplacer(Lang = "fr")]
     public static class VariableReplacers
     {
-        private enum Gender { Masculine, Feminine }
-
-        private static readonly Dictionary<string, Gender> Overrides =
-            new Dictionary<string, Gender>(StringComparer.OrdinalIgnoreCase)
+        /// <summary>
+        /// Puts "de" before the noun phrase produced by a token, with the contraction:
+        /// =object.the.name|de= gives "du fouilleur", "de la hache", "de l’automate",
+        /// "des fouilleurs", "d’Agolgot". It takes the place of a partitive article:
+        /// "du sable" gives "de sable".
+        /// Apply it to a token that produces the whole phrase, not to a bare article
+        /// (=object.the=), and capitalise afterwards if needed (|de|capitalize).
+        /// </summary>
+        [VariablePostProcessor(new string[] { "de" })]
+        [VariablePostProcessorExample("le fouilleur", "du fouilleur", new object[] { })]
+        [VariablePostProcessorExample("les fouilleurs", "des fouilleurs", new object[] { })]
+        [VariablePostProcessorExample("la hache à main", "de la hache à main", new object[] { })]
+        [VariablePostProcessorExample("l\u2019automate", "de l\u2019automate", new object[] { })]
+        [VariablePostProcessorExample("le hibou", "du hibou", new object[] { })]
+        [VariablePostProcessorExample("{{r|le qudzu}}", "{{r|du qudzu}}", new object[] { })]
+        [VariablePostProcessorExample("Mehmet", "de Mehmet", new object[] { })]
+        [VariablePostProcessorExample("{{agolgot|Agolgot}}", "d\u2019{{agolgot|Agolgot}}", new object[] { })]
+        [VariablePostProcessorExample("des fouilleurs", "de fouilleurs", new object[] { })]
+        [VariablePostProcessorExample("du sable", "de sable", new object[] { })]
+        [VariablePostProcessorExample("de l\u2019armure en cuir", "d\u2019armure en cuir", new object[] { })]
+        public static void De(VariableContext Context)
         {
-            // Creatures and living things.
-            {"abeille", Gender.Feminine}, {"amibe", Gender.Feminine},
-            {"araignée", Gender.Feminine}, {"bête", Gender.Feminine},
-            {"chauve-souris", Gender.Feminine}, {"créature", Gender.Feminine},
-            {"fourmi", Gender.Feminine}, {"limace", Gender.Feminine},
-            {"mouche", Gender.Feminine}, {"plante", Gender.Feminine},
-            {"sangsue", Gender.Feminine}, {"tortue", Gender.Feminine},
-            {"vigne", Gender.Feminine},
-            {"androïde", Gender.Masculine}, {"babouin", Gender.Masculine},
-            {"cafard", Gender.Masculine}, {"chat", Gender.Masculine},
-            {"chien", Gender.Masculine}, {"champignon", Gender.Masculine},
-            {"oiseau", Gender.Masculine}, {"ours", Gender.Masculine},
-            {"poisson", Gender.Masculine}, {"rat", Gender.Masculine},
-            {"robot", Gender.Masculine}, {"scarabée", Gender.Masculine},
-            {"serpent", Gender.Masculine}, {"ver", Gender.Masculine},
-
-            // Equipment and objects.
-            {"arme", Gender.Feminine}, {"armure", Gender.Feminine},
-            {"balle", Gender.Feminine}, {"batterie", Gender.Feminine},
-            {"botte", Gender.Feminine}, {"cape", Gender.Feminine},
-            {"cellule", Gender.Feminine}, {"ceinture", Gender.Feminine},
-            {"chaussure", Gender.Feminine}, {"dague", Gender.Feminine},
-            {"épée", Gender.Feminine}, {"flèche", Gender.Feminine},
-            {"hache", Gender.Feminine}, {"lame", Gender.Feminine},
-            {"lance", Gender.Feminine}, {"massue", Gender.Feminine},
-            {"robe", Gender.Feminine}, {"torche", Gender.Feminine},
-            {"arc", Gender.Masculine}, {"anneau", Gender.Masculine},
-            {"artefact", Gender.Masculine}, {"bouclier", Gender.Masculine},
-            {"bracelet", Gender.Masculine}, {"canon", Gender.Masculine},
-            {"casque", Gender.Masculine}, {"collier", Gender.Masculine},
-            {"couteau", Gender.Masculine}, {"fusil", Gender.Masculine},
-            {"gant", Gender.Masculine}, {"gourdin", Gender.Masculine},
-            {"livre", Gender.Masculine}, {"manteau", Gender.Masculine},
-            {"marteau", Gender.Masculine}, {"objet", Gender.Masculine},
-            {"pantalon", Gender.Masculine}, {"pistolet", Gender.Masculine},
-            {"poignard", Gender.Masculine},
-
-            // Anatomy and scenery.
-            {"aile", Gender.Feminine}, {"carapace", Gender.Feminine},
-            {"corne", Gender.Feminine}, {"dent", Gender.Feminine},
-            {"fenêtre", Gender.Feminine}, {"feuille", Gender.Feminine},
-            {"fourrure", Gender.Feminine}, {"main", Gender.Feminine},
-            {"peau", Gender.Feminine}, {"porte", Gender.Feminine},
-            {"queue", Gender.Feminine}, {"racine", Gender.Feminine},
-            {"statue", Gender.Feminine}, {"table", Gender.Feminine},
-            {"tête", Gender.Feminine}, {"langue", Gender.Feminine},
-            {"bras", Gender.Masculine}, {"cadavre", Gender.Masculine},
-            {"corps", Gender.Masculine}, {"crâne", Gender.Masculine},
-            {"mur", Gender.Masculine}, {"œil", Gender.Masculine},
-            {"pied", Gender.Masculine}, {"plafond", Gender.Masculine},
-            {"rocher", Gender.Masculine}, {"sol", Gender.Masculine},
-        };
-
-        private static string VisibleText(string value)
-        {
-            if (String.IsNullOrEmpty(value)) return value;
-            string result = value;
-            while (true)
-            {
-                string next = Regex.Replace(result, @"\{\{[^{}|]+\|([^{}]*)\}\}", "$1");
-                if (next == result) break;
-                result = next;
-            }
-            result = Regex.Replace(result, @"&.", "");
-            result = Regex.Replace(result, @"\^.", "");
-            return result.Trim();
+            if (Context.Value.Length == 0) return;
+            Context.Value.Rebase(FrenchGrammar.De(Context.Value.ToString(), FrenchGrammarData.Lexicon));
         }
 
-        // French translations normally put the head noun first: "dague en bronze",
-        // "ours des cavernes". This is more reliable here than the German last-word rule.
-        private static string HeadNoun(string name)
+        /// <summary>
+        /// Puts "à" before the noun phrase produced by a token, with the contraction:
+        /// =object.the.name|au= gives "au fouilleur", "à la hache", "à l’automate",
+        /// "aux fouilleurs", "à Mehmet". Same usage notes as |de.
+        /// </summary>
+        [VariablePostProcessor(new string[] { "au" })]
+        [VariablePostProcessorExample("le fouilleur", "au fouilleur", new object[] { })]
+        [VariablePostProcessorExample("les fouilleurs", "aux fouilleurs", new object[] { })]
+        [VariablePostProcessorExample("la hache à main", "à la hache à main", new object[] { })]
+        [VariablePostProcessorExample("l\u2019automate", "à l\u2019automate", new object[] { })]
+        [VariablePostProcessorExample("Mehmet", "à Mehmet", new object[] { })]
+        public static void Au(VariableContext Context)
         {
-            Match match = Regex.Match(VisibleText(name), @"[A-Za-zÀ-ÖØ-öø-ÿŒœ'-]+");
-            if (!match.Success) return "";
-            return match.Value.Trim('\'', '-').ToLowerInvariant();
+            if (Context.Value.Length == 0) return;
+            Context.Value.Rebase(FrenchGrammar.A(Context.Value.ToString()));
         }
 
-        private static Gender GuessGender(string name)
+        /// <summary>
+        /// Replaces the native |spaceAfter, which the game uses to join an article and a
+        /// name ("=article|spaceAfter==name="): no space after an apostrophe, so that an
+        /// elided article gives "l’automate". Otherwise identical: no space after a
+        /// hyphen, after white space or after an empty value.
+        /// </summary>
+        [VariablePostProcessor(new string[] { "spaceAfter" }, Override = true)]
+        [VariablePostProcessorExample("la", "la ", new object[] { })]
+        [VariablePostProcessorExample("la ", "la ", new object[] { })]
+        [VariablePostProcessorExample("l\u2019", "l\u2019", new object[] { })]
+        [VariablePostProcessorExample("l'", "l'", new object[] { })]
+        [VariablePostProcessorExample("{{r|l\u2019}}", "{{r|l\u2019}}", new object[] { })]
+        [VariablePostProcessorExample("demi-", "demi-", new object[] { })]
+        [VariablePostProcessorExample("", "", new object[] { })]
+        public static void SpaceAfter(VariableContext Context)
         {
-            string head = HeadNoun(name);
-            Gender gender;
-            if (Overrides.TryGetValue(head, out gender)) return gender;
-            if (head.EndsWith("tion") || head.EndsWith("sion") ||
-                head.EndsWith("té") || head.EndsWith("ette") ||
-                head.EndsWith("ance") || head.EndsWith("ence") ||
-                head.EndsWith("ie") || head.EndsWith("ure") ||
-                head.EndsWith("ade") || head.EndsWith("ée") ||
-                head.EndsWith("ine") || head.EndsWith("euse"))
-                return Gender.Feminine;
-            return Gender.Masculine;
-        }
-
-        private static bool StartsWithVowelSound(string name)
-        {
-            string visible = VisibleText(name);
-            Match match = Regex.Match(visible, @"[A-Za-zÀ-ÖØ-öø-ÿŒœ]");
-            if (!match.Success) return false;
-            char c = Char.ToLowerInvariant(match.Value[0]);
-            return "aàâäeéèêëiîïoôöuùûühœ".IndexOf(c) >= 0;
-        }
-
-        private static bool IsProper(GameObject obj)
-        {
-            return obj != null && obj.HasProperName;
-        }
-
-        private static bool IsPlural(GameObject obj)
-        {
-            return obj != null && obj.IsPlural;
-        }
-
-        private static string FrenchName(GameObject obj)
-        {
-            return obj.GetDisplayName(Short: true, BaseOnly: true);
-        }
-
-        private static string Cap(string value, bool capitalize)
-        {
-            if (!capitalize || String.IsNullOrEmpty(value)) return value;
-            return Char.ToUpperInvariant(value[0]) + value.Substring(1);
-        }
-
-        private static string DefiniteFor(GameObject obj)
-        {
-            string name = FrenchName(obj);
-            if (IsPlural(obj)) return "les ";
-            if (StartsWithVowelSound(name)) return "l’";
-            return GuessGender(name) == Gender.Feminine ? "la " : "le ";
-        }
-
-        private static string IndefiniteFor(GameObject obj)
-        {
-            if (IsPlural(obj)) return "des ";
-            return GuessGender(FrenchName(obj)) == Gender.Feminine ? "une " : "un ";
-        }
-
-        [VariableReplacer(new string[] { "the" }, Default = "le ", Capitalization = true, Override = true)]
-        public static string DefiniteArticle(VariableContext Context, GameObject Object)
-        {
-            if (Object.IsPlayer() && Grammar.AllowSecondPerson) return "";
-            if (IsProper(Object)) return "";
-            return Cap(DefiniteFor(Object), Context.Capitalize);
-        }
-
-        [VariableReplacer(new string[] { "the.name", "t", "formattedName" }, Capitalization = true, Override = true)]
-        public static string DefiniteName(VariableContext Context, GameObject Object)
-        {
-            if (Object.IsPlayer() && Grammar.AllowSecondPerson)
-                return Cap("vous", Context.Capitalize);
-            string name = FrenchName(Object);
-            if (IsProper(Object)) return name;
-            return Cap(DefiniteFor(Object), Context.Capitalize) + name;
-        }
-
-        [VariableReplacer(new string[] { "a" }, Default = "un ", Capitalization = true, Override = true)]
-        public static string IndefiniteArticle(VariableContext Context, GameObject Object)
-        {
-            if (IsProper(Object)) return "";
-            return Cap(IndefiniteFor(Object), Context.Capitalize);
-        }
-
-        [VariableReplacer(new string[] { "a.name", "an" }, Default = "une chose", Capitalization = true, Override = true)]
-        public static string IndefiniteName(VariableContext Context, GameObject Object)
-        {
-            if (Object.IsPlayer() && Grammar.AllowSecondPerson)
-                return Cap("vous", Context.Capitalize);
-            string name = FrenchName(Object);
-            if (IsProper(Object)) return name;
-            return Cap(IndefiniteFor(Object), Context.Capitalize) + name;
+            // Markup that closes the value is looked through.
+            int end = Context.Value.Length;
+            while (end >= 2 && Context.Value[end - 1] == '}' && Context.Value[end - 2] == '}') end -= 2;
+            if (end != 0 && FrenchGrammar.NeedsSpaceAfter(Context.Value[end - 1]))
+                Context.Value.Append(' ');
         }
     }
 }

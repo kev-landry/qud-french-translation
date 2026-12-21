@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <pronounsets Lang="fr" Encoding="utf-8">
-  <pronounset Name="player" Subjective="Vous" Objective="Vous" PossessiveAdjective="votre" SubstantivePossessive="Le vôtre" Reflexive="vous-même"/>
-  <pronounset Name="plural/player" Subjective="Vous" Objective="Vous" PossessiveAdjective="votre" SubstantivePossessive="Le vôtre" Reflexive="Vous-mêmes"/>
+  <pronounset Name="player" Subjective="vous" Objective="vous" PossessiveAdjective="votre" SubstantivePossessive="le vôtre" Reflexive="vous-même"/>
+  <pronounset Name="plural/player" Subjective="vous" Objective="vous" PossessiveAdjective="votre" SubstantivePossessive="le vôtre" Reflexive="vous-mêmes"/>
   <pronounset Name="sie/hir/hir/hirs/hirself/human/child/friend/child/sib/progenitor" Subjective="le" Objective="le" PossessiveAdjective="le" SubstantivePossessive="les siens" Reflexive="à lui-même"/>
   <pronounset Name="xe/xem/xyr/xyrs/xemself/human/child/friend/child/sib/progenitor" Subjective="Xe" Objective="xem" PossessiveAdjective="xyr" SubstantivePossessive="xyrs" Reflexive="xemself"/>
   <pronounset Name="ze/zir/zir/zirs/zirself/human/child/friend/child/sib/progenitor" Subjective="ze" Objective="zir" PossessiveAdjective="zir" SubstantivePossessive="zirs" Reflexive="zirself"/>
