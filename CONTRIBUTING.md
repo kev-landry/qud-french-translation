@@ -113,3 +113,5 @@ puis `tools/dev.sh run`. Ne copiez pas le dépôt entier dans `Mods`.
 Pour repérer les chaînes manquantes, activez `tools/dev.sh debug on` jeu fermé,
 jouez, puis lancez `tools/dev.sh misses`. La commande regroupe les occurrences
 par contexte et identifiant. `tools/dev.sh help` liste les autres commandes.
+
+Pour les mises à jour du jeu, consultez la [procédure de recalage des tables](docs/updating-to-a-new-game-version.md).

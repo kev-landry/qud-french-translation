@@ -863,15 +863,6 @@
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
-  <ability Command="CommandBreathe_ShameBreather">
-    <description>
-      <p>Vous respirez du gaz de honte.</p>
-      <br/>
-      <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="carreaux"/>
-      <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
-      <statline Name="Cooldown" DisplayName="Temps de recharge"/>
-    </description>
-  </ability>
   <ability Command="CommandBreathe_SleepBreather">
     <description>
       <p>Vous respirez du gaz endormi.</p>

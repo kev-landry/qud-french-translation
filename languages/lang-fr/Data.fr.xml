@@ -451,14 +451,4 @@
     <tag Name="DisplayName" Value="Chavvah"/>
     <tag Name="Postfix" Value="Il est gravé avec des racines cristallines qui s'enroulent autour de chaque rayon."/>
   </object>
-  <object Name="Test_Bow With A Name" Load="Merge">
-    <part Name="Render" DisplayName="{{amorous|Arc portant un nom}}"/>
-    <xtagGrammar Proper="true"/>
-    <tag Name="IndefiniteArticle" Value="le"/>
-    <tag Name="DefiniteArticle" Value="le"/>
-  </object>
-  <object Name="Test_Named Canteen" Load="Merge">
-    <part Name="Render" DisplayName="{{G|Wilson}}"/>
-    <xtagGrammar Proper="true"/>
-  </object>
 </objects>

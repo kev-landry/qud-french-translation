@@ -2160,7 +2160,7 @@
     <xtagGrammar Proper="true"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
-    <part Name="TakenAccomplishment" Text="L'Ours céleste vole de nouveau ! Vous avez arraché =this.refname= aux griffes du passé gelé." Hagiograph="Le souffle chaud et humide de l'abîme défosilia l'ours et nous apprit cette vérité: =name= est Saad Amus, Saad Amus est =name=." Gospel="Dans toute la =month=, =name= =spice:commonPhrases.ravaged.!random= la province de Bethesda Susa sur =player.possessive= un jetpack, =spice:elements.entity@elements[random].ravaging.!random= de =mostHatedFaction.t= et =secondMostHatedFaction.t=. =player.Subjective= est devenu connu sous le nom de Bethesda =spice:commonPhrases.scourge.!random.capitalize=."/>
+    <part Name="TakenAccomplishment" Text="L'Ours céleste vole de nouveau ! Vous avez arraché =this.refname= aux griffes du passé gelé." Hagiograph="Le souffle chaud et humide de l'abîme défosilia l'ours et nous apprit cette vérité: =name= est Saad Amus, Saad Amus est =name=." Gospel="Dans toute la =month=, =name= =spice:commonPhrases.ravaged.!random= la province de Bethesda Susa sur =player.possessive= un jetpack, =spice:elements.entity@elements[random].ravaging.!random= de =mostHatedFaction.t= et =secondMostHatedFaction.t=. =player.Subjective= est devenu connu sous le nom de Bethesda =spice:commonPhrases.scourge.!random|capitalize=."/>
   </object>
   <object Name="MurmurMask" Load="Merge">
     <part Name="Render" DisplayName="{{K-C-K sequence|le murmure}} {{Y-y-y-Y sequence|masque}}"/>
@@ -2265,7 +2265,7 @@
     <part Name="Render" DisplayName="{{otherpearl|autres perles}}"/>
     <part Name="Description" Short="Le nacre à couleur entière est durci dans une forme ontologiquement parfaite ; les mathématiques des sphères sont de simples approximations. À l'intérieur, les motifs en ruban d'éther sont gelés en stase et cohérisent comme une vue lunaire, une scène quelque peu liée au point de l'espace-temps d'où vous l'avez observé."/>
     <part Name="RulesDescription" Text="+40 éclairs psychiques. Les objets que vous trouvez sont cinq fois plus susceptibles de venir d'autres dimensions."/>
-    <part Name="TakenAccomplishment" Text="Vous avez serré =this.refname= et vous êtes habillé dans le miroir des réalités." Hagiograph="O ! Nos cœurs se sont tournés vers des restes d'étoiles lorsque =name= a récité une élégie pour l'inconnue Eudoxia !" Gospel="Dans le mois =month= de =year=, un administrateur corrompu a été nommé ministre d'une ville brillante avec des rues d'or et de verre. =spice:pronouns.subject.!random.capitalize= a interdit la pratique de composer des élegies, et =name= a été contraint de fuir."/>
+    <part Name="TakenAccomplishment" Text="Vous avez serré =this.refname= et vous êtes habillé dans le miroir des réalités." Hagiograph="O ! Nos cœurs se sont tournés vers des restes d'étoiles lorsque =name= a récité une élégie pour l'inconnue Eudoxia !" Gospel="Dans le mois =month= de =year=, un administrateur corrompu a été nommé ministre d'une ville brillante avec des rues d'or et de verre. =spice:pronouns.subject.!random|capitalize= a interdit la pratique de composer des élegies, et =name= a été contraint de fuir."/>
     <xtagGrammar Proper="true"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>

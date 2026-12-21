@@ -1,0 +1,4 @@
+{"context": "EquipmentLoadoutSystem create a new loadout create", "id": "Create a new loadout set"}
+{"context": "EquipmentLoadoutManager loadout bodypart selection line", "id": "=selected.checkbox.color= =choiceforpart=}}"}
+{"context": "EquipmentLoadoutSystem edit loadout intro", "id": "Currently saved =number= parts\n=listofparts="}
+{"context": "EquipmentLoadoutSystem EquipLoadout Message missing body part", "id": "{{R|[Loadout] Missing Body Part: {{y|=partName=}}}}"}

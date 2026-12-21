@@ -2,7 +2,7 @@
 # Linux development helper for the French Caves of Qud mod.
 #
 #   tools/dev.sh status      show paths, install state and available tools
-#   tools/dev.sh export      cache the pinned English export from GitHub
+#   tools/dev.sh export [SHA]  cache the pinned English export or a specific revision
 #   tools/dev.sh check       check syntax, tables and runtime patterns against the baseline
 #   tools/dev.sh install     check syntax, then copy the mod into the game's Mods folder
 #   tools/dev.sh build       rebuild COQFR.dll with the .NET SDK (not installed in the repo)
@@ -56,8 +56,8 @@ find_csc() {
 
 cmd_export() {
   local revision cache
-  revision="$(<"$ROOT/tools/export-revision")"
-  [[ "$revision" =~ ^[0-9a-f]{40}$ ]] || fail "invalid tools/export-revision"
+  revision="${1:-$(<"$ROOT/tools/export-revision")}"
+  [[ "$revision" =~ ^[0-9a-f]{40}$ ]] || fail "expected a full export commit SHA"
   cache="$ROOT/.translation-cache/$revision"
   if [ ! -d "$cache/.git" ]; then
     git init -q "$cache"
@@ -109,6 +109,7 @@ PY
 
 cmd_check() {
   check_syntax
+  python3 -I -m unittest discover -s "$ROOT/tests" -p 'test_merge3.py'
   cmd_export
   python3 -I "$ROOT/tools/check_tables.py" "$EXPORT_DIR" "$ROOT/languages/lang-fr" \
     --baseline "$ROOT/tools/check-baseline.jsonl"
@@ -265,7 +266,7 @@ cmd_uninstall() {
 
 case "${1:-status}" in
   status)    cmd_status ;;
-  export)    cmd_export ;;
+  export)    shift; cmd_export "$@" ;;
   check)     cmd_check ;;
   install)   shift; cmd_install "$@" ;;
   build)     cmd_build ;;

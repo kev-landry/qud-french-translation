@@ -2372,10 +2372,10 @@ Il n'y a plus de mots pour nous, vagabond.
   <string Context="Conversation JoppaFarmerConvert.FinishedPilgrimageQuest.StiltedChoice.Text" ID="I have visited the Six Day Stilt.">
 J'ai visité le Six Day Stilt.
   </string>
-  <string Context="Conversation JoppaFarmerConvert.Stilted.Text" ID="Ah!&#10;&#10;Tell me, =pronouns.formalAddressTerm=, was it the picture of wonder as I see it in my mind's eye? Were you beauty-struck by its truths?">
+  <string Context="Conversation JoppaFarmerConvert.Stilted.Text" ID="Ah!&#10;&#10;Tell me, =player.formalAddressTerm=, was it the picture of wonder as I see it in my mind's eye? Were you beauty-struck by its truths?">
 Ah !
 
-Dites-moi, =pronouns.formalAddressTerm=, était-ce la vision de merveille que je vois dans mon esprit ? Étiez-vous impressionné par ses vérités ?
+Dites-moi, =player.formalAddressTerm=, était-ce la vision de merveille que je vois dans mon esprit ? Étiez-vous impressionné par ses vérités ?
   </string>
   <string Context="Conversation JoppaFarmerConvert.Stilted.OhhChoice.Text" ID="Truly breathtaking. How the glass glittered in the sun!">
 Vraiment éblouissant. Comment le verre brillait à la lumière du soleil !
@@ -2400,10 +2400,10 @@ Malheureusement, elle a été perdue.
   <string Context="Conversation JoppaFarmerConvert.Ohh.FlippedChoice.Text" ID="No, I took it apart or sold it or something.">
 Non, je l'ai démonté, vendu ou fait quelque chose de similaire.
   </string>
-  <string Context="Conversation JoppaFarmerConvert.Well.Text" ID="Moon and Sun! The Argent Fathers bless us, our paths are chromed and glistering.&#10;&#10;You have my thanks, =pronouns.formalAddressTerm=. Bel shield you.">
+  <string Context="Conversation JoppaFarmerConvert.Well.Text" ID="Moon and Sun! The Argent Fathers bless us, our paths are chromed and glistering.&#10;&#10;You have my thanks, =player.formalAddressTerm=. Bel shield you.">
 La Lune et le Soleil, les Pères Argentins nous bénissent, nos chemins brillent comme des miroirs.
 
-Vous avez ma gratitude, =pronouns.formalAddressTerm=. Que le Bouclier vous protège.
+Vous avez ma gratitude, =player.formalAddressTerm=. Que le Bouclier vous protège.
   </string>
   <string Context="Conversation JoppaFarmerConvert.Well.EndChoice.Text" ID="And you as well.">
 Et vous aussi.
@@ -2452,8 +2452,8 @@ Comme vous le dites.
   <string Context="Conversation JoppaFarmerConvert.LosingIt.Text" ID="Ah, a pit opens under my stomach!&#10;&#10;Let us speak no more, I beg you. You scuff me. Live and drink.">
 Je vous en supplie, ne nous parlez plus, vous me dérangez. Vivez et buvez.
   </string>
-  <string Context="Conversation JoppaFarmerConvert.HasPilgrimageQuest.Text" ID="Wanderer and =pronouns.formalAddressTerm=! Have you journeyed yet to the Stilt, and seen the Sacred Well?">
-Randonneur et =pronouns.formalAddressTerm= ! Avez-vous déjà voyagé au Stilt et vu le Puits sacré ?
+  <string Context="Conversation JoppaFarmerConvert.HasPilgrimageQuest.Text" ID="Wanderer and =player.formalAddressTerm=! Have you journeyed yet to the Stilt, and seen the Sacred Well?">
+Randonneur et =player.formalAddressTerm= ! Avez-vous déjà voyagé au Stilt et vu le Puits sacré ?
   </string>
   <string Context="Conversation JoppaFarmerConvert.HasPilgrimageQuest.EndChoice.Text" ID="Not yet, friend. Live and drink.">
 Pas encore, mon ami. Vivez et buvez.
@@ -2540,8 +2540,8 @@ Je ferai le voyage.
   <string Context="Conversation JoppaFarmerConvert.WhyNot.EndChoice.Text" ID="I cannot commit to this. Live and drink.">
 Je ne peux pas m'engager à ça.
   </string>
-  <string Context="Conversation JoppaFarmerConvert.Agree.Text" ID="Moon and sun, =pronouns.formalAddressTerm=! You have my deep and many-sided thanks. Here, take the trinket now. And if you're to ever return, let us visit again.&#10;&#10;Live and drink!">
-La lune et le soleil, =pronouns.formalAddressTerm= ! Merci infiniment, de tout cœur. Ici, prenez ce petit trinket. Et si vous revenez un jour, n'hésitez pas à nous rendre visite à nouveau.
+  <string Context="Conversation JoppaFarmerConvert.Agree.Text" ID="Moon and sun, =player.formalAddressTerm=! You have my deep and many-sided thanks. Here, take the trinket now. And if you're to ever return, let us visit again.&#10;&#10;Live and drink!">
+La lune et le soleil, =player.formalAddressTerm= ! Merci infiniment, de tout cœur. Ici, prenez ce petit trinket. Et si vous revenez un jour, n'hésitez pas à nous rendre visite à nouveau.
 
 Vivez et buvez !
   </string>
@@ -4505,7 +4505,7 @@ Oui.
   <string Context="Conversation Otho.Start5.EndChoice.Text" ID="No.">
 Non.
   </string>
-  <string Context="Conversation Otho.Signal.Text" ID="The signal is a repeat transmission being broadcast from an unknown source.=V0tinkeraddendum= One of our tinkers, {{m|Q Girl}}, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.&#10;&#10;We've long known the location of a fully functioning {{W|baetyl}} within the bowels of the great hall {{C|Bethesda Susa}}. The Mechanimists have consecrated the site around it and built a temple there. Q Girl claims to have developed a means to decrypt the signal, but she needs the computing power of the baetyl. If you can infiltrate the Mechanimist compound, you may be able to engage the baetyl and decode the signal.">
+  <string Context="Conversation Otho.Signal.Text" ID="The signal is a repeat transmission being broadcast from an unknown source. =V0tinkeraddendum= One of our tinkers, {{m|Q Girl}}, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.&#10;&#10;We've long known the location of a fully functioning {{W|baetyl}} within the bowels of the great hall {{C|Bethesda Susa}}. The Mechanimists have consecrated the site around it and built a temple there. Q Girl claims to have developed a means to decrypt the signal, but she needs the computing power of the baetyl. If you can infiltrate the Mechanimist compound, you may be able to engage the baetyl and decode the signal.">
 Le signal est une transmission répétée émise depuis une source inconnue.=V0tinkeraddendum= L'une de nos bricoleuses, {{m|Q Girl}}, l'a découvert en montant un détecteur à ondes longues. Malheureusement, le signal est chiffré et nous n'avons aucun moyen de le déchiffrer ici. Vous pourriez cependant nous aider.
 
 Nous savons depuis longtemps qu'un {{W|baétyl}} parfaitement fonctionnel se trouve dans les entrailles de la grande salle de {{C|Bethesda Susa}}. Les Mécanimistes ont consacré les lieux et bâti un temple autour. Q Girl affirme avoir mis au point un moyen de déchiffrer le signal, mais il lui faut la puissance de calcul du baétyl. Si vous parvenez à infiltrer le complexe des Mécanimistes, vous pourrez peut-être activer le baétyl et décoder le signal.
@@ -4769,7 +4769,7 @@ Vivez et buvez, disciple.
 
 Vous serez heureux de savoir que les slynth se sont montrés dignes d'apprentis. Ils résideront ici aussi longtemps qu'ils respecteront et serviront les principes de notre ordre.
   </string>
-  <string Context="Conversation Otho.SlynthSettled.StartChoice.Text" ID="My thanks again, Otho">
+  <string Context="Conversation Otho.SlynthSettled.StartChoice.Text" ID="My thanks again, Otho.">
 Je vous remercie encore, Otho.
   </string>
   <string Context="Conversation Gritgate Mainframe Intercom.Start.Text" ID="It's as I feared, =name=. Grit Gate is being assailed. The Putus Templar must have followed you back from Omonporch.&#10;&#10;Let us use the precious little time we have before they arrive to prepare our defenses.">
@@ -6652,7 +6652,7 @@ Oh.
   <string Context="Conversation Neek.Klanq.EndChoice.Text" ID="Live and drink, friend.">
 Vis et bois, mon ami.
   </string>
-  <string Context="Conversation Neek.GoingOn.Text" ID="Klanq. Klanq. Klanq. Klanq. Pax Klanq.&#10;&#10;I would ask to go downstairs but there is not mush room there. Or there is but that's why there's not. It's like,  “Neek doesn't need to hear about it.”">
+  <string Context="Conversation Neek.GoingOn.Text" ID="Klanq. Klanq. Klanq. Klanq. Pax Klanq.&#10;&#10;I would ask to go downstairs but there is not mush room there. Or there is but that's why there's not. It's like, &quot;Neek doesn't need to hear about it.&quot;">
 C’est le clan, Pax Klanq. Je voudrais descendre, mais il n’y a pas de place, ou alors il y en a, mais c’est pour ça qu’il n’y en a pas. C’est comme si Neek n’avait pas besoin d’en savoir plus.
   </string>
   <string Context="Conversation Neek.GoingOn.StartChoice.Text" ID="Oh.">
@@ -6817,7 +6817,7 @@ Que pensez-vous de la situation ?
   <string Context="Conversation Mafeo.Post Arms.EndChoice.Text" ID="Not at this time. Live and drink.">
 Pas à ce moment, vivez et buvez.
   </string>
-  <string Context="Conversation Mafeo.GuestKlanq.Text" ID="What novelty, to shelter the mysterious Klanq! I have heard no stories of this tinker-fungus that could be described as dull, though ‘calamitous' could apply to more than one.&#10;&#10;My mind tells tales of what might be brewing in the basement, but I am quite relieved to be out here rather than down there.">
+  <string Context="Conversation Mafeo.GuestKlanq.Text" ID="What novelty, to shelter the mysterious Klanq! I have heard no stories of this tinker-fungus that could be described as dull, though 'calamitous' could apply to more than one.&#10;&#10;My mind tells tales of what might be brewing in the basement, but I am quite relieved to be out here rather than down there.">
 Je n'ai jamais entendu parler de ce champignon-tinker qui pourrait être décrit comme ennuyeux, bien que "calamitous" puisse s'appliquer à plus d'une. Mon esprit raconte des histoires de ce qui pourrait être en train de se faire à la cave, mais je suis plutôt soulagé d'être ici plutôt que là-bas.
   </string>
   <string Context="Conversation Mafeo.GuestKlanq.EndChoice.Text" ID="So they do. Live and drink, Mafeo.">
@@ -8542,8 +8542,8 @@ J'ai découvert une vigne d'eau tachée de sang, signe de violence récente.
   <string Context="Conversation Neelahind.KithAndKinMotive.EndChoice.Text" ID="I'm still not completely certain. Let me ponder it more.">
 Je ne suis pas encore tout à fait sûr. Laissez-moi y réfléchir.
   </string>
-  <string Context="Conversation Neelahind.KithAndKinExclusion" ID="I'm afraid that well is poisoned due to your false accusation: =thief.name|strip= isn't the culprit.">
-Je crains que ce puits soit empoisonné à cause de votre fausse accusation : =thief.name|strip= n'est pas le coupable.
+  <string Context="Conversation Neelahind.KithAndKinExclusion" ID="I'm afraid that well is poisoned due to your false accusation: =thiefName= isn't the culprit.">
+Je crains que ce puits soit empoisonné à cause de votre fausse accusation : =thiefName= n'est pas le coupable.
   </string>
   <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_BloodyPatchOfFur" ID="Hmm. But the only fur there was from a hindren's pelt, and kendren warriors fight to the death. With no corpse and no other fur, it seems unlikely that a hindren fought an outsider.">
 Hmm. Mais la seule fourrure était de la peau d'un hindren, et les guerriers kendren se battent à mort. Sans cadavre et sans autre fourrure, il semble peu probable qu'un hindren ait combattu un étranger.
@@ -8581,7 +8581,7 @@ Non, ce ne peut pas être elle. Eskhind déteste la vigne d'eau et évite soigne
   <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_BulgingWaterskin" ID="No, no. Eskhind makes the most of what few possessions she keeps, and if she traded a treasure for so much water, she'd never have lost track of any.">
 Non, non. Eskhind fait le maximum avec ses rares possessions, et si elle avait échangé un trésor contre autant d'eau, elle n'en aurait jamais perdu la trace.
   </string>
-  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_GreatSaltbackPrint" ID="Oh, no, Eskhind is deathly afraid of saltbacks. She would never get close enough to trade with a dromad merchent.">
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_GreatSaltbackPrint" ID="Oh, no, Eskhind is deathly afraid of saltbacks. She would never get close enough to trade with a dromad merchant.">
 Non, Eskhind a peur des salopards. Elle ne se rapprocherait jamais pour négocier avec un mercenaire.
   </string>
   <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_PoolOfPutrescence" ID="I doubt it. If Eskhind were sick, the last place she would stumble to evacuate her guts would be a watervine field.">
@@ -8608,11 +8608,11 @@ Non, Grand-Doe est très soigneuse. Elle ne laisserait pas de débris traîner.
   <string Context="Conversation Neelahind.KithAndKinExclusion.EndChoice.Text" ID="Ah.">
 Ah.
   </string>
-  <string Context="Conversation Neelahind.KithAndKinAccusation.Text" ID="Oh. Yes, this does indicate that some kind of =motive.influence= transpired, and =thief.name|strip= was trying to hide it.&#10;&#10;So what you're saying is....">
-Oui, cela montre que quelque chose =motive.influence= s'est produit, et =thief.name|strip= essaie de le cacher. Alors, ce que tu dis, c'est que...
+  <string Context="Conversation Neelahind.KithAndKinAccusation.Text" ID="Oh. Yes, this does indicate that some kind of =motiveInfluence= transpired, and =thiefName= was trying to hide it.&#10;&#10;So what you're saying is....">
+Oui, cela montre que quelque chose =motiveInfluence= s'est produit, et =thiefName= essaie de le cacher. Alors, ce que tu dis, c'est que...
   </string>
-  <string Context="Conversation Neelahind.KithAndKinAccusation.KithAndKinFinaleChoice.Text" ID="That's right. By concealing =all.influence=, it was =thief.name|strip= who stole Kindrish!">
-C'est vrai, en cachant =all.influence=, c'était =thief.name|strip= qui a volé Kindrish !
+  <string Context="Conversation Neelahind.KithAndKinAccusation.KithAndKinFinaleChoice.Text" ID="That's right. By concealing =allInfluence=, it was =thiefName= who stole Kindrish!">
+C'est vrai, en cachant =allInfluence=, c'était =thiefName= qui a volé Kindrish !
   </string>
   <string Context="Conversation Neelahind.KithAndKinAccusation.EndChoice.Text" ID="I'm still not completely certain. Let me ponder it more.">
 Je ne suis pas encore tout à fait sûr. Laisse-moi y réfléchir davantage.
@@ -9441,7 +9441,7 @@ S'ils vous faisaient plus confiance, peut-être que nous pourrions voter. Mais c
   <string Context="Conversation Eskhind.SlynthAbout.Text" ID="We are on the tips of our hooves, =name=! Any word about the slynth?">
 Nous sommes sur les pointes de nos pattes, =name= ! Des nouvelles de la flétrissure ?
   </string>
-  <string Context="Conversation Eskhind.SlynthArrived.Text" ID="Never greater has been my desire to be voted out of office.&#10;&#10;Oh, not because of the slynth! Well, yes, because of the slynth, but it's because I'd rather be out there with them – scouting, guarding, even tending to lah would be better than all this dry supervisory work.&#10;&#10;Room, board, assignments... it never occurred to me that immigration would require such intensive logistics.">
+  <string Context="Conversation Eskhind.SlynthArrived.Text" ID="Never greater has been my desire to be voted out of office.&#10;&#10;Oh, not because of the slynth! Well, yes, because of the slynth, but it's because I'd rather be out there with them -- scouting, guarding, even tending to lah would be better than all this dry supervisory work.&#10;&#10;Room, board, assignments... it never occurred to me that immigration would require such intensive logistics.">
 Jamais ma volonté n'a été aussi forte de vouloir être remplacé.
 
 Oh, pas à cause des slynth ! Bien sûr, à cause des slynth, mais c'est parce que je préfère être avec eux – explorer, garder, même s'occuper de la lah serait mieux que tout ce travail de supervision.
@@ -9976,7 +9976,7 @@ Je vous écoute.
   <string Context="Conversation Angohind.Introductions.EndChoice.Text" ID="No thank you. Live and drink.">
 Non, merci. Vivez et buvez.
   </string>
-  <string Context="Conversation Angohind.Acceptance.Text" ID="Oh, truly? You won't regret this, kendren, I promise! So, let's get to it!&#10;&#10;Every mystery hinges on the detection and interpretation of evidence. As Hemlock Cones said:&#10;&#10;Ere any prosecution can commence, Accusers must obtain some evidence. The solving lies in seeing and locating Supporting clues as well as implicating.">
+  <string Context="Conversation Angohind.Acceptance.Text" ID="Oh, truly? You won't regret this, kendren, I promise! So, let's get to it!&#10;&#10;Every mystery hinges on the detection and interpretation of evidence. As Hemlock Cones said:&#10;&#10;Ere any prosecution can commence,&#10;Accusers must obtain some evidence.&#10;The solving lies in seeing and locating&#10;Supporting clues as well as implicating.">
 Je vous promets que vous ne regretterez pas, Kendren, alors allons-y ! Tout mystère dépend de la détection et de l'interprétation des preuves, comme l'a dit Hemlock Cones : avant que les poursuites ne puissent commencer, les accusateurs doivent obtenir des preuves. La résolution réside dans l'observation et la localisation des indices, ainsi que dans l'implication.
   </string>
   <string Context="Conversation Angohind.Acceptance.Finding evidenceChoice.Text" ID="How do I find evidence?">
@@ -10016,7 +10016,7 @@ Et si je trouve des preuves impliquant plusieurs suspects ?
   <string Context="Conversation Angohind.Finding evidence.EndChoice.Text" ID="Thank you for your help, Angohind. Live and drink.">
 Merci pour votre aide, Angohind. Vivez et buvez.
   </string>
-  <string Context="Conversation Angohind.Defining evidence.Text" ID="Evidence is any sign of something gone amiss. The Great Plant Detective gave some good examples in Act II of the tragedy of Gimlet:&#10;&#10;So! Sweep the full estate for signs of {{W|trade}},&#10;their shady night-time dealings to expose&#10;Now look for signs of {{W|craft}}, see what was made&#10;For to conceal a treasure hidden close.&#10;But darker still, if {{W|illness}} signs we find&#10;A desperate contagion may yet lurk&#10;And darkest yet, more {{W|violence}} may reply&#10;To those who stumble 'pon their grisly work.">
+  <string Context="Conversation Angohind.Defining evidence.Text" ID="Evidence is any sign of something gone amiss. The Great Plant Detective gave some good examples in Act II of the tragedy of Gimlet:&#10;&#10;So! Sweep the full estate for signs of {{W|trade}},&#10;Their shady night-time dealings to expose&#10;Now look for signs of {{W|craft}}, see what was made&#10;For to conceal a treasure hidden close.&#10;But darker still, if {{W|illness}} signs we find&#10;A desperate contagion may yet lurk&#10;And darkest yet, more {{W|violence}} may reply&#10;To those who stumble 'pon their grisly work.">
 Une preuve est tout signe que quelque chose a mal tourné. Le Grand Détective des Plantes en donne de bons exemples dans l'acte II de la tragédie de Gimlet :
 
 Ainsi ! Fouillez tout le domaine en quête de {{W|commerce}},
@@ -11254,7 +11254,7 @@ Pourquoi certains d'entre vous ont des roues ?
   <string Context="Conversation Agyra.AgyraMopango.AgyraTombChoice.Text" ID="What do you know about the Tomb?">
 Que sais-tu de la tombe ?
   </string>
-  <string Context="Conversation Agyra.AgyraGender.Text" ID="Aye. Ey, em, eir, eirs, emself. Thusly do we call ourselves and one another.&#10;&#10;Sex is personal and mattereth not to a bare acquaintence. Gender is a societal relic in which we see no current utility.">Aye. Ey, em, eir, eirs, emself. Ainsi nous nous appelons et nous nous appelons les uns les autres.
+  <string Context="Conversation Agyra.AgyraGender.Text" ID="Aye. Ey, em, eir, eirs, emself. Thusly do we call ourselves and one another.&#10;&#10;Sex is personal and mattereth not to a bare acquaintance. Gender is a societal relic in which we see no current utility.">Aye. Ey, em, eir, eirs, emself. Ainsi nous nous appelons et nous nous appelons les uns les autres.
 
 Le sexe est personnel et n'a pas d'importance pour une simple connaissance. Le genre est un reliquat social dans lequel nous ne voyons plus d'utilité actuelle.</string>
   <string Context="Conversation Agyra.AgyraGender.AgyraQuestionsChoice.Text" ID="I see. I have further questions.">
@@ -12617,7 +12617,7 @@ Tu vas me laisser faire des bébés.
   <string Context="Conversation Mak.Founder.Founder2Choice.Text" ID="This seems a joyful place. Why are you angry?">
 C'est un endroit joyeux. Pourquoi es-tu en colère ?
   </string>
-  <string Context="Conversation Mak.Founder.StartChoice.Text" ID="I've something else to ask">
+  <string Context="Conversation Mak.Founder.StartChoice.Text" ID="I've something else to ask.">
 J'ai une autre question à vous poser.
   </string>
   <string Context="Conversation Mak.Founder2.Text" ID="Why? A lifetime of vexation. Born to a cacophony of static ringing the ears raw. Thousands of my kinfolk cut down by that porphyric wasp fools called Lamb. A millenium of hot stinking sun and disgusting brine lice for supper.&#10;&#10;Misery obtains on this pond, whelp. By Chavvah if you start beaming like a sunray and yodeling at the Beetle Moon, I'll eat you where you stand.">
@@ -13547,8 +13547,8 @@ Les œufs brisés de notre récif nous ont nourris et nous avons reposé là-bas
   <string Context="Conversation SlynthWanderer.Location.EndChoice.Text" ID="Perhaps I shall visit. Live and drink.">
 Je viendrai peut-être y faire un tour. Vivre et boire.
   </string>
-  <string Context="Conversation DynamicVillageMayor.Welcome.Text" ID="Welcome to the village of *villageName*, =spice.commonPhrases.adventurer.!random=">
-Bienvenue dans le village de *villageName*, =spice.commonPhrases.adventurer.!random=
+  <string Context="Conversation DynamicVillageMayor.Welcome.Text" ID="Welcome to the village of =village.name=, =spice.commonPhrases.adventurer.!random=">
+Bienvenue dans le village de =village.name=, =spice.commonPhrases.adventurer.!random=
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthRequest.Text" ID="Is that so? I imagine you are wondering whether =village.name= will host these slynth, to partake in =village.activity= alongside us.">
 Je suppose que vous vous demandez si =village.name= accueillera ces slynth pour participer à =village.activity= à côté de nous.
@@ -14066,7 +14066,7 @@ Comme les saisons, Chavvah tourne. Nous ne sommes pas comme vous, notre amour n�
 
 Cela ne suffit pas, et je ne peux pas comprendre. Pensez à des questions plus utiles.
   </string>
-  <string Context="Conversation Tikva.KilledTau.Text" ID="{{emote|*the sound of the chime rings querulous and faint, its light flickering.*}}&#10;&#10;Please… no…">{{emote|*le son de la cloche résonne querelleur et faible, sa lumière clignotant.*}}
+  <string Context="Conversation Tikva.KilledTau.Text" ID="{{emote|*the sound of the chime rings querulous and faint, its light flickering.*}}&#10;&#10;Please... no...">{{emote|*le son de la cloche résonne querelleur et faible, sa lumière clignotant.*}}
 
 S'il vous plaît… non…</string>
   <string Context="Conversation Tikva.KilledTau.Killed2Choice.Text" ID="Tau has departed.">

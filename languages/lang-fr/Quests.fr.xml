@@ -22,7 +22,7 @@
       <text>Rapportez le prisme amaranthin au gardien Indrix.</text>
     </step>
   </quest>
-  <quest ID="Fetch Argyve a Knickknack" Name="Un bibelot pour Argyve" Accomplishment="Vous avez apporté un bibelot à un vieil homme." Hagiograph="Dans un temple d'eau et de vigne, =name= enseigna à un vieil homme la valeur du chrome." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random.capitalize=, =name= scella =player.possessive= amitié avec la Guilde des Bricoleurs en épousant Argyve.">
+  <quest ID="Fetch Argyve a Knickknack" Name="Un bibelot pour Argyve" Accomplishment="Vous avez apporté un bibelot à un vieil homme." Hagiograph="Dans un temple d'eau et de vigne, =name= enseigna à un vieil homme la valeur du chrome." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random|capitalize=, =name= scella =player.possessive= amitié avec la Guilde des Bricoleurs en épousant Argyve.">
     <step ID="Find a Knickknack" Name="Trouver un bibelot">
       <text>Cherchez un artefact dans les environs de Joppa.</text>
     </step>
@@ -30,7 +30,7 @@
       <text>Apportez l'artefact à Argyve.</text>
     </step>
   </quest>
-  <quest ID="Fetch Argyve Another Knickknack" Name="Un autre bibelot pour Argyve" Accomplishment="Vous avez apporté un autre bibelot à un vieil homme." Hagiograph="Dans l'ombre de l'acier sous le Haut Soleil de Sel, =name= enseigna à un vieil homme la valeur du chrome." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random.capitalize=, =name= consolida =player.possessive= amitié avec la Guilde des Bricoleurs en épousant Argyve une seconde fois.">
+  <quest ID="Fetch Argyve Another Knickknack" Name="Un autre bibelot pour Argyve" Accomplishment="Vous avez apporté un autre bibelot à un vieil homme." Hagiograph="Dans l'ombre de l'acier sous le Haut Soleil de Sel, =name= enseigna à un vieil homme la valeur du chrome." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random|capitalize=, =name= consolida =player.possessive= amitié avec la Guilde des Bricoleurs en épousant Argyve une seconde fois.">
     <step ID="Find Another Knickknack" Name="Trouver un autre bibelot">
       <text>Cherchez un autre artefact dans les environs de Joppa.</text>
     </step>

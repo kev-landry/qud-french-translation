@@ -72,7 +72,6 @@
     <mutation Name="Stun Breath" DisplayName="Une respiration étonnante" BearerDescription="ceux qui ont une respiration étonnante"/>
     <mutation Name="Poison Breath" DisplayName="Respire toxique" BearerDescription="ceux qui ont une respiration toxique"/>
     <mutation Name="Sleep Breath" DisplayName="Le sommeil" BearerDescription="ceux qui ont un souffle endormant,"/>
-    <mutation Name="Shame Breath" DisplayName="Souffle de honte," BearerDescription="ceux qui ont un souffle honteux,"/>
     <mutation Name="Plasma Emission" DisplayName="Émission de plasma," BearerDescription="ceux qui émettent du plasma,">
       <description>
                     <p>Vous libérez une explosion de <stat Name="GasName"/> autour de vous.</p>

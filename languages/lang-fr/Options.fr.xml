@@ -145,11 +145,6 @@
   <option ID="OptionAllowCSMods" DisplayText="Permettre les mods de script (les mods de script peuvent contenir du code malveillant!)" Category="Mods"/>
   <option ID="OptionOutputModAssembly" DisplayText="Écrire les assemblages de mod compilés sur disque" Category="Mods"/>
   <option ID="OptionHarmonyDebug" DisplayText="Activer la sortie de débogage Harmony" Category="Mods"/>
-  <option ID="OptionTextBuilderDebug" DisplayText="Activer l'analyse des fuites dans le générateur de texte" Category="Mods">
-    <helptext>
-      La plupart des formes de constructeur de texte doivent être éliminées afin de libérer correctement leurs ressources regroupées, généralement avec une déclaration d'utilisation. Si vous manquez l'élimination d'un constructeur de texte, une erreur sera imprimée, si cette option est activée, cette erreur inclura une trace de pile vers l'endroit où l'élimination a été manquée.
-      </helptext>
-  </option>
   <option ID="OptionCheckMemory" DisplayText="Vérifiez l'utilisation de la mémoire et affichez un avertissement quand elle est élevée" Category="Performance"/>
   <option ID="OptionCacheEarly" DisplayText="Mise en cache précoce des zones (pour les environnements à faible mémoire)" Category="Performance"/>
   <option ID="OptionCollectEarly" DisplayText="Collecte des ordures après chaque mise en cache de zone (pour les environnements à faible mémoire)" Category="Performance"/>

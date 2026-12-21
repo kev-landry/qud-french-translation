@@ -448,8 +448,8 @@
 {"code": "A1", "file": "Items.fr.xml", "key": "objects/object[Name=Vaam's Lens]#1/part[Name=Render]#1/@DisplayName", "value": "{{K-K-K-K-c-C-Y sequence|La dame.}} {{C-c-K-K sequence|lentille}}"}
 {"code": "A1", "file": "Items.fr.xml", "key": "objects/object[Name=WaxInfection]#1/part[Name=Render]#1/@DisplayName", "value": "{{Y|la cire}}"}
 {"code": "A1", "file": "Items.fr.xml", "key": "objects/object[Name=Wings]#1/part[Name=Render]#1/@DisplayName", "value": "des ailes"}
-{"code": "A1", "file": "Manual.fr.xml", "key": "help/topic[]#6/@DisplayName", "value": "Les toniques"}
-{"code": "A1", "file": "Manual.fr.xml", "key": "help/topic[]#9/@DisplayName", "value": "Les lancers de sauvegarde"}
+{"code": "A1", "file": "Manual.fr.xml", "key": "help/topic[name=Saving Throws]#1/@DisplayName", "value": "Les lancers de sauvegarde"}
+{"code": "A1", "file": "Manual.fr.xml", "key": "help/topic[name=Tonics]#1/@DisplayName", "value": "Les toniques"}
 {"code": "A1", "file": "Mutations.fr.xml", "key": "mutations/category[Name=MentalDefects]#1/mutation[Name=Blinking Tic]#1/@DisplayName", "value": "Un tic qui cligne"}
 {"code": "A1", "file": "Mutations.fr.xml", "key": "mutations/category[Name=MentalDefects]#1/mutation[Name=Quantum Jitters]#1/@DisplayName", "value": "Les Jitters quantiques"}
 {"code": "A1", "file": "Mutations.fr.xml", "key": "mutations/category[Name=Mental]#1/mutation[Name=Beguiling]#1/@DisplayName", "value": "La séduction"}
@@ -553,36 +553,18 @@
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=Across1]#1/page[]#3/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AlchemistMutterings]#1/page[]#1/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AmaranthinePrism]#1/page[]#2/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AphorismsAboutBirds]#1/page[]#1/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AphorismsAboutBirds]#1/page[]#2/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AphorismsAboutBirds]#1/page[]#3/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AphorismsAboutBirds]#1/page[]#4/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AphorismsAboutBirds]#1/page[]#5/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AphorismsAboutBirds]#1/page[]#7/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AphorismsAboutBirds]#1/page[]#8/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AphorismsAboutBirds]#1/page[]#9/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=CrimeandPunishment]#1/page[]#1/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=DagashasSpur]#1/page[]#1/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=Lives1]#1/page[]#6/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=MimicandMadpole]#1/page[]#2/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=MimicandMadpole]#1/page[]#3/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=NachamsRibbon]#1/page[]#1/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=RuinOfHouseIsner]#1/page[]#2/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=Sonnet]#1/page[]#1/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=TornGraphPaper]#1/page[]#1/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=VaamsLens]#1/page[]#1/text()"}
 {"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=BasePaxKlanq]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=Dadogom]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=Doyoba]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=Otho]#1/part[Name=Description]#1/@Short"}
-{"code": "N1", "file": "EmbarkModules.fr.xml", "key": "embarkmodules/module[Class=XRL.CharacterBuilds.Qud.QudChartypeModule]#1/types[]#1/type[ID=Last]#1/description[]#1/text()"}
-{"code": "N1", "file": "EmbarkModules.fr.xml", "key": "embarkmodules/module[Class=XRL.CharacterBuilds.Qud.QudChartypeModule]#1/types[]#1/type[ID=Library]#1/description[]#1/text()"}
-{"code": "N1", "file": "EmbarkModules.fr.xml", "key": "embarkmodules/module[Class=XRL.CharacterBuilds.Qud.QudChartypeModule]#1/types[]#1/type[ID=New]#1/description[]#1/text()"}
-{"code": "N1", "file": "EmbarkModules.fr.xml", "key": "embarkmodules/module[Class=XRL.CharacterBuilds.Qud.QudChartypeModule]#1/types[]#1/type[ID=Pregen]#1/description[]#1/text()"}
-{"code": "N1", "file": "EmbarkModules.fr.xml", "key": "embarkmodules/module[Class=XRL.CharacterBuilds.Qud.QudChartypeModule]#1/types[]#1/type[ID=Random]#1/description[]#1/text()"}
-{"code": "N1", "file": "EmbarkModules.fr.xml", "key": "embarkmodules/module[Class=XRL.CharacterBuilds.Qud.QudGamemodeModule]#1/modes[]#1/mode[ID=Classic]#1/description[]#1/text()"}
-{"code": "N1", "file": "EmbarkModules.fr.xml", "key": "embarkmodules/module[Class=XRL.CharacterBuilds.Qud.QudGamemodeModule]#1/modes[]#1/mode[ID=Roleplay]#1/description[]#1/text()"}
-{"code": "N1", "file": "EmbarkModules.fr.xml", "key": "embarkmodules/module[Class=XRL.CharacterBuilds.Qud.QudGamemodeModule]#1/modes[]#1/mode[ID=Tutorial]#1/description[]#1/text()"}
 {"code": "N1", "file": "Furniture.fr.xml", "key": "objects/object[Name=Harp]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BaseNephilimLightCircle]#1/part[Name=RulesDescription]#1/@Text"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BlazeTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
@@ -618,7 +600,6 @@
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=Turbow]#1/part[Name=RulesDescription]#1/@Text"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=UbernostrumTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=UbernostrumTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Options.fr.xml", "key": "options/option[ID=OptionSessionBackups]#1/helptext[]#1/text()"}
 {"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Axe]#1/power[Name=Berserk!]#1/@Description"}
 {"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Cooking and Gathering]#1/power[Name=Meal Preparation]#1/@Description"}
 {"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Cudgel]#1/power[Name=Conk]#1/@Description"}

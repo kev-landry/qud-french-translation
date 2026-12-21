@@ -26,7 +26,8 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from check_routes import check_routes
-from merge3 import MARK, TOKEN, roots_in, string_keys, structural_slots
+from merge3 import MARK, TOKEN, roots_in, string_keys
+from table_xml import structural_slots
 
 # Part attributes read as dictionary keys / enum names by the engine (2.0.212.33).
 ENGINE_LOOKUPS = re.compile(r"part\[Name=ArmsOnEquip\]#\d+/@(BaseHands|BaseHand|BaseArm|Category)$")
@@ -97,7 +98,10 @@ def check_structural(export, lang, findings):
                     continue
                 original = source[key]
                 record = {**location, "export": original[:80], "value": value[:80]}
-                if "\n" in original and "\n" not in value:
+                # Body text often starts with a marker on its own indented line.
+                # Count only internal breaks there, not the XML formatting.
+                text = original.removeprefix(MARK).strip() if key.endswith("/text()") else original
+                if "\n" in text and "\n" not in value:
                     findings["N1"].append(location)
                 if original.lstrip(MARK).lower() in BOOLEAN and original.startswith(MARK):
                     if value.lower() not in BOOLEAN:

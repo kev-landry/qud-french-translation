@@ -1,0 +1,844 @@
+{"context": "AbilityManagerLine Category and Collapse", "new": "=collapsed.collapsed= =category="}
+{"context": "AbilityManagerLine no quickkey available for =key= for this ability", "new": "none"}
+{"context": "AbilityManagerLine NotEnabled IsAttack", "new": "=key=) =ability.name= [attack] [disabled]"}
+{"context": "AbilityManagerLine NotEnabled NotAttack", "new": "=key=) =ability.name= [disabled]"}
+{"context": "AbilityManagerLine RealityDistortion IsAttack", "new": "=key=) =ability.name= [attack] [astrally tethered]"}
+{"context": "AbilityManagerLine RealityDistortion NotAttack", "new": "=key=) =ability.name= [astrally tethered]"}
+{"context": "AbilityManagerLine Ready IsAttack", "new": "=key=) =ability.name= [{{W|attack}}]"}
+{"context": "AbilityManagerLine Ready NotAttack", "new": "=key=) =ability.name="}
+{"context": "AbilityManagerLine CoolingDown AstrallyTethered", "new": "{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} round cooldown, astrally tethered]"}
+{"context": "AbilityManagerLine CoolingDown", "new": "{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} round cooldown]"}
+{"context": "AbilityManagerLine ToggleState On", "new": "{{K|[{{g|Toggled on}}]}}"}
+{"context": "AbilityManagerLine ToggleState Off", "new": "{{K|[{{y|Toggled off}}]}}"}
+{"context": "AbilityManagerLine HotkeyDescription", "new": "<{{w|=desc=}}>"}
+{"context": "AbilityManagerScreen Type: ClassDisplayName", "new": "{{y|Type:}} =ability.class="}
+{"context": "AbilityManagerScreen Cooldown Remaining", "new": "{{C|Cooldown Remaining Rounds:}} =ability.cooldown="}
+{"context": "KeybindRow Bind", "new": "{{w|=bind=}}"}
+{"context": "KeybindRow Key Description Text", "new": "{{C|=description=}}"}
+{"context": "KeybindRow Category Description Text", "new": "{{C|=description|upper=}}"}
+{"context": "KeybindsScreen HandleMenuOption RemoveBind Not Allowed", "new": "Cannot remove the last binding for =commandText|color:C=."}
+{"context": "KeybindsScreen QueryKeyBinds Controller (none)", "new": "<no controller detected>"}
+{"context": "OptionsCategoryControl category title", "new": "=title|upper="}
+{"context": "PickGameObjectScreen TakeAuto Desc", "new": "Autoget"}
+{"context": "CharacterStatusScreen mutationsTerm", "new": "=term|pluralize|title="}
+{"context": "CharacterStatusScreen mutationTermCapital", "new": "=term|title="}
+{"context": "CharacterStatusScreen mutationTermText (header, from mutationsTerm)", "new": "=term|upper="}
+{"context": "InventoryAndEquipmentStatusScreen equipment sets setting", "new": "Equipment Sets: =modes.textSelector:W#selected="}
+{"context": "InventoryAndEquipmentStatusScreen UpdateLoadoutsTooltip Title", "new": "Current Equipment Set"}
+{"context": "InventoryAndEquipmentStatusScreen UpdateLoadoutsTooltip Main Description", "new": "Equipment sets let you switch between multiple pieces of gear rapidly, for example swapping out multiple weapons or pieces of armor all at the same time.\n\nShift+Click equipped slots to add/remove from a set.\nAlt+Click an equipped slot to start a new set.\n"}
+{"context": "InventoryAndEquipmentStatusScreen equipment sets setting disabled", "new": "Disabled"}
+{"context": "InventoryAndEquipmentStatusScreen equipment sets setting enabled", "new": "Enabled"}
+{"context": "AbilityBar cooldownrounds tag", "new": "{{C|[=ability.cooldown=]}}"}
+{"context": "Ability Bar paging keys", "new": "=commandKey:Ability Page Up= =commandKey:Ability Page Down="}
+{"context": "QudHistoryHelpers ListAllCognomen", "new": ", =cognomen.commaList=,"}
+{"context": "HistoricEvent InitializeRegion function-based name", "new": "=spice:history.regions.government.entity@government.nameArticle= =functionType|title= =governmentType|title= =spice:history.regions.government.entity@government.of= =generatedName="}
+{"context": "HistoricEvent InitializeRegion function-based newName 40%", "new": "the =functionType|title= of =generatedName|title="}
+{"context": "HistoricEvent InitializeRegion function-based newName 35%", "new": "=generatedName|title= =functionType|title="}
+{"context": "HistoricEvent InitializeRegion wealth-based name", "new": "=spice:history.regions.organizingPrinciple.wealth.$organizingPrincipleType.titleArticle= =generatedName= =wealthType|title="}
+{"context": "HistoricEvent InitializeRegion profession-based name", "new": "the =spice:professions.$organizingPrincipleType.plural|title|'s= =governmentType|title= of =generatedName="}
+{"context": "HistoricEvent InitializeRegion profession-based newName 40%", "new": "=generatedName=, =spice:professions.$organizingPrincipleType.singular|title==spice:commonPhrases.shortHearth.!random|title|initLower="}
+{"context": "HistoricEvent InitializeRegion profession-based newName 30%", "new": "=generatedName=, =spice:commonPhrases.bygone.!random|title= =spice:commonPhrases.hearth.!random|title= of =spice:professions.$organizingPrincipleType.plural|title="}
+{"context": "HistoricEvent InitializeRegion godless religion-based name", "new": "the godless =governmentType|title= of =generatedName="}
+{"context": "HistoricEvent InitializeRegion religion-based name", "new": "the =idol|randomMeaningfulWord=-worshipping =governmentType|title= of =generatedName="}
+{"context": "HistoricEvent InitializeRegion religion-based newName 75%", "new": "the =generatedName= =idol|randomMeaningfulWord|title==spice:commonPhrases.yard.!random|title|initLower="}
+{"context": "HistoricEvent NewGovernment profaneThing", "new": "those who =spice:commonPhrases.profane.!random= the king"}
+{"context": "HistoricEvent NewGovernment profaneThing", "new": "those who =spice:commonPhrases.profane.!random= the queen"}
+{"context": "MakeOrList Default two-word join", "new": " or "}
+{"context": "MakeOrList Default Separator", "new": ", "}
+{"context": "MakeOrList Alternate Separator", "new": "; "}
+{"context": "MakeOrList NoSerialComma Separator", "new": " "}
+{"context": "MakeOrList Final Or", "new": "or"}
+{"context": "Core AbandonHope DeathReason", "new": "You abandoned all hope.", "previous": [{"context": "Core Death Reason Abandon Hope", "value": "Vous avez abandonné tout espoir."}, {"context": "Core DeathReason Abandoned Hope", "value": "Vous avez abandonné tout espoir."}]}
+{"context": "Core AbandonHope Accomplishment", "new": "On the =day= of =month=, you abandoned all hope.", "previous": [{"context": "Journal Accomplishment Abandon Hope", "value": "Le =day= de =month=, vous avez abandonné tout espoir."}, {"context": "Core Abandon Mural", "value": "Le =day= de =month=, vous avez abandonné tout espoir."}]}
+{"context": "CommonUIStrings MenuOption MoveUp", "new": "Move Up"}
+{"context": "CommonUIStrings MenuOption MoveDown", "new": "Move Down"}
+{"context": "CommonUIStrings MenuOption Bind", "new": "Bind"}
+{"context": "CommonUIStrings MenuOption Unbind", "new": "Unbind"}
+{"context": "CommonUIStrings MenuOption BindKey", "new": "Bind Key"}
+{"context": "CommonUIStrings MenuOption UnbindKey", "new": "Unbind Key"}
+{"context": "XRLUITradeUI Fully Charged", "new": "=subject.Does:are|strip= fully charged!"}
+{"context": "JournalMapNote ShareText", "new": "The location of =note.text|lowerArticles="}
+{"context": "JournalMapNote Artifact Reveal", "new": "You note the location of =note.text= in the {{W|=locationPath= > Artifacts}} section of your journal."}
+{"context": "JournalMapNote Historic Site Reveal", "new": "You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Historic Sites}} section of your journal."}
+{"context": "JournalMapNote Lair Reveal", "new": "You note the location of =note.text= in the {{W|=locationPath= > Lairs}} section of your journal."}
+{"context": "JournalMapNote Merchant Reveal", "new": "You note the location of =note.text= in the {{W|=locationPath= > Merchants}} section of your journal."}
+{"context": "JournalMapNote Natural Feature Reveal", "new": "You note the location of =note.text= in the {{W|=locationPath= > Natural Features}} section of your journal."}
+{"context": "JournalMapNote Oddity Reveal", "new": "You note the location of =note.text= in the {{W|=locationPath= > Oddities}} section of your journal."}
+{"context": "JournalMapNote Baetyl Reveal", "new": "You note the location of =note.text= in the {{W|=locationPath= > Baetyls}} section of your journal."}
+{"context": "JournalMapNote Forgotten Ruins Reveal", "new": "You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins}} section of your journal."}
+{"context": "JournalMapNote Ruin Reveal", "new": "You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins}} section of your journal."}
+{"context": "JournalMapNote Settlement Reveal", "new": "You note the location of =note.text= in the {{W|=locationPath= > Settlements}} section of your journal."}
+{"context": "JournalMapNote Named Location Reveal", "new": "You note the location of =note.text.plain= in the {{W|=locationPath= > Named Locations}} section of your journal."}
+{"context": "JournalMapNote Forgotten Ruins with Becoming Nooks Reveal", "new": "You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal."}
+{"context": "JournalMapNote Ruins with Becoming Nooks Reveal", "new": "You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal."}
+{"context": "JournalMapNote Reveal FailSafe", "new": "tell support@freeholdgames.com unknown location category: =category="}
+{"context": "DescriptionBuilder Epithets Join", "new": "=epithets.commaList="}
+{"context": "GetCompanionStatusEvent - Join multiple status", "new": "=status.commaList="}
+{"context": "Reputation SetFactionRank Promoted capitalize", "new": "You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=."}
+{"context": "Reputation Modify WithBecauseTarget", "new": "Because they =becauseVerb= =object.refname:long:withTitles:withIndefiniteArticle|strip=, your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=."}
+{"context": "Reputation Modify NoBecauseTarget", "new": "Your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=."}
+{"context": "Reputation Modify BecameLoved", "new": "You are now {{=repColor=|loved}} by =faction.the.name|color:C=."}
+{"context": "Reputation Modify BecameLiked", "new": "You are now {{=repColor=|favored}} by =faction.the.name|color:C=."}
+{"context": "Reputation Modify BecameIndifferent", "new": "=faction.The.name= =faction.ifPlural:are:is= now {{=repColor=|indifferent}} to you."}
+{"context": "Reputation Modify BecameDisliked", "new": "You are now {{=repColor=|disliked}} by =faction.the.name|color:C=."}
+{"context": "Reputation Modify BecameHated", "new": "You are now {{=repColor=|despised}} by =faction.the.name|color:C=."}
+{"context": "Reputation Modify BecameLoved Accomplishment Basic Text", "new": "You became loved among =faction.the.name= and were treated as one of their own."}
+{"context": "Reputation Modify BecameLoved Accomplishment Mural", "new": "While wandering around =player.zone.prosaic|initLowerIfArticle=, =name= stumbled upon a clan of =faction.the.name= performing a secret ritual. Because of =player.possessive= =spice:elements.$domain.quality.!random=, they accepted =player.objective= and taught =player.objective= their secrets."}
+{"context": "Reputation Modify BecameLoved Accomplishment Gospel", "new": "Deep in the wilds of =player.zone.prosaic|initLowerIfArticle=, =name= stumbled upon a clan of =faction.the.name= performing a secret ritual. Because of =player.possessive= =spice:elements.$domain.quality.!random=, they accepted =player.objective= and taught =player.objective= their secrets."}
+{"context": "ComputePower Rules Line - Increases", "new": "Compute power on the local lattice increases this item's effectiveness.", "previous": [{"context": "CancelRangedAttacks RulePostfix ComputeIncrease", "value": "La puissance de calcul sur le réseau local augmente l'efficacité de cet élément."}, {"context": "", "value": "La puissance de calcul sur le réseau local augmente l'efficacité de cet élément."}, {"context": "PointDefense ShortDescription ComputePowerGood", "value": "La puissance de calcul sur le réseau local augmente l'efficacité de cet élément."}, {"context": "Teleprojector RulesPostfix ComputePower", "value": "Le calcul de puissance sur le réseau local augmente l'efficacité de cet objet."}, {"context": "Toolbox RulesPostfix ComputePower Good", "value": "La puissance de calcul sur le réseau local augmente l'efficacité de cet élément."}]}
+{"context": "ComputePower Rules Line - Decreases", "new": "Compute power on the local lattice decreases this item's effectiveness.", "previous": [{"context": "CancelRangedAttacks RulePostfix ComputeDecrease", "value": "La puissance de calcul sur le réseau local diminue l'efficacité de cet élément."}, {"context": "", "value": "La puissance de calcul sur le réseau local diminue l'efficacité de cet élément."}, {"context": "PointDefense ShortDescription ComputePowerBad", "value": "La puissance de calcul sur le réseau local diminue l'efficacité de cet élément."}, {"context": "Toolbox RulesPostfix ComputePower Bad", "value": "La puissance de calcul sur le réseau local diminue l'efficacité de cet élément."}]}
+{"context": "Firefighting Can't Reach", "new": "You cannot reach =object.the.name:withTitles=!"}
+{"context": "Firefighting Rolls On Ground", "new": "=subject.Does:roll= on the ground!"}
+{"context": "Firefighting Dodge Fail", "new": "=subject.Does:try= to beat at the flames on =object.the.name=, but =object.it.does:dodge=!"}
+{"context": "Firefighting Phase Difference", "new": "=subject.Does:try= to beat at the flames on =object.the.name=, but =subject.their= =hands.name= pass through =object.them=!"}
+{"context": "Firefighting No Hands", "new": "You have no hands to beat at the flames with!"}
+{"context": "Firefighting No Hands - Flying", "new": "You have no hands to beat at the flames with, and cannot roll on the ground because you are flying!"}
+{"context": "Firefighting No Hands - Different Phase", "new": "You have no hands to beat at the flames with, and cannot roll on the ground because you are phased out!"}
+{"context": "Firefighting No Hands, Roll On Ground Confirmation", "new": "You have no hands to beat at the flames with. Do you want to roll on the ground to try to put them out?"}
+{"context": "Firefighting Rolling On the Ground", "new": "=subject.Does:roll= on the ground!"}
+{"context": "ItemNaming RelicStyleName with Zone", "new": "The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =zone.relic.name|titleCaseWithArticle="}
+{"context": "ItemNaming RelicStyleName", "new": "=spice:history.relics.names.!random="}
+{"context": "KithAndKin Thief Name - conversations =thiefName=", "new": "a kendren"}
+{"context": "KithAndKin Thief Name - conversations =thiefName=", "new": "Eskhind"}
+{"context": "KithAndKin Thief Name - conversations =thiefName=", "new": "Kesehind"}
+{"context": "KithAndKin Thief Name - conversations =thiefName=", "new": "Keh"}
+{"context": "LibrarianGiveBook Event Tag", "new": "{{g|[Give Books]}}"}
+{"context": "LibrarianGiveBook XP Text", "new": " [=xpAmount|color:C= XP]"}
+{"context": "LibrarianGiveBook Only Important Books", "new": "You only have books you've marked important. Unmark any you wish to donate."}
+{"context": "LibrarianGiveBook No Books", "new": "You have no books to give."}
+{"context": "LibrarianGiveBook Popup", "new": "Choose books to give."}
+{"context": "LibrarianGiveBook Text", "new": "=subject.A.name:noConfusion:baseOnly|strip= provided you with insightful commentary on =object.name:single:withTitles|strip=."}
+{"context": "LibrarianGiveBook Mural", "new": "Remember the kindness of =name=, who patiently taught =object.name:single:withTitles|strip= to =subject.their= simple pupil, =pupil.a.name:noConfusion:baseOnly|strip=."}
+{"context": "LibrarianGiveBook Gospel", "new": "At a remote library near the Six Day Stilt, =name= met with the =pupil.creatureType= librarian Sheba Hagadias and together they wrote an exegesis on the book =object.name:single:withTitles|strip=."}
+{"context": "LibrarianGiveBook Popup", "new": "=subject.The.name:noConfusion:baseOnly|strip= =subject.verb:provide= some insightful commentary on =listed.makeAndList=."}
+{"context": "WaterRitual BecauseVerb fragment", "new": "love"}
+{"context": "WaterRitual BecauseVerb fragment", "new": "regard"}
+{"context": "WaterRitual BecauseVerb fragment", "new": "admire"}
+{"context": "WaterRitual BecauseVerb fragment", "new": "dislike"}
+{"context": "WaterRitual BecauseVerb fragment", "new": "despise"}
+{"context": "Asleep Effect WakeSleeper SleepMode Message Log", "new": "=subject.Does:press= =object.the.name's:withTitles= activation panel."}
+{"context": "CoatedInPlasma Effect Display Name", "new": "{{coated in plasma|coated in plasma}}"}
+{"context": "Confused Effect Apply", "new": "=subject.Does:become= confused!"}
+{"context": "Confused Effect Companion Status", "new": "confused"}
+{"context": "Confused Effect Conversation Telepathy", "new": "=subject.The.name's:withTitles= mind is in disarray."}
+{"context": "Confused Effect Conversation", "new": "=subject.Does:don't= seem to understand you."}
+{"context": "ContainedAcidEating Effect DisplayName", "new": "{{Y|sizzling}}", "previous": [{"context": "ContainedAcidEating Display Name", "value": "{{Y|sizzling}}"}, {"context": "ContainedAcidEating Adjective", "value": "{{Y|sizzling}}"}]}
+{"context": "ContainedAcidEating Effect DisplayName Adjective", "new": "{{Y|sizzling}}", "previous": [{"context": "ContainedAcidEating Display Name", "value": "{{Y|sizzling}}"}, {"context": "ContainedAcidEating Adjective", "value": "{{Y|sizzling}}"}]}
+{"context": "ContainedStaticGlitching Effect DisplayName", "new": "{{entropic|glitching}}"}
+{"context": "CorpseTethered Effect DisplayName", "new": "{{Y|tomb-tethered}}"}
+{"context": "CorpseTethered Effect Description", "new": "{{Y|tomb-tethered}}"}
+{"context": "CorpseTethered Effect DisplayName Tag", "new": "{{y|[{{Y|tomb-tethered}}]}}"}
+{"context": "Crackling Effect DisplayName", "new": "{{W|crackling}}"}
+{"context": "Crackling Effect Description", "new": "{{W|crackling}}"}
+{"context": "Dashing Effect DisplayName", "new": "{{W|dashing}}"}
+{"context": "Dazed Effect DisplayName", "new": "{{C|dazed}}"}
+{"context": "Dazed Effect Apply", "new": "=subject.Does:are= dazed."}
+{"context": "Dazed Effect Apply Particle Text", "new": "*dazed*"}
+{"context": "Disoriented Effect DisplayName", "new": "{{r|disoriented}}"}
+{"context": "Distracted Effect DisplayName", "new": "distracted by a decoy"}
+{"context": "Dominated Effect DisplayName", "new": "dominated"}
+{"context": "Dominated Effect Description", "new": "dominated (=duration.things:turn= remaining)"}
+{"context": "Dominated Effect End Ability", "new": "End Domination"}
+{"context": "Dominating Effect DisplayName", "new": "{{B|projecting consciousness}}"}
+{"context": "Dominating Effect Telepathy Conversation Message", "new": "=subject.The.name's:withTitles= mind seems to be elsewhere."}
+{"context": "Dominating Effect Conversation Message", "new": "=subject.Does:are= utterly unresponsive."}
+{"context": "Ecstatic Effect DisplayName", "new": "{{G|ecstatic}}"}
+{"context": "ElectromagneticPulsed Effect DisplayName", "new": "{{B|pulsed}}"}
+{"context": "ElectromagneticPulsed Effect Tag", "new": "[{{W|EMP}}]"}
+{"context": "Emboldened Effect Description", "new": "emboldened"}
+{"context": "Emboldened Effect DisplayName", "new": "Boosted =stat.name|title="}
+{"context": "Emboldened Effect Apply Message", "new": "Your =stat.name= =stat.ifplural:increase:increases=!"}
+{"context": "Emboldened Effect Remove Message", "new": "Your =stat.name= =stat.ifplural:return:returns= to normal."}
+{"context": "EmptyTheClips Effect DisplayName", "new": "Empty the Clips"}
+{"context": "EmptyTheClips Effect Description", "new": "emptying the clips"}
+{"context": "EmptyTheClips Effect Apply Player Message No Pistols", "new": "You begin itching for a trigger."}
+{"context": "EmptyTheClips Effect Apply Message Single Pistol", "new": "=subject.Does:clasp= =subject.their= =object.displayNameOnlyDirect|strip= eagerly."}
+{"context": "EmptyTheClips Effect Apply Message Multiple Pistols", "new": "=subject.Does:clasp= =subject.their= pistols eagerly."}
+{"context": "EmptyTheClips Effect Remove Message", "new": "=subject.Does:loosen= =subject.their= pistol grip."}
+{"context": "Exhausted Effect DisplayName", "new": "{{K|exhaustion}}"}
+{"context": "Exhausted Effect StateDescription", "new": "{{K|exhausted}}"}
+{"context": "Exhausted Effect Apply Player Message", "new": "You are {{K|exhausted}}!"}
+{"context": "Exhausted Effect Apply Particle Text", "new": "*exhausted*"}
+{"context": "Exhausted Effect Attempt Action Player Popup", "new": "You are too exhausted to act!"}
+{"context": "Exhausted Effect Conversation Telepathy", "new": "=subject.The.name's:withTitles= mind is present, but doesn't seem to be responding to you at all."}
+{"context": "Exhausted Effect Conversation", "new": "=subject.Does:stare= at you dully."}
+{"context": "Exhausted Effect Move Extemities Failure Popup", "new": "You are too exhausted to do that."}
+{"context": "Famished Effect Description Photosynthetic Skin", "new": "{{R|wilted}}"}
+{"context": "Famished Effect Description", "new": "{{R|famished}}"}
+{"context": "Famished Effect Apply Popup Photosynthetic Skin", "new": "You have wilted! You'll move and regenerate slower until you eat or bask in the sunlight again."}
+{"context": "Famished Effect Apply Popup", "new": "You are famished! You'll act more slowly until you eat again."}
+{"context": "Flagging Effect DisplayName", "new": "{{r|flagging}}"}
+{"context": "Flagging Effect Take Action Player Message", "new": "You're going to collapse from exhaustion in =duration.things:round=."}
+{"context": "Flying Effect DisplayName", "new": "flying"}
+{"context": "Flying Effect Description", "new": "{{B|flying}}"}
+{"context": "Flying Effect DisplayName Tag", "new": "[{{B|flying}}]"}
+{"context": "Freezing Effect DisplayName", "new": "{{freezing|freezing}}"}
+{"context": "Frenzied Effect Berserk Trigger", "new": "=subject.Does:enter= a berserk fury!"}
+{"context": "Frozen Effect DisplayName", "new": "{{freezing|frozen}}"}
+{"context": "FungalCureQueasy Effect DisplayName", "new": "{{W|queasy}}"}
+{"context": "FungalCureQueasy Effect Apply Message", "new": "=subject.Does:feel|strip= a little queasy."}
+{"context": "FungalCureQueasy Effect Remove Message", "new": "=subject.The.name's:withTitles= queasiness passes."}
+{"context": "FungalVisionary Effect DisplayName", "new": "{{O|shimmering}}"}
+{"context": "GeometricHeal Effect DisplayName", "new": "healing"}
+{"context": "Greased Effect DisplayName", "new": "greased"}
+{"context": "Healing Effect DisplayName", "new": "healing"}
+{"context": "Healing Effect Apply Message", "new": "=subject.Does:begin= healing."}
+{"context": "Healing Effect Interrupt Player Message", "new": "Your healing is interrupted!"}
+{"context": "Hooked Effect Move Failure Message", "new": "You are hooked!"}
+{"context": "Hooked Effect DisplayName", "new": "hooked"}
+{"context": "Hooked Effect Break Free Message No Weapon", "new": "=subject.Does:break= free from the hook maneuver!"}
+{"context": "Hooked Effect Break Free Message", "new": "=subject.Does:break= free from =object.the.name:withTitles=!"}
+{"context": "Hooked Effect Break Free Particle Text", "new": "*broke free*"}
+{"context": "Ill Effect Apply Default Player Message", "new": "The poison begins to abate, but you still feel nauseous."}
+{"context": "Ill Effect DisplayName", "new": "{{g|illness}}"}
+{"context": "Ill Effect Description", "new": "{{g|ill}}"}
+{"context": "Ill Effect Remove Player Message", "new": "You no longer feel ill."}
+{"context": "Ill Effect Recuperating Message", "new": "=subject.Does:are= no longer ill."}
+{"context": "Immobilized Effect Apply Message", "new": "=subject.Does:are= immobilized!"}
+{"context": "Immobilized Effect Apply Particle Text", "new": "*immobilized*"}
+{"context": "Immobilized Effect Status", "new": "immobilized"}
+{"context": "Immobilized Effect Remove Message", "new": "=subject.Does:are= no longer immobilized."}
+{"context": "Immobilized Effect Move Failure Message", "new": "You are immobilized!"}
+{"context": "Incommunicado Effect DisplayName", "new": "incommunicado"}
+{"context": "Interdicted Effect DisplayName", "new": "{{C|interdicted}}"}
+{"context": "Invulnerable Effect DisplayName", "new": "{{O|invulnerable}}"}
+{"context": "IrisdualCallow Effect DisplayName", "new": "{{r|callow}}"}
+{"context": "IrisdualCallow Effect Apply Message", "new": "=subject.The.name's:withTitles= rind softens while =subject.they= =subject.verb:recrystallize:afterpronoun=!"}
+{"context": "IrisdualCallow Effect Remove Message", "new": "=subject.The.name's:withTitles= rind recrystallizes and hardens once more."}
+{"context": "spotmessage", "new": "=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=."}
+{"context": "spotmessage", "new": "=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object= and stop =autoActDescription=."}
+{"context": "spotmessage", "new": "=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=."}
+{"context": "spotmessage", "new": "=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object= and stop =autoActDescription=."}
+{"context": "BaseGlitchPart Skill Glitch Message", "new": "=object.The.name's:withTitles= knowledge of {{rules|=part1.name=}} distorts into knowledge of {{rules|=part2.name=}}."}
+{"context": "BaseGlitchPart Drank, Mind Fluctuation", "new": "You drank the raw entropy of the universe and your mind fluctuated in and out of coherence."}
+{"context": "BaseGlitchPart Gene Fluctuation Message", "new": "=object.The.name's:withTitles= genome fluctuates and genes start turning on and off at random."}
+{"context": "BaseGlitchPart Mutation Glitch Message", "new": "=object.The.name's:withTitles= mutation {{rules|=part1.name=}} transmutes into the mutation {{rules|=part2.name=}}."}
+{"context": "BaseGlitchPart Drank, Genome Fluctuation", "new": "You drank the raw entropy of the universe and your genome fluctuated in and out of coherence."}
+{"context": "BaseGlitchPart GlitchObject Default Message String", "new": "=subject.The.name= =subject.verb:glitch= into =object.a.name=."}
+{"context": "BaseGlitchPart Start Glitching Message, Open Liquid", "new": "=subject.Does:start= to glitch."}
+{"context": "BaseGlitchPart Start Glitching Message", "new": "The liquid mixture inside =subject.the.name= starts to glitch."}
+{"context": "BaseGlitchPart Random Effect Message", "new": "=subject.Does:feel= a bit glitchy."}
+{"context": "RandomAltarBaetyl Journal Accomplishment Gospel/Mural", "new": "While leading a small army through =zone.prosaic=, =name= demanded that a local baetyl use its powers to transmute =demand= into =reward|lower=."}
+{"context": "RandomAltarBaetyl", "new": "I ACCEPT YOUR OFFERING!\n\n=subject.Does:give:withTitles= you =reward=!"}
+{"context": "EquipmentLoadoutManager introduction popup body", "new": "{{W|Equipment Sets}}: You can create sets of equipment and switch between them rapidly, for example swapping between multiple weapons and pieces of armor all at once. A new activated ability lets you do the switching while adventuring, or you can use the widget at the lower left of the Equipment and Inventory screen.\n\nYou can quickly edit your current equipment set with {{W|Shift+Click}} on pieces of equipment, or you can {{W|Alt+Click}} on equipment to start a new set."}
+{"context": "EquipmentLoadoutSystem create a new loadout create", "new": "Create a new equipment set"}
+{"context": "EquipmentLoadoutSystem EditLoadout All Parts Hotkey", "new": "[{{W|=commandKey:CmdOptions=}}] All Parts"}
+{"context": "EquipmentLoadoutSystem EditLoadout slot selection line", "new": "=selected.checkbox.color= =choiceforpart="}
+{"context": "EquipmentLoadoutSystem edit loadout intro", "new": "{{C|Equipment sets can also be easily edited on main Equipment/Inventory screen by Shift+Clicking body parts to toggle them in/out of the current set.}}"}
+{"context": "EquipmentLoadoutSystem EquipLoadout Message missing body part", "new": "{{R|[Equipment Set] Missing Body Part: {{y|=partName=}}}}"}
+{"context": "GivesRep DeathCurse Accomplishment", "new": "You slew your bonded kith =object.refname:withIndefiniteArticle:withTitles=, violating the covenant of the water ritual and earning the enmity of all."}
+{"context": "GivesRep Death Accomplishment", "new": "You slew =object.refname:withIndefiniteArticle:withTitles=."}
+{"context": "InventoryAbilitySystem Delete custom ability", "new": "Delete custom ability"}
+{"context": "Description LongDescription Effects List", "new": "=effects.commaList="}
+{"context": "Interior Take Damage", "new": "=subject.Does:take= =amount= damage!"}
+{"context": "Interior Message Out Of Phase", "new": "=subject.Does:are= out of phase with =object.the.name=."}
+{"context": "Interior Message Hostile", "new": "=subject.Does:refuse= =object.the.name= entry."}
+{"context": "Interior Message Unreachable", "new": "=subject.The.name= cannot reach =object.the.name=."}
+{"context": "Interior Message Too Large", "new": "=subject.Does:are= too large to enter =object.the.name=."}
+{"context": "Interior Message Invalid", "new": "=subject.Does:are= unable to enter =object.the.name=."}
+{"context": "InteriorPortal Can't Exit", "new": "You can't exit here."}
+{"context": "VillageStoryReveal Painting Adjective", "new": "{{painted|painted}}"}
+{"context": "VillageStoryReveal Engraving Adjective", "new": "{{engraved|engraved}}"}
+{"context": "VillageStoryReveal Unreadable", "new": "<marred and unreadable>"}
+{"context": "VillageStoryReveal AddStory Painting", "new": "Painted: This object is painted with a scene from the history of the village {{M|=villageName=}}:\n\n=event="}
+{"context": "VillageStoryReveal AddStory Engraving", "new": "Engraved: This object is engraved with a scene from the history of the village {{M|=villageName=}}:\n\n=event="}
+{"context": "VillageStoryReveal AddStory Monument", "new": "This object is a monument to a scene from the history of the village {{M|=villageName=}}:\n\n=event="}
+{"context": "VillageStoryReveal AddStory Holographic", "new": "Holographic: This hologram depicts a scene from the history of the village {{M|=villageName=}}:\n\n=event="}
+{"context": "VillageStoryReveal AddStory CustomStyle", "new": "=style|capitalize=: This object bears =style|article= commemorating a scene from the history of the village {{M|=villageName=}}:\n\n=event="}
+{"context": "Bed AttemptSleep Fail Reflexive", "new": "You cannot sleep on =subject.itself=."}
+{"context": "Bed AttemptSleep Fail Not On Map", "new": "=object.The.name= must be laid out before you can do that."}
+{"context": "Bed AttemptSleep Fail Broken", "new": "=object.Itis= broken."}
+{"context": "Bed AttemptSleep Fail Not Working", "new": "=object.Does:don't= seem to be working."}
+{"context": "Bed AttemptSleep Must Be Hung Up First", "new": "=object.The.name= must be hung up before you can do that."}
+{"context": "Bed AttemptSleep NotWhileSitting", "new": "You cannot do that while sitting."}
+{"context": "Bed AttemptSleep NotWhileFlying", "new": "You cannot do that while flying."}
+{"context": "Bed AttemptSleep CannotReach", "new": "You cannot reach =object.the.name=."}
+{"context": "Bed AttemptSleep OutOfPhase", "new": "You are out of phase with =object.the.name=."}
+{"context": "Bed AttemptSleep Can't Apply Sleep Effect", "new": "You can't go to sleep right now."}
+{"context": "Bed AttemptSleep How Long", "new": "How long would you like to sleep?"}
+{"context": "Bed AttemptSleep Broke It", "new": "You think you broke =object.them=..."}
+{"context": "CatacombsExitTeleporter teleported", "new": "You are teleported to an exit."}
+{"context": "Chair SitDown Fail Yourself", "new": "You cannot sit on =subject.itself=."}
+{"context": "Chair SitDown Fail Broken", "new": "=subject.Itis= broken."}
+{"context": "Chair Sitdown Fail Not Working", "new": "=subject.Does:don't= seem to be working."}
+{"context": "Chair SitDown Fail AlreadySitting", "new": "You are already sitting down."}
+{"context": "Chair SitDown Fail Enclosed", "new": "You cannot do that while enclosed."}
+{"context": "Chair SitDown Fail Can't Reach", "new": "You cannot reach =object.the.name=."}
+{"context": "Chair SitDown Fail Out of Phase", "new": "You are out of phase with =object.the.name=."}
+{"context": "Chair SitDown Fail Unequip", "new": "You cannot unequip =object.the.name=."}
+{"context": "Chair SitDown Fail Can't Set Down", "new": "You cannot set =object.the.name= down!"}
+{"context": "Chair SitDown Fail BrokeIt", "new": "You think you broke =object.them=..."}
+{"context": "Chair SitDown Success", "new": "=subject.Does:sit= down on =object.the.name=."}
+{"context": "Chair StandUp Fail NotSittingDown", "new": "You are not sitting down."}
+{"context": "Chair StandUp FromWrongChair", "new": "It is not =object.the.name= that you are sitting on."}
+{"context": "Chair StandUp Success", "new": "=subject.Does:stand= up."}
+{"context": "DeathGate Popup Success", "new": "The gates swing wide."}
+{"context": "Deathgate Popup Failure", "new": "The gates are sealed for eternity."}
+{"context": "ActiveLightSource Description Postfix (conditional, limited range)", "new": "When =conditions.andList=, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens="}
+{"context": "ActiveLightSource Description Postfix (conditional, unlimited range)", "new": "When =conditions.andList=, provides =darkvision.if:night vision:light=. =part.statusSummary|addParens="}
+{"context": "ActiveLightSource Description Postfix (operational, limited range)", "new": "While operational, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens="}
+{"context": "ActiveLightSource Description Postfix (operational, unlimited range)", "new": "While operational, provides =darkvision.if:night vision:light=. =part.statusSummary|addParens="}
+{"context": "AddsMutationOnEquip Short Description (with rank)", "new": "Grants you =mutationName= at rank =tier=."}
+{"context": "AddsRep Description Postfix Line (when activated)", "new": "When activated, =reputationDetails= =statusSummary|addParens="}
+{"context": "AddsRep Description Postfix Line", "new": "=reputationDetails= =statusSummary|addParens="}
+{"context": "Artifact Detection Description (limited)", "new": "You detect unidentified artifacts within a radius of =radius=."}
+{"context": "CyberneticsCreditWedge DisplayName Base", "new": "=credits==glyph.strip:Credits="}
+{"context": "DecoyHologramEmitter Hologram HologramOf", "new": "=subject.a.name:withTitles="}
+{"context": "FungalInfection AppliedLiquid NotCurable", "new": "=subject.Does:are= immune to conventional treatments."}
+{"context": "FungalInfection AppliedLiquid Not FungalCureQueasy itches (fail)", "new": "=subject.The.name's:withTitles= skin itches furiously."}
+{"context": "FungalInfection Cure", "new": "The infected crust of skin on =subject.the.name's:withTitles= =part.ordinalName= loosens and breaks away."}
+{"context": "FungalInfection Cure body", "new": "The infected crust of skin on =subject.the.name's:withTitles= body loosens and breaks away."}
+{"context": "FungalInfection Cure Accomplishment", "new": "To the dismay of fungi everywhere, you cured the =object.name|strip= infection on your =part.ordinalName=."}
+{"context": "FungalInfection Cure Accomplishment MuralText", "new": "Bless the =day= of =month=, when =name= dissolved a sham alliance with the treacherous fungi by curing the =object.name|strip= infection on =player.their= =part.ordinalName=."}
+{"context": "FungalInfection Cure Accomplishment Gospel", "new": "While traveling around =player.terrain.t=, =name= stumbled upon a clan of fungi performing a secret ritual. Because of =name|'s= =spice:elements.$domain.quality.!random=, they furiously rebuked =player.objective= and dissolved the =object.name|strip= infection on =name|'s= =part.ordinalName=."}
+{"context": "KlanxGoals PaxKlanqMadness TakeAction", "new": "=subject.Does:toss= =object.a.name= aside."}
+{"context": "KlanxGoals PaxKlanqMadness ParticleText", "new": "KLANQ!"}
+{"context": "KlanxGoals PaxKlanqMadness TakeAction Style2 shout", "new": "=subject.Does:shout|strip= {{O|KLANQ}}!"}
+{"context": "LuminousInfection Sprout message", "new": "You sprout a {{C|luminous hoarshroom}}."}
+{"context": "MumblesInfection EnteredCell reveal a secret", "new": "The mouths on your skin begin to mumble coherently, revealing the wisdom of a trillion microbes:\n\n=secret.revealed.text="}
+{"context": "PaxInfection Command Label", "new": "Puff Spores"}
+{"context": "PaxInfection ActivatePaxInfection", "new": "=subject.Does:spew= a cloud of spores =subject.to.the.direction:noHere=."}
+{"context": "PaxInfection BeforeApplyDamage", "new": "=subject.The.name's:withTitles= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores."}
+{"context": "PuffInfection FireEvent BeforeApplyDamage", "new": "=subject.The.name's:withTitles|colorSafe= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores."}
+{"context": "GeomagneticDisc DoThrow Target Flinches", "new": "=subject.Does:flinch= out of the way of =attacker.the.name's.item#object=!"}
+{"context": "GeomagneticDisc SignalLowPower", "new": "A loud buzz is emitted. The low power glyph flashes on the side of =object.the.name=."}
+{"context": "GlimmerAlteration Increases", "new": "Increases psychic glimmer by =amount=."}
+{"context": "GlimmerAlteration Decreases", "new": "Reduces psychic glimmer by =amount=."}
+{"context": "IProgrammableRecoiler Fail MerelyClicks", "new": "=subject.Doesly:merely:click=."}
+{"context": "IProgrammableRecoiler ImprintFail InsufficientCharge", "new": "=subject.Does:do= not have enough charge to be imprinted with the current location."}
+{"context": "IProgrammableRecoiler Imprint Success", "new": "=subject.Does:vibrate= as the current location is imprinted in =subject.its= geospatial core."}
+{"context": "ITeleporter FailureDescription FAIL_WORLD", "new": "RelativityCompensationFailure"}
+{"context": "ITeleporter FailureDescription FAIL_PLANE", "new": "QuantumPhaseMismatch"}
+{"context": "ITeleporter FailureDescription FAIL_PROTOCOL", "new": "ProtocolMismatch"}
+{"context": "ITeleporter Fail NothingHappens", "new": "Nothing happens."}
+{"context": "ITeleporter Onboard Fail Hostiles", "new": "You can't recoil with hostiles nearby!"}
+{"context": "ITeleporter Fail Hostiles", "new": "You can't use =object.the.name= with hostiles nearby!"}
+{"context": "ITeleporter Fail THIN NoBodilyTether", "new": "You have no bodily tether to recoil."}
+{"context": "ITeleporter Fail THIN NoMeaningThick", "new": "=subject.Does:are= encoded with an imprint of the Thin World that has no meaning in the Thick World."}
+{"context": "ITeleporter Fail THIN NoMeaningPresentContext", "new": "=subject.Does:are= encoded with an imprint of the Thin World that has no meaning in your present context."}
+{"context": "ITeleporter Fail NoMeaningPresentContext", "new": "=subject.Does:are= encoded with an imprint that has no meaning in your present context."}
+{"context": "ITeleporter Fail PLANE RemotePocketDimension", "new": "You are stuck in a remote pocket dimension and cannot recoil out."}
+{"context": "ITeleporter Fail PLANE ImprintOfRemotePocketDimension", "new": "=subject.Does:are= encoded with the imprint of a remote pocket dimension, =plane=, that is inaccessible from your present vibrational plane."}
+{"context": "ITeleporter Fail Other", "new": "You cannot do that here."}
+{"context": "ITeleporter Fail Rusted", "new": "=subject.The.name's:withTitles= activation button is rusted in place."}
+{"context": "ITeleporter Fail Broken", "new": "=subject.Itis= broken..."}
+{"context": "ITeleporter Fail Booting", "new": "=subject.Does:are= still starting up."}
+{"context": "ITeleporter Fail Booting", "new": "=subject.Does:hum= for a moment, then powers down. =subject.It.does:don't= have enough charge to function."}
+{"context": "ITeleporter Fail Booting", "new": "=subject.Does:don't= have enough charge to function."}
+{"context": "ITeleporter Player Success", "new": "You activate the recoiler."}
+{"context": "PetPhylactery Despawn Announce", "new": "=subject.The.name= =subject.directionIfAny= =subject.verb:disappear=."}
+{"context": "ProgrammableRecoiler Location-Based Name Fragment", "new": "=zoneID.recoiler.name="}
+{"context": "ProgrammableRecoiler GetDisplayName", "new": "=locationNameCache= recoiler"}
+{"context": "RandomRuinRecoiler Location-Based Name Fragment", "new": "=zoneID.recoiler.name="}
+{"context": "RandomRuinRecoiler GetDisplayName", "new": "=locationNameCache= recoiler"}
+{"context": "RecoilOnDeath NameForStatus TechScanning", "new": "EmergencyMedEvac"}
+{"context": "RecoilOnDeath Player TransportedToSafety", "new": "Just before your demise, you are transported to safety! =object.Does:disintegrate=."}
+{"context": "RecoilOnDeath Activation Message", "new": "=subject.Does:dematerialize= out of the local region of spacetime."}
+{"context": "Stopsvaalinn Success Player", "new": "A {{R|forcefield}} pops into being in front of you!"}
+{"context": "ElementalDamage RulesPostfix Always", "new": "This weapon deals =damageroll= =elementaltype|lower= damage on hit."}
+{"context": "ElementalDamage RulesPostfix Percent Chance", "new": "This weapon deals =damageroll= =elementaltype|lower= damage on hit =chance=% of the time."}
+{"context": "NoteImprovedBonusCap RulesPostfix", "new": "=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= =statistics[Strength].title= bonus."}
+{"context": "NoteImprovedDamageDieSize RulesPostfix", "new": "=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= damage die size."}
+{"context": "NoteImprovedDamageRoll RulesPostfix", "new": "=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= damage rolls."}
+{"context": "NoteImprovedPenetrationBonus RulesPostfix", "new": "=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= penetration rolls."}
+{"context": "NoteImprovedAccuracy RulesPostfix", "new": "=subject.This.category= =subject.verb:have= improved accuracy."}
+{"context": "NoteImprovedRateOfFire RulesPostfix", "new": "=subject.This.category= =subject.verb:have= =bonusList.andList=."}
+{"context": "ModGlassArmor Damage MessageTemplate", "new": "=target.Does:take= =amount= damage from the glass armor."}
+{"context": "ModGlassArmor Damage MessageTemplate", "new": "=target.Does:take= =amount= damage from =origin.its= glass armor."}
+{"context": "LeyShifting Ability Name", "new": "Ley Shift"}
+{"context": "LeyShifting Fail Popup", "new": "You cannot do that here."}
+{"context": "LeyShifting Success", "new": "=subject.Does:shift= spacetime in the local region."}
+{"context": "TemporalFugue Player Copy Description", "new": "one of =player.possessiveAdjective= =context= clones"}
+{"context": "AcidSlimeGlands PickTarget Label", "new": "Spit Acid"}
+{"context": "AcidSlimeGlands Spit", "new": "=subject.Does:spit= a stream of corrosive acid."}
+{"context": "AcidSlimeGlands Ability Name", "new": "Spit Acid"}
+{"context": "UrchinBelcher Ability Name", "new": "Belch Urchins"}
+{"context": "Belcher Verb (default)", "new": "belch"}
+{"context": "Belcher Ability Name (default)", "new": "Belch"}
+{"context": "Belcher Message (hostile)", "new": "=subject.Does#verb= forth =belched.aggregatedAndList=!"}
+{"context": "Belcher Message (non-hostile)", "new": "=subject.Does#verb= forth =belched.aggregatedAndList=."}
+{"context": "BreatherBase PickTarget Label (default)", "new": "Breathe"}
+{"context": "BreatherBase Target Self Confirm", "new": "Are you sure you want to target =subject.itself=?"}
+{"context": "BreatherBase Breath Message (player)", "new": "You breathe a cone of =breathName=!"}
+{"context": "BreatherBase Breath Message (other)", "new": "=subject.The.name= =subject.directionIfAny= =subject.verb:breathe= a cone of =breathName=!"}
+{"context": "ConfusionBreather PickTarget Label", "new": "Breathe Confusion Gas"}
+{"context": "ConfusionBreather =breathName=", "new": "confusion gas"}
+{"context": "CorrosiveBreather PickTarget Label", "new": "Breathe Corrosive Gas"}
+{"context": "CorrosiveBreather =breathName=", "new": "corrosive gas"}
+{"context": "FireBreather PickTarget Label", "new": "Breathe Fire"}
+{"context": "FireBreather =breathName=", "new": "fire"}
+{"context": "IceBreather PickTarget Label", "new": "Breathe Ice"}
+{"context": "IceBreather =breathName=", "new": "ice"}
+{"context": "NormalityBreather PickTarget Label", "new": "Breathe Normality Gas"}
+{"context": "NormalityBreather =breathName=", "new": "normality gas"}
+{"context": "PoisonBreather PickTarget Label", "new": "Breathe Poison Gas"}
+{"context": "PoisonBreather =breathName=", "new": "poison gas"}
+{"context": "SleepBreather PickTarget Label", "new": "Breathe Sleep Gas"}
+{"context": "SleepBreather =breathName=", "new": "sleep gas"}
+{"context": "StunBreather PickTarget Label", "new": "Breathe Stun Gas"}
+{"context": "StunBreather =breathName=", "new": "stun gas"}
+{"context": "Burrowing Fail Already Burrowed", "new": "You are already burrowed."}
+{"context": "Burrowing Ability Name", "new": "Burrow"}
+{"context": "CrungleGaze PickTarget Label", "new": "Crungling Gaze"}
+{"context": "CrungleGaze Ability Name", "new": "Crungling Gaze"}
+{"context": "CrungleGaze Crungles Player", "new": "You feel drowsy."}
+{"context": "Decarbonizer Shuts Down", "new": "=subject.The.name's:withTitles= molecular cannon goes offline."}
+{"context": "Decarbonizer AutoAct Interrupt 'because' (cannon)", "new": "you are in the path of a decarbonizer's molecular cannon"}
+{"context": "Decarbonizer Spinup", "new": "=subject.Does:spin= up =subject.its= molecular cannon!"}
+{"context": "Decarbonizer PickTarget Label", "new": "Decarbonize"}
+{"context": "Decarbonizer Fire", "new": "=subject.Does:fire= =subject.its= molecular cannon!"}
+{"context": "Decarbonizer AutoAct Interrupt 'because' (beam)", "new": "you see a decarbonizer targeting beam"}
+{"context": "Decarbonizer Ability Name", "new": "Decarbonize"}
+{"context": "DefensiveChromatophores Ability Name", "new": "Scintillate"}
+{"context": "DefensiveChromatophores Fail Cooldown", "new": "You can't scintillate again so soon."}
+{"context": "DefensiveChromatophores Fail Not Ready", "new": "You're not under enough stress to scintillate."}
+{"context": "FearAura Activate", "new": "=subject.Does:assume= a menacing pose."}
+{"context": "FearAura Player Not Terrified", "new": "You feel uneasy."}
+{"context": "FearAura Ability Name", "new": "Fear Aura"}
+{"context": "IDelayedLineMutation Refract Verb (default)", "new": "refract"}
+{"context": "IDelayedLineMutation Refract", "new": "=subject.Does#verb= =object.the.name=!"}
+{"context": "IDelayedLineMutation AutoAct Interrupt 'because'", "new": "you are in the path of =object.the.name's:withTitles= =projectile.shortname|strip="}
+{"context": "IDelayedLineMutation Focus", "new": "=subject.Does:focus= =subject.directionIfAny= =subject.its.item#object=."}
+{"context": "Interdiction Begin Message", "new": "=subject.Does:lock= onto =object.the.name=."}
+{"context": "IrisdualBeam Take Inflicted Damage", "new": "=subject.Does:take= damage from =object.its.item#projectile=."}
+{"context": "IrisdualBeam Refract", "new": "=subject.Does:refract= =object.the.name=!"}
+{"context": "IrisdualBeam Start", "new": "=subject.Does:start= to shine over the full spectrum!"}
+{"context": "IrisdualBeam Ability Name", "new": "Irisdual Beam"}
+{"context": "IrisdualBeam AutoAct Interrupt 'because'", "new": "you are in the path of =object.the.name's:withTitles= irisdual beam"}
+{"context": "MagneticPulse Emit", "new": "=subject.Does:emit= a powerful magnetic pulse!"}
+{"context": "MagneticPulse AutoAct Interrupt 'because' (from player)", "new": "=subject.does:have= been ripped from =object.their= body"}
+{"context": "MagneticPulse Rips Item From Player", "new": "=subject.Does:are= ripped from =object.its= body!"}
+{"context": "MagneticPulse AutoAct Interrupt 'because' (from companion)", "new": "your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body"}
+{"context": "MagneticPulse Rips Item From Companion", "new": "Your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body!"}
+{"context": "MagneticPulse Pulls Item (source visible)", "new": "=subject.Does:are= pulled toward =object.the.name=."}
+{"context": "MagneticPulse Pulls Item", "new": "=subject.Does:are= pulled toward something."}
+{"context": "MagneticPulse Ability Name", "new": "Magnetic Pulse"}
+{"context": "MultiHorns PickTarget Label", "new": "Wrecking Charge"}
+{"context": "MultiHorns Charge", "new": "=subject.Does:charge=!"}
+{"context": "MultiHorns Charge Stopped (by robot stopper)", "new": "=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!"}
+{"context": "MultiHorns Charge Stopped (by wall)", "new": "=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!"}
+{"context": "MultiHorns Charge Stopped (by combatant)", "new": "=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!"}
+{"context": "MultiHorns Charge Stopped (by physics object)", "new": "=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!"}
+{"context": "MultiHorns Charge Shove", "new": "=subject.Does:are= shoved by =object.the.name's= charge!"}
+{"context": "MultiHorns Charge Fail Invalid", "new": "You can't do that here."}
+{"context": "MultiHorns Charge Warmup", "new": "=subject.Does:stomp= with bestial fury!"}
+{"context": "QuantumFugue Cohere Message", "new": "=subject.The.name= =subject.directionIfAny= =subject.verb:cohere=."}
+{"context": "SlogGlands Spew Fail missing", "new": "Your bilge sphincter is missing."}
+{"context": "SlogGlands Spew Fail no liquid", "new": "There is no liquid here for you to spew."}
+{"context": "SlogGlands PickTarget Label", "new": "Spew"}
+{"context": "SlogGlands Spew", "new": "=subject.Does:spew= a pool of stinking liquid!"}
+{"context": "SlogGlands Ability Name", "new": "Spew"}
+{"context": "SpiderWebs Message", "new": "=subject.Does:spin= =object.a.name=."}
+{"context": "SpiderWebs Activated Ability Name", "new": "Spin Webs"}
+{"context": "StickyTongue Fail Glotrot", "new": "You don't have a tongue!"}
+{"context": "StickyTongue Fail None in Range", "new": "There are no creatures in range."}
+{"context": "StickyTongue Pull Fail", "new": "=subject.Does:try= to pull =object.the.name= toward =subject.them=, but cannot!"}
+{"context": "StickyTongue Pull Success", "new": "=subject.Does:pull= =object.the.name= to =subject.them=!"}
+{"context": "StickyTongue Pull Partial", "new": "=subject.Does:pull= =object.the.name= toward =subject.them=!"}
+{"context": "StickyTongue Ability Name", "new": "Tongue"}
+{"context": "StoneGaze PickTarget Label", "new": "Lithifying Gaze"}
+{"context": "StoneGaze Ability Name", "new": "Lithifying Gaze"}
+{"context": "StoneGaze CreateStatueOf result QuestVerb", "new": "pray at"}
+{"context": "StoneGaze CreateStatueOf result QuestVerb", "new": "desecrate"}
+{"context": "Waveform PickTarget Label", "new": "Waveform Dash"}
+{"context": "Waveform Dash", "new": "=subject.Does:dash= through a tunnel in spacetime =subject.to.the.direction=."}
+{"context": "Waveform Ability Name", "new": "Waveform Dash"}
+{"context": "FreezeBreath PickTarget Label", "new": "Freezing Ultraray"}
+{"context": "FreezeBreath Confirm Target Self", "new": "Are you sure you want to target =subject.itself=?"}
+{"context": "FreezeBreath Emit", "new": "=subject.Does:emit= a vast freezing ray from =subject.its= mouth!"}
+{"context": "FreezeBreath Ability Name", "new": "Freezing Ultraray"}
+{"context": "FrostWebs Message", "new": "=subject.Does:shoot= a swatch of frost webs!"}
+{"context": "FrostWebs PickTarget Label", "new": "Knit Frosty Webs"}
+{"context": "FrostWebs Activated Ability Name", "new": "Knit Frosty Webs"}
+{"context": "LiquidSpitter Fail No Liquids", "new": "You lack a liquid to spit!"}
+{"context": "LiquidSpitter PickTarget Label", "new": "Spit"}
+{"context": "LiquidSpitter Spit", "new": "=subject.Does:spit= a puddle of =liquidName=!"}
+{"context": "LiquidSpitter Ability Name", "new": "Spit Liquid"}
+{"context": "Physics ApplyDischarge ValidSource FirstLeap SourceAndTargetVisible TargetIsPlayer", "new": "An {{electrical|electrical arc}} leaps from =source.the.name= toward =target.the.name=!"}
+{"context": "Physics ApplyDischarge ValidSource FirstLeap SourceAndTargetVisible TargetNotPlayer", "new": "An {{electrical|electrical arc}} leaps from =source.the.name= toward =target.the.name= =source.to.its.direction#target=!"}
+{"context": "Physics ApplyDischarge ValidSource FirstLeap TargetVisible TargetIsPlayer", "new": "An {{electrical|electrical arc}} leaps toward =target.the.name=!"}
+{"context": "Physics ApplyDischarge ValidSource FirstLeap TargetVisible TargetNotPlayer", "new": "An {{electrical|electrical arc}} leaps toward =target.the.name= =target.from.its.direction#source=!"}
+{"context": "Physics ApplyDischarge ValidSource FirstLeap SourceVisible", "new": "An {{electrical|electrical arc}} leaps from =source.the.name= toward something =source.to.its.direction#target=!"}
+{"context": "Physics ApplyDischarge ValidSource SubsequentLeap TargetVisible TargetIsPlayer", "new": "The {{electrical|electrical arc}} leaps toward =target.the.name= =target.from.its.direction#source=!"}
+{"context": "Physics ApplyDischarge ValidSource SubsequentLeap SourceVisible", "new": "The {{electrical|electrical arc}} leaps from =source.the.name= toward something =source.to.its.direction#target=!"}
+{"context": "Physics ApplyDischarge SnapshotSource FirstLeap SourceAndTargetVisible", "new": "An {{electrical|electrical arc}} leaps from =sourceSnapshotDesc= toward =target.the.name= =sourceSnapshotDirectionTowardTarget=!"}
+{"context": "Physics ApplyDischarge SnapshotSource FirstLeap TargetVisible", "new": "An {{electrical|electrical arc}} leaps toward =target.the.name= =sourceSnapshotDirectionTowardTarget=!"}
+{"context": "Physics ApplyDischarge SnapshotSource FirstLeap SourceVisible", "new": "An {{electrical|electrical arc}} leaps from =sourceSnapshotDesc= toward something =sourceSnapshotDirectionTowardTarget=!"}
+{"context": "Physics ApplyDischarge SnapshotSource SubsequentLeap TargetVisible", "new": "The {{electrical|electrical arc}} leaps toward =target.the.name= =sourceSnapshotDirectionTowardTarget=!"}
+{"context": "Physics ApplyDischarge SnapshotSource SubsequentLeap SourceVisible", "new": "The {{electrical|electrical arc}} leaps from =sourceSnapshotDesc= toward something =sourceSnapshotDirectionTowardTarget=!"}
+{"context": "Physics ApplyDischarge UnknownSource TargetVisible FirstLeap", "new": "An {{electrical|electrical arc}} leaps toward =target.the.name=!"}
+{"context": "Physics ApplyDischarge UnknownSource TargetVisible SubsequentLeap", "new": "The {{electrical|electrical arc}} leaps toward =target.the.name=!"}
+{"context": "Physics ApplyDischarge PassesThrough", "new": "The arc passes through =target.the.name=!"}
+{"context": "Physics ApplyDischarge Avoided SourceValid AlternateToDirection BecauseOfItsItem", "new": "The arc avoided =alternate.the.name= =source.to.its.direction#alternate= because of =alternate.its.item#becauseObject=."}
+{"context": "Physics ApplyDischarge Avoided SourceValid AlternateToDirection BecauseOfOtherObject", "new": "The arc avoided =alternate.the.name= =source.to.its.direction#alternate= because of =becauseObject.a.name=."}
+{"context": "Physics ApplyDischarge Avoided UnknownSource AlternateToDirection BecauseOfItsItem", "new": "The arc avoided =alternate.the.name= because of =alternate.its.item#becauseObject=."}
+{"context": "Physics ApplyDischarge Avoided UnknownSource AlternateToDirection BecauseOfOtherObject", "new": "The arc avoided =alternate.the.name= because of =becauseObject.a.name=."}
+{"context": "Physics ApplyDischarge Avoided SourceValid AlternateReason", "new": "The arc avoided =alternate.the.name= =source.to.its.direction#alternate= because of =alternateReason=."}
+{"context": "Physics ApplyDischarge Avoided SourceValid NoReason", "new": "The arc avoided =alternate.the.name= =source.to.its.direction#alternate=."}
+{"context": "Physics ApplyDischarge Avoided UnknownSource AlternateReason", "new": "The arc avoided =alternate.the.name= because of =alternateReason=."}
+{"context": "Physics ApplyDischarge Avoided UnknownSource NoReason", "new": "The arc avoided =alternate.the.name=."}
+{"context": "Physics Passing By Object With Article", "new": "=object.a.name:withTitles="}
+{"context": "Physics ObjectEnteringCellEvent PlayerCollides", "new": "OUCH! You collide with =object.a.name=."}
+{"context": "Physics ObjectEnteringCellEvent Can'tTraverseOnWorldMap", "new": "=subject.Does:are= too difficult to traverse via the world map. You'll have to find your way on the surface."}
+{"context": "Physics ObjectEnteringCellEvent PlayerBlocked", "new": "The way is blocked by =object.a.name=."}
+{"context": "Physics InventoryActionEvent CleanItem WhereToGetLiquid Popup InBaseGameAlwaysWater ModsCouldHaveOrList", "new": "[ {{W|Choose where to use a dram of =cleaningLiquid= from}} ]"}
+{"context": "Physics InventoryActionEvent CleanItem NotOwnedConfirmation", "new": "=subject.Does:are|strip= not owned by you. Are you sure you want to pour from =subject.them=?"}
+{"context": "Physics InventoryActionEvent CleanItem PlayerDoesn'tHaveLiquid InBaseGameAlwaysWater ModsCouldHaveOrList", "new": "You don't have any =cleaningLiquid= to clean =object.them|strip= with."}
+{"context": "Physics FightFire ReallyAttack", "new": "Do you really want to attack =object.the.name|strip=?"}
+{"context": "Physics InventoryActionEvent AddNotes PopupPrompt", "new": "Enter notes for =object.the.name|strip=."}
+{"context": "Physics InventoryActionEvent AddNotes Success", "new": "Notes added."}
+{"context": "Physics InventoryActionEvent RemoveNotes Success", "new": "Notes removed."}
+{"context": "Physics InventoryActionEvent RemoveNotes NoNotes", "new": "No notes found."}
+{"context": "Physics GetDisplayNameEvent FrozenAdjective", "new": "{{freezing|frozen}}"}
+{"context": "Physics GetDisplayNameEvent AuroralAdjective", "new": "{{auroral|auroral}}"}
+{"context": "Physics GetDisplayNameEvent FlamingAdjective", "new": "{{fiery|flaming}}"}
+{"context": "Physics Hurt Follower Visible AutoAct Interrupt 'because' (clause)", "new": "you see =object.the.name:baseOnly= being injured"}
+{"context": "Physics Hurt Follower Audible AutoAct Interrupt 'because' (clause)", "new": "you hear =object.the.name:baseOnly= being injured =object.to.the.direction="}
+{"context": "Physics ProcessTargetedMove ReallyAttack", "new": "Do you really want to attack =object.the.name=?"}
+{"context": "SpindleNegotiation Awful", "new": "That was awful!"}
+{"context": "SpindleNegotation Lease", "new": "Your friends may lease the Spindle, as we agreed."}
+{"context": "SpindleNegotiation All Allies", "new": "Share the burden across all allies. [-{{C|50}} reputation with each attending faction]"}
+{"context": "SpindleNegotiation 2 Allies", "new": "Share the burden between two allies. [-{{C|100}} reputation with two attending factions of your choice]"}
+{"context": "SpindleNegotiation Betray An Ally", "new": "Spare one faction of all obligation by betraying a second faction and selling their secrets to Asphodel. [-{{C|800}} with the betrayed faction, +{{C|200}} reputation with the spared faction + a faction heirloom]"}
+{"context": "SpindleNegotiation Chaos Spiel", "new": "Invoke the Chaos Spiel. [????????, +{{C|300}} reputation with {{C|highly entropic beings}}]"}
+{"context": "SpindleNegotiation Think About It", "new": "Take time to weigh the options."}
+{"context": "SpindleNegotiation Council Began", "new": "The First Council of Omonporch has begun. Choose how to appease Asphodel."}
+{"context": "SpindleNegotiation Pact Success - All Factions", "new": "The pact is struck. The Barathrumites may lease control of the Spindle, and all the attending factions owe a debt to Asphodel."}
+{"context": "SpindleNegotiation Choose A Faction 1 out of 2", "new": "Choose a faction to share the burden. [-{{C|100}} reputation]"}
+{"context": "SpindleNegotiation Pact Success - 2 Factions", "new": "The pact is struck. The Barathrumites may lease control of the Spindle, and the chosen factions owe a debt to Asphodel."}
+{"context": "SpindleNegotiation Choose To Betray", "new": "Choose a faction to betray. [-{{C|800}} reputation]"}
+{"context": "SpindleNegotiation Choose To Spare", "new": "Choose a faction to spare from obligation to Asphodel. [+{{C|200}} reputation and a faction heirloom]"}
+{"context": "SpindleNegotiation Pact Success - Betray", "new": "The pact is struck. The Barathrumites may lease control the Spindle."}
+{"context": "SpindleNegotiation Gratitude", "new": "The delegate for =faction.formattedName= says, 'Live and drink, =player.formalAddressTerm=. We won't forget this.'"}
+{"context": "SpindleNegotiation Gratitude Gift", "new": "The delegate for =faction.formattedName= gives you =object.a.name=!"}
+{"context": "SpindleNegotiation Betrayal Anger", "new": "The delegate for =faction.formattedName= says, 'Betrayer! May you choke on your own spittle! We won't forget this.'"}
+{"context": "SpindleNegotiation Chaos Preparation", "new": "You ponder how best to sow chaos with your words."}
+{"context": "SpindleNegotiation Chaos Spiel", "new": "You yell, 'I cannot believe =faction1.formattedName|color:C= don't despise =faction2.getFormattedName|color:C= for =hateReason=."}
+{"context": "SpindleNegotiation Chaos Spiel Result", "new": "Due to your revelation, =faction1.formattedName= change their opinion of =faction2.formattedName=."}
+{"context": "SpindleNegotiation Asphodel Anger", "new": "Asphodel yells, '{{R|You ruined the First Council of Omonporch, you barbaric lout!}}'"}
+{"context": "SpindleNegotiation Not Enough Allies", "new": "You don't have enough allied factions. Come back when you're favored by {{C|4}} or more factions."}
+{"context": "SpindleNegotiation Council Countdown", "new": "The council will be convened! Come back in =days.things:day=."}
+{"context": "PreparedCookingIngredient Stacker Display", "new": "[=servings|color:C= =servings.pluralize:serving=] =times.x.multiple="}
+{"context": "Smash_Floor Success", "new": "=subject.Does:smash= through the floor with a block of fulcrete!"}
+{"context": "Smash_Floor PickTarget Label", "new": "Catapult"}
+{"context": "Smash_Floor Ability Name", "new": "Catapult"}
+{"context": "Snapjaw_Howl Success", "new": "=subject.Does:howl=!"}
+{"context": "Snapjaw_Howl Frenzied Player Message", "new": "You are frenzied by the howl!"}
+{"context": "Snapjaw_Howl Frenzied Message", "new": "=frenzied.AggregatedAndList:serial|color#frenzyColor= =frenzied.verb:are= frenzied by the howl!"}
+{"context": "Snapjaw_Howl Ability Name", "new": "Howl"}
+{"context": "Submersion Nothing To Submerge", "new": "There is nothing for you to submerge in here."}
+{"context": "Submersion Too Shallow", "new": "=pool.Does:are= too shallow for you to submerge in."}
+{"context": "Submersion Wrong Place", "new": "You cannot do that right now."}
+{"context": "Submersion Ability Name", "new": "Submerge"}
+{"context": "Cudgel Backswing Message", "new": "=subject.Does:backswing= with =subject.its.item#weapon=."}
+{"context": "Cudgel Bludgeon Message", "new": "=subject.Does:reel= from the force of =object.the.name's:withTitles= bludgeoning."}
+{"context": "Cudgel Conk Wrong Weapon Fail", "new": "You must have a cudgel equipped in your primary hand to conk."}
+{"context": "Conk PickDirection Label", "new": "Conk"}
+{"context": "Cudgel Conk No Target", "new": "There's nothing there you can conk."}
+{"context": "Cudgel Conk Fail No Heads", "new": "=subject.Does:don't= have anything like a head to conk."}
+{"context": "Cudgel Conk Heads Self Warning", "new": "Are you sure you want to conk =subject.reflexive= on =subject.conkLocation=?"}
+{"context": "Cudgel Conk Heads Attempt", "new": "=subject.Does:attempt= to conk =object.the.name= on =object.conkLocation=."}
+{"context": "Cudgel Conk Ability Name", "new": "Conk"}
+{"context": "Cudgel Slam Success", "new": "=subject.Does:slam= through =object.the.name=."}
+{"context": "Cudgel Slam Destroyed!", "new": "=subject.Does:are= destroyed!"}
+{"context": "Cudgel Slam Destroyed", "new": "=subject.Does:are= destroyed."}
+{"context": "Cudgel Slam PickDirection Label", "new": "Slam what?"}
+{"context": "Cudgel Slam Can't Slam", "new": "You cannot slam =object.the.name:single=."}
+{"context": "Cudgel Slam Can't Reach", "new": "You cannot reach =object.the.name:single= to slam =object.objective=."}
+{"context": "Cudgel Slam No Target", "new": "There's nothing there to slam."}
+{"context": "Cudgel Slam No Weapon", "new": "You have no weapon!"}
+{"context": "Cudgel Slam Phase Mismatch", "new": "=subject.Does:try= to slam =object.the.name= but =subject.the.name's:withTitles= attack passes through =object.objective= harmlessly."}
+{"context": "Cudgel Slam Self Warning", "new": "Are you sure you want to slam =subject.reflexive=?"}
+{"context": "Cudgel Slam Insufficient Power", "new": "You aren't strong enough to slam through =object.the.name:single=."}
+{"context": "Cudgel Slam Open Door", "new": "=subject.Does:are= open."}
+{"context": "Cudgel Slam Insufficient Strength", "new": "You aren't strong enough to slam through =object.the.name:single=."}
+{"context": "Cudgel Slam Attempt Message", "new": "=subject.Does:attempt= to slam into =object.the.name=!"}
+{"context": "Cudgel Slam Weapon Fail", "new": "You must have a cudgel equipped in order to use slam."}
+{"context": "Cudgel Slam Ability Name", "new": "Slam"}
+{"context": "Cudgel SmashUp DisplayName", "new": "demolishing"}
+{"context": "Cudgel SmashUp Remaining Turns Message", "new": "=duration.things:turn remains:turns remain= until you stop demolishing."}
+{"context": "Cudgel Smashup Weapon Fail", "new": "You must have a cudgel equipped in your primary hand to demolish things."}
+{"context": "Cudgel Smashup Slam Is On Cooldown Fail", "new": "You can't Demolish until =slam.name= is off cooldown."}
+{"context": "Cudgel Smashup Preparing Yourself", "new": "You prepare =subject.reflexive= for demolition."}
+{"context": "Smashup Particle Text", "new": "!!!"}
+{"context": "Cudgel SmashUp Ability Name", "new": "Demolish"}
+{"context": "Berate Stat Change Reason Property Name", "new": "your =propertydescriptions[Horrifying].name="}
+{"context": "Berate Fail Without Tongue", "new": "You cannot berate without a tongue."}
+{"context": "Berate PickTarget Label", "new": "Berate whom?"}
+{"context": "Berate Fail Without Tongue Specific Object", "new": "You cannot berate =object.the.name= without a tongue."}
+{"context": "Berate Fail Frozen", "new": "You cannot berate =object.the.name= while frozen."}
+{"context": "Berate Fail Telepathy", "new": "You cannot make telepathic contact with =object.the.name=."}
+{"context": "Berate Already Shamed", "new": "=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but =object.it.does:are= already shamed."}
+{"context": "Berate Successful", "new": "=subject.Does:shame= =object.the.name= with =subject.possessive= words."}
+{"context": "Berate Fail", "new": "=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but they have no effect."}
+{"context": "Berate Ability Name", "new": "Berate"}
+{"context": "Intimidate Stat Change Reason Property Name", "new": "your =propertydescriptions[Horrifying].name="}
+{"context": "Intimidate Posture", "new": "=subject.Does:assume= an intimidating posture."}
+{"context": "Intimidate Resist", "new": "=subject.Does:resist= becoming afraid."}
+{"context": "Intimidate Ability Name", "new": "Intimidate"}
+{"context": "MenacingStare Stat Change Reason Property Name", "new": "your =propertydescriptions[Horrifying].name="}
+{"context": "MenacingStare PickTarget Label", "new": "Menacing Stare"}
+{"context": "MenacingStare Out Of Range Fail", "new": "That is out of range! (=range.things:square=)"}
+{"context": "MenacingStare Message with reflexive", "new": "=subject.Does:stare= at =targets.andList:withTitles:definiteArticles:reflexive= menacingly."}
+{"context": "MenacingStare Message", "new": "=subject.Does:stare= at =targets.andList:withTitles:definiteArticles= menacingly."}
+{"context": "MenacingStare Ability Name", "new": "Menacing Stare"}
+{"context": "Proselytize Fail Already Done", "new": "You have already proselytized =object.the.name=."}
+{"context": "DrawABead Confuse Fail", "new": "You cannot mark a target while you are confused."}
+{"context": "DrawABead Pick Label", "new": "Mark Target"}
+{"context": "DrawABead Success Message No Direction", "new": "=subject.Does:draw= a bead on =object.the.name=. =object.Does:are:withTitles= marked."}
+{"context": "DrawABead Success Message Direction", "new": "=subject.Does:draw= a bead on =object.the.name= =object.to.the.direction=. =object.Does:are:withTitles= marked."}
+{"context": "DrawABead Ability Name", "new": "Mark Target"}
+{"context": "DrawABead Lost Sight", "new": "You lose sight of your mark."}
+{"context": "DrawABead Disrupted", "new": "Your tracking of your mark has been disrupted."}
+{"context": "SuppressiveFire Weapon Type Fail", "new": "You do not have a bow or rifle equipped!"}
+{"context": "SuppressiveFire Need Reload", "new": "You need to reload! (=commandKey:CmdReload=)"}
+{"context": "WoundingFire Weapon Type Fail", "new": "You do not have a bow or rifle equipped!"}
+{"context": "WoundingFire Need Reload", "new": "You need to reload! (=commandKey:CmdReload=)"}
+{"context": "Shield Slam Stat Display Positive Strength Mod, No Shield", "new": "=modification=d2+shield AV"}
+{"context": "Shield Slam Stat Display Positive Strength Mod, Shield Object", "new": "=modification=d2=modifier.signed==extraDescription="}
+{"context": "Shield Slam Stat Display No Shield", "new": "shield AV"}
+{"context": "Shield Slam Stat Display Shield Object", "new": "=modifier.signed==extraDescription="}
+{"context": "Shield Slam Stat Change Reason High", "new": "high strength"}
+{"context": "Shield Slam Stat Change Reason Low", "new": "low strength"}
+{"context": "Shield Slam Ability Name", "new": "Shield Slam"}
+{"context": "Shield Slam Success", "new": "=subject.Does:slam= into =object.the.name= with =subject.its.item#shield=!"}
+{"context": "Shield Slam Attempt", "new": "=subject.Does:try= to shield slam =object.the.name=, but =subject.its.item#shield= =shield.verb:pass= through =object.objective=!"}
+{"context": "Shield Slam Resist Particle", "new": "*resisted*"}
+{"context": "Shield Slam Other Resists", "new": "=object.Does:resist= =subject.the.name's:withTitles= shield slam."}
+{"context": "Shield Slam No Shield Fail", "new": "You must have a shield equipped to perform a shield slam."}
+{"context": "Shield Slam Picker Label", "new": "Shield Slam"}
+{"context": "Shield Slam Flyer Slam", "new": "You cannot reach =object.the.name= to shield slam =object.objective=."}
+{"context": "Shield Slam No Target", "new": "There's nothing there you can shield slam."}
+{"context": "Shield Slam Self", "new": "You cannot shield slam =subject.reflexive=."}
+{"context": "Hobbled Effect DisplayName", "new": "{{C|hobbled}}"}
+{"context": "Hobbled Effect Apply Message", "new": "=subject.Does:are= hobbled!"}
+{"context": "Hobbled Effect Particle Text", "new": "*hobbled*"}
+{"context": "Hobble Stat Change", "new": "-50% move speed"}
+{"context": "Hobble Effect Duration", "new": "16-20"}
+{"context": "Hobble Attacker Success Message", "new": "=subject.Does:find:withTitles= a weakness in =object.the.name's:withTitles= defenses."}
+{"context": "Hobble Wrong Weapon Fail", "new": "You must have a short blade equipped in your primary hand to hobble."}
+{"context": "Hobble PickDirection Label", "new": "Hobble"}
+{"context": "Hobble No Target", "new": "There's nothing there to hobble."}
+{"context": "Hobble Self Warning", "new": "Are you sure you want to hobble =subject.reflexive=?"}
+{"context": "Hobble Attempt Message", "new": "=subject.Does:attempt= to hobble =object.the.name=."}
+{"context": "Hobble Ability Name", "new": "Hobble"}
+{"context": "Rejoinder Particle Text", "new": "*rejoinder*"}
+{"context": "Rejoinder Message", "new": "=subject.Does:rejoinder:withTitles= with =subject.poss#object=."}
+{"context": "Rejoinder Ability Name", "new": "Rejoinder"}
+{"context": "Shank Selection Label", "new": "Shank"}
+{"context": "Shank No Attackable Target", "new": "There's nothing there you can shank."}
+{"context": "Shank No Target", "new": "There's nothing there to shank."}
+{"context": "Shank Self Warning", "new": "Are you sure you want to shank =subject.reflexive=?"}
+{"context": "Shank Attempt Message", "new": "=subject.Does:attempt= to take advantage of =object.the.name's:withTitles= misfortune and shank =object.objective=."}
+{"context": "Shank Wrong Weapon Fail", "new": "You must have a short blade equipped to shank."}
+{"context": "Shank Ability Name", "new": "Shank"}
+{"context": "ShortBlades Weapon Critical Description", "new": "Short Blades (causes bleeding on critical hit)"}
+{"context": "Charge Movement Name", "new": "Charge"}
+{"context": "Charge Flying Fail", "new": "You cannot charge while flying."}
+{"context": "Charge Overburdened Fail", "new": "You cannot charge while overburdened."}
+{"context": "Charge Minimum Range Fail", "new": "You must charge at least =minRange.cardinal.things:space=."}
+{"context": "Charge Maximum Range Fail", "new": "You can't charge more than =maxRange.cardinal.things:space=."}
+{"context": "Charge Combat Fail", "new": "You cannot charge while in melee combat."}
+{"context": "Charge Target Flying Fail", "new": "You cannot charge a flying target."}
+{"context": "Charge Target Not Existing", "new": "You must charge at a target!"}
+{"context": "Charge Success", "new": "=subject.Does:charge= =object.the.name=!"}
+{"context": "Charge Is Stopped", "new": "=subject.Does:are= stopped in =subject.their= tracks by =object.the.name=!"}
+{"context": "Charge Went Through", "new": "=subject.Does:charge= right through =object.the.name=!"}
+{"context": "Charge Went Past", "new": "=subject.Does:charge= right past =object.the.name=!"}
+{"context": "Charge Too Far Or Too Close", "new": "=subject.Does:charge= =object.the.name=, but =subject.verb:fail= to make contact!"}
+{"context": "Charge Brought Short", "new": "=subject.Does:charge=, but =subject.verb:are= brought up short!"}
+{"context": "Juke Movement Name", "new": "Juke"}
+{"context": "Juke Pick Label", "new": "Juke where?"}
+{"context": "Juke Can't Juke Into", "new": "You cannot juke into =object.the.name=."}
+{"context": "Juke Can't Juke It Out", "new": "You cannot juke =object.the.name= out of your way."}
+{"context": "Juke Can't Juke It Out Both", "new": "You cannot juke both =object.the.name= and =otherObject.the.name= out of your way."}
+{"context": "Juke Success", "new": "=subject.Does:juke= =dir.to.the.direction=, moving =object.the.name= out of =subject.their= way."}
+{"context": "Juke Success Without Object", "new": "=subject.Does:juke= =dir.to.the.direction=."}
+{"context": "Juke ActivatedAbility Name", "new": "Juke"}
+{"context": "Kickback Pass Through", "new": "=subject.Does:kick= at =object.the.name=, but the kick passes through =object.them=."}
+{"context": "Kickback Hold Ground", "new": "=subject.Does:kick= at =object.the.name=, but =object.it.does:hold= =object.their= ground."}
+{"context": "Kickback Success", "new": "=subject.Does:kick= =object.the.name= backwards."}
+{"context": "BeyLah RegionName", "new": "Bey Lah"}
+{"context": "BeyLahSurface Discovery Text", "new": "You discovered the hidden village of Bey Lah."}
+{"context": "BeyLahSurface Mural", "new": "=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered Bey Lah, once thought lost to the sands of time."}
+{"context": "BeyLah Surface Gospel", "new": "=spice:commonPhrases.allThroughout.!random|capitalize= =year=, =name= =spice:commonPhrases.ravaged.!random= the flower fields and brought turmoil to the troubled village of Bey Lah. =player.They= became known as the Hindren =spice:commonPhrases.scourge.!random|capitalize=."}
+{"context": "BeyLahTerrain DisplayName", "new": "Bey Lah"}
+{"context": "BeyLahTerrain Description", "new": "At the center of a particularly thick copse, the vegetation clears. Flower-bedecked huts huddle in the clearing within, surrounded by phalanxes of tidy watervine rows and carefully-tended lah."}
+{"context": "ChevronWall Twin Prefix Fragment", "new": "anti-"}
+{"context": "ChevronWall Twin Description", "new": "It's negative you."}
+{"context": "ChevronWall Message", "new": "As the prism shatters, =numClones.ifPlural:reflections:a reflection= of =subject.the.name:baseOnly= =numClones.ifPlural:are:is= caught on the limen of realities and =numClones.ifPlural:appear:appears= out of nowhere."}
+{"context": "Container Opening Picker Title", "new": "=isIn.if:Opening:Examining= =object.a.name|strip="}
+{"context": "CryoZone Start Message", "new": "The air =subject.generalDirectionIfAny= bursts into a field of frigid mist!"}
+{"context": "CryoZone Stop Message", "new": "The frigid mist =subject.generalDirectionIfAny= dissipates."}
+{"context": "EelSpawn Can't Reach You", "new": "A sewage eel tries to wrap itself around you, but cannot reach!"}
+{"context": "EelSpawn Can't Reach Your Part", "new": "A sewage eel tries to wrap itself around your =part.ordinalName=, but cannot reach!"}
+{"context": "EelSpawn Different Phase You", "new": "A sewage eel tries to wrap itself around you, but passes through you!"}
+{"context": "EelSpawn Different Phase Your Part", "new": "A sewage eel tries to wrap itself around your =part.ordinalName=, but passes through you!"}
+{"context": "EelSpawn Successful You", "new": "A sewage eel wraps itself around you!"}
+{"context": "EelSpawn Successful Your Part", "new": "A sewage eel wraps itself around your =part.ordinalName=!"}
+{"context": "EelSpawn You Kick Eel", "new": "You maintain your balance and kick the eel away."}
+{"context": "EelSpawn Shake Off Eel", "new": "You maintain your balance and shake the eel off."}
+{"context": "EelSpawn Spotted Eel", "new": "=subject.Does:spot= a sewage eel =object.to.the.direction=!"}
+{"context": "EelSpawn Revealed", "new": "=subject.Does:spot= a sewage eel =object.to.the.direction=!"}
+{"context": "Fan Resistance Message", "new": "=subject.Does:resist= being blown back by =object.the.name=."}
+{"context": "Fan Blown Away", "new": "=subject.Does:are= blown back by =object.the.name=."}
+{"context": "Fan Blown Away More", "new": "=subject.Does:are= blown forcefully back by =object.the.name=."}
+{"context": "Fan Blown Away Most", "new": "=subject.Does:are= blown into the air by =object.the.name=!"}
+{"context": "GrabberArm Holds You", "new": "=subject.Does:grab= =object.the.name= and holds you in place."}
+{"context": "GraveMoss Message", "new": "=subject.Does:start= to fizz hungrily."}
+{"context": "HexCrystal Twin Prefix Fragment", "new": "anti-"}
+{"context": "HexCrystal Twin Description", "new": "It's negative you."}
+{"context": "HexCrystal Message", "new": "As the prism shatters, =numClones.ifPlural:reflections:a reflection= of =subject.the.name:baseOnly= =numClones.ifPlural:are:is= caught on the limen of realities and =numClones.ifPlural:appear:appears= out of nowhere."}
+{"context": "Hydropon Discovery Text", "new": "You discovered the Hydropon."}
+{"context": "HydroponSurface Discovery Mural Text", "new": "=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the Hydropon."}
+{"context": "HydroponSurface Discovery Gospel Text", "new": "Acting against labor laws restricting the rights of newly sentient plant-people, =name= led an army to the gates of the Hydropon. =player.They= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=."}
+{"context": "HydroponTerrain DisplayName", "new": "Hydropon"}
+{"context": "Hydropon Terrain Short Description", "new": "It's the hydropon."}
+{"context": "LocationFinder ForgottenRuins =locName=", "new": "=location.text|initLower="}
+{"context": "LocationFinder Location =locName=", "new": "=location.text|titleCaseWithArticle="}
+{"context": "LocationFinder Lair =locName=", "new": "=location.text|initLower="}
+{"context": "LocationFinder Settlement =locName=", "new": "=location.text|initLowerIfArticle="}
+{"context": "LocationFinder Discovery Popup", "new": "You discover =locName=!"}
+{"context": "LocationFinder Discovery Text", "new": "You discovered =locName=."}
+{"context": "LocationFinder Discovery Mural", "new": "=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time."}
+{"context": "LocationFinder Discovery Gospel", "new": "In =year=, =name= won a decisive victory against the combined force of =hatedFaction.the.name= from =subject.terrain.t= at the bloody Battle of =locName=."}
+{"context": "LocationFinder Travel Popup", "new": "You traveled to =locName=!"}
+{"context": "LocationFinder Travel Popup", "new": "You traveled to =locName=."}
+{"context": "LocationFinder Travel Mural", "new": "=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time."}
+{"context": "PluckablePolyp Display With Clause", "new": "coral growth"}
+{"context": "PluckablePolyp Pluck Message", "new": "=subject.Does:pluck= =object.name|when.confused:coral polyp|article= off the strut =subject.to.its.direction#object= and =subject.verb:toss= it aside."}
+{"context": "PluckablePolyp Reveal Message", "new": "=subject.Does:reveal= =object.a.name=."}
+{"context": "PyroZone Start Message", "new": "The air =subject.generalDirectionIfAny= starts to shimmer with heat!"}
+{"context": "PyroZone Stop Message", "new": "The air =subject.generalDirectionIfAny= ceases shimmering with heat."}
+{"context": "SpaceTimeVortex Stabilize Event Message", "new": "=subject.Does:collapse= under the pressure of normality."}
+{"context": "SpaceTimeVortex Two Collide (Same Name)", "new": "Two =subject.pluralize= come into contact and both explode!"}
+{"context": "SpaceTimeVortex Two Collide (Different Names)", "new": "=subject.Does:come= into contact with =object.the.name= and both explode!"}
+{"context": "SpaceTimeVortex Suck Message", "new": "=subject.The.name= =subject.directionIfAny= =subject.verb:are= sucked into =object.a.name=!"}
+{"context": "SpaceTimeVortex Companion Message", "new": "Your companion, =subject.a.name:withTitles=, =subject.verb:have= been sucked into =object.the.name= =subject.to.the.direction=!"}
+{"context": "SpaceTimeVortex Other Message", "new": "=subject.The.name= =subject.directionIfAny= =subject.verb:are= sucked into =object.a.name=!"}
+{"context": "SpaceTimeVortex Climb Message", "new": "=subject.Does:climb:withIndefiniteArticle= through =object.the.name= =object.to.the.direction=!"}
+{"context": "SpaceTimeVortex Fall Message", "new": "=subject.Does:fall:withIndefiniteArticle= through =object.the.name= =object.to.the.direction=!"}
+{"context": "SpaceTimeVortex Destabilize Message", "new": "=subject.Does:destabilize=!"}
+{"context": "StiltWell Reputation Text", "new": " [=repAmount.signed|color:C= reputation]"}
+{"context": "StiltWell No Not Important Artifacts", "new": "You have no artifacts to offer that are not important."}
+{"context": "StiltWell No Artifacts", "new": "You have no artifacts to offer."}
+{"context": "StiltWell Artifact Choose Popup", "new": "Choose artifacts to throw down the well."}
+{"context": "StiltWell Verb ConfirmUseImportant", "new": "throw"}
+{"context": "StiltWell Particle ConfirmUseImportant", "new": "down"}
+{"context": "StiltWell Threw Items Message", "new": "=subject.Does:throw= =items.andList:noSecondPerson= down =object.the.name=."}
+{"context": "SultanMural Default Name", "new": "<unknown name>"}
+{"context": "Sultan Mural Ruined Display", "new": "ruined mural of =sultanName|withCognomen#cognomen="}
+{"context": "SultanMural Non Legible Mural", "new": "The tomb mural depicts a significant event from the life of the ancient sultan =sultanName|withCognomen#cognomen=, but it's no longer legible."}
+{"context": "SultanMural Ruined Blank", "new": "ruined mural slate"}
+{"context": "SultanMural Blank Slate", "new": "blank mural slate"}
+{"context": "SultanMural DisplayName", "new": "mural of =sultanName|withCognomen#cognomen="}
+{"context": "SultanMural Description", "new": "The tomb mural depicts a significant event from the life of the ancient sultan =sultanName|withCognomen#cognomen=:\n\n=tombInscription="}
+{"context": "SultanMural Herododicus Completion With Resheph Disguise", "new": "Herododicus says '{{W|I'm finished, Moloch! Praise =name= Resheph, all who canter in this House!}}'"}
+{"context": "SultanMural Herododicus Completion No Disguise", "new": "Herododicus says '{{W|I'm done!}}'"}
+{"context": "SultanMural FakeDeath Mural", "new": "On the =day= of =month=, =name= died peacefully and was laid to rest in the Tomb of Sultans."}
+{"context": "SultanMural Ruined Slate", "new": "ruined mural slate"}
+{"context": "SultanMural Description", "new": "The tomb mural depicts a significant event from the life of the sultan =name|withCognomen#cognomen=:\n\n=tombInscription="}
+{"context": "SultanRegion TerrainFragment", "new": "=spice:history.regions.terrain.$terrain.over.!random="}
+{"context": "SultanRegion Description 2 Terrains", "new": "=terrainFragment|capitalize= and =terrainFragment2=, here =spice:commonPhrases.stretches.!random= the ancient =spice.entity:governmentType= where =spice:history.regions.organizingPrinciple.$organizingPrinciple.entity@organizingPrincipleType.thingsTheyDid.!random=."}
+{"context": "SultanRegion Description Single Terrain", "new": "=spice:history.regions.organizingPrinciple.$organizingPrinciple.entity@organizingPrincipleType.thingsTheyDid.!random|capitalize= in the =spice:commonPhrases.lost.!random= =spice.entity:governmentType= whose ruins lie =terrainFragment=."}
+{"context": "SultanRegion RegionName", "new": "=newName|title="}
+{"context": "SultanRegionSurface Visit Accomplishment", "new": "You visited the historic site of =regionName=."}
+{"context": "SultanRegionSurface Mural", "new": "=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =regionName=, once thought lost to the sands of time."}
+{"context": "SultanRegionSurface Gospel", "new": "Acting against the enfranchisement of =faction.formattedName=, =name= led an army to the historic site of =regionName=. =name= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=."}
+{"context": "Terrain Notes Phrase", "new": "Notes:"}
+{"context": "TerrainTravel Strange Ruins Message", "new": "You notice some strange ruins nearby. Do you want to investigate?"}
+{"context": "TerrainTravel Lost Popup", "new": "You're lost! Regain your bearings by exploring your surroundings."}
+{"context": "TerrainTravel Health Threshold Message", "new": "{{R|Your health has dropped below {{C|=threshold=%}}!}} Do you want to stop travelling?"}
+{"context": "TerrainTravel Spore Lost Message", "new": "You lose your way beneath a dense canopy of spores."}
+{"context": "VillageRegionSurface Visit Text", "new": "You visited the village of =villageName=."}
+{"context": "VillageRegionSurface Mural", "new": "In the month of =month= of =year=, =name= founded the village of =villageName= to =spice:history.gospels.HumblePractice.LateSultanate.!random=."}
+{"context": "VillageRegionSurface Gospel", "new": "Acting against the prohibition on the practice of =spice:elements.$domain.practices.!random=, =name= led an army to the gates of =villageName=. =name= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=."}
+{"context": "VillageTerrain ProperName", "new": "=name|title="}
+{"context": "ThrownWeapon PerformanceTag Vorpal, Penetrating", "new": "=glyph:PV=≈=penetration.signed= =glyph:Damage==damage="}
+{"context": "ThrownWeapon PerformanceTag Vorpal", "new": "=glyph:PV=≈ =glyph:Damage==damage="}
+{"context": "ThrownWeapon PerformanceTag Not Vorpal", "new": "=glyph:PV==value= =glyph:Damage==damage="}
+{"context": "EjectionSeat Ability Name", "new": "Eject"}
+{"context": "EjectionSeat Unable", "new": "Your seat is unable to eject."}
+{"context": "EjectionSeat Success From Self, Including Player", "new": "=subject.Does:eject= with =object.the.name=!"}
+{"context": "EjectionSeat Success From Self", "new": "=subject.Does:eject= with =object.the.name= =subject.to.the.direction=!"}
+{"context": "EjectionSeat Success Including Player", "new": "=subject.Does:eject= from =object.the.name=!"}
+{"context": "EjectionSeat Success", "new": "=subject.Does:eject= from =object.the.name= =subject.to.the.direction=!"}
+{"context": "EjectionSlot Lockin Message", "new": "=subject.Does:lock= in place."}
+{"context": "ShevaStarshipControl Prompt", "new": "LAUNCH"}
+{"context": "ShevaStarshipControl Already Begun", "new": "The spaceship's launch sequence has already begun."}
+{"context": "ShevaStarshipControl Already Finished", "new": "The spaceship is already traversing the void."}
+{"context": "ShevaStarshipControl Wrong Place", "new": "The spaceship can't launch from here."}
+{"context": "ShevaStarshipControl Confirm Popup PC", "new": "Launch spaceship and end game?(type =prompt= to confirm)"}
+{"context": "ShevaStarshipControl Confirm Popup Other", "new": "Launch spaceship and end game?"}
+{"context": "ShevaStarshipControl Initiate Popup", "new": "Exodus launch sequence initiated!"}
+{"context": "ShevaStarshipControl 10 Turns Popup", "new": "Exodus launch in 10..."}
+{"context": "ShevaStarshipControl Less Than 10 Popup", "new": "Exodus launch in =timer=..."}
+{"context": "ShevaStarshipControl Launch Later", "new": "Launching in =timer=..."}
+{"context": "ShevaStarshipControl Take Off Message", "new": "The moors rattle and a marble brick crumbles as a starship takes off."}
+{"context": "ShevaStarshipControl No Ship Message", "new": "There is no starship to enter. The docking bay is empty."}
+{"context": "Vehicle NameForStatus", "new": "PrimeMover"}
+{"context": "Vehicle Ability Name", "new": "Exit pilot seat"}
+{"context": "Vehicle No Follower Fail", "new": "You have no followers that can enter =object.the.name=."}
+{"context": "Vehicle Choose Passenger Popup", "new": "Choose a follower"}
+{"context": "VehicleControl Already In Use", "new": "=subject.The.name= is already in use by =object.the.name=."}
+{"context": "VehicleIntercom NameForStatus", "new": "Intercom"}
+{"context": "VehicleMeleeInfiltration Confirm Dialog", "new": "=object.Does:are= occupied.\n\nAttempting to enter is a hostile action and will function as an attack with =chance=% infiltration chance per penetration.\n\nAre you sure you want to proceed?"}
+{"context": "VehicleMeleeInfiltration Success Message", "new": "=subject.Does:infiltrate= =object.the.name=!"}
+{"context": "VehiclePairBonus Paired Unpaired To Object", "new": "=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip= and =unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip="}
+{"context": "VehiclePairBonus Paired To Object", "new": "=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip="}
+{"context": "VehiclePairBonus Unpaired To Object", "new": "=unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip="}
+{"context": "VehiclePairBonus Paired Unpaired Default", "new": "=paired.signed= =stat.title= when you are paired with the golem and =unpaired.signed= =stat.title= when you are unpaired with the golem"}
+{"context": "VehiclePairBonus Paired Default", "new": "=paired.signed= =stat.title= when you are paired with the golem"}
+{"context": "VehiclePairBonus Unpaired Default", "new": "=unpaired.signed= =stat.title= when you are unpaired with the golem"}
+{"context": "VehicleRecall Not Enough Charge", "new": "=subject.Does:do= not have enough charge to operate."}
+{"context": "VehicleRecall Status Default Message", "new": "=subject.The.name= merely =subject.verb:click=."}
+{"context": "VehicleRecall No Place", "new": "There is nowhere for the =vehicleTerm= to be recalled to."}
+{"context": "VehicleRecall Obstruction", "new": "=subject.Does:are= obstructed."}
+{"context": "VehicleRecall No Vehicle", "new": "You have no =vehicleTerm= to recall."}
+{"context": "VehicleRecall Destroyed Option", "new": "{{R|destroyed}} =vehicle.name=\n    {{C|1 dram of =liquid.name= to reshape}}"}
+{"context": "VehicleRecall Option", "new": "=vehicle.name="}
+{"context": "VehicleRecall PickOption", "new": "Choose a =vehicleTerm= to recall"}
+{"context": "VehicleRecall Insufficient Liquid", "new": "You do not have 1 dram of =liquid.name=."}
+{"context": "VehicleRecall Success Message Dead", "new": "=subject.Does:are= reshaped at =object.the.name=!"}
+{"context": "VehicleRecall Success Message Not Dead", "new": "=subject.Does:are= transported to =object.the.name=!"}
+{"context": "VehicleRepair Default Vehicle Term", "new": "vehicle"}
+{"context": "VehicleTerm Not Enough Charge", "new": "=object.Does:do= not have enough charge to operate."}
+{"context": "VehicleTerm Default Fail", "new": "=object.The.name= merely =object.verb:click=."}
+{"context": "VehicleRepair No Vehicle", "new": "There is no =vehicleTerm= on =object.the.name=."}
+{"context": "VehicleRepair No Need", "new": "=object.Does:are= in no need of repairs."}
+{"context": "VehicleRepair Insufficient Liquid", "new": "You do not have 1 dram of =liquid.name=."}
+{"context": "VehicleRepair Success Message", "new": "Claystuff is reprinted across the fissures and scars on =object.the.name=."}
+{"context": "VehicleSeat Not Operational", "new": "=subject.Does:are= not operational."}
+{"context": "VehicleSeat Insert Requirement With Object", "new": "Accessing the pilot console requires the permanent insertion of =object.a.name:single=.\n\nAre you sure you want to proceed?"}
+{"context": "VehicleSeat Success", "new": "Access diodes flash in the affirmative."}
+{"context": "VehicleSeat Insertion Requirement", "new": "Accessing the pilot console requires the permanent insertion of =blueprint.name|article=."}
+{"context": "VehicleSeat Not Bound", "new": "=subject.Does:are= not bound to you."}
+{"context": "RelicGenerator Loved Factions Description", "new": " There's an engraving of =factionId.factionName= being =spice:instancesOf.venerated.!random=."}
+{"context": "RelicGenerator Hated Factions Description", "new": " There's an engraving of =factionId.factionName= being =spice:instancesOf.disparaged.!random=."}
+{"context": "Disassembly learn to build ('You may now' fragment)", "new": "build =object.pluralize:direct="}
+{"context": "Disassembly Item Stack (fragment)", "new": "=item= =done.x.multiple="}
+{"context": "ModGigantic Description Replacer - Finalize No Other Properties", "new": "=subject.isPlural:These:This= =subject.pluralize#what= =weaponProps.andList=."}
+{"context": "Replacer =GameObject.this.category=", "new": "=subject.this= =subject.descriptiveCategory:matchPlurality="}
+{"context": "=object.startedBy= player", "new": "you started"}
+{"context": "=object.startedBy= itself", "new": "started by =object.itself="}
+{"context": "=object.startedBy=", "new": "started by =object.the.name:includeAdjunctNoun="}
+{"context": "Delegate =object.conkLocation= 1 Head", "new": "the =head.name="}
+{"context": "Delegate =object.conkLocation= Plural Head Name for =heads=", "new": "=head.variant.type.name|pluralize="}
+{"context": "Delegate =object.conkLocation= Multiple Heads", "new": "one of =subject.its= =heads.orList="}
+{"context": "Delegates Game State Default TinkerAddendum", "new": "It's been live for over a year."}
+{"context": "Delegates Game State TinkerAddendum", "new": "A tinker must have detected it and then recorded it onto the data disk you brought us. However, we've known about since it went live over a year ago."}
+{"context": "DelegatesJournal RevealedText", "new": "The location of =secret.text|initLowerIfArticle="}
+{"context": "AggregatedAndList replacer - aggregate key", "new": "=subject.shortname:withTitles="}
+{"context": "AggregatedAndList replacer - =aggregate= list item", "new": "=count.a.or.cardinal.names:withTitles#item="}
+{"context": "=intoWalls#totalWalls= replacer", "new": "into =totalWalls.a.or.cardinal.things:wall:walls|color#color="}
+{"context": "Replacer WithCognomen", "new": ", =cognomen="}
+{"context": "ScriptCallToArms Power Fail", "new": "[{{R|!!! ERROR: POWER SYSTEMS HAVE FAILED !!!}}]"}
+{"context": "ScriptCallToArms Power Insufficient", "new": "[{{W|!!! WARNING: INSUFFICIENT POWER !!!}}]"}
+{"context": "ScriptCallToArms Power Available", "new": " Available power: =available= amps "}
+{"context": "ScriptCallToArms Spawn Parties PopUp", "new": "The ceiling collapses and rocks come pouring in!"}
+{"context": "ScriptCallToArms Warnings1", "new": "The whole compound rumbles around you."}
+{"context": "ScriptCallToArms Warnings2", "new": "The walls creak, loose objects skid about, and dust is stirred up in iridescent clouds."}
+{"context": "ScriptCallToArms Warnings3", "new": "Otho yells, '{{W|=name=! Come back here!}}'"}
+{"context": "ScriptCallToArms Result Conversation Start", "new": "=name=, I've assessed the losses we suffered in the attack."}
+{"context": "ScriptCallToArms Result Conversation Killed List", "new": "First and foremost, let us lament the =killedList.pluralize:death= of our =killedList.pluralize:friend=: =killedList.andList:noSerial=. The loss to us is incalculable.\n\nBeyond that,"}
+{"context": "ScriptCallToArms Result Conversation Damage Report", "new": "=chromelings.cardinal.no|initCap.if#noKilled= =chromelings.pluralize:robot= perished, =books.cardinal.no= =books.pluralize:book was:books were= burned, =bookshelves.cardinal.no= =bookshelves.pluralize:bookshelf was:bookshelves were= destroyed, =crops.cardinal.no= =crops.pluralize:crop was:crops were= ruined, =gadgets.cardinal.no= =gadgets.pluralize:gadget was:gadgets were= shattered, and =furniture.cardinal.no= =furniture.pluralize:piece= of furniture =furniture.pluralize:was:were= destroyed."}

@@ -1,0 +1,284 @@
+{"family": "activatedabilities", "key": "activatedabilities/ability[Command=CommandPickLoadout]#1/description[]#1/p[]#1/text()", "new": "Pick your active equipment set and/or manage your equipment sets."}
+{"family": "activatedabilities", "key": "activatedabilities/ability[Command=CommandPickLoadout]#1/description[]#1/p[]#2/text()", "new": "Equipment sets let you quickly put on multiple pieces of equipment all at once, and switch between sets of equipment quickly."}
+{"family": "activatedabilities", "key": "activatedabilities/ability[Command=CommandPickLoadout]#1/description[]#1/p[]#3/text()", "new": "You can create equipment sets and add equipment to sets on the Equipment Screen."}
+{"family": "activatedabilities", "key": "activatedabilities/ability[Command=CommandSlog]#1/description[]#1/p[]#2/text()", "new": "Chance to knock opponents down: Strength / Agility vs. character level"}
+{"family": "inventoryactions", "key": "inventoryactions/inventoryAction[Name=LoadoutCreate]#1/display[]#1/text()", "new": "▶create equipment set"}
+{"family": "inventoryactions", "key": "inventoryactions/inventoryAction[Name=LoadoutCreate]#1/key[]#1/text()", "new": "▶q"}
+{"family": "inventoryactions", "key": "inventoryactions/inventoryAction[Name=LoadoutOff]#1/display[]#1/text()", "new": "▶remove from current equipment set"}
+{"family": "inventoryactions", "key": "inventoryactions/inventoryAction[Name=LoadoutOff]#1/key[]#1/text()", "new": "▶q"}
+{"family": "inventoryactions", "key": "inventoryactions/inventoryAction[Name=LoadoutOn]#1/display[]#1/text()", "new": "▶add to current equipment set"}
+{"family": "inventoryactions", "key": "inventoryactions/inventoryAction[Name=LoadoutOn]#1/key[]#1/text()", "new": "▶q"}
+{"family": "inventoryactions", "key": "inventoryactions/inventoryAction[Name=UnequipSwap]#1/display[]#1/text()", "new": "▶swap out"}
+{"family": "inventoryactions", "key": "inventoryactions/inventoryAction[Name=UnequipSwap]#1/key[]#1/text()", "new": "▶s"}
+{"family": "mutations", "key": "mutations/category[Name=Mental]#1/mutation[Name=Invisibility]#1/description[]#1/p[]#1/text()", "new": "You cannot be seen."}
+{"family": "mutations", "key": "mutations/category[Name=Mental]#1/mutation[Name=Ley Shifting]#1/description[]#1/p[]#1/text()", "new": "You shift spacetime in the local region."}
+{"family": "mutations", "key": "mutations/category[Name=Mental]#1/mutation[Name=Ley Shifting]#1/description[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Acid Slime Glands]#1/description[]#1/p[]#1/text()", "new": "You spit a puddle of corrosive acid."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Acid Slime Glands]#1/description[]#1/p[]#2/text()", "new": "Covers the area in acidic slime."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Acid Slime Glands]#1/description[]#1/statline[Name=Area]#1/@DisplayName", "new": "▶Area"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Acid Slime Glands]#1/description[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Acid Slime Glands]#1/description[]#1/statline[Name=Range]#1/@DisplayName", "new": "▶Range"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Astral]#1/description[]#1/p[]#1/text()", "new": "You live in an alternate plane of reality."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/description[]#1/p[]#1/text()", "new": "You bear a sphincter-choked bilge hose that you use to slurp up nearby liquids and spew them at enemies, occasionally knocking them down."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/p[]#1/text()", "new": "+6 Strength"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/p[]#2/text()", "new": "+1 AV"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/p[]#3/text()", "new": "+100 Acid Resistance"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/p[]#4/text()", "new": "+300 reputation with mollusks"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/p[]#5/text()", "new": "Bilge sphincter acts as a melee weapon."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/p[]#6/text()", "new": "+50 move speed when moving through tiles with 200+ drams of liquid"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/p[]#7/text()", "new": "You can spew liquid from your tile into a nearby area."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/p[]#8/text()", "new": "Spew chance to knock the targets down: Strength/Agility save vs. character level"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/statline[Name=Area]#1/@DisplayName", "new": "▶Spew area"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Spew cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Bilge Sphincter]#1/leveltext[]#1/statline[Name=Range]#1/@DisplayName", "new": "▶Spew range"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Burrowing]#1/description[]#1/p[]#1/text()", "new": "You can travel underground by burrowing."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Burrowing]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Confusing Breath]#1/description[]#1/p[]#1/text()", "new": "You breathe confusion gas."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Confusing Breath]#1/leveltext[]#1/p[]#1/text()", "new": "Breathes confusion gas in a cone."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Confusing Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@DisplayName", "new": "▶Cone angle"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Confusing Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@Unit", "new": "▶degree"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Confusing Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@DisplayName", "new": "▶Cone length"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Confusing Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@Unit", "new": "▶tile"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Confusing Breath]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Corrosive Breath]#1/description[]#1/p[]#1/text()", "new": "You breathe corrosive gas."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Corrosive Breath]#1/leveltext[]#1/p[]#1/text()", "new": "Breathes corrosive gas in a cone."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Corrosive Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@DisplayName", "new": "▶Cone angle"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Corrosive Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@Unit", "new": "▶degree"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Corrosive Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@DisplayName", "new": "▶Cone length"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Corrosive Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@Unit", "new": "▶tile"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Corrosive Breath]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Crungling Gaze]#1/description[]#1/p[]#1/text()", "new": "You provoke waking dreams with your gaze."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Crungling Gaze]#1/leveltext[]#1/p[]#1/stat[Name=Range]#1/@Unit", "new": "▶square"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Crungling Gaze]#1/leveltext[]#1/p[]#1/text()", "new": "You can gaze <stat Name=\"Range\" Unit=\"▶square\" /> after a <stat Name=\"Delay\" />-round warmup and send your target to a waking dream."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Crungling Gaze]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Crystallinity]#1/description[]#1/p[]#1/text()", "new": "You are a crystalline being."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Crystallinity]#1/leveltext[]#1/p[]#1/text()", "new": "+4 AV"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Crystallinity]#1/leveltext[]#1/p[]#2/text()", "new": "-50 Electrical Resistance"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Crystallinity]#1/leveltext[]#1/p[]#3/text()", "new": "25% chance to refract light-based attacks"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Crystallinity]#1/leveltext[]#1/p[]#4/text()", "new": "Effects that make non-biological clones of you produce twice as many."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Dark Vision]#1/description[]#1/p[]#1/text()", "new": "You see in the dark."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Decarbonizer]#1/description[]#1/p[]#1/text()", "new": "You extract carbon from living material."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Decarbonizer]#1/leveltext[]#1/p[]#1/text()", "new": "Shoots a beam with a 3-round windup that dismembers the limbs of its targets."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Decarbonizer]#1/leveltext[]#1/statline[Name=BeamDistance]#1/@DisplayName", "new": "▶Beam distance"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Decarbonizer]#1/leveltext[]#1/statline[Name=BeamDistance]#1/@Unit", "new": "▶space"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Decarbonizer]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Defensive Chromatophores]#1/description[]#1/p[]#1/text()", "new": "In stressful situations, you scintillate."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Defensive Chromatophores]#1/leveltext[]#1/p[]#1/text()", "new": "You can't act while scintillating."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Defensive Chromatophores]#1/leveltext[]#1/p[]#2/text()", "new": "Confuses nearby hostile creatures per Confusion rank <stat Name=\"ConfusionRank\" />."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Defensive Chromatophores]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Defensive Chromatophores]#1/leveltext[]#1/statline[Name=Duration]#1/@DisplayName", "new": "▶Duration"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fear Aura]#1/description[]#1/p[]#1/text()", "new": "You scare creatures around you."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fear Aura]#1/description[]#1/p[]#2/text()", "new": "You cause adjacent creatures to flee in terror."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fear Aura]#1/description[]#1/p[]#3/text()", "new": "Additionally, you sometimes scare creatures passively."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fear Aura]#1/description[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fire Breath]#1/description[]#1/p[]#1/text()", "new": "You breathe fire."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fire Breath]#1/leveltext[]#1/p[]#1/text()", "new": "Breathes fire in a cone."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fire Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@DisplayName", "new": "▶Cone angle"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fire Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@Unit", "new": "▶degree"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fire Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@DisplayName", "new": "▶Cone length"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fire Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@Unit", "new": "▶tile"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fire Breath]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fire Breath]#1/leveltext[]#1/statline[Name=Damage]#1/@DisplayName", "new": "▶Damage"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Fire Breath]#1/leveltext[]#1/switch[Name=LevelMatch]#1/default[]#1/p[]#1/text()", "new": "{{rules|Increased temperature}}"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Freezing Ultraray]#1/description[]#1/p[]#1/text()", "new": "You emit jets of frost from your mouth."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Freezing Ultraray]#1/leveltext[]#1/p[]#1/text()", "new": "Emits a <stat Name=\"Range\" />-square ray of frost in the direction of your choice."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Freezing Ultraray]#1/leveltext[]#1/p[]#2/text()", "new": "Cannot wear face accessories"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Freezing Ultraray]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Freezing Ultraray]#1/leveltext[]#1/statline[Name=Damage]#1/@DisplayName", "new": "▶Damage"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Frost Webs]#1/description[]#1/p[]#1/text()", "new": "You fill a nearby area with frosty webs."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Frost Webs]#1/description[]#1/statline[Name=Area]#1/@DisplayName", "new": "▶Area"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Frost Webs]#1/description[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Frost Webs]#1/description[]#1/statline[Name=Range]#1/@DisplayName", "new": "▶Range"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Ice Breath]#1/description[]#1/p[]#1/text()", "new": "You breathe ice."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Ice Breath]#1/leveltext[]#1/p[]#1/text()", "new": "Breathes ice in a cone."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Ice Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@DisplayName", "new": "▶Cone angle"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Ice Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@Unit", "new": "▶degree"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Ice Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@DisplayName", "new": "▶Cone length"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Ice Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@Unit", "new": "▶tile"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Ice Breath]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Ice Breath]#1/leveltext[]#1/statline[Name=Damage]#1/@DisplayName", "new": "▶Damage"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Ice Breath]#1/leveltext[]#1/switch[Name=LevelMatch]#1/default[]#1/p[]#1/text()", "new": "{{rules|Decreased temperature}}"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Irisdual Beam]#1/description[]#1/p[]#1/text()", "new": "You molt powerful beams across the spectrum of light and matter."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Irisdual Beam]#1/leveltext[]#1/p[]#1/stat[Name=Beams]#1/@Unit", "new": "▶beam"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Irisdual Beam]#1/leveltext[]#1/p[]#1/text()", "new": "Fires <stat Name=\"Beams\" Unit=\"▶beam\" /> at random enemies every round for <stat Name=\"Duration\" />"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Irisdual Beam]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Liquid Font]#1/description[]#1/p[]#1/text()", "new": "You ooze fluids with the best of them."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Liquid Spitter]#1/description[]#1/p[]#1/text()", "new": "You spit a puddle of <stat Name=\"Liquid\" />."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Liquid Spitter]#1/description[]#1/statline[Name=Area]#1/@DisplayName", "new": "▶Area"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Liquid Spitter]#1/description[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Liquid Spitter]#1/description[]#1/statline[Name=Range]#1/@DisplayName", "new": "▶Range"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Lithifying Gaze]#1/description[]#1/p[]#1/text()", "new": "You turn things to stone with your gaze."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Lithifying Gaze]#1/leveltext[]#1/p[]#1/stat[Name=Range]#1/@Unit", "new": "▶square"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Lithifying Gaze]#1/leveltext[]#1/p[]#1/text()", "new": "You can gaze <stat Name=\"Range\" Unit=\"▶square\" /> after a <stat Name=\"Delay\" />-round warmup and turn targets to stone."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Lithifying Gaze]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Magnetic Pulse]#1/description[]#1/p[]#1/text()", "new": "You emit powerful magnetic pulses."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Magnetic Pulse]#1/leveltext[]#1/p[]#1/text()", "new": "After a one-round warmup, you emit a pulse with radius <stat Name=\"Range\" /> that attempts to pull metal objects toward you, including metal gear equipped on creatures."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Magnetic Pulse]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/description[]#1/p[]#1/text()", "new": "Several horns jut out of your head."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/leveltext[]#1/p[]#1/text()", "new": "20% chance on melee attack to gore your opponent"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/leveltext[]#1/p[]#2/text()", "new": "+<stat Name=\"AV\" /> AV"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/leveltext[]#1/p[]#3/text()", "new": "Cannot wear helmets"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/leveltext[]#1/p[]#4/text()", "new": "Can launch into a destructive charge after a one round warm-up."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/leveltext[]#1/statline[Name=Damage]#1/@DisplayName", "new": "▶Damage increment"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/leveltext[]#1/statline[Name=Distance]#1/@DisplayName", "new": "▶Charge distance"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/leveltext[]#1/switch[Name=LevelMatch]#1/case[Value=true]#1/p[]#1/text()", "new": "Goring attacks may cause bleeding"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Multiple Horns]#1/leveltext[]#1/switch[Name=LevelMatch]#1/default[]#1/p[]#1/text()", "new": "{{rules|Increased bleeding save difficulty and intensity}}"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Normality Breath]#1/description[]#1/p[]#1/text()", "new": "You breathe normality gas."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Normality Breath]#1/leveltext[]#1/p[]#1/text()", "new": "Breathes normality gas in a cone."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Normality Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@DisplayName", "new": "▶Cone angle"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Normality Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@Unit", "new": "▶degree"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Normality Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@DisplayName", "new": "▶Cone length"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Normality Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@Unit", "new": "▶tile"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Normality Breath]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Poison Breath]#1/description[]#1/p[]#1/text()", "new": "You breathe poison gas."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Poison Breath]#1/leveltext[]#1/p[]#1/text()", "new": "Breathes poison gas in a cone."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Poison Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@DisplayName", "new": "▶Cone angle"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Poison Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@Unit", "new": "▶degree"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Poison Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@DisplayName", "new": "▶Cone length"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Poison Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@Unit", "new": "▶tile"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Poison Breath]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sleep Breath]#1/description[]#1/p[]#1/text()", "new": "You breathe sleep gas."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sleep Breath]#1/leveltext[]#1/p[]#1/text()", "new": "Breathes sleep gas in a cone."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sleep Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@DisplayName", "new": "▶Cone angle"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sleep Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@Unit", "new": "▶degree"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sleep Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@DisplayName", "new": "▶Cone length"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sleep Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@Unit", "new": "▶tile"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sleep Breath]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Spider Webs]#1/leveltext[]#1/p[]#1/text()", "new": "You bear two spinnerets with which you spin a sticky silk."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Spore Puff]#1/description[]#1/p[]#1/text()", "new": "You puff with the best of them."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sticky Tongue]#1/description[]#1/p[]#1/text()", "new": "You capture prey with your sticky tongue."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sticky Tongue]#1/leveltext[]#1/p[]#1/text()", "new": "You pull the nearest creature toward you."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sticky Tongue]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Sticky Tongue]#1/leveltext[]#1/statline[Name=Range]#1/@DisplayName", "new": "▶Range"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Stun Breath]#1/description[]#1/p[]#1/text()", "new": "You breathe stun gas."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Stun Breath]#1/leveltext[]#1/p[]#1/text()", "new": "Breathes stun gas in a cone."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Stun Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@DisplayName", "new": "▶Cone angle"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Stun Breath]#1/leveltext[]#1/statline[Name=ConeAngle]#1/@Unit", "new": "▶degree"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Stun Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@DisplayName", "new": "▶Cone length"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Stun Breath]#1/leveltext[]#1/statline[Name=ConeLength]#1/@Unit", "new": "▶tile"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Stun Breath]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Urchin Belching]#1/description[]#1/p[]#1/text()", "new": "You belch forth various urchins."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Urchin Belching]#1/leveltext[]#1/p[]#1/text()", "new": "You belch urchins in a nearby area."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Urchin Belching]#1/leveltext[]#1/statline[Name=Amount]#1/@DisplayName", "new": "▶Number of urchins"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Urchin Belching]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Urchin Belching]#1/leveltext[]#1/statline[Name=Radius]#1/@DisplayName", "new": "▶Radius"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Urchin Belching]#1/leveltext[]#1/statline[Name=Range]#1/@DisplayName", "new": "▶Range"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Wall Climber]#1/description[]#1/p[]#1/text()", "new": "You can move across walls, and only across walls."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Waveform]#1/description[]#1/p[]#1/text()", "new": "You dash along a waveform."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Waveform]#1/leveltext[]#1/p[]#1/text()", "new": "You dash in a direction, dealing damage to creatures you pass through."}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Waveform]#1/leveltext[]#1/statline[Name=Cooldown]#1/@DisplayName", "new": "▶Cooldown"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Waveform]#1/leveltext[]#1/statline[Name=Damage]#1/@DisplayName", "new": "▶Damage"}
+{"family": "mutations", "key": "mutations/category[Name=Physical]#1/mutation[Name=Waveform]#1/leveltext[]#1/statline[Name=Range]#1/@DisplayName", "new": "▶Range"}
+{"family": "objects", "key": "objects/object[Name=Anti-Gravity Boots]#1/part[Name=MechanicalWings]#1/@FlightSourceDescription", "new": "▶Anti-Gravity Boots"}
+{"family": "objects", "key": "objects/object[Name=Gaslight Chisel]#1/part[Name=Gaslight]#1/@ChargedName", "new": "▶{{gaslight|gaslight}} chisel"}
+{"family": "objects", "key": "objects/object[Name=Gaslight Chisel]#1/part[Name=Gaslight]#1/@UnchargedName", "new": "▶gaslight chisel"}
+{"family": "objects", "key": "objects/object[Name=Gaslight Dagger]#1/part[Name=Gaslight]#1/@ChargedName", "new": "▶{{gaslight|gaslight}} kris"}
+{"family": "objects", "key": "objects/object[Name=Gaslight Dagger]#1/part[Name=Gaslight]#1/@UnchargedName", "new": "▶gaslight kris"}
+{"family": "objects", "key": "objects/object[Name=Gaslight Sword]#1/part[Name=Gaslight]#1/@ChargedName", "new": "▶{{gaslight|gaslight}} flyssa"}
+{"family": "objects", "key": "objects/object[Name=Gaslight Sword]#1/part[Name=Gaslight]#1/@UnchargedName", "new": "▶gaslight flyssa"}
+{"family": "objects", "key": "objects/object[Name=Gear from the Great Machine]#1/part[Name=ModGlassArmor]#1/@MessageTemplate", "new": "▶=target.Does:take= =amount= damage from the toothed armor."}
+{"family": "objects", "key": "objects/object[Name=Gear from the Great Machine]#1/part[Name=ModGlassArmor]#1/@MessageWithOriginTemplate", "new": "▶=target.Does:take= =amount= damage from =origin.its= toothed armor."}
+{"family": "objects", "key": "objects/object[Name=Gyrocopter Backpack]#1/part[Name=MechanicalWings]#1/@FlightSourceDescription", "new": "▶Gyrocopter Backpack"}
+{"family": "objects", "key": "objects/object[Name=Quartzfur Cloak]#1/part[Name=ModGlassArmor]#1/@MessageTemplate", "new": "▶=target.Does:take= =amount= damage from the quartz armor."}
+{"family": "objects", "key": "objects/object[Name=Quartzfur Cloak]#1/part[Name=ModGlassArmor]#1/@MessageWithOriginTemplate", "new": "▶=target.Does:take= =amount= damage from =origin.its= quartz armor."}
+{"family": "objects", "key": "objects/object[Name=Quartzfur Gloves]#1/part[Name=ModGlassArmor]#1/@MessageTemplate", "new": "▶=target.Does:take= =amount= damage from the quartz armor."}
+{"family": "objects", "key": "objects/object[Name=Quartzfur Gloves]#1/part[Name=ModGlassArmor]#1/@MessageWithOriginTemplate", "new": "▶=target.Does:take= =amount= damage from =origin.its= quartz armor."}
+{"family": "objects", "key": "objects/object[Name=Quartzfur Hat]#1/part[Name=ModGlassArmor]#1/@MessageTemplate", "new": "▶=target.Does:take= =amount= damage from the quartz armor."}
+{"family": "objects", "key": "objects/object[Name=Quartzfur Hat]#1/part[Name=ModGlassArmor]#1/@MessageWithOriginTemplate", "new": "▶=target.Does:take= =amount= damage from =origin.its= quartz armor."}
+{"family": "objects", "key": "objects/object[Name=Stinger Confusion]#1/tag[Name=VariantName]#1/@Value", "new": "▶Stinger (Confusing Venom)"}
+{"family": "objects", "key": "objects/object[Name=Stinger Paralysis]#1/tag[Name=VariantName]#1/@Value", "new": "▶Stinger (Paralyzing Venom)"}
+{"family": "objects", "key": "objects/object[Name=Stinger Poison]#1/tag[Name=VariantName]#1/@Value", "new": "▶Stinger (Poisoning Venom)"}
+{"family": "objects", "key": "objects/object[Name=Yuckwheat]#1/stag[Name=Fiber]#1/@Value", "new": "▶cord"}
+{"family": "options", "key": "options/option[ID=OptionAutoexploreMode]#1/@Category", "new": "▶Automation"}
+{"family": "options", "key": "options/option[ID=OptionAutoexploreMode]#1/@DisplayText", "new": "▶Autoexplore Mode"}
+{"family": "options", "key": "options/option[ID=OptionAutoexploreMode]#1/@Values", "new": "Standard|▶Standard,Performance|▶Performance"}
+{"family": "options", "key": "options/option[ID=OptionBrighterGreyWeights]#1/@Category", "new": "▶Accessibility"}
+{"family": "options", "key": "options/option[ID=OptionBrighterGreyWeights]#1/@DisplayText", "new": "▶Show weights in brighter shade of grey"}
+{"family": "options", "key": "options/option[ID=OptionDisableZoneThawRestrict]#1/@Category", "new": "▶Debug"}
+{"family": "options", "key": "options/option[ID=OptionDisableZoneThawRestrict]#1/@DisplayText", "new": "▶Disable zone thaw restrictions"}
+{"family": "options", "key": "options/option[ID=OptionDisableZoneThawRestrict]#1/helptext[]#1/text()", "new": "▶\n      Attempts a zone thaw from database regardless of its status in the current game.\n      E.g. you can thaw zones from your precognitive vision after reverting."}
+{"family": "options", "key": "options/option[ID=OptionDrawFloodExplore]#1/@Category", "new": "▶Debug"}
+{"family": "options", "key": "options/option[ID=OptionDrawFloodExplore]#1/@DisplayText", "new": "▶Draw autoexplore flood fill"}
+{"family": "options", "key": "options/option[ID=OptionEnableEquipmentSets]#1/@Category", "new": "▶UI"}
+{"family": "options", "key": "options/option[ID=OptionEnableEquipmentSets]#1/@DisplayText", "new": "▶Enable equipment sets (experimental)"}
+{"family": "options", "key": "options/option[ID=OptionEnableEquipmentSets]#1/@SearchKeywords", "new": "▶equip equipment loadout loadouts gear set sets experimental"}
+{"family": "options", "key": "options/option[ID=OptionEnableEquipmentSets]#1/helptext[]#1/text()", "new": "▶\n    UI feature set that allows you to create named sets of equipment and quickly swap between them.\n    {{C|This feature is experimental.}}"}
+{"family": "options", "key": "options/option[ID=OptionShiftShowsMoreAbilities]#1/@Category", "new": "▶UI"}
+{"family": "options", "key": "options/option[ID=OptionShiftShowsMoreAbilities]#1/@DisplayText", "new": "▶Holding shift shows second group of abilities"}
+{"family": "options", "key": "options/option[ID=OptionTraceScopeGameObject]#1/@Category", "new": "▶Debug"}
+{"family": "options", "key": "options/option[ID=OptionTraceScopeGameObject]#1/@DisplayText", "new": "▶Enable Game Object scope tracing"}
+{"family": "options", "key": "options/option[ID=OptionTraceScopeLevel]#1/@Category", "new": "▶Debug"}
+{"family": "options", "key": "options/option[ID=OptionTraceScopeLevel]#1/@DisplayText", "new": "▶Scope tracing level"}
+{"family": "options", "key": "options/option[ID=OptionTraceScopeLevel]#1/helptext[]#1/text()", "new": "▶\n      Higher levels of tracing will capture more events in an object's lifetime, but also have larger impacts on memory and performance."}
+{"family": "options", "key": "options/option[ID=OptionTraceScopeTextBuilder]#1/@Category", "new": "▶Debug"}
+{"family": "options", "key": "options/option[ID=OptionTraceScopeTextBuilder]#1/@DisplayText", "new": "▶Enable Text Builder scope tracing"}
+{"family": "options", "key": "options/option[ID=OptionTraceScopeTextBuilder]#1/helptext[]#1/text()", "new": "▶\n      Most forms of Text Builder need to be disposed in order to properly release their pooled resources, typically with a using statement/declaration.\n      If you miss disposing a Text Builder an error will be printed, if this option is enabled that error will include a stack trace to where the disposal was missed."}
+{"family": "templates", "key": "templates/template[ID=Effect.CoatedInPlasma.Details]#1/p[]#1/text()", "new": "-100 Heat Resistance"}
+{"family": "templates", "key": "templates/template[ID=Effect.CoatedInPlasma.Details]#1/p[]#2/text()", "new": "-100 Cold Resistance"}
+{"family": "templates", "key": "templates/template[ID=Effect.CoatedInPlasma.Details]#1/p[]#3/text()", "new": "-100 Electric Resistance"}
+{"family": "templates", "key": "templates/template[ID=Effect.CoatedInPlasma.Details]#1/p[]#4/text()", "new": "Temperature does not passively return to ambient temperature"}
+{"family": "templates", "key": "templates/template[ID=Effect.CoatedInPlasma.Details]#1/p[]#5/text()", "new": "Patting or rolling firefighting actions are 25% as effective"}
+{"family": "templates", "key": "templates/template[ID=Effect.CoatedInPlasma.Details]#1/p[]#6/text()", "new": "Removes liquid coatings"}
+{"family": "templates", "key": "templates/template[ID=Effect.Confused.Details]#1/p[]#1/text()", "new": "Acts semi-randomly."}
+{"family": "templates", "key": "templates/template[ID=Effect.Confused.Details]#1/p[]#2/text()", "new": "<stat Name=\"DVChange\" Filters=\"signed\" /> DV"}
+{"family": "templates", "key": "templates/template[ID=Effect.Confused.Details]#1/p[]#3/text()", "new": "<stat Name=\"MAChange\" Filters=\"signed\" /> MA"}
+{"family": "templates", "key": "templates/template[ID=Effect.Confused.Details]#1/switch[Name=MentalChange]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"MentalChange\" Filters=\"signed\" /> to all mental attributes"}
+{"family": "templates", "key": "templates/template[ID=Effect.ContainedAcidEating.Details]#1/switch[Name=HasValidVolume]#1/case[Value=true]#1/p[]#1/text()", "new": "Dissolving from acid."}
+{"family": "templates", "key": "templates/template[ID=Effect.ContainedAcidEating.Details]#1/switch[Name=HasValidVolume]#1/case[Value=true]#1/p[]#2/text()", "new": "Taking <stat Name=\"MinDamage\" />-<stat Name=\"MaxDamage\" /> damage per turn."}
+{"family": "templates", "key": "templates/template[ID=Effect.ContainedAcidEating.Details]#1/switch[Name=HasValidVolume]#1/default[]#1/p[]#1/text()", "new": "No damage."}
+{"family": "templates", "key": "templates/template[ID=Effect.CorpseTethered.Details]#1/p[]#1/text()", "new": "Currently occupying a tile safe from the tolling teleportation of the Bell of Rest."}
+{"family": "templates", "key": "templates/template[ID=Effect.Crackling.Details]#1/p[]#1/text()", "new": "Electromagnetically unstable."}
+{"family": "templates", "key": "templates/template[ID=Effect.Cudgel_SmashingUp.Details]#1/p[]#1/text()", "new": "Slam has no cooldown."}
+{"family": "templates", "key": "templates/template[ID=Effect.Cudgel_SmashingUp.Details]#1/p[]#2/text()", "new": "100% chance to daze with cudgels."}
+{"family": "templates", "key": "templates/template[ID=Effect.Dashing.Details]#1/p[]#1/text()", "new": "Dashes to the nearest obstacle when moving in a direction."}
+{"family": "templates", "key": "templates/template[ID=Effect.Dazed.Details]#1/p[]#1/text()", "new": "-4 Agility"}
+{"family": "templates", "key": "templates/template[ID=Effect.Dazed.Details]#1/p[]#2/text()", "new": "-4 Intelligence"}
+{"family": "templates", "key": "templates/template[ID=Effect.Dazed.Details]#1/p[]#3/text()", "new": "-10 Move Speed"}
+{"family": "templates", "key": "templates/template[ID=Effect.Disoriented.Details]#1/p[]#1/text()", "new": "<stat Name=\"DVChange\" Filters=\"signed\" /> DV"}
+{"family": "templates", "key": "templates/template[ID=Effect.Disoriented.Details]#1/p[]#2/text()", "new": "<stat Name=\"MAChange\" Filters=\"signed\" /> MA"}
+{"family": "templates", "key": "templates/template[ID=Effect.Distracted.Details]#1/p[]#1/text()", "new": "Has a decoy object as <gametext>=subject.its=</gametext> target."}
+{"family": "templates", "key": "templates/template[ID=Effect.Dominated.Details]#1/p[]#1/text()", "new": "Under someone else's control."}
+{"family": "templates", "key": "templates/template[ID=Effect.Dominating.Details]#1/p[]#1/text()", "new": "This creature is unresponsive."}
+{"family": "templates", "key": "templates/template[ID=Effect.Dominating.Details]#1/p[]#2/text()", "new": "DV set to 0."}
+{"family": "templates", "key": "templates/template[ID=Effect.Ecstatic.Details]#1/p[]#1/text()", "new": "+10 Quickness"}
+{"family": "templates", "key": "templates/template[ID=Effect.ElectromagneticPulsed.Details]#1/p[]#1/text()", "new": "Deactivated (if robotic)."}
+{"family": "templates", "key": "templates/template[ID=Effect.ElectromagneticPulsed.Details]#1/p[]#2/text()", "new": "Can't be activated (if artifact)."}
+{"family": "templates", "key": "templates/template[ID=Effect.Emboldened.Details]#1/p[]#1/text()", "new": "<stat Name=\"Bonus\" Filters=\"signed\" /> <gametext>=stat.title=</gametext>"}
+{"family": "templates", "key": "templates/template[ID=Effect.EmptyTheClips.Details]#1/p[]#1/text()", "new": "Fires pistols twice as quickly."}
+{"family": "templates", "key": "templates/template[ID=Effect.Exhausted.Details]#1/p[]#1/text()", "new": "Can't take actions."}
+{"family": "templates", "key": "templates/template[ID=Effect.Famished.Details]#1/switch[Name=IsWilted]#1/case[Value=true]#1/p[]#1/text()", "new": "-5 Quickness"}
+{"family": "templates", "key": "templates/template[ID=Effect.Famished.Details]#1/switch[Name=IsWilted]#1/case[Value=true]#1/p[]#2/text()", "new": "-10% to natural healing rate"}
+{"family": "templates", "key": "templates/template[ID=Effect.Famished.Details]#1/switch[Name=IsWilted]#1/default[]#1/p[]#1/text()", "new": "-10 Quickness"}
+{"family": "templates", "key": "templates/template[ID=Effect.Flagging.Details]#1/p[]#1/text()", "new": "Will fall asleep soon."}
+{"family": "templates", "key": "templates/template[ID=Effect.Flying.Details]#1/p[]#1/text()", "new": "Can't be attacked in melee by non-flying creatures."}
+{"family": "templates", "key": "templates/template[ID=Effect.Flying.Details]#1/p[]#2/text()", "new": "Isn't affected by terrain."}
+{"family": "templates", "key": "templates/template[ID=Effect.Frenzied.Details]#1/p[]#1/text()", "new": "More likely to attack things."}
+{"family": "templates", "key": "templates/template[ID=Effect.Frenzied.Details]#1/switch[Name=BerserkOnDealDamage]#1/case[Value=true]#1/p[]#1/text()", "new": "Will go berserk the next time <gametext>=subject.they= =subject.verb:deal=</gametext> damage in combat."}
+{"family": "templates", "key": "templates/template[ID=Effect.Frenzied.Details]#1/switch[Name=PreferBleedingTarget]#1/case[Value=true]#1/p[]#1/text()", "new": "Will prefer to attack creatures who are bleeding."}
+{"family": "templates", "key": "templates/template[ID=Effect.Frenzied.Details]#1/switch[Name=QuicknessBonus]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"QuicknessBonus\" Filters=\"signed\" /> Quickness"}
+{"family": "templates", "key": "templates/template[ID=Effect.Frozen.Details]#1/p[]#1/text()", "new": "Can't take physical actions."}
+{"family": "templates", "key": "templates/template[ID=Effect.FungalVisionary.Details]#1/p[]#1/text()", "new": "-60 Quickness"}
+{"family": "templates", "key": "templates/template[ID=Effect.FungalVisionary.Details]#1/p[]#2/text()", "new": "Can see into dimensions half a step over."}
+{"family": "templates", "key": "templates/template[ID=Effect.GeometricHeal.Details]#1/p[]#1/stat[Name=Duration]#1/@Unit", "new": "▶turn"}
+{"family": "templates", "key": "templates/template[ID=Effect.GeometricHeal.Details]#1/p[]#1/text()", "new": "Recovering <stat Name=\"TotalHeal\" /> hit points over <stat Name=\"Duration\" Unit=\"▶turn\" />."}
+{"family": "templates", "key": "templates/template[ID=Effect.Greased.Details]#1/p[]#1/text()", "new": "Can walk over webs without getting stuck."}
+{"family": "templates", "key": "templates/template[ID=Effect.Hampered.Details]#1/p[]#1/text()", "new": "<stat Name=\"MoveSpeedChange\" Filters=\"signed\" /> move speed for wielding a heavy weapon."}
+{"family": "templates", "key": "templates/template[ID=Effect.Healing.Details]#1/p[]#1/text()", "new": "5% HP healed per turn."}
+{"family": "templates", "key": "templates/template[ID=Effect.Healing.Details]#1/p[]#2/text()", "new": "Stops healing if another action is taken or damage is taken."}
+{"family": "templates", "key": "templates/template[ID=Effect.Hobbled.Details]#1/p[]#1/text()", "new": "-50% Move Speed"}
+{"family": "templates", "key": "templates/template[ID=Effect.Hooked.Details]#1/p[]#1/text()", "new": "Is being dragged."}
+{"family": "templates", "key": "templates/template[ID=Effect.Hooked.Details]#1/p[]#2/text()", "new": "Can't move without breaking free first."}
+{"family": "templates", "key": "templates/template[ID=Effect.Ill.Details]#1/p[]#1/text()", "new": "Doesn't heal hit points naturally."}
+{"family": "templates", "key": "templates/template[ID=Effect.Ill.Details]#1/p[]#2/text()", "new": "External healing is only half as effective."}
+{"family": "templates", "key": "templates/template[ID=Effect.Immobilized.Details]#1/p[]#1/text()", "new": "Can't move or stand up."}
+{"family": "templates", "key": "templates/template[ID=Effect.Incommunicado.Details]#1/p[]#1/text()", "new": "Doesn't know how to rejoin leader."}
+{"family": "templates", "key": "templates/template[ID=Effect.Interdicted.Details]#1/p[]#1/text()", "new": "-10 Move Speed"}
+{"family": "templates", "key": "templates/template[ID=Effect.IrisdualCallow.Details]#1/switch[Name=AVShift]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"AVShift\" Filters=\"signed\" /> <gametext>=statistics[AV].title=</gametext>"}
+{"family": "templates", "key": "templates/template[ID=Effect.IrisdualCallow.Details]#1/switch[Name=AcidResistanceShift]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"AcidResistanceShift\" Filters=\"signed\" /> <gametext>=statistics[AcidResistance].title=</gametext>"}
+{"family": "templates", "key": "templates/template[ID=Effect.IrisdualCallow.Details]#1/switch[Name=ColdResistanceShift]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"ColdResistanceShift\" Filters=\"signed\" /> <gametext>=statistics[ColdResistance].title=</gametext>"}
+{"family": "templates", "key": "templates/template[ID=Effect.IrisdualCallow.Details]#1/switch[Name=DVShift]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"DVShift\" Filters=\"signed\" /> <gametext>=statistics[DV].title=</gametext>"}
+{"family": "templates", "key": "templates/template[ID=Effect.IrisdualCallow.Details]#1/switch[Name=ElectricResistanceShift]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"ElectricResistanceShift\" Filters=\"signed\" /> <gametext>=statistics[ElectricResistance].title=</gametext>"}
+{"family": "templates", "key": "templates/template[ID=Effect.IrisdualCallow.Details]#1/switch[Name=HeatResistanceShift]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"HeatResistanceShift\" Filters=\"signed\" /> <gametext>=statistics[HeatResistance].title=</gametext>"}
+{"family": "templates", "key": "templates/template[ID=Effect.IrisdualCallow.Details]#1/switch[Name=MAShift]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"MAShift\" Filters=\"signed\" /> <gametext>=statistics[MA].title=</gametext>"}
+{"family": "templates", "key": "templates/template[ID=Effect.IrisdualCallow.Details]#1/switch[Name=SpeedShift]#1/default[]#1/p[]#1/text()", "new": "<stat Name=\"SpeedShift\" Filters=\"signed\" /> <gametext>=statistics[Speed].title=</gametext>"}

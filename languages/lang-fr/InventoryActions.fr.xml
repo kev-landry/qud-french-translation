@@ -329,7 +329,7 @@
     <key>a</key>
   </inventoryAction>
   <inventoryAction Name="DeployInfrastructure">
-    <display>déploiement=deployNoun|spaceBefore=</display>
+    <display>déploiement =deployNoun=</display>
     <key>y</key>
   </inventoryAction>
   <inventoryAction Name="FlipBeam">

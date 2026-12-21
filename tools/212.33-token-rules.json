@@ -1,0 +1,15 @@
+{
+  "Ability Bar target details": {"{{C|{{{{B|": "{{C|{{B|"},
+  "ActivePart AddStatusSummary (composer)": {"(=statusSummary=)": "=statusSummary|addParens="},
+  "Conversation DynamicVillageMayor.Welcome.Text": {"*villageName*": "=village.name="},
+  "IntroTutorial embarkIntroText": {"30 Kisu Ux": "=day= =month="},
+  "Ironshank Effect Remove Accomplishment Gospel": {"=player.reflexive ": "=player.reflexive= "},
+  "RandomAltarBaetyl Bestowal Item Name (namedRuin)": {
+    "=spice:elements.$element.adjectives.!random=": "=spice:elements.$element.adjectives.!random|title=",
+    "=spice:itemTypes.$itemType.!random=": "=spice:itemTypes.$itemType.!random|title="
+  },
+  "Stopsvaalinn Success Other": {"=subject.the= =subject.shortname=": "=subject.the.name="},
+  "XRLUITradeUI PoorTrader": {"=trader.T= =trader.verb:don't=": "=trader.Does:don't|strip="},
+  "XRLUITradeUI Recharge Cost": {"=object.isplural:one of :==object.indicativeDistal=": "=object.ifPluralOrStack:one of those:that="},
+  "XRLUITradeUI TooPoor For Recharge": {"=object.isplural:one of :==object.indicativeDistal=": "=object.ifPluralOrStack:one of those:that="}
+}
