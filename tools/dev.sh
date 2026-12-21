@@ -5,6 +5,7 @@
 #   tools/dev.sh export [SHA]  cache the pinned English export or a specific revision
 #   tools/dev.sh check       check syntax, grammar and route tests, tables and route rules against the baseline
 #   tools/dev.sh install     check syntax, then copy the mod into the game's Mods folder
+#   tools/dev.sh package     run checks and stage a versioned folder under .translation-cache
 #   tools/dev.sh smoke       compile the mod's C# sources against the game assemblies
 #   tools/dev.sh run         start the game through Steam
 #   tools/dev.sh log [-f]    show what the game logged about the mod (-f: follow)
@@ -32,7 +33,7 @@ QUD_DIR="${QUD_DIR:-$HOME/.local/share/Steam/steamapps/common/Caves of Qud}"
 QUD_DATA_DIR="${QUD_DATA_DIR:-$HOME/.config/unity3d/Freehold Games/CavesOfQud}"
 MANAGED="$QUD_DIR/CoQ_Data/Managed"
 MODS_DIR="$QUD_DATA_DIR/Mods"
-DEV_NAME="CoQ-fr-dev"
+DEV_NAME="QudFR-dev"
 TARGET="$MODS_DIR/$DEV_NAME"
 BUILD_DIR="$ROOT/.translation-cache/runtime-build"   # already ignored by git
 STEAM_APP_ID=333640
@@ -42,7 +43,7 @@ say()  { printf '%s\n' "$*"; }
 fail() { printf 'Error: %s\n' "$*" >&2; exit 1; }
 
 mod_id() {
-  python3 -I -c 'import json,sys; print(json.load(open(sys.argv[1], encoding="utf-8-sig"))["id"])' "$ROOT/manifest.json"
+  python3 -I -c 'import json,sys; print(json.load(open(sys.argv[1], encoding="utf-8-sig"))["id"])' "${1:-$ROOT}/manifest.json"
 }
 
 # The Roslyn compiler shipped with the .NET SDK; empty when only the runtime is installed.
@@ -76,51 +77,7 @@ cmd_export() {
 }
 
 check_syntax() {
-  python3 -I - "$ROOT" <<'PY'
-import json, re, sys, pathlib
-import xml.etree.ElementTree as ET
-
-root = pathlib.Path(sys.argv[1])
-errors = []
-xml_files = sorted((root / "languages").rglob("*.xml"))
-for path in xml_files:
-    try:
-        ET.parse(path)
-    except ET.ParseError as error:
-        errors.append(f"{path.relative_to(root)} : invalid XML ({error})")
-json_files = [root / "manifest.json"]
-json_files += sorted((root / "languages").rglob("*.jsonc"))
-for path in json_files:
-    if not path.exists():
-        errors.append(f"{path.relative_to(root)} : missing file")
-        continue
-    text = path.read_text(encoding="utf-8-sig")
-    if path.suffix == ".jsonc":
-        # Drop whole-line comments only; the game accepts them in .jsonc files.
-        text = re.sub(r"^\s*//.*$", "", text, flags=re.M)
-    try:
-        json.loads(text)
-    except json.JSONDecodeError as error:
-        errors.append(f"{path.relative_to(root)} : invalid JSON ({error})")
-# Data files read by the mod's code: the C# tests check their content.
-data = root / "languages/lang-fr"
-data_files = sorted((data / "GRAMMAR").glob("*.tsv")) + sorted((data / "ROUTES").glob("*.tsv"))
-for name in ("GRAMMAR/genders.tsv", "GRAMMAR/body-parts.tsv", "ROUTES/rules.tsv", "ROUTES/maps.tsv"):
-    if not (data / name).exists():
-        errors.append(f"languages/lang-fr/{name} : missing file")
-for path in data_files:
-    try:
-        path.read_text(encoding="utf-8")
-    except UnicodeDecodeError as error:
-        errors.append(f"{path.relative_to(root)} : not UTF-8 ({error})")
-# The game compiles the sources it finds in the mod folder: no binary is shipped.
-for path in sorted((root / "languages").rglob("*.dll")):
-    errors.append(f"{path.relative_to(root)} : binary in the mod folder")
-for line in errors:
-    print("  " + line)
-print(f"Check: {len(xml_files)} XML, {len(json_files)} JSON, {len(data_files)} TSV, {len(errors)} error(s).")
-sys.exit(1 if errors else 0)
-PY
+  python3 -I "$ROOT/tools/mod_payload.py"
 }
 
 # French grammar tests and route test cases (tests/routes.tsv), run without the game.
@@ -149,14 +106,23 @@ cmd_check() {
 }
 
 cmd_install() {
+  local legacy="$MODS_DIR/CoQ-fr-dev"
   command -v rsync >/dev/null || fail "rsync is required to install the mod."
   [ -d "$QUD_DATA_DIR" ] || fail "game data directory not found: $QUD_DATA_DIR (start the game once, or set QUD_DATA_DIR)."
   check_syntax || fail "check failed, nothing was copied."
+  [ ! -L "$TARGET" ] && [ ! -L "$TARGET/languages" ] || fail "refusing to install through a symbolic link."
+  if [ -e "$legacy" ]; then
+    [ ! -e "$TARGET" ] || fail "both $legacy and $TARGET exist; keep only one development copy."
+    [ -d "$legacy" ] && [ ! -L "$legacy" ] && [ ! -L "$legacy/languages" ] &&
+      [ "$(mod_id "$legacy")" = "$(mod_id)" ] || fail "cannot verify the old development copy: $legacy"
+    mv -T -- "$legacy" "$TARGET"
+    say "Renamed development copy: $legacy -> $TARGET"
+  fi
   mkdir -p "$TARGET"
   # Only the mod payload is copied: the game compiles every .cs file it finds in a
   # mod folder, so the repository root must never be used as the mod folder.
-  rsync -a --delete "$ROOT/manifest.json" "$TARGET/"
-  rsync -a --delete "$ROOT/languages/" "$TARGET/languages/"
+  rsync -ac "$ROOT/manifest.json" "$TARGET/"
+  rsync -ac --delete "$ROOT/languages/" "$TARGET/languages/"
   say "Mod copied to: $TARGET"
   say "Tables only changed: use the 'reload' wish in game. C# or data files changed: restart the game."
 }
@@ -203,7 +169,7 @@ cmd_run() {
 
 cmd_log() {
   local player="$QUD_DATA_DIR/Player.log" build="$QUD_DATA_DIR/build_log.txt"
-  local filter='\[QudFR\]|MODWARN|MODERROR|String table miss|coq-french|CoQ-fr-dev|error CS|Exception|failed test'
+  local filter='\[QudFR\]|MODWARN|MODERROR|String table miss|coq-french|QudFR-dev|CoQ-fr-dev|error CS|Exception|failed test'
   # One line per sentence in debug mode: they have their own command (routes).
   local noise='\[QudFR\] Route (applied|unmatched) '
   if [ "${1:-}" = "-f" ]; then
@@ -214,9 +180,7 @@ cmd_log() {
   if [ -f "$build" ]; then
     say "== Mod compilation ($build) =="
     # Section of the build log about this mod, up to the next mod or the load order.
-    awk 'BEGIN{IGNORECASE=1} /^.*=== .*(TRADUCTION FRAN|COQ-FR|FRENCH).* ===/{on=1} on&&/==== FINAL LOAD ORDER ====/{on=0} on' "$build" | tail -n 40
-    # The game applies the Harmony patches of the mods after compiling them all.
-    grep -A1 -E 'Harmony patches' "$build" | tail -n 6 || true
+    awk '/ ===+ / {on=($0 ~ /=== .*(TRADUCTION FRAN|COQ-FR|FRENCH).* ===/)} on || /: coqfrenchtranslation$/' "$build"
   else
     say "No $build yet."
   fi
@@ -401,6 +365,7 @@ case "${1:-status}" in
   status)    cmd_status ;;
   export)    shift; cmd_export "$@" ;;
   check)     cmd_check ;;
+  package)   cmd_check; python3 -I "$ROOT/tools/mod_payload.py" package ;;
   smoke)     cmd_smoke ;;
   install)   cmd_install ;;
   run)       cmd_run ;;

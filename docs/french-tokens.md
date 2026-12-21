@@ -187,7 +187,7 @@ tables that have no form yet are listed in `translations/todo/possessives.jsonl`
 
 ## What the checks accept
 
-`tools/dev.sh check` (T1) and `tools/Validate-Mod.ps1` compare the tokens of a
+`tools/dev.sh check` (T1) compares the tokens of a
 translation with those of the English source. Besides `|le`, `|de` and `|au`, they
 accept the differences listed in `tools/token-equivalences.json`:
 

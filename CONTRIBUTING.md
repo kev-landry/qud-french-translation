@@ -1,18 +1,19 @@
-# Contribuer à la traduction française
+# Contribuer à Qud en français
 
 Merci de vouloir améliorer la traduction ! Il y a deux façons de participer,
 choisissez celle qui vous convient.
 
 ## 1. Signaler un problème (aucune connaissance technique requise)
 
-Ouvrez une **Issue** en choisissant le formulaire :
+Les signalements sont désactivés pour le moment. Une fois les **Issues** activées,
+vous pourrez choisir le formulaire :
 
-- [**Erreur de traduction**](https://github.com/YiffyC/CoQ-fr/issues/new?template=erreur-traduction.yml) :
+- [**Erreur de traduction**](https://github.com/kev-landry/qud-french-translation/issues/new?template=erreur-traduction.yml) :
   faute, contresens, tournure maladroite, texte resté en anglais ;
-- [**Bug du mod**](https://github.com/YiffyC/CoQ-fr/issues/new?template=bug.yml) :
+- [**Bug du mod**](https://github.com/kev-landry/qud-french-translation/issues/new?template=bug.yml) :
   texte cassé, variable affichée telle quelle (`=subject.the=`), plantage, affichage incorrect.
 
-Pensez à vérifier la [liste des signalements](https://github.com/YiffyC/CoQ-fr/issues)
+Pensez à vérifier la [liste des signalements](https://github.com/kev-landry/qud-french-translation/issues)
 pour éviter les doublons.
 
 Le plus utile : le **texte anglais d’origine** si vous le connaissez, le texte
@@ -123,16 +124,12 @@ un adjectif, et un possessif seul précise la forme du nom qui suit
 
 ## Vérification automatique
 
-Chaque PR lance `tools/Validate-Mod.ps1` et `tools/dev.sh check`, qui contrôlent
-notamment les fichiers XML et les variables `=...=`. Si la coche est rouge,
-cliquez sur *Details* pour voir l’erreur, corrigez-la dans la même PR et la
-vérification se relance seule.
+Chaque PR lance automatiquement `tools/dev.sh package` sous Linux. Cette commande
+exécute d’abord `tools/dev.sh check` pour vérifier notamment les fichiers XML et
+les jetons de traduction. En cas d’échec, cliquez sur *Details* pour voir l’erreur.
 
-Pour lancer le contrôle en local (Windows) :
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\tools\Validate-Mod.ps1
-```
+Consultez le [guide d’empaquetage](docs/releasing.md) pour connaître la liste
+des fichiers du mod et savoir comment l’installer en local.
 
 ### Vérifier une traduction sous Linux
 

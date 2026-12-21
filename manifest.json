@@ -1,9 +1,12 @@
 {
   "id": "coq-french-translation",
-  "title": "Caves of Qud – Traduction française",
-  "description": "Traduction communautaire française complète pour la branche lang-experimental de Caves of Qud.",
+  "title": "Caves of Qud — Traduction française (French Translation)",
+  "description": "Qud en français — Traduction française communautaire pour la branche lang-experimental de Caves of Qud.",
   "version": "0.8.1",
   "author": "ycpk",
   "tags": "Beta,Resource,Script,Localization,French,Translation",
-  "previewImage": "preview.png"
+  "Directories": [
+    { "Paths": ["languages/registry"] },
+    { "Paths": ["languages/lang-fr"], "Languages": ["fr"] }
+  ]
 }

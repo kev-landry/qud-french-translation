@@ -1,21 +1,42 @@
 # Changelog
 
+## Unreleased
+
+- Rename the project to Qud en français. Use `QudFR` for manual installs,
+  `QudFR-dev` for development and `QudFR-<version>` for local packages.
+- Resync French tables with `lang-experimental` 2.0.212.33. Some strings and
+  tables are still missing, including `DamageTypes`.
+- Add a French language provider, grammar data and tested rules for messages
+  and equipment slots. The game compiles the sources; no DLL is included.
+- Load scripts, tables and chronicle fragments only in French. Keep French
+  selectable from the English menu. Restart and start a new game after switching.
+- Add local packaging and run the same checks on Linux and in CI.
+
 ## 0.8.0
 
-- Grosse passe de relecture sur les dialogues, le tutoriel, les quêtes et les textes du monde : phrasé beaucoup plus naturel, moins de tournures calquées sur l'anglais.
-- Correction d'un bug de genre grammatical (le gardien Yrame → la gardienne Yrame).
-- **Correctif important** : un attribut technique du moteur de grammaire du jeu (`massNoun`/`Proper`) avait été traduit par erreur ("vrai" au lieu de "true"), ce qui pouvait perturber l'accord des noms communs/propres pour de nombreux objets. Corrigé sur l'ensemble des fichiers.
+- Revised dialogue, tutorial text, quests and world descriptions to replace
+  literal translations with more natural French phrasing.
+- Corrected the grammatical gender of Yrame’s title (« le gardien Yrame » →
+  « la gardienne Yrame »).
+- **Important fix:** Restored `true` wherever it had been translated as `vrai`
+  in the `massNoun` and `Proper` attributes. The translated values could disrupt
+  grammatical agreement for many object names.
 
 ## 0.7.0
 
-- Ajout de l'image de présentation du mod.
-- Modes de jeu renommés en français (« Jeu de rôle », « Run quotidienne »).
-- Correction de plusieurs répliques et noms de créatures corrompus par les passes de traduction automatique précédentes (texte halluciné remplaçant des noms propres ou des répliques courtes).
-- Nouvelles règles pour traduire des messages construits par le jeu et absents des fichiers de langue (rituel de l'eau, recette de cuisine).
+- Added a preview image for the mod.
+- Renamed game modes in French (« Jeu de rôle », « Run quotidienne »).
+- Fixed several creature names and short lines of dialogue that earlier machine
+  translations had replaced with unrelated text.
+- Added rules for water ritual and cooking recipe messages that the game
+  generates in code rather than reading from language files.
 
-## 0.6.0 et antérieures
+## 0.6.0 and earlier
 
-- Traduction complète des 40 tables XML officielles (~25 500 valeurs) et des 5 770 fragments de chroniques procédurales.
-- Système de génération procédurale des noms propres corrigé (fragments phonétiques qui étaient traduits en phrases absurdes).
-- Glossaire terminologique pour les termes propres à Qud.
-- Module de traduction des messages construits par le code du jeu (combat, réputation...).
+- Translated all 40 official XML tables (about 25,500 values) and all 5,770
+  fragments used to generate chronicles.
+- Fixed procedural name generation by restoring phonetic fragments that had
+  been translated into nonsensical phrases.
+- Added a glossary of terms specific to Qud.
+- Added a module to translate messages generated in code, including combat
+  and reputation updates.

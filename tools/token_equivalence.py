@@ -1,7 +1,7 @@
 """Canonical form of a text token, for comparing a translation with its English source.
 
 The differences a French translation may have with the source are described in
-tools/token-equivalences.json; tools/Validate-Mod.ps1 reads the same file. Two tokens
+tools/token-equivalences.json. Two tokens
 are equivalent when their canonical forms are equal:
 
   =subject.Does:miss=          =subject.Does:*=

@@ -11,7 +11,16 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          fetch-depth: 0
           persist-credentials: false
+      - name: Flag changes that need maintainer review
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if ! git diff --quiet "$BASE" HEAD -- .github tools manifest.json languages/registry languages/lang-fr/{CODE,ROUTES,GRAMMAR,HistorySpice.jsonc} LICENSE CREDITS.md; then
+            echo '::warning::Review changes to mod loading, scripts, data files, licensing or CI.'
+          fi
       - uses: actions/setup-python@v7
         with:
           python-version: '3.14'
@@ -20,5 +29,5 @@ jobs:
           dotnet-version: '10.0.x'
       - name: Fetch pinned English export
         run: tools/dev.sh export
-      - name: Check tables, grammar and route tests, route rules
-        run: tools/dev.sh check
+      - name: Check tables, run tests and stage the local package
+        run: tools/dev.sh package

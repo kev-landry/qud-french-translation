@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks that tools/Validate-Mod.ps1 does not perform, runnable without the game.
+"""Table and route checks, runnable without the game.
 
   T1  token multiset parity between a string ID (English source) and its value,
       including adjacent tokens such as =article|spaceAfter==name=; one French
@@ -47,7 +47,6 @@ BOOLEAN = {"true", "false"}
 # Post-processors that only exist in French (VariableReplacers.fr.cs): a translation
 # may add one of them to a token, as in =object.the.name|de=. Two on the same token
 # would apply one after the other ("à du fouilleur") and are reported.
-# tools/Validate-Mod.ps1 applies the same rule.
 FRENCH_POSTPROCESSORS = re.compile(r"\|(?:le|de|au)(?=[|=])")
 TOKEN_RULES = load_rules()
 # Read by the French language provider. The game looks the attribute up under this
@@ -162,11 +161,15 @@ def source_tokens(value):
     return [canonical(token, TOKEN_RULES) for token in tokens if not is_french_only(token, TOKEN_RULES)]
 
 
+def stray_delimiter(text):
+    """An extra '=' touches a token; adjacent tokens like =a==b= are valid."""
+    literals = TOKEN.split(text)
+    return any(s.endswith('=') for s in literals[:-1]) or any(s.startswith('=') for s in literals[1:])
+
+
 def check_strings(export, lang, findings):
     exported = string_keys(export.get("strings", []))
     for name, context, ident, value in string_entries(lang.get("strings", [])):
-        if not value.strip():
-            continue
         location = {"file": name, "context": context, "id": ident}
         source = Counter(ident_tokens(ident))
         tokens = source_tokens(value)
@@ -174,6 +177,10 @@ def check_strings(export, lang, findings):
         if source != target:
             findings["T1"].append({**location, "missing": sorted((source - target).elements()),
                                    "extra": sorted((target - source).elements())})
+        elif tokens and stray_delimiter(value) and not stray_delimiter(ident):
+            findings["T1"].append({**location, "extra": ["="]})
+        elif not value.strip():
+            continue
         elif ident_tokens(ident) == tokens and glue(ident) != glue(value) \
                 and any(g == "" for g in glue(ident)):
             findings["T2"].append({**location, "value": value})

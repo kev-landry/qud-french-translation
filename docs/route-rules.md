@@ -27,9 +27,11 @@ mod: the mod ships no binary.
 | `Landmark` | directions to a place, in the journal | `LoreGenerator.GenerateLandmarkDirectionsTo(string, bool)` |
 | (body parts) | name of a body part or equipment slot | `BodyPart.GetCardinalName`, `GetOrdinalName`, `GetCardinalDescription`, `GetOrdinalDescription` |
 
-Nothing is rewritten unless French is the active language.
+The manifest includes `languages/lang-fr` only for French. In English the game
+loads only `languages/registry` from this mod: no scripts or patches. The
+runtime guard also skips rewriting whenever French is inactive.
 
-When the game loads the mod, each patch class writes one line to `Player.log`
+When the game loads the mod in French, each patch class writes one line to `Player.log`
 (`tools/dev.sh log`):
 
 ```text

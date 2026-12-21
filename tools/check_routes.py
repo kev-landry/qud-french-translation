@@ -66,6 +66,8 @@ def read_rules(path):
         if len(fields) != 4 or not all(fields):
             raise ValueError(f"{path.name}:{number}: expected 4 non-empty tab-separated fields")
         rules.append((fields[0], {route.strip() for route in fields[1].split(",")}, fields[2], fields[3]))
+    if not rules:
+        raise ValueError(f"{path}: expected at least one route rule")
     return rules
 
 
@@ -87,9 +89,9 @@ def check_routes(path, findings):
     seen = set()
     earlier = defaultdict(list)
     for name, routes, source, _ in read_rules(path):
-        if name in seen:
+        if name.casefold() in seen:
             raise ValueError(f"duplicate rule: {name}")
-        seen.add(name)
+        seen.add(name.casefold())
         for route in sorted(routes - ROUTES):
             findings["R1"].append({"rule": name, "route": route})
 
