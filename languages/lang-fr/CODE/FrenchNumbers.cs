@@ -48,6 +48,25 @@ namespace LanguagesOfQudFrench
             return number == 0 ? "aucun" : Cardinal(number);
         }
 
+        /// <summary>
+        /// The cardinal before a noun of the given gender: a final "un" agrees with a
+        /// feminine noun ("une portion", "vingt et une portions").
+        /// </summary>
+        public static string Cardinal(long number, FrenchGender gender)
+        {
+            return Cardinal(number, gender == FrenchGender.Feminine);
+        }
+
+        /// <summary>
+        /// Same as <see cref="Cardinal(long, FrenchGender)"/>, but "aucun" or
+        /// "aucune" for zero.
+        /// </summary>
+        public static string CardinalNo(long number, FrenchGender gender)
+        {
+            if (number != 0) return Cardinal(number, gender);
+            return gender == FrenchGender.Feminine ? "aucune" : "aucun";
+        }
+
         /// <summary>1: "premier", 2: "deuxième", 21: "vingt et unième", 80: "quatre-vingtième".</summary>
         public static string Ordinal(long number)
         {

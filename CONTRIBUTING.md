@@ -46,6 +46,7 @@ Une vérification automatique se lance, puis un mainteneur relit et fusionne.
 | Chroniques procédurales (histoire des sultans) | `HistorySpice.jsonc` |
 | Factions | `Factions.fr.xml` |
 | Genre des noms, élisions (« le hibou », « l’homme ») | `GRAMMAR/genders.tsv`, `GRAMMAR/elision.tsv` |
+| Conjugaison, pluriels, féminins irréguliers | `GRAMMAR/verbs.tsv`, `GRAMMAR/english-verbs.tsv`, `GRAMMAR/plurals.tsv`, `GRAMMAR/adjectives.tsv` |
 
 Astuce : cherchez un morceau du texte que vous voyez en jeu avec la recherche
 GitHub (en haut à gauche, *Search this repository*).
@@ -58,7 +59,10 @@ GitHub (en haut à gauche, *Search this repository*).
   de clé. Seul le texte entre les balises (ou l’attribut `Value`) se traduit.
 - Gardez **à l’identique** toutes les variables entre signes égal :
   `=subject.the=`, `=level=`, `=object.name=`… Vous pouvez les déplacer dans
-  la phrase, pas les traduire ni les supprimer.
+  la phrase, pas les traduire ni les supprimer. Exception : le verbe des jetons
+  de verbe et le mot des jetons de pluriel s’écrivent en français
+  (`=subject.Does:vous manquer=`, `=n.pluralize:point=`), voir
+  [les jetons français](docs/french-tokens.md).
 - Gardez les codes couleur : `{{W|texte}}`, `&amp;C`, `&amp;y`, `^k`…
   On traduit le texte à l’intérieur de `{{W|...}}`, pas la lettre.
 - Dans `Naming.fr.xml`, ne touchez pas aux fragments `prefix`, `infix` et
@@ -86,6 +90,14 @@ Le jeu ajoute lui-même l’article devant le nom d’un objet ou d’une créat
   donne « au fouilleur », « à la hache », « aux fouilleurs ». Un seul des deux
   par jeton. Après un article partitif, `|de` le remplace : « du sable » devient
   « de sable ».
+
+**Verbes, pluriels et possessifs**
+
+Voir [les jetons français](docs/french-tokens.md) : le jeton de verbe prend un
+infinitif français qu’il conjugue (`=subject.Does:se glisser=` donne « Le
+fouilleur se glisse », « Vous vous glissez »), `=subject.agree:étourdi=` accorde
+un adjectif, et un possessif seul précise la forme du nom qui suit
+(`=subject.its:f= main` donne « sa main »).
 
 **Cohérence**
 

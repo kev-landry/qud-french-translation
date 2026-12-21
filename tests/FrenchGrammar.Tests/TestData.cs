@@ -12,5 +12,19 @@ namespace LanguagesOfQudFrench.Tests
         public static readonly List<string> Errors = new List<string>();
 
         public static readonly FrenchLexicon Lexicon = FrenchLexicon.Load(Directory, Errors);
+
+        /// <summary>The mod's translation tables, found from the test assembly up to the repository.</summary>
+        public static string TablesDirectory
+        {
+            get
+            {
+                for (DirectoryInfo dir = new DirectoryInfo(AppContext.BaseDirectory); dir != null; dir = dir.Parent)
+                {
+                    string tables = Path.Combine(dir.FullName, "languages", "lang-fr");
+                    if (System.IO.Directory.Exists(tables)) return tables;
+                }
+                throw new DirectoryNotFoundException("languages/lang-fr not found above " + AppContext.BaseDirectory);
+            }
+        }
     }
 }

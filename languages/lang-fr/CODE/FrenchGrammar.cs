@@ -249,6 +249,60 @@ namespace LanguagesOfQudFrench
         }
 
         // ------------------------------------------------------------------
+        // Possessive determiners
+        // ------------------------------------------------------------------
+
+        /// <summary>
+        /// The possessive determiner, which agrees with the thing possessed:
+        ///   il, elle, iel   son, sa, ses      ("son épée": "sa" elides into "son")
+        ///   ils, elles      leur, leurs
+        ///   vous            votre, vos
+        /// Returned with its separator, like the articles: "son ".
+        /// </summary>
+        public static string PossessiveDeterminer(FrenchPerson possessor, FrenchGender gender, bool plural, bool elides)
+        {
+            switch (possessor)
+            {
+                case FrenchPerson.SecondPlural:
+                    return plural ? "vos " : "votre ";
+                case FrenchPerson.ThirdPlural:
+                    return plural ? "leurs " : "leur ";
+                default:
+                    if (plural) return "ses ";
+                    return gender == FrenchGender.Feminine && !elides ? "sa " : "son ";
+            }
+        }
+
+        /// <summary>
+        /// The possessor that a possessive determiner stands for: "votre" and "vos"
+        /// give the second person plural, "leur" and "leurs" the third person plural,
+        /// "son", "sa" and "ses" the third person singular. Case and a trailing space
+        /// are ignored. Returns false for any other word.
+        /// </summary>
+        public static bool TryGetPossessor(string determiner, out FrenchPerson possessor)
+        {
+            possessor = FrenchPerson.ThirdSingular;
+            if (determiner == null) return false;
+            switch (determiner.Trim().ToLowerInvariant())
+            {
+                case "son":
+                case "sa":
+                case "ses":
+                    return true;
+                case "leur":
+                case "leurs":
+                    possessor = FrenchPerson.ThirdPlural;
+                    return true;
+                case "votre":
+                case "vos":
+                    possessor = FrenchPerson.SecondPlural;
+                    return true;
+                default:
+                    return false;
+            }
+        }
+
+        // ------------------------------------------------------------------
         // Contractions
         // ------------------------------------------------------------------
 

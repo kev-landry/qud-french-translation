@@ -2,7 +2,7 @@
 <objects Lang="fr" Encoding="utf-8">
   <object Name="Preservable" Load="Merge">
     <part Name="Description" Short=""/>
-    <tag Name="CustomStackerDisplay" Value="{{y|[{{C|=number=}} =number.pluralize:serving=]}}"/>
+    <tag Name="CustomStackerDisplay" Value="{{y|[{{C|=number=}} =number.pluralize:portion=]}}"/>
     <xtagGrammar iArticle="" adjunctNoun="portion" massNoun="true"/>
   </object>
   <object Name="Raw Meat" Load="Merge">

@@ -17,6 +17,57 @@ $runtimeSourcePath = Join-Path $translationRoot 'CODE\FrenchRuntimePostprocessor
 $runtimePatternsPath = Join-Path $translationRoot 'COQFR\Patterns.json'
 $runtimeBootstrapPath = Join-Path $translationRoot 'COQFR\Bootstrap.cs'
 $runtimeAssemblyPath = Join-Path $translationRoot 'COQFR\COQFR.dll'
+$tokenRulesPath = Join-Path $PSScriptRoot 'token-equivalences.json'
+
+# Token differences a translation may have with its English source: same rules and
+# same file as tools/token_equivalence.py (T1 in tools/check_tables.py).
+$tokenRules = Get-Content -LiteralPath $tokenRulesPath -Raw -Encoding UTF8 | ConvertFrom-Json
+
+function Test-TokenKey([string]$Name, [object[]]$Keys) {
+  $segments = $Name.Split('.')
+  foreach ($key in $Keys) {
+    $keySegments = ([string]$key).Split('.')
+    if ($segments.Count -lt $keySegments.Count) { continue }
+    $tail = @($segments[($segments.Count - $keySegments.Count)..($segments.Count - 1)])
+    if ($tail[0].Length -gt 0) { $tail[0] = $tail[0].Substring(0, 1).ToLowerInvariant() + $tail[0].Substring(1) }
+    if (($tail -join '.') -ceq ($keySegments -join '.')) { return $true }
+  }
+  return $false
+}
+
+function Split-Token([string]$Token) {
+  $body = $Token.Substring(1, $Token.Length - 2)
+  $end = $body.IndexOfAny([char[]]':#|')
+  if ($end -lt 0) { $end = $body.Length }
+  $segments = @([regex]::Matches($body.Substring($end), '[:#|][^:#|]*') | ForEach-Object Value)
+  return @{ Name = $body.Substring(0, $end); Segments = $segments }
+}
+
+function Test-FrenchOnlyToken([string]$Token) {
+  return Test-TokenKey (Split-Token $Token).Name $tokenRules.french_only
+}
+
+function Get-CanonicalToken([string]$Token) {
+  $parts = Split-Token $Token
+  $segments = [System.Collections.Generic.List[string]]::new()
+  foreach ($segment in $parts.Segments) { $segments.Add($segment) }
+  # The token's own parameters: those before any post-processor.
+  $own = [System.Collections.Generic.List[int]]::new()
+  for ($i = 0; $i -lt $segments.Count; $i++) {
+    if ($segments[$i][0] -eq '|') { break }
+    if ($segments[$i][0] -eq ':') { $own.Add($i) }
+  }
+  if ((Test-TokenKey $parts.Name $tokenRules.free_parameters) -and -not (Test-TokenKey $parts.Name $tokenRules.not_free)) {
+    foreach ($i in $own) {
+      if ($segments[$i].Substring(1) -cnotin $tokenRules.flags) { $segments[$i] = ':*' }
+    }
+  }
+  elseif ((Test-TokenKey $parts.Name $tokenRules.possessive_forms.keys) -and $own.Count -eq 1 `
+      -and $segments[$own[0]].Substring(1) -cin $tokenRules.possessive_forms.forms) {
+    $segments.RemoveAt($own[0])
+  }
+  return '=' + $parts.Name + ($segments -join '') + '='
+}
 
 try {
   $manifest = Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -34,7 +85,7 @@ try {
   [xml]$languages = Get-Content -LiteralPath $languagesPath -Raw -Encoding UTF8
   $french = $languages.languages.lang | Where-Object { $_.Code -eq 'fr' }
   if (-not $french) {
-    $errors.Add('languages.xml : la langue fr n’est pas déclarée')
+    $errors.Add("languages.xml : la langue fr n’est pas déclarée")
   }
 }
 catch {
@@ -67,10 +118,13 @@ foreach ($file in $xmlFiles) {
       foreach ($node in $root.SelectNodes('string')) {
         $source = $node.GetAttribute('ID')
         $translation = if ($node.HasAttribute('Value')) { $node.GetAttribute('Value') } else { $node.InnerText }
-        $sourceTokens = [regex]::Matches($source, '(?<!=)=[A-Za-z^][^=]*?=(?!=)') | ForEach-Object Value | Sort-Object -Unique
+        $sourceTokens = [regex]::Matches($source, '(?<!=)=[A-Za-z^][^=]*?=(?!=)') | ForEach-Object { Get-CanonicalToken $_.Value } | Sort-Object -Unique
         # One French post-processor, |de or |au, may be added to a token: =object.the.name|de=.
-        # Same rule as T1 in tools/check_tables.py.
-        $translatedTokens = [regex]::Matches($translation, '(?<!=)=[A-Za-z^][^=]*?=(?!=)') | ForEach-Object { $frenchPostProcessor.Replace($_.Value, '', 1) } | Sort-Object -Unique
+        # Translated verb and plural parameters are allowed, see token-equivalences.json.
+        # Same rules as T1 in tools/check_tables.py.
+        $translatedTokens = [regex]::Matches($translation, '(?<!=)=[A-Za-z^][^=]*?=(?!=)') |
+          Where-Object { -not (Test-FrenchOnlyToken $_.Value) } |
+          ForEach-Object { Get-CanonicalToken $frenchPostProcessor.Replace($_.Value, '', 1) } | Sort-Object -Unique
         foreach ($token in $sourceTokens) {
           if ($token -notin $translatedTokens) {
             $errors.Add("$($file.Name) : jeton $token absent de la traduction de '$source'")

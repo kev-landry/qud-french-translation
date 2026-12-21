@@ -8,8 +8,14 @@ namespace LanguagesOfQudFrench
     /// Word-level grammar data, read from the tab-separated files of
     /// languages/lang-fr/GRAMMAR:
     ///
-    ///   genders.tsv   noun, then "m" or "f"
-    ///   elision.tsv   word, then "yes" or "no"
+    ///   genders.tsv          noun, then "m" or "f"
+    ///   elision.tsv          word, then "yes" or "no"
+    ///   plurals.tsv          singular, then plural
+    ///   adjectives.tsv       masculine, then feminine
+    ///   verbs.tsv            infinitive, then the present tense for "il", "ils" and
+    ///                        "vous", optionally followed by "exact"
+    ///   english-verbs.tsv    English verb, then French verb phrase
+    ///   english-adverbs.tsv  English adverb, then French adverb
     ///
     /// Lines starting with "#" and blank lines are ignored. Lookups ignore case.
     ///
@@ -20,6 +26,39 @@ namespace LanguagesOfQudFrench
     {
         public const string GendersFile = "genders.tsv";
         public const string ElisionFile = "elision.tsv";
+        public const string PluralsFile = "plurals.tsv";
+        public const string AdjectivesFile = "adjectives.tsv";
+        public const string VerbsFile = "verbs.tsv";
+        public const string EnglishVerbsFile = "english-verbs.tsv";
+        public const string EnglishAdverbsFile = "english-adverbs.tsv";
+
+        /// <summary>Every data file, in the order they are read.</summary>
+        public static readonly string[] Files =
+        {
+            GendersFile, ElisionFile, PluralsFile, AdjectivesFile, VerbsFile, EnglishVerbsFile, EnglishAdverbsFile,
+        };
+
+        /// <summary>The present tense of an irregular verb, or of a verb ending.</summary>
+        public sealed class VerbEntry
+        {
+            public readonly string Infinitive;
+
+            /// <summary>Forms for "il", "ils" and "vous", in <see cref="FrenchPerson"/> order.</summary>
+            public readonly string[] Forms;
+
+            /// <summary>
+            /// Whether the entry applies to this infinitive only. Otherwise it also
+            /// applies to the verbs that end with it: "venir" gives "devenir".
+            /// </summary>
+            public readonly bool Exact;
+
+            public VerbEntry(string infinitive, string[] forms, bool exact)
+            {
+                Infinitive = infinitive;
+                Forms = forms;
+                Exact = exact;
+            }
+        }
 
         private readonly Dictionary<string, FrenchGender> genders =
             new Dictionary<string, FrenchGender>(StringComparer.OrdinalIgnoreCase);
@@ -27,9 +66,34 @@ namespace LanguagesOfQudFrench
         private readonly Dictionary<string, bool> elisions =
             new Dictionary<string, bool>(StringComparer.OrdinalIgnoreCase);
 
+        private readonly Dictionary<string, string> plurals =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
+        private readonly Dictionary<string, string> feminines =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
+        private readonly Dictionary<string, VerbEntry> verbs =
+            new Dictionary<string, VerbEntry>(StringComparer.OrdinalIgnoreCase);
+
+        private readonly Dictionary<string, string> englishVerbs =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
+        private readonly Dictionary<string, string> englishAdverbs =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
         public int GenderCount { get { return genders.Count; } }
 
         public int ElisionCount { get { return elisions.Count; } }
+
+        public int PluralCount { get { return plurals.Count; } }
+
+        public int AdjectiveCount { get { return feminines.Count; } }
+
+        public int VerbCount { get { return verbs.Count; } }
+
+        public int EnglishVerbCount { get { return englishVerbs.Count; } }
+
+        public int EnglishAdverbCount { get { return englishAdverbs.Count; } }
 
         /// <summary>Gender of a noun, when it is listed.</summary>
         public bool TryGetGender(string noun, out FrenchGender gender)
@@ -47,43 +111,137 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
-        /// Reads both data files from <paramref name="directory"/>. A missing file or
+        /// Plural of a word that departs from the regular rules
+        /// (see <see cref="FrenchInflection.PluralOfWord"/>). An entry that ends with a
+        /// hyphen is the invariable first part of compound words ("lance-").
+        /// </summary>
+        public bool TryGetPlural(string singular, out string plural)
+        {
+            return plurals.TryGetValue(singular, out plural);
+        }
+
+        /// <summary>Feminine of an adjective or participle that departs from the regular rules.</summary>
+        public bool TryGetFeminine(string masculine, out string feminine)
+        {
+            return feminines.TryGetValue(masculine, out feminine);
+        }
+
+        /// <summary>The entry listed for this exact infinitive or ending.</summary>
+        public bool TryGetVerb(string infinitive, out VerbEntry entry)
+        {
+            return verbs.TryGetValue(infinitive, out entry);
+        }
+
+        /// <summary>The French verb phrase for an English verb ("miss" gives "manquer").</summary>
+        public bool TryGetEnglishVerb(string english, out string french)
+        {
+            return englishVerbs.TryGetValue(english, out french);
+        }
+
+        /// <summary>The French adverb for an English one ("already" gives "déjà").</summary>
+        public bool TryGetEnglishAdverb(string english, out string french)
+        {
+            return englishAdverbs.TryGetValue(english, out french);
+        }
+
+        /// <summary>
+        /// Reads all data files from <paramref name="directory"/>. A missing file or
         /// an invalid line is reported in <paramref name="errors"/> and skipped, so
         /// that one bad line never disables the rest of the data.
         /// </summary>
         public static FrenchLexicon Load(string directory, ICollection<string> errors)
         {
             FrenchLexicon lexicon = new FrenchLexicon();
-            lexicon.ReadFile(Path.Combine(directory, GendersFile), errors, lexicon.AddGender);
-            lexicon.ReadFile(Path.Combine(directory, ElisionFile), errors, lexicon.AddElision);
+            lexicon.ReadFile(Path.Combine(directory, GendersFile), errors, 2, 2, lexicon.AddGender);
+            lexicon.ReadFile(Path.Combine(directory, ElisionFile), errors, 2, 2, lexicon.AddElision);
+            lexicon.ReadFile(Path.Combine(directory, PluralsFile), errors, 2, 2, lexicon.AddPlural);
+            lexicon.ReadFile(Path.Combine(directory, AdjectivesFile), errors, 2, 2, lexicon.AddFeminine);
+            lexicon.ReadFile(Path.Combine(directory, VerbsFile), errors, 4, 5, lexicon.AddVerb);
+            lexicon.ReadFile(Path.Combine(directory, EnglishVerbsFile), errors, 2, 2, lexicon.AddEnglishVerb);
+            lexicon.ReadFile(Path.Combine(directory, EnglishAdverbsFile), errors, 2, 2, lexicon.AddEnglishAdverb);
             return lexicon;
         }
 
         /// <summary>Adds one "noun, gender" entry. Returns null, or the reason it is invalid.</summary>
-        public string AddGender(string noun, string value)
+        public string AddGender(string noun, string gender)
         {
-            FrenchGender gender;
-            if (value == "m") gender = FrenchGender.Masculine;
-            else if (value == "f") gender = FrenchGender.Feminine;
-            else return "expected \"m\" or \"f\", found \"" + value + "\"";
-            if (genders.ContainsKey(noun)) return "duplicate entry \"" + noun + "\"";
-            genders.Add(noun, gender);
-            return null;
+            return AddGender(new[] { noun, gender });
         }
 
         /// <summary>Adds one "word, elision" entry. Returns null, or the reason it is invalid.</summary>
-        public string AddElision(string word, string value)
+        public string AddElision(string word, string elision)
+        {
+            return AddElision(new[] { word, elision });
+        }
+
+        private string AddGender(string[] fields)
+        {
+            FrenchGender gender;
+            if (fields[1] == "m") gender = FrenchGender.Masculine;
+            else if (fields[1] == "f") gender = FrenchGender.Feminine;
+            else return "expected \"m\" or \"f\", found \"" + fields[1] + "\"";
+            return Add(genders, fields[0], gender);
+        }
+
+        private string AddElision(string[] fields)
         {
             bool elides;
-            if (value == "yes") elides = true;
-            else if (value == "no") elides = false;
-            else return "expected \"yes\" or \"no\", found \"" + value + "\"";
-            if (elisions.ContainsKey(word)) return "duplicate entry \"" + word + "\"";
-            elisions.Add(word, elides);
+            if (fields[1] == "yes") elides = true;
+            else if (fields[1] == "no") elides = false;
+            else return "expected \"yes\" or \"no\", found \"" + fields[1] + "\"";
+            return Add(elisions, fields[0], elides);
+        }
+
+        /// <summary>Adds one "singular, plural" entry. Returns null, or the reason it is invalid.</summary>
+        public string AddPlural(string[] fields)
+        {
+            if (fields[0].EndsWith("-", StringComparison.Ordinal) != fields[1].EndsWith("-", StringComparison.Ordinal))
+                return "a compound prefix ends with \"-\" in both columns";
+            return Add(plurals, fields[0], fields[1]);
+        }
+
+        /// <summary>Adds one "masculine, feminine" entry. Returns null, or the reason it is invalid.</summary>
+        public string AddFeminine(string[] fields)
+        {
+            return Add(feminines, fields[0], fields[1]);
+        }
+
+        /// <summary>
+        /// Adds one "infinitive, il, ils, vous [, exact]" entry. Returns null, or the
+        /// reason it is invalid.
+        /// </summary>
+        public string AddVerb(string[] fields)
+        {
+            bool exact = false;
+            if (fields.Length == 5)
+            {
+                if (fields[4] != "exact") return "expected \"exact\" or nothing in the fifth column, found \"" + fields[4] + "\"";
+                exact = true;
+            }
+            string[] forms = { fields[1], fields[2], fields[3] };
+            return Add(verbs, fields[0], new VerbEntry(fields[0], forms, exact));
+        }
+
+        /// <summary>Adds one "English verb, French verb phrase" entry. Returns null, or the reason it is invalid.</summary>
+        public string AddEnglishVerb(string[] fields)
+        {
+            return Add(englishVerbs, fields[0], fields[1]);
+        }
+
+        /// <summary>Adds one "English adverb, French adverb" entry. Returns null, or the reason it is invalid.</summary>
+        public string AddEnglishAdverb(string[] fields)
+        {
+            return Add(englishAdverbs, fields[0], fields[1]);
+        }
+
+        private static string Add<T>(Dictionary<string, T> map, string key, T value)
+        {
+            if (map.ContainsKey(key)) return "duplicate entry \"" + key + "\"";
+            map.Add(key, value);
             return null;
         }
 
-        private void ReadFile(string path, ICollection<string> errors, Func<string, string, string> add)
+        private void ReadFile(string path, ICollection<string> errors, int minFields, int maxFields, Func<string[], string> add)
         {
             string[] lines;
             try
@@ -107,9 +265,16 @@ namespace LanguagesOfQudFrench
                 string line = lines[i].Trim();
                 if (line.Length == 0 || line[0] == '#') continue;
                 string[] fields = line.Split('\t');
-                string problem = fields.Length == 2
-                    ? add(fields[0].Trim(), fields[1].Trim())
-                    : "expected two tab-separated fields";
+                for (int f = 0; f < fields.Length; f++) fields[f] = fields[f].Trim();
+                string problem;
+                if (fields.Length < minFields || fields.Length > maxFields)
+                    problem = minFields == maxFields
+                        ? "expected " + minFields + " tab-separated fields"
+                        : "expected " + minFields + " to " + maxFields + " tab-separated fields";
+                else if (Array.IndexOf(fields, "") >= 0)
+                    problem = "empty field";
+                else
+                    problem = add(fields);
                 if (problem != null) errors.Add(path + ":" + (i + 1) + ": " + problem);
             }
         }

@@ -97,10 +97,23 @@ namespace LanguagesOfQudFrench
         /// Where TranslatorBase would put an English possessive ("Mehmet's"), the
         /// object takes its own article and the possessor is handed back to
         /// <see cref="GameObjectDisplayName"/>, which writes it after the name.
+        ///
+        /// Where it would put the possessive determiner of a pronoun set ("son",
+        /// "votre"), the determiner is made to agree with the object possessed: "sa
+        /// dague", "son épée", "ses gants", "vos gants".
         /// </summary>
         public override string DefiniteArticle(DefiniteArticleParams Params)
         {
             string article = base.DefiniteArticle(Params);
+
+            FrenchPerson owner;
+            if (Params.UseAsDefault != null && FrenchGrammar.TryGetPossessor(Params.UseAsDefault, out owner)
+                && article == (Params.Capital ? Params.UseAsDefault.InitUpper() : Params.UseAsDefault) + " ")
+            {
+                // =subject.Its.item#item= passes the capitalised determiner of the pronoun set.
+                bool capital = Params.Capital || char.IsUpper(Params.UseAsDefault[0]);
+                return PossessiveDeterminer(owner, Params.Object, Params.Word, Params.AsIfKnown, Params.UsingAdjunctNoun, capital);
+            }
 
             PossessedName request = pending;
             string possessor;
@@ -178,24 +191,43 @@ namespace LanguagesOfQudFrench
             else
             {
                 FrenchGender gender;
-                bool declared = FrenchGrammarData.TryGetDeclaredGender(target, usingAdjunctNoun, out gender);
+                bool elides;
                 // "un" and "une" do not elide: with a declared gender the name is not needed.
-                bool elides = false;
-                if (!declared || kind != ArticleKind.Indefinite)
-                {
-                    // Callers that only want the article (=object.the=) do not pass the name.
-                    if (name == null)
-                        name = target.GetDisplayName(AsIfKnown: asIfKnown, Short: true);
-
-                    string firstWord = FrenchGrammar.FirstWord(name);
-                    if (!declared) gender = FrenchGrammarData.GenderOfNoun(target, firstWord, name, usingAdjunctNoun);
-                    if (kind != ArticleKind.Indefinite) elides = FrenchGrammar.WordElides(firstWord, FrenchGrammarData.Lexicon);
-                }
+                NounOf(target, name, asIfKnown, usingAdjunctNoun, kind != ArticleKind.Indefinite, out gender, out elides);
                 if (kind == ArticleKind.Definite) article = FrenchGrammar.DefiniteArticle(gender, false, elides);
                 else if (kind == ArticleKind.Indefinite) article = FrenchGrammar.IndefiniteArticle(gender, false);
                 else article = FrenchGrammar.PartitiveArticle(gender, false, elides);
             }
             return capital ? FrenchGrammar.Capitalize(article) : article;
+        }
+
+        private static string PossessiveDeterminer(FrenchPerson owner, GameObject target, string name, bool asIfKnown, bool usingAdjunctNoun, bool capital)
+        {
+            bool plural = !usingAdjunctNoun && target.GetPlurality(asIfKnown);
+            FrenchGender gender = FrenchGender.Masculine;
+            bool elides = false;
+            // Only "sa" depends on the noun: "sa dague", "son épée".
+            if (!plural && owner == FrenchPerson.ThirdSingular)
+                NounOf(target, name, asIfKnown, usingAdjunctNoun, true, out gender, out elides);
+            string determiner = FrenchGrammar.PossessiveDeterminer(owner, gender, plural, elides);
+            return capital ? FrenchGrammar.Capitalize(determiner) : determiner;
+        }
+
+        // Gender of the noun that names target, and whether that noun elides the
+        // article before it. The name is built only when needed.
+        private static void NounOf(GameObject target, string name, bool asIfKnown, bool usingAdjunctNoun, bool needElision, out FrenchGender gender, out bool elides)
+        {
+            bool declared = FrenchGrammarData.TryGetDeclaredGender(target, usingAdjunctNoun, out gender);
+            elides = false;
+            if (declared && !needElision) return;
+
+            // Callers that only want the article (=object.the=) do not pass the name.
+            if (name == null)
+                name = target.GetDisplayName(AsIfKnown: asIfKnown, Short: true);
+
+            string firstWord = FrenchGrammar.FirstWord(name);
+            if (!declared) gender = FrenchGrammarData.GenderOfNoun(target, firstWord, name, usingAdjunctNoun);
+            if (needElision) elides = FrenchGrammar.WordElides(firstWord, FrenchGrammarData.Lexicon);
         }
 
         // ------------------------------------------------------------------
@@ -220,8 +252,8 @@ namespace LanguagesOfQudFrench
         /// unchanged, so that its rules (adjunct noun, hidden objects) apply in its
         /// own order.
         ///
-        /// Possessive determiners ("votre", "son") are left to TranslatorBase, which
-        /// takes them from the pronoun sets.
+        /// Possessive determiners ("votre", "son") are taken by TranslatorBase from the
+        /// pronoun sets, and made to agree by <see cref="DefiniteArticle"/>.
         /// </summary>
         public override string GameObjectDisplayName(GameObject GO, out bool AdjunctNounActive, GameObjectDisplayNameParams Params)
         {
@@ -296,8 +328,9 @@ namespace LanguagesOfQudFrench
     }
 
     /// <summary>
-    /// Grammar data of the running game: the lexicon read from the mod folder, and the
-    /// gender of game objects.
+    /// Grammar data of the running game: the lexicon read from the mod folder, the
+    /// gender and grammatical person of game objects, and the conjugation of the verbs
+    /// that tokens pass.
     ///
     /// The gender of an object comes from, in this order:
     ///   1. its blueprint: &lt;xtagGrammar gender="m|f"/&gt; in the object tables, inherited
@@ -306,15 +339,20 @@ namespace LanguagesOfQudFrench
     ///   3. masculine. This case is written once per blueprint and noun to
     ///      Player.log, so that missing data can be listed (tools/dev.sh
     ///      gender-misses).
+    ///
+    /// A verb that cannot be conjugated is written once to Player.log too
+    /// (tools/dev.sh verb-misses).
     /// </summary>
     [HasModSensitiveStaticCache]
     public static class FrenchGrammarData
     {
         public const string LogPrefix = "[QudFR] ";
         public const string FallbackLogPrefix = LogPrefix + "Gender fallback: ";
+        public const string VerbFallbackLogPrefix = LogPrefix + "Verb fallback: ";
 
         private static readonly object Sync = new object();
         private static readonly HashSet<string> ReportedFallbacks = new HashSet<string>();
+        private static readonly HashSet<string> ReportedVerbs = new HashSet<string>();
         private static volatile FrenchLexicon lexicon;
 
         /// <summary>The lexicon, read from disk on first use.</summary>
@@ -343,6 +381,7 @@ namespace LanguagesOfQudFrench
             {
                 lexicon = null;
                 ReportedFallbacks.Clear();
+                ReportedVerbs.Clear();
             }
         }
 
@@ -375,6 +414,107 @@ namespace LanguagesOfQudFrench
             return FrenchGender.Masculine;
         }
 
+        /// <summary>
+        /// The person a verb agrees with when <paramref name="subject"/> is its
+        /// subject: the player is "vous", a plural object "ils", anything else "il".
+        /// The pseudo-plural of English ("they" for one person) does not exist in
+        /// French and is ignored.
+        /// </summary>
+        public static FrenchPerson PersonOf(GameObject subject, bool asIfKnown = false)
+        {
+            if (subject == null) return FrenchPerson.ThirdSingular;
+            if (subject.IsPlayer() && Grammar.AllowSecondPerson) return FrenchPerson.SecondPlural;
+            return subject.GetPlurality(asIfKnown) ? FrenchPerson.ThirdPlural : FrenchPerson.ThirdSingular;
+        }
+
+        /// <summary>The person of a noun given with its pronoun set.</summary>
+        public static FrenchPerson PersonOf(IPronounProvider pronouns)
+        {
+            return pronouns != null && pronouns.Plural ? FrenchPerson.ThirdPlural : FrenchPerson.ThirdSingular;
+        }
+
+        /// <summary>
+        /// Gender that an adjective or participle takes when it describes
+        /// <paramref name="subject"/>:
+        ///   - the player, and a proper name without a declared gender: the pronoun
+        ///     ("elle" gives the feminine);
+        ///   - anything else: the gender of the noun that names it ("la créature",
+        ///     "le fouilleur"), as for its article.
+        /// </summary>
+        public static FrenchGender GenderForAgreement(GameObject subject)
+        {
+            if (subject == null) return FrenchGender.Masculine;
+            FrenchGender gender;
+            bool player = subject.IsPlayer() && Grammar.AllowSecondPerson;
+            if (!player && TryGetDeclaredGender(subject, false, out gender)) return gender;
+            // The player's own pronouns, not the "vous" of the second person.
+            if (player || subject.HasProperName) return GenderOfPronouns(subject.GetPronounProvider(AllowSecondPerson: false));
+
+            string name = subject.GetDisplayName(Short: true);
+            return GenderOfNoun(subject, FrenchGrammar.FirstWord(name), name, false);
+        }
+
+        /// <summary>Feminine when the subject pronoun of the set is "elle" or "elles".</summary>
+        public static FrenchGender GenderOfPronouns(IPronounProvider pronouns)
+        {
+            string subjective = pronouns == null ? null : pronouns.Subjective;
+            return subjective != null && subjective.StartsWith("elle", StringComparison.OrdinalIgnoreCase)
+                ? FrenchGender.Feminine
+                : FrenchGender.Masculine;
+        }
+
+        /// <summary>
+        /// Present tense of the verb phrase a token passes, for
+        /// <paramref name="person"/>. The phrase is French ("se glisser", "ne pas
+        /// pouvoir"), or an English verb that GRAMMAR/english-verbs.tsv translates; an
+        /// English adverb is translated by GRAMMAR/english-adverbs.tsv.
+        ///
+        /// A verb that cannot be conjugated is reported once to Player.log. The text
+        /// stays readable: an English verb takes its English form ("he shloops"), a
+        /// French phrase is left in the infinitive.
+        /// </summary>
+        public static string Conjugate(string verb, FrenchPerson person, string adverb = null)
+        {
+            if (string.IsNullOrEmpty(verb)) return verb;
+            FrenchLexicon data = Lexicon;
+
+            string phrase = verb.Trim();
+            string translated;
+            if (data.TryGetEnglishVerb(phrase, out translated)) phrase = translated;
+            string frenchAdverb = adverb;
+            if (!string.IsNullOrEmpty(adverb) && data.TryGetEnglishAdverb(adverb.Trim(), out translated)) frenchAdverb = translated;
+
+            string result;
+            if (FrenchVerbs.TryConjugatePhrase(phrase, person, frenchAdverb, data, out result)) return result;
+
+            ReportVerbFallback(verb);
+            if (!LooksEnglish(phrase)) return result;
+            string english = person == FrenchPerson.ThirdSingular ? Grammar.ThirdPerson(phrase) : phrase;
+            return string.IsNullOrEmpty(adverb) ? english : adverb + " " + english;
+        }
+
+        // One word of plain letters: French infinitives end in -er, -ir, -re or
+        // -oir, or carry an accent, a space or an apostrophe.
+        private static bool LooksEnglish(string phrase)
+        {
+            foreach (char c in phrase)
+            {
+                if ((c < 'a' || c > 'z') && (c < 'A' || c > 'Z') && c != '\'') return false;
+            }
+            string lower = phrase.ToLowerInvariant();
+            return !(lower.EndsWith("er", StringComparison.Ordinal) || lower.EndsWith("ir", StringComparison.Ordinal)
+                || lower.EndsWith("re", StringComparison.Ordinal));
+        }
+
+        private static void ReportVerbFallback(string verb)
+        {
+            lock (Sync)
+            {
+                if (!ReportedVerbs.Add(verb)) return;
+            }
+            UnityEngine.Debug.Log(VerbFallbackLogPrefix + "verb=\"" + verb + "\"");
+        }
+
         private static void ReportFallback(string blueprint, string noun, string name)
         {
             // One line per blueprint and noun. An adjunct noun, or an object without a
@@ -400,7 +540,9 @@ namespace LanguagesOfQudFrench
             FrenchLexicon loaded = FrenchLexicon.Load(directory, errors);
             foreach (string error in errors)
                 UnityEngine.Debug.LogWarning(LogPrefix + "Grammar data: " + error);
-            UnityEngine.Debug.Log(LogPrefix + "Grammar data loaded: " + loaded.GenderCount + " genders, " + loaded.ElisionCount + " elision entries, " + errors.Count + " error(s).");
+            UnityEngine.Debug.Log(LogPrefix + "Grammar data loaded: " + loaded.GenderCount + " genders, " + loaded.ElisionCount + " elision entries, "
+                + loaded.PluralCount + " plurals, " + loaded.AdjectiveCount + " feminines, " + loaded.VerbCount + " verbs, "
+                + loaded.EnglishVerbCount + " English verbs, " + loaded.EnglishAdverbCount + " English adverbs, " + errors.Count + " error(s).");
             return loaded;
         }
 

@@ -1,0 +1,106 @@
+# Plurals that depart from the regular rules: singular <TAB> plural
+#
+# The regular rules need no entry: -s, -x and -z do not change ("corps", "prix"),
+# -al gives -aux ("cristal"), -au, -eau, -eu and -œu take -x ("tuyau", "feu"), any
+# other word takes -s. Adjectives follow the same rules.
+#
+# Write the same word in both columns for a word that never changes.
+# A first part of compound words that never changes ends with a hyphen in both
+# columns: "lance-" gives "lance-flammes", "demi-" gives "demi-heures". A
+# preposition never changes and needs no entry ("sous-marins"). A hyphenated word
+# may also be listed whole.
+# Upper and lower case are equivalent. One entry per word.
+
+# --- -al taking -s ---
+bal	bals
+cal	cals
+carnaval	carnavals
+chacal	chacals
+festival	festivals
+récital	récitals
+régal	régals
+banal	banals
+fatal	fatals
+final	finals
+natal	natals
+naval	navals
+# --- -ail taking -aux ---
+bail	baux
+corail	coraux
+émail	émaux
+soupirail	soupiraux
+travail	travaux
+vantail	vantaux
+vitrail	vitraux
+# --- -ou taking -x ---
+bijou	bijoux
+caillou	cailloux
+chou	choux
+genou	genoux
+hibou	hiboux
+joujou	joujoux
+pou	poux
+# --- -au and -eu taking -s ---
+bleu	bleus
+émeu	émeus
+landau	landaus
+pneu	pneus
+sarrau	sarraus
+# --- Irregular ---
+œil	yeux
+ciel	cieux
+aïeul	aïeux
+# --- Words that never change ---
+mille	mille
+# --- Invariable first parts of compound words ---
+demi-	demi-
+mi-	mi-
+semi-	semi-
+ex-	ex-
+non-	non-
+anti-	anti-
+avant-	avant-
+arrière-	arrière-
+haut-	haut-
+mille-	mille-
+lance-	lance-
+porte-	porte-
+coupe-	coupe-
+garde-	garde-
+tire-	tire-
+pare-	pare-
+casse-	casse-
+cache-	cache-
+presse-	presse-
+# Verbs.
+abat-	abat-
+attrape-	attrape-
+brise-	brise-
+chasse-	chasse-
+couvre-	couvre-
+crève-	crève-
+essuie-	essuie-
+gratte-	gratte-
+ouvre-	ouvre-
+passe-	passe-
+perce-	perce-
+ramasse-	ramasse-
+serre-	serre-
+taille-	taille-
+tourne-	tourne-
+# Learned prefixes.
+auto-	auto-
+co-	co-
+hyper-	hyper-
+méta-	méta-
+nano-	nano-
+néo-	néo-
+proto-	proto-
+pseudo-	pseudo-
+rétro-	rétro-
+spatio-	spatio-
+super-	super-
+ultra-	ultra-
+# Compounds whose parts follow another rule.
+nouveau-né	nouveau-nés
+timbre-poste	timbres-poste

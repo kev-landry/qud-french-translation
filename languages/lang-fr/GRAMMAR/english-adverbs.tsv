@@ -1,0 +1,19 @@
+# French adverb for an English one: English adverb <TAB> French adverb
+#
+# The game passes some adverbs to the verb tokens in English
+# (=subject.Does:click:adverb:merely=). The French verb tokens translate them
+# through this table and put them after the verb: "il clique simplement".
+# Translators write French adverbs directly. Upper and lower case are equivalent.
+
+accidentally	accidentellement
+already	déjà
+also	aussi
+gently	doucement
+just	tout juste
+loudly	bruyamment
+merely	simplement
+now	maintenant
+permanently	définitivement
+still	encore
+suddenly	soudain
+then	alors

@@ -21,6 +21,8 @@
     <Compile Include="../../languages/lang-fr/CODE/FrenchGrammar.cs" Link="Mod/FrenchGrammar.cs" />
     <Compile Include="../../languages/lang-fr/CODE/FrenchLexicon.cs" Link="Mod/FrenchLexicon.cs" />
     <Compile Include="../../languages/lang-fr/CODE/FrenchNumbers.cs" Link="Mod/FrenchNumbers.cs" />
+    <Compile Include="../../languages/lang-fr/CODE/FrenchVerbs.cs" Link="Mod/FrenchVerbs.cs" />
+    <Compile Include="../../languages/lang-fr/CODE/FrenchInflection.cs" Link="Mod/FrenchInflection.cs" />
     <Content Include="../../languages/lang-fr/GRAMMAR/*.tsv" Link="GRAMMAR/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 

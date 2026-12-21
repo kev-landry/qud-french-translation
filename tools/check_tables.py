@@ -3,7 +3,9 @@
 
   T1  token multiset parity between a string ID (English source) and its value,
       including adjacent tokens such as =article|spaceAfter==name=; one French
-      post-processor, |de or |au, may be added to a token
+      post-processor, |de or |au, may be added to a token, and the differences
+      listed in tools/token-equivalences.json are allowed (translated verb and
+      plural parameters, possessive form, French-only tokens)
   T2  literal text changed between two adjacent tokens (e.g. an added space)
   B1  boolean exported as U+25B6 true/false but translated (vrai, faux, ...)
   K1  attribute that the export does not mark as translatable but whose value
@@ -37,6 +39,7 @@ from check_routes import check_routes
 from merge3 import MARK, TOKEN, roots_in, string_keys
 from review_names import ARTICLE, named_objects, visible_name
 from table_xml import structural_slots
+from token_equivalence import canonical, is_french_only, load_rules
 
 # Part attributes read as dictionary keys / enum names by the engine (2.0.212.33).
 ENGINE_LOOKUPS = re.compile(r"part\[Name=ArmsOnEquip\]#\d+/@(BaseHands|BaseHand|BaseArm|Category)$")
@@ -46,6 +49,7 @@ BOOLEAN = {"true", "false"}
 # would apply one after the other ("à du fouilleur") and are reported.
 # tools/Validate-Mod.ps1 applies the same rule.
 FRENCH_POSTPROCESSORS = re.compile(r"\|(?:de|au)(?=[|=])")
+TOKEN_RULES = load_rules()
 # Read by the French language provider. The game looks the attribute up under this
 # exact name, so another spelling ("Gender") or another value is ignored in game.
 GENDER = re.compile(r"/xtagGrammar\[\]#\d+/@(gender)$", re.I)
@@ -147,9 +151,15 @@ def glue(text):
     return [text[a[1]:b[0]] for a, b in zip(spans, spans[1:]) if b[0] - a[1] <= 1]
 
 
+def ident_tokens(ident):
+    """Tokens of an English source, in the form they are compared in."""
+    return [canonical(token, TOKEN_RULES) for token in TOKEN.findall(ident)]
+
+
 def source_tokens(value):
     """Tokens of a translated value as the English source writes them."""
-    return [FRENCH_POSTPROCESSORS.sub("", token, count=1) for token in TOKEN.findall(value)]
+    tokens = (FRENCH_POSTPROCESSORS.sub("", token, count=1) for token in TOKEN.findall(value))
+    return [canonical(token, TOKEN_RULES) for token in tokens if not is_french_only(token, TOKEN_RULES)]
 
 
 def check_strings(export, lang, findings):
@@ -158,13 +168,13 @@ def check_strings(export, lang, findings):
         if not value.strip():
             continue
         location = {"file": name, "context": context, "id": ident}
-        source = Counter(TOKEN.findall(ident))
+        source = Counter(ident_tokens(ident))
         tokens = source_tokens(value)
         target = Counter(tokens)
         if source != target:
             findings["T1"].append({**location, "missing": sorted((source - target).elements()),
                                    "extra": sorted((target - source).elements())})
-        elif TOKEN.findall(ident) == tokens and glue(ident) != glue(value) \
+        elif ident_tokens(ident) == tokens and glue(ident) != glue(value) \
                 and any(g == "" for g in glue(ident)):
             findings["T2"].append({**location, "value": value})
         # Compare with the source: a few English IDs are unbalanced themselves.

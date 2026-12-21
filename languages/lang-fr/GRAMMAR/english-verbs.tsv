@@ -1,0 +1,403 @@
+# French verb phrase for an English verb: English verb <TAB> French verb phrase
+#
+# The game writes English verbs in its tokens (=subject.Does:miss=) and passes
+# some from its code. The French verb tokens translate such a verb through this
+# table, then conjugate the French phrase: "Le fouilleur manque".
+#
+# Translators write French in the tables (=subject.Does:manquer=): see
+# docs/french-tokens.md. This table covers the verbs that still reach the tokens in
+# English. tools/convert_verbs.py uses it to convert the translated tables.
+#
+# The French phrase is written as in a token: an infinitive, possibly with a
+# negation and pronouns before it ("ne pas pouvoir", "se glisser") and words after
+# it ("faire semblant"). Choose the meaning the game uses in its messages.
+# Upper and lower case are equivalent. One entry per English verb.
+
+# --- Contracted and negative forms ---
+'re	être
+'ve	avoir
+aren't	ne pas être
+cannot	ne pas pouvoir
+can't	ne pas pouvoir
+don't	ne pas faire
+doesn't	ne pas faire
+won't	ne pas vouloir
+were	être
+was	être
+has	avoir
+already	avoir déjà
+
+# --- Verbs ---
+absorb	absorber
+activate	activer
+add	ajouter
+amputate	amputer
+appear	apparaître
+are	être
+assume	adopter
+attempt	tenter
+attune	s’accorder
+backswing	armer son coup
+bandage	panser
+bark	aboyer
+bask	se prélasser
+bat	frapper
+beam	rayonner
+bear	porter
+beat	battre
+become	devenir
+beep	biper
+begin	commencer
+beguile	envoûter
+bite	mordre
+blink	cligner des yeux
+bloom	fleurir
+blow	souffler
+blur	se brouiller
+boop	tapoter
+break	se briser
+breathe	souffler
+brush	effleurer
+bump	heurter
+burn	brûler
+burrow	creuser
+burst	éclater
+buzz	bourdonner
+camber	se cambrer
+carry	porter
+cast	lancer
+cause	provoquer
+cease	cesser
+charge	charger
+chew	mâcher
+chirp	gazouiller
+chirr	striduler
+chop	trancher
+claim	revendiquer
+clasp	agripper
+clean	nettoyer
+cleave	fendre
+click	cliqueter
+climb	grimper
+clutch	agripper
+cohere	se rassembler
+collapse	s’effondrer
+collect	recueillir
+collide	entrer en collision
+come	venir
+compact	se compacter
+conjure	invoquer
+contain	contenir
+continue	continuer
+convert	convertir
+cool	refroidir
+crackle	crépiter
+craft	fabriquer
+crawl	ramper
+creep	se glisser
+croak	coasser
+croon	fredonner
+crumble	s’effriter
+crumple	se froisser
+crust	se couvrir d’une croûte
+cull	cueillir
+cut	couper
+dash	foncer
+deal	infliger
+decide	décider
+dematerialize	se dématérialiser
+desecrate	profaner
+destabilize	déstabiliser
+destroy	détruire
+detach	se détacher
+detonate	exploser
+dig	creuser
+disappear	disparaître
+disarm	désarmer
+discharge	décharger
+discorporate	se désincarner
+disintegrate	se désintégrer
+dismiss	congédier
+dissipate	se dissiper
+do	faire
+dodge	esquiver
+drain	drainer
+draw	tirer
+dress	panser
+drink	boire
+drone	bourdonner
+drop	lâcher
+drum	tambouriner
+dust	épousseter
+eat	manger
+eject	éjecter
+emerge	émerger
+emit	émettre
+employ	employer
+enter	entrer
+equip	équiper
+erupt	entrer en éruption
+evade	éviter
+evaporate	s’évaporer
+exhibit	présenter
+exit	sortir
+expel	expulser
+explode	exploser
+extinguish	éteindre
+extrude	extruder
+face	faire face
+fail	échouer
+fall	tomber
+feel	se sentir
+find	trouver
+fire	tirer
+fizzle	grésiller
+flash	clignoter
+flatten	s’aplatir
+flex	contracter
+flick	donner une pichenette
+flicker	vaciller
+flinch	tressaillir
+fling	lancer
+flip	retourner
+flush	rougir
+focus	se concentrer
+freeze	geler
+frolic	gambader
+gain	gagner
+gather	rassembler
+get	obtenir
+gibber	baragouiner
+give	donner
+glitch	bugger
+glow	luire
+go	aller
+grab	saisir
+grant	accorder
+grow	grandir
+growl	grogner
+gulp	engloutir
+gurgle	gargouiller
+harmonize	s’harmoniser
+have	avoir
+heal	guérir
+hiss	siffler
+hold	tenir
+hook	accrocher
+hover	planer
+howl	hurler
+hum	fredonner
+identify	identifier
+ignore	ignorer
+impale	empaler
+impel	pousser
+implode	imploser
+incense	encenser
+inch	avancer pas à pas
+infiltrate	s’infiltrer
+intercept	intercepter
+intimidate	intimider
+invoke	invoquer
+juke	feinter
+jump	sauter
+jut	saillir
+kick	donner un coup de pied
+knead	pétrir
+lapse	retomber
+latch	s’accrocher
+launch	lancer
+lay	pondre
+leak	fuir
+let	laisser
+light	allumer
+lock	verrouiller
+long	languir
+look	sembler
+loosen	se desserrer
+lop	trancher
+lose	perdre
+make	faire
+manage	parvenir
+maneuver	manœuvrer
+march	marcher
+match	égaler
+meow	miauler
+miss	manquer
+move	bouger
+multiply	se multiplier
+need	avoir besoin
+occupy	occuper
+ogle	reluquer
+paint	peindre
+pass	passer
+peddle	colporter
+peer	scruter
+penetrate	pénétrer
+perch	se percher
+perform	exécuter
+phase	se déphaser
+play	jouer
+plop	tomber avec un plop
+pluck	cueillir
+poke	piquer
+pony	payer
+pop	éclater
+pour	verser
+press	appuyer
+provide	fournir
+pull	tirer
+push	pousser
+raise	lever
+reach	atteindre
+react	réagir
+rebuke	réprimander
+receive	recevoir
+recharge	recharger
+recrystallize	se recristalliser
+reel	chanceler
+reflect	refléter
+refract	réfracter
+refuse	refuser
+regenerate	se régénérer
+rejoinder	répliquer
+release	relâcher
+remove	retirer
+require	nécessiter
+resist	résister
+reveal	révéler
+revert	redevenir
+ring	sonner
+roam	errer
+roll	rouler
+root	fouiller
+rub	frotter
+run	courir
+saunter	flâner
+scream	hurler
+scrub	frotter
+seal	sceller
+see	voir
+seek	chercher
+seem	sembler
+sense	percevoir
+serve	servir
+shake	secouer
+shame	faire honte
+shank	poignarder
+shape	façonner
+shatter	voler en éclats
+shift	se déplacer
+shimmer	miroiter
+shiver	frissonner
+shloop	faire « shloop »
+shoot	tirer
+shout	crier
+shower	asperger
+shrink	rétrécir
+shudder	frémir
+shuffle	traîner les pieds
+sing	chanter
+sit	s’asseoir
+slam	claquer
+slink	se faufiler
+slip	glisser
+slither	onduler
+slot	insérer
+smash	fracasser
+smell	sentir
+sniff	renifler
+snore	ronfler
+sort	trier
+spark	étinceler
+speak	parler
+spew	vomir
+spin	tournoyer
+spit	cracher
+split	se scinder
+sport	arborer
+spot	repérer
+spurt	jaillir
+squat	s’accroupir
+squeal	couiner
+squint	plisser les yeux
+squish	s’écraser
+stamp	trépigner
+stand	se tenir debout
+stare	fixer
+start	commencer
+starve	mourir de faim
+staunch	étancher
+stiffen	se raidir
+stir	remuer
+stomp	piétiner
+stop	arrêter
+strike	frapper
+struggle	se débattre
+stumble	trébucher
+suffer	souffrir
+sunder	pourfendre
+swallow	avaler
+swap	échanger
+sway	osciller
+swim	nager
+take	prendre
+tauten	se tendre
+teach	enseigner
+teeter	vaciller
+teleport	se téléporter
+thirst	avoir soif
+throw	lancer
+tighten	resserrer
+tinker	bricoler
+toast	porter un toast
+toss	jeter
+touch	toucher
+transfer	transférer
+try	essayer
+tug	tirer
+turn	se tourner
+twirl	tournoyer
+undulate	onduler
+unequip	retirer
+unlock	déverrouiller
+unseal	desceller
+use	utiliser
+vanish	disparaître
+vibrate	vibrer
+voice	exprimer
+vomit	vomir
+wade	patauger
+waggle	remuer
+wake	se réveiller
+wander	errer
+warble	gazouiller
+waver	vaciller
+wear	porter
+welcome	accueillir
+wield	manier
+wince	grimacer
+wring	tordre
+yell	hurler
+
+# --- Verbs passed by blueprint attributes (PassByVerb, ActivationVerb, FabricateVerb,
+# HarvestVerb) and by the game's code ---
+break down	décomposer
+dart	filer
+deploy	déployer
+excavate	creuser
+flutter	voleter
+fly	voler
+hurtle	foncer
+leap	bondir
+repair	réparer
+rush	se précipiter
+screech	crisser
+sizzle	grésiller
+streak	filer
+swirl	tourbillonner
+thrum	vrombir
+whistle	siffler
+whiz	siffler
+whoosh	siffler
+zing	siffler
+zip	filer

@@ -77,11 +77,12 @@ namespace LanguagesOfQudFrench.Tests
                 List<string> errors = new List<string>();
                 FrenchLexicon lexicon = FrenchLexicon.Load(directory, errors);
 
-                // The readable file is kept, the other one is reported once.
+                // The readable file is kept, the other one is reported once, like
+                // each of the data files that are missing.
                 Assert.Equal(0, lexicon.GenderCount);
                 Assert.Equal(1, lexicon.ElisionCount);
-                Assert.Single(errors);
-                Assert.Contains(FrenchLexicon.GendersFile, errors[0]);
+                Assert.Equal(FrenchLexicon.Files.Length - 1, errors.Count);
+                Assert.Single(errors, e => e.Contains(FrenchLexicon.GendersFile));
             }
             finally
             {
@@ -128,8 +129,8 @@ namespace LanguagesOfQudFrench.Tests
                 FrenchGender gender;
                 Assert.Equal(2, lexicon.GenderCount);
                 Assert.True(lexicon.TryGetGender("torche", out gender));
-                // Four bad lines, and the elision file is missing.
-                Assert.Equal(5, errors.Count);
+                // Four bad lines, and the other data files are missing.
+                Assert.Equal(4 + FrenchLexicon.Files.Length - 1, errors.Count);
                 Assert.Contains(errors, e => e.Contains(FrenchLexicon.GendersFile + ":5:"));
                 Assert.Contains(errors, e => e.Contains(FrenchLexicon.GendersFile + ":6:") && e.Contains("duplicate"));
                 Assert.Contains(errors, e => e.Contains(FrenchLexicon.ElisionFile));
@@ -146,7 +147,7 @@ namespace LanguagesOfQudFrench.Tests
             List<string> errors = new List<string>();
             FrenchLexicon lexicon = FrenchLexicon.Load(Path.Combine(TestData.Directory, "missing"), errors);
             Assert.Equal(0, lexicon.GenderCount);
-            Assert.Equal(2, errors.Count);
+            Assert.Equal(FrenchLexicon.Files.Length, errors.Count);
         }
     }
 }

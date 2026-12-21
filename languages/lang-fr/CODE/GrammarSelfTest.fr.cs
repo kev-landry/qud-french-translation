@@ -40,6 +40,8 @@ namespace LanguagesOfQudFrench
             GameObject snapjaw = GameObject.CreateSample("Snapjaw");
             GameObject moth = GameObject.CreateSample("Glowmoth");
             GameObject mehmet = GameObject.CreateSample("Mehmet");
+            GameObject dagger = GameObject.CreateSample("Dagger");
+            GameObject remains = GameObject.CreateSample("FossilizedRemains");
             GameObject player = The.Player;
 
             // Articles: declared gender, aspirated h, elision.
@@ -85,6 +87,33 @@ namespace LanguagesOfQudFrench
             Check("proper name keeps no possessor", "Mehmet",
                 () => mehmet.GetDisplayName(Stripped: true, Short: true, WithDefiniteArticle: true, AsPossessed: true, AsPossessedBy: snapjaw));
 
+            // Verbs: French phrase, English verb translated, persons, negation, pronouns.
+            Token("verb phrase", "=subject.Does:vous manquer=", snapjaw, "Le claquemâchoire vous manque");
+            Token("English verb", "=subject.does:miss=", snapjaw, "le claquemâchoire manque");
+            Token("plural subject", "=subject.Does:se décomposer=", remains, "Les restes fossiles se décomposent");
+            Token("negation", "=subject.it.does:ne pas pouvoir=", mehmet, "il ne peut pas");
+            Token("adverb", "=subject.Doesly:simplement:cliquer=", mehmet, "Mehmet clique simplement");
+            Token("être", "=subject.Itis=", mehmet, "Il est");
+            Token("agreement", "=subject.agree:étourdi=", moth, "étourdie");
+            if (player != null)
+            {
+                Token("player verb", "=subject.Does:se glisser=", player, "Vous vous glissez");
+                Token("player être", "=subject.is=", player, "êtes");
+            }
+
+            // Possessive determiners agree with the thing possessed.
+            Pair("its.item, feminine", "=subject.its.item#item=", snapjaw, axe, "sa hache à main");
+            Pair("its.item, elided", "=subject.its.item#item=", snapjaw, armor, "son armure en cuir");
+            Pair("its.item, capitalised", "=subject.Its.item#item=", snapjaw, dagger, "Son poignard en bronze");
+            Pair("its.item, plural possessor", "=subject.its.item#item=", remains, axe, "leur hache à main");
+            if (player != null) Pair("its.item, player", "=subject.its.item#item=", player, axe, "votre hache à main");
+            Token("bare possessive", "=subject.its:f=", snapjaw, "sa");
+
+            // Plurals, and 0 and 1 in the singular.
+            Check("plural of a name", "haches à main", () => "=word|pluralize=".StartReplace().SetArgument("word", "hache à main").ToString());
+            Check("number, zero", "0 tour", () => "=n.things:tour=".StartReplace().SetArgument("n", 0).ToString());
+            Check("number, plural", "3 cristaux", () => "=n.things:cristal=".StartReplace().SetArgument("n", 3).ToString());
+
             // Lists and numbers. The game asks for a serial comma, which French does not use.
             Check("list", "a, b et c", () => Translator.MakeAndList(new List<string> { "a", "b", "c" }, true));
             Check("cardinal", "vingt et un", () => Translator.Cardinal(21));
@@ -99,6 +128,12 @@ namespace LanguagesOfQudFrench
         private static void Token(string label, string template, GameObject subject, string expected)
         {
             Check(label + " " + template, expected, () => GameText.VariableReplace(template, subject, null, true));
+        }
+
+        private static void Pair(string label, string template, GameObject subject, GameObject item, string expected)
+        {
+            Check(label + " " + template, expected,
+                () => template.StartReplace().SetSubject(subject).SetArgument("item", item).StripColors().ToString());
         }
 
         private static void Check(string label, string expected, Func<string> render)

@@ -54,6 +54,28 @@ namespace LanguagesOfQudFrench.Tests
         }
 
         [Theory]
+        [InlineData(0, FrenchGender.Feminine, "zéro")]
+        [InlineData(1, FrenchGender.Feminine, "une")]
+        [InlineData(1, FrenchGender.Masculine, "un")]
+        [InlineData(21, FrenchGender.Feminine, "vingt et une")]
+        [InlineData(71, FrenchGender.Feminine, "soixante et onze")]
+        [InlineData(1001, FrenchGender.Feminine, "mille une")]
+        [InlineData(-1, FrenchGender.Feminine, "moins une")]
+        public void Cardinal_before_a_noun(long number, FrenchGender gender, string expected)
+        {
+            Assert.Equal(expected, FrenchNumbers.Cardinal(number, gender));
+        }
+
+        [Theory]
+        [InlineData(0, FrenchGender.Feminine, "aucune")]
+        [InlineData(0, FrenchGender.Masculine, "aucun")]
+        [InlineData(1, FrenchGender.Feminine, "une")]
+        public void CardinalNo_before_a_noun(long number, FrenchGender gender, string expected)
+        {
+            Assert.Equal(expected, FrenchNumbers.CardinalNo(number, gender));
+        }
+
+        [Theory]
         [InlineData(0, "zéroième")]
         [InlineData(1, "premier")]
         [InlineData(2, "deuxième")]

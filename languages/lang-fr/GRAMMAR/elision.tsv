@@ -78,3 +78,24 @@ oui	no
 
 # --- Words in y that elide ---
 yeux	yes
+
+# --- Verbs with an aspirated h, by their infinitive ("se hâter", "le hacher") ---
+hacher	no
+haïr	no
+haleter	no
+hanter	no
+happer	no
+harceler	no
+harponner	no
+hasarder	no
+hâter	no
+hausser	no
+héler	no
+hennir	no
+hérisser	no
+heurter	no
+hisser	no
+hocher	no
+honnir	no
+huer	no
+hurler	no

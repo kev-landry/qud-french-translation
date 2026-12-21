@@ -211,7 +211,7 @@
     <mutation Name="Horns" DisplayName="Cornes" BearerDescription="Les cornées">
       <description>
         <p>
-          <gametext>Les cornes =horns.A.name.or.plural= =horns.verb:jut= sortent de votre tête.</gametext>
+          <gametext>Les cornes =horns.A.name.or.plural= =horns.verb:saillir= sortent de votre tête.</gametext>
         </p>
       </description>
       <leveltext>
@@ -230,7 +230,7 @@
           </default>
         </switch>
         <p>
-          <gametext>=horns.Name= =horns.verb:are= possède une arme naturelle à lame courte.</gametext>
+          <gametext>=horns.Name= =horns.verb:être= possède une arme naturelle à lame courte.</gametext>
         </p>
         <p>+<stat Name="AV"/> VA</p>
         <p>Ne peut porter de casque</p>

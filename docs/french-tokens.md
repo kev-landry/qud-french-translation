@@ -1,0 +1,208 @@
+# French tokens
+
+The game writes its messages with tokens between equal signs: `=subject.the.name=`,
+`=subject.Does:miss=`. With French as the active language, the mod redefines the
+tokens that carry grammar, so that they follow French rules. This page lists what a
+translator writes in the tables and what the game shows.
+
+The code is in `languages/lang-fr/CODE/` (`VerbReplacers.fr.cs`,
+`PluralReplacers.fr.cs`, `PossessiveReplacers.fr.cs`, `VariableReplacers.fr.cs`)
+and the word lists in `languages/lang-fr/GRAMMAR/`. Names and articles are
+described in [object-names.md](object-names.md).
+
+In the examples, "the snapjaw" is *le claquemâchoire* (masculine), Iseppa is a
+woman, the fossilized remains are *les restes fossiles* (plural), and the player is
+addressed as *vous*.
+
+## Verbs
+
+A verb token takes a **French verb phrase in the infinitive**, and conjugates it in
+the present tense for its subject: *il* for one thing, *ils* for several, *vous*
+for the player.
+
+| Table | Snapjaw | Remains | Player |
+|---|---|---|---|
+| `=subject.Does:glisser=` | Le claquemâchoire glisse | Les restes fossiles glissent | Vous glissez |
+| `=subject.Does:se glisser=` | Le claquemâchoire se glisse | Les restes fossiles se glissent | Vous vous glissez |
+| `=subject.Does:vous manquer=` | Le claquemâchoire vous manque | Les restes fossiles vous manquent | Vous vous manquez |
+| `=subject.Does:ne pas pouvoir=` | Le claquemâchoire ne peut pas | Les restes fossiles ne peuvent pas | Vous ne pouvez pas |
+| `=subject.Does:s’en aller=` | Le claquemâchoire s’en va | Les restes fossiles s’en vont | Vous vous en allez |
+| `=subject.verb:frapper=` | frappe | frappent | frappez |
+| `=subject.it.does:frémir=` | il frémit | ils frémissent | vous frémissez |
+
+How the phrase is read:
+
+- The **infinitive** is the only word conjugated. Words after it stay as written:
+  `=subject.Does:faire semblant=` gives *fait semblant*.
+- **Pronouns** go before the infinitive, as in French: `se`, `me`, `te`, `nous`,
+  `vous`, `le`, `la`, `les`, `lui`, `leur`, `y`, `en`. *Se* becomes *vous* for the
+  player. Elision is automatic: `se écrouler` and `s’écrouler` both give
+  *s’écroule*.
+- A **negation** goes first: `ne pas`, `ne plus`, `ne jamais`, `ne rien`,
+  `ne guère`, `ne point`, `ne personne`, or two of them (`ne plus jamais`). It
+  wraps the verb: *ne s’en va pas*, *ne frappe plus jamais*. A negation written
+  around the infinitive also works: `n’avoir rien` gives *n’a rien*.
+- An **aspirated h** does not elide: `se hâter` gives *se hâte*. Verbs with an
+  aspirated h are listed by their infinitive in `GRAMMAR/elision.tsv`.
+- An **adverb** given with `=subject.Doesly:simplement:cliquer=` or
+  `=subject.Does:cliquer:adverb:simplement=` goes after the verb: *clique
+  simplement*, *ne frappe plus jamais*.
+- `=subject.ternaryVerb#test:gagner:perdre=` gives the first verb when the test
+  is true, the second otherwise.
+
+Write the sentence around the token in French word order: the pronoun of the
+object belongs to the phrase (`=subject.Does:vous manquer= avec`, not
+`=subject.Does:manquer= vous avec`).
+
+The keep-as-is parameters of the source stay: `afterpronoun`, `withTitles`,
+`long`, `single`, `asIfKnown`, `notAsPossessed`, `includeAdjunctNoun`,
+`withIndefiniteArticle`, `adverb`, `avoidPronoun`. `afterpronoun` has no effect
+in French.
+
+### What is conjugated
+
+Regular verbs are computed: verbs in *-er* with their spelling changes (*lève*,
+*préfère*, *nettoie*), verbs in *-ir* like *finir*, verbs in *-dre* like
+*attendre*. Other verbs are listed in `GRAMMAR/verbs.tsv`; an entry also covers
+the verbs that end with it (*venir* gives *devenir*, *revenir*).
+
+The game passes **English verbs** from its own code, and some tables still contain
+them. `GRAMMAR/english-verbs.tsv` gives the French phrase for each of them
+(`miss` → `manquer`), and `GRAMMAR/english-adverbs.tsv` the adverbs.
+
+A verb that cannot be conjugated is shown in English (an English verb) or in the
+infinitive (a French phrase), and written to `Player.log`. An English word that is
+missing from the table but ends like a French verb (*butcher*, *splinter*) is
+conjugated as a regular French verb, without a log line: keep the table complete. `tools/dev.sh
+verb-misses` lists them after a game session. The out-of-game tests check that
+every verb parameter of the tables conjugates.
+
+### Limits
+
+- Present tense only. The keys `did` and `didly` behave like `does`: write a past
+  tense in full in the table.
+- `=subject.it.does:...=`, `=subject.itis=` and `=subject.ithas=` use the subject
+  pronoun of the creature (*il*, *elle*, *ils*), which follows its sex, not the
+  gender of its name.
+- English negative and contracted forms (`don't`, `cannot`, `aren't`, `'re`)
+  are translated as French phrases (*ne pas faire*), which rarely fit the sentence
+  around them: rewrite those sentences with a French phrase.
+
+## Être, avoir and agreement
+
+| Table | Snapjaw | Iseppa | Remains | Player |
+|---|---|---|---|---|
+| `=subject.is=` | est | est | sont | êtes |
+| `=subject.Itis=` | Il est | Elle est | Ils sont | Vous êtes |
+| `=subject.Ithas=` | Il a | Elle a | Ils ont | Vous avez |
+| `=subject.agree:étourdi=` | étourdi | étourdie | étourdis | étourdi or étourdie |
+
+`=subject.agree:...=` is a French token: it takes an adjective or participle in
+the masculine singular and makes it agree with the subject. Words after a
+preposition stay: `=subject.agree:couvert de sang=` gives *couverte de sang*.
+It agrees with the gender of the name (*la créature*, *le fouilleur*); for the
+player and for a proper name, with the pronouns. Feminines that the rules miss
+are listed in `GRAMMAR/adjectives.tsv`.
+
+## Plurals
+
+The plural tokens apply French rules to the head noun and its adjectives, up to
+the first preposition. In French, **0 and 1 take the singular**.
+
+| Table | 0 | 1 | 3 |
+|---|---|---|---|
+| `=n.pluralize:point=` | point | point | points |
+| `=n.things:tour=` | 0 tour | 1 tour | 3 tours |
+| `=n.cardinal.things:portion=` | zéro portion | une portion | trois portions |
+| `=n.isplural:sont:est=` | est | est | sont |
+
+| Value | `\|pluralize` |
+|---|---|
+| hache à main en acier | haches à main en acier |
+| cristal hexagonal | cristaux hexagonaux |
+| poisson-lueur | poissons-lueurs |
+| lance-flammes | lance-flammes |
+| œil | yeux |
+
+The parameter of a plural token is a French word: translate it
+(`=value.pluralize:point de vie=` for `=value.pluralize:hitpoint=`). A second
+parameter gives an irregular plural: `=n.pluralize:œil:yeux=`. Words that depart
+from the rules are listed in `GRAMMAR/plurals.tsv`, including the first parts of
+compound words that never change (*lance-*, *demi-*).
+
+Tokens that only choose between their parameters (`ifPlural`, `isPlural`,
+`ifPluralOrStack`, `ifplayerplural`, `if`) take French text, plural first:
+`=faction.ifPlural:vous méprisent:vous méprise=`.
+
+`=object.pluralize=` gives the object's name without article, in the plural.
+`=object.pluralize.word:compagnon=` and `=object.pluralize#word=` give the word in
+the plural when the object is plural.
+
+## Possessives
+
+A French possessive agrees with the thing possessed (*son épée*, *sa dague*, *ses
+gants*), and its person comes from the possessor (*leur*, *votre*).
+
+**When the possessed object is a token argument**, use
+`=subject.its.item#item=`: it agrees by itself.
+
+| Table | Snapjaw | Remains | Player |
+|---|---|---|---|
+| `=subject.its.item#weapon=` (a dagger) | sa dague | leur dague | votre dague |
+| `=subject.its.item#weapon=` (a sword) | son épée | leur épée | votre épée |
+| `=subject.its.item#weapon=` (gloves) | ses gants | leurs gants | vos gants |
+
+**A bare possessive** (`=subject.its=`, `=subject.their=`,
+`=pronouns.possessive=`) does not know the noun that follows. Give its form as
+the parameter:
+
+| Table | Snapjaw | Remains | Player |
+|---|---|---|---|
+| `=subject.its:m= bras` | son bras | leur bras | votre bras |
+| `=subject.its:f= main` | sa main | leur main | votre main |
+| `=subject.its:m= épée` | son épée | leur épée | votre épée |
+| `=subject.its:pl= mains` | ses mains | leurs mains | vos mains |
+
+Use `:m` before a feminine noun that starts with a vowel (*son épée*). Without a
+parameter the token gives the word of the possessor's pronoun set, as the game
+does: *son*, or *sa* for a female possessor, whatever the noun. The bare possessives of the
+tables that have no form yet are listed in `translations/todo/possessives.jsonl`
+(`tools/list_possessives.py` rebuilds the list).
+
+## What the checks accept
+
+`tools/dev.sh check` (T1) and `tools/Validate-Mod.ps1` compare the tokens of a
+translation with those of the English source. Besides `|de` and `|au`, they
+accept the differences listed in `tools/token-equivalences.json`:
+
+- the parameters of verb and plural tokens, and of tokens that only choose one of
+  their parameters (`ifPlural`, `isPlural`, `ifPluralOrStack`, `ifplayerplural`,
+  `if`), may be translated, but their number and the keep-as-is parameters may
+  not change;
+- a bare possessive may take `:m`, `:f` or `:pl`;
+- `=...agree:...=` may be added.
+
+`tools/convert_verbs.py` converted the English verb parameters of the translated
+values to French; it lists the negative, contracted and past forms it left for a
+translator.
+
+## Known gaps
+
+What the French tokens do not handle yet, so that a translator knows when to
+write around them:
+
+- Present tense only (see *Limits* under *Verbs*).
+- 469 bare possessives in the tables have no form parameter and give the
+  possessor's own word (*sa* for a female possessor, whatever the noun);
+  `translations/todo/possessives.jsonl` lists them.
+- A creature's name does not agree with its sex: a female hunter is still
+  *chasseur*.
+- An English verb missing from `GRAMMAR/english-verbs.tsv` that ends like a French
+  verb (*butcher*) is conjugated as French without a log line.
+- `countable.name`, `cardinal.names`, `a.or.x.things`, `a.or.cardinal.things` and
+  `a.name.or.plural` are not redefined: they give English plurals, and their
+  parameters must stay as in the source.
+- When the game gives a word without its gender (`=coinflip.if:the =`,
+  `=useArticle.if:the=`), no French article fits every case.
+- A pronoun set whose possessive is not a French determiner (*sie/hir*, *xyr*)
+  is shown as it is.

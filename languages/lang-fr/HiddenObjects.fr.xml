@@ -5,8 +5,8 @@
     <part Name="Description" Short="Une créature d'immensité monte sur la ligne oculaire supérieure et rayonne la lumière divine. Des rongeurs poussiérés par le spindle supportent une forme de créature dessinée comme étant par le rayonnement de fond sensible de ce plan, et des ailes larges et bandées sont tendues pour s'élever sur les vents stellaires. =pronouns.possessive= La peau de verre est réfractée au méta-spéctrum de l'impossibilité et se déverse hors du corps en spirales de cornu."/>
     <part Name="Honorifics" Ordinary="{{M|Formée d'étoiles}}"/>
     <tag Name="PronounSet" Value="qe/qem/qyr"/>
-    <part Name="BlowAwayGas" Message="=subject.T= =verb:bat= =subject.possessive= ailes cerclées et dissipe le =gas= !"/>
-    <part Name="TimeCubeProtection" Message="=subject.T= =verb:enter= Un cocon de l'espace-temps !"/>
+    <part Name="BlowAwayGas" Message="=subject.T= =verb:frapper= =subject.possessive= ailes cerclées et dissipe le =gas= !"/>
+    <part Name="TimeCubeProtection" Message="=subject.T= =verb:entrer= Un cocon de l'espace-temps !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nephal_Starhoof" Load="Merge">
@@ -1060,27 +1060,27 @@
   </object>
   <object Name="Mechanical Golem" Load="Merge">
     <part Name="Description" Short="Les déchets métalliques des éléments sont soudés ensemble dans la sculpture des caractéristiques mythiques: =body.features=. Une vieille soupe et des taches de =catalyst= tachent son torse rouillé, et dans la lumière fumante, sa pose évoque la présence d'un mourant =atzmus.creature=. Les membres de fer ont été battus en forme de =armament.skill.snippet=, et au centre de la masse pend le sceau cassé de =hamsa.an=."/>
-    <part Name="Interactable" Action="entrer" Message="=object.Does:are= trop vieux et rouillé pour entrer."/>
+    <part Name="Interactable" Action="entrer" Message="=object.Does:être= trop vieux et rouillé pour entrer."/>
     <part Name="ChargeSink" NameForStatus="PrimeMover"/>
   </object>
   <object Name="Chiliad Slynth Joppa" Load="Merge">
     <part Name="Render" DisplayName="irrigateur à la flèche"/>
-    <part Name="Description" Short="=pronouns.Possessive= Le bord de la feuille tombe comme un chapeau battu et des nuances =pronouns.possessive= Des yeux brillants du soleil salé. =pronouns.Subjective= =verb:wield:afterpronoun= un mangeur de vigne avec des soins pratiqués autour =pronouns.possessive= des racines tendres et écarlateuses."/>
+    <part Name="Description" Short="=pronouns.Possessive= Le bord de la feuille tombe comme un chapeau battu et des nuances =pronouns.possessive= Des yeux brillants du soleil salé. =pronouns.Subjective= =verb:manier:afterpronoun= un mangeur de vigne avec des soins pratiqués autour =pronouns.possessive= des racines tendres et écarlateuses."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Grit Gate" Load="Merge">
     <part Name="Render" DisplayName="moine-clés"/>
-    <part Name="Description" Short="=pronouns.Possessive= les tiges des doigts ont atteint une longueur de manœuvre, et =pronouns.subjective= =verb:tauten:afterpronoun= =pronouns.possessive= l'adhérence des racines au sous-sol pour augmenter le couple de =pronouns.possessive= Le tour de la clé."/>
+    <part Name="Description" Short="=pronouns.Possessive= les tiges des doigts ont atteint une longueur de manœuvre, et =pronouns.subjective= =verb:se tendre:afterpronoun= =pronouns.possessive= l'adhérence des racines au sous-sol pour augmenter le couple de =pronouns.possessive= Le tour de la clé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Bey Lah" Load="Merge">
     <part Name="Render" DisplayName="scout de la ligne"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:sniff:afterpronoun= l'air et =verb:stamp:afterpronoun= =pronouns.possessive= Les feuilles de poussière poussant et de couleur ocre =pronouns.possessive= couronne et prairie =pronouns.possessive= Des hautes quantités."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:renifler:afterpronoun= l'air et =verb:trépigner:afterpronoun= =pronouns.possessive= Les feuilles de poussière poussant et de couleur ocre =pronouns.possessive= couronne et prairie =pronouns.possessive= Des hautes quantités."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Kyakukya" Load="Merge">
     <part Name="Render" DisplayName="bouches de citron"/>
-    <part Name="Description" Short="Une troupe de champignons a pris racine symbiotique dans =pronouns.possessive= couronne de fleurs. =pronouns.Possessive= les tiges sont plantées et poivrées d'épices, et =pronouns.subjective= =verb:stir:afterpronoun= Un coup de poing avec un ladel en bois."/>
+    <part Name="Description" Short="Une troupe de champignons a pris racine symbiotique dans =pronouns.possessive= couronne de fleurs. =pronouns.Possessive= les tiges sont plantées et poivrées d'épices, et =pronouns.subjective= =verb:remuer:afterpronoun= Un coup de poing avec un ladel en bois."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Slynth Ezra" Load="Merge">
@@ -1090,7 +1090,7 @@
   </object>
   <object Name="Chiliad Slynth Yd Freehold" Load="Merge">
     <part Name="Render" DisplayName="piper slynth"/>
-    <part Name="Description" Short="=pronouns.Possessive= Les tiges des doigts se déploient et glissent sur une flûte en bois, et =pronouns.subjective= =verb:shuffle:afterpronoun= une jige latérale sur des racines pliées. =pronouns.possessive= Les fleurs couronnées changent de couleur en heureuse simultanéité."/>
+    <part Name="Description" Short="=pronouns.Possessive= Les tiges des doigts se déploient et glissent sur une flûte en bois, et =pronouns.subjective= =verb:traîner les pieds:afterpronoun= une jige latérale sur des racines pliées. =pronouns.possessive= Les fleurs couronnées changent de couleur en heureuse simultanéité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Mechanimists" Load="Merge">
@@ -1110,7 +1110,7 @@
   </object>
   <object Name="Chiliad Slynth Village" Load="Merge">
     <part Name="Render" DisplayName="villageois slynth"/>
-    <part Name="Description" Short="=pronouns.Possessive= La végétation verdoyante s'est tissée à un avant-goût triangulaire, et =pronouns.subjective= =verb:camber:afterpronoun= Un couple d'yeux chaleureux imprime la convivialité."/>
+    <part Name="Description" Short="=pronouns.Possessive= La végétation verdoyante s'est tissée à un avant-goût triangulaire, et =pronouns.subjective= =verb:se cambrer:afterpronoun= Un couple d'yeux chaleureux imprime la convivialité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nacham's Loom" Load="Merge">
@@ -1160,7 +1160,7 @@
   </object>
   <object Name="Fool of the Gyre" Load="Merge">
     <part Name="Render" DisplayName="fou de la Gyre"/>
-    <part Name="Description" Short="Une figure élancée dans des vêtements de mille ans prance, et les petites cloches de péage suspendues à =pronouns.possessive= archère résonnent et tintent. Attendre tous ou aucun, seul de =pronouns.possessive= ordre désert, =pronouns.subjective= =verb:speak:afterpronoun= avec le privilège d'un imbécile dans le sous-texte d'une réalité plus riche."/>
+    <part Name="Description" Short="Une figure élancée dans des vêtements de mille ans prance, et les petites cloches de péage suspendues à =pronouns.possessive= archère résonnent et tintent. Attendre tous ou aucun, seul de =pronouns.possessive= ordre désert, =pronouns.subjective= =verb:parler:afterpronoun= avec le privilège d'un imbécile dans le sous-texte d'une réalité plus riche."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Hologram Locket" Load="Merge">
@@ -1195,7 +1195,7 @@
   </object>
   <object Name="Chiliad Creature Apes" Load="Merge">
     <part Name="Render" DisplayName="singe =creatureRegionAdjective="/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:squat:afterpronoun= de la couleur de la fourrure, qui poussent de =pronouns.possessive= Les joues."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:s’accroupir:afterpronoun= de la couleur de la fourrure, qui poussent de =pronouns.possessive= Les joues."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Arachnids" Load="Merge">
@@ -1252,7 +1252,7 @@
   </object>
   <object Name="Chiliad Creature Crabs" Load="Merge">
     <part Name="Render" DisplayName="crabe =creatureRegionAdjective="/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:hover:afterpronoun= bas au sol et coupe l'herbe en paires."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:planer:afterpronoun= bas au sol et coupe l'herbe en paires."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Cragmensch" Load="Merge">
@@ -1267,12 +1267,12 @@
   </object>
   <object Name="Chiliad Creature Dogs" Load="Merge">
     <part Name="Render" DisplayName="chien =creatureRegionAdjective="/>
-    <part Name="Description" Short="Les oreilles du croissant se battent à un hurlement éloigné et =pronouns.subjective= =verb:sniff:afterpronoun= le vent."/>
+    <part Name="Description" Short="Les oreilles du croissant se battent à un hurlement éloigné et =pronouns.subjective= =verb:renifler:afterpronoun= le vent."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Dromads" Load="Merge">
     <part Name="Render" DisplayName="dromade =creatureRegionNoun="/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:waggle:afterpronoun= =pronouns.possessive= cou au rythme saccadé du vent et pousse =pronouns.possessive= bosse vers l'avant."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:remuer:afterpronoun= =pronouns.possessive= cou au rythme saccadé du vent et pousse =pronouns.possessive= bosse vers l'avant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Equines" Load="Merge">
@@ -1282,12 +1282,12 @@
   </object>
   <object Name="Chiliad Creature Farmers" Load="Merge">
     <part Name="Render" DisplayName="agriculteur =creatureRegionAdjective="/>
-    <part Name="Description" Short="=pronouns.Possessive= les yeux percer le sol emballé et =pronouns.subjective= =verb:rub:afterpronoun= argile entre =pronouns.possessive= les doigts."/>
+    <part Name="Description" Short="=pronouns.Possessive= les yeux percer le sol emballé et =pronouns.subjective= =verb:frotter:afterpronoun= argile entre =pronouns.possessive= les doigts."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Wardens" Load="Merge">
     <part Name="Render" DisplayName="gardien =creatureRegionAdjective="/>
-    <part Name="Description" Short="Tense arms brace =pronouns.possessive= l'arme et =pronouns.subjective= =verb:hold:afterpronoun= et que ton regard soit attentif à la mesure du doute."/>
+    <part Name="Description" Short="Tense arms brace =pronouns.possessive= l'arme et =pronouns.subjective= =verb:tenir:afterpronoun= et que ton regard soit attentif à la mesure du doute."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Fish" Load="Merge">
@@ -1317,7 +1317,7 @@
   </object>
   <object Name="Chiliad Creature Goatfolk" Load="Merge">
     <part Name="Render" DisplayName="barbicorne =creatureRegionNoun="/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:stand:afterpronoun= Avec une arche en cape et des baaaas fièrement au ciel."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:se tenir debout:afterpronoun= Avec une arche en cape et des baaaas fièrement au ciel."/>
     <xtagTextFragments PoeticFeatures="poitrine musclée, cornes en spirale, grognement profond"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1433,7 +1433,7 @@
   </object>
   <object Name="Chiliad Creature Trees" Load="Merge">
     <part Name="Render" DisplayName="ombrage =creatureRegionNoun="/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:have:afterpronoun= ont été coupées et humidifiées avec soin, =pronouns.possessive= pot reglazé à la mode de Yawningmoon."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:avoir:afterpronoun= ont été coupées et humidifiées avec soin, =pronouns.possessive= pot reglazé à la mode de Yawningmoon."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Trolls" Load="Merge">
@@ -1458,7 +1458,7 @@
   </object>
   <object Name="Chiliad Creature Water" Load="Merge">
     <part Name="Render" DisplayName="baron =creatureRegionAdjective="/>
-    <part Name="Description" Short="L'art de s'asseoir est pratiqué avec les nuances de la chromodynamique quantique, parmi les castes flottantes. =pronouns.subjective= =verb:perch:afterpronoun= sur =pronouns.possessive= parallèle de marche et =verb:drink:afterpronoun= dans le royaume des nobles."/>
+    <part Name="Description" Short="L'art de s'asseoir est pratiqué avec les nuances de la chromodynamique quantique, parmi les castes flottantes. =pronouns.subjective= =verb:se percher:afterpronoun= sur =pronouns.possessive= parallèle de marche et =verb:boire:afterpronoun= dans le royaume des nobles."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Winged Mammals" Load="Merge">
@@ -1473,7 +1473,7 @@
   </object>
   <object Name="Chiliad Creature Seekers" Load="Merge">
     <part Name="Render" DisplayName="=creatureRegionNoun= de la Voie sans regard"/>
-    <part Name="Description" Short="Les rubans latéraux de la mode de la fin Seeker tournoient dans l'air humide, et avec un hmmph sans geste, =pronouns.subjective= =verb:brush:afterpronoun= la saleté de =pronouns.possessive= cowl."/>
+    <part Name="Description" Short="Les rubans latéraux de la mode de la fin Seeker tournoient dans l'air humide, et avec un hmmph sans geste, =pronouns.subjective= =verb:effleurer:afterpronoun= la saleté de =pronouns.possessive= cowl."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Pariahs" Load="Merge">

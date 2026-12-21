@@ -2223,7 +2223,7 @@ Voulez-vous m'apprendre vos manières ?
 Apprends-moi le secret de l'esprit global.
   </string>
   <string Context="Conversation BaseConversation.WaterRitual.RandomMentalMutationChoice.WaterRitualRandomMutation" ID="=subject.T= =verb:grab= your hand and you close your eyes. You find =player.reflexive= in a darkling thicket. =subject.T= =verb:tug= you over roots of braided nether, until finally you stumble into a glade. Others are here. You take their hands as =subject.t= took yours.&#10;&#10;After a moment or an eon, you awaken knowing =mutation.name=.">
-=subject.T= =verb:grab= vous fermez les yeux et vous trouvez =player.reflexive= dans un buisson sombre. =subject.T= =verb:tug= vous portez sur les racines de la terre tressée, jusqu'à ce que vous trébuchiez dans une clairière. =subject.t= Après un moment ou un eon, vous vous réveillez en sachant que vous avez perdu votre vie. =mutation.name=.
+=subject.T= =verb:vous prendre= la main et vous fermez les yeux et vous trouvez =player.reflexive= dans un buisson sombre. =subject.T= =verb:vous entraîner= par-dessus les racines de la terre tressée, jusqu'à ce que vous trébuchiez dans une clairière. =subject.t= Après un moment ou un eon, vous vous réveillez en sachant que vous avez perdu votre vie. =mutation.name=.
   </string>
   <string Context="Conversation BaseConversation.WaterRitual.CookingRecipeChoice.Text" ID="Would you share the favorite dish of your people?">
 Tu partageras le plat préféré de ton peuple ?
@@ -10871,10 +10871,10 @@ Mangez des bananes tous les jours pour garder votre esprit rapide, mais ne mange
 Oh. Hm?
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text2" ID="An =ifplayerplural:ye are:thou'rt= ready.">
-Quand =ifplayerplural:ye are:thou'rt= prêt.
+Si =ifplayerplural:vous êtes prêts:tu es prêt=.
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text3" ID="An =ifplayerplural:ye will:thou wilt=.">
-Une =ifplayerplural:ye will:thou wilt=.
+Si =ifplayerplural:vous le voulez:tu le veux=.
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text4" ID="Peace, =player.formalAddressTerm=.">
 La paix, =player.formalAddressTerm=.
@@ -10886,16 +10886,16 @@ Par sa lumière.
 Sa lumière brille sur toi.
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text7" ID="=ifplayerplural:Have ye:Hast thou= business with me?">
-=ifplayerplural:Have ye:Hast thou= - Des affaires avec moi ?
+=ifplayerplural:Avez-vous:As-tu= affaire à moi ?
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text8" ID="Humble before Her we walk.">
 Nous marchons humblement devant elle.
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text9" ID="=ifplayerplural:Will ye:Wilt thou=, =player.formalAddressTerm=?">
-=ifplayerplural:Will ye:Wilt thou=, =player.formalAddressTerm=?
+=ifplayerplural:Le voulez-vous:Le veux-tu=, =player.formalAddressTerm= ?
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text10" ID="May Her Light guide =ifplayerplural:your:thy= steps, =player.formalAddressTerm=.">
-Que sa lumière guide =ifplayerplural:your:thy= étapes, =player.formalAddressTerm=.
+Que sa lumière guide =ifplayerplural:vos:tes= pas, =player.formalAddressTerm=.
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text11" ID="Live and drink by Her Light.">
 Vis et bois à sa lumière.
@@ -10905,7 +10905,7 @@ Vis et bois à sa lumière.
 
 Par sa lumière, =player.formalAddressTerm=.
 
-Si =ifplayerplural:ye would:thou wouldst= reposer en paix, =ifplayerplural:ye are:thou'rt= le bienvenu ici.
+Si =ifplayerplural:vous désirez vous reposer:tu désires te reposer= en paix, =ifplayerplural:vous êtes les bienvenus:tu es le bienvenu= ici.
   </string>
   <string Context="Conversation Vivira.Start.ViviQuestChoice.Text" ID="Are you Vivira? Zothom sent me.">
 Vous êtes Vivira ? Zothom m'a envoyé.
@@ -10922,7 +10922,7 @@ Au revoir, Lightspitter.
   <string Context="Conversation Vivira.ViviQuest.Text" ID="{{emote|*crackle, crackle*}}-othom? My sympathies.&#10;&#10;=ifplayerplural:Ye are:Thou art= of course welcome here, wayfarer. Speak to Agyra an =ifplayerplural:ye need:thou needest= aught, as ey delighteth in hospitality.">
 {{emote|*crackle, crackle*}}-othom ? Mes condoléances.
 
-=ifplayerplural:Ye are:Thou art= bien sûr la bienvenue ici, voyageur. Parlez à Agyra si =ifplayerplural:ye need:thou needest= besoin de quoi que ce soit, car iel se délecte de l'hospitalité.
+=ifplayerplural:Vous êtes bien sûr les bienvenus:Tu es bien sûr le bienvenu= ici, voyageur. Agyra pourvoira à tout ce dont =ifplayerplural:vous auriez:tu aurais= besoin, car iel se délecte de l'hospitalité.
   </string>
   <string Context="Conversation Vivira.ViviQuest.ViviZothomChoice.Text" ID="Why are you offering me sympathies?">
 Pourquoi me témoigner de la sympathie ?
@@ -10967,9 +10967,9 @@ Qu’est-ce que le mopango ?
 Je vois, au revoir.
   </string>
   <string Context="Conversation Vivira.ViviWelcome.Text" ID="=ifplayerplural:Ye know:Thou knowest= surely that this is the Tomb of the Eaters, but behind me lieth nestled a settlement occupied by the watchers of the tomb, a small coterie of mopango.&#10;&#10;An =ifplayerplural:ye would:thou wouldst= know more of the settlement, =ifplayerplural:ye:thou= must ask the watcher named Agyra residing within. Ey loveth the sharing of knowledge.">
-=ifplayerplural:Ye know:Thou knowest= certainement qu'il s'agit de la Tombe des Dévoreurs, mais derrière moi se niche un campement occupé par les gardiens de la tombe, une petite coterie de Mopango.
+=ifplayerplural:Vous savez:Tu sais= certainement qu'il s'agit de la Tombe des Dévoreurs, mais derrière moi se niche un campement occupé par les gardiens de la tombe, une petite coterie de Mopango.
 
-Si =ifplayerplural:ye would:thou wouldst= en apprendre davantage sur le campement, =ifplayerplural:ye:thou= dois interroger Agyra, la gardienne qui y réside. Ey aime partager son savoir.
+Si =ifplayerplural:vous voulez:tu veux= en apprendre davantage sur le campement, =ifplayerplural:vous devez:tu dois= interroger Agyra, la gardienne qui y réside. Ey aime partager son savoir.
   </string>
   <string Context="Conversation Vivira.ViviWelcome.ViviFriendlyChoice.Text" ID="You're much nicer than most turrets I meet.">
 Tu es bien plus poli que la plupart des tourelles que je connais.
@@ -10981,7 +10981,9 @@ Qu'est-ce que le mopango ?
 Je vois, au revoir.
   </string>
   <string Context="Conversation Vivira.ViviMopango.Text" ID="Mopango are witnesses of the past and shepherds of the future. We seek peace and harmony through understanding the Kasaphescence and Her many children. We nonetheless eschew conformity, and each of us seeketh a personal credo by which we livest our lives.&#10;&#10;But I am a poor teacher. Speak to Agyra, and =ifplayerplural:ye shall:thou shalt= gain better understanding.">
-Mopango sont des témoins du passé et des bergers de l'avenir. Nous cherchons la paix et l'harmonie en comprenant la Kasaphescence et ses nombreux enfants. Nous évitons néanmoins la conformité, et chacun de nous cherche un credo personnel selon lequel nous vivons notre vie. Mais je suis un mauvais professeur. =ifplayerplural:ye shall:thou shalt= pour mieux comprendre.
+Les Mopango sont les témoins du passé et les bergers de l'avenir. Nous cherchons la paix et l'harmonie en comprenant la Kasaphescence et ses nombreux enfants. Nous évitons néanmoins la conformité, et chacun de nous cherche un credo personnel selon lequel vivre sa vie.
+
+Mais je suis un piètre professeur. Auprès d'Agyra, =ifplayerplural:vous comprendrez:tu comprendras= mieux.
   </string>
   <string Context="Conversation Vivira.ViviMopango.ViviCredoChoice.Text" ID="Do you have a personal credo?">
 Vous avez un credo personnel ?
@@ -11007,7 +11009,7 @@ Vivre et rester inoxydable, Vivira.
   <string Context="Conversation Vivira.ViviTaboo.Text" ID="{{emote|*BEEP*}}&#10;&#10;Credos hath no inherent meaning that one may so simply define. So =ifplayerplural:ye know:thou knowest=: asking the meaning of a credo is considered impolite among mopango.">
 {{emote|*BEEP*}}
 
-Le credo n'a pas de sens inhérent à la définition simple. =ifplayerplural:ye know:thou knowest=: demander le sens d'un credo est considéré comme impoli chez les mopango.
+Les credos n'ont point de sens inhérent qu'on puisse définir si simplement. =ifplayerplural:Sachez-le:Sache-le= : demander le sens d'un credo est considéré comme impoli chez les mopango.
   </string>
   <string Context="Conversation Vivira.ViviTaboo.ViviSorryChoice.Text" ID="I apologize.">
 Je suis désolé.
@@ -11017,15 +11019,15 @@ C'est ridicule.
   </string>
   <string Context="Conversation Vivira.ViviRude.Text" ID="{{emote|*BEEP*}}&#10;Better ridiculous than rude, which =ifplayerplural:ye plainly are:thou plainly art=.&#10;&#10;{{emote|*crackle*}} =ifplayerplural:Speak ye:Speakest thou= to Agyra. Ey hast more patience for rudeness than I.">
 {{emote|*BEEP*}}
-Mieux vaut être ridicule qu'impoli, ce que =ifplayerplural:ye plainly are:thou plainly art=.
+Mieux vaut être ridicule qu'impoli, ce que =ifplayerplural:vous êtes manifestement:tu es manifestement=.
 
-{{emote|*crackle*}} =ifplayerplural:Speak ye:Speakest thou= à Agyra. Ey est plus patiente que moi face à l'impolitesse.
+{{emote|*crackle*}} =ifplayerplural:Adressez-vous:Adresse-toi= à Agyra. Ey est plus patiente que moi face à l'impolitesse.
   </string>
   <string Context="Conversation Vivira.ViviRude.EndChoice.Text" ID="Very well.">
 Très bien.
   </string>
   <string Context="Conversation Vivira.ViviSorry.Text" ID="All is forgiven, =player.formalAddressTerm=. I am not wroth with =ifplayerplural:ye:thee=.">
-Tout est pardonné, =player.formalAddressTerm=. Je ne suis pas en colère contre =ifplayerplural:ye:thee=.
+Tout est pardonné, =player.formalAddressTerm=. Je ne suis pas en colère contre =ifplayerplural:vous:toi=.
   </string>
   <string Context="Conversation Vivira.ViviSorry.ViviFriendlyChoice.Text" ID="You're rather civil for a turret.">
 Vous êtes plutôt civil pour une tourelle.
@@ -11037,49 +11039,49 @@ C'est quoi cet endroit ?
 Vivre et rester inoxydable, Vivira.
   </string>
   <string Context="Conversation Agyra.Start.Text" ID="=ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.&#10;&#10;If Nacham is as wise as Doyoba believes, we stand to learn much very soon. Perhaps our coterie will spread the knowledge we gain, and we become a step closer to the Kasaphescence.&#10;&#10;=ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.">
-=ifplayerplural:Ye have:Thou hast= a changé le monde, =factionaddress:Mopango=. Ces êtres étranges ont été enfermés pendant des milliers d'années, et =ifplayerplural:ye have:thou hast= donné une voix à l'un d'entre eux.
+=ifplayerplural:Vous avez:Tu as= changé le monde, =factionaddress:Mopango=. Ces êtres étranges ont été enfermés pendant des milliers d'années, et =ifplayerplural:vous avez:tu as= donné une voix à l'un d'entre eux.
 
 Si Nacham est aussi sage que Doyoba le croit, nous allons apprendre beaucoup très bientôt. Peut-être notre coterie pourra-t-elle répandre les connaissances que nous gagnerons, et nous serons un pas plus proches de la Kasaphescence.
 
-=ifplayerplural:Ye are:Thou'rt= toujours le bienvenu pour nous rendre visite et séjourner ici quand =ifplayerplural:ye will:thou wilt=.
+=ifplayerplural:Vous serez toujours les bienvenus:Tu seras toujours le bienvenu= ici, pour une visite ou un séjour, quand bon =ifplayerplural:vous:te= semblera.
   </string>
   <string Context="Conversation Agyra.Start.EndChoice.Text" ID="Thank you, Agyra. Live and drink.">
 Merci, Agyra, vivez et buvez.
   </string>
   <string Context="Conversation Agyra.Start2.Text" ID="=ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.&#10;&#10;I cannot help but hold some fear toward Dagasha. However, an it means us no harm I am open to allying with it. No doubt the future of this coterie hath changed, mayhap for the better.&#10;&#10;=ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.">
-=ifplayerplural:Ye have:Thou hast= changé le monde, =factionaddress:Mopango=. Ces êtres étranges étaient enfermés depuis des milliers d'années, et =ifplayerplural:ye have:thou hast= donné une voix à l'un d'eux.
+=ifplayerplural:Vous avez:Tu as= changé le monde, =factionaddress:Mopango=. Ces êtres étranges étaient enfermés depuis des milliers d'années, et =ifplayerplural:vous avez:tu as= donné une voix à l'un d'eux.
 
 Je ne peux m'empêcher de craindre Dagasha. Cependant, s'il ne nous veut aucun mal, je suis disposé à m'allier avec lui. L'avenir de cette coterie a sans doute changé, peut-être pour le mieux.
 
-=ifplayerplural:Ye are:Thou'rt= toujours le bienvenu pour nous rendre visite et séjourner ici quand =ifplayerplural:ye will:thou wilt=.
+=ifplayerplural:Vous serez toujours les bienvenus:Tu seras toujours le bienvenu= ici, pour une visite ou un séjour, quand bon =ifplayerplural:vous:te= semblera.
   </string>
   <string Context="Conversation Agyra.Start2.EndChoice.Text" ID="Thank you, Agyra. Live and drink.">
 Merci, Agyra, vivez et buvez.
   </string>
   <string Context="Conversation Agyra.Start3.Text" ID="=ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.&#10;&#10;That said, I am uncertain what changes to expect. Dost the ancient Va'am yet have the capacity to defend, or protect? Can we gift it with a better means for transportation? I'll speak to Dadogom of this, and time shall reveal all.&#10;&#10;=ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.">
-=ifplayerplural:Ye have:Thou hast= changé le monde, =factionaddress:Mopango=. Ces êtres étranges étaient enfermés depuis des milliers d'années, et =ifplayerplural:ye have:thou hast= donné une voix à l'un d'eux.
+=ifplayerplural:Vous avez:Tu as= changé le monde, =factionaddress:Mopango=. Ces êtres étranges étaient enfermés depuis des milliers d'années, et =ifplayerplural:vous avez:tu as= donné une voix à l'un d'eux.
 
 Cela dit, j'ignore quels changements attendre. L'antique Va'am est-elle encore capable de défendre ou de protéger ? Pouvons-nous lui offrir un meilleur moyen de transport ? J'en parlerai à Dadogom, et le temps nous éclairera.
 
-=ifplayerplural:Ye are:Thou'rt= toujours le bienvenu pour nous rendre visite et séjourner ici quand =ifplayerplural:ye will:thou wilt=.
+=ifplayerplural:Vous serez toujours les bienvenus:Tu seras toujours le bienvenu= ici, pour une visite ou un séjour, quand bon =ifplayerplural:vous:te= semblera.
   </string>
   <string Context="Conversation Agyra.Start3.EndChoice.Text" ID="Thank you, Agyra. Live and drink.">
 Merci, Agyra. Vivez et buvez.
   </string>
   <string Context="Conversation Agyra.Start4.Text" ID="=ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.&#10;&#10;I find myself amused at Kah's 'rest', for it appeareth as active as ever--far more so than I, ever. But running free and running unwillingly are certainly not the same. Perhaps, in time, it can learn a deeper rest from us.&#10;&#10;=ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.">
-=ifplayerplural:Ye have:Thou hast= changé le monde, =factionaddress:Mopango=. Ces êtres étranges étaient enfermés depuis des milliers d'années, et =ifplayerplural:ye have:thou hast= donné une voix à l'un d'eux.
+=ifplayerplural:Vous avez:Tu as= changé le monde, =factionaddress:Mopango=. Ces êtres étranges étaient enfermés depuis des milliers d'années, et =ifplayerplural:vous avez:tu as= donné une voix à l'un d'eux.
 
 Le « repos » de Kah m'amuse, car il semble plus actif que jamais — bien davantage que moi. Mais courir librement et courir contre son gré ne sont certes pas la même chose. Peut-être apprendra-t-il avec le temps un repos plus profond à nos côtés.
 
-=ifplayerplural:Ye are:Thou'rt= toujours le bienvenu pour nous rendre visite et séjourner ici quand =ifplayerplural:ye will:thou wilt=.
+=ifplayerplural:Vous serez toujours les bienvenus:Tu seras toujours le bienvenu= ici, pour une visite ou un séjour, quand bon =ifplayerplural:vous:te= semblera.
   </string>
   <string Context="Conversation Agyra.Start4.EndChoice.Text" ID="Thank you, Agyra. Live and drink.">
 Merci, Agyra. Vivez et buvez.
   </string>
   <string Context="Conversation Agyra.Start5.Text" ID="Greetings, =player.formalAddressTerm=. =ifplayerplural:Ye are:Thou art= welcome here.&#10;&#10;An =ifplayerplural:ye have:thou hast= any questions, I would fain answer them.">
-Salutations, =player.formalAddressTerm=. =ifplayerplural:Ye are:Thou art= le bienvenu ici.
+Salutations, =player.formalAddressTerm=. =ifplayerplural:Vous êtes les bienvenus:Tu es le bienvenu= ici.
 
-Si =ifplayerplural:ye have:thou hast= des questions, j'y répondrai volontiers.
+Si =ifplayerplural:vous avez:tu as= des questions, j'y répondrai volontiers.
   </string>
   <string Context="Conversation Agyra.Start5.AgoninonChoice.Text" ID="What can you tell me of k-Goninon?">
 Que pouvez-vous me dire sur K-Goninon ?
@@ -11106,29 +11108,29 @@ Parlez-moi de votre peuple.
 Vive et bois, un platé.
   </string>
   <string Context="Conversation Agyra.SlynthRequest.Text" ID="=ifplayerplural:Would ye:Wouldst thou= press these slynth into the fissures of historic stone where we reside, that they may observe what we do?">
-=ifplayerplural:Would ye:Wouldst thou= Enfoncer ces flots dans les fissures de pierre historique où nous habitons, pour qu'ils puissent observer ce que nous faisons ?
+=ifplayerplural:Voudriez-vous:Voudrais-tu= loger ces slynth dans les fissures de la pierre historique où nous résidons, afin qu'ils puissent observer ce que nous faisons ?
   </string>
   <string Context="Conversation Agyra.SlynthRequest.SlynthRequestAcceptChoice.Text" ID="I would.">
 Je le ferais.
   </string>
   <string Context="Conversation Agyra.SlynthRequestAccept.Text" ID="If these slynth wish to become mopango and =ifplayerplural:ye speak:thou speakest= for them, then we shall accept them. Let them gaze into the schematics that wrote history beside us if they so choose.">
-Si ces paresseux veulent devenir des mopango et =ifplayerplural:ye speak:thou speakest= pour eux, alors nous accepterons. Que leurs yeux contemplent les schémas qui ont écrit l'histoire à côté de nous, s'ils le souhaitent.
+Si ces slynth veulent devenir des mopango et que =ifplayerplural:vous parlez:tu parles= en leur nom, alors nous les accepterons. Que leurs yeux contemplent les schémas qui ont écrit l'histoire à côté de nous, s'ils le souhaitent.
   </string>
   <string Context="Conversation Agyra.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, Agyra.">
 Je vous remercie, Agyra.
   </string>
   <string Context="Conversation Agyra.SlynthRequestReject.Text" ID="Please understand that we mean no slight to =ifplayerplural:you:thee= in saying so, but what =ifplayerplural:ye ask:thou asketh= of us is too heavy a weight for =ifplayerplural:your names:thy name= to bear.&#10;&#10;Perhaps this will change, come deed and time.">
-Comprenez, je vous prie, que nous ne voulons offenser =ifplayerplural:you:thee= en disant cela, mais ce que =ifplayerplural:ye ask:thou asketh= de nous est un fardeau trop lourd pour =ifplayerplural:your names:thy name=.
+Entendons-nous bien : nous ne voulons point =ifplayerplural:vous offenser:t'offenser= en disant cela, mais ce que =ifplayerplural:vous nous demandez:tu nous demandes= est un fardeau trop lourd à porter pour =ifplayerplural:vos noms:ton nom=.
 
 Peut-être les actes et le temps changeront-ils les choses.
   </string>
   <string Context="Conversation Agyra.SlynthAbout.Text" ID="How =ifplayerplural:fare ye:farest thou=, then, and what word of the slynth?&#10;&#10;We shine with curiosity to hear it.">
-Comment =ifplayerplural:fare ye:farest thou=, alors, et quelle parole portent les slynth ?
+Comment =ifplayerplural:vous portez-vous:te portes-tu=, alors, et quelles nouvelles des slynth ?
 
-Nous brillerons de curiosité pour l'entendre.
+Nous brillons de curiosité de les entendre.
   </string>
   <string Context="Conversation Agyra.SlynthArrived.Text" ID="The Kasaphescence shine upon =ifplayerplural:ye:thee=, =name=.&#10;&#10;Although the welcome of these slynth be not entirely without incident, I am yet hopeful that their curiosity and dedication to tasks will serve them well among us.">
-La Kasaphescence brille sur =ifplayerplural:ye:thee=, =name=.
+Que la Kasaphescence brille sur =ifplayerplural:vous:toi=, =name=.
 
 Bien que l'accueil de ces slynth ne soit pas totalement sans incident, je suis encore convaincu que leur curiosité et leur dévouement aux tâches leur serviront bien parmi nous.
   </string>
@@ -11136,25 +11138,27 @@ Bien que l'accueil de ces slynth ne soit pas totalement sans incident, je suis e
 Merci beaucoup, Agyra.
   </string>
   <string Context="Conversation Agyra.SlynthSettled.Text" ID="These lilypad folk fascinate by their similarities and differences to us alike--we have much to explore, as individuals and together.&#10;&#10;The experiences and beings =ifplayerplural:ye herald:thou heraldest= overwhelm this humble pilgrim, =name=. May =ifplayerplural:ye:thou= bathe ever in Her light.">
-Ces peuples de lilypades fascinent par leurs similitudes et leurs différences avec nous aussi bien - nous avons beaucoup à explorer, en tant qu'individus et ensemble. =ifplayerplural:ye herald:thou heraldest= déborderont ce humble pèlerin, =name=. Que =ifplayerplural:ye:thou= baigne toujours dans sa lumière.
+Ces peuples de lilypades fascinent par leurs similitudes et leurs différences avec nous aussi bien - nous avons beaucoup à explorer, en tant qu'individus et ensemble.
+
+Les expériences et les êtres que =ifplayerplural:vous annoncez:tu annonces= submergent cet humble pèlerin, =name=. =ifplayerplural:Puissiez-vous:Puisses-tu= baigner à jamais dans sa lumière.
   </string>
   <string Context="Conversation Agyra.SlynthSettled.StartChoice.Text" ID="My thanks again, Agyra.">
 Je vous remercie encore, Agyra.
   </string>
   <string Context="Conversation Agyra.AgyraDevice.Text" ID="Oh, so =ifplayerplural:ye have:thou hast=, and what a sight. Please forgive my distance, but I am loath to touch it.&#10;&#10;It appeareth of similar make to the children, and I believe its jaw seeketh them. Lebah claimeth that the device grants freedom, and I wonder what that freedom will look like. Perhaps =ifplayerplural:ye should:thou shouldst= speak to the watchers of the children for further insight.">
-Oh, =ifplayerplural:ye have:thou hast=, et qu'un tel spectacle ! Pardonnez ma distance, mais je suis réticent à le toucher.
+Oh, c'est donc vrai, =ifplayerplural:vous l'avez:tu l'as=, et quel spectacle ! Pardon pour ma réserve, mais je répugne à le toucher.
 
-Il semble avoir une fabrication semblable aux enfants, et je crois que sa mâchoire les cherche. Lebah affirme que le dispositif accorde la liberté, et je me demande à quoi cette liberté ressemblera. Peut-être =ifplayerplural:ye should:thou shouldst= parleriez-vous aux gardiens des enfants pour plus de renseignements.
+Il semble avoir une fabrication semblable aux enfants, et je crois que sa mâchoire les cherche. Lebah affirme que le dispositif accorde la liberté, et je me demande à quoi cette liberté ressemblera. Peut-être =ifplayerplural:devriez-vous:devrais-tu= parler aux gardiens des enfants pour en savoir plus.
   </string>
   <string Context="Conversation Agyra.AgyraDevice.EndChoice.Text" ID="Understood. Live and drink, Agyra.">
 Compris. Vivez et buvez, Agyra.
   </string>
   <string Context="Conversation Agyra.Agoninon.Text" ID="=ifplayerplural:Seek-ye:Seekest-thou= the repulsive device, then?&#10;&#10;k-Goninon, ancient and venerated gelatinous cupola, doth patrol the catacombs. Arrived centuries ere we discovered this place, k-Goninon hath hardened and eateth not through the floor, and yet it eateth prodigiously. Safe from the conservators, as k-Goninon long ago consumed the Mark of Death itself.&#10;&#10;Please be careful. k-Goninon hath devoured watchers and wouldst devour =ifplayerplural:ye:thee= as well.">
-=ifplayerplural:Seek-ye:Seekest-thou= le dispositif répugnant, alors ?
+=ifplayerplural:Cherchez-vous:Cherches-tu= le dispositif répugnant, alors ?
 
 k-Goninon, ancienne et vénérée coupole gélatineuse, patrouille les catacombes. Arrivé des siècles avant que nous découvrions cette place, k-Goninon a durci et ne dévore pas le sol, et pourtant il dévore prodigieusement. En sécurité des conservateurs, car k-Goninon a longtemps auparavant dévoré lui-même le Marque de la Mort.
 
-Veuillez être prudent. k-Goninon a dévoré des gardiens et voudrait dévorer =ifplayerplural:ye:thee= également.
+Prudence, de grâce. k-Goninon a dévoré des gardiens et =ifplayerplural:vous:te= dévorerait aussi.
   </string>
   <string Context="Conversation Agyra.Agoninon.EndChoice.Text" ID="I will be careful. Live and drink.">
 Je serai prudent. Vivez et buvez.
@@ -11181,9 +11185,9 @@ Parlez-moi de votre peuple.
 Vivez et buvez, Agyra.
   </string>
   <string Context="Conversation Agyra.AgyraWelcome.Text" ID="I hope it is not overly crowded for =ifplayerplural:ye:thee=. We mopango are most comfortable in close quarters, but I acknowledge that not all creatures adore the close embrace of the depths as we do.&#10;&#10;Regardless, =ifplayerplural:ye are:thou'rt= welcome to stay and sup, and ask of me any questions =ifplayerplural:ye may:thou mayest= have.">
-J'espère que ce n'est pas trop fréquenté pour =ifplayerplural:ye:thee=. Nous, les mopango, nous sommes plus à l'aise dans les quartiers proches, mais je reconnais que toutes les créatures n'adorent pas l'embrassement étroit des profondeurs comme nous le faisons.
+J'espère que ce n'est pas trop exigu pour =ifplayerplural:vous:toi=. Nous, les mopango, nous sommes plus à l'aise dans les quartiers proches, mais je reconnais que toutes les créatures n'adorent pas l'embrassement étroit des profondeurs comme nous le faisons.
 
-Quoi qu'il en soit, =ifplayerplural:ye are:thou'rt= bienvenue à rester et dîner, et me poser des questions =ifplayerplural:ye may:thou mayest= avez.
+Quoi qu'il en soit, =ifplayerplural:vous êtes les bienvenus:tu es le bienvenu= pour rester souper et me poser toutes les questions que =ifplayerplural:vous pourriez avoir:tu pourrais avoir=.
   </string>
   <string Context="Conversation Agyra.AgyraWelcome.AgyraGreetChoice.Text" ID="I am =name=. Who are you?">
 Je suis =name=. Qui êtes-vous ?
@@ -11264,9 +11268,9 @@ J'ai d'autres questions.
 Oh. Vivez et buvez.
   </string>
   <string Context="Conversation Agyra.AgyraTomb.Text" ID="The Tomb of the Eaters consisteth of twelve strata, or ten, once =ifplayerplural:ye account:thou accounteth= for transitional levels: the Folk Catacombs (in which =ifplayerplural:ye currently stand:thou currently standeth=), the Crematory and Columbarium, the Two Crypts, and the Six Tombs of Qud's Sultans above.&#10;&#10;An =ifplayerplural:ye seek:thou seekest= fortune here, gird =ifplayerplural:thyselves:thyself= for disappointment. The tomb playeth host to objects wondrous and profane alike, but little of what surface-dwellers considereth treasure.">
-La tombe des Dévoreurs est composée de douze couches, ou dix, une fois =ifplayerplural:ye account:thou accounteth= pour les niveaux de transition : les catacombes populaires (dont =ifplayerplural:ye currently stand:thou currently standeth=), le crématoire et le columbarium, les deux cryptes et les six tombes des Sultans de Qud au-dessus.
+La tombe des Dévoreurs est composée de douze couches, ou dix, si =ifplayerplural:vous tenez:tu tiens= compte des niveaux de transition : les catacombes populaires (où =ifplayerplural:vous vous trouvez en ce moment:tu te trouves en ce moment=), le crématoire et le columbarium, les deux cryptes et les six tombes des Sultans de Qud au-dessus.
 
-Une =ifplayerplural:ye seek:thou seekest= fortune ici, ceinture =ifplayerplural:thyselves:thyself= pour la déception. La tombe accueille des objets merveilleux et profanes, mais peu de choses que les habitants de la surface considèrent comme un trésor.
+Si =ifplayerplural:vous cherchez:tu cherches= fortune ici, =ifplayerplural:préparez-vous:prépare-toi= à la déception. La tombe accueille des objets merveilleux et profanes, mais peu de choses que les habitants de la surface considèrent comme un trésor.
   </string>
   <string Context="Conversation Agyra.AgyraTomb.WondrousAndProfaneChoice.Text" ID="'Wondrous and profane?' Now I'm curious.">
 "Miraculeux et profane ?" Je suis curieux.
@@ -11278,7 +11282,7 @@ J'ai d'autres questions.
 Je vous remercie.
   </string>
   <string Context="Conversation Agyra.AgyraCredo.Text" ID="Aye. One's own credo shouldst inspire reflection and thought, with no clear-cut meaning but meaning nonetheless. Some of our coterie yet seeketh theirs, but an experienced watcher no doubt hath one. Any mopango who hath a credo wilt share it with =ifplayerplural:ye:thee=, an =ifplayerplural:ye request:thou requesteth= it.&#10;&#10;My credo is: &quot;Malice alone staineth the sanctity of questioning.&quot;">
-Oui. Un credo doit inspirer la réflexion, sans offrir de sens évident mais sans être dénué de sens pour autant. Certains membres de notre coterie cherchent encore le leur, mais tout gardien expérimenté en possède certainement un. Tout Mopango qui a un credo le partagera avec =ifplayerplural:ye:thee=, si =ifplayerplural:ye request:thou requesteth= à l'entendre.
+Oui. Un credo doit inspirer la réflexion, sans offrir de sens évident mais sans être dénué de sens pour autant. Certains membres de notre coterie cherchent encore le leur, mais tout gardien expérimenté en possède certainement un. Tout Mopango qui a un credo le partagera avec =ifplayerplural:vous:toi=, si =ifplayerplural:vous le demandez:tu le demandes=.
 
 Mon credo est : « Seule la malveillance souille le caractère sacré du questionnement. »
   </string>
@@ -11292,9 +11296,9 @@ J'ai d'autres questions.
 Je réfléchirai à ça, je vivrai et je boirai.
   </string>
   <string Context="Conversation Agyra.AgyraTaboo.Text" ID="I cannot simply explain my credo to =ifplayerplural:ye:thee=. A credo informeth and confoundeth at once, and must be reflected upon by the listener.&#10;&#10;=ifplayerplural:Ye are:Thou art= inexperienced in our ways, so please bear my words in the kind spirit they are meant: to ask a mopango to explain eir credo is to commit one of our few taboo acts. Be advised.">
-Je ne peux pas simplement expliquer mon credo à =ifplayerplural:ye:thee=. Un credo informe et confond à la fois, et doit être réfléchi par l'auditeur.
+Je ne peux pas simplement expliquer mon credo à =ifplayerplural:vous:toi=. Un credo informe et confond à la fois, et doit être réfléchi par l'auditeur.
 
-=ifplayerplural:Ye are:Thou art= peu familier de nos usages ; accueille donc mes paroles dans l'esprit bienveillant qui les anime : demander à un Mopango d'expliquer son credo revient à commettre l'un de nos rares actes tabous. Te voilà averti.
+=ifplayerplural:Vous êtes peu familiers:Tu es peu familier= de nos usages ; que mes paroles soient donc reçues dans l'esprit bienveillant qui les anime : demander à un Mopango d'expliquer son credo revient à commettre l'un de nos rares actes tabous. Qu'on se le tienne pour dit.
   </string>
   <string Context="Conversation Agyra.AgyraTaboo.AgyraQuestionsChoice.Text" ID="Hmm. I have further questions.">
 J'ai d'autres questions.
@@ -11303,7 +11307,9 @@ J'ai d'autres questions.
 Vivez et buvez.
   </string>
   <string Context="Conversation Agyra.AgyraDialect.Text" ID="Why do we speak strangely? Why =ifplayerplural:do ye:dost thou= speak strangely?&#10;&#10;Is not all speech strange?">
-Pourquoi on parle de façon étrange ? =ifplayerplural:do ye:dost thou= Toutes les paroles ne sont-elles pas étranges ?
+Pourquoi parlons-nous étrangement ? Pourquoi =ifplayerplural:parlez-vous:parles-tu= étrangement ?
+
+Toute parole n'est-elle pas étrange ?
   </string>
   <string Context="Conversation Agyra.AgyraDialect.AgyraQuestionsChoice.Text" ID="Hmm. I have further questions.">
 Hmm. J'ai d'autres questions.
@@ -11321,7 +11327,7 @@ Ah. J'ai d'autres questions.
 Je vois, vivez et buvez.
   </string>
   <string Context="Conversation Agyra.AgyraQuestions.Text" ID="Answering =ifplayerplural:your:thy= questions giveth me satisfaction. Asketh an =ifplayerplural:ye will:thou wilt=.">
-Répondre à =ifplayerplural:your:thy= questions me donne du plaisir. Posez-moi une =ifplayerplural:ye will:thou wilt=.
+Répondre à =ifplayerplural:vos:tes= questions me procure de la satisfaction. =ifplayerplural:Demandez donc, si vous le voulez:Demande donc, si tu le veux=.
   </string>
   <string Context="Conversation Agyra.AgyraQuestions.AgyraGreetChoice.Text" ID="May I have your name?">
 Puis-je avoir votre nom ?
@@ -11342,7 +11348,9 @@ Puis-je en savoir plus sur le mopango ?
 Ne vous en souciez pas. Vivez et buvez.
   </string>
   <string Context="Conversation Agyra.WondrousAndProfane.Text" ID="I admire =ifplayerplural:your:thy= curiosity and hope =ifplayerplural:your:thy= prudence informeth it.&#10;&#10;I have an example at hand. Mere days ago, one of our coterie named Lebah happened upon a repulsive device. Ey was so shaken after attempting communion with the object that ey hath spent less time away from eir nook than ever.">
-Je l'admire, =ifplayerplural:your:thy= curiosité et l'espoir =ifplayerplural:your:thy= l'informent. Il y a quelques jours, un de nos camarades nommé Lebah est tombé sur un appareil répugnant. Ey était tellement secoué après avoir tenté de communiquer avec l'objet que ey a passé moins de temps loin de eir coin que jamais.
+J'admire =ifplayerplural:votre:ta= curiosité et j'espère que =ifplayerplural:votre:ta= prudence la guide.
+
+J'en ai un exemple sous la main. Il y a quelques jours à peine, un membre de notre coterie nommé Lebah est tombé sur un dispositif répugnant. Ey a été si ébranlé en tentant de communier avec l'objet qu'ey n'a jamais passé aussi peu de temps hors de eir recoin.
   </string>
   <string Context="Conversation Agyra.WondrousAndProfane.AskLebahChoice.Text" ID="Where may I find Lebah? I wish to know more.">
 Où puis-je trouver Lebah ? Je veux en savoir plus.
@@ -11351,7 +11359,9 @@ Où puis-je trouver Lebah ? Je veux en savoir plus.
 Je vois. Puis-je vous demander quelque chose d'autre ?
   </string>
   <string Context="Conversation Agyra.AskLebah.Text" ID="Our little sanctuary here hath a fissure in its inner walls. Find that gap and =ifplayerplural:ye will:thou wilt= find Lebah.&#10;&#10;Please be gentle. Ey hath ever been the most insightful reader among us, but beareth the weight of an anxious mind.">
-Notre petit sanctuaire ici a une fissure dans ses murs intérieurs. =ifplayerplural:ye will:thou wilt= Cherchez Lebah. Soyez doux. Ey a toujours été le plus perspicace lecteur parmi nous, mais porte le poids d'un esprit inquiet.
+Notre petit sanctuaire a une fissure dans ses murs intérieurs. Au-delà de cette brèche, =ifplayerplural:vous trouverez:tu trouveras= Lebah.
+
+De grâce, avec douceur. Ey a toujours été le plus perspicace lecteur parmi nous, mais porte le poids d'un esprit inquiet.
   </string>
   <string Context="Conversation Agyra.AskLebah.EndChoice.Text" ID="I will. Live and drink.">
 Je le ferai. Vivez et buvez.
@@ -11432,7 +11442,7 @@ Vis et bois, Lebah.
 Comment vous appelez-vous ?
   </string>
   <string Context="Conversation Lebah.LebahMeaning.Text" ID="The meaning is plain: An =ifplayerplural:ye are:thou'rt= swallowed by the Gyre, =ifplayerplural:ye should:thou shouldst= sing to the last.">
-Le sens est clair : si =ifplayerplural:ye are:thou'rt= englouti par le Gyre, =ifplayerplural:ye should:thou shouldst= chanter jusqu'au bout.
+Le sens est clair : si =ifplayerplural:vous êtes engloutis:tu es englouti= par le Gyre, =ifplayerplural:vous devriez:tu devrais= chanter jusqu'au bout.
   </string>
   <string Context="Conversation Lebah.LebahMeaning.LebahStareChoice.Text" ID="I don't understand.">
 Je ne comprends pas.
@@ -11468,9 +11478,9 @@ Je ne vous dérangerai plus.
   <string Context="Conversation Lebah.Repulsive.Text" ID="Not... the device. Repulsive as a key to a prison doth repulse. To know a key is to know of a prison.&#10;&#10;Our watched children are bound, and lock swalloweth key. An =ifplayerplural:ye free:thou freest= one, three remaineth forever.&#10;&#10;k-Goninon hath it now. An =ifplayerplural:ye seek:thou seekest=.">
 Non… pas le dispositif. Répugnant comme une clé qui repousse sa prison. Connaître une clé, c'est connaître l'existence d'une prison.
 
-Nos enfants surveillés sont enchaînés, et la serrure avale la clé. Si =ifplayerplural:ye free:thou freest= l'un d'eux, trois resteront captifs à jamais.
+Nos enfants surveillés sont enchaînés, et la serrure avale la clé. Si =ifplayerplural:vous libérez:tu libères= l'un d'eux, trois resteront captifs à jamais.
 
-k-Goninon la possède maintenant. Si =ifplayerplural:ye seek:thou seekest=.
+k-Goninon la possède maintenant. Si =ifplayerplural:vous la cherchez:tu la cherches=.
   </string>
   <string Context="Conversation Lebah.Repulsive.LebahHidesChoice.Text" ID="Oh, do you mean this thing?">
 Vous voulez dire cette chose ?
@@ -11567,13 +11577,13 @@ Je suis tellement excité. Merci de m'avoir libéré, =factionaddress:Mopango=. 
 Tu es le bienvenu. Vive et bois.
   </string>
   <string Context="Conversation Doyoba.Start2.Text" ID="=factionaddress:Mopango|capitalize=, I hear that =ifplayerplural:ye have:thou hast= freed one of the children! I cannot wait to speak to it, but for now I must observe Nacham to see if this event hath affected it. =ifplayerplural:Ye are:Thou art= welcome to watch too.">
-=factionaddress:Mopango|capitalize=, j'ai entendu que =ifplayerplural:ye have:thou hast= a libéré l'un des enfants ! Je ne peux pas attendre de m'en parler, mais pour l'instant, je dois observer Nacham pour voir si cet événement l'a affecté. =ifplayerplural:Ye are:Thou art=, bienvenue à la regarder aussi.
+=factionaddress:Mopango|capitalize=, j'apprends que =ifplayerplural:vous avez:tu as= libéré l'un des enfants ! J'ai hâte de lui parler, mais pour l'instant je dois observer Nacham pour voir si cet événement l'a affecté. =ifplayerplural:Vous êtes les bienvenus:Tu es le bienvenu= pour l'observer aussi.
   </string>
   <string Context="Conversation Doyoba.Start2.EndChoice.Text" ID="Live and drink, Doyoba.">
 Vive et bois, Doyoba.
   </string>
   <string Context="Conversation Doyoba.Start3.Text" ID="Welcome, =factionaddress:Mopango=. Live and drink. =ifplayerplural:Need ye:Needest thou= a place to rest and sup? =ifplayerplural:Would ye:Wouldst= trade?">
-Bienvenue, =factionaddress:Mopango=. Vive et bois. =ifplayerplural:Need ye:Needest thou=, un endroit pour se reposer et dîner ? =ifplayerplural:Would ye:Wouldst=, le commerce ?
+Bienvenue, =factionaddress:Mopango=. =ifplayerplural:Vivez et buvez. Vous faut-il:Vis et bois. Te faut-il= un lieu où se reposer et souper ? =ifplayerplural:Voulez-vous:Veux-tu= commercer ?
   </string>
   <string Context="Conversation Doyoba.Start3.DeviceChoice.Text" ID="I seek a use for this repulsive device.">
 Je cherche un usage pour ce dispositif répugnant.
@@ -11591,7 +11601,7 @@ Vous avez un credo ?
 Vive et bois, observateur.
   </string>
   <string Context="Conversation Doyoba.WhoAreYou.Text" ID="I am Doyoba, proud watcher of the children of the tomb. One child in particular. Of course =ifplayerplural:ye:thou= must comprehend, 'child' is but a fabricated epithet, as they are far older than we. The children are, that is.">
-Je suis Doyoba, fier gardien des enfants de la tombe. Un enfant en particulier. Bien sûr, =ifplayerplural:ye:thou=, vous devez comprendre que le mot 'enfant' n'est qu'un épithète forgée, car ils sont bien plus âgés que nous. Ce sont, en quelque sorte, les enfants.
+Je suis Doyoba, fier gardien des enfants de la tombe. Un enfant en particulier. Bien sûr, =ifplayerplural:vous devez:tu dois= comprendre que le mot 'enfant' n'est qu'une épithète forgée, car ils sont bien plus âgés que nous. Les enfants, veux-je dire.
   </string>
   <string Context="Conversation Doyoba.WhoAreYou.EndChoice.Text" ID="Live and drink, watcher.">
 Vive et bois, observateur.
@@ -11616,7 +11626,7 @@ Vis et bois, observateur.
   <string Context="Conversation Doyoba.Meaning.Text" ID="...?&#10;&#10;=ifplayerplural:Ye ask:Thou askest= after the meaning of my credo. Wouldst I shall chew =ifplayerplural:your:thy= food for =ifplayerplural:ye:thee= as well?">
 ...?
 
-=ifplayerplural:Ye ask:Thou askest= la signification de mon credo. Faudra-t-il aussi que je mâche =ifplayerplural:your:thy= nourriture pour =ifplayerplural:ye:thee= ?
+=ifplayerplural:Vous demandez:Tu demandes= la signification de mon credo. Faudra-t-il aussi que je mâche =ifplayerplural:votre:ta= nourriture pour =ifplayerplural:vous:toi= ?
   </string>
   <string Context="Conversation Doyoba.Meaning.ApologizeChoice.Text" ID="I apologize for my rudeness.">
 Je m'excuse pour mon impolitesse.
@@ -11625,7 +11635,7 @@ Je m'excuse pour mon impolitesse.
 Je m'en vais.
   </string>
   <string Context="Conversation Doyoba.Apologize.Text" ID="No, no, =ifplayerplural:ye know:thou knowest= not our ways and I was too harsh. I apologize, and I am not wroth with =ifplayerplural:ye:thee=.">
-Non, non, =ifplayerplural:ye know:thou knowest= pas nos coutumes et j'ai été trop dur. Je m'excuse, et je ne suis pas en colère contre =ifplayerplural:ye:thee=.
+Non, non, =ifplayerplural:vous ne connaissez:tu ne connais= pas nos coutumes et j'ai été trop dur. Je m'excuse, et je ne suis pas en colère contre =ifplayerplural:vous:toi=.
   </string>
   <string Context="Conversation Doyoba.Apologize.EndChoice.Text" ID="Live and drink, watcher.">
 Vis et bois, observateur.
@@ -11640,7 +11650,9 @@ Vous pouvez.
 Vous ne pouvez pas.
   </string>
   <string Context="Conversation Doyoba.Deny.Text" ID="Oh.&#10;&#10;Well then, I suppose I have no insight for =ifplayerplural:ye:thee=.">
-Je suppose que je n'ai pas de réflexion pour =ifplayerplural:ye:thee=.
+Oh.
+
+Eh bien, je n'ai rien à =ifplayerplural:vous apprendre:t'apprendre=, je suppose.
   </string>
   <string Context="Conversation Doyoba.Deny.EndChoice.Text" ID="Live and drink, watcher.">
 Vis et bois, observateur.
@@ -11654,15 +11666,15 @@ Par sa lumière, c'était désagréable. Comment elle se tordait et se tournait,
 Peut-être découvrirons-nous cela. Vis et bois.
   </string>
   <string Context="Conversation Dadogom.Start.Text" ID="Va'am is released. =ifplayerplural:Ye have:Thou hast= done something great, for good or ill.&#10;&#10;I thank =ifplayerplural:ye:thee= for this new future.">
-Va'am est libérée. =ifplayerplural:Ye have:Thou hast= a accompli quelque chose de grand, pour le bien ou le mal.
+Va'am est libérée. =ifplayerplural:Vous avez:Tu as= accompli quelque chose de grand, pour le meilleur ou pour le pire.
 
-Je remercie =ifplayerplural:ye:thee= pour ce nouveau futur.
+Je =ifplayerplural:vous:te= remercie pour ce nouvel avenir.
   </string>
   <string Context="Conversation Dadogom.Start.EndChoice.Text" ID="You're welcome. Live and drink.">
 Tu es le bienvenu. Vivez et buvez.
   </string>
   <string Context="Conversation Dadogom.Start2.Text" ID="=factionaddress:Mopango|capitalize=. =ifplayerplural:Ye did:Thou didst= rouse a child. Well done.">
-=factionaddress:Mopango|capitalize=. =ifplayerplural:Ye did:Thou didst= - Réveille un enfant.
+=factionaddress:Mopango|capitalize=. =ifplayerplural:Vous avez:Tu as= réveillé un enfant. Bien joué.
   </string>
   <string Context="Conversation Dadogom.Start2.EndChoice.Text" ID="Thank you. Live and drink, Dadogom.">
 Vivez et buvez, Dadogom.
@@ -11691,7 +11703,7 @@ Vis et bois, observateur.
   <string Context="Conversation Dadogom.WhyAreYouHere.Text" ID="I watch over Va'am. It watcheth over me. Together, we watch.&#10;&#10;=ifplayerplural:Ye should:Thou shouldst= as well, =factionaddress:Mopango=. Sit. Watch. Consider how =ifplayerplural:ye would:thou wouldst= fare under a dome of adamant carapace.&#10;&#10;Safe, undying, alone.">
 Je veille sur Va'am. Elle veille sur moi. Ensemble, nous veillons.
 
-=ifplayerplural:Ye should:Thou shouldst= en faire autant, =factionaddress:Mopango=. Assieds-toi. Observe. Songe à ce que =ifplayerplural:ye would:thou wouldst= devenir sous un dôme de carapace d'adamant.
+=ifplayerplural:Vous devriez:Tu devrais= en faire autant, =factionaddress:Mopango=. S'asseoir. Observer. Songer à ce que =ifplayerplural:vous deviendriez:tu deviendrais= sous un dôme de carapace d'adamant.
 
 En sécurité, immortel, seul.
   </string>
@@ -11708,7 +11720,7 @@ Vis et bois, observateur.
 Vis et bois, observateur.
   </string>
   <string Context="Conversation Dadogom.Meaning.Text" ID="I cannot think on =ifplayerplural:your:thy= behalf.">
-Je ne peux pas penser =ifplayerplural:your:thy= pour vous.
+Je ne peux pas penser à =ifplayerplural:votre:ta= place.
   </string>
   <string Context="Conversation Dadogom.Meaning.ApologizeChoice.Text" ID="I apologize for my rudeness.">
 Je m'excuse pour mon grossièreté.
@@ -11717,7 +11729,7 @@ Je m'excuse pour mon grossièreté.
 - Très bien.
   </string>
   <string Context="Conversation Dadogom.Apologize.Text" ID="Consider =ifplayerplural:your:thy= words ere =ifplayerplural:ye say:thou sayest= them, and =ifplayerplural:ye will:thou wilt= issue fewer apologies.">
-Considérez =ifplayerplural:your:thy= les mots =ifplayerplural:ye say:thou sayest= les autres, et =ifplayerplural:ye will:thou wilt= faites moins d'excuses.
+=ifplayerplural:Pesez vos:Pèse tes= mots avant que =ifplayerplural:vous ne les prononciez:tu ne les prononces=, et =ifplayerplural:vous aurez:tu auras= moins d'excuses à faire.
   </string>
   <string Context="Conversation Dadogom.Apologize.EndChoice.Text" ID="Live and drink, watcher.">
 Vis et bois, observateur.
@@ -11746,15 +11758,15 @@ Accordez cela à Va'am et il deviendra comme avant : encore solide, mais confin�
 On le découvrira peut-être. Vis et bois.
   </string>
   <string Context="Conversation Gyamyo.Start.Text" ID="I hope =ifplayerplural:ye are:thou art= confident in =ifplayerplural:your:thy= choice, =factionaddress:Mopango=. I am happy with it, to be sure.&#10;&#10;Kah is free. It heals my heart to see it at rest. =ifplayerplural:Ye have:Thou hast= my thanks.">
-J'espère que =ifplayerplural:ye are:thou art= sûr de =ifplayerplural:your:thy= choix, =factionaddress:Mopango=. Pour ma part, j'en suis heureux.
+J'espère que =ifplayerplural:vous êtes sûrs:tu es sûr= de =ifplayerplural:votre:ton= choix, =factionaddress:Mopango=. Pour ma part, j'en suis heureux.
 
-Kah est libre. Le voir enfin en paix guérit mon cœur. =ifplayerplural:Ye have:Thou hast= toute ma gratitude.
+Kah est libre. Le voir enfin en paix guérit mon cœur. =ifplayerplural:Vous avez:Tu as= toute ma gratitude.
   </string>
   <string Context="Conversation Gyamyo.Start.EndChoice.Text" ID="You're welcome, Gyamyo. Live and drink.">
 Tu es le bienvenu, Gyamyo.
   </string>
   <string Context="Conversation Gyamyo.Start2.Text" ID="=ifplayerplural:Did ye:Didst thou= truly free one of the children? I see =ifplayerplural:ye did:thou didst=. Congratulations.&#10;&#10;Wouldst fain see Kah free, one day. I shall have to live a while and find a way.">
-=ifplayerplural:Did ye:Didst thou= vraiment libéré l'un des enfants ? Je vois que =ifplayerplural:ye did:thou didst=. Félicitations.
+=ifplayerplural:Avez-vous:As-tu= vraiment libéré l'un des enfants ? Je vois que =ifplayerplural:vous l'avez fait:tu l'as fait=. Félicitations.
 
 J'aimerais voir Kah libre un jour. Il me faudra vivre encore un peu et trouver un moyen.
   </string>
@@ -11762,7 +11774,7 @@ J'aimerais voir Kah libre un jour. Il me faudra vivre encore un peu et trouver u
 Vive et bois, Gyamyo.
   </string>
   <string Context="Conversation Gyamyo.Start3.Text" ID="=factionaddress:Mopango|capitalize=, welcome. =ifplayerplural:Ye have:Thou hast= done well to survive so long in this peculiar place.">
-=factionaddress:Mopango|capitalize=, bienvenue. =ifplayerplural:Ye have:Thou hast= bien fait de survivre si longtemps dans cet endroit singulier.
+=factionaddress:Mopango|capitalize=, bienvenue. =ifplayerplural:Vous avez:Tu as= bien fait de survivre si longtemps dans cet endroit singulier.
   </string>
   <string Context="Conversation Gyamyo.Start3.DeviceChoice.Text" ID="I seek a use for this repulsive device.">
 Je cherche un usage pour ce dispositif répugnant.
@@ -11780,7 +11792,7 @@ Vous avez un credo ?
 Vive et bois, observateur.
   </string>
   <string Context="Conversation Gyamyo.WhoAreYou.Text" ID="My name is Gyamyo. I am pleased to meet =ifplayerplural:ye:thee=, =name=. =ifplayerplural:Have ye:Hast thou= spoken to the other watchers? How fare they?&#10;&#10;Well, I hope.">
-Je m'appelle Gyamyo. Je suis ravi de rencontrer =ifplayerplural:ye:thee=, =name=. =ifplayerplural:Have ye:Hast thou= parlé aux autres observateurs ? Comment vont-ils ?
+Je m'appelle Gyamyo. Je suis ravi de =ifplayerplural:vous:te= rencontrer, =name=. =ifplayerplural:Avez-vous:As-tu= parlé aux autres gardiens ? Comment vont-ils ?
 
 Bien, je l'espère.
   </string>
@@ -11788,7 +11800,7 @@ Bien, je l'espère.
 Vive et bois, observateur.
   </string>
   <string Context="Conversation Gyamyo.WhyAreYouHere.Text" ID="I have volunteered to monitor an ancient machine-creature called Kah. Perhaps =ifplayerplural:ye have:thou hast= seen it, skipping hither and yon on strange limbs.&#10;&#10;Often I wonder if Kah knoweth aught else but fear.">
-Je me suis porté volontaire pour surveiller une antique créature-machine appelée Kah. Peut-être =ifplayerplural:ye have:thou hast= déjà vu cette chose bondir çà et là sur d'étranges membres.
+Je me suis porté volontaire pour surveiller une antique créature-machine appelée Kah. Peut-être =ifplayerplural:l'avez-vous:l'as-tu= déjà vu bondir çà et là sur d'étranges membres.
 
 Je me demande souvent si Kah connaît autre chose que la peur.
   </string>
@@ -11796,7 +11808,9 @@ Je me demande souvent si Kah connaît autre chose que la peur.
 Vive et bois, observateur.
   </string>
   <string Context="Conversation Gyamyo.YourCredo.Text" ID="I do, and I thank =ifplayerplural:ye:thee= for asking after it.&#10;&#10;My credo is &quot;Reconciliation without understanding is a salt poultice.&quot;">
-Je le sais, et je vous remercie =ifplayerplural:ye:thee=. Mon credo est "La réconciliation sans compréhension est une poultice de sel".
+Oui, et je =ifplayerplural:vous:te= remercie de le demander.
+
+Mon credo est : « La réconciliation sans compréhension est un cataplasme de sel. »
   </string>
   <string Context="Conversation Gyamyo.YourCredo.MeaningChoice.Text" ID="What does that mean?">
 Qu’est-ce que cela signifie ?
@@ -11805,7 +11819,11 @@ Qu’est-ce que cela signifie ?
 Vis et bois, observateur.
   </string>
   <string Context="Conversation Gyamyo.Meaning.Text" ID="Oh dear.&#10;&#10;This is the credo by which I live my life, and =ifplayerplural:ye ask:thou asketh= &quot;what does that mean?&quot;&#10;&#10;I cannot summarize such a thing for =ifplayerplural:ye:thee=. It is too great, too multifaceted.">
-C’est le credo selon lequel je vis ma vie. =ifplayerplural:ye ask:thou asketh= « Que signifie-t-il ? » Je ne peux pas résumer une telle chose pour =ifplayerplural:ye:thee=. C’est trop grand, trop complexe.
+Oh là là.
+
+C’est le credo selon lequel je vis ma vie, et =ifplayerplural:vous demandez:tu demandes= « qu’est-ce que cela veut dire ? »
+
+Je ne peux pas résumer une telle chose pour =ifplayerplural:vous:toi=. C’est trop vaste, trop multiple.
   </string>
   <string Context="Conversation Gyamyo.Meaning.ApologizeChoice.Text" ID="I apologize for my rudeness.">
 Je m’excuse pour mon comportement.
@@ -11814,15 +11832,15 @@ Je m’excuse pour mon comportement.
 Je m’en vais.
   </string>
   <string Context="Conversation Gyamyo.Apologize.Text" ID="May the future bear out =ifplayerplural:your:thy= promises.">
-Que l’avenir soit réel =ifplayerplural:your:thy= promesses.
+Puisse l’avenir confirmer =ifplayerplural:vos:tes= promesses.
   </string>
   <string Context="Conversation Gyamyo.Apologize.EndChoice.Text" ID="Live and drink, watcher.">
 Vis et bois, observateur.
   </string>
   <string Context="Conversation Gyamyo.Device.Text" ID="=ifplayerplural:Ye have:Thou hast= an object of great interest.&#10;&#10;An =ifplayerplural:ye would:thou wouldst= allow, I'd fain commune with it.">
-=ifplayerplural:Ye have:Thou hast= un objet d'un grand intérêt.
+=ifplayerplural:Vous avez:Tu as= un objet d'un grand intérêt.
 
-Si =ifplayerplural:ye would:thou wouldst= le permettre, j'aimerais communier avec lui.
+Si =ifplayerplural:vous le permettez:tu le permets=, j'aimerais communier avec lui.
   </string>
   <string Context="Conversation Gyamyo.Device.CommuneChoice.Text" ID="I wouldst.">
 Je le ferais.
@@ -11831,7 +11849,7 @@ Je le ferais.
 Je ne le ferais pas.
   </string>
   <string Context="Conversation Gyamyo.Deny.Text" ID="Hm. I wonder at =ifplayerplural:your:thy= decision.">
-Je me demande à quoi =ifplayerplural:your:thy= - Je ne sais pas.
+Hm. =ifplayerplural:Votre:Ta= décision me laisse perplexe.
   </string>
   <string Context="Conversation Gyamyo.Deny.EndChoice.Text" ID="Live and drink, watcher.">
 Vis et bois, observateur.
@@ -11845,17 +11863,17 @@ Je suis ébranlé, sans doute mon voyage a été superficiel par rapport à la p
 On verra, vivez et buvez.
   </string>
   <string Context="Conversation Yona.Start.Text" ID="=factionaddress:Mopango|capitalize=, =ifplayerplural:ye have:thou hast= done a momentous thing.&#10;&#10;I feel the stored energy of Her Light. Dagasha shall shepherd us to our uplifting. =ifplayerplural:Ye should:Thou shouldst= be proud.">
-=factionaddress:Mopango|capitalize=, =ifplayerplural:ye have:thou hast= accompli quelque chose d'immense.
+=factionaddress:Mopango|capitalize=, =ifplayerplural:vous avez:tu as= accompli quelque chose d'immense.
 
-Je sens l'énergie accumulée de Sa Lumière. Dagasha nous guidera vers notre élévation. =ifplayerplural:Ye should:Thou shouldst= en être fier.
+Je sens l'énergie accumulée de Sa Lumière. Dagasha nous guidera vers notre élévation. =ifplayerplural:Vous devriez en être fiers:Tu devrais en être fier=.
   </string>
   <string Context="Conversation Yona.Start.EndChoice.Text" ID="Thank you, Yona. Live and drink.">
 Merci Yona, vivez et buvez.
   </string>
   <string Context="Conversation Yona.Start2.Text" ID="Ah, =factionaddress:Mopango=, =ifplayerplural:ye are:thou'rt= a bittersweet sight. Would fain =ifplayerplural:ye had:thou hadst= chosen Dagasha, but my Light shineth elsewhere.&#10;&#10;Still, I hope to see more of =ifplayerplural:ye:thee= in my future. =ifplayerplural:Ye are:Thou'rt= welcome back, an =ifplayerplural:ye survive:thou surviveth=.">
-Ah, =factionaddress:Mopango=, =ifplayerplural:ye are:thou'rt= une vision douce-amère. J'aurais préféré que =ifplayerplural:ye had:thou hadst= choisi Dagasha, mais ma Lumière brille ailleurs.
+Ah, =factionaddress:Mopango=, =ifplayerplural:vous êtes:tu es= une vision douce-amère. J'aurais préféré que =ifplayerplural:vous ayez:tu aies= choisi Dagasha, mais ma Lumière brille ailleurs.
 
-J'espère néanmoins revoir =ifplayerplural:ye:thee= dans mon avenir. =ifplayerplural:Ye are:Thou'rt= le bienvenu, si =ifplayerplural:ye survive:thou surviveth=.
+J'espère néanmoins =ifplayerplural:vous:te= revoir à l'avenir. =ifplayerplural:Vous serez les bienvenus à votre retour:Tu seras le bienvenu à ton retour=, si =ifplayerplural:vous survivez:tu survis=.
   </string>
   <string Context="Conversation Yona.Start2.EndChoice.Text" ID="Live and drink, Yona.">
 Vivez et buvez, Yona.
@@ -11879,13 +11897,15 @@ Avez-vous un credo ?
 Vivez et buvez, observateur.
   </string>
   <string Context="Conversation Yona.WhoAreYou.Text" ID="=name=. Greetings. I am called Yona. =ifplayerplural:Ye seem:Thou seemest= unlike most other climbers. I wonder why.">
-=name=. Bonjour. Je m'appelle Yona. =ifplayerplural:Ye seem:Thou seemest= n'est pas comme les autres grimpeurs. Je me demande pourquoi.
+=name=. Salutations. Je m'appelle Yona. =ifplayerplural:Vous semblez différents:Tu sembles différent= de la plupart des autres grimpeurs. Je me demande pourquoi.
   </string>
   <string Context="Conversation Yona.WhoAreYou.EndChoice.Text" ID="Live and drink, watcher.">
 Vis et bois, observateur.
   </string>
   <string Context="Conversation Yona.WhyAreYouHere.Text" ID="=ifplayerplural:Have ye:Hast thou= seen it, out there? The spiny, eel-like creature. That is Dagasha, angry one, lost child. =ifplayerplural:Ye can:Thou canst= feel the hostility pour from it in waves.&#10;&#10;Yet, it attacketh not.">
-=ifplayerplural:Have ye:Hast thou= l'avez-vous vu, là-bas ? Cette créature épineuse, serpentine. C'est Dagasha, l'enfant perdu en colère. =ifplayerplural:Ye can:Thou canst= ressent l'hostilité qui s'écoule de lui en vagues, mais il ne s'attaque pas.
+=ifplayerplural:L'avez-vous:L'as-tu= vu, là-bas ? Cette créature épineuse, serpentine. C'est Dagasha, l'enragé, l'enfant perdu. =ifplayerplural:Vous pouvez:Tu peux= sentir l'hostilité déferler de lui par vagues.
+
+Pourtant, il n'attaque pas.
   </string>
   <string Context="Conversation Yona.WhyAreYouHere.EndChoice.Text" ID="Live and drink, watcher.">
 Vis et bois, observateur.
@@ -11909,7 +11929,7 @@ Je m'excuse pour mon grossièreté.
 Je pars.
   </string>
   <string Context="Conversation Yona.Apologize.Text" ID="I am not offended, simply making =ifplayerplural:ye:thee= aware of =ifplayerplural:your:thy= foolishness.">
-Je ne suis pas offensé, je fais simplement =ifplayerplural:ye:thee= attention à =ifplayerplural:your:thy= bêtise.
+Je ne suis pas offensé, je =ifplayerplural:vous:te= fais simplement remarquer =ifplayerplural:votre:ta= sottise.
   </string>
   <string Context="Conversation Yona.Apologize.EndChoice.Text" ID="Live and drink, watcher.">
 Vis et bois, observateur.
@@ -11926,7 +11946,7 @@ Vous ne pouvez pas.
   <string Context="Conversation Yona.Deny.Text" ID="Ahh.&#10;&#10;Stranger, =ifplayerplural:ye are:thou art= cruel to withhold this experience, but I shall abide.">
 Ahh.
 
-Étranger, =ifplayerplural:ye are:thou art= cruel de nous refuser cette expérience, mais je respecterai ta décision.
+Étranger, =ifplayerplural:vous êtes cruels:tu es cruel= de nous refuser cette expérience, mais je m'y plierai.
   </string>
   <string Context="Conversation Yona.Deny.EndChoice.Text" ID="Live and drink, watcher.">
 Vis et bois, observateur.
@@ -11936,13 +11956,13 @@ Vis et bois, observateur.
 
 Qu'était-ce donc ? Il faut que j'en sache plus. Je sais que je ne le peux pas. La clé d'une prison du soi ? Je sens un grand intellect et un puissant charisme enfermés dans le corps-prison de Dagasha : l'esprit d'un chef, ou d'un tyran. Trop à savoir, trop d'inconnu.
 
-=ifplayerplural:Your:Thy= volonté pèse lourd, voyageur. =ifplayerplural:Will ye:Wilt thou= libérer Dagasha ?
+=ifplayerplural:Votre:Ta= volonté pèse lourd, voyageur. =ifplayerplural:Libérerez-vous:Libéreras-tu= Dagasha ?
   </string>
   <string Context="Conversation Yona.Commune.EndChoice.Text" ID="We'll see. Live and drink.">
 On verra. Vis et bois.
   </string>
   <string Context="Conversation Nacham.Start.Text" ID="Learn well, =factionaddress:Mopango=. I would fain see =ifplayerplural:ye:thee= succeed in =ifplayerplural:your:thine= task.">
-Apprenez bien, =factionaddress:Mopango=. J'aimerais voir =ifplayerplural:ye:thee= réussir =ifplayerplural:your:thine= tâche.
+Bon apprentissage, =factionaddress:Mopango=. J'aimerais =ifplayerplural:vous:te= voir réussir dans =ifplayerplural:votre:ta= tâche.
   </string>
   <string Context="Conversation Nacham.Start.EndChoice.Text" ID="Live and learn, Nacham.">
 Vivre et apprendre, Nacham.
@@ -11970,9 +11990,9 @@ Il cesse. Enfin, il cesse.</string>
 Ça va ?
   </string>
   <string Context="Conversation Nacham.NachamResponds.Text" ID="Yes. =ifplayerplural:Ye have:Thou hast= quelled the mania.&#10;&#10;I can focus. I can render sensible the things I have seen and heard now, though I remember little of my time before the mania. Was I artisan? Teacher? I possessed great knowledge that this shell twisted into a prison. I thank =ifplayerplural:ye:thee= for the gift of =ifplayerplural:your:thy= untwisting.">
-Oui. =ifplayerplural:Ye have:Thou hast= a apaisé la manie.
+Oui. =ifplayerplural:Vous avez:Tu as= apaisé la manie.
 
-Je peux me concentrer. Je peux rendre sensé ce que j'ai vu et entendu maintenant, même si je me souviens peu de mon temps avant la manie. =ifplayerplural:ye:thee= pour le don de =ifplayerplural:your:thy= détournant.
+Je peux me concentrer. Je peux désormais donner un sens à ce que j'ai vu et entendu, même si je me souviens peu de mon temps d'avant la manie. Étais-je artisan ? Enseignant ? Je possédais un grand savoir que cette coquille a tordu en prison. Je =ifplayerplural:vous:te= remercie de =ifplayerplural:votre:ton= geste, qui m'a délivré de cette torsion.
   </string>
   <string Context="Conversation Nacham.NachamResponds.NachamFutureChoice.Text" ID="What will you do now?">
 Que ferez-vous maintenant ?
@@ -11980,7 +12000,7 @@ Que ferez-vous maintenant ?
   <string Context="Conversation Nacham.NachamFuture.Text" ID="The mopango have cared for me whilst I could not care for myself, giving me the only name I now know. I will stay to help them. This chassis is a prison no longer, and perhaps deeper truths may yet be found within it.&#10;&#10;To =ifplayerplural:ye:thee=, new friend, I offer a piece of this former prison that =ifplayerplural:ye may:thou mayest= find useful, along with my thanks.">
 Les Mopango ont pris soin de moi quand je ne le pouvais pas et m'ont donné le seul nom que je connaisse. Je resterai pour les aider. Ce châssis n'est plus une prison ; peut-être recèle-t-il encore des vérités plus profondes.
 
-À =ifplayerplural:ye:thee=, nouvel ami, j'offre un morceau de mon ancienne prison que =ifplayerplural:ye may:thou mayest= trouver utile, avec toute ma gratitude.
+À =ifplayerplural:vous, nouveaux amis:toi, nouvel ami=, j'offre un morceau de mon ancienne prison que =ifplayerplural:vous trouverez peut-être:tu trouveras peut-être= utile, avec toute ma gratitude.
   </string>
   <string Context="Conversation Nacham.NachamFuture.EndChoice.Text" ID="Live and remain free, Nacham.">
 Vivez et restez libre, Nacham.
@@ -11989,7 +12009,7 @@ Vivez et restez libre, Nacham.
 Vivez et restez libre, Nacham.
   </string>
   <string Context="Conversation Dagasha.Start.Text" ID="Take care, =factionaddress:Mopango=. Let not complacency end =ifplayerplural:ye:thee=, and I shall anticipate further news of =ifplayerplural:your:thy= exploits.">
-Prends soin de toi, =factionaddress:Mopango=. Que la complaisance ne mette pas fin à =ifplayerplural:ye:thee= ; j'attendrai de nouvelles nouvelles de =ifplayerplural:your:thy= exploits.
+Prudence, =factionaddress:Mopango=. Que la complaisance ne =ifplayerplural:vous:te= perde pas ; j'attendrai d'autres nouvelles de =ifplayerplural:vos:tes= exploits.
   </string>
   <string Context="Conversation Dagasha.Start.EndChoice.Text" ID="Live and lead, Dagasha.">
 Vivre et diriger, Dagasha.
@@ -12019,7 +12039,9 @@ Je ne suis pas encore prêt. Je peux revenir.
 Je... suis moi. À nouveau, je suis moi.</string>
   <string Context="Conversation Dagasha.RepairDagasha.DagashaRespondsChoice.Text" ID="Are you all right?">Tu vas bien ?</string>
   <string Context="Conversation Dagasha.DagashaResponds.Text" ID="Though I be a pale shadow of the self I once was, yes. My condition and outlook are both substantially improved.&#10;&#10;I recall few details of my life before. I was influential, one whose words stirred hearts to action. For so long I had no means to speak, trapped in my own moods. =ifplayerplural:Ye have:Thou hast= freed me from a dire fate.">
-Je suis une ombre pâle de moi-même, mais oui, ma condition et mon état d'esprit ont considérablement amélioré. Je me souviens de quelques détails de ma vie précédente. J'étais influent, un homme dont les paroles ont fait agir les cœurs. Pendant si longtemps, je n'avais pas le moyen de parler, piégé dans ma propre humeur. =ifplayerplural:Ye have:Thou hast= m'a libéré d'un terrible destin.
+Bien que je ne sois qu'une pâle ombre de ce que je fus, oui. Mon état et mon état d'esprit se sont considérablement améliorés.
+
+Je me souviens de peu de détails de ma vie d'avant. J'étais influent, quelqu'un dont les paroles poussaient les cœurs à agir. Si longtemps, je n'ai eu aucun moyen de parler, prisonnier de mes propres humeurs. =ifplayerplural:Vous m'avez:Tu m'as= libéré d'un terrible destin.
   </string>
   <string Context="Conversation Dagasha.DagashaResponds.DagashaFutureChoice.Text" ID="What will you do now?">Qu'allez-vous faire maintenant ?</string>
   <string Context="Conversation Dagasha.DagashaFuture.Text" ID="I know not. Perhaps I can lead again. These creatures that looked after me, named me, kept me safe. The mopango.&#10;&#10;They are kind, but weak. Perhaps I can teach them. Spur them to be greater.&#10;&#10;But for =ifplayerplural:ye:thee=, I must even our score. Take this piece of my chassis. Wear it with confidence. Command in my name.">
@@ -12027,7 +12049,7 @@ Je l'ignore. Peut-être pourrai-je commander de nouveau. Ces créatures qui ont 
 
 Ils sont bons, mais faibles. Je peux peut-être les instruire. Les pousser à s'élever.
 
-Mais envers =ifplayerplural:ye:thee=, je dois régler notre dette. Prends ce morceau de mon châssis. Porte-le avec assurance. Commande en mon nom.
+Mais envers =ifplayerplural:vous:toi=, je dois régler notre dette. Voici un morceau de mon châssis : qu'il soit porté avec assurance, et que l'on commande en mon nom.
   </string>
   <string Context="Conversation Dagasha.DagashaFuture.EndChoice.Text" ID="Live and remain free, Dagasha.">
 Vivez et restez libre, Dagasha.
@@ -12064,9 +12086,9 @@ Ah.</string>
 Ça va ?
   </string>
   <string Context="Conversation Vaam.VaamResponds.Text" ID="Yes. I thank =ifplayerplural:ye:thee=.&#10;&#10;=ifplayerplural:Ye have:Thou hast= freed me from a deep stupor. Once I was a protector, before being sentenced to protect nothing and no one.&#10;&#10;I remember little of that time.">
-Oui, merci, =ifplayerplural:ye:thee=.
+Oui. Je =ifplayerplural:vous:te= remercie.
 
-=ifplayerplural:Ye have:Thou hast= m'a sorti d'un profond état de stupeur. J'étais un protecteur avant d'être condamné à ne rien protéger et à personne.
+=ifplayerplural:Vous m'avez:Tu m'as= sorti d'une profonde torpeur. J'étais autrefois un protecteur, avant d'être condamné à ne protéger rien ni personne.
 
 Je me souviens peu de cette époque.
   </string>
@@ -12074,9 +12096,9 @@ Je me souviens peu de cette époque.
 Que vas-tu faire maintenant ?
   </string>
   <string Context="Conversation Vaam.VaamFuture.Text" ID="I have yet to find my purpose. I can think and speak, and so this shell is nearly comfortable.&#10;&#10;One piece, however, doth yet chafe me. =ifplayerplural:Would ye:Wouldst thou= take it? Perhaps =ifplayerplural:ye can:thou canst= grant it some use.">
-Je ne sais pas encore trouver mon but, je peux penser et parler, et cette coquille est presque confortable.
+Je n'ai pas encore trouvé mon but. Je peux penser et parler, aussi cette coquille est-elle presque confortable.
 
-Une pièce, cependant, me dérange encore. =ifplayerplural:Would ye:Wouldst thou= pouvez-vous la prendre ? Peut-être =ifplayerplural:ye can:thou canst= pourra-t-elle lui trouver une utilité.
+Une pièce, cependant, me gêne encore. =ifplayerplural:Voudriez-vous:Voudrais-tu= la prendre ? Peut-être =ifplayerplural:pourrez-vous:pourras-tu= lui trouver une utilité.
   </string>
   <string Context="Conversation Vaam.VaamFuture.EndChoice.Text" ID="Live and remain free, Va'am.">
 Vivez et restez libre, Va'am.
@@ -12085,7 +12107,7 @@ Vivez et restez libre, Va'am.
 Vivez et restez libre, Va'am.
   </string>
   <string Context="Conversation Kah.Start.Text" ID="=ifplayerplural:May ye:Mayst thou= loose the bonds that keep =ifplayerplural:ye:thee= from =ifplayerplural:your:thy= goals, =factionaddress:Mopango=. Be free.">
-=ifplayerplural:May ye:Mayst thou= défaire les liens qui retiennent =ifplayerplural:ye:thee= loin de =ifplayerplural:your:thy= objectifs, =factionaddress:Mopango=. Soyez libre.
+=ifplayerplural:Puissiez-vous:Puisses-tu=, =factionaddress:Mopango=, défaire les liens qui =ifplayerplural:vous:te= séparent de =ifplayerplural:vos objectifs. Soyez libres:tes objectifs. Sois libre=.
   </string>
   <string Context="Conversation Kah.Start.EndChoice.Text" ID="Live and be free, Kah.">
 Vivre et être libre, Kah.
@@ -12113,7 +12135,7 @@ Je me sens... calme.</string>
 Ça va ?
   </string>
   <string Context="Conversation Kah.KahResponds.Text" ID="I am weary to my core, but at last this once-hateful body obeyeth me. I thank =ifplayerplural:ye:thee= for restoring my autonomy.&#10;&#10;Memory of my once-self doth elude me, but I recognize the irony of my punishment. Once a strider, then sentenced to stride without restraint, forever. I knew only fear and flight. No more.">
-Je suis las jusqu'au cœur, mais enfin ce corps autrefois haï m'obéit. Je remercie =ifplayerplural:ye:thee= de m'avoir rendu mon autonomie.
+Je suis las jusqu'au cœur, mais enfin ce corps autrefois haï m'obéit. Je =ifplayerplural:vous:te= remercie de m'avoir rendu mon autonomie.
 
 Le souvenir de mon ancien moi m'échappe, mais je reconnais l'ironie de ma punition. Jadis marcheur, puis condamné à marcher sans répit pour l'éternité. Je ne connaissais que la peur et la fuite. Plus maintenant.
   </string>
@@ -12121,9 +12143,9 @@ Le souvenir de mon ancien moi m'échappe, mais je reconnais l'ironie de ma punit
 Que vas-tu faire maintenant ?
   </string>
   <string Context="Conversation Kah.KahFuture.Text" ID="I shall enjoy my free mobility freely, for a time. After that, I know not. I may speak to these mopango creatures that named me, and find a purpose with them. I cannot ever repay their care, but perhaps I may repay =ifplayerplural:yours:thine=.&#10;&#10;I wouldst fain offer =ifplayerplural:ye:thee= a fragment of this form come loose. =ifplayerplural:May ye:Mayst thou= ever run free.">
-Je profiterai quelque temps de ma liberté de mouvement. Après cela, je l'ignore. Je parlerai peut-être aux créatures Mopango qui m'ont nommé et trouverai auprès d'elles un dessein. Je ne pourrai jamais leur rendre leurs soins, mais je peux peut-être récompenser =ifplayerplural:yours:thine=.
+Je profiterai quelque temps de ma liberté de mouvement. Après cela, je l'ignore. Je parlerai peut-être aux créatures Mopango qui m'ont nommé et trouverai auprès d'elles un dessein. Je ne pourrai jamais leur rendre leurs soins, mais peut-être pourrai-je rendre =ifplayerplural:les vôtres:les tiens=.
 
-J'aimerais offrir à =ifplayerplural:ye:thee= un fragment détaché de cette forme. =ifplayerplural:May ye:Mayst thou= toujours courir librement.
+J'aimerais =ifplayerplural:vous offrir:t'offrir= un fragment détaché de cette forme. =ifplayerplural:Puissiez-vous:Puisses-tu= toujours courir librement.
   </string>
   <string Context="Conversation Kah.KahFuture.EndChoice.Text" ID="Live and remain free, Kah.">
 Vivre et rester libre, Kah.
@@ -12423,9 +12445,9 @@ Vous êtes pardonné. Entoure-moi.
 Je vous ai trompé, biographe. J'ai une autre question.
   </string>
   <string Context="Conversation ImperialBiographer.EntombMeResheph.Text" ID="Moloch! Allow me to explain the deification procedure, as it is clearly beneath your station to know!&#10;&#10;First, I must image the great Moloch's head, read your self's narrative from the folds of =ifplayerplural:your:thy= Holiest Brain, cross-check it against the Thin World's ambient log of His Eminence's life's deeds...&#10;&#10;{{emote|*Herododicus whispers*}} I'm sure your version is the better one, Moloch...">
-Moloch, laisse-moi t'expliquer la procédure de dédification, car c'est clairement au-dessus de ton niveau de connaissance !
+Moloch, laisse-moi t'expliquer la procédure de déification, car il est clairement indigne de ton rang de la connaître !
 
-D'abord, je dois imaginer la tête du grand Moloch, lire ton histoire dans les plis de =ifplayerplural:your:thy= cerveau le plus saint, la comparer à l'enregistrement du monde mince des actes de sa vie...
+D'abord, je dois faire l'imagerie de la tête du grand Moloch, lire ton histoire dans les plis de =ifplayerplural:votre:ton= Très Saint Cerveau, la comparer à l'enregistrement du monde mince des actes de sa vie...
 
 {{emote|*Herododicus whispers*}} Je suis sûr que ta version est la meilleure, Moloch...
   </string>

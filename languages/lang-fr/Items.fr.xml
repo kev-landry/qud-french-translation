@@ -616,7 +616,7 @@
   <object Name="ProjectileHookRay" Load="Merge">
     <part Name="Render" DisplayName="{{R|faisceau énergétique}}"/>
     <part Name="Projectile" PassByVerb="hum"/>
-    <part Name="TreatAsSolid" Message="=subject.T= =verb:collapse= sous la pression de la normalité."/>
+    <part Name="TreatAsSolid" Message="=subject.T= =verb:s’effondrer= sous la pression de la normalité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Light Rail" Load="Merge">
@@ -648,7 +648,7 @@
   <object Name="ProjectilePhaseCannon" Load="Merge">
     <part Name="Render" DisplayName="{{M|éclat d'énergie}}"/>
     <part Name="Projectile" PassByVerb="la ligne"/>
-    <part Name="TreatAsSolid" Message="=subject.T= =verb:collapse= sous la pression de la normalité."/>
+    <part Name="TreatAsSolid" Message="=subject.T= =verb:s’effondrer= sous la pression de la normalité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Short Bow" Load="Merge">
@@ -991,7 +991,7 @@
   <object Name="ProjectileBloodGradientHandVacuumPulse" Load="Merge">
     <part Name="Render" DisplayName="{{r|vide dans le plasma sanguin}}"/>
     <part Name="Projectile" PassByVerb="le cri"/>
-    <part Name="TreatAsSolid" Message="=subject.T= =verb:collapse= sous la pression de la normalité."/>
+    <part Name="TreatAsSolid" Message="=subject.T= =verb:s’effondrer= sous la pression de la normalité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Spaser Pistol" Load="Merge">
@@ -2523,7 +2523,7 @@
     <part Name="Description" Short="Une particule noire défie le monde illuminé et trace une orbite hélicoïdale."/>
     <part Name="EquipStatBoost" NameForStatus="Système de déformation de lumière"/>
     <part Name="CancelRangedAttacks" Message="=subject.T= =verb:swallow= =object.t=!" NameForStatus="Système de guerre spatiale"/>
-    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.T= =verb:stumble= dans =object.t=!" NameForStatus="Capteur de proximité"/>
+    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.T= =verb:trébucher= dans =object.t=!" NameForStatus="Capteur de proximité"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimLightCircle" Load="Merge">
@@ -3566,7 +3566,7 @@
     <part Name="Description" Short="Une plaque de corps contournée en plasteel absorbe le choc d'impact et se désintègre dans le sang."/>
     <part Name="Render" DisplayName="{{Y|plaque de traumatisme réactif}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Neutralise une source de dommages qui causerait un dommage mortel ou qui atteint au moins 50% de votre HP max. Cet implant est détruit dans le processus."/>
-    <part Name="LifeSaver" LethalMessage="=subject.Name's= =object.name= =object.verb:burst= vers l'extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages potentiellement mortels." MaxHitpointsThresholdMessage="=subject.Name's= =object.name= =object.verb:burst= vers l'extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages catastrophiques." NameForStatus="Système d'intervention par traumatisme"/>
+    <part Name="LifeSaver" LethalMessage="=subject.Name's= =object.name= =object.verb:éclater= vers l'extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages potentiellement mortels." MaxHitpointsThresholdMessage="=subject.Name's= =object.name= =object.verb:éclater= vers l'extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages catastrophiques." NameForStatus="Système d'intervention par traumatisme"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="GunRack" Load="Merge">
@@ -4244,7 +4244,7 @@
   <object Name="Desalination Pellet" Load="Merge">
     <part Name="Render" DisplayName="pellet de dessalination"/>
     <part Name="Description" Short="Une tige blanche de grille de riz absorbe le sel des volumes liquides. L'initiale « H » est gravée sur sa face."/>
-    <part Name="DesalinationPellet" Message="=subject.T= =verb:fizzle= pendant plusieurs secondes." DestroyMessage="=subject.T= =verb:fizzle= pendant plusieurs secondes, puis =verb:evaporate=." ConvertMessage="=object.T= =object.verb:react= étrangement avec =subject.t= et =object.verb:convert= =pronouns.objective= à =volume.drams.of.liquid|strip=."/>
+    <part Name="DesalinationPellet" Message="=subject.T= =verb:grésiller= pendant plusieurs secondes." DestroyMessage="=subject.T= =verb:grésiller= pendant plusieurs secondes, puis =verb:s’évaporer=." ConvertMessage="=object.T= =object.verb:réagir= étrangement avec =subject.t= et =object.verb:convertir= =pronouns.objective= à =volume.drams.of.liquid|strip=."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Metamorphic Polygel" Load="Merge">

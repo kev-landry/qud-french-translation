@@ -94,7 +94,7 @@
     </freezeObject>
   </liquid>
   <liquid Name="Gel">
-    <slipperyMessage>{{Y|=subject.Does:slip= sur le gel !}}</slipperyMessage>
+    <slipperyMessage>{{Y|=subject.Does:glisser= sur le gel !}}</slipperyMessage>
     <circulatoryLossTerm>fuites</circulatoryLossTerm>
     <circulatoryLossNoun>fuite</circulatoryLossNoun>
     <displayName>{{Y|gel}}</displayName>
@@ -130,7 +130,7 @@
     <part Name="SnackOnDrink" Message="C'est délicieux !"/>
   </liquid>
   <liquid Name="Ink">
-    <slipperyMessage>{{K|=subject.Does:slip= sur l'encre !}}</slipperyMessage>
+    <slipperyMessage>{{K|=subject.Does:glisser= sur l'encre !}}</slipperyMessage>
     <circulatoryLossTerm>fuites</circulatoryLossTerm>
     <circulatoryLossNoun>fuite</circulatoryLossNoun>
     <displayName>{{K|l'encre}}</displayName>
@@ -178,7 +178,7 @@
     <stainedName>{{neutronic|flux}}</stainedName>
   </liquid>
   <liquid Name="Oil">
-    <slipperyMessage>{{C|=subject.Does:slip= sur l'huile !}}</slipperyMessage>
+    <slipperyMessage>{{C|=subject.Does:glisser= sur l'huile !}}</slipperyMessage>
     <circulatoryLossTerm>fuites</circulatoryLossTerm>
     <circulatoryLossNoun>fuite</circulatoryLossNoun>
     <displayName>{{K|pétrole}}</displayName>
@@ -256,7 +256,7 @@
     <part Name="SnackOnDrink" Message="C'est doux."/>
   </liquid>
   <liquid Name="Slime">
-    <slipperyMessage>{{slimy|=subject.Does:slip= sur la boue !}}</slipperyMessage>
+    <slipperyMessage>{{slimy|=subject.Does:glisser= sur la boue !}}</slipperyMessage>
     <circulatoryLossTerm>écoulement</circulatoryLossTerm>
     <circulatoryLossNoun>la boue</circulatoryLossNoun>
     <displayName>{{slimy|la boue}}</displayName>
@@ -303,7 +303,7 @@
     </part>
   </liquid>
   <liquid Name="Water">
-    <slipperyMessage>{{C| =subject.Does:slip= sur la glace !}}</slipperyMessage>
+    <slipperyMessage>{{C| =subject.Does:glisser= sur la glace !}}</slipperyMessage>
     <circulatoryLossTerm>fuites</circulatoryLossTerm>
     <circulatoryLossNoun>fuite</circulatoryLossNoun>
     <displayName>{{B|eau}}</displayName>
@@ -313,7 +313,7 @@
     <smearedName>{{B|mouillé}}</smearedName>
     <stainedName>{{B|eau}}</stainedName>
     <part Name="WaterHydration">
-      <amphibiousMessage>=subject.Does:pour= l'eau sur =subject.itself=!</amphibiousMessage>
+      <amphibiousMessage>=subject.Does:verser= l'eau sur =subject.itself=!</amphibiousMessage>
       <freshMessage>C'est frais !</freshMessage>
     </part>
     <part Name="AltSmearedAdjectiveWhenSecondaryTo" Alt="{{B|mouillé}}"/>
@@ -358,7 +358,7 @@
     <smearedName>{{Y|entropie}}</smearedName>
     <stainedName>{{Y|chaud statique}}</stainedName>
     <part Name="GlitchOnPour">
-      <messageObject>=subject.T= =verb:glitch= dans =object.an=.</messageObject>
+      <messageObject>=subject.T= =verb:bugger= dans =object.an=.</messageObject>
       <messageZone>L'espace autour de vous commence à glisser.</messageZone>
       <accomplishmentObject>Vous avez versé l'entropie brute de l'univers sur les choses et les avez fait glisser dans d'autres.</accomplishmentObject>
       <accomplishmentZone>Vous avez versé l'entropie brute de l'univers sur le sol et avez fait glisser l'espace autour de vous.</accomplishmentZone>

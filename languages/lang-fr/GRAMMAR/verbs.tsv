@@ -1,0 +1,101 @@
+# Present tense of irregular French verbs:
+#   infinitive <TAB> il <TAB> ils <TAB> vous [<TAB> exact]
+#
+# Regular verbs need no entry: verbs in -er ("glisser", "lever", "préférer",
+# "nettoyer"), verbs in -ir conjugated like "finir", and verbs in -dre conjugated
+# like "attendre" are computed.
+#
+# An entry also applies to every verb that ends with it: "venir" gives "devenir",
+# "revenir", "parvenir". The first column may therefore be an ending rather than a
+# verb ("crire" covers "écrire", "décrire", "inscrire"). The longest matching entry
+# wins. Write "exact" in a fifth column for an entry that must not be extended
+# ("aller", not "installer"). A derived verb that is conjugated differently is
+# listed on its own line ("interdire": "vous interdisez", not "vous interdites").
+#
+# Upper and lower case are equivalent. One entry per infinitive.
+
+# --- Auxiliaries and the most frequent verbs ---
+être	est	sont	êtes	exact
+avoir	a	ont	avez	exact
+aller	va	vont	allez	exact
+faire	fait	font	faites
+dire	dit	disent	dites
+pouvoir	peut	peuvent	pouvez
+vouloir	veut	veulent	voulez
+devoir	doit	doivent	devez
+savoir	sait	savent	savez
+falloir	faut	faut	faut	exact
+valoir	vaut	valent	valez
+voir	voit	voient	voyez
+prendre	prend	prennent	prenez
+mettre	met	mettent	mettez
+battre	bat	battent	battez
+
+# --- Verbs in -er that double their consonant (the others take a grave accent) ---
+appeler	appelle	appellent	appelez
+jeter	jette	jettent	jetez
+renouveler	renouvelle	renouvellent	renouvelez
+
+# --- Verbs in -ir that are not conjugated like "finir" ---
+venir	vient	viennent	venez
+tenir	tient	tiennent	tenez
+partir	part	partent	partez
+sortir	sort	sortent	sortez
+dormir	dort	dorment	dormez
+sentir	sent	sentent	sentez
+mentir	ment	mentent	mentez
+servir	sert	servent	servez
+courir	court	courent	courez
+mourir	meurt	meurent	mourez
+ouvrir	ouvre	ouvrent	ouvrez
+offrir	offre	offrent	offrez
+souffrir	souffre	souffrent	souffrez
+cueillir	cueille	cueillent	cueillez
+saillir	saille	saillent	saillez
+bouillir	bout	bouillent	bouillez
+fuir	fuit	fuient	fuyez
+vêtir	vêt	vêtent	vêtez
+quérir	quiert	quièrent	quérez
+haïr	hait	haïssent	haïssez
+# Conjugated like "finir" although they end like a verb above.
+asservir	asservit	asservissent	asservissez
+assortir	assortit	assortissent	assortissez
+répartir	répartit	répartissent	répartissez
+impartir	impartit	impartissent	impartissez
+
+# --- Verbs in -oir ---
+cevoir	çoit	çoivent	cevez
+mouvoir	meut	meuvent	mouvez
+pleuvoir	pleut	pleuvent	pleuvez
+asseoir	assied	asseyent	asseyez
+
+# --- Verbs in -re ---
+crire	crit	crivent	crivez
+uire	uit	uisent	uisez
+aître	aît	aissent	aissez
+indre	int	ignent	ignez
+soudre	sout	solvent	solvez
+coudre	coud	cousent	cousez
+moudre	moud	moulent	moulez
+rompre	rompt	rompent	rompez
+vaincre	vainc	vainquent	vainquez
+clure	clut	cluent	cluez
+lire	lit	lisent	lisez
+rire	rit	rient	riez
+suivre	suit	suivent	suivez
+vivre	vit	vivent	vivez
+boire	boit	boivent	buvez
+croire	croit	croient	croyez
+croître	croît	croissent	croissez
+plaire	plaît	plaisent	plaisez
+taire	tait	taisent	taisez
+traire	trait	traient	trayez
+suffire	suffit	suffisent	suffisez
+# "frire" has no plural forms of its own: "ils font frire".
+frire	frit	font frire	faites frire
+clore	clôt	closent	closez
+interdire	interdit	interdisent	interdisez
+contredire	contredit	contredisent	contredisez
+médire	médit	médisent	médisez
+prédire	prédit	prédisent	prédisez
+maudire	maudit	maudissent	maudissez

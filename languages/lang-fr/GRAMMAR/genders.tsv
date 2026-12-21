@@ -281,3 +281,16 @@ suintement	m
 tige	f
 toile	f
 villageois	m
+
+# --- Units counted by tokens (=n.cardinal.things:case=) ---
+case	f
+erreur	f
+fois	f
+marque	f
+unité	f
+artisan	m
+compagnon	m
+jour	m
+niveau	m
+rang	m
+repaire	m

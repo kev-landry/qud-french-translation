@@ -11,6 +11,7 @@
 #   tools/dev.sh log [-f]    show what the game logged about the mod (-f: follow)
 #   tools/dev.sh misses      list unique French string table misses by context
 #   tools/dev.sh gender-misses  list the nouns whose grammatical gender was guessed in game
+#   tools/dev.sh verb-misses    list the verbs that the French verb tokens could not conjugate
 #   tools/dev.sh debug on|off  switch the translation debug options (game must be closed)
 #   tools/dev.sh uninstall   remove the development copy from the Mods folder
 #
@@ -267,6 +268,33 @@ PY
 # blueprint (xtagGrammar gender) nor found in GRAMMAR/genders.tsv, once per blueprint
 # and game session. This groups those lines by noun: the count is the number of
 # distinct blueprints that display the noun, not how often it was displayed.
+# The French verb tokens log each verb phrase they could not conjugate, once per
+# phrase and session, as "[QudFR] Verb fallback: verb=...". Such a verb is shown in
+# English, or in the infinitive.
+cmd_verb_misses() {
+  local player="$QUD_DATA_DIR/Player.log"
+  [ -f "$player" ] || fail "no $player yet: start the game once."
+  python3 -I - "$player" <<'PY'
+import re
+import sys
+
+pattern = re.compile(r'\[QudFR\] Verb fallback: verb="(.*)"\s*$')
+verbs = set()
+with open(sys.argv[1], encoding="utf-8-sig", errors="replace") as log:
+    for line in log:
+        match = pattern.search(line)
+        if match:
+            verbs.add(match.group(1))
+for verb in sorted(verbs, key=str.lower):
+    print(verb)
+if verbs:
+    print(f"{len(verbs)} verb(s): add an English verb to languages/lang-fr/GRAMMAR/english-verbs.tsv,")
+    print("an irregular French verb to languages/lang-fr/GRAMMAR/verbs.tsv, or fix the token.")
+else:
+    print("No verb fallback in Player.log.")
+PY
+}
+
 cmd_gender_misses() {
   local player="$QUD_DATA_DIR/Player.log"
   [ -f "$player" ] || fail "no $player yet: start the game once."
@@ -373,6 +401,7 @@ case "${1:-status}" in
   log)       shift; cmd_log "$@" ;;
   misses)    cmd_misses ;;
   gender-misses) cmd_gender_misses ;;
+  verb-misses) cmd_verb_misses ;;
   debug)     shift; cmd_debug "$@" ;;
   uninstall) cmd_uninstall ;;
   -h|--help|help) sed -n '2,/^$/p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//' ;;

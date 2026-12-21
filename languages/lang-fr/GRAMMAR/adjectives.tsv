@@ -1,0 +1,62 @@
+# Feminine of adjectives and participles that depart from the regular rules:
+# masculine <TAB> feminine
+#
+# The regular rules need no entry: a word ending in a silent -e does not change
+# ("rouge"), -é gives -ée, -eux -euse, -ateur -atrice, -cteur -ctrice, -eur -euse,
+# -eau -elle, -if -ive, -f -ve, -el -elle, -eil -eille, -en -enne, -on -onne,
+# -et -ette, -er -ère, -gu -guë, -x -se, and any other word takes -e ("étourdi"
+# gives "étourdie").
+# Upper and lower case are equivalent. One entry per word.
+
+blanc	blanche
+franc	franche
+sec	sèche
+frais	fraîche
+public	publique
+grec	grecque
+turc	turque
+long	longue
+oblong	oblongue
+faux	fausse
+roux	rousse
+doux	douce
+vieux	vieille
+fou	folle
+mou	molle
+gentil	gentille
+malin	maligne
+bénin	bénigne
+favori	favorite
+dissous	dissoute
+absous	absoute
+complet	complète
+incomplet	incomplète
+concret	concrète
+discret	discrète
+inquiet	inquiète
+secret	secrète
+replet	replète
+supérieur	supérieure
+inférieur	inférieure
+extérieur	extérieure
+intérieur	intérieure
+antérieur	antérieure
+postérieur	postérieure
+ultérieur	ultérieure
+meilleur	meilleure
+majeur	majeure
+mineur	mineure
+inventeur	inventrice
+nul	nulle
+gros	grosse
+bas	basse
+gras	grasse
+épais	épaisse
+las	lasse
+métis	métisse
+exprès	expresse
+bref	brève
+sot	sotte
+pâlot	pâlotte
+vieillot	vieillotte
+paysan	paysanne
