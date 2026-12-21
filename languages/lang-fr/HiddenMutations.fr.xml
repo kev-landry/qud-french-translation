@@ -7,7 +7,7 @@
                     <p>Vous voyez dans le noir.</p>
                 </leveltext>
     </mutation>
-    <mutation Name="Heightened Smell" DisplayName="Une odorat accru" BearerDescription="ceux qui ont un odorat accru,">
+    <mutation Name="Heightened Smell" DisplayName="Odorat accru" BearerDescription="ceux qui ont un odorat accru,">
       <description>
                     <p>Vous possédez un odorat exceptionnellement aigu.</p>
                 </description>
@@ -19,7 +19,7 @@
                     </switch>
                 </leveltext>
     </mutation>
-    <mutation Name="Gills" DisplayName="Les branchies" BearerDescription="ceux qui ont des branchies,"/>
+    <mutation Name="Gills" DisplayName="Branchies" BearerDescription="ceux qui ont des branchies,"/>
     <mutation Name="Infiltrate" DisplayName="Infiltrer" BearerDescription="ceux qui infiltrent">
       <description>
                     <p>Vous téléportez et vous emportez des créatures avec vous.</p>
@@ -42,36 +42,36 @@
                 </leveltext>
     </mutation>
     <mutation Name="Wall Climber" DisplayName="Monteur de mur" BearerDescription="les grimpeurs muraux"/>
-    <mutation Name="Spider Webs" DisplayName="Les toiles d'araignée" BearerDescription="tisseurs de toiles"/>
-    <mutation Name="Frost Webs" DisplayName="Les toiles de gel" BearerDescription="tisseurs de toiles de glace"/>
-    <mutation Name="Acid Slime Glands" DisplayName="Les glandes de la souche acide" BearerDescription="des éclats acides"/>
-    <mutation Name="Sticky Tongue" DisplayName="La langue collante" BearerDescription="ceux qui ont la langue collante,"/>
+    <mutation Name="Spider Webs" DisplayName="Toiles d'araignée" BearerDescription="tisseurs de toiles"/>
+    <mutation Name="Frost Webs" DisplayName="Toiles de gel" BearerDescription="tisseurs de toiles de glace"/>
+    <mutation Name="Acid Slime Glands" DisplayName="Glandes de la souche acide" BearerDescription="des éclats acides"/>
+    <mutation Name="Sticky Tongue" DisplayName="Langue collante" BearerDescription="ceux qui ont la langue collante,"/>
     <mutation Name="Spore Puff" DisplayName="Puff de spores" BearerDescription="ceux qui soufflent des spores"/>
     <mutation Name="Magnetic Pulse" DisplayName="Pulsation magnétique" BearerDescription="ceux qui émettent des pulsations magnétiques"/>
     <mutation Name="Urchin Belching" DisplayName="Éructation d'urchins" BearerDescription="ceux qui éructent des urchins"/>
     <mutation Name="Waveform" DisplayName="Forme d'onde" BearerDescription="ceux qui bondissent le long d'une onde"/>
     <mutation Name="Multiple Horns" DisplayName="Plusieurs cornes" BearerDescription="ceux qui possèdent plusieurs cornes"/>
-    <mutation Name="Astral" DisplayName="L'Astral" BearerDescription="l'Astral"/>
+    <mutation Name="Astral" DisplayName="Astral" BearerDescription="l'Astral"/>
     <mutation Name="Decarbonizer" DisplayName="Décarboniseur" BearerDescription="ceux qui extraient du carbone"/>
-    <mutation Name="Lithifying Gaze" DisplayName="Un regard lithifiateur" BearerDescription="ceux qui lithifient avec leur regard,"/>
+    <mutation Name="Lithifying Gaze" DisplayName="Regard pétrifiant" BearerDescription="ceux qui lithifient avec leur regard,"/>
     <mutation Name="Crungling Gaze" DisplayName="Regard répugnant" BearerDescription="ceux qui provoquent des rêves avec leur regard"/>
     <mutation Name="Liquid Font" DisplayName="Fonte liquide" BearerDescription="ceux qui jaillissent des fluides,"/>
     <mutation Name="Irisdual Beam" DisplayName="Faisceau irisduel" BearerDescription="ceux qui projettent des faisceaux"/>
-    <mutation Name="Bilge Sphincter" DisplayName="Le sphincter de la bilge" BearerDescription="la flèche scintillée"/>
+    <mutation Name="Bilge Sphincter" DisplayName="Sphincter de la bilge" BearerDescription="la flèche scintillée"/>
     <mutation Name="Crystallinity" DisplayName="Cristalité" BearerDescription="le cristallin"/>
-    <mutation Name="Fear Aura" DisplayName="L'aura de peur" BearerDescription="ceux qui ont des airs effrayants,"/>
+    <mutation Name="Fear Aura" DisplayName="Aura de peur" BearerDescription="ceux qui ont des airs effrayants,"/>
     <mutation Name="Burrowing" DisplayName="Creux" BearerDescription="ceux qui creusent sous terre"/>
     <mutation Name="Liquid Spitter" DisplayName="Spitter liquide" BearerDescription="des spitters liquides"/>
     <mutation Name="Freezing Ultraray" DisplayName="Ultraray congelé" BearerDescription="les mains gelées"/>
     <mutation Name="Defensive Chromatophores" DisplayName="Chromatophores défensifs" BearerDescription="ceux qui scintillent"/>
     <mutation Name="Fire Breath" DisplayName="Respire de feu" BearerDescription="ceux qui soufflent du feu,"/>
-    <mutation Name="Ice Breath" DisplayName="La respiration glacée" BearerDescription="ceux qui respirent de la glace"/>
-    <mutation Name="Normality Breath" DisplayName="La respiration normale" BearerDescription="ceux qui respirent la normalité"/>
+    <mutation Name="Ice Breath" DisplayName="Respiration glacée" BearerDescription="ceux qui respirent de la glace"/>
+    <mutation Name="Normality Breath" DisplayName="Respiration normale" BearerDescription="ceux qui respirent la normalité"/>
     <mutation Name="Corrosive Breath" DisplayName="Respire corrossif" BearerDescription="ceux qui ont une respiration corrosive"/>
-    <mutation Name="Confusing Breath" DisplayName="Un souffle déroutant" BearerDescription="ceux qui ont une respiration confuse,"/>
-    <mutation Name="Stun Breath" DisplayName="Une respiration étonnante" BearerDescription="ceux qui ont une respiration étonnante"/>
+    <mutation Name="Confusing Breath" DisplayName="Souffle déroutant" BearerDescription="ceux qui ont une respiration confuse,"/>
+    <mutation Name="Stun Breath" DisplayName="Respiration étonnante" BearerDescription="ceux qui ont une respiration étonnante"/>
     <mutation Name="Poison Breath" DisplayName="Respire toxique" BearerDescription="ceux qui ont une respiration toxique"/>
-    <mutation Name="Sleep Breath" DisplayName="Le sommeil" BearerDescription="ceux qui ont un souffle endormant,"/>
+    <mutation Name="Sleep Breath" DisplayName="Sommeil" BearerDescription="ceux qui ont un souffle endormant,"/>
     <mutation Name="Plasma Emission" DisplayName="Émission de plasma," BearerDescription="ceux qui émettent du plasma,">
       <description>
                     <p>Vous libérez une explosion de <stat Name="GasName"/> autour de vous.</p>
@@ -167,8 +167,8 @@
   <category Name="Mental">
     <mutation Name="Invisibility" DisplayName="Invisibilité" BearerDescription="l'invisible"/>
     <mutation Name="Interdiction" DisplayName="Interdiction" BearerDescription="ceux qui interdisent"/>
-    <mutation Name="Ley Shifting" DisplayName="Le déplacement de ley" BearerDescription="ceux qui déplacent l'espace-temps"/>
-    <mutation Name="Quantum Fugue" DisplayName="La fugue quantique" BearerDescription="fugitifs quantiques"/>
+    <mutation Name="Ley Shifting" DisplayName="Déplacement de ley" BearerDescription="ceux qui déplacent l'espace-temps"/>
+    <mutation Name="Quantum Fugue" DisplayName="Fugue quantique" BearerDescription="fugitifs quantiques"/>
     <mutation Name="Reflect Shame" DisplayName="Réfléchissez à la honte" BearerDescription="ceux qui reflètent la honte">
       <description>
                     <p>Vous reflétez le visage honteux des créatures à proximité.</p>

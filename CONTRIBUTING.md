@@ -67,6 +67,8 @@ GitHub (en haut à gauche, *Search this repository*).
 
 **Articles et genre des noms**
 
+Voir la [convention de nommage et la procédure de relecture par lot](docs/object-names.md).
+
 Le jeu ajoute lui-même l’article devant le nom d’un objet ou d’une créature :
 « la hache à main », « l’automate », « un fouilleur », « des fouilleurs ».
 

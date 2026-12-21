@@ -6,240 +6,264 @@
   <object Name="TerrainDesertCanyon" Load="Merge">
     <part Name="Render" DisplayName="canyons du désert"/>
     <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient affamées, et elles se nourrissaient de schiste et de calcaire avant de prendre une pause gonflée dans la Grande Mer Salée. Maintenant, les plaies des fissures sont pourries au rouge et au sel."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainDesertCanyon2" Load="Merge">
     <part Name="Render" DisplayName="canyons du désert"/>
     <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient affamées, et elles se nourrissaient de schiste et de calcaire avant de prendre une pause gonflée dans la Grande Mer Salée. Maintenant, les plaies des fissures sont pourries au rouge et au sel."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainDesertCanyon3" Load="Merge">
     <part Name="Render" DisplayName="canyons du désert"/>
     <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient affamées, et elles se nourrissaient de schiste et de calcaire avant de prendre une pause gonflée dans la Grande Mer Salée. Maintenant, les plaies des fissures sont pourries au rouge et au sel."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainDesertCanyon4" Load="Merge">
     <part Name="Render" DisplayName="canyons du désert"/>
     <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient affamées, et elles se nourrissaient de schiste et de calcaire avant de prendre une pause gonflée dans la Grande Mer Salée. Maintenant, les plaies des fissures sont pourries au rouge et au sel."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSaltmarsh" Load="Merge">
     <part Name="Render" DisplayName="marécage salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l'ombre de l'herbe salée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSaltmarsh2" Load="Merge">
     <part Name="Render" DisplayName="marécage salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l'ombre de l'herbe salée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainWatervine" Load="Merge">
     <part Name="Render" DisplayName="marécage salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l'ombre de l'herbe salée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSaltdunes" Load="Merge">
     <part Name="Render" DisplayName="dunes salées"/>
     <part Name="Description" Short="Les dunes de la mer d'ivoire sont comme des vagues gelées en place. Il y a des fissures dans le sel de la terre, bouillonnée par le soleil des joyaux, contractée et cassée. L'horizon fond la ciel avec la vaste plaine de Moghra'yi, le Grand désert de sel."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainSaltdunes2" Load="Merge">
     <part Name="Render" DisplayName="dunes salées"/>
     <part Name="Description" Short="Les dunes de la mer d'ivoire sont comme des vagues gelées en place. Il y a des fissures dans le sel de la terre, bouillonnée par le soleil des joyaux, contractée et cassée. L'horizon fond la ciel avec la vaste plaine de Moghra'yi, le Grand désert de sel."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainTremblezone" Load="Merge">
     <part Name="Render" DisplayName="dunes salées"/>
     <part Name="Description" Short="Les dunes de la mer d'ivoire sont comme des vagues gelées en place. Il y a des fissures dans le sel de la terre, bouillonnée par le soleil des joyaux, contractée et cassée. L'horizon fond la ciel avec la vaste plaine de Moghra'yi, le Grand désert de sel."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainFlowerfields" Load="Merge">
     <part Name="Render" DisplayName="champs de fleurs"/>
     <part Name="Description" Short="Le filament prismatique colonise les fissures entre la pourriture salée. Elle dit qu'il y a des prairies ici."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainJungle" Load="Merge">
-    <part Name="Render" DisplayName="la jungle"/>
+    <part Name="Render" DisplayName="jungle"/>
     <part Name="Description" Short="Les tresses de racines et les rubans de feuilles dimensionnent le sol plat. Quelque chose est chez une feuille abandonnée."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainDeepJungle" Load="Merge">
-    <part Name="Render" DisplayName="une jungle profonde"/>
+    <part Name="Render" DisplayName="jungle profonde"/>
     <part Name="Description" Short="Une flore florissante emplit le sol de racines labyrinthiques, et un toit à haute couronne étouffe les derniers rayons de lumière."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainFungalBase" Load="Merge">
     <part Name="Render" DisplayName="Bois arc-en-ciel"/>
     <part Name="Description" Short="Les spores dansent dans des tourbillons sur des capuchons de champignons kaleidoscopiques. Des rivières de bouillie primordiale, illuminées par le feu, gargouillent une mélodie accélérée."/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainMoonStair" Load="Merge">
     <part Name="Render" DisplayName="Escalier de la Lune"/>
     <part Name="Description" Short="Les prismes hexagonaux émergent de lits de marbre noir, et leurs bords se désintègrent comme de la rosée statique chaude. L'Étage murmure à une fréquence basse."/>
-    <tag Name="IndefiniteArticle" Value="le"/>
-    <tag Name="DefiniteArticle" Value="le"/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <tag Name="IndefiniteArticle" Value="l’"/>
+    <tag Name="DefiniteArticle" Value="l’"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainCraters" Load="Merge">
     <part Name="Render" DisplayName="cratères"/>
     <part Name="Description" Short=""/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="RandomCrater" Load="Merge">
     <part Name="Render" DisplayName="cratères"/>
     <part Name="Description" Short=""/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainHills" Load="Merge">
     <part Name="Render" DisplayName="collines"/>
     <part Name="Description" Short="Des clignotements dans le graphe d'ondes de pierre au fil du temps."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainMountains" Load="Merge">
-    <part Name="Render" DisplayName="les montagnes"/>
+    <part Name="Render" DisplayName="montagnes"/>
     <part Name="Description" Short="Dans le graphe d'ondes de pierre au fil du temps, où les plaques du monde se sont envahies par la guerre, une paix calme s'est installée."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainBananaGrove" Load="Merge">
-    <part Name="Render" DisplayName="Bois de banane"/>
+    <part Name="Render" DisplayName="bois de bananiers"/>
     <part Name="Description" Short="Les millions de doigts enfoncés du buisson s'élancent dans une douce opulence."/>
-    <xtagGrammar massNoun="false"/>
+    <xtagGrammar massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainWater" Load="Merge">
     <part Name="Render" DisplayName="eau"/>
     <part Name="Description" Short="L'eau"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainRiverSvy" Load="Merge">
     <part Name="Render" DisplayName="rivière Svy"/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="f"/>
     <part Name="Description" Short="Svy s'enfonce dans le sol et se jette dans le tissu de la vigne, ses rives sont ombragées par les carcasses de géants."/>
-    <tag Name="IndefiniteArticle" Value="le"/>
-    <tag Name="DefiniteArticle" Value="le"/>
+    <tag Name="IndefiniteArticle" Value="la"/>
+    <tag Name="DefiniteArticle" Value="la"/>
   </object>
   <object Name="TerrainRiverOpal" Load="Merge">
     <part Name="Render" DisplayName="rivière Opal"/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="f"/>
     <part Name="Description" Short="Le Spindle scintille en effigie aquatique sur sa surface, elle transporte le granit écrasé à travers un passage de montagne et dans sa forêt feuilletée."/>
-    <tag Name="IndefiniteArticle" Value="le"/>
-    <tag Name="DefiniteArticle" Value="le"/>
+    <tag Name="IndefiniteArticle" Value="la"/>
+    <tag Name="DefiniteArticle" Value="la"/>
   </object>
   <object Name="TerrainOpalDuskwaters" Load="Merge">
     <part Name="Render" DisplayName="Eaux crépusculaires d'Opal"/>
-    <xtagGrammar Proper="true"/>
+    <xtagGrammar Proper="true" gender="f"/>
     <part Name="Description" Short="L'ombre des branches arrache la chaleur des eaux d'Opal et laisse derrière elle une piscine ombragée."/>
   </object>
   <object Name="TerrainRiverYonth" Load="Merge">
     <part Name="Render" DisplayName="rivière Yonth"/>
-    <xtagGrammar Proper="true" massNoun="false"/>
-    <tag Name="IndefiniteArticle" Value="le"/>
-    <tag Name="DefiniteArticle" Value="le"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="f"/>
+    <tag Name="IndefiniteArticle" Value="la"/>
+    <tag Name="DefiniteArticle" Value="la"/>
     <part Name="Description" Short="Yonth déplace le massif vers l'étrange Est et introduit ses eaux anonymes dans Qud. Les poissons se nourrissent de ses chips de basalte."/>
   </object>
   <object Name="TerrainMountainStream" Load="Merge">
-    <part Name="Render" DisplayName="cour de montagne"/>
+    <part Name="Render" DisplayName="ruisseau de montagne"/>
     <part Name="Description" Short="Les Alpes anciennes s'ouvrent dans le passé éternel et se remplissent d'une eau fraîche."/>
-    <xtagGrammar massNoun="false"/>
+    <xtagGrammar massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainLakeHinnom" Load="Merge">
     <part Name="Render" DisplayName="lac Hinnom"/>
     <part Name="Description" Short="Les doigts de corail poussent du tronc de l'éponge et perçant la floraison des algues, où les échevres blanches affluent en centaines."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainPalladiumReef" Load="Merge">
     <part Name="Render" DisplayName="Récif de Palladium"/>
     <part Name="Description" Short="Une arcologie de polypes brillants s'étend sur les treillis soudés de l'Antiquité, et une riche diversité de vie les peuple."/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainRuins" Load="Merge">
     <part Name="Render" DisplayName="ruines"/>
     <part Name="Description" Short="Les mystérieuses œuvres des Dévoreurs, enveloppées de vigne, s'effondrent ici, tissées sur la tour cyclope dans un passé éternel. Les échafauds et les parapets en chrome qui s'élèvent au-dessus des grappes de schiste laissent deviner les labyrinthes qui les entourent."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainBaroqueRuins" Load="Merge">
     <part Name="Render" DisplayName="ruines baroques"/>
     <part Name="Description" Short="Une végétation exubérante couvre l’éclat rayonnant des plus riches ouvrages des Dévoreurs. Aux lisières déchirées de la jungle affleurent des balustrades de cristacier et des lancettes d’orchidées-étoiles."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainJoppa" Load="Merge">
     <part Name="Render" DisplayName="Joppa"/>
     <part Name="Description" Short="Les fourmis dans la paille viridienne, les agriculteurs aspirent les dernières gouttes d'humidité vierge de la terre salée."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainJoppaRuins" Load="Merge">
     <part Name="Render" DisplayName="marécage salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l'ombre de l'herbe salée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainTheSpindle" Load="Merge">
     <part Name="Render" DisplayName="Spindle"/>
     <part Name="Description" Short="Ici se trouve le sol sacré où le Spindle, une aiguille sans longueur en bleu maya, fait éclater la terre revêtue de tombes et perce le firmament."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
   </object>
   <object Name="TerrainOmonporch" Load="Merge">
     <part Name="Render" DisplayName="Omonporch"/>
     <part Name="Description" Short="Dans l'ombre des arbres étouffants, les centaines d'arches et de bassins des monuments funéraires s'envolent, regardant au-dessus des arcades en marbre qui couvrent les catacombes des Dévoreurs de terre."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainKyakukya" Load="Merge">
     <part Name="Render" DisplayName="Kyakukya"/>
     <part Name="Description" Short="Voici le village de la jungle des adorateurs du dieu singe et leurs habitations géantes de champignons."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainRedRock" Load="Merge">
     <part Name="Render" DisplayName="Red Rock"/>
     <part Name="Description" Short="Une surface naturellement rouge de pierre sort du rocher salé."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainJoppaRedrockChannel" Load="Merge">
     <part Name="Render" DisplayName="marécage salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l'ombre de l'herbe salée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSixDayStilt" Load="Merge">
     <part Name="Render" DisplayName="Six Day Stilt"/>
     <part Name="Description" Short="Le Stilt de Six Jours s'élève des dunes comme un cadavre de kraken pétrifié, se dirigeant vers les plaines vides."/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainEynRogel" Load="Merge">
     <part Name="Render" DisplayName="Eyn Rogel"/>
     <part Name="Description" Short="Eyn Rogel"/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainGritGate" Load="Merge">
     <part Name="Render" DisplayName="Grit Gate"/>
     <part Name="Description" Short="La moitié supérieure de la porte colossale est encore debout, inscrite avec des runes de cent langues indéchiffrables. En dessous de ses barres chromées, un large passage s'ouvre dans la terre humide de la jungle."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainRustWell" Load="Merge">
     <part Name="Render" DisplayName="puits de rouille"/>
     <part Name="Description" Short="Les vignes rouges de qudzu prennent comme leurs trellises des puits de chrome enfoncés dans la terre."/>
-    <xtagGrammar iArticle="le"/>
+    <xtagGrammar iArticle="le" gender="m"/>
   </object>
   <object Name="TerrainGolgotha" Load="Merge">
     <part Name="Render" DisplayName="Golgotha"/>
     <part Name="Description" Short="Enveloppés dans la jungle pourrie sont les bouches des grottes de rouille de Golgotha, le cimetière du chrome."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainBethesdaSusa" Load="Merge">
     <part Name="Render" DisplayName="Bethesda Susa"/>
     <part Name="Description" Short="La pierre déplacée depuis des siècles entoure l'architecture sans angle de la grotte de Bethsaïda."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainAsphaltMines" Load="Merge">
     <part Name="Render" DisplayName="mines d'asphalte"/>
     <part Name="Description" Short="Les décombres entourent cette mine abandonnée où les tribus antiques ont aspiré le sang noir à leurs propres fins inscrutables."/>
-    <xtagGrammar iArticle="le"/>
+    <xtagGrammar iArticle="les" gender="f"/>
   </object>
   <object Name="TerrainRustedArchway" Load="Merge">
-    <part Name="Render" DisplayName="arc rouillé"/>
+    <part Name="Render" DisplayName="arche rouillée"/>
     <part Name="Description" Short="Un arc de rouille peint le ciel et entoure le chemin qu'avaient emprunté les gigantes en chrome."/>
-    <xtagGrammar massNoun="false"/>
+    <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainEynRoj" Load="Merge">
     <part Name="Render" DisplayName="Eyn Roj"/>
     <part Name="Description" Short="Enveloppé dans une clairière de marbre est le tronc de Chavvah. Ses feuilles tombées sont comme un tapis miroir, et le rêve chantait un chant psychique."/>
-    <xtagGrammar Proper="true" massNoun="false"/>
-    <tag Name="IndefiniteArticle" Value="* supprimer"/>
-    <tag Name="DefiniteArticle" Value="* supprimer"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
+    <tag Name="IndefiniteArticle" Value="*delete"/>
+    <tag Name="DefiniteArticle" Value="*delete"/>
   </object>
   <object Name="TerrainPalladiumReef 3l" Load="Merge">
     <part Name="Render" DisplayName="Domaine libre d'Yd"/>
     <part Name="Description" Short="La topologie des tuyaux colorés montés dans le lit d'éponge est une étoile de la communauté lyrique."/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
-    <xtagGrammar Proper="true" massNoun="false"/>
+    <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainBrightsheol" Load="Merge">
     <part Name="Render" DisplayName="Brightsheol"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainTzimtzlum" Load="Merge">
     <part Name="Render" DisplayName="Tzimtzlum"/>
+    <xtagGrammar gender="m"/>
   </object>
 </objects>

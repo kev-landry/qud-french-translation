@@ -151,6 +151,19 @@ namespace LanguagesOfQudFrench
             return FrenchArticle(kind, Params.Object, Params.Word, Params.AsIfKnown, Params.UsingAdjunctNoun, Params.Capital);
         }
 
+        // ZoneManager joins the explicit article and zone name without |spaceAfter.
+        public override void AddArticle(AddArticleParams Params)
+        {
+            ReadOnlySpan<char> article = Params.Article.TrimEnd();
+            if (article.Length > 0 && FrenchGrammar.IsApostrophe(article[article.Length - 1]))
+            {
+                Params.SB.Insert(0, FrenchGrammar.Apostrophe);
+                Params.SB.Insert(0, article.Slice(0, article.Length - 1));
+                return;
+            }
+            base.AddArticle(Params);
+        }
+
         private static string FrenchArticle(ArticleKind kind, GameObject target, string name, bool asIfKnown, bool usingAdjunctNoun, bool capital)
         {
             // With an adjunct noun ("une paire de gants"), the article belongs to that

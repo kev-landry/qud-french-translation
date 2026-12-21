@@ -766,7 +766,7 @@
       <br/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Area" DisplayName="Surface de la région"/>
-      <statline Name="KnockdownChance" DisplayName="Une chance de faire tomber l'adversaire"/>
+      <statline Name="KnockdownChance" DisplayName="Chance de faire tomber l'adversaire"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>

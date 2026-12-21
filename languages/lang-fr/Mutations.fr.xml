@@ -208,7 +208,7 @@
         <p>+<stat Name="SpeedBonus"/> Rapidité</p>
       </leveltext>
     </mutation>
-    <mutation Name="Horns" DisplayName="Les cornes" BearerDescription="Les cornées">
+    <mutation Name="Horns" DisplayName="Cornes" BearerDescription="Les cornées">
       <description>
         <p>
           <gametext>Les cornes =horns.A.name.or.plural= =horns.verb:jut= sortent de votre tête.</gametext>
@@ -248,7 +248,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Multiple Arms" DisplayName="Des bras multiples" BearerDescription="les nombreux bras">
+    <mutation Name="Multiple Arms" DisplayName="Bras multiples" BearerDescription="les nombreux bras">
       <description>
         <p>Vous avez un ensemble de bras supplémentaires.</p>
       </description>
@@ -292,7 +292,7 @@
         <p>+200 réputation avec {{w|racines}}, {{w|arbres}}, {{w|vignes}}, et {{w|le consortium de Phyta}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Quills" DisplayName="Les piquets" BearerDescription="le piqueté">
+    <mutation Name="Quills" DisplayName="Piquets" BearerDescription="le piqueté">
       <description>
         <p>Des centaines de piquets pointus comme des aiguilles couvrent votre corps.</p>
       </description>
@@ -413,7 +413,7 @@
         <p>+200 réputation avec {{w|arachnides et arachnides}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Stinger (Paralyzing Venom)" DisplayName="Le piquet paralysant" BearerDescription="ceux qui possèdent des piquets aux pointes de venin paralysant">
+    <mutation Name="Stinger (Paralyzing Venom)" DisplayName="Piquet paralysant" BearerDescription="ceux qui possèdent des piquets aux pointes de venin paralysant">
       <description>
         <p>Vous portez une queue avec un piquet qui délivre <stat Name="VenomType"/> du venin à vos ennemis.</p>
       </description>
@@ -485,7 +485,7 @@
         <p>Vous pouvez courir pendant <stat Name="SprintBonus"/>% plus longtemps.</p>
       </leveltext>
     </mutation>
-    <mutation Name="Wings" DisplayName="Les ailes" BearerDescription="le volant">
+    <mutation Name="Wings" DisplayName="Ailes" BearerDescription="le volant">
       <description>
         <p>Vous volez.</p>
       </description>
@@ -504,7 +504,7 @@
       </leveltext>
     </mutation>
   </category>
-  <category Name="PhysicalDefects" DisplayName="{{R|Des défauts physiques}}">
+  <category Name="PhysicalDefects" DisplayName="{{R|Défauts physiques}}">
     <mutation Name="Albino" DisplayName="Albinos" BearerDescription="Albinos et autres">
       <description>
         <p>Votre peau, vos cheveux et vos yeux sont dépourvus de pigment.</p>
@@ -531,7 +531,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Nerve Poppy" DisplayName="Le papillon nerveux" BearerDescription="ceux qui ne peuvent pas ressentir la douleur">
+    <mutation Name="Nerve Poppy" DisplayName="Papillon nerveux" BearerDescription="ceux qui ne peuvent pas ressentir la douleur">
       <description>
         <p>Vous manquez d'un sens développé de la douleur</p>
         <br/>
@@ -613,7 +613,7 @@
     </mutation>
   </category>
   <category Name="Mental" DisplayName="{{G|Mutations mentales}}">
-    <mutation Name="Beguiling" DisplayName="La séduction" BearerDescription="Les séducteurs" BiomeEpithet="le sucre">
+    <mutation Name="Beguiling" DisplayName="Séduction" BearerDescription="Les séducteurs" BiomeEpithet="le sucre">
       <description>
         <p>Vous trompez une créature à proximité pour qu'elle vous serve fidèlement.</p>
       </description>
@@ -625,7 +625,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Burgeoning" DisplayName="Le développement" BearerDescription="jardiniers psychiques" BiomeAdjective="épanouissement">
+    <mutation Name="Burgeoning" DisplayName="Développement" BearerDescription="jardiniers psychiques" BiomeAdjective="épanouissement">
       <description>
         <p>Vous faites pousser des plantes dans une zone voisine, ce qui gêne vos ennemis.</p>
       </description>
@@ -642,7 +642,7 @@
         <p>+200 réputation avec {{w|le consortium de Phyta}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Clairvoyance" DisplayName="La clairvoyance" BearerDescription="le clairvoyant" BiomeEpithet="le panopticon">
+    <mutation Name="Clairvoyance" DisplayName="Clairvoyance" BearerDescription="le clairvoyant" BiomeEpithet="le panopticon">
       <description>Vous obtenez brièvement la vision d'une zone voisine.</description>
       <leveltext>
         <statline Name="VisionRadius" DisplayName="Rayon de vision"/>
@@ -650,7 +650,7 @@
         <statline Name="Cooldown" Unit="tour" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Confusion" DisplayName="La confusion" BearerDescription="les énigmes" BiomeEpithet="labyrinthe psychique">
+    <mutation Name="Confusion" DisplayName="Confusion" BearerDescription="les énigmes" BiomeEpithet="labyrinthe psychique">
       <description>Vous confondez les ennemis à proximité.</description>
       <leveltext>
         <p>Les créatures affectées agissent de façon semi-aléatoire et reçoivent un -<stat Name="Penalty"/> Une pénalité pour leurs capacités mentales.</p>
@@ -692,7 +692,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Domination" DisplayName="La domination" BearerDescription="ceux qui dominent la volonté des autres" BiomeEpithet="théâtre des volontés">
+    <mutation Name="Domination" DisplayName="Domination" BearerDescription="ceux qui dominent la volonté des autres" BiomeEpithet="théâtre des volontés">
       <description>
         <p>Vous garrottez l'esprit d'une créature voisine et contrôlez ses actions pendant que votre propre corps est endormi.</p>
       </description>
@@ -753,13 +753,13 @@
           <stat Name="ReflectChance"/>% de chance de refléter les dommages causés par la lumière</p>
       </leveltext>
     </mutation>
-    <mutation Name="Mass Mind" DisplayName="Le cerveau de masse" BearerDescription="Ceux qui tapent sur le Cerveau de masse" BiomeEpithet="Mass Mind">
+    <mutation Name="Mass Mind" DisplayName="Cerveau de masse" BearerDescription="Ceux qui tapent sur le Cerveau de masse" BiomeEpithet="Mass Mind">
       <description>
         <p>Vous vous connectez à l'esprit collectif et vous volez le pouvoir des autres espers.</p>
       </description>
       <leveltext>
         <p>Il renouvelle toutes les mutations mentales.</p>
-        <statline Name="CooldownNoWillpower" Unit="tour" DisplayName="Le temps de recharge n'est pas affecté par la Volonté."/>
+        <statline Name="CooldownNoWillpower" Unit="tour" DisplayName="Temps de recharge indépendant de la Volonté"/>
         <p>Le temps de recharge n'est pas affecté par la Volonté.</p>
         <p>Chaque utilisation attire un peu plus l'attention des intrus psychiques.</p>
         <switch Name="LevelMatch">
@@ -783,7 +783,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Precognition" DisplayName="La précognition" BearerDescription="le voyant" BiomeEpithet="site à venir">
+    <mutation Name="Precognition" DisplayName="Précognition" BearerDescription="le voyant" BiomeEpithet="site à venir">
       <description>
         <p>Vous jetez un coup d'œil dans votre proche avenir.</p>
       </description>
@@ -794,7 +794,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Psychometry" DisplayName="La psychométrie" BearerDescription="les personnes psychométriquement sensibles" BiomeAdjective="rétrocognate">
+    <mutation Name="Psychometry" DisplayName="Psychométrie" BearerDescription="les personnes psychométriquement sensibles" BiomeAdjective="rétrocognate">
       <description>
         <p>Vous lisez l'histoire des objets en les touchant, en apprenant ce qu'ils font et comment ils ont été faits.</p>
       </description>
@@ -837,7 +837,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Spacetime Vortex" DisplayName="Le vortex spatio-temporel" BearerDescription="Les dossiers" BiomeAdjective="déformé">
+    <mutation Name="Spacetime Vortex" DisplayName="Vortex spatio-temporel" BearerDescription="Les dossiers" BiomeAdjective="déformé">
       <description>
         <p>Vous divisez l'espace-temps, envoyant des objets proches à travers une fissure dans le tissu cosmique.</p>
       </description>
@@ -849,7 +849,7 @@
         <p>+200 réputation avec {{w|des êtres très entropes}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Stunning Force" DisplayName="Une force stupéfiante" BearerDescription="Le télékinétique" BiomeAdjective="télécinétique">
+    <mutation Name="Stunning Force" DisplayName="Force stupéfiante" BearerDescription="Le télékinétique" BiomeAdjective="télécinétique">
       <description>
         <p>Vous invoquez une force de commotion dans une zone voisine, repoussant les ennemis et les étourdissant.</p>
       </description>
@@ -868,7 +868,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Sunder Mind" DisplayName="Le Sunder Mind" BearerDescription="Les déchireurs mentaux" BiomeEpithet="Le cimetière psychique">
+    <mutation Name="Sunder Mind" DisplayName="Sunder Mind" BearerDescription="Les déchireurs mentaux" BiomeEpithet="Le cimetière psychique">
       <description>
         <p>Vous déchirez l'esprit d'un ennemi, les laissant trembler dans la douleur.</p>
       </description>
@@ -894,7 +894,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Telepathy" DisplayName="La télépathie" BearerDescription="Le télépathique" BiomeAdjective="télépathique">
+    <mutation Name="Telepathy" DisplayName="Télépathie" BearerDescription="Le télépathique" BiomeAdjective="télépathique">
       <description>
         <p>Vous pouvez communiquer avec les autres par l'intermédiaire de l'éther psychique.</p>
         <br/>
@@ -940,7 +940,7 @@
       </description>
       <leveltext>
         <statline Name="Duration" DisplayName="Durée"/>
-        <statline Name="Copies" DisplayName="Les copies"/>
+        <statline Name="Copies" DisplayName="Copies"/>
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
@@ -955,7 +955,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Blinking Tic" DisplayName="Un tic qui cligne" BearerDescription="téléporteurs compulsifs" BiomeAdjective="clignotant">
+    <mutation Name="Blinking Tic" DisplayName="Tic qui cligne" BearerDescription="téléporteurs compulsifs" BiomeAdjective="clignotant">
       <description>
         <p>Vous vous téléportez de façon incontrôlée.</p>
         <br/>
@@ -997,7 +997,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Quantum Jitters" DisplayName="Les Jitters quantiques" BearerDescription="ceux qui sont incertains quantiquement" BiomeAdjective="tremblant">
+    <mutation Name="Quantum Jitters" DisplayName="Jitters quantiques" BearerDescription="ceux qui sont incertains quantiquement" BiomeAdjective="tremblant">
       <description>
         <p>Vos actes volontaires peuvent parfois perturber l'espace-temps.</p>
         <br/>

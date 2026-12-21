@@ -184,7 +184,7 @@ reconnu comme un « fusil ». Vous finirez peut-être par l’identifier complè
 d’identification comporte toutefois un faible risque de briser l’objet. Vos chances de réussite
 dépendent de votre Intelligence.
 </topic>
-  <topic name="Tonics" DisplayName="Les toniques">
+  <topic name="Tonics" DisplayName="Toniques">
 Les toniques sont des préparations chimiques qui améliorent vos caractéristiques mentales et
 physiques de diverses manières. Ce sont des artefacts : vous devez donc les identifier pour
 comprendre leurs effets. Ingérer un tonique alors qu’un autre agit déjà est dangereux ; plus
@@ -274,7 +274,7 @@ Certaines compétences vous permettent de tirer plusieurs projectiles avec certa
 Si vous êtes engagé·e au corps à corps avec plusieurs adversaires hostiles, chacune de vos
 attaques à distance a 50 % de chances de dévier (de 45 degrés vers la gauche ou la droite).
 </topic>
-  <topic name="Saving Throws" DisplayName="Les lancers de sauvegarde">
+  <topic name="Saving Throws" DisplayName="Lancers de sauvegarde">
 Certains effets ou certaines capacités obligent les créatures à réussir un jet de sauvegarde
 sous peine d’en subir les conséquences. Chaque jet de sauvegarde est associé à un attribut et
 à une difficulté. Pour le réussir, lancez 1d20 et ajoutez le modificateur de l’attribut

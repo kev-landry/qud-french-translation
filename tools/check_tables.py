@@ -12,6 +12,11 @@
   M1  unbalanced {{ }} colour markup in a translated value
   N1  exported line breaks missing entirely from the translation
   A1  leading French article in a display name
+  A2  leading colour block followed by more words (possible modifier)
+  A3  unexplained upper-case initial on an object
+  A4  article embedded in a zone name
+  A5  obsolete name review decision
+  G2  missing or ambiguous gender declaration on a named object
   G1  grammatical gender that the game ignores: xtagGrammar attribute not spelled
       "gender" in lower case, or value that is neither "m" nor "f"
   R1  unknown runtime route
@@ -30,12 +35,12 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from check_routes import check_routes
 from merge3 import MARK, TOKEN, roots_in, string_keys
+from review_names import ARTICLE, named_objects, visible_name
 from table_xml import structural_slots
 
 # Part attributes read as dictionary keys / enum names by the engine (2.0.212.33).
 ENGINE_LOOKUPS = re.compile(r"part\[Name=ArmsOnEquip\]#\d+/@(BaseHands|BaseHand|BaseArm|Category)$")
 BOOLEAN = {"true", "false"}
-ARTICLE = re.compile(r"^(?:(?:le|la|les|un|une|des)\s|l['’])", re.I)
 # Post-processors that only exist in French (VariableReplacers.fr.cs): a translation
 # may add one of them to a token, as in =object.the.name|de=. Two on the same token
 # would apply one after the other ("à du fouilleur") and are reported.
@@ -50,13 +55,80 @@ LABELS = {
     "B1": "translated boolean", "E1": "engine lookup field translated",
     "K1": "non-translatable attribute edited", "M1": "unbalanced colour markup",
     "N1": "lost line breaks", "A1": "leading article in DisplayName",
-    "G1": "invalid grammatical gender",
+    "A2": "possible leading colour modifier", "A3": "unexpected upper-case initial",
+    "A4": "article in zone name", "A5": "obsolete name decision",
+    "G1": "invalid grammatical gender", "G2": "missing or ambiguous gender declaration",
     "R1": "unknown route", "S1": "shadowed rule example",
 }
 
 
-def visible_name(value):
-    return re.sub(r"\{\{[^{}|]+\||\}\}|[&^].", "", value).strip()
+def leading_colour(value):
+    """Only a complete first block, not a nested closing brace, ends the prefix."""
+    value = value.strip()
+    if not value.startswith('{{'):
+        return False
+    depth = 0
+    for match in re.finditer(r'\{\{|\}\}', value):
+        depth += 1 if match[0] == '{{' else -1
+        if depth == 0:
+            tail = value[match.end():]
+            return bool(tail[:1].isspace() and visible_name(tail))
+    return False
+
+
+def name_decisions():
+    path = Path(__file__).with_name('reviewed-names.tsv')
+    decisions = set()
+    for line in path.read_text(encoding='utf-8').splitlines():
+        if not line or line.startswith('#'):
+            continue
+        code, blueprint, name, reason = line.split('\t')
+        if code not in ('A1', 'A2', 'A3') or not reason.strip():
+            raise ValueError(f'Invalid name decision: {line}')
+        if (code, blueprint, name) in decisions:
+            raise ValueError(f'Duplicate name decision: {line}')
+        decisions.add((code, blueprint, name))
+    return decisions
+
+
+def check_names(lang, findings, decisions):
+    unused = decisions.copy()
+    # An A1 decision names the table key, not a blueprint: the article belongs to a
+    # name the engine never prefixes (a title, a faction, a world).
+    kept = []
+    for record in findings.get('A1', []):
+        key = ('A1', record['key'], record['value'])
+        if key in decisions:
+            unused.discard(key)
+        else:
+            kept.append(record)
+    if kept:
+        findings['A1'] = kept
+    else:
+        findings.pop('A1', None)
+    for path, root in lang.get('objects', []):
+        for obj, value in named_objects(root):
+            blueprint = obj.get('Name')
+            record = {'file': os.path.basename(path), 'blueprint': blueprint, 'value': value}
+            grammar = obj.findall('xtagGrammar')
+            if len(grammar) != 1 or 'gender' not in grammar[0].attrib:
+                findings['G2'].append(record)
+            proper = any(tag.get('Proper') == 'true' for tag in grammar)
+            checks = {'A2': leading_colour(value), 'A3': visible_name(value)[:1].isupper() and not proper}
+            for code, flagged in checks.items():
+                if flagged:
+                    key = (code, blueprint, value)
+                    if key in decisions:
+                        unused.discard(key)
+                    else:
+                        findings[code].append(record)
+    for code, blueprint, name in sorted(unused):
+        findings['A5'].append({'rule': code, 'blueprint': blueprint, 'value': name})
+    for path, root in lang.get('worlds', []):
+        for zone in root.iter('zone'):
+            value = zone.get('Name', '')
+            if ARTICLE.match(visible_name(value)):
+                findings['A4'].append({'file': os.path.basename(path), 'value': value})
 
 
 def string_entries(files):
@@ -159,6 +231,7 @@ def main():
     findings = defaultdict(list)
     check_strings(export, lang, findings)
     check_structural(export, lang, findings)
+    check_names(lang, findings, name_decisions())
     check_routes(args.lang / "COQFR/Patterns.json", findings)
 
     for code, label in LABELS.items():

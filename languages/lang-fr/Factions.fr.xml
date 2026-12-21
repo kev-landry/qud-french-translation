@@ -49,7 +49,7 @@
   <faction Name="Trolls" DisplayName="les trolls"/>
   <faction Name="Issachari" DisplayName="Tribu des Issahari" FormatWithArticle="true" Plural="false"/>
   <faction Name="Strangers" DisplayName="Des étrangers mystérieux"/>
-  <faction Name="Pariahs" DisplayName="les paria"/>
+  <faction Name="Pariahs" DisplayName="les parias"/>
   <faction Name="Hindren" DisplayName="Hendrén de Bey Lah" FormatWithArticle="true"/>
   <faction Name="Mopango" DisplayName="Mopango" FormatWithArticle="true"/>
   <faction Name="Girsh" DisplayName="Girsh" FormatWithArticle="true"/>

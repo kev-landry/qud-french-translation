@@ -1,169 +1,204 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <objects Lang="fr" Encoding="utf-8">
   <object Name="BaseUnknown" Load="Merge">
-    <part Name="Render" DisplayName="Un artefact étrange"/>
+    <part Name="Render" DisplayName="artefact étrange"/>
     <part Name="Description" Short="La poussière détermine le dispositif."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownGigantic" Load="Merge">
     <part Name="Description" Short="La poussière détermine le gigantesque appareil."/>
     <part Name="SizeAdjective" Adjective="géant"/>
   </object>
   <object Name="UnknownOddTrinket" Load="Merge">
-    <part Name="Render" DisplayName="une curieuse babiole"/>
+    <part Name="Render" DisplayName="babiole curieuse"/>
     <part Name="Description" Short="Une lumière brille sur le bord d'une petie babiole."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownStrangeTubes" Load="Merge">
     <part Name="Render" DisplayName="tubes étranges"/>
     <part Name="Description" Short="Les tubes à usage inconnu s'étendent à travers des joints soudés."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownStrangeFurniture" Load="Merge">
     <part Name="Render" DisplayName="meubles étranges"/>
     <part Name="Description" Short="Un objet assis d'intention vide capte la poussière et l'éclairage."/>
-    <xtagGrammar adjunctNoun="exemple" massNoun="true"/>
+    <xtagGrammar adjunctNoun="" massNoun="false" gender="m"/>
   </object>
   <object Name="UnknownBizarreContraption" Load="Merge">
-    <part Name="Render" DisplayName="Un appareil bizarre"/>
+    <part Name="Render" DisplayName="appareil bizarre"/>
     <part Name="Description" Short="Les boutons et les rivets croisent la machine inscrutable."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownMed" Load="Merge">
     <part Name="Render" DisplayName="tube"/>
     <part Name="Description" Short="Une étrange substance remplit un canal de verre."/>
     <part Name="SizeAdjective" Adjective="petit"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownStrangeMeat" Load="Merge">
-    <part Name="Render" DisplayName="Un étrange morceau de viande"/>
+    <part Name="Render" DisplayName="morceau de viande étrange"/>
     <part Name="Description" Short="Un organe inconnu gémit du désespoir de la vie."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownStrangePlant" Load="Merge">
-    <part Name="Render" DisplayName="une plante étrange"/>
+    <part Name="Render" DisplayName="plante étrange"/>
     <part Name="Description" Short="Un tendre vert inconnu se tord en cercles de feuilles."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownPistol" Load="Merge">
     <part Name="Render" DisplayName="pistolet"/>
     <part Name="Description" Short="Des taches traversent le baril court d'une arme non identifiée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownRifle" Load="Merge">
     <part Name="Render" DisplayName="fusil"/>
     <part Name="Description" Short="Des taches traversent le long baril d'une arme non identifiée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownCannon" Load="Merge">
     <part Name="Render" DisplayName="canon"/>
     <part Name="Description" Short="Le Smokecar noircit la visée en fer et s'étire le long du canal principal de la grande arme."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownBow" Load="Merge">
-    <part Name="Render" DisplayName="l'arc"/>
+    <part Name="Render" DisplayName="arc"/>
     <part Name="Description" Short="Le fil d'étirement relie les nocks d'un arc non identifié."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownGrenade" Load="Merge">
     <part Name="Render" DisplayName="grenade"/>
     <part Name="Description" Short="Un canister d'explosion est enveloppé de métal indéchiffrable."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownClub" Load="Merge">
-    <part Name="Render" DisplayName="club"/>
+    <part Name="Render" DisplayName="gourdin"/>
     <part Name="Description" Short="Une pièce de matériau fusionné fait un bâton de battage."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownKnife" Load="Merge">
     <part Name="Render" DisplayName="couteau"/>
     <part Name="Description" Short="Un bord tranchant surpasse une poignée étrange."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSword" Load="Merge">
-    <part Name="Render" DisplayName="l'épée"/>
+    <part Name="Render" DisplayName="épée"/>
     <part Name="Description" Short="Une lame de longueur considérable passe par une poignée étrange."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownAxe" Load="Merge">
-    <part Name="Render" DisplayName="la hache"/>
+    <part Name="Render" DisplayName="hache"/>
     <part Name="Description" Short="Un bord à la lame est suspendu sur un hachage taché par le doigt."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownShield" Load="Merge">
     <part Name="Render" DisplayName="bouclier"/>
     <part Name="Description" Short="Un écran courbé en matière de surface dure est utilisé par une prise soudée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownArmor" Load="Merge">
     <part Name="Render" DisplayName="armure"/>
     <part Name="Description" Short="Une cuirassée en forme d'origine inconnue protège la bonne partie du corps."/>
-    <xtagGrammar massNoun="true"/>
+    <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="UnknownHelmet" Load="Merge">
     <part Name="Render" DisplayName="casque"/>
     <part Name="Description" Short="Un capot a été conçu à des fins inconnues."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownMask" Load="Merge">
     <part Name="Render" DisplayName="masque"/>
     <part Name="Description" Short="Un faux visage était conçu pour la mode et cousu avec une intention inconnue."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownGoggles" Load="Merge">
-    <part Name="Render" DisplayName="Les lunettes de soleil"/>
+    <part Name="Render" DisplayName="lunettes de soleil"/>
     <part Name="Description" Short="Les voyants arrondis sont tenus par une corde."/>
-    <xtagGrammar adjunctNoun="paire"/>
+    <xtagGrammar adjunctNoun="paire" gender="f"/>
   </object>
   <object Name="UnknownGloves" Load="Merge">
-    <part Name="Render" DisplayName="des gants"/>
+    <part Name="Render" DisplayName="gants"/>
     <part Name="Description" Short="Des écharpes étranges vont s'adapter à la plupart des poignets et des doigts."/>
-    <xtagGrammar adjunctNoun="paire"/>
+    <xtagGrammar adjunctNoun="paire" gender="m"/>
   </object>
   <object Name="UnknownJewelry" Load="Merge">
     <part Name="Render" DisplayName="bijoux"/>
     <part Name="Description" Short="Un torc rond brille pour les yeux non intentionnés."/>
-    <xtagGrammar adjunctNoun="pièce"/>
+    <xtagGrammar adjunctNoun="pièce" gender="m"/>
   </object>
   <object Name="UnknownCloak" Load="Merge">
     <part Name="Render" DisplayName="cape"/>
     <part Name="Description" Short="Un tissu de quelque type était cousu à une fin inconnue."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownBackpack" Load="Merge">
     <part Name="Render" DisplayName="sac à dos"/>
     <part Name="Description" Short="Un sac à ceinture était cousu pour transporter quelque chose."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownBoots" Load="Merge">
-    <part Name="Render" DisplayName="des bottes"/>
+    <part Name="Render" DisplayName="bottes"/>
     <part Name="Description" Short="Des taches d'usage prolongé traversent la surface de la chaussure."/>
-    <xtagGrammar adjunctNoun="paire"/>
+    <xtagGrammar adjunctNoun="paire" gender="f"/>
   </object>
   <object Name="UnknownBottle" Load="Merge">
     <part Name="Render" DisplayName="bouteille"/>
     <part Name="Description" Short="C'est un vaisseau de bonne et inhabituelle fabrication."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownDataDisk" Load="Merge">
     <part Name="Render" DisplayName="disque de données"/>
     <part Name="Description" Short="Les morceaux dorment jusqu'à ce qu'ils soient animés à l'intérieur de leur cercueil rectangulaire."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownTool" Load="Merge">
     <part Name="Render" DisplayName="outil"/>
     <part Name="Description" Short="L'ensemble des parties étranges est regroupé comme une sorte d'outil."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownEmptyMed" Load="Merge">
     <part Name="Render" DisplayName="tube"/>
     <part Name="Description" Short="L'air vide presse un canal de verre."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallMilkyTube" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|lacté}} tube"/>
+    <part Name="Render" DisplayName="tube {{Y|lacté}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallSmokeyTube" Load="Merge">
-    <part Name="Render" DisplayName="{{K|fumée}} tube"/>
+    <part Name="Render" DisplayName="tube {{K|fumé}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallRoseyTube" Load="Merge">
-    <part Name="Render" DisplayName="{{R|rosey}} tube"/>
+    <part Name="Render" DisplayName="tube {{R|rosé}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallTurquoiseTube" Load="Merge">
-    <part Name="Render" DisplayName="{{C|de couleur turquoise}} tube"/>
+    <part Name="Render" DisplayName="tube {{C|turquoise}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallCobaltTube" Load="Merge">
-    <part Name="Render" DisplayName="{{b|le cobalt}} tube"/>
+    <part Name="Render" DisplayName="tube {{b|bleu cobalt}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallMossyTube" Load="Merge">
-    <part Name="Render" DisplayName="{{g|mousse}} tube"/>
+    <part Name="Render" DisplayName="tube {{g|vert mousse}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallGoldFleckedTube" Load="Merge">
-    <part Name="Render" DisplayName="{{W|couleur de l'or}} tube"/>
+    <part Name="Render" DisplayName="tube {{W|doré}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallMuddyTube" Load="Merge">
-    <part Name="Render" DisplayName="{{w|boueuse}} tube"/>
+    <part Name="Render" DisplayName="tube {{w|boueux}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallVioletTube" Load="Merge">
-    <part Name="Render" DisplayName="{{m|la violete}} tube"/>
+    <part Name="Render" DisplayName="tube {{m|violet}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallPlatinumTube" Load="Merge">
-    <part Name="Render" DisplayName="{{y|platine}} tube"/>
+    <part Name="Render" DisplayName="tube {{y|platine}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="ProceduralCookingIngredient_artifacts" Load="Merge">
     <tag Name="Description" Value="à base d'objets"/>

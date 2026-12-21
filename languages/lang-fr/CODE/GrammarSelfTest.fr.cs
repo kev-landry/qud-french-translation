@@ -5,6 +5,7 @@ using XRL.Language;
 using XRL.UI;
 using XRL.Wish;
 using XRL.World;
+using XRL.World.Text;
 
 namespace LanguagesOfQudFrench
 {
@@ -46,15 +47,21 @@ namespace LanguagesOfQudFrench
             Token("indefinite, feminine", "=subject.a.name=", axe, "une hache à main");
             Token("definite, masculine", "=subject.the.name=", snapjaw, "le claquemâchoire");
             Token("definite, elided", "=subject.the.name=", armor, "l\u2019armure en cuir");
-            Token("partitive of a mass noun", "=subject.a.name=", armor, "de l\u2019armure en cuir");
+            Token("countable armor", "=subject.a.name=", armor, "une armure en cuir");
             Token("proper name", "=subject.the.name=", mehmet, "Mehmet");
             Token("adjunct noun", "=subject.a.name=", gloves, "une paire de gants en cuir");
 
             // Contractions.
+            Check("elided zone article", "l’Escalier de la Lune", () =>
+            {
+                using TextBuilder zone = TextBuilder.Get();
+                zone.Append("Escalier de la Lune");
+                return zone.AddArticle("l’").ToString();
+            });
             Token("de + le", "=subject.the.name|de=", snapjaw, "du claquemâchoire");
             Token("de + la", "=subject.the.name|de=", moth, "de la phalène-lueur");
             Token("de + proper name", "=subject.the.name|de=", mehmet, "de Mehmet");
-            Token("de + partitive", "=subject.a.name|de=", armor, "d\u2019armure en cuir");
+            Token("de + indefinite", "=subject.a.name|de=", armor, "d\u2019une armure en cuir");
             Token("à + le", "=subject.the.name|au=", snapjaw, "au claquemâchoire");
             Token("à + la", "=subject.the.name|au=", axe, "à la hache à main");
 

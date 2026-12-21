@@ -125,7 +125,7 @@ check_grammar() {
 
 cmd_check() {
   check_syntax
-  python3 -I -m unittest discover -s "$ROOT/tests" -p 'test_merge3.py'
+  python3 -I -m unittest discover -s "$ROOT/tests" -p 'test_*.py'
   check_grammar
   cmd_export
   python3 -I "$ROOT/tools/check_tables.py" "$EXPORT_DIR" "$ROOT/languages/lang-fr" \
@@ -278,13 +278,18 @@ import sys
 pattern = re.compile(r'\[QudFR\] Gender fallback: blueprint="([^"]*)" noun="([^"]*)" name="(.*)"\s*$')
 nouns = defaultdict(dict)
 adjuncts = {}
+labels = defaultdict(set)
 with open(sys.argv[1], encoding="utf-8-sig", errors="replace") as log:
     for line in log:
         match = pattern.search(line)
         if not match:
             continue
         blueprint, noun, name = match.groups()
-        if blueprint:
+        if name.startswith("[") and name.endswith("]"):
+            # An engine label such as "[Creature]": a base blueprint the game never
+            # names, so there is no French noun to give a gender to.
+            labels[name].add(blueprint or "(no blueprint)")
+        elif blueprint:
             nouns[noun.lower()][blueprint] = name
         else:
             # An adjunct noun ("paire"), or an object that has no blueprint.
@@ -302,6 +307,9 @@ if nouns or adjuncts:
     print("Read the displayed name first: when it starts with an adjective, a material or a preposition,")
     print("the name needs fixing in the object tables. Otherwise add the noun to")
     print('languages/lang-fr/GRAMMAR/genders.tsv, or gender="m|f" to the xtagGrammar of the blueprint.')
+for name, blueprints in sorted(labels.items()):
+    print(f"Not counted: engine label {name} on {', '.join(sorted(blueprints))}. Nothing to declare;")
+    print("  report it only if the label shows up in text the player reads.")
 PY
 }
 

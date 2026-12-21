@@ -58,7 +58,7 @@
     <power Name="Multiweapon Expertise" DisplayName="Expertise des armes multiples" Description="Vos chances de frapper avec chacune de vos armes de main secondaire sont augmentées de 35%." Snippet="Ambidexterie"/>
     <power Name="Multiweapon Mastery" DisplayName="Maîtrise des armes multiples" Description="Vos chances de frapper avec chacune de vos armes de main secondaire sont augmentées de 50%." Snippet="Combats à plusieurs armes"/>
   </skill>
-  <skill Name="Endurance" DisplayName="L'endurance" Description="Vous êtes doué pour endurer des conditions et des situations difficiles." Snippet="Endurance">
+  <skill Name="Endurance" DisplayName="Endurance" Description="Vous êtes doué pour endurer des conditions et des situations difficiles." Snippet="Endurance">
     <power Name="Shake It Off" DisplayName="S’en remettre" Description="Chaque tour que vous êtes étourdi ou sonné, vous avez un (Endurance-10)% de chance de vous débarrasser de l'effet. Vous subissez également 25% de moins de dégâts de poison." Snippet="s’en remettre"/>
     <power Name="Swimming" DisplayName="Natation" Description="Réduit de 25 points la pénalité de vitesse de mouvement en nageant (normalement 50 points)." Snippet="nageur"/>
     <power Name="Poison Tolerance" DisplayName="Tolérance au poison" Description="Vous subissez 25% moins de dégâts par le poison." Snippet="tolérance aux poisons"/>
@@ -104,7 +104,7 @@
     <power Name="Disarming Shot" DisplayName="Tir désarmant" Description="Vous avez une chance basée sur l'agilité de désarmer votre adversaire quand vous marquez un coup avec un pistolet." Snippet="désarmer avec une arme à feu"/>
     <power Name="Dead Shot" DisplayName="Tir mortel" Description="Les coups critiques que vous marquez avec des pistolets sont plus mortels." Snippet="tir critique"/>
     <power Name="Empty the Clips" DisplayName="Vider les chargeurs" Description="Temps de recharge 200. Pour 20 tours, tirer avec un pistolet ne prend qu'un demi-tour au lieu d'un tour complet." Snippet="vider les clips"/>
-    <power Name="Fastest Gun in the Rust" DisplayName="La gâchette la plus rapide de la Rouille" Description="Le coût d'action des tirs de pistolet est réduit de 25%." Snippet="Le tir le plus rapide"/>
+    <power Name="Fastest Gun in the Rust" DisplayName="Gâchette la plus rapide de la Rouille" Description="Le coût d'action des tirs de pistolet est réduit de 25%." Snippet="Le tir le plus rapide"/>
   </skill>
   <skill Name="Self-discipline" DisplayName="Autodiscipline" Description="Vous êtes doué pour la maîtrise de soi." Snippet="la maîtrise de soi">
     <power Name="Meditate" DisplayName="Méditation" Description="Pendant la méditation, vous vous régénérez trois fois plus vite, et les effets négatifs de statut s'use trois fois plus vite. La seule action que vous pouvez prendre pendant la méditation est Attendre. Vous arrêtez de méditer si vous subissez des dommages dans un seul tour dépassant (Volonté*3)-60. Si vous vous reposez pendant 10 tours ou plus, vous commencez automatiquement à méditer." Snippet="méditation"/>
