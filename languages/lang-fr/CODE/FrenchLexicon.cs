@@ -18,6 +18,7 @@ namespace LanguagesOfQudFrench
     ///   english-adverbs.tsv  English adverb, then French adverb
     ///
     /// Lines starting with "#" and blank lines are ignored. Lookups ignore case.
+    /// The other data files of the mod are read with the same <see cref="ReadFile"/>.
     ///
     /// Like FrenchGrammar, this file has no reference to the game and is compiled by
     /// the out-of-game tests, which also load the real data files.
@@ -152,13 +153,13 @@ namespace LanguagesOfQudFrench
         public static FrenchLexicon Load(string directory, ICollection<string> errors)
         {
             FrenchLexicon lexicon = new FrenchLexicon();
-            lexicon.ReadFile(Path.Combine(directory, GendersFile), errors, 2, 2, lexicon.AddGender);
-            lexicon.ReadFile(Path.Combine(directory, ElisionFile), errors, 2, 2, lexicon.AddElision);
-            lexicon.ReadFile(Path.Combine(directory, PluralsFile), errors, 2, 2, lexicon.AddPlural);
-            lexicon.ReadFile(Path.Combine(directory, AdjectivesFile), errors, 2, 2, lexicon.AddFeminine);
-            lexicon.ReadFile(Path.Combine(directory, VerbsFile), errors, 4, 5, lexicon.AddVerb);
-            lexicon.ReadFile(Path.Combine(directory, EnglishVerbsFile), errors, 2, 2, lexicon.AddEnglishVerb);
-            lexicon.ReadFile(Path.Combine(directory, EnglishAdverbsFile), errors, 2, 2, lexicon.AddEnglishAdverb);
+            ReadFile(Path.Combine(directory, GendersFile), errors, 2, 2, lexicon.AddGender);
+            ReadFile(Path.Combine(directory, ElisionFile), errors, 2, 2, lexicon.AddElision);
+            ReadFile(Path.Combine(directory, PluralsFile), errors, 2, 2, lexicon.AddPlural);
+            ReadFile(Path.Combine(directory, AdjectivesFile), errors, 2, 2, lexicon.AddFeminine);
+            ReadFile(Path.Combine(directory, VerbsFile), errors, 4, 5, lexicon.AddVerb);
+            ReadFile(Path.Combine(directory, EnglishVerbsFile), errors, 2, 2, lexicon.AddEnglishVerb);
+            ReadFile(Path.Combine(directory, EnglishAdverbsFile), errors, 2, 2, lexicon.AddEnglishAdverb);
             return lexicon;
         }
 
@@ -241,7 +242,12 @@ namespace LanguagesOfQudFrench
             return null;
         }
 
-        private void ReadFile(string path, ICollection<string> errors, int minFields, int maxFields, Func<string[], string> add)
+        /// <summary>
+        /// Reads a data file: UTF-8, one entry per line, fields separated by a
+        /// tabulation, "#" starts a comment line. <paramref name="add"/> receives the
+        /// trimmed fields of a line and returns null, or the reason the line is invalid.
+        /// </summary>
+        public static void ReadFile(string path, ICollection<string> errors, int minFields, int maxFields, Func<string[], string> add)
         {
             string[] lines;
             try

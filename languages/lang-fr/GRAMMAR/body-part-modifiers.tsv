@@ -1,0 +1,32 @@
+# Words that the game adds to the name of a body part:
+# English <TAB> French <TAB> kind
+#
+# kind:
+#   agrees       position that agrees with the noun ("left": "main gauche", "bras droits")
+#   invariable   position that never changes ("hind": "pieds arrière")
+#   prefix       words that introduce a slot, followed by the noun alone
+#   prefix+le    the same, followed by the definite article ("porté sur les mains")
+#   prefix+de    the same, followed by "de" and the definite article ("porté autour du châssis")
+#
+# The positions are those of XRL.World.Capabilities.Laterality; the prefixes are the
+# DescriptionPrefix values of the game's Bodies.xml.
+# Upper and lower case are equivalent. One entry per word.
+
+inner	intérieur	agrees
+outer	extérieur	agrees
+upper	supérieur	agrees
+lower	inférieur	agrees
+right	droit	agrees
+left	gauche	agrees
+inside	interne	agrees
+outside	externe	agrees
+mid	médian	agrees
+mid-fore	antéro-médian	agrees
+mid-hind	postéro-médian	agrees
+fore	avant	invariable
+hind	arrière	invariable
+
+worn on	porté sur	prefix+le
+worn across	porté en travers	prefix+de
+worn about	porté autour	prefix+de
+worn as	porté comme	prefix

@@ -282,6 +282,16 @@ tige	f
 toile	f
 villageois	m
 
+# --- Directions (=dir.direction.expanded|le=) ---
+nord	m
+sud	m
+est	m
+ouest	m
+nord-est	m
+nord-ouest	m
+sud-est	m
+sud-ouest	m
+
 # --- Units counted by tokens (=n.cardinal.things:case=) ---
 case	f
 erreur	f

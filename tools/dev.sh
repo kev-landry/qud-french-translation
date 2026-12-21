@@ -3,22 +3,23 @@
 #
 #   tools/dev.sh status      show paths, install state and available tools
 #   tools/dev.sh export [SHA]  cache the pinned English export or a specific revision
-#   tools/dev.sh check       check syntax, grammar tests, tables and runtime patterns against the baseline
+#   tools/dev.sh check       check syntax, grammar and route tests, tables and route rules against the baseline
 #   tools/dev.sh install     check syntax, then copy the mod into the game's Mods folder
 #   tools/dev.sh smoke       compile the mod's C# sources against the game assemblies
-#   tools/dev.sh build       rebuild COQFR.dll with the .NET SDK (not installed in the repo)
 #   tools/dev.sh run         start the game through Steam
 #   tools/dev.sh log [-f]    show what the game logged about the mod (-f: follow)
 #   tools/dev.sh misses      list unique French string table misses by context
 #   tools/dev.sh gender-misses  list the nouns whose grammatical gender was guessed in game
 #   tools/dev.sh verb-misses    list the verbs that the French verb tokens could not conjugate
+#   tools/dev.sh routes [--all]  list the code-built sentences seen in game, as test cases (needs debug on)
+#   tools/dev.sh body-parts  list the body part names that have no French
 #   tools/dev.sh debug on|off  switch the translation debug options (game must be closed)
 #   tools/dev.sh uninstall   remove the development copy from the Mods folder
 #
 # Environment overrides:
 #   QUD_DIR       game install directory
 #   QUD_DATA_DIR  game user data directory (contains Mods/, Player.log, build_log.txt)
-#   DOTNET        dotnet executable to use for `check`, `smoke` and `build`
+#   DOTNET        dotnet executable to use for `check` and `smoke`
 #
 # The development copy registers before the Steam Workshop copy (the game scans
 # the local Mods folder first and skips a second mod with the same ID), so there
@@ -34,8 +35,6 @@ MODS_DIR="$QUD_DATA_DIR/Mods"
 DEV_NAME="CoQ-fr-dev"
 TARGET="$MODS_DIR/$DEV_NAME"
 BUILD_DIR="$ROOT/.translation-cache/runtime-build"   # already ignored by git
-BUILT_DLL="$BUILD_DIR/COQFR.dll"
-TRACKED_DLL="$ROOT/languages/lang-fr/COQFR/COQFR.dll"
 STEAM_APP_ID=333640
 DOTNET="${DOTNET:-dotnet}"
 
@@ -89,7 +88,7 @@ for path in xml_files:
         ET.parse(path)
     except ET.ParseError as error:
         errors.append(f"{path.relative_to(root)} : invalid XML ({error})")
-json_files = [root / "manifest.json", root / "languages/lang-fr/COQFR/Patterns.json"]
+json_files = [root / "manifest.json"]
 json_files += sorted((root / "languages").rglob("*.jsonc"))
 for path in json_files:
     if not path.exists():
@@ -103,25 +102,41 @@ for path in json_files:
         json.loads(text)
     except json.JSONDecodeError as error:
         errors.append(f"{path.relative_to(root)} : invalid JSON ({error})")
+# Data files read by the mod's code: the C# tests check their content.
+data = root / "languages/lang-fr"
+data_files = sorted((data / "GRAMMAR").glob("*.tsv")) + sorted((data / "ROUTES").glob("*.tsv"))
+for name in ("GRAMMAR/genders.tsv", "GRAMMAR/body-parts.tsv", "ROUTES/rules.tsv", "ROUTES/maps.tsv"):
+    if not (data / name).exists():
+        errors.append(f"languages/lang-fr/{name} : missing file")
+for path in data_files:
+    try:
+        path.read_text(encoding="utf-8")
+    except UnicodeDecodeError as error:
+        errors.append(f"{path.relative_to(root)} : not UTF-8 ({error})")
+# The game compiles the sources it finds in the mod folder: no binary is shipped.
+for path in sorted((root / "languages").rglob("*.dll")):
+    errors.append(f"{path.relative_to(root)} : binary in the mod folder")
 for line in errors:
     print("  " + line)
-print(f"Check: {len(xml_files)} XML, {len(json_files)} JSON, {len(errors)} error(s).")
+print(f"Check: {len(xml_files)} XML, {len(json_files)} JSON, {len(data_files)} TSV, {len(errors)} error(s).")
 sys.exit(1 if errors else 0)
 PY
 }
 
-# French grammar tests, run without the game. They need the .NET SDK.
+# French grammar tests and route test cases (tests/routes.tsv), run without the game.
+# They need the .NET SDK.
 check_grammar() {
-  [ -n "$(find_csc)" ] || fail ".NET SDK not found: the grammar tests need it. Install the SDK or set DOTNET."
+  [ -n "$(find_csc)" ] || fail ".NET SDK not found: the grammar and route tests need it. Install the SDK or set DOTNET."
   # The output is captured so that the result line is the same in a terminal, in a
   # pipe and in CI; dotnet's own terminal output can leave nothing on success.
   local output
   if output="$("$DOTNET" test "$ROOT/tests/FrenchGrammar.Tests" --nologo --verbosity quiet 2>&1)"; then
-    printf '%s\n' "$output" | grep -E '^Passed!' | sed 's/^/Grammar tests: /' || say "Grammar tests: passed."
+    printf '%s\n' "$output" | grep -E '^Passed!' | sed 's/^/Grammar and route tests: /' || say "Grammar and route tests: passed."
   else
     printf '%s\n' "$output"
-    fail "grammar tests failed."
+    fail "grammar or route tests failed."
   fi
+  python3 -I "$ROOT/tools/check_routes.py" "$ROOT/languages/lang-fr/ROUTES/rules.tsv" "$ROOT/tests/routes.tsv"
 }
 
 cmd_check() {
@@ -134,8 +149,6 @@ cmd_check() {
 }
 
 cmd_install() {
-  local use_built=0
-  [ "${1:-}" = "--built" ] && use_built=1
   command -v rsync >/dev/null || fail "rsync is required to install the mod."
   [ -d "$QUD_DATA_DIR" ] || fail "game data directory not found: $QUD_DATA_DIR (start the game once, or set QUD_DATA_DIR)."
   check_syntax || fail "check failed, nothing was copied."
@@ -144,13 +157,8 @@ cmd_install() {
   # mod folder, so the repository root must never be used as the mod folder.
   rsync -a --delete "$ROOT/manifest.json" "$TARGET/"
   rsync -a --delete "$ROOT/languages/" "$TARGET/languages/"
-  if [ "$use_built" = 1 ]; then
-    [ -f "$BUILT_DLL" ] || fail "no rebuilt DLL: run 'tools/dev.sh build' first."
-    cp -f "$BUILT_DLL" "$TARGET/languages/lang-fr/COQFR/COQFR.dll"
-    say "Using rebuilt DLL: $BUILT_DLL"
-  fi
   say "Mod copied to: $TARGET"
-  say "Tables only changed: use the 'reload' wish in game. C# or DLL changed: restart the game."
+  say "Tables only changed: use the 'reload' wish in game. C# or data files changed: restart the game."
 }
 
 # Compiles the sources the game compiles when it loads the mod, to catch compilation
@@ -169,7 +177,7 @@ cmd_smoke() {
     printf '%s\n' -nologo -target:library -deterministic -nostdlib -langversion:9 -warnaserror-
     printf -- '-out:"%s"\n' "$BUILD_DIR/smoke.dll"
     for ref in mscorlib netstandard System System.Core System.Xml System.Runtime System.Memory \
-               Assembly-CSharp 0Harmony Newtonsoft.Json UnityEngine.CoreModule; do
+               Assembly-CSharp 0Harmony UnityEngine.CoreModule; do
       [ -f "$MANAGED/$ref.dll" ] || fail "missing reference: $MANAGED/$ref.dll"
       printf -- '-r:"%s"\n' "$MANAGED/$ref.dll"
     done
@@ -184,30 +192,6 @@ cmd_smoke() {
   say "Smoke: compilation succeeded. This does not replace an in-game check (tools/dev.sh log)."
 }
 
-cmd_build() {
-  local csc source ref
-  [ -d "$MANAGED" ] || fail "game not found: $MANAGED (set QUD_DIR)."
-  csc="$(find_csc)"
-  [ -n "$csc" ] || fail ".NET SDK not found. Install the SDK or set DOTNET to the dotnet executable."
-  source="$ROOT/languages/lang-fr/CODE/FrenchRuntimePostprocessor.cs"
-  mkdir -p "$BUILD_DIR"
-  # A response file keeps paths with spaces intact. Same switches as tools/Build-Runtime.ps1,
-  # compiled against the game's own mscorlib so that the assembly loads under Unity's Mono.
-  {
-    printf '%s\n' -nologo -target:library -optimize+ -deterministic -nostdlib -langversion:5 -define:COQFR_PREBUILT
-    printf -- '-out:"%s"\n' "$BUILT_DLL"
-    for ref in mscorlib netstandard System System.Core Assembly-CSharp 0Harmony Newtonsoft.Json UnityEngine.CoreModule; do
-      [ -f "$MANAGED/$ref.dll" ] || fail "missing reference: $MANAGED/$ref.dll"
-      printf -- '-r:"%s"\n' "$MANAGED/$ref.dll"
-    done
-    printf '"%s"\n' "$source"
-  } > "$BUILD_DIR/build.rsp"
-  "$DOTNET" "$csc" -noconfig "@$BUILD_DIR/build.rsp"
-  say "Rebuilt DLL: $BUILT_DLL"
-  say "To try it in game: tools/dev.sh install --built"
-  say "To ship it: cp \"$BUILT_DLL\" \"$TRACKED_DLL\" (file tracked by git)."
-}
-
 cmd_run() {
   if command -v steam >/dev/null; then
     steam -applaunch "$STEAM_APP_ID" >/dev/null 2>&1 &
@@ -220,21 +204,27 @@ cmd_run() {
 cmd_log() {
   local player="$QUD_DATA_DIR/Player.log" build="$QUD_DATA_DIR/build_log.txt"
   local filter='\[QudFR\]|MODWARN|MODERROR|String table miss|coq-french|CoQ-fr-dev|error CS|Exception|failed test'
+  # One line per sentence in debug mode: they have their own command (routes).
+  local noise='\[QudFR\] Route (applied|unmatched) '
   if [ "${1:-}" = "-f" ]; then
     [ -f "$player" ] || fail "no $player yet: start the game once."
-    tail -n 0 -F "$player" | grep --line-buffered -E "$filter"
+    tail -n 0 -F "$player" | grep --line-buffered -E "$filter" | grep --line-buffered -vE "$noise"
     return
   fi
   if [ -f "$build" ]; then
     say "== Mod compilation ($build) =="
     # Section of the build log about this mod, up to the next mod or the load order.
     awk 'BEGIN{IGNORECASE=1} /^.*=== .*(TRADUCTION FRAN|COQ-FR|FRENCH).* ===/{on=1} on&&/==== FINAL LOAD ORDER ====/{on=0} on' "$build" | tail -n 40
+    # The game applies the Harmony patches of the mods after compiling them all.
+    grep -A1 -E 'Harmony patches' "$build" | tail -n 6 || true
   else
     say "No $build yet."
   fi
   if [ -f "$player" ]; then
+    say "== Route patches (Player.log) =="
+    grep -E '\[QudFR\] Route (patch|data) ' "$player" || say "(none: the patches were not applied, or no game was loaded yet)"
     say "== Mod lines in Player.log =="
-    grep -E "$filter" "$player" | tail -n 60 || say "(no matching line)"
+    grep -E "$filter" "$player" | grep -vE "$noise|\[QudFR\] Route (patch|data) " | tail -n 60 || say "(no matching line)"
   else
     say "No $player yet: start the game once."
   fi
@@ -341,6 +331,23 @@ for name, blueprints in sorted(labels.items()):
 PY
 }
 
+# The sentences that went through a route in the last game session, as lines for
+# tests/routes.tsv. The game writes them when `debug on` is set.
+cmd_routes() {
+  local player="$QUD_DATA_DIR/Player.log" all=0
+  [ "${1:-}" = "--all" ] && all=1
+  [ -f "$player" ] || fail "no $player yet: start the game once."
+  python3 -I "$ROOT/tools/list_routes.py" "$player" "$all"
+}
+
+# Body part names: the types of the installed game that the data does not list, and
+# the names that the game displayed without a French form.
+cmd_body_parts() {
+  local bodies="$QUD_DIR/CoQ_Data/StreamingAssets/Base/Bodies.xml"
+  [ -f "$bodies" ] || fail "game data not found: $bodies (set QUD_DIR)."
+  python3 -I "$ROOT/tools/list_body_parts.py" "$bodies" "$ROOT/languages/lang-fr/GRAMMAR" "$QUD_DATA_DIR/Player.log"
+}
+
 # Options written by `debug on`: advanced options, the translation debug group,
 # and logging of string table misses to Player.log.
 cmd_debug() {
@@ -357,7 +364,8 @@ for key in ("OptionShowAdvancedOptions", "OptionDebugTranslations", "OptionDebug
     options[key] = value
 json.dump(options, open(path, "w", encoding="utf-8"), ensure_ascii=False)
 PY
-  say "Translation debug options: $value. String table misses go to Player.log (tools/dev.sh log)."
+  say "Translation debug options: $value. String table misses (tools/dev.sh misses) and the sentences"
+  say "that go through the route rules (tools/dev.sh routes) are written to Player.log."
 }
 
 cmd_status() {
@@ -377,8 +385,7 @@ cmd_status() {
     say "Workshop copy : present; skipped by the game while the dev copy exists"
   fi
   csc="$(find_csc)"
-  say ".NET SDK      : $([ -n "$csc" ] && echo "$csc" || echo "not found; needed for check, smoke and build")"
-  say "Rebuilt DLL   : $([ -f "$BUILT_DLL" ] && echo "$BUILT_DLL" || echo 'none')"
+  say ".NET SDK      : $([ -n "$csc" ] && echo "$csc" || echo "not found; needed for check and smoke")"
 }
 
 cmd_uninstall() {
@@ -395,13 +402,14 @@ case "${1:-status}" in
   export)    shift; cmd_export "$@" ;;
   check)     cmd_check ;;
   smoke)     cmd_smoke ;;
-  install)   shift; cmd_install "$@" ;;
-  build)     cmd_build ;;
+  install)   cmd_install ;;
   run)       cmd_run ;;
   log)       shift; cmd_log "$@" ;;
   misses)    cmd_misses ;;
   gender-misses) cmd_gender_misses ;;
   verb-misses) cmd_verb_misses ;;
+  routes)    shift; cmd_routes "$@" ;;
+  body-parts) cmd_body_parts ;;
   debug)     shift; cmd_debug "$@" ;;
   uninstall) cmd_uninstall ;;
   -h|--help|help) sed -n '2,/^$/p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//' ;;

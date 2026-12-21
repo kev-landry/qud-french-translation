@@ -1,0 +1,112 @@
+# Rules that rewrite the English sentences the game assembles in code:
+# id <TAB> routes <TAB> pattern <TAB> replacement
+#
+# How a rule is read and applied: languages/lang-fr/CODE/FrenchRoutes.cs.
+# How to add one: docs/route-rules.md. In short:
+#   - a sentence that the game takes from a table (Strings.fr.xml) is translated
+#     there, not here;
+#   - a rule is written from a message captured in Player.log (tools/dev.sh routes),
+#     and that message goes to tests/routes.tsv with the expected French;
+#   - the rules of a route are tried in this order: put the specific before the
+#     general. tools/dev.sh check refuses a rule hidden by an earlier one.
+#
+# The comment above each group gives the place in the game code (version 2.0.212.33)
+# that builds the sentence.
+
+# --- Death: GameObject.Die, Physics.DidX("die", null, "!") ---------------------
+death-player	MessageLog,Popup	^You die!$	Vous mourez !
+death-plural	MessageLog,Popup	^(?!You )(?<who>[^":!?]+) die!$	{who} meurent !
+death	MessageLog,Popup	^(?<who>[^":!?]+) dies!$	{who} meurt !
+
+# --- Melee: Combat.MeleeAttackWithWeaponInternal ------------------------------
+melee-player-barehanded	MessageLog	^You (?<hit>hit|critically hit) (?<mult>\(x\d+\))( for (?<n>\d+) damage)? with your bare hands! (?<roll>\[\d+\])$	Vous {hit:you-hit} {mult}{? et infligez {n:dégât|dégâts}} à mains nues ! {roll}
+melee-player	MessageLog	^You (?<hit>hit|critically hit) (?<mult>\(x\d+\))( for (?<n>\d+) damage)? with (?<weapon>.+)! (?<roll>\[\d+\])$	Vous {hit:you-hit} {mult}{? et infligez {n:dégât|dégâts}} avec {weapon} ! {roll}
+melee-player-terse	MessageLog	^You (?<hit>hit|critically hit) for (?<n>\d+) damage$	Vous {hit:you-hit} et infligez {n:dégât|dégâts}
+melee-attacker	MessageLog	^(?<who>.+?) (?<hit>hits|hit|critically hits|critically hit) (?<mult>\(x\d+\))( for (?<n>\d+) damage)?( (?<bare>barehanded)| with (?<weapon>.+))\. (?<roll>\[\d+\])$	{who} {hit:hits-you} {mult}{? et {hit:inflicts} {n:dégât|dégâts}}{? {bare:barehanded}}{? avec {weapon}}. {roll}
+melee-attacker-terse	MessageLog	^(?<who>.+?) (?<hit>hits|hit|critically hits|critically hit) for (?<n>\d+) damage$	{who} {hit:hits-you} et {hit:inflicts} {n:dégât|dégâts}
+melee-player-no-damage	MessageLog	^You fail to deal damage with your attack! (?<roll>\[\d+\])$	Votre attaque n’inflige aucun dégât ! {roll}
+melee-attacker-no-damage	MessageLog	^(?<who>.+?) (?<fail>fails|fail) to deal damage with \S+ attack! (?<roll>\[\d+\])$	{who} {fail:inflicts-nothing} ! {roll}
+
+# --- Missile weapons: MissileWeapon.MissileHit --------------------------------
+missile-player	MessageLog	^You (?<hit>hit|critically hit) (?<target>.+) (?<mult>\(x\d+\)) with (?<projectile>.+) for (?<n>\d+) damage!$	Vous {hit:you-hit} {target} {mult} avec {projectile} et infligez {n:dégât|dégâts} !
+missile-unseen-shooter	MessageLog	^Something hits (?<target>.+) (?<mult>\(x\d+\)) with (?<projectile>.+) for (?<n>\d+) damage!$	Quelque chose touche {target} {mult} avec {projectile} et inflige {n:dégât|dégâts} !
+missile-hits-player	MessageLog	^(?<who>.+?) (?<hit>hits|hit|critically hits|critically hit) you (?<mult>\(x\d+\)) with (?<projectile>.+) for (?<n>\d+) damage!$	{who} {hit:hits-you} {mult} avec {projectile} et {hit:inflicts} {n:dégât|dégâts} !
+missile-hits	MessageLog	^(?<who>.+?) (?<hit>hits|hit|critically hits|critically hit) (?<target>.+) (?<mult>\(x\d+\)) with (?<projectile>.+) for (?<n>\d+) damage!$	{who} {hit:hits} {target} {mult} avec {projectile} et {hit:inflicts} {n:dégât|dégâts} !
+missile-wild-shot	MessageLog	^Your shot goes wild!$	Votre tir s’égare !
+
+# --- Thrown weapons: GameObject.PerformThrow ----------------------------------
+thrown-player	MessageLog	^You hit (?<target>.+) with (?<weapon>.+) (?<mult>\(x\d+\)) for (?<n>\d+) damage!$	Vous touchez {target} avec {weapon} {mult} et infligez {n:dégât|dégâts} !
+thrown-hits-player	MessageLog	^(?<who>.+?) (?<hit>hits|hit) with (?<weapon>.+) (?<mult>\(x\d+\)) for (?<n>\d+) damage!$	{who} {hit:hits-you} avec {weapon} {mult} et {hit:inflicts} {n:dégât|dégâts} !
+thrown-hits	MessageLog	^(?<who>.+?) (?<hit>hits|hit) (?<target>.+) with (?<weapon>.+) (?<mult>\(x\d+\)) for (?<n>\d+) damage!$	{who} {hit:hits} {target} avec {weapon} {mult} et {hit:inflicts} {n:dégât|dégâts} !
+
+# --- Player actions -----------------------------------------------------------
+# Flee.TakeAction
+flee-player	MessageLog	^You are fleeing from (?<target>.+)!$	Vous fuyez {target} !
+# Combat, shield block
+block	MessageLog	^You block with (?<shield>.+)! \(\+(?<av>\d+) AV\)$	Vous bloquez avec {shield} ! (+{av} AV)
+# GameObject.ToggleActivatedAbility
+toggle-ability	MessageLog	^You toggle (?<ability>.+) (?<state>on|off)\.$	Vous {state:toggle} {ability}.
+# GameObject, regenerative metabolism
+metabolism-cure-malady	MessageLog	^Your regenerative metabolism cures you of a malady\.$	Votre métabolisme régénérateur vous guérit d’une affection.
+metabolism-cure	MessageLog	^Your regenerative metabolism cures you of (?<effect>.+)\.$	Votre métabolisme régénérateur vous guérit {effect:effect:de}.
+# Pettable
+pet-player	MessageLog,Popup	^You pet (?<target>.+)\.$	Vous caressez {target}.
+# GameObject, paralysis check
+paralyzed	MessageLog,Popup	^You are paralyzed!$	La paralysie vous immobilise !
+
+# --- States: Prone, Stuck, Capacitor, Luminous, Bleeding (DidX without a table) --
+stand-up-player	MessageLog,Popup	^You stand up\.$	Vous vous relevez.
+stand-up	MessageLog,Popup	^(?<who>[^":!?]+) (?<verb>stands|stand) up\.$	{who} {verb:stand-up}.
+lie-down-player	MessageLog,Popup	^You lie down\.$	Vous vous allongez.
+lie-down	MessageLog,Popup	^(?<who>[^":!?]+) (?<verb>lies|lie) down\.$	{who} {verb:lie-down}.
+break-free-player	MessageLog,Popup	^You break free!$	Vous vous libérez !
+break-free	MessageLog,Popup	^(?<who>[^":!?]+) (?<verb>breaks|break) free!$	{who} {verb:break-free} !
+explode-player	MessageLog,Popup	^You explode!$	Vous explosez !
+# "X comes into contact with Y and both explode!" is a table string (SpaceTimeVortex).
+explode	MessageLog,Popup	^(?!.* both )(?<who>[^":!?]+) (?<verb>explodes|explode)!$	{who} {verb:explode} !
+glow-player	MessageLog,Popup	^You start to glow\.$	Vous vous mettez à luire.
+glow	MessageLog,Popup	^(?<who>[^":!?]+) (?<verb>starts|start) to glow\.$	{who} {verb:start-glow}.
+# Bleeding: the word after the verb is the circulatoryLossTerm of the liquid that is lost,
+# which Liquids.fr.xml translates ("saignement"). The map loss-term turns it into a verb.
+bleed-start-player	MessageLog,Popup	^You begin (?<term>\S+)( (?<again>from another wound))?!$	Vous commencez à {term:loss-term}{? {again:another-wound}} !
+bleed-start	MessageLog,Popup	^(?<who>[^":!?]+) (?<verb>begins|begin) (?<term>\S+)( (?<again>from another wound))?!$	{who} {verb:begin-to} {term:loss-term}{? {again:another-wound}} !
+bleed-stop-player	MessageLog,Popup	^You stop (?<term>\S+)\.$	Vous cessez de {term:loss-term}.
+bleed-stop	MessageLog,Popup	^(?<who>[^":!?]+) (?<verb>stops|stop) (?<term>\S+)\.$	{who} {verb:stop-to} {term:loss-term}.
+
+# --- Quests: Quest.Show...Popup -----------------------------------------------
+quest-received	Popup	^You have received a new quest, (?<quest>.+)!$	Vous avez reçu une nouvelle quête : {quest} !
+quest-failed	Popup	^You have failed the quest (?<quest>.+)!$	Vous avez échoué à la quête {quest} !
+quest-step-failed	Popup	^You have failed the step, (?<step>.+), of the quest (?<quest>.+)!$	Vous avez échoué à l’étape {step} de la quête {quest} !
+quest-completed	Popup	^You have completed the quest (?<quest>.+)!$	Vous avez accompli la quête {quest} !
+quest-step-finished-xp	Popup	^You have finished the step, (?<step>.+), of the quest (?<quest>.+)!\nYou gain (?<xp>\d+) XP!$	Vous avez terminé l’étape {step} de la quête {quest} !\nVous gagnez {xp} XP !
+quest-step-finished	MessageLog,Popup	^You have finished the step, (?<step>.+), of the quest (?<quest>.+)!$	Vous avez terminé l’étape {step} de la quête {quest} !
+
+# --- Other popups -------------------------------------------------------------
+# ReceiveItem (conversation reward)
+receive-item	Popup	^You receive (?<items>.+)!$	Vous recevez {items} !
+# WaterRitual.PerformRitual
+water-ritual-share	Popup	^You share your (?<liquid>.+) with (?<speaker>.+) and begin the water ritual\.$	Vous partagez votre {liquid} avec {speaker} et commencez le rituel de l’eau.
+# XRLCore, rest and autoexplore commands
+hostiles-nearby	Popup	^There are hostiles nearby!$	Des ennemis sont à proximité !
+stairway-up	Popup	^Would you like to walk to the nearest stairway up\?$	Voulez-vous marcher jusqu’à l’escalier montant le plus proche ?
+stairway-down	Popup	^Would you like to walk to the nearest stairway down\?$	Voulez-vous marcher jusqu’à l’escalier descendant le plus proche ?
+# Lost.Remove
+regain-bearings	Popup	^You regain your bearings\.$	Vous retrouvez vos repères.
+# EquipmentScreen
+empty-slot	Popup	^You don't have anything to use in that slot\.$	Vous n’avez rien à utiliser dans cet emplacement.
+# TradeUI, title of the item menu
+trade-select-action	Popup	^select an action$	choisissez une action
+# Leveler.RapidAdvancement
+rapid-advancement	Popup	^You have rapidly advanced (?<mutation>.+) by (?<amount>.+) ranks to rank (?<rank>\d+)!$	Vous avez fait progresser rapidement {mutation} de {amount} rangs, jusqu’au rang {rank} !
+
+# --- Menu choices -------------------------------------------------------------
+# XRLCore, pause menu
+pause-menu	PopupOption	^(?<label>Control Mapping|Game Info|Save and Quit|Set Checkpoint|Restore Checkpoint)$	{label:pause-menu}
+
+# --- Journal: LoreGenerator.GenerateLandmarkDirectionsTo -----------------------
+landmark-near-deep	Landmark	^near (?<place>.+), (?<depth>\d+) strata deep$	près {place:landmark:de}, à {depth:strate|strates} de profondeur
+landmark-near	Landmark	^near (?<place>.+)$	près {place:landmark:de}
+landmark-two-axes-deep	Landmark	^(?<n1>\d+) parasangs? (?<d1>west|east) and (?<n2>\d+) parasangs? (?<d2>north|south) of (?<place>.+), (?<depth>\d+) strata deep$	{n1:parasange|parasanges} {d1:direction} et {n2:parasange|parasanges} {d2:direction} {place:landmark:de}, à {depth:strate|strates} de profondeur
+landmark-two-axes	Landmark	^(?<n1>\d+) parasangs? (?<d1>west|east) and (?<n2>\d+) parasangs? (?<d2>north|south) of (?<place>.+)$	{n1:parasange|parasanges} {d1:direction} et {n2:parasange|parasanges} {d2:direction} {place:landmark:de}
+landmark-one-axis-deep	Landmark	^(?<n>\d+) parasangs? (?<d>west|east|north|south) of (?<place>.+), (?<depth>\d+) strata deep$	{n:parasange|parasanges} {d:direction} {place:landmark:de}, à {depth:strate|strates} de profondeur
+landmark-one-axis	Landmark	^(?<n>\d+) parasangs? (?<d>west|east|north|south) of (?<place>.+)$	{n:parasange|parasanges} {d:direction} {place:landmark:de}

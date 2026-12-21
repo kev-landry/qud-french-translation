@@ -46,6 +46,10 @@ bleu	bleus
 landau	landaus
 pneu	pneus
 sarrau	sarraus
+# --- First part of compound words that never changes ---
+antéro-	antéro-
+postéro-	postéro-
+
 # --- Irregular ---
 œil	yeux
 ciel	cieux

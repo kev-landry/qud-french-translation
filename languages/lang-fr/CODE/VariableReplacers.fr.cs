@@ -60,6 +60,26 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
+        /// Puts the definite article before a singular noun that a token produces
+        /// without one: =dir.direction.expanded|le= gives "le nord", "l’ouest". The
+        /// gender is read from GRAMMAR/genders.tsv (masculine when the noun is not
+        /// listed). Follow it with |de or |au for the contraction:
+        /// =dir.direction.expanded|le|au= gives "au nord", "à l’ouest".
+        /// Do not apply it to the name of a game object: =object.the.name= already
+        /// has its article, with the gender of the object.
+        /// </summary>
+        [VariablePostProcessor(new string[] { "le" })]
+        [VariablePostProcessorExample("nord", "le nord", new object[] { })]
+        [VariablePostProcessorExample("ouest", "l\u2019ouest", new object[] { })]
+        [VariablePostProcessorExample("sud-est", "le sud-est", new object[] { })]
+        [VariablePostProcessorExample("{{r|est}}", "l\u2019{{r|est}}", new object[] { })]
+        public static void Le(VariableContext Context)
+        {
+            if (Context.Value.Length == 0) return;
+            Context.Value.Rebase(FrenchGrammar.Le(Context.Value.ToString(), FrenchGrammarData.Lexicon));
+        }
+
+        /// <summary>
         /// Replaces the native |spaceAfter, which the game uses to join an article and a
         /// name ("=article|spaceAfter==name="): no space after an apostrophe, so that an
         /// elided article gives "l’automate". Otherwise identical: no space after a

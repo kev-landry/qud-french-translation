@@ -138,6 +138,22 @@ Tokens that only choose between their parameters (`ifPlural`, `isPlural`,
 `=object.pluralize.word:compagnon=` and `=object.pluralize#word=` give the word in
 the plural when the object is plural.
 
+## Articles for bare nouns
+
+Object names come with their article (see [object-names.md](object-names.md)). A
+token that produces a bare noun, such as a direction, takes it from `|le`, with
+elision. `|au` and `|de` then contract it.
+
+| Table | north | west |
+|---|---|---|
+| `=dir.direction.expanded=` | nord | ouest |
+| `=dir.direction.expanded\|le=` | le nord | l’ouest |
+| `=dir.direction.expanded\|le\|au=` | au nord | à l’ouest |
+| `=dir.direction.expanded\|le\|de=` | du nord | de l’ouest |
+
+The gender is read from `GRAMMAR/genders.tsv`; a noun that is not listed is
+masculine. `|le` is for singular nouns.
+
 ## Possessives
 
 A French possessive agrees with the thing possessed (*son épée*, *sa dague*, *ses
@@ -172,7 +188,7 @@ tables that have no form yet are listed in `translations/todo/possessives.jsonl`
 ## What the checks accept
 
 `tools/dev.sh check` (T1) and `tools/Validate-Mod.ps1` compare the tokens of a
-translation with those of the English source. Besides `|de` and `|au`, they
+translation with those of the English source. Besides `|le`, `|de` and `|au`, they
 accept the differences listed in `tools/token-equivalences.json`:
 
 - the parameters of verb and plural tokens, and of tokens that only choose one of

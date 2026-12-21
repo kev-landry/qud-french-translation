@@ -85,30 +85,6 @@
 {"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Rivers and Lakes]#1/@Description"}
 {"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Ruins]#1/@Description"}
 {"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Salt Dunes]#1/@Description"}
-{"code": "R1", "route": "UIText", "rule": "route-death-bitten"}
-{"code": "R1", "route": "UIText", "rule": "route-death-bled"}
-{"code": "R1", "route": "UIText", "rule": "route-death-bled-because"}
-{"code": "R1", "route": "UIText", "rule": "route-death-burned"}
-{"code": "R1", "route": "UIText", "rule": "route-death-clawed"}
-{"code": "R1", "route": "UIText", "rule": "route-death-crushed-by"}
-{"code": "R1", "route": "UIText", "rule": "route-death-explosion"}
-{"code": "R1", "route": "UIText", "rule": "route-death-frozen"}
-{"code": "R1", "route": "UIText", "rule": "route-death-illuminated"}
-{"code": "R1", "route": "UIText", "rule": "route-death-immolated"}
-{"code": "R1", "route": "UIText", "rule": "route-death-killed-by"}
-{"code": "R1", "route": "UIText", "rule": "route-death-lased"}
-{"code": "R1", "route": "UIText", "rule": "route-death-plasma-burned"}
-{"code": "R1", "route": "UIText", "rule": "route-death-pricked"}
-{"code": "R1", "route": "UIText", "rule": "route-death-shot"}
-{"code": "R1", "route": "UIText", "rule": "route-death-stabbed"}
-{"code": "R1", "route": "UIText", "rule": "route-death-stoned"}
-{"code": "R1", "route": "UIText", "rule": "route-death-to-death-generic"}
-{"code": "S1", "example": "The Zed's Zed", "rule": "route-poss-the-owner", "winners": {"Possessive": "route-poss-proper-owner"}}
-{"code": "S1", "example": "Your regenerative metabolism cures you of paralyzed.", "rule": "route-cures-you-of-paralyzed", "winners": {"MessageLog": "route-cures-you-of"}}
-{"code": "S1", "example": "Zed hits Zed with Zed for 7 damage!", "rule": "route-actor-hits-target-with-count", "winners": {"MessageLog": "route-actor-hits-target-simple"}}
-{"code": "S1", "example": "Zed hits you for 7 damage with Zed. [7]", "rule": "route-actor-hits-you-roll", "winners": {"MessageLog": "route-actor-hits-target-roll"}}
-{"code": "S1", "example": "Zed hits you with Zed for 7 damage!", "rule": "route-actor-hits-you-with", "winners": {"MessageLog": "route-actor-hits-target-simple"}}
-{"code": "S1", "example": "Zed hits you!", "rule": "route-actor-hits-you-simple", "winners": {"MessageLog": "route-actor-hits-target-simple"}}
 {"code": "T2", "context": "", "file": "Strings.fr.xml", "id": "You cannot close =object.t==reason=.", "value": "Vous ne pouvez pas fermer =object.t= =reason=."}
 {"code": "T2", "context": "AmputateLimb Popup Limb Description", "file": "Strings.fr.xml", "id": "=limb.ordinalName==limb.equipped.name|wrap: (:)=", "value": "=limb.ordinalName= =limb.equipped.name|wrap: (:)="}
 {"code": "T2", "context": "BioAmmoLoader SupplyHostWithLiquid AskNumber", "file": "Strings.fr.xml", "id": "Supply =object.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)", "value": "L'approvisionnement =object.the.name= avec combien de drames de votre =liquid.name|strip= (maximum)=equals= =amount=)"}

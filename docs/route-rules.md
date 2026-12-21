@@ -1,0 +1,145 @@
+# Route rules
+
+Most of what the game displays comes from a translation table. Some sentences are
+still assembled in the game's code, word by word, and never reach a table:
+`"You hit " + target + " (x" + n + ") with " + projectile + " for " + damage + " damage!"`.
+With French as the active language, the object names in such a sentence are already
+French, and the rest is English.
+
+The mod rewrites these sentences on their way to the screen. This page describes
+how, and how to add a rule.
+
+The code is in `languages/lang-fr/CODE/` (`RoutePatches.fr.cs`, `FrenchRoutes.cs`,
+`FrenchBodyParts.cs`), the rules in `languages/lang-fr/ROUTES/` and the body part
+words in `languages/lang-fr/GRAMMAR/`.
+
+## Routes
+
+A route is a place where the game hands over a text. Each one is a Harmony patch
+in `RoutePatches.fr.cs`, which the game compiles and applies with the rest of the
+mod: the mod ships no binary.
+
+| Route | Text | Patched method |
+|---|---|---|
+| `MessageLog` | a line of the message log | `MessageQueue.AddPlayerMessage(string, string, bool)` |
+| `Popup` | message, title or introduction of a popup | the public methods of `XRL.UI.Popup` that have a `Message`, `Title` or `Intro` parameter, except the `Render…` methods, which draw a popup that is already on screen |
+| `PopupOption` | a choice of a popup menu | the `Options` parameter of the same methods (`PickOption`, `ShowOptionList`, `PickSeveral`…). Conversation choices (`ShowConversation`) come from the conversation tables and are left alone |
+| `Landmark` | directions to a place, in the journal | `LoreGenerator.GenerateLandmarkDirectionsTo(string, bool)` |
+| (body parts) | name of a body part or equipment slot | `BodyPart.GetCardinalName`, `GetOrdinalName`, `GetCardinalDescription`, `GetOrdinalDescription` |
+
+Nothing is rewritten unless French is the active language.
+
+When the game loads the mod, each patch class writes one line to `Player.log`
+(`tools/dev.sh log`):
+
+```text
+[QudFR] Route patch summary: MessageLog, 1 method(s) patched, 0 failure(s).
+```
+
+A failure is logged as `[QudFR] Route patch failed` and leaves the other patches in
+place.
+
+## Rules
+
+`ROUTES/rules.tsv` holds one rule per line, with four fields separated by a
+tabulation:
+
+```text
+id    routes    pattern    replacement
+```
+
+```text
+missile-player	MessageLog	^You (?<hit>hit|critically hit) (?<target>.+) (?<mult>\(x\d+\)) with (?<projectile>.+) for (?<n>\d+) damage!$	Vous {hit:you-hit} {target} {mult} avec {projectile} et infligez {n:dégât|dégâts} !
+```
+
+- **routes**: one route, or several separated by commas.
+- **pattern**: a .NET regular expression, anchored with `^` and `$`, that covers
+  the whole text. It is matched against the text as displayed, without its colour
+  markup: `{{C|paralyzed}}` matches `paralyzed`. Every named group must be used by
+  the replacement, and must not be repeated by a quantifier.
+- **replacement**: French text, with tokens for the named groups of the pattern:
+
+| Token | Result |
+|---|---|
+| `{target}` | the captured text, with the colours it had |
+| `{hit:you-hit}` | the captured text translated by the map `you-hit` of `ROUTES/maps.tsv` |
+| `{place:de}`, `{place:a}` | the captured text after « de » or « à », contracted: « du fouilleur », « aux ruines » |
+| `{place:landmark:de}` | the same, applied to the translation given by a map |
+| `{n:dégât\|dégâts}` | the captured number, then the singular or the plural: « 1 dégât », « 3 dégâts » |
+| `{? et infligez {n:dégât\|dégâts}}` | a part that is written only when the groups it uses matched |
+
+`\n` is a line break, in a pattern and in a replacement.
+
+The rules of a route are tried in file order and the first one that applies
+rewrites the whole text. Put a specific rule before a general one.
+
+A rule never returns a text poorer than the one it received. It does not apply, and
+the text stays as the game wrote it, when:
+
+- a map has no entry for the captured text;
+- a group used outside an optional part matched nothing;
+- a colour would be lost, because it covers words that the replacement rewrites.
+  A colour around the whole text is kept, and so are the colours of the captured
+  parts;
+- the text has colour codes (`&R`) and the replacement changes the order of the
+  captured parts: such a code colours all that follows it.
+
+A sentence that the game builds with `DidX` goes to the message log or to a popup,
+depending on the call: give its rule both routes (`MessageLog,Popup`).
+
+`ROUTES/maps.tsv` holds the fixed translations, one per line: map, English text,
+French text.
+
+## Adding a rule
+
+1. **Capture the sentence.** With the game closed, run `tools/dev.sh debug on`, then
+   play until the sentence shows up. `tools/dev.sh routes` lists the texts that
+   went through a route and still look English, in the format of
+   `tests/routes.tsv` (`--all` lists every text).
+2. **Check that it is not a table string.** Search the English export for a
+   distinctive part of the sentence (`tools/dev.sh export` gives its folder). When
+   the game takes the sentence from a table, translate it in that table: a rule
+   would never see the English text. `tools/dev.sh misses` lists the table strings
+   that have no French.
+3. **Add the captured line to `tests/routes.tsv`**, with the French you expect and
+   the name of the rule.
+4. **Write the rule** in `rules.tsv`, and its fixed words in `maps.tsv`.
+5. **Run `tools/dev.sh check`.** It runs every case of `tests/routes.tsv`, requires
+   a case for every rule, and refuses a rule hidden by an earlier one (finding
+   `S1`).
+
+A rule is only trusted once one of its cases was captured in the game. The cases
+marked `code:` were rebuilt from the game code; `tools/dev.sh check` counts the
+rules that have no other case.
+
+Only write a rule for a sentence whose French does not depend on the gender of a
+captured name: « X est étourdi » cannot be written without knowing whether X is
+feminine. Such sentences stay in English until the game moves them to a table.
+
+## Body parts
+
+The game builds the name of a body part from a part type, a position and a rank:
+`left hand`, `Upper Right Arm`, `Hindfeet`, `Worn on Hands`, `Left Hand (2)`.
+`FrenchBodyParts.cs` takes the name apart and rebuilds it in French word order,
+with agreement: « main gauche », « Bras droit supérieur », « Pieds arrière »,
+« Porté sur les mains », « Main gauche (2) ».
+
+- `GRAMMAR/body-parts.tsv`: English name, French noun, gender (`m` or `f`), number
+  (`s` or `p`).
+- `GRAMMAR/body-part-modifiers.tsv`: the positions (`left`, `upper`, `hind`…) and
+  the words that introduce a slot (`worn on`…).
+
+A name with a word that is not listed is displayed as the game built it, and is
+written once to `Player.log`. `tools/dev.sh body-parts` lists these names, and the
+part types of the installed game that the data does not cover.
+
+## Limits
+
+- The game assembles several hundred other sentences in code (`DidX`, `XDidY` and
+  related methods). They reach the message log as « Le fouilleur is stunned! »:
+  the name is French, the verb English. Only those whose French needs no gender
+  agreement have a rule.
+- A sentence that the game takes from a table that the mod does not translate yet
+  (`DamageTypes`: damage and cause of death) is not a matter for a rule.
+- Texts that never pass through a route cannot be reached: labels compared by the
+  game's code, such as the tab names of the journal screen.

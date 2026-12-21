@@ -20,5 +20,5 @@ jobs:
           dotnet-version: '10.0.x'
       - name: Fetch pinned English export
         run: tools/dev.sh export
-      - name: Check tables, grammar tests and runtime patterns
+      - name: Check tables, grammar and route tests, route rules
         run: tools/dev.sh check

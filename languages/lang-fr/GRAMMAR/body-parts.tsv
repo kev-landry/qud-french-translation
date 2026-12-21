@@ -1,0 +1,182 @@
+# Names of body parts and equipment slots:
+# English <TAB> French <TAB> gender (m or f) <TAB> number (s or p)
+#
+# The English names are the part types of the game's Bodies.xml, with the
+# descriptions that differ from the type ("Rack", "Root System").
+# "tools/dev.sh body-parts" lists the types of the installed game that are missing.
+# Upper and lower case are equivalent. One entry per name.
+
+access panel	panneau d’accès	m	s
+ammo	munitions	f	p
+antennae	antennes	f	p
+arm	bras	m	s
+arm section	segment de bras	m	s
+arm stump	moignon de bras	m	s
+arm stumps	moignons de bras	m	p
+armature	armature	f	s
+armbone	os du bras	m	s
+back	dos	m	s
+base	base	f	s
+bifurcation	bifurcation	f	s
+bifurcations	bifurcations	f	p
+bine	tige volubile	f	s
+blanket	couverture	f	s
+blossom	fleur	f	s
+body	corps	m	s
+bottom	dessous	m	s
+bottom drawer	tiroir du bas	m	s
+bottom rail	traverse basse	f	s
+branch	branche	f	s
+breadth	largeur	f	s
+cap	chapeau	m	s
+case	boîtier	m	s
+centerpiece	pièce centrale	f	s
+central lobe	lobe central	m	s
+central mass	masse centrale	f	s
+central node	nœud central	m	s
+chassis	châssis	m	s
+cheliped	chélipède	m	s
+control unit	unité de contrôle	f	s
+crystal prism	prisme de cristal	m	s
+decoration	décoration	f	s
+divider	séparateur	m	s
+dome	dôme	m	s
+dorsal fin	nageoire dorsale	f	s
+drawer	tiroir	m	s
+drawers	tiroirs	m	p
+ear	oreille	f	s
+easel	chevalet	m	s
+equipment rack	râtelier d’équipement	m	s
+extra face	visage supplémentaire	m	s
+eye	œil	m	s
+face	visage	m	s
+faceplate	plaque faciale	f	s
+feelers	palpes	m	p
+feet	pieds	m	p
+fibrous node	nœud fibreux	m	s
+fin	nageoire	f	s
+fine root	radicelle	f	s
+fine roots	radicelles	f	p
+floating nearby	flottant à proximité	m	s
+foot	pied	m	s
+footbones	os des pieds	m	p
+foundation	fondation	f	s
+frame	cadre	m	s
+frond	fronde	f	s
+front legs	pattes avant	f	p
+fungal outcrop	excroissance fongique	f	s
+grafted mirror arm	bras miroir greffé	m	s
+hand	main	f	s
+hand section	segment de main	m	s
+hand sections	segments de main	m	p
+handbone	os de la main	m	s
+handbones	os des mains	m	p
+handle	poignée	f	s
+handles	poignées	f	p
+hands	mains	f	p
+hands-face	mains-visage	m	s
+hardpoint	point d’emport	m	s
+head	tête	f	s
+head section	segment de tête	m	s
+header	en-tête	m	s
+hinge	charnière	f	s
+hypha	hyphe	f	s
+icy outcrop	excroissance glacée	f	s
+knob	bouton	m	s
+knobs	boutons	m	p
+knocker	heurtoir	m	s
+knot	nœud	m	s
+lateral hyphae	hyphes latérales	f	p
+leaf	feuille	f	s
+leaves	feuilles	f	p
+leg	patte	f	s
+legs	pattes	f	p
+lip	lèvre	f	s
+lobe	lobe	m	s
+manipulator	manipulateur	m	s
+manipulators	manipulateurs	m	p
+membrane	membrane	f	s
+middle hardpoint	point d’emport central	m	s
+missile weapon	arme de tir	f	s
+molding	moulure	f	s
+mouth	bouche	f	s
+mulch	paillis	m	s
+muscular foot	pied musculeux	m	s
+neck	cou	m	s
+nuclear protrusion	protubérance nucléaire	f	s
+opening	ouverture	f	s
+openings	ouvertures	f	p
+oral arm	bras oral	m	s
+pillow	oreiller	m	s
+pillowcase	taie d’oreiller	f	s
+pincer	pince	f	s
+pincers	pinces	f	p
+pinnule	pinnule	f	s
+pinnules	pinnules	f	p
+pipe	tuyau	m	s
+pseudopod	pseudopode	m	s
+pseudopods	pseudopodes	m	p
+quincunces	quinconces	m	p
+quincunx	quinconce	m	s
+rack	râtelier	m	s
+rail	rail	m	s
+rails	rails	m	p
+rear legs	pattes arrière	f	p
+reflective surface	surface réfléchissante	f	s
+reinforcement	renfort	m	s
+robo-arm	robo-bras	m	s
+robo-hand	robo-main	f	s
+robo-hands	robo-mains	f	p
+rockers	patins à bascule	m	p
+root system	système racinaire	m	s
+roots	racines	f	p
+sensor array	réseau de capteurs	m	s
+sensory bud	bourgeon sensoriel	m	s
+sensory bulb	bulbe sensoriel	m	s
+sensory frill	collerette sensorielle	f	s
+sensory ganglion	ganglion sensoriel	m	s
+sensory nodule	nodule sensoriel	m	s
+shelf	étagère	f	s
+shelves	étagères	f	p
+side	côté	m	s
+side hypha	hyphe latérale	f	s
+side rail	rail latéral	m	s
+skull	crâne	m	s
+skull face	face du crâne	f	s
+small crack	petite fissure	f	s
+small cracks	petites fissures	f	p
+smooth face	face lisse	f	s
+splat	éclaboussure	f	s
+stakes	piquets	m	p
+stalk	hampe	f	s
+stem	tige	f	s
+stud	goujon	m	s
+support hyphae	hyphes de soutien	f	p
+support pole	poteau de soutien	m	s
+support strut	montant de soutien	m	s
+support struts	montants de soutien	m	p
+tablecloth	nappe	f	s
+tail	queue	f	s
+tail fin	nageoire caudale	f	s
+taproot	racine pivotante	f	s
+tendril	vrille	f	s
+tendrils	vrilles	f	p
+tentacle	tentacule	m	s
+tentacles	tentacules	m	p
+thrown weapon	arme de jet	f	s
+tie point	point d’attache	m	s
+tie points	points d’attache	m	p
+top	dessus	m	s
+top drawer	tiroir du haut	m	s
+top rail	traverse haute	f	s
+tray	plateau	m	s
+trays	plateaux	m	p
+tread	chenille	f	s
+twig	brindille	f	s
+twigs	brindilles	f	p
+undercarriage	train de roulement	m	s
+vane	pale	f	s
+vanes	pales	f	p
+wheel	roue	f	s
+wheels	roues	f	p
+writing surface	surface d’écriture	f	s

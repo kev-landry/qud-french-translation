@@ -1102,7 +1102,7 @@
   <string Context="direction.description (U)" ID="above">au-dessus</string>
   <string Context="direction.description (.)" ID="here">ici</string>
   <string Context="direction.description (?)" ID="somewhere">quelque part</string>
-  <string Context="direction.description (compass)" ID="to the =dir.direction.expanded=">au =dir.direction.expanded=</string>
+  <string Context="direction.description (compass)" ID="to the =dir.direction.expanded=">=dir.direction.expanded|le|au=</string>
   <string Context="direction.description.player" ID="=dir.to.the.direction=">=dir.to.the.direction=</string>
   <string Context="direction.description.actor (D)" ID="below =subject.them=">ci-dessous =subject.them=</string>
   <string Context="direction.description.actor (U)" ID="above =subject.them=">au-dessus =subject.them=</string>
@@ -1112,7 +1112,7 @@
   <string Context="direction.description.incoming (U)" ID="from above">d'en haut</string>
   <string Context="direction.description.incoming (.)" ID="from nearby">de près</string>
   <string Context="direction.description.incoming (?)" ID="from somewhere">de quelque part</string>
-  <string Context="direction.description.incoming (compass)" ID="from the =dir.direction.expanded=">du =dir.direction.expanded=</string>
+  <string Context="direction.description.incoming (compass)" ID="from the =dir.direction.expanded=">=dir.direction.expanded|le|de=</string>
   <string Context="direction.description.incoming.player" ID="=dir.from.the.direction=">=dir.from.the.direction=</string>
   <string Context="direction.description.incoming.null" ID="=dir.from.the.direction=">=dir.from.the.direction=</string>
   <string Context="direction.description.incoming.actor (D)" ID="from below =subject.them=">d'en bas =subject.them=</string>
@@ -4963,7 +4963,7 @@
   <string Context="Liquid Volume - drams of liquid template (for sorting)" ID="=amount:D6= =amount.pluralize:dram= of =container.liquid.name=">=amount:D6= =amount.pluralize:dram= de =container.liquid.name=</string>
   <string Context="Liquid Volume - drams of liquid template" ID="=amount|rules= =amount.pluralize:dram= of =container.liquid.name=">=amount|rules= =amount.pluralize:dram= de =container.liquid.name=</string>
   <string Context="Liquid Volume - drams of liquid template (no rules)" ID="=amount= =amount.pluralize:dram= of =container.liquid.name=">=amount= =amount.pluralize:dram= de =container.liquid.name=</string>
-  <string Context="Text Replacer listDirectionsTo separate givers (last, and previous had direction)" ID=", or " Value="ou "/>
+  <string Context="Text Replacer listDirectionsTo separate givers (last, and previous had direction)" ID=", or " Value=", ou "/>
   <string Context="Text Replacer listDirectionsTo separate giver (last, and previous had no direction)" ID=" or " Value=" ou "/>
   <string Context="Text Replacer listDirectionsTo separate giver (not last)" ID=", " Value=", "/>
   <string Context="Text Replacer listDirectionsTo append direction" ID=", =sameDirection.if:also ::==direction=">, =sameDirection.if:also ::==direction=</string>
@@ -5222,12 +5222,12 @@
   <string Context="WorldCreation Canyons" ID="Generating canyons...">Génération des canyons…</string>
   <string Context="ZoneManager - Terrain DisplayName Z&gt;10" ID="the deep underground">dans les profondeurs de la terre</string>
   <string Context="ZoneManager - Terrain Display Name" ID="=terrain.the.name|strip=">=terrain.the.name|strip=</string>
-  <string Context="Zone WindChange direction only, with Mind's Compass" ID="The wind changes direction from the =old.direction.expanded= to the =new.direction.expanded=.">Le vent change de direction depuis le =old.direction.expanded= à la =new.direction.expanded=.</string>
+  <string Context="Zone WindChange direction only, with Mind's Compass" ID="The wind changes direction from the =old.direction.expanded= to the =new.direction.expanded=.">Le vent tourne =old.direction.expanded|le|de= =new.direction.expanded|le|au=.</string>
   <string Context="Zone WindChange direction only" ID="The wind changes direction.">Le vent change de direction.</string>
   <string Context="Zone WindChange stops" ID="The wind becomes still.">Le vent est calme.</string>
-  <string Context="Zone WindChange starts with Mind's Compass" ID="The wind begins blowing at =newWindDesc= from the =new.direction.expanded=.">Le vent commence à souffler =newWindDesc= du =new.direction.expanded=.</string>
-  <string Context="Zone WindChange increases with Mind's Compass" ID="The wind intensifies to =newWindDesc=, blowing from the from the =new.direction.expanded=.">Le vent s'intensifie à =newWindDesc=, soufflant de la =new.direction.expanded=.</string>
-  <string Context="Zone WindChange decreases with Mind's Compass" ID="The wind calms to =newWindDesc=, blowing from the =new.direction.expanded=.">Le vent se calme à =newWindDesc=, soufflant de la =new.direction.expanded=.</string>
+  <string Context="Zone WindChange starts with Mind's Compass" ID="The wind begins blowing at =newWindDesc= from the =new.direction.expanded=.">Le vent commence à souffler =newWindDesc= =new.direction.expanded|le|de=.</string>
+  <string Context="Zone WindChange increases with Mind's Compass" ID="The wind intensifies to =newWindDesc=, blowing from the from the =new.direction.expanded=.">Le vent s'intensifie à =newWindDesc=, soufflant =new.direction.expanded|le|de=.</string>
+  <string Context="Zone WindChange decreases with Mind's Compass" ID="The wind calms to =newWindDesc=, blowing from the =new.direction.expanded=.">Le vent se calme à =newWindDesc=, soufflant =new.direction.expanded|le|de=.</string>
   <string Context="Zone WindChange starts" ID="The wind begins blowing at =newWindDesc=.">Le vent commence à souffler =newWindDesc=.</string>
   <string Context="Zone WindChange increases" ID="The wind intensifies to =newWindDesc=.">Le vent s'intensifie à =newWindDesc=.</string>
   <string Context="Zone WindChange decreases" ID="The wind calms to =newWindDesc=.">Le vent se calme à =newWindDesc=.</string>

@@ -120,3 +120,10 @@ ou le dialogue correspondant. Jeu fermé, lancez `tools/dev.sh debug on`,
 `tools/dev.sh install`, puis `tools/dev.sh run`. Vérifiez le texte affiché,
 les avertissements de chargement avec `tools/dev.sh log` et les chaînes
 manquantes avec `tools/dev.sh misses`.
+
+`tools/dev.sh log` doit aussi montrer quatre lignes `[QudFR] Route patch summary`
+sans échec : une méthode du jeu renommée ou supprimée par la mise à jour y
+apparaît comme `Route patch failed`. Jouez un combat, puis lancez
+`tools/dev.sh routes` : une phrase que le jeu a déplacée vers une table n’est
+plus réécrite par sa règle, qui est alors à retirer de `ROUTES/rules.tsv` avec
+ses cas de `tests/routes.tsv` (voir [les règles de route](route-rules.md)).

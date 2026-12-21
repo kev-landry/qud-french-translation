@@ -1,0 +1,151 @@
+# Test cases of the route rules (languages/lang-fr/ROUTES/rules.tsv):
+# route <TAB> text given by the game <TAB> expected text <TAB> rule <TAB> source
+#
+# "tools/dev.sh check" runs every case outside the game, and requires at least one
+# case for every rule.
+#
+# rule     the rule that must rewrite the text, or "-" when the text must stay as
+#          it is (the expected text is then the same as the given one);
+# source   where the given text comes from:
+#            log:<date>          copied from Player.log by "tools/dev.sh routes";
+#            screen:<date>       read on the game screen;
+#            code:<File.cs:line> rebuilt from the game code that assembles the
+#                                sentence (version 2.0.212.33), not seen in game yet;
+#            code:constructed    written for this file: a text that no rule may touch.
+#
+# "\n" is a line break. A rule is only trusted once one of its cases comes from the
+# game: replace a "code:" case by the captured one as soon as it exists.
+
+# --- Death
+MessageLog	Le fouilleur dies!	Le fouilleur meurt !	death	code:GameObject.cs:15818
+MessageLog	Mehmet dies!	Mehmet meurt !	death	code:GameObject.cs:15818
+MessageLog	{{R|Le fouilleur dies!}}	{{R|Le fouilleur meurt !}}	death	code:GameObject.cs:15818
+MessageLog	Les fouilleurs die!	Les fouilleurs meurent !	death-plural	code:GameObject.cs:15818
+MessageLog	You die!	Vous mourez !	death-player	code:GameObject.cs:15818
+MessageLog	You feel like you are about to die!	You feel like you are about to die!	-	code:constructed
+MessageLog	Warden Ualraig yells, "Everyone dies!"	Warden Ualraig yells, "Everyone dies!"	-	code:constructed
+
+# --- Melee
+MessageLog	{{g|You hit {{c|(x2)}} for 5 damage with your bare hands! [17]}}	{{g|Vous touchez {{c|(x2)}} et infligez 5 dégâts à mains nues ! [17]}}	melee-player-barehanded	code:Combat.cs:1420
+MessageLog	{{g|You critically hit {{W|(x3)}} for 12 damage with votre dague en bronze! [20]}}	{{g|Vous touchez de façon critique {{W|(x3)}} et infligez 12 dégâts avec votre dague en bronze ! [20]}}	melee-player	code:Combat.cs:1420
+MessageLog	{{g|You hit {{r|(x0)}} with votre dague en bronze! [9]}}	{{g|Vous touchez {{r|(x0)}} avec votre dague en bronze ! [9]}}	melee-player	code:Combat.cs:1420
+MessageLog	{{g|You hit for 1 damage}}	{{g|Vous touchez et infligez 1 dégât}}	melee-player-terse	code:Combat.cs:1420
+MessageLog	Le fouilleur hits {{r|(x1)}} for 3 damage with sa dague en bronze. [14]	Le fouilleur vous touche {{r|(x1)}} et inflige 3 dégâts avec sa dague en bronze. [14]	melee-attacker	code:Combat.cs:1448
+MessageLog	Les fouilleurs critically hit {{r|(x2)}} for 7 damage barehanded. [19]	Les fouilleurs vous touchent de façon critique {{r|(x2)}} et infligent 7 dégâts à mains nues. [19]	melee-attacker	code:Combat.cs:1448
+MessageLog	Le fouilleur hits {{r|(x1)}} with sa dague en bronze. [11]	Le fouilleur vous touche {{r|(x1)}} avec sa dague en bronze. [11]	melee-attacker	code:Combat.cs:1448
+MessageLog	Le fouilleur hits for 4 damage	Le fouilleur vous touche et inflige 4 dégâts	melee-attacker-terse	code:Combat.cs:1448
+MessageLog	You fail to deal damage with your attack! [7]	Votre attaque n’inflige aucun dégât ! [7]	melee-player-no-damage	code:Combat.cs:1558
+MessageLog	Le fouilleur fails to deal damage with son attack! [5]	Le fouilleur n’inflige aucun dégât avec son attaque ! [5]	melee-attacker-no-damage	code:Combat.cs:1562
+MessageLog	Les fouilleurs fail to deal damage with leur attack! [5]	Les fouilleurs n’infligent aucun dégât avec leur attaque ! [5]	melee-attacker-no-damage	code:Combat.cs:1562
+MessageLog	{{g|You hit {{c|(x2)}} for {{R|5 damage}} with your bare hands! [17]}}	{{g|You hit {{c|(x2)}} for {{R|5 damage}} with your bare hands! [17]}}	-	code:constructed
+
+# --- Missile weapons
+MessageLog	You hit le fouilleur (x1) with une flèche en bois for 4 damage!	Vous touchez le fouilleur (x1) avec une flèche en bois et infligez 4 dégâts !	missile-player	code:MissileWeapon.cs:2057
+MessageLog	You critically hit le fouilleur (x2) with une balle de plomb for 9 damage!	Vous touchez de façon critique le fouilleur (x2) avec une balle de plomb et infligez 9 dégâts !	missile-player	code:MissileWeapon.cs:2057
+MessageLog	Something hits le fouilleur (x1) with une flèche en bois for 2 damage!	Quelque chose touche le fouilleur (x1) avec une flèche en bois et inflige 2 dégâts !	missile-unseen-shooter	code:MissileWeapon.cs:2052
+MessageLog	Le tireur claquemâchoire hits you (x1) with une flèche en bois for 3 damage!	Le tireur claquemâchoire vous touche (x1) avec une flèche en bois et inflige 3 dégâts !	missile-hits-player	code:MissileWeapon.cs:2126
+MessageLog	Les tireurs critically hit you (x2) with une flèche en bois for 1 damage!	Les tireurs vous touchent de façon critique (x2) avec une flèche en bois et infligent 1 dégât !	missile-hits-player	code:MissileWeapon.cs:2126
+MessageLog	Le tireur claquemâchoire hits le chien (x1) with une flèche en bois for 3 damage!	Le tireur claquemâchoire touche le chien (x1) avec une flèche en bois et inflige 3 dégâts !	missile-hits	code:MissileWeapon.cs:2160
+MessageLog	Your shot goes wild!	Votre tir s’égare !	missile-wild-shot	code:MissileWeapon.cs:2631
+MessageLog	Une flèche en bois hits you (x1) from the north for 3 damage!	Une flèche en bois hits you (x1) from the north for 3 damage!	-	code:MissileWeapon.cs:2130
+
+# --- Thrown weapons
+MessageLog	You hit le fouilleur with la dague en bronze (x1) for 2 damage!	Vous touchez le fouilleur avec la dague en bronze (x1) et infligez 2 dégâts !	thrown-player	code:GameObject.cs:16335
+MessageLog	Le fouilleur hits with une dague en bronze (x1) for 2 damage!	Le fouilleur vous touche avec une dague en bronze (x1) et inflige 2 dégâts !	thrown-hits-player	code:GameObject.cs:16339
+MessageLog	Le fouilleur hits le chien with une dague en bronze (x1) for 2 damage!	Le fouilleur touche le chien avec une dague en bronze (x1) et inflige 2 dégâts !	thrown-hits	code:GameObject.cs:16343
+
+# --- Player actions
+MessageLog	You are fleeing from un fouilleur!	Vous fuyez un fouilleur !	flee-player	code:Flee.cs:81
+MessageLog	You block with votre bouclier en bois! (+2 AV)	Vous bloquez avec votre bouclier en bois ! (+2 AV)	block	code:Combat.cs:109
+MessageLog	You toggle {{c|Sprint}} on.	Vous activez {{c|Sprint}}.	toggle-ability	code:GameObject.cs:14676
+MessageLog	You toggle {{c|Sprint}} off.	Vous désactivez {{c|Sprint}}.	toggle-ability	code:GameObject.cs:14676
+MessageLog	Your regenerative metabolism cures you of {{C|paralyzed}}.	Votre métabolisme régénérateur vous guérit de {{C|la paralysie}}.	metabolism-cure	code:GameObject.cs:8918
+MessageLog	Your regenerative metabolism cures you of {{r|bleeding}}.	Votre métabolisme régénérateur vous guérit de {{r|l’hémorragie}}.	metabolism-cure	code:GameObject.cs:8918
+MessageLog	Your regenerative metabolism cures you of {{r|saignement}}.	Votre métabolisme régénérateur vous guérit de {{r|l’hémorragie}}.	metabolism-cure	code:GameObject.cs:8918
+MessageLog	Your regenerative metabolism cures you of a malady.	Votre métabolisme régénérateur vous guérit d’une affection.	metabolism-cure-malady	code:GameObject.cs:8918
+MessageLog	Your regenerative metabolism cures you of shaken.	Your regenerative metabolism cures you of shaken.	-	code:GameObject.cs:8918
+MessageLog	You pet le chien.	Vous caressez le chien.	pet-player	code:Pettable.cs:128
+MessageLog	You are paralyzed!	La paralysie vous immobilise !	paralyzed	code:GameObject.cs:1758
+
+# --- States
+MessageLog	You stand up.	Vous vous relevez.	stand-up-player	code:Prone.cs:289
+MessageLog	Le fouilleur stands up.	Le fouilleur se relève.	stand-up	code:Prone.cs:289
+MessageLog	Les fouilleurs stand up.	Les fouilleurs se relèvent.	stand-up	code:Prone.cs:289
+MessageLog	You lie down.	Vous vous allongez.	lie-down-player	code:Prone.cs:169
+MessageLog	Le fouilleur lies down.	Le fouilleur s’allonge.	lie-down	code:Prone.cs:169
+MessageLog	You break free!	Vous vous libérez !	break-free-player	code:Stuck.cs:464
+MessageLog	Le fouilleur breaks free!	Le fouilleur se libère !	break-free	code:Stuck.cs:464
+MessageLog	You explode!	Vous explosez !	explode-player	code:Capacitor.cs:344
+MessageLog	Le condensateur explodes!	Le condensateur explose !	explode	code:Capacitor.cs:344
+MessageLog	Les gelées élémentaires explode!	Les gelées élémentaires explosent !	explode	code:ElementalJelly.cs:263
+MessageLog	You start to glow.	Vous vous mettez à luire.	glow-player	code:Luminous.cs:44
+MessageLog	La phalène-lueur starts to glow.	La phalène-lueur se met à luire.	glow	code:Luminous.cs:44
+MessageLog	{{R|You begin saignement!}}	{{R|Vous commencez à saigner !}}	bleed-start-player	code:Bleeding.cs:325
+MessageLog	You begin bleeding!	Vous commencez à saigner !	bleed-start-player	code:Bleeding.cs:325
+MessageLog	You begin saignement from another wound!	Vous commencez à saigner d’une autre blessure !	bleed-start-player	code:Bleeding.cs:321
+MessageLog	Le fouilleur begins saignement!	Le fouilleur commence à saigner !	bleed-start	code:Bleeding.cs:325
+MessageLog	Le robot begins fuites!	Le robot commence à fuir !	bleed-start	code:Bleeding.cs:325
+MessageLog	Les fouilleurs begin saignement from another wound!	Les fouilleurs commencent à saigner d’une autre blessure !	bleed-start	code:Bleeding.cs:321
+MessageLog	Le fouilleur begins fluxant!	Le fouilleur begins fluxant!	-	code:Bleeding.cs:325
+MessageLog	Le fouilleur begins flying!	Le fouilleur begins flying!	-	code:constructed
+Popup	You stop saignement.	Vous cessez de saigner.	bleed-stop-player	code:Bleeding.cs:337
+MessageLog	Le fouilleur stops saignement.	Le fouilleur cesse de saigner.	bleed-stop	code:Bleeding.cs:337
+MessageLog	La gelée stops écoulement.	La gelée cesse de suinter.	bleed-stop	code:Bleeding.cs:337
+MessageLog	Le fouilleur comes into contact with le fouilleur and both explode!	Le fouilleur comes into contact with le fouilleur and both explode!	-	code:SpaceTimeVortex.cs:394
+Popup	You pet le chien.	Vous caressez le chien.	pet-player	code:Pettable.cs:128
+Popup	You start to glow.	Vous vous mettez à luire.	glow-player	code:Luminous.cs:44
+Popup	Mehmet dies!	Mehmet meurt !	death	code:GameObject.cs:15818
+
+# --- Quests
+Popup	You have received a new quest, Des pétales dans le vent!	Vous avez reçu une nouvelle quête : Des pétales dans le vent !	quest-received	code:Quest.cs:195
+Popup	You have failed the quest Des pétales dans le vent!	Vous avez échoué à la quête Des pétales dans le vent !	quest-failed	code:Quest.cs:200
+Popup	You have failed the step, {{R|Enquêter à Bey Lah}}, of the quest Des pétales dans le vent!	Vous avez échoué à l’étape {{R|Enquêter à Bey Lah}} de la quête Des pétales dans le vent !	quest-step-failed	code:Quest.cs:205
+Popup	You have completed the quest Des pétales dans le vent!	Vous avez accompli la quête Des pétales dans le vent !	quest-completed	code:Quest.cs:210
+Popup	You have finished the step, {{G|Enquêter à Bey Lah}}, of the quest Des pétales dans le vent!\nYou gain {{C|250}} XP!	Vous avez terminé l’étape {{G|Enquêter à Bey Lah}} de la quête Des pétales dans le vent !\nVous gagnez {{C|250}} XP !	quest-step-finished-xp	code:Quest.cs:218
+MessageLog	You have finished the step, {{G|Enquêter à Bey Lah}}, of the quest Des pétales dans le vent!	Vous avez terminé l’étape {{G|Enquêter à Bey Lah}} de la quête Des pétales dans le vent !	quest-step-finished	code:Quest.cs:219
+
+# --- Other popups
+Popup	You receive une dague en bronze et 3 gourdes!	Vous recevez une dague en bronze et 3 gourdes !	receive-item	code:ReceiveItem.cs:122
+Popup	You share your eau fraîche with Mehmet and begin the water ritual.	Vous partagez votre eau fraîche avec Mehmet et commencez le rituel de l’eau.	water-ritual-share	code:WaterRitual.cs:114
+Popup	There are hostiles nearby!	Des ennemis sont à proximité !	hostiles-nearby	code:XRLCore.cs:1464
+Popup	Would you like to walk to the nearest stairway up?	Voulez-vous marcher jusqu’à l’escalier montant le plus proche ?	stairway-up	code:XRLCore.cs:1531
+Popup	Would you like to walk to the nearest stairway down?	Voulez-vous marcher jusqu’à l’escalier descendant le plus proche ?	stairway-down	code:XRLCore.cs:1545
+Popup	You regain your bearings.	Vous retrouvez vos repères.	regain-bearings	code:Lost.cs:125
+Popup	You don't have anything to use in that slot.	Vous n’avez rien à utiliser dans cet emplacement.	empty-slot	code:EquipmentScreen.cs:49
+Popup	select an action	choisissez une action	trade-select-action	code:TradeUI.cs:1161
+Popup	You have rapidly advanced Chair de pierre by trois ranks to rank {{C|6}}!	Vous avez fait progresser rapidement Chair de pierre de trois rangs, jusqu’au rang {{C|6}} !	rapid-advancement	code:Leveler.cs:349
+Popup	You are paralyzed!	La paralysie vous immobilise !	paralyzed	code:GameObject.cs:1758
+Popup	Vous ne pouvez pas faire cela.	Vous ne pouvez pas faire cela.	-	code:constructed
+
+# --- Menu choices
+PopupOption	Control Mapping	Configuration des touches	pause-menu	log:2026-12-21
+PopupOption	Save and Quit	Sauvegarder et quitter	pause-menu	log:2026-12-21
+PopupOption	&KRestore Checkpoint	&KRecharger depuis le point de contrôle	pause-menu	code:XRLCore.cs:1049
+PopupOption	Options	Options	-	code:XRLCore.cs:1058
+
+# --- Journal
+Landmark	3 parasangs west and 1 parasang north of Red Rock	3 parasanges à l’ouest et 1 parasange au nord de Red Rock	landmark-two-axes	screen:2026-12-21
+Landmark	1 parasang east and 2 parasangs south of the Six Day Stilt, 3 strata deep	1 parasange à l’est et 2 parasanges au sud du Six Day Stilt, à 3 strates de profondeur	landmark-two-axes-deep	code:LoreGenerator.cs:282
+Landmark	near Joppa	près de Joppa	landmark-near	code:LoreGenerator.cs:221
+Landmark	near the Six Day Stilt, 2 strata deep	près du Six Day Stilt, à 2 strates de profondeur	landmark-near-deep	code:LoreGenerator.cs:224
+Landmark	1 parasang east of the ruins of Joppa	1 parasange à l’est des ruines de Joppa	landmark-one-axis	code:LoreGenerator.cs:245
+Landmark	2 parasangs south of Omonporch, 1 strata deep	2 parasanges au sud d’Omonporch, à 1 strate de profondeur	landmark-one-axis-deep	code:LoreGenerator.cs:279
+Landmark	near Bey Lah	near Bey Lah	-	code:constructed
+
+# --- Captured in game (tools/dev.sh routes) -----------------------------------
+MessageLog	{{g|You hit {{&w|(x1)}} for 4 damage with votre épée longue en {{Y|acier}}! [15]}}	{{g|Vous touchez {{&w|(x1)}} et infligez 4 dégâts avec votre épée longue en {{Y|acier}} ! [15]}}	melee-player	log:2026-12-21
+MessageLog	{{g|You critically hit {{&r|(x3)}} for 6 damage with votre épée longue en {{Y|acier}}! [21]}}	{{g|Vous touchez de façon critique {{&r|(x3)}} et infligez 6 dégâts avec votre épée longue en {{Y|acier}} ! [21]}}	melee-player	log:2026-12-21
+MessageLog	L’amibe géante hits {{&W|(x2)}} for 5 damage with son {{g|pseudopode gluant}}. [14]	L’amibe géante vous touche {{&W|(x2)}} et inflige 5 dégâts avec son {{g|pseudopode gluant}}. [14]	melee-attacker	log:2026-12-21
+MessageLog	La chèvre hits {{&w|(x1)}} for 2 damage with ses cornes courbes. [15]	La chèvre vous touche {{&w|(x1)}} et inflige 2 dégâts avec ses cornes courbes. [15]	melee-attacker	log:2026-12-21
+MessageLog	You hit l’amibe géante (x3) with une balle de plomb for 11 damage!	Vous touchez l’amibe géante (x3) avec une balle de plomb et infligez 11 dégâts !	missile-player	log:2026-12-21
+MessageLog	You critically hit l’arbre à épines (x4) with une balle de plomb for 21 damage!	Vous touchez de façon critique l’arbre à épines (x4) avec une balle de plomb et infligez 21 dégâts !	missile-player	log:2026-12-21
+MessageLog	You hit la marne (x1) with une balle de plomb for 1 damage!	Vous touchez la marne (x1) avec une balle de plomb et infligez 1 dégât !	missile-player	log:2026-12-21
+MessageLog	{{G|L’amibe géante dies!}}	{{G|L’amibe géante meurt !}}	death	log:2026-12-21
+MessageLog	{{G|La {{r|{{r|sang}} chèvre}} dies!}}	{{G|La {{r|{{r|sang}} chèvre}} meurt !}}	death	log:2026-12-21
+PopupOption	Game Info	Infos de la partie	pause-menu	log:2026-12-21
+# Table strings that have no French yet, or a faulty one: not a matter for a rule.
+MessageLog	{{G|Vous claquez into l’amibe géante with votre bouclier en {{Y|acier}}!}}	{{G|Vous claquez into l’amibe géante with votre bouclier en {{Y|acier}}!}}	-	log:2026-12-21
+MessageLog	{{G|Vous tirez a bead on l’amibe géante. L’amibe géante est marked.}}	{{G|Vous tirez a bead on l’amibe géante. L’amibe géante est marked.}}	-	log:2026-12-21
+MessageLog	{{R|You take 1 damage from le fractus' thorns.}}	{{R|You take 1 damage from le fractus' thorns.}}	-	log:2026-12-21
+MessageLog	{{r|Vous manquez avec votre épée longue en {{Y|acier}}!}} [5 vs. 6]	{{r|Vous manquez avec votre épée longue en {{Y|acier}}!}} [5 vs. 6]	-	log:2026-12-21
+Popup	Do you really want to attack la chèvre?	Do you really want to attack la chèvre?	-	log:2026-12-21

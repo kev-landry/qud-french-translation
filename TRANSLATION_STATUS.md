@@ -8,7 +8,7 @@
 - Erreurs structurelles : **0**
 - Complément grammatical : `Genders.fr.xml`
 - Articles, élisions et contractions : fournisseur de langue `Translator.fr.cs`, données dans `GRAMMAR/`
-- Messages construits à l’exécution : `COQFR.dll` et `COQFR/Patterns.json`
+- Messages construits à l’exécution : règles de `ROUTES/rules.tsv`, appliquées par `CODE/RoutePatches.fr.cs`
 
 | Fichier | Valeurs | Taille |
 |---|---:|---:|

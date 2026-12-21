@@ -1,0 +1,84 @@
+# Fixed translations used by the rules of rules.tsv ("{name:map}"):
+# map <TAB> English text <TAB> French text
+#
+# The English text is matched exactly, without its colours. When a rule meets a
+# text that its map does not list, it does not apply and the sentence stays as the
+# game wrote it.
+
+# Verbs, by number of the subject.
+you-hit	hit	touchez
+you-hit	critically hit	touchez de façon critique
+hits-you	hits	vous touche
+hits-you	hit	vous touchent
+hits-you	critically hits	vous touche de façon critique
+hits-you	critically hit	vous touchent de façon critique
+hits	hits	touche
+hits	hit	touchent
+hits	critically hits	touche de façon critique
+hits	critically hit	touchent de façon critique
+inflicts	hits	inflige
+inflicts	hit	infligent
+inflicts	critically hits	inflige
+inflicts	critically hit	infligent
+inflicts-nothing	fails	n’inflige aucun dégât avec son attaque
+inflicts-nothing	fail	n’infligent aucun dégât avec leur attaque
+stand-up	stands	se relève
+stand-up	stand	se relèvent
+lie-down	lies	s’allonge
+lie-down	lie	s’allongent
+break-free	breaks	se libère
+break-free	break	se libèrent
+explode	explodes	explose
+explode	explode	explosent
+start-glow	starts	se met à luire
+start-glow	start	se mettent à luire
+begin-to	begins	commence à
+begin-to	begin	commencent à
+stop-to	stops	cesse de
+stop-to	stop	cessent de
+
+# What a creature does when it loses its liquid: the English terms of the game's
+# Liquids.xml (circulatoryLossTerm) and their translations in Liquids.fr.xml.
+loss-term	bleeding	saigner
+loss-term	saignement	saigner
+loss-term	leaking	fuir
+loss-term	fuites	fuir
+loss-term	oozing	suinter
+loss-term	écoulement	suinter
+
+barehanded	barehanded	à mains nues
+another-wound	from another wound	d’une autre blessure
+toggle	on	activez
+toggle	off	désactivez
+
+# Display names that the effect classes set in code (XRL.World.Effects).
+effect	paralyzed	la paralysie
+effect	bleeding	l’hémorragie
+effect	saignement	l’hémorragie
+effect	poisoned	l’empoisonnement
+effect	confused	la confusion
+effect	stunned	l’étourdissement
+
+# XRLCore, pause menu.
+pause-menu	Control Mapping	Configuration des touches
+pause-menu	Game Info	Infos de la partie
+pause-menu	Save and Quit	Sauvegarder et quitter
+pause-menu	Set Checkpoint	Définir un point de contrôle
+pause-menu	Restore Checkpoint	Recharger depuis le point de contrôle
+
+# LoreGenerator: directions and landmarks. The French names are those of
+# Worlds.fr.xml.
+direction	west	à l’ouest
+direction	east	à l’est
+direction	north	au nord
+direction	south	au sud
+landmark	Joppa	Joppa
+landmark	the ruins of Joppa	les ruines de Joppa
+landmark	Red Rock	Red Rock
+landmark	Grit Gate	Grit Gate
+landmark	the Six Day Stilt	le Six Day Stilt
+landmark	Golgotha	Golgotha
+landmark	Bethesda Susa	Bethesda Susa
+landmark	Kyakukya	Kyakukya
+landmark	Omonporch	Omonporch
+landmark	the Yd Freehold	le Domaine libre d’Yd

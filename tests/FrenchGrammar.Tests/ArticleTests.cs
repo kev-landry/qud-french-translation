@@ -49,6 +49,29 @@ namespace LanguagesOfQudFrench.Tests
         }
 
         [Theory]
+        // |le: the article of a bare noun, then the contractions of |au and |de.
+        [InlineData("nord", "le nord", "au nord", "du nord")]
+        [InlineData("ouest", "l’ouest", "à l’ouest", "de l’ouest")]
+        [InlineData("est", "l’est", "à l’est", "de l’est")]
+        [InlineData("sud-ouest", "le sud-ouest", "au sud-ouest", "du sud-ouest")]
+        [InlineData("{{r|ouest}}", "l’{{r|ouest}}", "à l’{{r|ouest}}", "de l’{{r|ouest}}")]
+        [InlineData("hache", "la hache", "à la hache", "de la hache")]
+        [InlineData("paire", "la paire", "à la paire", "de la paire")]
+        public void Le_gives_a_bare_noun_its_article(string noun, string le, string au, string de)
+        {
+            string phrase = FrenchGrammar.Le(noun, TestData.Lexicon);
+            Assert.Equal(le, phrase);
+            Assert.Equal(au, FrenchGrammar.A(phrase));
+            Assert.Equal(de, FrenchGrammar.De(phrase, TestData.Lexicon));
+        }
+
+        [Fact]
+        public void Le_leaves_an_empty_phrase_alone()
+        {
+            Assert.Equal("", FrenchGrammar.Le("", TestData.Lexicon));
+        }
+
+        [Theory]
         [InlineData(M, false, "un ")]
         [InlineData(F, false, "une ")]
         [InlineData(M, true, "des ")]

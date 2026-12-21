@@ -529,7 +529,7 @@ namespace LanguagesOfQudFrench
 
         private static FrenchLexicon LoadLexicon()
         {
-            string directory = FindDataDirectory();
+            string directory = FindDataDirectory("GRAMMAR");
             if (directory == null)
             {
                 UnityEngine.Debug.LogWarning(LogPrefix + "Grammar data not found: every noun without a declared gender is treated as masculine.");
@@ -546,23 +546,26 @@ namespace LanguagesOfQudFrench
             return loaded;
         }
 
-        // The GRAMMAR folder of this mod: the mod that owns this code, else any loaded
-        // mod that ships the folder.
-        private static string FindDataDirectory()
+        /// <summary>
+        /// A data folder of languages/lang-fr ("GRAMMAR", "ROUTES"): in the mod that
+        /// owns this code, else in any loaded mod that ships the folder. Null when
+        /// there is none.
+        /// </summary>
+        public static string FindDataDirectory(string folder)
         {
             ModInfo owner = ModManager.GetMod(typeof(FrenchGrammarData).Assembly);
-            if (owner != null) return DataDirectoryOf(owner);
+            if (owner != null) return DataDirectoryOf(owner, folder);
             foreach (ModInfo mod in ModManager.Mods)
             {
-                string directory = DataDirectoryOf(mod);
+                string directory = DataDirectoryOf(mod, folder);
                 if (Directory.Exists(directory)) return directory;
             }
             return null;
         }
 
-        private static string DataDirectoryOf(ModInfo mod)
+        private static string DataDirectoryOf(ModInfo mod, string folder)
         {
-            return Path.Combine(mod.Path, "languages", "lang-fr", "GRAMMAR");
+            return Path.Combine(mod.Path, "languages", "lang-fr", folder);
         }
     }
 }

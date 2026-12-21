@@ -182,6 +182,23 @@ namespace LanguagesOfQudFrench
             return gender == FrenchGender.Feminine ? "la " : "le ";
         }
 
+        /// <summary>
+        /// The definite article before a singular noun that has none, with elision:
+        ///   nord   -> le nord
+        ///   ouest  -> l’ouest
+        ///   hache  -> la hache
+        /// The gender is the one the lexicon gives for the first word; a word that is
+        /// not listed is masculine. An empty phrase is returned unchanged.
+        /// </summary>
+        public static string Le(string phrase, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(phrase)) return "";
+            FrenchGender gender = FrenchGender.Masculine;
+            FrenchGender listed;
+            if (lexicon != null && lexicon.TryGetGender(FirstWord(phrase), out listed)) gender = listed;
+            return DefiniteArticle(gender, false, Elides(phrase, lexicon)) + phrase;
+        }
+
         /// <summary>"un ", "une " or "des ".</summary>
         public static string IndefiniteArticle(FrenchGender gender, bool plural)
         {

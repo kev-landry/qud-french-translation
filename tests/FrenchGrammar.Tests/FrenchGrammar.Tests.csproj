@@ -23,7 +23,11 @@
     <Compile Include="../../languages/lang-fr/CODE/FrenchNumbers.cs" Link="Mod/FrenchNumbers.cs" />
     <Compile Include="../../languages/lang-fr/CODE/FrenchVerbs.cs" Link="Mod/FrenchVerbs.cs" />
     <Compile Include="../../languages/lang-fr/CODE/FrenchInflection.cs" Link="Mod/FrenchInflection.cs" />
+    <Compile Include="../../languages/lang-fr/CODE/FrenchBodyParts.cs" Link="Mod/FrenchBodyParts.cs" />
+    <Compile Include="../../languages/lang-fr/CODE/FrenchRoutes.cs" Link="Mod/FrenchRoutes.cs" />
     <Content Include="../../languages/lang-fr/GRAMMAR/*.tsv" Link="GRAMMAR/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../languages/lang-fr/ROUTES/*.tsv" Link="ROUTES/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../routes.tsv" Link="routes.tsv" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

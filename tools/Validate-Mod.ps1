@@ -13,10 +13,9 @@ $manifestPath = Join-Path $ProjectRoot 'manifest.json'
 $languagesPath = Join-Path $ProjectRoot 'languages\languages.xml'
 $translationRoot = Join-Path $ProjectRoot 'languages\lang-fr'
 $historyPath = Join-Path $translationRoot 'HistorySpice.jsonc'
-$runtimeSourcePath = Join-Path $translationRoot 'CODE\FrenchRuntimePostprocessor.cs'
-$runtimePatternsPath = Join-Path $translationRoot 'COQFR\Patterns.json'
-$runtimeBootstrapPath = Join-Path $translationRoot 'COQFR\Bootstrap.cs'
-$runtimeAssemblyPath = Join-Path $translationRoot 'COQFR\COQFR.dll'
+$routePatchesPath = Join-Path $translationRoot 'CODE\RoutePatches.fr.cs'
+$routeRulesPath = Join-Path $translationRoot 'ROUTES\rules.tsv'
+$routeMapsPath = Join-Path $translationRoot 'ROUTES\maps.tsv'
 $tokenRulesPath = Join-Path $PSScriptRoot 'token-equivalences.json'
 
 # Token differences a translation may have with its English source: same rules and
@@ -114,17 +113,17 @@ foreach ($file in $xmlFiles) {
     }
 
     if ($root.Name -eq 'strings') {
-      $frenchPostProcessor = [regex]'\|(?:de|au)(?=[|=])'
+      $frenchPostProcessor = [regex]'\|(?:le|de|au)(?=[|=])'
       foreach ($node in $root.SelectNodes('string')) {
         $source = $node.GetAttribute('ID')
         $translation = if ($node.HasAttribute('Value')) { $node.GetAttribute('Value') } else { $node.InnerText }
         $sourceTokens = [regex]::Matches($source, '(?<!=)=[A-Za-z^][^=]*?=(?!=)') | ForEach-Object { Get-CanonicalToken $_.Value } | Sort-Object -Unique
-        # One French post-processor, |de or |au, may be added to a token: =object.the.name|de=.
+        # The French post-processors |le, |de and |au may be added to a token: =object.the.name|de=.
         # Translated verb and plural parameters are allowed, see token-equivalences.json.
         # Same rules as T1 in tools/check_tables.py.
         $translatedTokens = [regex]::Matches($translation, '(?<!=)=[A-Za-z^][^=]*?=(?!=)') |
           Where-Object { -not (Test-FrenchOnlyToken $_.Value) } |
-          ForEach-Object { Get-CanonicalToken $frenchPostProcessor.Replace($_.Value, '', 1) } | Sort-Object -Unique
+          ForEach-Object { Get-CanonicalToken $frenchPostProcessor.Replace($_.Value, '') } | Sort-Object -Unique
         foreach ($token in $sourceTokens) {
           if ($token -notin $translatedTokens) {
             $errors.Add("$($file.Name) : jeton $token absent de la traduction de '$source'")
@@ -148,51 +147,48 @@ catch {
   $errors.Add("HistorySpice.jsonc invalide : $($_.Exception.Message)")
 }
 
-if (-not (Test-Path -LiteralPath $runtimeSourcePath -PathType Leaf)) {
-  $errors.Add('CODE\FrenchRuntimePostprocessor.cs : post-traitement dynamique manquant')
+# Route rules (docs/route-rules.md): the game compiles CODE\RoutePatches.fr.cs with
+# the rest of the mod, and the rules are data. No binary is shipped.
+foreach ($required in @($routePatchesPath, $routeRulesPath, $routeMapsPath)) {
+  if (-not (Test-Path -LiteralPath $required -PathType Leaf)) {
+    $errors.Add("$($required.Substring($translationRoot.Length + 1)) : fichier manquant")
+  }
 }
-if (-not (Test-Path -LiteralPath $runtimeBootstrapPath -PathType Leaf)) {
-  $errors.Add('COQFR\Bootstrap.cs : chargeur dynamique manquant')
-}
-if (-not (Test-Path -LiteralPath $runtimeAssemblyPath -PathType Leaf)) {
-  $errors.Add('COQFR\COQFR.dll : composant dynamique non compilé')
+Get-ChildItem -LiteralPath (Join-Path $ProjectRoot 'languages') -Recurse -File -Filter '*.dll' | ForEach-Object {
+  $errors.Add("$($_.FullName.Substring($ProjectRoot.Length + 1)) : binaire dans le dossier du mod")
 }
 
-try {
-  $runtimePatterns = Get-Content -LiteralPath $runtimePatternsPath -Raw -Encoding UTF8 | ConvertFrom-Json
-  if ($runtimePatterns.version -ne 1) {
-    $errors.Add('COQFR\Patterns.json : version attendue = 1')
-  }
-  if (-not $runtimePatterns.patterns -or @($runtimePatterns.patterns).Count -lt 1) {
-    $errors.Add('COQFR\Patterns.json : aucune règle dynamique')
-  }
-  $seenPatternIds = @{}
-  foreach ($pattern in @($runtimePatterns.patterns)) {
-    if ([string]::IsNullOrWhiteSpace([string]$pattern.id)) {
-      $errors.Add('COQFR\Patterns.json : identifiant de règle manquant')
+$routeRuleCount = 0
+if (Test-Path -LiteralPath $routeRulesPath -PathType Leaf) {
+  $seenRuleIds = @{}
+  $lineNumber = 0
+  foreach ($line in Get-Content -LiteralPath $routeRulesPath -Encoding UTF8) {
+    $lineNumber++
+    $line = $line.Trim()
+    if ($line.Length -eq 0 -or $line.StartsWith('#')) { continue }
+    $fields = @($line.Split("`t") | ForEach-Object { $_.Trim() })
+    if ($fields.Count -ne 4 -or ($fields | Where-Object { $_.Length -eq 0 })) {
+      $errors.Add("ROUTES\rules.tsv:$lineNumber : 4 champs non vides attendus, séparés par une tabulation")
+      continue
     }
-    elseif ($seenPatternIds.ContainsKey([string]$pattern.id)) {
-      $errors.Add("COQFR\Patterns.json : identifiant dupliqué : $($pattern.id)")
+    $routeRuleCount++
+    if ($seenRuleIds.ContainsKey($fields[0])) {
+      $errors.Add("ROUTES\rules.tsv:$lineNumber : identifiant dupliqué : $($fields[0])")
     }
-    else {
-      $seenPatternIds[[string]$pattern.id] = $true
-    }
-    if (-not $pattern.routes -or @($pattern.routes).Count -lt 1) {
-      $errors.Add("COQFR\Patterns.json : route manquante pour $($pattern.id)")
+    $seenRuleIds[$fields[0]] = $true
+    if (-not ($fields[2].StartsWith('^') -and $fields[2].EndsWith('$'))) {
+      $errors.Add("ROUTES\rules.tsv:$lineNumber : le motif de $($fields[0]) doit commencer par ^ et finir par `$")
     }
     try {
-      [void][regex]::new([string]$pattern.pattern)
+      [void][regex]::new($fields[2])
     }
     catch {
-      $errors.Add("COQFR\Patterns.json : regex invalide pour $($pattern.id) : $($_.Exception.Message)")
-    }
-    if ([string]::IsNullOrWhiteSpace([string]$pattern.replacement)) {
-      $errors.Add("COQFR\Patterns.json : remplacement vide pour $($pattern.id)")
+      $errors.Add("ROUTES\rules.tsv:$lineNumber : regex invalide pour $($fields[0]) : $($_.Exception.Message)")
     }
   }
-}
-catch {
-  $errors.Add("COQFR\Patterns.json invalide ou manquant : $($_.Exception.Message)")
+  if ($routeRuleCount -lt 1) {
+    $errors.Add('ROUTES\rules.tsv : aucune règle')
+  }
 }
 
 if ($errors.Count -gt 0) {
@@ -201,4 +197,4 @@ if ($errors.Count -gt 0) {
   exit 1
 }
 
-Write-Host "Mod valide : $($xmlFiles.Count) fichier(s) XML et $(@($runtimePatterns.patterns).Count) règle(s) dynamique(s) contrôlés." -ForegroundColor Green
+Write-Host "Mod valide : $($xmlFiles.Count) fichier(s) XML et $routeRuleCount règle(s) de route contrôlés." -ForegroundColor Green

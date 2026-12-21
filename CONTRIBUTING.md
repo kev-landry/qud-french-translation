@@ -67,7 +67,9 @@ GitHub (en haut à gauche, *Search this repository*).
   On traduit le texte à l’intérieur de `{{W|...}}`, pas la lettre.
 - Dans `Naming.fr.xml`, ne touchez pas aux fragments `prefix`, `infix` et
   `postfix` : ce sont des syllabes pour générer des noms, pas des mots.
-- Ne modifiez pas `COQFR/`, `CODE/` ni `tools/` sans en parler d’abord dans une Issue.
+- Ne modifiez pas `CODE/`, `ROUTES/` ni `tools/` sans en parler d’abord dans une Issue.
+  Les phrases que le jeu assemble dans son code (« You hit … for 3 damage! ») ne sont
+  dans aucune table : elles passent par les [règles de route](docs/route-rules.md).
 
 **Articles et genre des noms**
 
@@ -90,6 +92,11 @@ Le jeu ajoute lui-même l’article devant le nom d’un objet ou d’une créat
   donne « au fouilleur », « à la hache », « aux fouilleurs ». Un seul des deux
   par jeton. Après un article partitif, `|de` le remplace : « du sable » devient
   « de sable ».
+- Un jeton qui donne un nom sans article (une direction : « nord », « ouest »)
+  le reçoit avec `|le`, élision comprise : `=dir.direction.expanded|le=` donne
+  « le nord », « l’ouest ». Suivi de `|au` ou `|de` : « au nord », « à l’ouest »,
+  « du nord », « de l’ouest ». Ne l’ajoutez pas au nom d’un objet, qui a déjà
+  son article.
 
 **Verbes, pluriels et possessifs**
 
@@ -155,6 +162,13 @@ Pour repérer les noms dont le genre n’est déclaré nulle part, jouez, puis l
 au masculin faute de donnée, classés par nombre d’objets distincts concernés.
 Regardez d’abord le nom affiché : s’il commence par un adjectif, une matière ou
 une préposition, c’est le nom qu’il faut corriger dans la table, pas le lexique.
+
+Pour repérer les phrases que le jeu assemble dans son code et qui restent en
+anglais, jouez avec `tools/dev.sh debug on`, puis lancez `tools/dev.sh routes` :
+la commande liste les phrases réécrites par une règle et celles qui semblent
+encore anglaises, au format de `tests/routes.tsv`. `tools/dev.sh body-parts`
+liste les noms de parties du corps sans français. La marche à suivre est dans
+les [règles de route](docs/route-rules.md).
 
 Après une modification du code C# de `CODE/`, `tools/dev.sh smoke` le compile
 avec les bibliothèques du jeu installé, sans lancer le jeu. En jeu, le souhait

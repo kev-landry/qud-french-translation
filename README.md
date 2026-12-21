@@ -177,16 +177,14 @@ manifest.json
 languages/
   languages.xml
   lang-fr/
-    CODE/FrenchRuntimePostprocessor.cs
-    COQFR/Bootstrap.cs
-    COQFR/COQFR.dll
-    COQFR/Patterns.json
+    CODE/            code compilé par le jeu : grammaire française, règles de route
+    GRAMMAR/         données de grammaire (genres, pluriels, verbes, parties du corps)
+    ROUTES/          règles des phrases assemblées par le code du jeu
     HistorySpice.jsonc
     Strings.fr.xml
     Strings.Conversations.fr.xml
     …
 tools/
-  Build-Runtime.ps1
   Install-Mod.ps1
   Validate-Mod.ps1
 translations/
@@ -208,7 +206,7 @@ laissés intacts (comme le fait le mod allemand pour tout ce fichier), tandis qu
 les épithètes réelles (`value`) et les gabarits de lieux (`template`) ont été
 retraduits proprement, sans article superflu et sans jeton de variable dupliqué
 ou manquant. Les 16 résidus signalés par l'audit linguistique ont également été
-corrigés, ainsi que les règles dynamiques de `COQFR/Patterns.json`
+corrigés, ainsi que les règles dynamiques des messages assemblés par le jeu
 (certaines manquaient et quelques-unes contenaient encore des mots allemands
 non traduits, ex. « Euch », « Ihr », hérités du modèle de référence).
 
