@@ -21,8 +21,10 @@ __pycache__/
 tools/runtime/obj/
 tools/runtime/bin/
 
-# Scripts de traduction : restent en local, non publiés
+# Keep private translation scripts local, but track validation and tests.
 *.py
+!/tools/**/*.py
+!/tests/**/*.py
 requirements-translation.txt
 tools/Run-Max-Review.ps1
 tools/Start-LocalReviewer.ps1

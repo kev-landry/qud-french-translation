@@ -888,7 +888,7 @@
   <string Context="GameObject.GetDisplayName adjunct noun post" ID="=name= =adjunctNoun=">=name= =adjunctNoun=</string>
   <string Context="GameObject.GetDisplayName adjunct noun pre" ID="=adjunctNoun= of =name=">=adjunctNoun= de =name=</string>
   <string Context="GameObject.GetDisplayName prepend article-like (indefinite)" ID="=article|spaceAfter==name=">=article|spaceAfter==name=</string>
-  <string Context="GameObject.GetDisplayName prepend article-like (definite)" ID="=article|spaceAfter==name=">=article|spaceAfter= =name=</string>
+  <string Context="GameObject.GetDisplayName prepend article-like (definite)" ID="=article|spaceAfter==name=">=article|spaceAfter==name=</string>
   <string Context="Translator Base - generic surface zone name" ID="surface">surface</string>
   <string Context="Translator Base - Mutate Zone Name, Biome nouns" ID="=base= and =noun=">=base= et =noun=</string>
   <string Context="Total weight panel" ID="=current= / =max= lbs.">=current= / =max= lb</string>

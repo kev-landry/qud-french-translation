@@ -425,7 +425,7 @@
     <part Name="Render" DisplayName="à clivage gravé"/>
     <part Name="Description" Short="Des magnifiques rubans de feuilles sont gravés le long des bords de la lame large et huileuse. Le manche de pin est gravé de son nom : Difucila."/>
     <part Name="MakersMark" CrafterName="Les sparafuciles"/>
-    <xtagGrammar Proper="faux"/>
+    <xtagGrammar Proper="false"/>
   </object>
   <object Name="Fist of the Ape God" Load="Merge">
     <part Name="Render" DisplayName="{{r|Poing}} de la {{Y|Divinité singe}}"/>
@@ -2069,7 +2069,7 @@
   <object Name="LightCircleAgolgot" Load="Merge">
     <part Name="Render" DisplayName="cercle de lumière dans l'accord de {{agolgot|Agolgot}}"/>
     <part Name="Description" Short="Minarets de teinte de bile crue, de rougeole noire et de roue de jade toxique autour d'un point zéro et flou dans l'iridescence à un arc-en-ciel de maladie."/>
-    <part Name="ArmsOnEquip" BaseHands="Les pinces" Category="Arthropode"/>
+    <part Name="ArmsOnEquip" BaseHands="Pincers" Category="Arthropod"/>
   </object>
   <object Name="LightCircleBethsaida" Load="Merge">
     <part Name="Render" DisplayName="cercle de lumière dans l'accord de {{bethsaida|Bethsaïda}}"/>
@@ -2716,7 +2716,7 @@
   </object>
   <object Name="BaseCyberneticsEquipment" Load="Merge">
     <part Name="Render" DisplayName="{{Y|implantation cybernétique}}"/>
-    <xtagGrammar adjunctNoun="l'implant" adjunctNounPost="vrai"/>
+    <xtagGrammar adjunctNoun="l'implant" adjunctNounPost="true"/>
   </object>
   <object Name="BiologicalIndexer" Load="Merge">
     <part Name="Description" Short="Un petit graphène qui traite les données optiques contre un référentiel de formes de vie organiques."/>
@@ -3148,7 +3148,7 @@
   <object Name="BloodstainedSheaf" Load="Merge">
     <part Name="Render" DisplayName="{{W|épaisseur de parchemin de peau de chèvre taché de sang}}"/>
     <part Name="Description" Short="Des feuilles de peaux de chèvre déchirées et tendues sont liées avec de la résine et écrites avec du sang de chevreau."/>
-    <xtagGrammar Proper="faux" adjunctNoun=""/>
+    <xtagGrammar Proper="false" adjunctNoun=""/>
   </object>
   <object Name="Corpus" Load="Merge">
     <part Name="Render" DisplayName="{{W|Le corps des chou-chous}}"/>
@@ -3156,12 +3156,12 @@
   <object Name="TornGraphPaper" Load="Merge">
     <part Name="Render" DisplayName="{{W|feuille déchirée de papier graphiste}}"/>
     <part Name="Description" Short="Une feuille en feuille est divisée par des lignes de coordonnées en cyan. Il semble avoir été arrachée d'un classeur."/>
-    <xtagGrammar Proper="faux" adjunctNoun=""/>
+    <xtagGrammar Proper="false" adjunctNoun=""/>
   </object>
   <object Name="Sonnet" Load="Merge">
     <part Name="Render" DisplayName="{{Y|feuille de papier cramponnée}}"/>
     <part Name="Description" Short="Le papier en pâte de brousse est recouvert d'un scrawl d'encre qui semble avoir été froissé et déplié plusieurs fois."/>
-    <xtagGrammar Proper="faux" adjunctNoun=""/>
+    <xtagGrammar Proper="false" adjunctNoun=""/>
   </object>
   <object Name="HeirloomsCatalog" Load="Merge">
     <part Name="Render" DisplayName="{{W|Les héritiers de Qud}}"/>
@@ -3169,12 +3169,12 @@
   <object Name="Sheaf1" Load="Merge">
     <part Name="Render" DisplayName="{{W|une épaisseur de peau de parchemin déchirée}}"/>
     <part Name="Description" Short="Plusieurs feuilles de parchemin déchirées et tachées par l'âge sont liées à l'un de l'autre par une sorte de colle."/>
-    <xtagGrammar Proper="faux" adjunctNoun=""/>
+    <xtagGrammar Proper="false" adjunctNoun=""/>
   </object>
   <object Name="Scroll Bound by Kelp" Load="Merge">
     <part Name="Render" DisplayName="{{W|rouleau lié par un fil de kelp}}"/>
     <part Name="Description" Short="Plusieurs feuilles de parchemin déchirées et tachées par l'âge sont liées par une bande de kelp d'un récif lointain."/>
-    <xtagGrammar Proper="faux" adjunctNoun=""/>
+    <xtagGrammar Proper="false" adjunctNoun=""/>
   </object>
   <object Name="Lives1" Load="Merge">
     <part Name="Render" DisplayName="{{W|Frivolous Lives, Vol. I}}"/>
@@ -3257,7 +3257,7 @@
   <object Name="MerchantAdvertisement" Load="Merge">
     <part Name="Render" DisplayName="{{W|* La publicité *}}"/>
     <part Name="Description" Short="Un livre en parchemin a été roulé, attaché aux ombles et scellé avec la marque de cire du maître fabricant."/>
-    <xtagGrammar Proper="faux"/>
+    <xtagGrammar Proper="false"/>
   </object>
   <object Name="HistoryofJoppaVol1" Load="Merge">
     <part Name="Render" DisplayName="{{W|L'histoire de Joppa, Vol. 1}}"/>

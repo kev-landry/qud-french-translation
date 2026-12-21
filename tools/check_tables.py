@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""Checks that tools/Validate-Mod.ps1 does not perform, runnable without the game.
+
+  T1  token multiset parity between a string ID (English source) and its value,
+      including adjacent tokens such as =article|spaceAfter==name=
+  T2  literal text changed between two adjacent tokens (e.g. an added space)
+  B1  boolean exported as U+25B6 true/false but translated (vrai, faux, ...)
+  K1  attribute that the export does not mark as translatable but whose value
+      differs from the export (identifier or technical value edited)
+  E1  engine lookup fields that the export wrongly marks as translatable
+  M1  unbalanced {{ }} colour markup in a translated value
+  N1  exported line breaks missing entirely from the translation
+  A1  leading French article in a display name
+  R1  unknown runtime route
+  S1  canonical example matched by an earlier rule
+
+Exit 1 for new findings. Without --baseline all findings count as new.
+"""
+import argparse
+import json
+import os
+import re
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from check_routes import check_routes
+from merge3 import MARK, TOKEN, roots_in, string_keys, structural_slots
+
+# Part attributes read as dictionary keys / enum names by the engine (2.0.212.33).
+ENGINE_LOOKUPS = re.compile(r"part\[Name=ArmsOnEquip\]#\d+/@(BaseHands|BaseHand|BaseArm|Category)$")
+BOOLEAN = {"true", "false"}
+ARTICLE = re.compile(r"^(?:(?:le|la|les|un|une|des)\s|l['’])", re.I)
+LABELS = {
+    "T1": "token multiset mismatch", "T2": "literal changed between adjacent tokens",
+    "B1": "translated boolean", "E1": "engine lookup field translated",
+    "K1": "non-translatable attribute edited", "M1": "unbalanced colour markup",
+    "N1": "lost line breaks", "A1": "leading article in DisplayName",
+    "R1": "unknown route", "S1": "shadowed rule example",
+}
+
+
+def visible_name(value):
+    return re.sub(r"\{\{[^{}|]+\||\}\}|[&^].", "", value).strip()
+
+
+def string_entries(files):
+    for path, root in files:
+        for elem in root.iter("string"):
+            ident = elem.get("ID")
+            if ident is None:
+                continue
+            value = elem.get("Value") if elem.get("Value") is not None else (elem.text or "")
+            yield os.path.basename(path), elem.get("Context") or "", ident, value
+
+
+def glue(text):
+    """Literal text found between two consecutive tokens, in order."""
+    spans = [m.span() for m in TOKEN.finditer(text)]
+    return [text[a[1]:b[0]] for a, b in zip(spans, spans[1:]) if b[0] - a[1] <= 1]
+
+
+def check_strings(export, lang, findings):
+    exported = string_keys(export.get("strings", []))
+    for name, context, ident, value in string_entries(lang.get("strings", [])):
+        if not value.strip():
+            continue
+        location = {"file": name, "context": context, "id": ident}
+        source, target = Counter(TOKEN.findall(ident)), Counter(TOKEN.findall(value))
+        if source != target:
+            findings["T1"].append({**location, "missing": sorted((source - target).elements()),
+                                   "extra": sorted((target - source).elements())})
+        elif TOKEN.findall(ident) == TOKEN.findall(value) and glue(ident) != glue(value) \
+                and any(g == "" for g in glue(ident)):
+            findings["T2"].append({**location, "value": value})
+        # Compare with the source: a few English IDs are unbalanced themselves.
+        if value.count("{{") - value.count("}}") != ident.count("{{") - ident.count("}}"):
+            findings["M1"].append({**location, "value": value})
+        if "\n" in ident and "\n" not in value and (context, ident) in exported:
+            findings["N1"].append(location)
+
+
+def check_structural(export, lang, findings):
+    for family, files in sorted(lang.items()):
+        if family == "strings":
+            continue
+        source = {}
+        for _, root in export.get(family, []):
+            source.update(dict(structural_slots(root)))
+        for path, root in files:
+            for key, value in structural_slots(root):
+                location = {"file": os.path.basename(path), "key": key}
+                if key.endswith("/@DisplayName") and ARTICLE.match(visible_name(value)):
+                    findings["A1"].append({**location, "value": value})
+                if key.endswith("/@Load") or key not in source:
+                    continue
+                original = source[key]
+                record = {**location, "export": original[:80], "value": value[:80]}
+                if "\n" in original and "\n" not in value:
+                    findings["N1"].append(location)
+                if original.lstrip(MARK).lower() in BOOLEAN and original.startswith(MARK):
+                    if value.lower() not in BOOLEAN:
+                        findings["B1"].append(record)
+                elif ENGINE_LOOKUPS.search(key):
+                    if value != original.lstrip(MARK):
+                        findings["E1"].append(record)
+                elif MARK not in original and value != original and "/@" in key:
+                    # Attributes only: text nodes are translatable without a marker in some families.
+                    findings["K1"].append(record)
+                if MARK in original and value.count("{{") != value.count("}}"):
+                    findings["M1"].append(record)
+
+
+def serialize(item):
+    return json.dumps(item, ensure_ascii=False, sort_keys=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("export")
+    parser.add_argument("lang", type=Path)
+    parser.add_argument("--suffix", default=".fr.xml")
+    parser.add_argument("--export-suffix", default=".example.xml")
+    parser.add_argument("--json")
+    parser.add_argument("--baseline", type=Path, help="reviewed findings, one JSON object per line")
+    parser.add_argument("--report", type=Path, help="write current findings in baseline format for review")
+    args = parser.parse_args()
+    export, lang = roots_in(args.export, args.export_suffix), roots_in(args.lang, args.suffix)
+    if not export or not lang:
+        parser.error("no tables found in export or translation directory")
+    findings = defaultdict(list)
+    check_strings(export, lang, findings)
+    check_structural(export, lang, findings)
+    check_routes(args.lang / "COQFR/Patterns.json", findings)
+
+    for code, label in LABELS.items():
+        print(f"{code} {label}: {len(findings.get(code, []))}")
+    if args.json:
+        with open(args.json, "w", encoding="utf-8") as handle:
+            json.dump(findings, handle, ensure_ascii=False, indent=1)
+    current = Counter(serialize({"code": code, **item})
+                      for code, items in findings.items() for item in items)
+    known = Counter()
+    if args.baseline:
+        with args.baseline.open(encoding="utf-8") as handle:
+            known.update(serialize(json.loads(line)) for line in handle if line.strip())
+    if args.report:
+        with args.report.open("w", encoding="utf-8") as handle:
+            for line in sorted(current.elements()):
+                print(line, file=handle)
+    new, resolved = current - known, known - current
+    for status, records in (("NEW", new), ("REMOVE FROM BASELINE", resolved)):
+        for line in sorted(records.elements()):
+            print(f"{status}: {line}")
+    print(f"Findings: {current.total()} total, {new.total()} new, {resolved.total()} resolved.")
+    sys.exit(1 if new else 0)
+
+
+if __name__ == "__main__":
+    main()

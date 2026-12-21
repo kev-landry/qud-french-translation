@@ -1,0 +1,21 @@
+name: Translation guardrails
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - name: Fetch pinned English export
+        run: tools/dev.sh export
+      - name: Check tables and runtime patterns
+        run: tools/dev.sh check

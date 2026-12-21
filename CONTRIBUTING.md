@@ -81,8 +81,8 @@ GitHub (en haut à gauche, *Search this repository*).
 
 ## Vérification automatique
 
-Chaque PR lance `tools/Validate-Mod.ps1`, qui contrôle notamment que les fichiers
-XML sont valides et qu’aucune variable `=...=` n’a disparu. Si la coche est rouge,
+Chaque PR lance `tools/Validate-Mod.ps1` et `tools/dev.sh check`, qui contrôlent
+notamment les fichiers XML et les variables `=...=`. Si la coche est rouge,
 cliquez sur *Details* pour voir l’erreur, corrigez-la dans la même PR et la
 vérification se relance seule.
 
@@ -91,3 +91,25 @@ Pour lancer le contrôle en local (Windows) :
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\tools\Validate-Mod.ps1
 ```
+
+### Vérifier une traduction sous Linux
+
+Depuis la racine du dépôt, avec Bash, Git et CPython 3.11 ou plus récent :
+
+```bash
+tools/dev.sh check
+```
+
+Le premier lancement télécharge l’export anglais de référence dans
+`.translation-cache/`. Le jeu n’est pas nécessaire. Corrigez les erreurs `NEW`.
+Si votre correction fait disparaître une erreur connue, retirez uniquement la
+ligne signalée `REMOVE FROM BASELINE` dans `tools/check-baseline.jsonl`.
+
+Pour tester en jeu, lancez `tools/dev.sh status` pour vérifier les chemins.
+Si nécessaire, définissez `QUD_DIR` (installation) et `QUD_DATA_DIR` (données
+utilisateur). Jeu fermé, lancez `tools/dev.sh install` (nécessite `rsync`),
+puis `tools/dev.sh run`. Ne copiez pas le dépôt entier dans `Mods`.
+
+Pour repérer les chaînes manquantes, activez `tools/dev.sh debug on` jeu fermé,
+jouez, puis lancez `tools/dev.sh misses`. La commande regroupe les occurrences
+par contexte et identifiant. `tools/dev.sh help` liste les autres commandes.

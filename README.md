@@ -216,6 +216,12 @@ non traduits, ex. « Euch », « Ihr », hérités du modèle de référence).
 
 ---
 
+## Licence
+
+Les contributions originales de ce fork sont disponibles sous [licence MIT](LICENSE).
+Le contenu hérité de [YiffyC/CoQ-fr](https://github.com/YiffyC/CoQ-fr), les textes
+du jeu et les autres éléments tiers restent soumis aux droits de leurs auteurs.
+
 <div align="center">
 <sub>Caves of Qud est un jeu de <a href="https://www.freeholdgames.com/">Freehold Games</a>.
 Ce mod est un projet communautaire non officiel.</sub>
