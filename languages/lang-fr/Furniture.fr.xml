@@ -1755,10 +1755,10 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Kyakukya Monument 1" Load="Merge">
-    <part Name="RulesDescription" Text="Cet objet est un monument à une scène de l’histoire de {{M|Kyakukya}}.&#10;&#10;Sous la lune des scarabées, les gens se sont installés ici pour rassembler des marchandises de passage pour le singe Saad Oboroqoru, et ainsi Kyakukya a été fondée.&#10;"/>
+    <part Name="RulesDescription" Text="Cet objet commémore une scène de l’histoire de {{M|Kyakukya}}.&#10;&#10;Sous la lune des scarabées, des gens s’établirent ici afin de réunir des biens de passage pour le Singe Saad Oboroqoru, et ainsi fut fondée Kyakukya.&#10;"/>
   </object>
   <object Name="Kyakukya Monument 2" Load="Merge">
-    <part Name="RulesDescription" Text="Cet objet est un monument à une scène de l’histoire de {{M|Kyakukya}}.&#10;&#10;En 979, Nuntu, le légendaire singe albino, fatigué de battre des choses à mort, a voyagé vers un endroit enraciné sur la rivière Svy. Là, il a rencontré Kyakukya et ses habitants. Les villageois de Kyakukya ont demandé à Nuntu d’utiliser ses compétences magistrales et de diriger le village.&#10;"/>
+    <part Name="RulesDescription" Text="Cet objet commémore une scène de l’histoire de {{M|Kyakukya}}.&#10;&#10;En 979, Nuntu, le légendaire singe albinos, se lassa de tout assommer à mort et fit route vers un lieu étranglé de racines, au bord de la rivière Svy. Là, il tomba sur Kyakukya et ses habitants. Les villageois de Kyakukya demandèrent à Nuntu de mettre en œuvre ses talents magistraux et de diriger le village.&#10;"/>
   </object>
   <object Name="Yd Village Monument 1" Load="Merge">
     <part Name="RulesDescription" Text="Cet objet commémore une scène de l’histoire du {{M|Domaine libre d’Yd}}.&#10;&#10;Des siècles après l’apogée du Gyre, les svardym Goek, Mak et Geeub rencontrèrent le galgal Mille-Yeux tandis qu’ils languissaient dans une éponge du récif. Ensemble, ils fondèrent le Domaine libre d’Yd pour y passer le restant de leurs jours.&#10;"/>

@@ -2,14 +2,18 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
+using Genkit;
 using HarmonyLib;
+using Qud.API;
 using XRL;
 using XRL.Language;
 using XRL.World;
 using XRL.World.Conversations;
 using XRL.World.Conversations.Parts;
 using XRL.World.Parts;
+using XRL.World.QuestManagers;
 using XRL.World.Text;
+using XRL.World.ZoneParts;
 
 namespace LanguagesOfQudFrench
 {
@@ -157,6 +161,40 @@ namespace LanguagesOfQudFrench
             }
             else french = Translate(route, added);
             if (french != added) builder.Clear().Append(text.Substring(0, start)).Append(french);
+        }
+
+        /// <summary>
+        /// The French of a word that the game writes in a sentence of a table, or the word
+        /// unchanged (<see cref="FrenchRouteRules.TranslateWord"/>). Never throws.
+        /// </summary>
+        public static string TranslateWord(string map, string text)
+        {
+            try
+            {
+                return Active ? Current.Rules.TranslateWord(map, text) : text;
+            }
+            catch (Exception error)
+            {
+                LogOnce(FrenchGrammarData.LogPrefix + "Map " + map + " failed: " + error);
+                return text;
+            }
+        }
+
+        /// <summary>
+        /// A name that the game searches for an English word, followed by the English of what
+        /// it holds (<see cref="FrenchRouteRules.AppendEnglish"/>). Never throws.
+        /// </summary>
+        public static string AppendEnglish(string map, string text)
+        {
+            try
+            {
+                return Active ? Current.Rules.AppendEnglish(map, text) : text;
+            }
+            catch (Exception error)
+            {
+                LogOnce(FrenchGrammarData.LogPrefix + "Map " + map + " failed: " + error);
+                return text;
+            }
         }
 
         /// <summary>The French name of a body part or equipment slot, or the name unchanged.</summary>
@@ -587,6 +625,78 @@ namespace LanguagesOfQudFrench
         }
     }
 
+    /// <summary>
+    /// Murals of the player, engraved at the end of the game:
+    /// PlayerMuralController.updatePlayerMural writes "mural of " and the name of the player,
+    /// where the murals of the sultans take theirs from Strings.fr.xml.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchPlayerMuralPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(PlayerMuralController), "updatePlayerMural",
+                new[] { typeof(List<Location2D>), typeof(JournalAccomplishment), typeof(int) });
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(PlayerMuralController __instance, List<Location2D> __0, int __2)
+        {
+            if (!FrenchRoutes.Active || __0 == null || __2 < 0 || __2 >= __0.Count) return;
+            Zone zone = __instance.ParentObject == null ? null : __instance.ParentObject.CurrentZone;
+            GameObject mural = zone == null ? null : zone.GetCell(__0[__2]).GetFirstObjectWithPart("SultanMural");
+            if (mural != null && mural.Render != null) mural.Render.DisplayName = FrenchRoutes.Translate("Statue", mural.Render.DisplayName);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("PlayerMural", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The end of the game: EndGame.RunCredits writes on the tombstone the sentence that the
+    /// summary screen takes from Strings.fr.xml, under "GameSummary …". The tombstone reads
+    /// the same entries, just before the credits start.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchEndgameTombstonePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(EndgameCredits), "PrepSizes", Type.EmptyTypes);
+            if (method != null) yield return method;
+        }
+
+        public static void Prefix(EndgameCredits __instance)
+        {
+            string context = FrenchRoutes.Active && The.Game != null ? Context() : null;
+            if (context == null || __instance.tombstoneText == null || __instance.tombstoneText.text == null) return;
+            // One of the sentences of the code has two spaces where the table has one.
+            string english = __instance.tombstoneText.text.Trim().Replace("  ", " "), french;
+            if (Strings.TryGetString(context, english, out french)) __instance.tombstoneText.SetText("\n" + french);
+        }
+
+        // In the order of EndGame.RunCredits.
+        private static string Context()
+        {
+            string ending = EndGame.IsBrightsheol ? "Brightsheol"
+                : EndGame.IsMarooned ? "Marooned"
+                : EndGame.IsCovenant ? "Covenant"
+                : EndGame.IsReturn ? (EndGame.IsArkOpened ? "Return OpenArk" : "Return NotOpenArk")
+                : EndGame.IsAccede ? "Accede"
+                : EndGame.IsLaunch ? (EndGame.IsArkOpened ? "Launch ArkOpen " : "Launch ArkNotOpen ")
+                    + (EndGame.IsWithBarathrum ? "WithBarathrum" : "WithoutBarathrum")
+                : null;
+            return ending == null ? null : "GameSummary " + (EndGame.IsUltimate ? "Ultimate " : "NonUltimate ") + ending;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("EndgameTombstone", original, exception);
+        }
+    }
+
     /// <summary>Texts that float above a creature: the ParticleText methods of GameObject.</summary>
     [HarmonyPatch]
     public static class FrenchParticleTextPatch
@@ -709,6 +819,236 @@ namespace LanguagesOfQudFrench
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("BodyPart", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The chronicle of the player: many sentences are written in the code ("You journeyed
+    /// to Red Rock."). The text is saved with the game, so that an entry written before
+    /// this patch stays as it is.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchJournalPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (MethodInfo method in typeof(JournalAPI).GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.DeclaredOnly))
+            {
+                ParameterInfo[] parameters = method.GetParameters();
+                if (method.Name == "AddAccomplishment" && parameters.Length > 0 && parameters[0].ParameterType == typeof(string)) yield return method;
+            }
+        }
+
+        public static void Prefix(ref string __0)
+        {
+            __0 = FrenchRoutes.Translate("Journal", __0);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Journal", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The quest of Pax Klanq, which SpreadPax writes in the code. The game recognizes a
+    /// step by its Target ("Place:Red Rock"), so that the name and the text are free.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchQuestPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo steps = AccessTools.Method(typeof(SpreadPax), "Init", Type.EmptyTypes);
+            if (steps != null) yield return steps;
+            MethodInfo start = AccessTools.Method(typeof(XRLGame), "StartQuest", new[] { typeof(Quest), typeof(string), typeof(string), typeof(string) });
+            if (start != null) yield return start;
+        }
+
+        public static void Prefix(object[] __args)
+        {
+            Quest quest = __args.Length == 0 ? null : __args[0] as Quest;
+            if (quest == null || !(quest.System is SpreadPax)) return;
+            quest.Name = FrenchRoutes.Translate("Quest", quest.Name);
+            quest.Accomplishment = FrenchRoutes.Translate("Quest", quest.Accomplishment);
+            quest.Hagiograph = FrenchRoutes.Translate("Quest", quest.Hagiograph);
+        }
+
+        // The name has the capitals of an English title ("Spread Klanq onto Une Hache"):
+        // a rule reads both lines, and takes the thing from the text.
+        public static void Postfix(object __instance)
+        {
+            SpreadPax quest = __instance as SpreadPax;
+            if (quest == null || quest.Steps == null || !FrenchRoutes.Active) return;
+            foreach (PaxQuestStep step in quest.Steps)
+            {
+                string text = step.Text;
+                if (step.Target.StartsWith("Faction:", StringComparison.Ordinal))
+                {
+                    Faction faction = Factions.GetIfExists(step.Target.Substring("Faction:".Length));
+                    if (faction != null) text = text.Replace(faction.DisplayName, faction.GetFormattedName());
+                }
+                string[] lines = FrenchRoutes.Translate("Quest", step.Name + "\n" + text).Split('\n');
+                if (lines.Length != 2 || lines[1] == text) continue;
+                step.Name = lines[0];
+                step.Text = lines[1];
+            }
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Quest", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The inquiry of Bey Lah: the sentences come from the conversation table, and the game
+    /// puts the English name of a cause in them ("Signs of trade", "violence and craft").
+    /// The same words select the outcome and the reward, so only the sentence is changed.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchInquiryPatch
+    {
+        private const string Map = "inquiry";
+        private static readonly MethodInfo Circumstance = AccessTools.PropertyGetter(typeof(IKithAndKinPart), "CircumstanceInfluence");
+        private static readonly MethodInfo Motive = AccessTools.PropertyGetter(typeof(IKithAndKinPart), "MotiveInfluence");
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            if (Circumstance == null || Motive == null) yield break;
+            foreach (Type part in new[] { typeof(KithAndKinMotive), typeof(KithAndKinAccusation), typeof(KithAndKinFinale) })
+            {
+                MethodInfo method = AccessTools.DeclaredMethod(part, "HandleEvent", new[] { typeof(PrepareTextEvent) });
+                if (method != null) yield return method;
+            }
+        }
+
+        // KithAndKinMotive writes the word in the text itself: the French goes there first.
+        public static void Prefix(IKithAndKinPart __instance, PrepareTextEvent __0)
+        {
+            if (FrenchRoutes.Active && __instance is KithAndKinMotive)
+                __0.Text.Replace("=circumstance.influence=", Cause(Circumstance, __instance));
+        }
+
+        // The two others give the words as arguments, which may be given again.
+        public static void Postfix(IKithAndKinPart __instance, PrepareTextEvent __0)
+        {
+            if (!FrenchRoutes.Active || __instance is KithAndKinMotive) return;
+            string circumstance = Cause(Circumstance, __instance), motive = Cause(Motive, __instance);
+            __0.Replace.SetArgument("allInfluence", circumstance == motive ? motive : circumstance + " et de " + motive);
+            __0.Replace.SetArgument("motiveInfluence", motive);
+        }
+
+        private static string Cause(MethodInfo getter, IKithAndKinPart part)
+        {
+            return FrenchRoutes.TranslateWord(Map, (string)getter.Invoke(part, null));
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Inquiry", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// After the inquiry of Bey Lah, HindrenQuestOutcome names Eskhind "Hindriarch Esk" and
+    /// gives the culprit the title "Hindren Pariah". Both are saved with the creature.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchInquiryOutcomePatch
+    {
+        private const string Map = "inquiry";
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo leader = AccessTools.Method(typeof(HindrenQuestOutcome), "KehIsReplacedByEskhind", Type.EmptyTypes);
+            if (leader != null) yield return leader;
+            MethodInfo exile = AccessTools.Method(typeof(HindrenQuestOutcome), "Exile", new[] { typeof(GameObject), typeof(GlobalLocation) });
+            if (exile != null) yield return exile;
+        }
+
+        public static void Postfix(object[] __args)
+        {
+            if (!FrenchRoutes.Active) return;
+            if (__args.Length == 0)
+            {
+                Zone zone = KithAndKinGameState.Instance == null ? null : KithAndKinGameState.Instance.getBeyLahZone();
+                GameObject leader = zone == null ? null : zone.FindObject("Eskhind");
+                if (leader != null) leader.DisplayName = FrenchRoutes.TranslateWord(Map, "Hindriarch Esk");
+                return;
+            }
+            SocialRoles roles = ((GameObject)__args[0]).GetPart<SocialRoles>();
+            if (roles != null && roles.Roles != null)
+                roles.Roles = roles.Roles.Replace("Hindren Pariah", FrenchRoutes.TranslateWord(Map, "Hindren Pariah"));
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("InquiryOutcome", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Places that the game recognizes by their displayed name. ZoneManager.SetActiveZone
+    /// writes a journal entry the first time that the player enters a zone whose name holds
+    /// "Asphalt Mines", and SpreadPax.Check completes a step of the quest of Pax Klanq in the
+    /// same way: with a French name, neither ever happens.
+    ///
+    /// Both read the name from WorldFactory.ZoneDisplayName. While one of them runs, the name
+    /// is followed by the English of the places it holds (map "zone-name" of ROUTES/maps.tsv).
+    /// The other callers, which display the name, get it unchanged.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchZoneSearchPatch
+    {
+        // How many searches are running on this thread: a zone may be entered from another.
+        [ThreadStatic]
+        private static int depth;
+
+        public static bool Searching { get { return depth > 0; } }
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo enter = AccessTools.Method(typeof(ZoneManager), "SetActiveZone", new[] { typeof(Zone) });
+            if (enter != null) yield return enter;
+            MethodInfo quest = AccessTools.Method(typeof(SpreadPax), "Check", Type.EmptyTypes);
+            if (quest != null) yield return quest;
+        }
+
+        public static void Prefix()
+        {
+            depth++;
+        }
+
+        // A finalizer runs even when the method throws.
+        public static void Finalizer()
+        {
+            if (depth > 0) depth--;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("ZoneSearch", original, exception);
+        }
+    }
+
+    [HarmonyPatch]
+    public static class FrenchZoneNamePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(WorldFactory), "ZoneDisplayName", new[] { typeof(string) });
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (FrenchZoneSearchPatch.Searching) __result = FrenchRoutes.AppendEnglish("zone-name", __result);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("ZoneName", original, exception);
         }
     }
 }

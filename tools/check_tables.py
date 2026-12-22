@@ -57,6 +57,8 @@ FRENCH_POSTPROCESSORS = re.compile(r"\|(?:le|de|au|bodypart|category)(?=[|=])")
 # ("=note.text|initLowerIfArticle|de="): left out of the comparison on both sides.
 TITLE_CAPITALS = re.compile(r"\|(?:title|titleCaseWithArticle|initLowerIfArticle)(?=[|=])", re.IGNORECASE)
 TOKEN_RULES = load_rules()
+# What a character does while speaking: "*shakes =pronouns.possessive= head*".
+GESTURE = re.compile(r"\*[^*]+\*")
 # Read by the French language provider. The game looks the attribute up under this
 # exact name, so another spelling ("Gender") or another value is ignored in game.
 GENDER = re.compile(r"/xtagGrammar\[\]#\d+/@(gender)$", re.I)
@@ -184,7 +186,8 @@ def stray_delimiter(text):
 
 def check_tokens(source, value, location, findings):
     tokens = source_tokens(value)
-    missing, extra = token_difference(ident_tokens(source), tokens, TOKEN_RULES)
+    gestures = [token for gesture in GESTURE.findall(source) for token in ident_tokens(gesture)]
+    missing, extra = token_difference(ident_tokens(source), tokens, TOKEN_RULES, gestures)
     if missing or extra:
         findings["T1"].append({**location, "missing": missing, "extra": extra})
     elif tokens and stray_delimiter(value) and not stray_delimiter(source):

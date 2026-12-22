@@ -26,7 +26,6 @@
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=MimicandMadpole]#1/page[]#2/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=MimicandMadpole]#1/page[]#3/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=NachamsRibbon]#1/page[]#1/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=Sonnet]#1/page[]#1/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=VaamsLens]#1/page[]#1/text()"}
 {"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=BasePaxKlanq]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=Dadogom]#1/part[Name=Description]#1/@Short"}

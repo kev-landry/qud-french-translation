@@ -46,11 +46,11 @@ procéduraux.
 
 | | |
 |---|---|
-| 📚 **Tables de langue** | 44 fichiers XML : objets, créatures, compétences, mutations, quêtes, interface, options, causes de mort… |
-| 💬 **Dialogues** | Plus de 4 500 répliques, retravaillées pour sonner naturel en français |
+| 📚 **Tables de langue** | 44 fichiers XML : objets, créatures, compétences, mutations, quêtes, interface, options, dégâts et causes de mort… |
+| 💬 **Dialogues** | Plus de 4 500 répliques. 108 conversations sur 207 sont réécrites, avec une voix par personnage ; les autres sont encore une traduction automatique |
 | 📜 **Chroniques procédurales** | Les 5 765 fragments de l'histoire des sultans (`HistorySpice`) |
-| ⚔️ **Messages générés par le code** | 108 règles pour le combat, les menus, les repères… |
-| 🔤 **Grammaire** | Genres, articles et accords dynamiques gérés autant que possible |
+| ⚔️ **Messages générés par le code** | 141 règles pour le combat, les menus, le commerce, les capacités, les repères… |
+| 🔤 **Grammaire** | Articles, genres, pluriels, conjugaison et ordre des adjectifs calculés en français pour les noms que le jeu insère |
 | 📖 **Terminologie** | Un [glossaire](translations/glossary.json) commun pour les termes propres à Qud |
 
 ---
@@ -90,7 +90,7 @@ Rien n'est accepté sans relecture.
 - conserver `Lang="fr"` et `Encoding="utf-8"` à la racine des tables ;
 - ne pas traduire les syllabes `prefix`, `infix` et `postfix` de `Naming`, qui servent
   à fabriquer les noms propres procéduraux ;
-- le joueur est vouvoyé ;
+- l’interface et la narration vouvoient le joueur ; un personnage garde le même registre dans toutes ses répliques ;
 - écrire l'apostrophe typographique `’` dans le texte affiché, et une espace avant
   `? ! : ;` (`tools/dev.sh typography --fix` le fait pour vous) ;
 - respecter la terminologie de [`translations/glossary.json`](translations/glossary.json).

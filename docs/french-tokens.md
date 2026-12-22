@@ -5,9 +5,10 @@ The game writes its messages with tokens between equal signs: `=subject.the.name
 tokens that carry grammar, so that they follow French rules. This page lists what a
 translator writes in the tables and what the game shows.
 
-The code is in `languages/lang-fr/CODE/` (`VerbReplacers.fr.cs`,
-`PluralReplacers.fr.cs`, `PossessiveReplacers.fr.cs`, `VariableReplacers.fr.cs`)
-and the word lists in `languages/lang-fr/GRAMMAR/`. Names and articles are
+The code is in `languages/lang-fr/CODE/`: one `…Replacers.fr.cs` file per family of
+tokens (`Verb`, `Plural`, `Possessive`, `Article`, `Demonstrative`, `BodyPart`,
+`PersonTerm`, `Faction`, `Place`, `Liquid`), and `VariableReplacers.fr.cs` for `|de`,
+`|au` and `|le`. The word lists are in `languages/lang-fr/GRAMMAR/`. Names and articles are
 described in [object-names.md](object-names.md).
 
 In the examples, "the snapjaw" is *le claquemâchoire* (masculine), Iseppa is a
@@ -181,6 +182,9 @@ masculine. `|le` is for singular nouns.
 A number takes no article, whether it comes from `|article` or from
 `=chance.a.number=`: write `=chance.a.number=% de chances`.
 
+The name of a liquid (`=item.liquid.name=`) has no article either: *eau salée*. After a
+quantity, write `un dram =item.liquid.name|de=`, which gives *un dram d’eau salée*.
+
 ## This and that
 
 `=object.this=`, `=object.that=` and their longer names (`indicativeProximal`,
@@ -343,6 +347,10 @@ accept the differences listed in `tools/token-equivalences.json`:
 - `=...reflexive=` may be left out: English needs it after a verb (*make yourself useful*),
   the French verb has its own pronoun (*rendez-vous utile*). Keep it only where the
   sentence insists (*Allez y jeter un œil vous-même*);
+- `=pronouns.possessive=` may be left out of a gesture, which English writes between
+  asterisks: `*secoue la tête*` for `*shakes =pronouns.possessive= head*`;
+- `=player.formalAddressTerm=` may be added, with `|le` or not, where English writes
+  *friend*: `Que l’eau te garde, =player.formalAddressTerm|le=`;
 - `=ifplayerplural:vous:te=` may be added for a speaker who says *tu* to a player alone
   and *vous* to several (the mopango), where English does not say *you*:
   `Que l’eau =ifplayerplural:vous:te= garde` for *Live and drink*;
@@ -363,7 +371,7 @@ What the French tokens do not handle yet, so that a translator knows when to
 write around them:
 
 - Present tense only (see *Limits* under *Verbs*).
-- 469 bare possessives in the tables have no form parameter and give the
+- About 380 values of the tables hold a bare possessive without a form, which gives the
   possessor's own word (*sa* for a female possessor, whatever the noun);
   `translations/todo/possessives.jsonl` lists them.
 - A creature's name does not agree with its sex: a female hunter is still
@@ -375,11 +383,16 @@ write around them:
   ensanglantée*). See *What the game adds to a name* in [object names](object-names.md).
 - When the game gives a word without its gender (`=coinflip.if:the =`,
   `=useArticle.if:the=`), no French article fits every case.
-- The possessive of a name (`=object.the.name's=`) keeps the English form (*le
-  fouilleur's charge*): write around it where the check allows it.
+- The possessive of a name (`=object.the.name's=`, `|'s`) keeps the English form (*le
+  fouilleur's charge*). The check refuses `|de` in its place, because the player would
+  read *la charge de vous*.
+- An adjective drawn at random from a list of `HistorySpice.jsonc` does not agree with
+  its noun: those lists only hold adjectives with one form for both genders.
+- `=n.cardinal.no=` before a hard-coded noun is masculine (*aucun pénalité*): write
+  `=n.cardinal.no.things:pénalité=`, which agrees.
 - A few names and reasons are written in the game's code without a table or a route:
-  *mural of* (`PlayerMuralController`), *defending their village* (`VillageCoda`), *space
-  inverter* (`SwapOnHit`), the quest steps of `SpreadPax`, the tag *Loved by* of a
-  conversation choice (`RequireReputation`).
+  *defending their village* (`VillageCoda`), *space inverter* (`SwapOnHit`), the quest
+  steps of `SpreadPax`, and about 45 entries of the player's chronicle (*You journeyed to
+  Red Rock.*) that reach `JournalAPI.AddAccomplishment` without a table.
 - A pronoun set made by the player whose possessive is not a French determiner is
   shown as it is.

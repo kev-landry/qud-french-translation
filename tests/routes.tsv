@@ -248,6 +248,8 @@ ChoiceTag	{{K|[begin water ritual; {{r|1}} dram of huile]}}	{{K|[commencer le ri
 ChoiceTag	{{g|[begin water ritual; {{C|1}} dram of {{B|eau douce}}]}}	{{g|[commencer le rituel de l’eau ; {{C|1}} dram d’{{B|eau douce}}]}}	choice-water-ritual	code:WaterRitualBegin.cs:52
 ChoiceTag	{{R|[Fight]}}	{{R|[Combattre]}}	choice-label	code:StartFight.cs:20
 ChoiceTag	{{W|[Accept Quest - level-based reward]}}	{{W|[Accepter la quête - récompense selon le niveau]}}	choice-label	code:QuestHandler.cs:79
+ChoiceTag	{{M|[greater victory]}}	{{M|[victoire majeure]}}	choice-label	code:EndGame.cs:144
+ChoiceTag	{{M|[victory]}}	{{M|[victoire]}}	choice-label	code:EndGame.cs:144
 ChoiceTag	{{g|[learn to cook {{W|Ragoût de Joppa}}: {{C|-50}} reputation]}}	{{g|[apprendre une recette, {{W|Ragoût de Joppa}} : {{C|-50}} de réputation]}}	choice-learn-recipe	code:WaterRitualCookingRecipe.cs:130
 ChoiceTag	{{g|[gain {{C|70}} {{W|skill points}}: {{C|-50}} reputation]}}	{{g|[obtenir {{C|70}} {{W|points de compétence}} : {{C|-50}} de réputation]}}	choice-skill-points	code:WaterRitualSkillPoint.cs:41
 ChoiceTag	{{g|[gain {{M|Carapace}}: {{C|-100}} reputation]}}	{{g|[obtenir {{M|Carapace}} : {{C|-100}} de réputation]}}	choice-gain	code:WaterRitualGainMutation.cs:87
@@ -261,6 +263,8 @@ Statue	marble statue of un fouilleur	statue de marbre d’un fouilleur	statue-na
 Statue	wood carving of Mehmet	sculpture de bois de Mehmet	statue-name	code:RandomStatue.cs:43
 Statue	This statue worked from stone intricately depicts Ataramern:	Cette statue de pierre représente Ataramern dans les moindres détails :	statue-description	log:2026-12-22
 Statue	This carving worked from wood intricately depicts un fouilleur:	Cette sculpture de bois représente un fouilleur dans les moindres détails :	statue-description	code:RandomStatue.cs:55
+Statue	mural of Iseppa	fresque d’Iseppa	mural-name	code:PlayerMuralController.cs:391
+Statue	mural of {{Y|Mehmet}}	fresque de {{Y|Mehmet}}	mural-name	code:PlayerMuralController.cs:391
 ScreenTitle	TRADE	ÉCHANGE	screen-trade	screen:2026-12-22
 Ability	Tinker Turret  [3 remaining]	Bricoler une tourelle [reste 3]	ability-turret	code:TurretTinker.cs:225
 Ability	Clone [2 left]	Cloner [reste 2]	ability-clone	code:Cloneling.cs:164
@@ -277,3 +281,44 @@ MessageLog	Somebody rifles through les déchets to their ouest.	Quelqu’un foui
 MessageLog	Le {{B|{{B|mouillé}} ramasseur mécanimiste}} rifles through le {{B|{{B|mouillé}} déchets}}.	Le {{B|{{B|mouillé}} ramasseur mécanimiste}} fouille le {{B|{{B|mouillé}} déchets}}.	rifle	log:2026-12-22
 Popup	Rifling through les déchets, vous piece together clues and determine the location of:\n\nun repaire	En fouillant les déchets, vous recoupez des indices et découvrez l’emplacement de ceci :\n\nun repaire	rifle-place	code:Garbage.cs:157
 Popup	Rifling through les déchets, you piece together clues and arrive at the following conclusion:\n\nJoppa est un village.	En fouillant les déchets, vous recoupez des indices et arrivez à cette conclusion :\n\nJoppa est un village.	rifle-conclusion	code:Garbage.cs:162
+
+# --- The inquiry of Bey Lah
+Popup	In return for your service, you receive:\n\nune {{K|dague en carbure}}\nune {{K|dague en carbure}}	En échange de vos services, vous recevez :\n\nune {{K|dague en carbure}}\nune {{K|dague en carbure}}	inquiry-reward	code:KithAndKinFinale.cs:317
+Popup	In return for your service, you receive:\n\nplastron en carbure\nfailed energy relay x1\nfried processing core x1\ncracked robotics housing x2\n	En échange de vos services, vous recevez :\n\nplastron en carbure\nrelais d’énergie défaillant x1\nnoyau de calcul grillé x1\nboîtier robotique fêlé x2	inquiry-reward-scrap	code:KithAndKinFinale.cs:334
+Popup	In return for your service, you receive:\n\nplastron en carbure\nfailed energy relay x1\nfried processing core x1\ncracked robotics housing x2\ndisque de données : {{C|plastron}}	En échange de vos services, vous recevez :\n\nplastron en carbure\nrelais d’énergie défaillant x1\nnoyau de calcul grillé x1\nboîtier robotique fêlé x2\ndisque de données : {{C|plastron}}	inquiry-reward-scrap	code:KithAndKinFinale.cs:334
+Popup	Choose a reward	Choisissez une récompense	choose-reward	code:ConversationsAPI.cs:258
+
+# --- The chronicle of the player and the quest of Pax Klanq
+Journal	You journeyed to Red Rock.	Vous avez voyagé jusqu’à Red Rock.	journal-journey	code:ZoneManager.cs:1847
+Journal	You journeyed to the Six Day Stilt.	Vous avez voyagé jusqu’au Six Day Stilt.	journal-journey	code:ZoneManager.cs:1841
+Journal	You journeyed to a rusted archway.	Vous avez voyagé jusqu’à une arche rouillée.	journal-journey	code:ZoneManager.cs:1853
+Journal	You journeyed to the Tunnels of Ur.	Vous avez voyagé jusqu’aux tunnels d’Ur.	journal-journey	code:ZoneManager.cs:1898
+Journal	You stopped calling a location 'Le Trou' and start calling it 'Chez moi'.	Un lieu que vous appeliez « Le Trou » porte désormais pour vous le nom de « Chez moi ».	journal-rename-place	code:JournalScreen.cs:650
+Journal	You started calling a location 'Chez moi'.	Vous avez donné à un lieu le nom de « Chez moi ».	journal-name-place	code:JournalScreen.cs:655
+Journal	You started calling un tigre à fourrure by the name 'Ombre'.	Vous avez pris l’habitude d’appeler un tigre à fourrure « Ombre ».	journal-nickname	code:GameObject.cs:15599
+Journal	You named votre dague 'Crève-cœur'.	Vous avez nommé votre dague « Crève-cœur ».	journal-name-item	code:ItemNaming.cs:586
+Journal	In sacred ritual you shared your {{B|eau}} with Mehmet.	Lors d’un rituel sacré, vous avez partagé votre {{B|eau}} avec Mehmet.	journal-water-ritual	code:WaterRitual.cs:139
+Journal	To the dismay of fungi everywhere, you cured the Pax Klanq infection on your bras gauche.	Au grand désarroi des champignons du monde entier, vous avez guéri l’infection de Pax Klanq sur votre bras gauche.	journal-klanq-cure	code:SpreadPax.cs:284
+Journal	You contracted klanq on your main gauche, endearing vous-même to fungi across Qud.	Vous avez contracté klanq sur votre main gauche, ce qui vous a valu l’affection des champignons de tout Qud.	journal-klanq	code:PaxInfectLimb.cs:115
+Journal	You woke from a long, convincing dream and returned to your life as the fermier Tam.	Au sortir d’un long rêve convaincant, vous avez repris votre vie : fermier Tam.	journal-dream	code:DeepDream.cs:258
+Journal	Your larva gestated and you gained the Ailes mutation.	Votre larve est arrivée à terme et vous avez acquis la mutation Ailes.	journal-larva	code:MutationInfection.cs:109
+Journal	Your genome destabilized and you gained the Ailes mutation.	Votre génome s’est déstabilisé et vous avez acquis la mutation Ailes.	journal-genome	code:StatusScreen.cs:731
+Journal	You convinced un fouilleur to join your cause.	Vous avez convaincu un fouilleur de rejoindre votre cause.	journal-convinced	code:Proselytized.cs:104
+Journal	You rebuked un automate into submission.	À force de réprimandes, vous avez soumis un automate.	journal-rebuked	code:Rebuked.cs:95
+Journal	You imbued une chaise with life. Why?	Vous avez donné vie à une chaise. Pourquoi ?	journal-animated	code:AnimatorSpray.cs:89
+Journal	You slew le chasseur and encoded their psyche's psionic bits on the holographic boundary of your own psyche.	Vous avez tué le chasseur et encodé les bits psioniques de sa psyché sur la frontière holographique de la vôtre.	journal-psyche-kept	code:AbsorbablePsyche.cs:72
+Journal	You slew le chasseur and watched their psyche radiate into nothingness.	Vous avez tué le chasseur et regardé sa psyché se dissiper dans le néant.	journal-psyche-lost	code:AbsorbablePsyche.cs:78
+Journal	You slew le chasseur.	Vous avez tué le chasseur.	journal-slew	code:AbsorbablePsyche.cs:83
+Journal	You ate une araignée confite.	Vous avez mangé une araignée confite.	journal-ate	code:StatOnEat.cs:41
+Journal	You read {{W|Disquisition sur la maladie du mimétique}}.	Vous avez lu {{W|Disquisition sur la maladie du mimétique}}.	journal-read	code:Book.cs:59
+Journal	You recovered the historic relic, {{M|Lame d’Uumasp}}.	Vous avez retrouvé une relique historique : {{M|Lame d’Uumasp}}.	journal-relic	code:LocateRelicQuestManager.cs:64
+Journal	On the 5 of Iyur Ut, vous êtes mort de soif.	Le 5 d’Iyur Ut, vous êtes mort de soif.	journal-death	code:GameObject.cs:15762
+Journal	You crossed into Brightsheol.	Vous avez franchi le seuil de Brightsheol.	journal-fixed	code:ThinWorld.cs:73
+Journal	Vous avez visité le village de Tam.	Vous avez visité le village de Tam.	-	code:VillageSurface.cs:83
+Quest	Spread Klanq around Qud in 4 Ways of Your Choosing	Répandre Klanq dans Qud de 4 façons de votre choix	klanq-quest	code:SpreadPax.cs:52
+Quest	Spread Klanq Deep in the Earth\nPuff Klanq spores at a depth of at least 20 levels.	Répandre Klanq dans les profondeurs de la terre\nSoufflez des spores de Klanq à au moins 20 niveaux de profondeur.	klanq-deep	code:SpreadPax.cs:171
+Quest	Spread Klanq to Antilopes\nPuff Klanq spores on a sentient member of the les antilopes faction.	Répandre Klanq chez les antilopes\nSoufflez des spores de Klanq sur un être doué de raison de la faction des antilopes.	klanq-faction	code:SpreadPax.cs:180
+Quest	Spread Klanq onto Une Hache\nPuff Klanq spores onto une hache	Répandre Klanq sur une hache\nSoufflez des spores de Klanq sur une hache.	klanq-item	code:SpreadPax.cs:190
+Quest	Spread Klanq at the Rust Wells\nPuff Klanq spores in the vicinity of the Rust Wells.	Répandre Klanq aux puits de rouille\nSoufflez des spores de Klanq aux environs des puits de rouille.	klanq-place	code:SpreadPax.cs:207
+Quest	Spread Klanq in Omonporch\nPuff Klanq spores in the vicinity of Omonporch.	Répandre Klanq à Omonporch\nSoufflez des spores de Klanq aux environs d’Omonporch.	klanq-place	code:SpreadPax.cs:207
+Quest	Bless the 5 of Iyur Ut, when =name= cemented a historic alliance with the godhead Klanq and the two became one! Together the being known as Klanq-=name= puffed the Royal Vapor into every nook and crevice of Qud.	Béni soit le 5 d’Iyur Ut, quand =name= scella une alliance historique avec la déité Klanq et que les deux ne firent plus qu’un ! Ensemble, l’être connu sous le nom de Klanq-=name= souffla la Vapeur royale dans les moindres recoins de Qud.	klanq-gospel	code:SpreadPax.cs:246

@@ -37,6 +37,7 @@ def load_rules(path=RULES_FILE):
         "free_postprocessors": {"|" + key for key in data["free_postprocessors"]},
         "addable": [key.split(".") for key in data["addable"]],
         "droppable": [key.split(".") for key in data["droppable"]],
+        "droppable_in_gestures": [key.split(".") for key in data["droppable_in_gestures"]],
         "substitutions": [(_subject_pattern(source), french) for source, french in data["substitutions"]],
     }
 
@@ -122,11 +123,12 @@ def canonical(token, rules):
     return "=" + name + "".join(segments) + "="
 
 
-def token_difference(source, target, rules):
+def token_difference(source, target, rules, gestures=()):
     """Tokens missing from a translation and tokens it adds, as two sorted lists.
 
     Both arguments are lists of canonical tokens. The additions, omissions and
-    substitutions that token-equivalences.json allows are not reported.
+    substitutions that token-equivalences.json allows are not reported. gestures lists
+    the tokens of the source that are written in a gesture (*shakes his head*).
     """
     missing = Counter(source) - Counter(target)
     extra = Counter(target) - Counter(source)
@@ -137,6 +139,7 @@ def token_difference(source, target, rules):
                 extra[french.replace("{x}", match.group(1))] -= 1
                 missing[token] -= 1
                 break
+    missing -= Counter(token for token in gestures if _is_listed(token, rules["droppable_in_gestures"]))
     lost = [token for token in missing.elements() if not _is_listed(token, rules["droppable"])]
     kept = [token for token in extra.elements() if not _is_listed(token, rules["addable"])]
     return sorted(lost), sorted(kept)

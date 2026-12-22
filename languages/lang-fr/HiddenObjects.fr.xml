@@ -888,17 +888,17 @@
   </object>
   <object Name="Barathrum Hologram" Load="Merge">
     <part Name="Render" DisplayName="hologramme de Barathrum"/>
-    <part Name="Description" Short="Le jeune urshiib, avec son visage lumineux et ses plumes courtes, coupe même une toile de lumière fragile, ses épaules sont attirées vers le fond avec un nouvel objectif, et ses yeux percutent le premier plan avec une précision laser."/>
+    <part Name="Description" Short="Le visage lumineux et la crinière de courts piquants du jeune urshiib percent même une toile de lumière effilochée. Ses épaules sont rejetées en arrière, pleines d’un dessein neuf, et ses yeux transpercent le premier plan avec la précision d’un laser."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Archon Hologram" Load="Merge">
     <part Name="Render" DisplayName="hologramme d’ordinateur principal d’archonte"/>
-    <part Name="Description" Short="Une représentation cohérente de l’énergie explosive de l’univers embouteillée dans un ampoule protégée et pistonnée dans une intelligence vaste et bordée. Les grands archons machiniques des Dévoreurs se sont fissurés dans leurs oracula, et, avec des bétyles comme des doigts, ils ont taillé le monde éveillé."/>
+    <part Name="Description" Short="Une image prend forme : l’énergie explosive de l’univers, mise en bouteille dans un bulbe blindé et refoulée par piston dans une intelligence vaste et tranchante. De là, les grands archontes machiniques des Dévoreurs se scindèrent dans leurs oracula et, avec des bétyles pour doigts, façonnèrent au tour le monde éveillé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Rebekah Hologram" Load="Merge">
     <part Name="Render" DisplayName="hologramme de Rebekah"/>
-    <part Name="Description" Short="La robe coule sur de petites épaules, et un voile latéral donne une forme glissante à un visage incliné à l’angle de l’anonymat. Enfin, libérée de la dentelle de son manchon, une main est mouillée comme une lampe sorcière, et brille en équité."/>
+    <part Name="Description" Short="La robe ruisselle sur de petites épaules, et un voile de biais prête une forme vacillante à un visage incliné à l’angle de l’anonymat. Enfin libérée de la dentelle de sa manchette, une main se pare de poussières de lumière, comme une lampe de sorcier, et resplendit de beauté."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Resheph Hologram" Load="Merge">
@@ -1013,9 +1013,9 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Spoken Ionic" Load="Merge">
-    <part Name="Render" DisplayName="{{zetachrome|paroles ioniques du cœur}}"/>
-    <part Name="Description" Short="D’après le tronc et les branches de l’arbre, on peut en déduire une disposition stellaire trop complexe pour la naissance naturelle d’étoiles. =pronouns.Possessive= Les rubans lancent la lumière comme du verre et dansent dans l’air vieilli, étranges éclaboussures d’une civilisation dépourvue de familiarité. =pronouns.possessive= l’étang étranger, le visiteur boit de l’eau fraîche dans une performance confuse."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="{{zetachrome|ionique parlé à travers cœur de covalence}}"/>
+    <part Name="Description" Short="À la cambrure des rameaux et du tronc de l’arbre, vous déduisez, pour son lieu d’origine, un agencement stellaire d’une géométrie trop complexe pour une naissance naturelle d’étoiles. =pronouns.Possessive:pl= rubans renvoient la lumière comme du verre et dansent sur l’air vicié, étranges fanions d’une civilisation dépouillée de toute familiarité. Ici, au bord de =pronouns.possessive:m= étang étranger, l’être en visite sirote l’eau fraîche par la racine, en une performance déconcertante."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Coda Player Statue" Load="Merge">
     <part Name="Render" DisplayName="statue du joueur"/>
@@ -1159,8 +1159,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fool of the Gyre" Load="Merge">
-    <part Name="Render" DisplayName="fou de la Gyre"/>
-    <part Name="Description" Short="Une figure élancée dans des vêtements de mille ans prance, et les petites cloches de péage suspendues à =pronouns.possessive= archère résonnent et tintent. Attendre tous ou aucun, seul de =pronouns.possessive= ordre désert, =pronouns.subjective= =verb:parler:afterpronoun= avec le privilège d’un imbécile dans le sous-texte d’une réalité plus riche."/>
+    <part Name="Render" DisplayName="fou du Gyre"/>
+    <part Name="Description" Short="Une silhouette svelte, en habit bariolé vieux de mille ans, caracole, et les clochettes qui sonnent le glas au bord de =pronouns.possessive:m= bonnet en arceau font ding et dong. Dans l’attente de tous ou de personne, vestige de =pronouns.possessive:m= ordre déserté, =pronouns.subjective= =verb:parler:afterpronoun=, avec le privilège du fou, dans le sous-texte d’une réalité plus riche."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Hologram Locket" Load="Merge">
@@ -1180,12 +1180,12 @@
   </object>
   <object Name="LoveAndFearCompleted" Load="Merge">
     <part Name="Render" DisplayName="{{W|Récit d’amour à Bey Lah}}"/>
-    <part Name="Description" Short="Plusieurs feuilles de parchemin déchirées et tachées par l’âge sont liées les unes aux autres par une sorte de colle."/>
+    <part Name="Description" Short="Plusieurs feuilles de parchemin en lambeaux, tachées par l’âge, sont liées entre elles dans la marge par une sorte de colle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="LoveAndFearUncompleted" Load="Merge">
     <part Name="Render" DisplayName="{{W|Récit de peur à Bey Lah}}"/>
-    <part Name="Description" Short="Plusieurs feuilles de parchemin déchirées et tachées par l’âge sont liées les unes aux autres par une sorte de colle."/>
+    <part Name="Description" Short="Plusieurs feuilles de parchemin en lambeaux, tachées par l’âge, sont liées entre elles dans la marge par une sorte de colle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Antelopes" Load="Merge">

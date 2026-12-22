@@ -4017,12 +4017,12 @@
       "démanteler"
     ],
     "lovesick=": [
-      "=text|removeLastPeriod=Mais quel était le but ?",
-      "=text= Mais c’est vrai . =lover.refname:withDefiniteArticle:long:withTitles= Je t’aimais pas, alors quoi importe ?",
-      "Alors que ton cœur se desséchait, =text|initLower=",
-      "=text= Tu l’as fait pour =lover.refname:withDefiniteArticle:long:withTitles=Tu as fait tout ça pour =lover.refname:withDefiniteArticle=.",
+      "=text|removeLastPeriod=, mais à quoi bon ?",
+      "=text= Mais =lover.refname:withDefiniteArticle:long:withTitles= ne vous aimait pas, alors quelle importance ?",
+      "Tandis que votre cœur se desséchait, =text|initLower=",
+      "=text= Vous l’avez fait pour =lover.refname:withDefiniteArticle:long:withTitles=. Vous avez tout fait pour =lover.refname:withDefiniteArticle=.",
       "=text.stutterize:{{emote|*sob*}}=",
-      "=text|removeLastPeriod= et tout le temps que tu pleurais."
+      "=text|removeLastPeriod=, et vous avez pleuré tout du long."
     ],
     "textFilters": {
       "angry=": [

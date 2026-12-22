@@ -467,7 +467,7 @@
     <tag Name="Postfix" Value="Il est sculpté en relief avec différents types de muses."/>
   </object>
   <object Name="Data_Asterisk_YdFreehold" Load="Merge">
-    <tag Name="DisplayName" Value="Yd Freehold"/>
+    <tag Name="DisplayName" Value="Domaine libre d’Yd"/>
     <tag Name="Postfix" Value="Il est sculpté en relief avec des figures de svardym sautant des rayons vers le centre."/>
   </object>
   <object Name="Data_Asterisk_SixDayStilt" Load="Merge">

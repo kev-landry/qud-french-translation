@@ -1806,8 +1806,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ape Fur Cloak" Load="Merge">
-    <part Name="Render" DisplayName="couverture en {{Y|fourrure de singe}}"/>
-    <part Name="Description" Short="La fourrure douce est coupée de la peau d’alabaster d’un singe albino en une couverture à épaules larges."/>
+    <part Name="Render" DisplayName="cape en {{Y|fourrure de singe}}"/>
+    <part Name="Description" Short="Une fourrure douce, coupée dans la peau d’albâtre d’un singe albinos, forme une cape aux larges épaules."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Portable Beehive" Load="Merge">
@@ -1848,7 +1848,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Banner of the Holy Rhombus" Load="Merge">
-    <part Name="Render" DisplayName="bannière de la {{r|Saint Rhombus}}"/>
+    <part Name="Render" DisplayName="bannière du {{r|saint losange}}"/>
     <part Name="Description" Short="L’air circule et les feuilles respirent, les bords du diamant rouge se resserrent et s’allongent, le sang circule dans les artères du temps et dans les tissus de la nouvelle chair."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1908,7 +1908,7 @@
   </object>
   <object Name="Gentling Collar" Load="Merge">
     <part Name="Render" DisplayName="collier d’apaisement"/>
-    <part Name="Description" Short="Dans le papier de laine et l’acrylique, la douleur de l’expérience est apaisée dans le cône de l’enfant uniforme. Les pinces artérielles se détachent de la surface intérieure. Le cône est fixé par une chaîne de cuivre, ornée de perles de verre, et marquée sur le sommet avec le Saint Rhombus, un signe du prix de l’innocence."/>
+    <part Name="Description" Short="Dans le papier de laine et l’acrylique, la douleur de l’expérience est apaisée dans le cône de l’enfant uniforme. Les pinces artérielles se détachent de la surface intérieure. Le cône est fixé par une chaîne de cuivre, ornée de perles de verre, et marquée sur le sommet avec le saint losange, un signe du prix de l’innocence."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Leather Cap" Load="Merge">
@@ -1943,7 +1943,7 @@
   </object>
   <object Name="Ape Fur Hat" Load="Merge">
     <part Name="Render" DisplayName="chapeau en {{Y|fourrure de singe}}"/>
-    <part Name="Description" Short="La fourrure douce est coupée de la peau d’alabaster d’un singe albino pour former un tam avec des bouchons d’oreille."/>
+    <part Name="Description" Short="Une fourrure douce, coupée dans la peau d’albâtre d’un singe albinos, forme un béret à oreillettes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Square Cap" Load="Merge">
@@ -2061,7 +2061,7 @@
   </object>
   <object Name="Gentling Mask" Load="Merge">
     <part Name="Render" DisplayName="masque doux"/>
-    <part Name="Description" Short="Dans le papier de laine et l’acrylique, la douleur de l’expérience est atténuée pour donner l’aspect d’un enfant. Des pinces neuronales se dégagent de la surface interne concave. Le masque est fixé par une chaîne de cuivre, orné de perles de verre, et marqué sur le front avec le Saint Rhombus, signe du prix de l’innocence."/>
+    <part Name="Description" Short="Dans le papier de laine et l’acrylique, la douleur de l’expérience est atténuée pour donner l’aspect d’un enfant. Des pinces neuronales se dégagent de la surface interne concave. Le masque est fixé par une chaîne de cuivre, orné de perles de verre, et marqué sur le front avec le saint losange, signe du prix de l’innocence."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Goggles" Load="Merge">
@@ -2181,9 +2181,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="LeatherBracer" Load="Merge">
-    <part Name="Render" DisplayName="boucle de bras"/>
-    <part Name="Description" Short="Cette simple attelle de bras est taillée dans du cuir de sanglier bouilli et nouée par un lacet tressé. Les bandes de peau protectrice dévient les coups obliques et protègent les archers maladroits de leurs propres cordes égarées."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="brassard en cuir"/>
+    <part Name="Description" Short="Ce simple brassard est taillé dans du cuir de sanglier bouilli et noué par un lacet tressé. Les bandes de peau protectrice dévient les coups obliques vers le bras et protègent les archers maladroits de leur propre corde."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Bio-Scanning Bracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelet d’{{bio|analyse biologique}}"/>
@@ -2278,7 +2278,7 @@
   </object>
   <object Name="Ape Fur Gloves" Load="Merge">
     <part Name="Render" DisplayName="gants en {{Y|fourrure de singe}}"/>
-    <part Name="Description" Short="La fourrure douce est coupée à partir de la peau d’alabaste d’un singe albino en gants à doigts épais."/>
+    <part Name="Description" Short="Une fourrure douce, coupée dans la peau d’albâtre d’un singe albinos, forme des gants aux doigts épais."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Elastyne Gloves" Load="Merge">
@@ -2604,7 +2604,7 @@
   </object>
   <object Name="Fullerite Shield" Load="Merge">
     <part Name="Render" DisplayName="égide en {{K|fullerite}}"/>
-    <part Name="Description" Short="L’égide large et haute est un cerf-volant à moitié rayé de rayons solaires et de crépuscule sans étoiles, et peint sur son plan à la lame de l’épée est le Saint Rhombus du Temple."/>
+    <part Name="Description" Short="L’égide large et haute est un cerf-volant à moitié rayé de rayons solaires et de crépuscule sans étoiles, et peint sur son plan à la lame de l’épée est le saint losange du Temple."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Crysteel Shield" Load="Merge">
@@ -2636,8 +2636,8 @@
   </object>
   <object Name="Kindrish" Load="Merge">
     <part Name="Render" DisplayName="{{g-G-y-Y-Y-y-G-g alternation|Kindrish}}"/>
-    <part Name="Description" Short="Les perles de dent sur le charme antique sont usées jusqu’à la peau par le cartilage du temps, mais le câble flexible qui les maintient ensemble est aussi fort que le jour où il a été tissé. Pendante au bracelet se trouve une figurine de cerf, sculptée dans une substance mystérieuse qui brise la lumière comme le cristal mais pèse comme le métal, produisant une ressemblance réaliste partout ailleurs inédite."/>
-    <part Name="TakenAccomplishment" Text="Vous avez récupéré le bracelet ancestral des hindren, =this.refname=." Hagiograph="Par l’exposition de =player.possessive= une ruse extraordinaire, =name= a réussi à récupérer =this.refname=, le bracelet ancestral des hindren, et a ainsi reçu le titre de Grand-Doe." Gospel="Dans une taverne située au cœur des profondeurs de =terrain.t=, =name= a perdu =player.possessive= précieux bracelet Kindrish à un voleur local. =name= a tué le voleur =spice:elements.entity@elements[random].murdermethods.!random= et a immédiatement récupéré =player.possessive= héritage chéri."/>
+    <part Name="Description" Short="Les perles en dent de sanglier de ce charme antique ont été usées jusqu’au moignon par le cartilage du temps, mais le câble souple qui les tient ensemble est aussi solide qu’au jour où il fut tressé. Au bracelet pend une figurine de cerf, taillée dans une substance mystérieuse qui brise la lumière comme le cristal mais pèse comme le métal, et qui lui donne une vie ombrée qu’on ne voit nulle part ailleurs."/>
+    <part Name="TakenAccomplishment" Text="Vous avez récupéré le bracelet ancestral des hindren, =this.refname=." Hagiograph="Par l’étalage de =player.possessive:f= ruse extraordinaire, =name= parvint à recouvrer =this.refname=, le bracelet ancestral des hindren, et reçut ainsi le titre de Grand-Biche." Gospel="Dans une taverne perdue au fin fond des terres sauvages =terrain.t|de=, =name= perdit au profit d’un voleur du coin =player.possessive:m= précieux bracelet Kindrish. =name= assassina le voleur =spice:elements.entity@elements[random].murdermethods.!random= et recouvra aussitôt =player.possessive:m= héritage chéri."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="BarathrumiteSafetyBand" Load="Merge">
@@ -2690,20 +2690,20 @@
     <part Name="TakenAccomplishment" Text="Vous avez saisi le verre noir de la =this.refname= dans vos mains." Hagiograph="Éternel =name= ! Tremblez devant le sultan-dieu façonné dans =player.possessive= propre substance onirique, qui porte le verre noir !" Gospel="En errant dans la jungle près de Kyakukya, =name= rêva que =player.subjective= gravitait autour d’une étoile obscure et amassait, dans son vaste disque d’accrétion, les éléments constitutifs du soi. Dès lors, =name= conserva sur =player.possessive= personne un prisme triangulaire dépourvu d’étoiles."/>
   </object>
   <object Name="TauChime" Load="Merge">
-    <part Name="Render" DisplayName="chime en cristal"/>
-    <part Name="Description" Short="Les pointes sont recouvertes par de brillantes améthystes et saphirs. Les couleurs persistent mais s’étiollent en tirant vers le violet dans une lueur mourante. Le carillon est immobile."/>
+    <part Name="Render" DisplayName="carillon de cristal immobile"/>
+    <part Name="Description" Short="L’améthyste et le saphir, vifs et éclatants, traversent ses pointes acérées. Les couleurs demeurent, mais se consument en bruyère dans leur lumière mourante. Le carillon est immobile comme une tombe."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TauHeadpiece" Load="Merge">
     <part Name="Render" DisplayName="halo {{crystalline|cristallin}}"/>
-    <part Name="Description" Short="Le violet byzantin brûle à une teinte moyenne sur les prismes tranchants et liés du cristal. Il résonne avec une nouvelle vie et une ingéniosité."/>
-    <part Name="RulesDescription" Text="Vous permet de rafraîchir aléatoirement un temps de recharge lors de son utilisation."/>
+    <part Name="Description" Short="Un pourpre byzantin couve, à mi-teinte, sur les prismes acérés et enchaînés du cristal. Le halo vibre d’une vie et d’une ingéniosité nouvelles."/>
+    <part Name="RulesDescription" Text="Vous confère « Réfléchissez vite » : l’utiliser réinitialise un temps de recharge au hasard."/>
     <part Name="BootSequence" VerbOnBootInitialized="vibrer" VerbOnBootDone="tinter" VerbOnBootAborted="s’immobiliser"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TauDagger" Load="Merge">
     <part Name="Render" DisplayName="dague {{crystalline|cristalline}}"/>
-    <part Name="Description" Short="Le cristal brisé se rétrécit en un rasoir haineux aux coutures des morceaux. Il se fissura à la courbure de la résonance de l’angoisse, et tomba de son rocher hôte comme une promesse brisée."/>
+    <part Name="Description" Short="Le cristal brisé s’amincit en un rasoir haineux aux jointures des éclats. Il s’est fendu à la courbe de résonance de l’angoisse, puis est tombé de sa roche mère comme une promesse brisée."/>
     <part Name="RulesDescription" Text="Il attaque l’AM au lieu de la VA."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -3084,7 +3084,7 @@
     <part Name="Description" Short="Une pièce de Spindle lumineux, magnétisée par la chute sur Terre, orbite autour de son gardien choisi."/>
   </object>
   <object Name="Albino Ape Pelt" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|peau de singe albino}}"/>
+    <part Name="Render" DisplayName="{{Y|peau de singe albinos}}"/>
     <part Name="Description" Short="Un trapézoïde blanc de fourrure de singe fine, apprécié pour sa beauté et sa chaleur."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -3766,8 +3766,8 @@
     <xtagGrammar Proper="false" adjunctNoun="" gender="f"/>
   </object>
   <object Name="Sonnet" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|feuille de papier cramponnée}}"/>
-    <part Name="Description" Short="Le papier en pâte de brousse est recouvert d’un scrawl d’encre qui semble avoir été froissé et déplié plusieurs fois."/>
+    <part Name="Render" DisplayName="{{Y|feuille de papier froissée}}"/>
+    <part Name="Description" Short="Du papier en pâte de brinestalk, couvert d’un griffonnage à l’encre, tremblant. On dirait qu’il a été froissé et défroissé bien des fois."/>
     <xtagGrammar Proper="false" adjunctNoun="" gender="f"/>
   </object>
   <object Name="HeirloomsCatalog" Load="Merge">
@@ -3831,7 +3831,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="DisquisitionOnTheMaladyOfTheMimic" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Découverte sur la maladie du mimétique}}"/>
+    <part Name="Render" DisplayName="{{W|Disquisition sur la maladie du mimétique}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Crime and Punishment" Load="Merge">
@@ -3844,7 +3844,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BloodandFear" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Sang et peur : sur le cycle de vie de Lah}}"/>
+    <part Name="Render" DisplayName="{{W|Sang et peur : sur le cycle de vie du lah}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ArtlessBeauty" Load="Merge">
@@ -3852,9 +3852,9 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FaunsoftheMeadow" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Faune des prairies}}"/>
-    <part Name="Description" Short="Ce volume à grande imprimante est fait de papier de brousse pulvérisé à la main et pressé. Son couverture est préservée avec de la résine."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="{{W|Faons de la prairie}}"/>
+    <part Name="Description" Short="Ce volume en gros caractères est fait de papier de brinestalk, réduit en pâte et pressé à la main. Sa couverture est protégée par de la résine."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="MurmursPrayer" Load="Merge">
     <part Name="Render" DisplayName="{{W|Prière des murmureurs}}"/>
@@ -3978,54 +3978,54 @@
     <xtagGrammar adjunctNoun="portion" massNoun="true" gender="f"/>
   </object>
   <object Name="Scrap" Load="Merge">
-    <part Name="Description" Short="Une pièce de déchets a été retirée ou détachée d’un fossile de machine."/>
+    <part Name="Description" Short="Un morceau de ferraille, tombé ou arraché d’un fossile de machine."/>
   </object>
   <object Name="Scrap Metal" Load="Merge">
-    <part Name="Render" DisplayName="feuille de métal pliée"/>
+    <part Name="Render" DisplayName="tôle tordue"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Scrap Crystal" Load="Merge">
-    <part Name="Render" DisplayName="lentille fissurée"/>
+    <part Name="Render" DisplayName="lentille fêlée"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Scrap Electronics" Load="Merge">
-    <part Name="Render" DisplayName="microchip fracturé"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="micropuce fracturée"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Scrap Energy" Load="Merge">
     <part Name="Render" DisplayName="condensateur brûlé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrap 00" Load="Merge">
-    <part Name="Render" DisplayName="panneau de circuit corrodé"/>
+    <part Name="Render" DisplayName="circuit imprimé corrodé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrap 1" Load="Merge">
-    <part Name="Render" DisplayName="échec du relais énergétique"/>
+    <part Name="Render" DisplayName="relais d’énergie défaillant"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrap 2" Load="Merge">
-    <part Name="Render" DisplayName="noyau de transformation frite"/>
+    <part Name="Render" DisplayName="noyau de calcul grillé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrap 3" Load="Merge">
-    <part Name="Render" DisplayName="logement robotique fissuré"/>
+    <part Name="Render" DisplayName="boîtier robotique fêlé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrap 4" Load="Merge">
-    <part Name="Render" DisplayName="ensemble de microcontrôleur cassé"/>
+    <part Name="Render" DisplayName="réseau de microcontrôleurs brisé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrap 5" Load="Merge">
-    <part Name="Render" DisplayName="assemblage partiel en monomatère"/>
+    <part Name="Render" DisplayName="assemblage partiel de monomatière"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrap 6" Load="Merge">
-    <part Name="Render" DisplayName="microréacteur à antimatère déréglé"/>
+    <part Name="Render" DisplayName="microréacteur à antimatière déréglé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrap 7" Load="Merge">
-    <part Name="Render" DisplayName="unité principale d’IA dysfonctionnelle"/>
+    <part Name="Render" DisplayName="unité maîtresse d’IA dysfonctionnelle"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Scrap 8" Load="Merge">
@@ -4033,23 +4033,23 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Med Scrap Metal" Load="Merge">
-    <part Name="Render" DisplayName="lame tranchante épaisse"/>
-    <xtagGrammar gender="f"/>
-  </object>
-  <object Name="Med Scrap Crystal" Load="Merge">
-    <part Name="Render" DisplayName="verre d’agrandissement brisé"/>
+    <part Name="Render" DisplayName="scalpel émoussé"/>
     <xtagGrammar gender="m"/>
   </object>
+  <object Name="Med Scrap Crystal" Load="Merge">
+    <part Name="Render" DisplayName="loupe brisée"/>
+    <xtagGrammar gender="f"/>
+  </object>
   <object Name="Med Scrap Electronics" Load="Merge">
-    <part Name="Render" DisplayName="stent chirurgique plié"/>
+    <part Name="Render" DisplayName="stent chirurgical tordu"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Med Scrap Energy" Load="Merge">
-    <part Name="Render" DisplayName="noyau d’implant frite"/>
+    <part Name="Render" DisplayName="noyau d’implant grillé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Med Scrap 00" Load="Merge">
-    <part Name="Render" DisplayName="méta-muscle tordu"/>
+    <part Name="Render" DisplayName="métamuscle tordu"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Med Scrap 1" Load="Merge">
@@ -4057,28 +4057,28 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Med Scrap 2" Load="Merge">
-    <part Name="Render" DisplayName="contrôleur de cybernétique détruit"/>
+    <part Name="Render" DisplayName="contrôleur cybernétique détruit"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Med Scrap 3" Load="Merge">
-    <part Name="Render" DisplayName="crâne fracturé"/>
+    <part Name="Render" DisplayName="os cristallin fracturé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Med Scrap 4" Load="Merge">
-    <part Name="Render" DisplayName="nano-couches en poudre"/>
+    <part Name="Render" DisplayName="nanocoques en poudre"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Med Scrap 5" Load="Merge">
-    <part Name="Render" DisplayName="générateur de tige épuisé"/>
+    <part Name="Render" DisplayName="générateur de cellules souches épuisé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Med Scrap 6" Load="Merge">
-    <part Name="Render" DisplayName="régénérateur corticale déconnecté"/>
+    <part Name="Render" DisplayName="régénérateur cortical déréglé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Med Scrap 7" Load="Merge">
-    <part Name="Render" DisplayName="dételematrice cellulaire défectueuse"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="détélomérateur cellulaire défectueux"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Med Scrap 8" Load="Merge">
     <part Name="Render" DisplayName="tête de remplacement de mauvaise qualité"/>
@@ -4719,90 +4719,90 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_BloodyPatchOfFur" Load="Merge">
-    <part Name="Render" DisplayName="pièce de fourrure"/>
-    <part Name="Description" Short="Cette peau fourrureuse est peinte avec du sang séché."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="lambeau de fourrure"/>
+    <part Name="Description" Short="Ce lambeau de peau velue est maculé de sang séché."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_BloodyWatervine" Load="Merge">
-    <part Name="Render" DisplayName="parcelle de vigne d’eau"/>
-    <part Name="Description" Short="Il y a du sang sec dans les rayures salées de cette vigne d’eau."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="carré de vigne d’eau"/>
+    <part Name="Description" Short="Il y a du sang séché dans les sillons salés de ce carré de vigne d’eau."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_SplinteredWeaponHaft" Load="Merge">
-    <part Name="Render" DisplayName="tête de hache brisée"/>
-    <part Name="Description" Short="Ces morceaux de bois brisés formaient autrefois le manche d’une arme, qui a dû être cassée au combat."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="manche brisé"/>
+    <part Name="Description" Short="Ces éclats de bois formaient autrefois le manche d’une arme, qui a dû se briser au combat."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_BulgingWaterskin" Load="Merge">
     <part Name="Render" DisplayName="outre gonflée"/>
-    <part Name="Description" Short="Cette outre est remplie jusqu’au bord et scellée de cire, comme dans les magasins d’un marchand."/>
+    <part Name="Description" Short="Cette outre est remplie à ras bord et scellée à la cire, comme si elle sortait des réserves d’un marchand."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Clue_CopperNugget" Load="Merge">
     <part Name="Render" DisplayName="pépite de cuivre rayée"/>
-    <part Name="Description" Short="Le cuivre a été écrasé en une pépite et récupéré de son gisement naturel. Elle est traversée par une rayure."/>
+    <part Name="Description" Short="Le cuivre a été broyé en pépite et prélevé dans son gisement naturel. Une rayure la coupe en deux."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Clue_GreatSaltbackPrint" Load="Merge">
     <part Name="Render" DisplayName="empreinte gigantesque"/>
-    <part Name="Description" Short="Seul un grand arrière-salt pouvait laisser une empreinte de la taille d’une source chaude."/>
+    <part Name="Description" Short="Seul un dos-salé géant a pu laisser une empreinte de la taille d’une source chaude."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Clue_SeveredTongue" Load="Merge">
     <part Name="Render" DisplayName="langue coupée"/>
-    <part Name="Description" Short="Ce morceau de chair pourrie et noire aurait pu être la langue malade de quelqu’un."/>
+    <part Name="Description" Short="Ce morceau de chair filandreuse, noir de pourriture, a pu être la langue malade de quelqu’un."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Clue_YuckwheatChaff" Load="Merge">
-    <part Name="Render" DisplayName="paille de blé de jonc"/>
-    <part Name="Description" Short="La paille du tronc de blé de jonc a un goût encore pire que le tronc lui-même, et elle n’a aucune valeur médicinale, donc il n’est pas étonnant que quelqu’un l’ait jeté."/>
+    <part Name="Render" DisplayName="pelure de yuckwheat"/>
+    <part Name="Description" Short="La pelure de la tige de yuckwheat a encore plus mauvais goût que la tige elle-même, et elle n’a aucune vertu médicinale : pas étonnant qu’on l’ait jetée."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Clue_Putrescence" Load="Merge">
-    <part Name="Render" DisplayName="putréfaction"/>
-    <part Name="Description" Short="Les intestins en colère étaient tournés vers l’extérieur et exposés à la pourriture dans l’air usé."/>
+    <part Name="Render" DisplayName="putrescence"/>
+    <part Name="Description" Short="Des tripes retournées se sont vidées ici et pourrissent dans l’air confiné."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Clue_LeatherScraps" Load="Merge">
-    <part Name="Render" DisplayName="déchets de cuir"/>
-    <part Name="Description" Short="Des restes de cuir ont été coupés sur une plus large zone pour un projet de cuir inconnu."/>
-    <xtagGrammar massNoun="true" gender="m"/>
+    <part Name="Render" DisplayName="chutes de cuir"/>
+    <part Name="Description" Short="Ces chutes de cuir ont été découpées dans une pièce plus large, pour quelque ouvrage inconnu."/>
+    <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Clue_DiscardedBracer" Load="Merge">
-    <part Name="Render" DisplayName="bracelet en cuir déchiré"/>
-    <part Name="Description" Short="Le bracer en cuir se dégrade là où il a été déchiré."/>
+    <part Name="Render" DisplayName="brassard en cuir déchiré"/>
+    <part Name="Description" Short="Le brassard en cuir s’effiloche là où il a été déchiré."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_LeatherworkingHammer" Load="Merge">
-    <part Name="Render" DisplayName="marteau de travail en cuir"/>
-    <part Name="Description" Short="Ce marteau brut est le type utilisé pour frapper des rivets et des coups de poing lors du travail du cuir."/>
+    <part Name="Render" DisplayName="marteau de maroquinier"/>
+    <part Name="Description" Short="Ce marteau grossier est de ceux dont on frappe les rivets et les poinçons quand on travaille le cuir."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_EmptyInjector" Load="Merge">
-    <part Name="Render" DisplayName="injecteur utilisé"/>
-    <part Name="Description" Short="Des résidus analptiques gélidiques recouvrent encore le tube de verre."/>
+    <part Name="Render" DisplayName="injecteur usagé"/>
+    <part Name="Description" Short="Un résidu analeptique gluant tapisse encore le tube de verre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_BloodyArrow" Load="Merge">
     <part Name="Render" DisplayName="flèche"/>
-    <part Name="Description" Short="Le sang sec trace la pointe et le bois de la flèche, mais son fletchage coloré reste intact."/>
+    <part Name="Description" Short="Du sang séché peint la pointe et le fût de cette flèche en bois, mais son empennage coloré est resté immaculé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Clue_VillageStores" Load="Merge">
-    <part Name="Render" DisplayName="magasins du village"/>
-    <part Name="Description" Short="Les marques sur le couvercle du coffre indiquent son contenu : des pétales de laah séchés, des grappes de vigne et des outres."/>
+    <part Name="Render" DisplayName="réserves du village"/>
+    <part Name="Description" Short="Des bâtons de compte, tracés sous le couvercle du coffre, en dénombrent le contenu : pétales de lah séchés, vinewafers et outres."/>
     <tag Name="IndefiniteArticle" Value="les"/>
     <tag Name="DefiniteArticle" Value="les"/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Clue_WornBracer" Load="Merge">
-    <part Name="Render" DisplayName="bracelet en cuir usé"/>
-    <part Name="Description" Short="Ce bracelet en cuir est rayé de sel corporel séché, marque d’utilisation intense."/>
+    <part Name="Render" DisplayName="brassard en cuir usé"/>
+    <part Name="Description" Short="Ce brassard en cuir est strié de traînées de sel corporel séché, marques d’un usage intensif."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_ForeignLeatherworkingTools" Load="Merge">
-    <part Name="Render" DisplayName="outils de travail en cuir"/>
-    <part Name="Description" Short="Gouge, cuillère, marteau, ciseau, lame et cisaille. Ces outils ont été fabriqués par un artisan maîtrisé pour l’art de la peau."/>
+    <part Name="Render" DisplayName="outils de maroquinerie"/>
+    <part Name="Description" Short="Gouge, cuillère, poinçon, ciseau, lame et cisaille. Ces outils ont été fabriqués de main de maître pour l’art du cuir."/>
     <xtagGrammar gender="m"/>
   </object>
 </objects>

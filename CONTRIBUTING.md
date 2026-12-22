@@ -118,6 +118,8 @@ Tout est dans `languages/lang-fr/`.
 | Mutations, compétences, pouvoirs | `Mutations.fr.xml`, `Skills.fr.xml`, `ActivatedAbilities.fr.xml` |
 | Quêtes | `Quests.fr.xml` |
 | Manuel du jeu | `Manual.fr.xml` |
+| Dégâts et causes de mort | `DamageTypes.fr.xml` |
+| Propriétés données par les objets et les repas | `PropertyDescriptions.fr.xml` |
 | Chroniques des sultans | `HistorySpice.jsonc` |
 | Factions | `Factions.fr.xml` |
 | Genre des noms, élisions (« le hibou », « l’homme ») | `GRAMMAR/genders.tsv`, `GRAMMAR/elision.tsv` |
@@ -234,6 +236,15 @@ La [référence des jetons français](docs/french-tokens.md) décrit les cas plu
   par défaut ; s’il tutoie, c’est parce que l’anglais est familier, et il tutoie
   alors partout. Gardez ce qui fait sa couleur : archaïsmes, tics de langage,
   phrases hachées, parler d’un automate ou d’un prêcheur.
+- Dans un dialogue, **la personne qui joue vouvoie** tout le monde, sauf Neek. Avant
+  de choisir « tu » pour un personnage, lisez toutes ses répliques.
+- *Live and drink*, le salut de Qud, se dit « Que l’eau vous garde. », ou « Que l’eau
+  te garde. » si le personnage tutoie.
+- *Friend*, quand on s’adresse à la personne qui joue, vient d’un jeton qui s’accorde
+  avec elle : « l’ami » ou « l’amie » dans un salut ou un adieu, « ami » ou « amie » au
+  milieu d’une phrase. Il est décrit dans la
+  [référence des jetons](docs/french-tokens.md#words-that-name-or-address-a-person).
+- Une personne dite *they* ou *ey* est « iel », puis « ellui » et « ellui-même ».
 - Un nom de capacité, un bouton ou un titre prend une majuscule au premier mot
   seulement : « Marquer la cible », pas « Marquer La Cible ».
 - Dans l’interface, une action s’écrit à l’infinitif (« Réessayer », « Jeter »),
@@ -320,7 +331,7 @@ Au premier lancement, il télécharge les textes anglais de référence dans
 jour. On n’y ajoute jamais une ligne pour faire passer une vérification.
 
 Tout va bien quand la dernière ligne annonce `0 new`, par exemple
-`Findings: 99 total, 0 new, 0 resolved.` : les 99 sont les défauts déjà connus, que
+`Findings: 89 total, 0 new, 0 resolved.` : les 89 sont les défauts déjà connus, que
 la liste par code détaille juste au-dessus.
 
 | Code | Ce que le contrôle a trouvé | Que faire |

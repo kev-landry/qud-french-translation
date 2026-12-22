@@ -1329,41 +1329,41 @@
     </namestyle>
     <namestyle Name="Godhed Hero Honorific" Load="Merge">
       <templates Load="Replace">
-        <template Name="=honorific= Dieu est miséricordieux"/>
+        <template Name="Tête-Dieu-=honorific="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="honorific">
-          <value Name="épice.adjectifs.!random"/>
-          <value Name="épice.noms.!random"/>
+          <value Name="spice.adjectives.!random"/>
+          <value Name="spice.nouns.!random"/>
         </templatevar>
       </templatevars>
     </namestyle>
     <namestyle Name="Godhed Hero Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="=adjective=- Dieu a dit"/>
+        <template Name="Tête-Dieu-=adjective="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="adjective">
-          <value Name="épice.adjectifs.!random"/>
+          <value Name="spice.adjectives.!random"/>
         </templatevar>
       </templatevars>
     </namestyle>
     <namestyle Name="Godhed Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="Dieu de la =noun1="/>
-        <template Name="Divinité de la =noun1=-=noun2=" Weight="2"/>
-        <template Name="Divinité de la =adj=-=noun1=" Weight="2"/>
-        <template Name="Dédicacé à =noun1|pluralize="/>
+        <template Name="Tête-Dieu =noun1="/>
+        <template Name="Tête-Dieu =noun1=-=noun2=" Weight="2"/>
+        <template Name="Tête-Dieu =noun1=-=adj=" Weight="2"/>
+        <template Name="Tête-Dieu aux =noun1|pluralize="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="noun1">
-          <value Name="épice.noms.!random"/>
+          <value Name="spice.nouns.!random"/>
         </templatevar>
         <templatevar Name="noun2">
-          <value Name="épice.noms.!random"/>
+          <value Name="spice.nouns.!random"/>
         </templatevar>
         <templatevar Name="adj">
-          <value Name="épice.adjectifs.!random"/>
+          <value Name="spice.adjectives.!random"/>
         </templatevar>
       </templatevars>
     </namestyle>
@@ -3104,7 +3104,7 @@
     </namestyle>
     <namestyle Name="Templar Grand Newfather Honorific" Load="Merge">
       <templates Load="Replace">
-        <template Name="Grand Père"/>
+        <template Name="Grand Nouveau-Père"/>
       </templates>
     </namestyle>
     <namestyle Name="Templar Mecha Honorific" Load="Merge">

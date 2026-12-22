@@ -247,6 +247,8 @@ choice-tag	Complete Quest Step	Terminer l’étape de la quête
 choice-tag	Complete Quest	Terminer la quête
 choice-tag	Complete Quest - level-based reward	Terminer la quête - récompense selon le niveau
 choice-tag	Select limb to infect	Choisir le membre à infecter
+choice-tag	victory	victoire
+choice-tag	greater victory	victoire majeure
 choice-tag	skill points	points de compétence
 feeling	Hated by	haine
 feeling	Disliked by	aversion
@@ -347,3 +349,64 @@ to-the	en haut	au-dessus
 to-the	en bas	en dessous
 rifle	rifles	fouille
 rifle	rifle	fouillent
+
+# Places that the game recognizes by an English name in the displayed name of the zone
+# (ZoneManager.SetActiveZone, SpreadPax.Check). The French is the one of Worlds.fr.xml, in
+# any case. Not used by a rule: see FrenchZoneNamePatch. A place that keeps its English name
+# (Red Rock, Grit Gate) needs no line.
+zone-name	Asphalt Mines	mines d’asphalte
+zone-name	City of Bones	ville des os
+zone-name	Great Sea	grande mer
+zone-name	Tunnels of Ur	tunnels d’Ur
+zone-name	Swilling Vast	étendue de Swilling
+zone-name	Tomb of the Eaters	tombe des Dévoreurs
+zone-name	rusted archway	arche rouillée
+
+# The hollow tree of Bey Lah (=EskhindRoadDirection=, VariableReplacers.fr.cs).
+road-direction	north	nord
+road-direction	east	est
+road-direction	south	sud
+road-direction	west	ouest
+
+# The inquiry of Bey Lah (FrenchInquiryPatch). The causes follow "de" in the conversations:
+# none may start with a vowel.
+inquiry	violence	violence
+inquiry	trade	commerce
+inquiry	illness	maladie
+inquiry	craft	travail du cuir
+inquiry	Hindriarch Esk	Hindriarche Esk
+inquiry	Hindren Pariah	paria hindren
+
+# Places of the chronicle (ZoneManager) and of the quest of Pax Klanq (SpreadPax), with
+# their article.
+famous-place	Joppa	Joppa
+famous-place	Kyakukya	Kyakukya
+famous-place	Omonporch	Omonporch
+famous-place	Red Rock	Red Rock
+famous-place	Grit Gate	Grit Gate
+famous-place	Golgotha	Golgotha
+famous-place	Bethesda Susa	Bethesda Susa
+famous-place	the Six Day Stilt	le Six Day Stilt
+famous-place	a rusted archway	une arche rouillée
+famous-place	the Rusted Archway	l’arche rouillée
+famous-place	the rust wells	les puits de rouille
+famous-place	the Rust Wells	les puits de rouille
+famous-place	the asphalt mines	les mines d’asphalte
+famous-place	the Asphalt Mines	les mines d’asphalte
+famous-place	the Tomb of the Eaters	la tombe des Dévoreurs
+famous-place	the City of Bones	la ville des os
+famous-place	the Great Asphalt Sea	la grande mer d’asphalte
+famous-place	the Tunnels of Ur	les tunnels d’Ur
+famous-place	the Swilling Vast	l’étendue de Swilling
+
+# Whole sentences of the chronicle and of the quest of Pax Klanq.
+journal	You had the feeling of being watched, and learned that there's a sight older than sight.	Vous avez senti un regard posé sur vous, et appris qu’il est une vue plus ancienne que la vue.
+journal	You learned a cosmic truth, early among truths, about the locality of space and time as you knew them and an aether vaster than both.	Vous avez appris une vérité cosmique, première parmi les vérités, sur la localité de l’espace et du temps tels que vous les connaissiez, et sur un éther plus vaste que l’un et l’autre.
+journal	You found a new home for a young people.	Vous avez trouvé un nouveau foyer pour un jeune peuple.
+journal	While dimensionally lost, you discovered a passageway to the pocket dimension Tzimtzlum and traveled there.	Au cours d’une errance entre les dimensions, vous avez découvert un passage vers la dimension de poche Tzimtzlum et l’avez emprunté.
+journal	You crossed into Brightsheol.	Vous avez franchi le seuil de Brightsheol.
+journal	You crossed into the Thin World, rarefied, and stood before the gate to Brightsheol.	L’être raréfié, vous avez gagné le Monde mince jusqu’à la porte de Brightsheol.
+journal	You died and were entombed in the burial chamber of Resheph, the Last Sultan.	À votre mort, on vous a mis au tombeau dans la chambre funéraire de Resheph, le Dernier Sultan.
+journal	You were reconstituted in the material world with a stronger magnetic charge.	Votre corps s’est reconstitué dans le monde matériel, avec une charge magnétique plus forte.
+journal	Spread Klanq around Qud in 4 Ways of Your Choosing	Répandre Klanq dans Qud de 4 façons de votre choix
+journal	Conspiring with its eponymous mushroom scientist, you spread Klanq throughout Qud.	De connivence avec le savant champignon dont il porte le nom, vous avez répandu Klanq dans tout Qud.

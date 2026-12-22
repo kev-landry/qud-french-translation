@@ -19,7 +19,7 @@ from re import _parser  # CPython 3.11+; used only to generate examples
 
 # The routes of FrenchRouteRules.Routes.
 ROUTES = {"MessageLog", "Popup", "PopupOption", "Landmark", "Description", "NameTag", "Interruption",
-          "ChoiceTag", "Dialogue", "Statue", "ParticleText", "ScreenTitle", "Ability"}
+          "ChoiceTag", "Dialogue", "Statue", "ParticleText", "ScreenTitle", "Ability", "Journal", "Quest"}
 
 
 def example(tree):

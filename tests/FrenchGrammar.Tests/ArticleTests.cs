@@ -24,6 +24,8 @@ namespace LanguagesOfQudFrench.Tests
         [InlineData("épée", F, false, "l’épée")]
         [InlineData("torche", F, false, "la torche")]
         [InlineData("haches", F, true, "les haches")]
+        [InlineData("hindren", M, false, "le hindren")]
+        [InlineData("Hindriarche", F, false, "la Hindriarche")]
         [InlineData("Yeux", M, false, "l’Yeux")]
         [InlineData("yaourt", M, false, "le yaourt")]
         [InlineData("onze", M, false, "le onze")]

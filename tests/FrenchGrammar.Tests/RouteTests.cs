@@ -108,6 +108,20 @@ namespace LanguagesOfQudFrench.Tests
             Assert.DoesNotContain(AllCases, c => !(c.Source.StartsWith("log:") || c.Source.StartsWith("screen:") || c.Source.StartsWith("code:")));
         }
 
+        // The names that ZoneManager.SetActiveZone and SpreadPax.Check look for.
+        [Theory]
+        [InlineData("ville des os, les mines d’asphalte, 18 strates de profondeur", "City of Bones", "Asphalt Mines")]
+        [InlineData("Grande mer, les mines d’asphalte", "Great Sea", "Asphalt Mines")]
+        [InlineData("catacombes populaires, la tombe des dévoreurs", "Tomb of the Eaters")]
+        [InlineData("une arche rouillée, surface", "rusted archway")]
+        [InlineData("Red Rock, surface")]
+        public void ZoneNamesCarryTheEnglishThatTheGameLooksFor(string zone, params string[] expected)
+        {
+            string result = Rules.AppendEnglish("zone-name", zone);
+            Assert.StartsWith(zone, result);
+            Assert.Equal(expected.OrderBy(name => name), result.Substring(zone.Length).Split('\n', StringSplitOptions.RemoveEmptyEntries).OrderBy(name => name));
+        }
+
         [Theory]
         // A colour around the whole text is kept, as are the colours of what is kept.
         [InlineData("{{g|You die!}}", "{{g|Vous mourez !}}")]

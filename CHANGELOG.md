@@ -5,7 +5,7 @@
 - Rename the project to Qud en français. Use `QudFR` for manual installs,
   `QudFR-dev` for development and `QudFR-<version>` for local packages.
 - Resync French tables with `lang-experimental` 2.0.212.33. Every table
-  has a French file; some strings are still missing.
+  has a French file, and every exported string but one has an entry.
 - Add a French language provider, grammar data and tested rules for messages
   and equipment slots. The game compiles the sources; no DLL is included.
 - Load scripts, tables and chronicle fragments only in French. Keep French
@@ -16,6 +16,15 @@
 - Rewrite the contributor guide, with token examples that the tests compute.
   Add `tools/dev.sh find`, `typography` and `todo`, and typography and glossary
   checks to `tools/dev.sh check`.
+- Write displayed names in French order, with agreement (« poisson-lueur mouillé »),
+  and compute articles, demonstratives, counted nouns, titles, places, factions,
+  liquids and body parts in French.
+- Translate damage messages, causes of death, the properties given by items and
+  meals, and 141 kinds of sentences written in the game's code, among them trade,
+  the water ritual, interrupted actions and abilities.
+- Rewrite 108 of the 207 conversations, one voice per character, and the frames and
+  word lists of the chronicles. *Live and drink* becomes « Que l’eau te garde » or
+  « Que l’eau vous garde ».
 
 ## 0.8.0
 

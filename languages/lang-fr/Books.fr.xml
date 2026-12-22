@@ -69,10 +69,10 @@ Posez une question.
     <page>KLANQ!</page>
   </book>
   <book ID="TemplarDomesticant" Title="TemplarDomesticant">
-    <page>Ai-je bien fait, Newfather ?</page>
-    <page>Newfather ! Regardez !</page>
-    <page>Es-tu fier, Newfather ?</page>
-    <page>Newfather !</page>
+    <page>Ai-je bien fait, Nouveau-Père ?</page>
+    <page>Nouveau-Père ! Regardez !</page>
+    <page>Suis-je votre fierté, Nouveau-Père ?</page>
+    <page>Nouveau-Père !</page>
   </book>
   <book ID="Preacher1" Title="Prédicateur1">
     <page>Enfants, réjouissons-nous de la souveraineté de nos pères argentins.</page>
@@ -270,12 +270,13 @@ Posez une question.
 [[- Pax Klanq]]
         </page>
     <page>
-"Fêtez les cœurs de chèvres !"
-[[- Le boisson à soude de Mamon.]]
+« Repaissez-vous des cœurs de bouc ! »
+[[-Mamon Souldrinker]]
         </page>
     <page>
-"Maintenant, Elohart et Belahind sont dans un champ de laah parce que leurs champs ont faim et ont dévoré les faundrens crues".
-[[- La rime de la petite enfance]]
+« Elohart et Belahind sont couchés dans le lah dru,
+car leur champ avait si faim qu’il mangea les faundren crus. »
+[[- Comptine de Bey Lah]]
         </page>
     <page>
 "Vous avez déterminé votre mérite, vous l’avez dirigé et vous l’avez façonné par vos paroles et vos actions. Voulez-vous vous tourner dans vos faibles limites ou voulez-vous me présenter tout ce que vous avez ?"
@@ -905,51 +906,54 @@ Uri jeta un regard sur son épaule au verre noir et soupira. "En effet, garçon.
 Mais les yeux du garçon restèrent fixés sur le prisme.
         </page>
   </book>
-  <book ID="BloodandFear" Title="{{W|Le sang et la peur : sur le cycle de vie de Lah}}">
+  <book ID="BloodandFear" Title="{{W|Sang et peur : sur le cycle de vie du lah}}">
     <page>
-{{W|L’avant-garde de l’auteur}}
+{{W|Avant-propos}}
 
-Je n’avais pas l’intention d’en écrire un mot. Je me suis dit : "Qu’est-ce que ça me fait de priver les ignorants de leur bonheur durement gagné ?" "Qui suis-je pour me défendre contre l’inertie statique des bêtes incrédules qui choisissent de cultiver leur manque de conscience du monde qui les entoure alors que mes parents stupides tendent à leurs rangées ordinaires de vigne d’eau ?" Je suis guerrier, scientifique et chef ; consacrer mon temps à éduquer les indigents est le moindre de mes nombreux désirs. Après avoir passé suffisamment de temps parmi d’autres prétendus sentients, cependant, j’ai déterminé que plus de mon temps a été perdu en corrigeant les soi-disant "experts" sur cette question que je ne le perdrais en écrivant un texte à ce sujet. Vous êtes les bienvenus, chef Agate Severance Star.
+Au départ, je n’avais aucune intention d’écrire quoi que ce soit de tout ceci. De quel droit, me disais-je, irais-je dépouiller les ignorants de leur béatitude durement gagnée ? Qui suis-je pour m’élever contre l’inertie statique de lourdauds sans curiosité, qui choisissent de cultiver leur inconscience du monde comme ma sotte parenté entretient ses petits rangs bien nets de vigne d’eau ? Je suis guerrière, scientifique et chef ; consacrer mon temps à instruire qui ne le mérite pas est le dernier de mes nombreux désirs. Après avoir passé assez de temps parmi d’autres êtres prétendument pensants, j’ai toutefois conclu que j’en avais perdu davantage à corriger de soi-disant « experts » en la matière que je n’en perdrais à écrire un texte sur le sujet.
+
+Alors : voilà. Il n’y a pas de quoi.
+
+
+Chef Agate Severance Star
         </page>
     <page>
-À Bey Lah, les faundren du village chantent une mélodie de mise en garde, transmise à travers les générations de faundren avant eux :
+À Bey Lah, les faundren du village chantent un air de mise en garde, transmis par des générations de faundren avant eux :
 
 {{w|Elohart et Belahind}}
-{{w|Ils avaient un champ de lah.}}
-{{w|Ils faisaient du thé des feuilles. }}
-{{w|et mangeaient les pétales crues}}
-{{w|Mais quand ces pétales ont repoussé}}
-{{w|Les faundren avaient oublié}}
-{{w|et n’ont pas cultivé les champs de lah}}
-{{w|jusqu’à ce qu’ils puissent sentir la plus pourrie.}}
-{{w|Maintenant, Elohart et Belahind}}
-{{w|se coucher dans un champ de lah}}
-{{w|parce que leurs champs ont faim}}
-{{w|et ils ont dévoré les faundren crues.}}
+{{w|avaient un champ de lah dru,}}
+{{w|mettaient la feuille en tisane,}}
+{{w|croquaient les pétales crus.}}
+{{w|Mais quand repoussa la fleur,}}
+{{w|les faundren l’ont oubliée ;}}
+{{w|nul n’a plus soigné le lah}}
+{{w|qui s’est mis à empester.}}
+{{w|Elohart et Belahind}}
+{{w|sont couchés dans le lah dru,}}
+{{w|car leur champ avait si faim}}
+{{w|qu’il mangea les faundren crus.}}
 
         </page>
     <page>
-Le cœur même de la culture hindren est une peur écrasante qui règne sur chaque facette de leur être. Ils appellent les étrangers « kendren » et refusent de croire qu’ils peuvent être compris. Ils craignent les cochons même quand ils cuisent et mangent la viande de cochon. Ils craignent les uns les autres. Mais l’intégration la plus extraordinaire de la peur dans le mode de vie hindren est sans aucun doute la culture de la peur. Je ne me réfère pas à la propagande de l’Hindriarch ou à la prolifération de récits de peur, bien que tous deux soient des piliers de Bey Lah ; je me réfère spécifiquement à l’apprivoisement et à la culture de la plante lah, dont l’alpha et l’oméga de la vie sont imprégnés de sang et de peur.
+Au cœur même de la culture hindren se trouve une peur écrasante, qui gouverne la moindre facette de leur être. Ils appellent « kendren » les gens du dehors et refusent de croire qu’on puisse les comprendre. Ils craignent les sangliers alors même qu’ils en cuisinent et en mangent la chair. Ils se craignent les uns les autres. Mais la plus extraordinaire incorporation de la peur au mode de vie hindren est, sans nul doute, la culture de la peur. Je ne parle pas de la propagande de la Hindriarche, ni de la prolifération de contes à faire peur, bien que l’une et l’autre soient des piliers de Bey Lah ; je parle précisément de la domestication et de la culture du lah, plante dont l’alpha et l’oméga baignent dans le sang et la peur.
 
-C’est ici que je dévoile la conception fausse la plus courante concernant la lah : que la dreadroot est une entité distincte.
+C’est ici que je démonte l’idée fausse la plus répandue au sujet du lah : que le dreadroot serait une entité distincte. Il n’en est rien. Le dreadroot est la tige saillante du rhizome de lah, qui fait tout son possible pour survivre jusqu’à s’épanouir en fleur de lah, comme dans les champs de fleurs.
 
-J’ai perdu une quantité impardonnable de temps et d’énergie à expliquer le lien entre ces deux phases de vie de la même plante à l’ignorant. À cela, je réponds : si, après toutes les études que vous prétendez avoir faites, vous êtes encore incapable de déchiffrer le fonctionnement même des écosystèmes les plus basiques, je ne peux pas vous aider. Pour ceux d’entre vous qui sont capables de la logique de base et de l’ajustement de la vision du monde personnelle, veuillez continuer à lire.
+J’ai gaspillé un temps et une énergie impardonnables à expliquer aux ignorants le lien entre ces deux phases de la vie d’une même plante. D’ordinaire, ils me font remarquer que le dreadroot pousse dans tous les canyons du sud-ouest de Qud, mais qu’il est rarissime d’y découvrir du lah sauvage. À quoi je réponds : si, après les études que vous prétendez avoir faites, vous demeurez incapables de déchiffrer le fonctionnement des écosystèmes les plus élémentaires, je ne puis rien pour vous. Quant à ceux d’entre vous qui sont capables d’une logique rudimentaire et de corriger leur vision du monde, veuillez poursuivre votre lecture.
 
-Bien que la lah soit une plante « florifiante », elle n’est pas une vraie fleur, ses « flores » ne sont pas de vrais fleurs. Les babouins et les claquemâchoires des canyons utilisent la source de la dreadroot pour la nourriture et adorent le goût de ses pétales, et toute racine assez malheureuse pour fleurir sera rapidement défoliée par les mammifères affamés. Le processus étant ce qu’il est, des fragments de dreadroot se répartissent, le rhizome prend racine et la dreadroot se multiplie sans prospérer. C’est ainsi.
+Bien qu’il soit une plante « à fleurs », le lah n’est pas une vraie fleur, et ses « floraisons » ne sont pas de vraies floraisons. Le lah est une racine à tige supérieure décorative, qui se reproduit par la dispersion de ses rhizomes. Les babouins et les claquemâchoires des canyons se nourrissent du dreadroot et raffolent du goût de ses pétales ; toute racine assez malchanceuse pour fleurir est vite effeuillée par des mammifères affamés. Le dreadroot a beau pouvoir inspirer la peur, toute créature relativement intelligente sait surmonter cette association craintive et revenir manger. Le processus étant ce qu’il est, des fragments de dreadroot se dispersent, le rhizome prend racine, et le dreadroot prolifère sans prospérer. Ainsi vont les choses.
 
-Dans les champs de fleurs, cependant, la nature variée des prédateurs et de la nourriture disponible change. Les sangliers cherchent une alimentation variée composée principalement de starapples et de reptiles, sans montrer un intérêt particulier pour le dreadroot ou le lah. Les sangliers mangeront le lah si aucun aliment meilleur n’est disponible, mais il est assez inhabituel que cette pénurie perturbe les territoires des sangliers. Ainsi : le lah prospère, gagnant une mesure de processus cognitif, de mobilité limitée et d’un nouveau moyen de reproduction.
+Dans les champs de fleurs, en revanche, les prédateurs ne sont plus les mêmes, ni la nourriture disponible. Les sangliers recherchent un régime varié, fait surtout de pommes-étoiles et de reptiles, et ne montrent d’intérêt particulier ni pour le dreadroot ni pour le lah. Ils mangeront du lah si rien de meilleur ne se présente, mais il est fort rare qu’une telle disette trouble les territoires des sangliers. Donc : le lah s’épanouit, et acquiert une part de processus cognitif, une mobilité limitée et un nouveau moyen de reproduction.
 
-Sur la reproduction : une autre idée fausse commune est que le lah sauvage attaque parce qu’il a faim. Il n’en est rien. La durée de vie pratique du lah sauvage est courte ; il est rare qu’une fleur entièrement mûre survive plus d’une semaine — et pendant cette période, elle subsiste complètement sur l’eau, le soleil salé et le sol. L’avantage du comportement meurtrier du lah n’est pas de le sustenter, mais de considérablement accélérer la reproduction de son espèce.
+De la reproduction : autre idée fausse répandue, le lah sauvage attaquerait parce qu’il a faim. Il n’en est rien. La durée de vie effective du lah sauvage est courte ; il est rare qu’une fleur pleinement développée survive plus d’une semaine... et, pendant ce temps, elle ne subsiste que d’eau, de soleil de sel et de terre. L’avantage des mœurs meurtrières du lah n’est pas de le nourrir, mais d’accélérer de façon spectaculaire la reproduction de son espèce.
 
-La plupart de l’énergie de croissance d’une fleur de lah est utilisée pour fabriquer ses « pods qui tournent », des coquilles couvertes d’épines possédant une énorme tension cinétique. À travers le déplacement violent du poids du rhizome à l’intérieur, ces coquilles roulent sur le sol à grande vitesse jusqu’à ce qu’elles rencontrent un être vivant. Elles libèrent alors la tension de surface de leurs coquilles et explosent, projetant des épines et des bourgeons qui percutent la chair tout autour, juste après avoir fait un bruit odieux.
+L’essentiel de l’énergie de croissance d’une fleur de lah passe dans la fabrication de ses « cosses roulantes », des enveloppes couvertes d’épines et chargées d’une formidable tension cinétique. Sous les violents déplacements du rhizome qui pèse à l’intérieur, ces enveloppes roulent au sol à grande vitesse jusqu’à rencontrer une créature vivante. Elles relâchent alors leur tension superficielle et détonent, projetant tout autour des épines et des bourgeons qui percent la chair, juste après avoir émis un couinement odieux. Si la proie est tuée, les bourgeons de rhizome peuvent puiser des nutriments dans sa dépouille et donner rapidement une nouvelle plante de lah sauvage.
 
-Si la proie est tuée, les bourgeons du rhizome peuvent ensuite puiser des nutriments du corps de la proie et pousser rapidement pour former une nouvelle plante de lah sauvage.
+Il n’existe aucune « preuve » écrite à présenter à ceux qui croient encore que le dreadroot et le lah sont des plantes différentes, mais j’invite volontiers les sceptiques à garder un dreadroot comme on garde un enfant, et à le défendre contre les babouins jusqu’à sa maturité, entreprise qui prendra à peu près autant de temps que vous en avez ôté à la fin de ma vie par le stress d’écouter vos exigences absurdes.
 
-Il n’y a pas de « preuve » textuelle à présenter à ceux qui croient encore que le dreadroot et le lah sont des plantes différentes, mais je invite avec joie les partis sceptiques à garder un dreadroot et à le défendre des babouins jusqu’à ce qu’il mûre, une entreprise qui prendra à peu près autant de temps que vous avez retiré de la fin de ma vie par le stress d’écouter vos demandes absurdes.
+N’importe quel paria hindren que vous croiserez aura vu d’innombrables fois du dreadroot mûrir en lah. Allez en importuner un.
 
-Tout hindren paria que vous rencontrerez aura vu le dreadroot mûrir en lah des centaines de fois. Allez déranger l’un d’entre eux.
-
-Pour ceux qui sont plus intéressés par les applications culinaires du lah dans tous ses cycles de vie que les cycles de vie eux-mêmes, je prévois bientôt de libérer {{g|Le livre de cuisine du sang et de la peur}}, une collection de recettes qui, des crudites à feuilles sauvages aux pétales, élèvent l’une des plantes plus intéressantes de Qud au niveau de la soupe mah lah douce de mon village d’origine.
+Pour ceux que les applications culinaires du lah, à tous les stades de son cycle de vie, intéressent davantage que ledit cycle de vie, je compte publier bientôt {{g|Le Livre de cuisine du sang et de la peur}}, un recueil de recettes qui, des crudités de feuilles sauvages aux steaks de pétales, élèvent l’une des plantes les plus intéressantes de Qud bien au-dessus de la fade soupe de mah lah de mon village natal.
         </page>
   </book>
   <book ID="TheArtlessBeauty" Title="{{W|La beauté sans art}}">
@@ -972,20 +976,34 @@ La belle créature qui se trouvait au sommet de l’arbre ne levait pas le doigt
 "C’est parce que nous aimons les pommes !"
         </page>
   </book>
-  <book ID="FaunsoftheMeadow" Title="{{W|Faune des prairies}}">
-    <page>{{C|Note de l’éditeur : Voici un extrait du journal de voyage de Kaylenn Sand-Shell, qui a généreusement fait don de ses volumes en cuir au monastère du cœur illustre de Chrome.}}
-      
-On peut traverser les terres arables autour Moghra’yi Ils ne rencontrent pas les gens de cerfs qui se disent les "Hindren", qui ne sont que quelques centaines en nombre, et comme peuple ils ne se soucient pas d’interagir avec les autres créatures quand ils peuvent s’en détourner. Au cours des vingt années que j’ai parcouru activement, je n’ai rencontré que quelques familles de handicapés errants, tous exilés de leur maison et pourtant incapables de me dire comment trouver la société qui les a rendus pariaux. Je ne dirai que son emplacement est quelque part dans les champs de fleurs de QudJe ne veux pas trahir la confiance d’une race de créatures qui est pour la plupart pacifique. En changeant de repère, en utilisant des sons confus et menaçants, et en faisant de mon séjour dans les bois adjacents aussi désagréable que possible, ils ont cherché à me dissuader de mon chemin tout en évitant d’être remarqué.
+  <book ID="FaunsoftheMeadow" Title="{{W|Les Faons de la prairie}}">
+    <page>{{C|Note de l’éditeur : ce qui suit est un extrait du journal de voyage de Kaylenn Sand-Shell, qui a généreusement fait don de ses volumes reliés de cuir au Monastère de l’Illustre Cœur de Chrome. Puissent-ils y être préservés à jamais.}}
 
-Après avoir échappé aux gardes et atteint la première rangée de vigne d’eau soigneusement entretenue, je vis les cultivateurs hindren s’enfuir, terrifiés.
+On peut parcourir des vies durant les terres arables qui entourent Moghra’yi sans jamais rencontrer le peuple-cerf de ceux qui se nomment les « hindren ». Ils ne sont que quelques centaines et, comme peuple, ne tiennent pas à fréquenter d’autres créatures quand ils peuvent l’éviter. En vingt ans d’errance active, je n’ai croisé qu’une poignée de familles hindren vagabondes, toutes exilées de chez elles, et pourtant peu disposées à me dire comment trouver la société qui avait fait d’elles des parias.
 
-Je ne comprends pas la peur extrême que les hindren éprouvent envers le monde extérieur. Ils sont de grandes créatures puissantes, dont les bras et les jambes sont au moins aussi forts que ceux des humains et qui sont couverts d’une fourrure dense qui les protège du froid. Leurs cornes sont fortes comme les os et naturellement assez aiguës ; les paria qui apprennent à se battre vivent plus longtemps que la plupart des QudLa plupart des gens qui vivent dans les villages de Bey Lah vivent en paix depuis des générations sous la domination géro-démocratique matriarcale informelle. Leur femme la plus âgée ou la plus sage devient "Hindriarch", et sa parole est respectée sur la plupart des choses par tous les membres de la tribu, qui la désignent comme "Grand-doe".
+Je suis cependant chasseuse autant que savante, et, après plusieurs années de recherches, j’ai pu localiser leur village secret, Bey Lah. De son emplacement, je dirai seulement qu’il se trouve quelque part dans les champs de fleurs de Qud ; je n’ai nul désir de trahir la confiance d’une race de créatures presque toujours pacifique.
 
-L’actuelle Hindriarch a été la première à avoir une conversation avec moi, et je vais admettre qu’une certaine anxiété s’est manifestée sous son regard de faucon. Nous avons fait un compromis difficile et je me suis mis à résider et à observer. J’ai vite constaté que l’histoire orale des hindren est peu profonde, peut-être avec un but précis. J’ai aussi beaucoup entendu parler de "kendren", car c’est leur mot pour les personnes non hostiles comme moi. Bien qu’ils comprennent que ce sont des termes de genre (la majorité des fauns mâles portent des noms "hind"), il semble que pendant un certain temps, "hart" était un nom réservé aux fauns les plus petits ou les plus mal comportés. Aujourd’hui, les suffixes sont considérés comme unisex, et les faundrens de la prairie ont maintenant une répartition beaucoup plus uniforme des suffixes que leurs parents. Les vignes et les champs de laah sont soigneusement entretenus jour après jour, ne sont jamais récoltés tard et produisent toujours autant de récoltes que possible. Ceux qui montrent une aptitude particulière et une loyauté particulière à l’Hindriarch ont la chance de devenir des scouts frontaliers, qui gardent les champs voisins sûrs et apportent parfois des bêtes sauvages ou des pommes de terre pendant la patrouille. Bien que cette " soupe mah lah " soit délicieuse, j’ai apprécié que la portion occasionnelle de brisquet de sanglier ait donné une épice très nécessaire à ma journée. J’ai entendu des rumeurs sur un trésor du village, mais je n’ai pu en savoir plus sur ce que ce trésor pouvait être. Plus d’une fois, j’ai entendu le terme "hartind", prétendument un terme ancien pour les handicapés qui vivaient comme les deux sexes ou pas, ce que les jeunes prennent comme preuve d’un passé plus égalitaire.
+Mon arrivée ne fut évidemment pas fêtée ; les éclaireurs qui gardent les frontières de la Prairie sont d’une perspicacité extrême, aussi versés dans le pistage que dans l’art de brouiller les pistes. En déplaçant des points de repère, en usant de sons déroutants et menaçants, en rendant de toutes les façons mon séjour dans le bois voisin aussi désagréable que possible, ils cherchèrent à me détourner de mon chemin sans se faire remarquer. Quand j’eus échappé aux gardes et atteint le premier rang bien net de vigne d’eau soigneusement entretenue, les fermiers hindren qui m’aperçurent prirent aussitôt la fuite, terrifiés.
 
-Le monde extérieur aux champs de fleurs reste un danger inévitable pour les adultes de la tribu. Les hindren prennent assez au sérieux la sécurité frontalière, et tous ceux qui décident de partir le font de façon permanente et sont effacés de la mémoire collective de la tribu. QudDans Bey Lah, les paria sont encore plus complètement ostracisés que je ne le savais ; toute mention de leur nom n’est prononcée que par des murmures par les faundren, sachant que s’ils sont pris en train de parler du "mourant" signifie une punition sévère. Cela ne va pas bien chez les jeunes, et mon instinct me dit que leur insatisfaction est un pas au-delà de la rébellion de la jeunesse standard ; les vents de changement arrivent à Bey Lah.
+La peur extrême que les hindren éprouvent envers les gens du dehors est, à mes yeux, étrange. Ce sont de grandes créatures puissantes, aux bras et aux jambes au moins aussi forts que ceux d’un humain, et couvertes d’une fourrure dense qui les protège du froid. Chacun sait manier et entretenir une serpe à vigne en métal, bien affûtée. Leurs bois sont solides comme l’os et naturellement fort pointus ; les parias hindren qui apprennent à se battre vivent plus longtemps que la plupart des voyageurs de Qud.
 
-Quand j’ai quitté Bey Lah, j’étais soulagé ; je n’avais plus la patience pour la vie que mènent ces gens-cerfs et j’avais commencé à prendre la fièvre de la cabane malgré le fait de passer très peu de temps dans les yurts de brinestalk du village. Le Hindriarch était aussi heureux de me voir partir que de partir ; mon sac était chargé de la vigne et des fleurs séchées dont j’étais fatigué depuis longtemps et que les éclaireurs m’ont conduit efficacement. J’ai endurci mon cœur contre les supplications des faundren et j’ai trouvé un scout pour les guider en ville. Resheph Si vous êtes miséricordieux, le petit y trouvera le bonheur ou la chance de trouver une vie plus fructueuse ailleurs.
+Si étrange que me paraisse cette attitude, je ne saurais en contester l’efficacité ; les villageois de Bey Lah vivent en paix depuis des générations sous l’autorité informelle d’une gérontocratie matriarcale. Leur femme la plus âgée ou la plus sage devient « Hindriarche », et sa parole, sur presque tout, est obéie de chaque membre de la tribu, où on l’appelle « Grand-Biche ».
+
+L’actuelle Hindriarche fut la première hindren à soutenir une conversation avec moi, et j’avoue avoir éprouvé une certaine anxiété sous son regard de faucon. Ma présence était loin de la ravir, mais elle était assez intelligente pour comprendre que me tuer ou me chasser serait un désagrément et un danger plus grands que de m’offrir l’hospitalité. Nous nous quittâmes sur un compromis précaire, et je commençai mon séjour et mes observations.
+
+Je constatai vite que l’histoire orale des hindren est pour le moins bâclée, peut-être à dessein. Leur étymologie est tout aussi trouble, mais on y observe quelques régularités : « dren » est un suffixe appliqué aux êtres pensants : « hindren », évidemment, et le mot qui désigne leurs petits, « faundren ». J’ai aussi beaucoup entendu « kendren », car c’est leur mot pour les êtres pensants non hostiles, comme moi. Tous les noms hindren se terminent par le suffixe « hart » ou « hind ». Bien qu’ils sachent que ces termes sont genrés (une majorité de faons mâles portent un nom en « hind »), il semble que, pendant fort longtemps, « hart » ait été un appendice réservé aux faundren les plus petits ou les plus mal élevés. Quoi qu’il en soit, ces suffixes passent aujourd’hui pour unisexes, et ils sont bien plus également répartis chez les faundren de la prairie que chez leurs parents.
+
+La vie des hindren est, pour l’essentiel, si pauvre en événements que la voyageuse que je suis y verrait un ennui extrême. Les champs de vigne d’eau et de lah sont entretenus avec minutie jour après jour, jamais récoltés en retard, et produisent toujours autant qu’il est possible. En grandissant, tous les faundren sont formés aux travaux des champs, mais quelques chanceux deviendront charpentiers ou forgerons, pour maintenir en état le peu d’infrastructures du village. Ceux qui montrent une aptitude et une loyauté particulières envers la Hindriarche ont une chance de devenir éclaireurs aux frontières ; ils veillent à la sûreté des champs voisins et rapportent parfois de leurs patrouilles du gibier ou des pommes-étoiles. Les plats d’accompagnement qui en résultent apportent une variété bien nécessaire à l’ordinaire de Bey Lah, une solide soupe de pétales de lah au matz émietté. Cette « soupe de mah lah » est délicieuse, mais j’appréciais qu’une portion de poitrine de sanglier vienne, de temps à autre, donner à mes journées le piment qui leur manquait.
+
+Je n’appris guère autre chose d’intéressant des hindren adultes ; ils ne semblaient pas disposés à me parler longuement. J’entendis des rumeurs au sujet d’un trésor du village, mais je ne pus obtenir aucun renseignement sur ce que ce trésor pouvait bien être.
+
+J’appris beaucoup, en revanche, en parlant aux faundren, dont la curiosité pour le monde du dehors devient rapidement difficile à contenir pour les anciens. Plus d’une fois, j’entendis le terme « hartind », qui serait un mot ancien pour les hindren vivant comme les deux genres ou comme aucun, et où les jeunes voient la preuve d’un passé plus égalitaire. Je sens l’appel de l’errance, aussi bien dans la fascination que j’exerce sur eux que dans le zèle de leurs anciens à étouffer toute conversation sur les terres qui s’étendent hors des prairies.
+
+Le monde au-delà des champs de fleurs demeure, pour les adultes de la tribu, une étendue de périls inévitables. Cela se comprend, car Bey Lah forme peu de guerriers. Le village n’a pas d’armée permanente, seulement une poignée d’éclaireurs entraînés au combat. Les hindren prennent la sécurité de leurs frontières très au sérieux, et quiconque, parmi eux, choisit de partir le fait pour toujours et se voit effacé de la mémoire collective de la tribu. Les petites familles hindren que j’ai rencontrées dans les champs de lah et, plus rarement, ailleurs dans Qud, sont toutes en exil, que ce soit pour des crimes commis ou simplement pour avoir choisi de vivre ailleurs. À Bey Lah même, les parias sont frappés d’un ostracisme plus complet encore que je ne le savais ; leurs noms ne sont jamais prononcés qu’en murmures par les faundren, qui savent qu’être surpris à parler des « morts » leur vaudrait un dur châtiment. Cela passe mal chez les jeunes, et mon instinct me dit que leur mécontentement va un pas plus loin que la révolte ordinaire de la jeunesse ; le vent du changement se lève sur Bey Lah.
+
+Quand je quittai enfin Bey Lah, ce fut avec soulagement ; je n’ai pas la patience qu’exige la vie de ce peuple-cerf, et je commençais à souffrir de l’enfermement, bien qu’ayant passé fort peu de temps dans les yourtes de brinestalk du village. La Hindriarche fut aussi heureuse de me voir partir que je l’étais de m’en aller ; mon sac fut chargé de vinewafers et de fleurs séchées, dont j’étais lasse depuis longtemps, et des éclaireurs me reconduisirent avec efficacité.
+
+À la fin de la journée, je m’aperçus que j’avais emporté autre chose : un faundren s’était glissé hors du village sur mes talons et refusait d’y retourner. J’endurcis mon cœur contre ses supplications et trouvai un éclaireur pour le reconduire. Si Resheph est miséricordieux, le petit y trouvera le bonheur, ou la chance de trouver ailleurs une vie plus féconde. Tout ce que je puis dire avec certitude, c’est que la pauvre créature ne manque pas de bravoure.
         </page>
   </book>
   <book ID="EtaandtheEarthling1" Title="{{W|Eta et le Terrestre, Canto I}}">
@@ -1035,9 +1053,25 @@ Et il s’assit pendant l’été, et la saison suivante de la scie, et la saiso
 
 Mais Aphir ne croyait pas qu’elle était perdue. Dans les nuits sacrées, il regardait le Spindle, couvert de mille lumières, et le champ des étoiles brûlantes. Et il savait que son joyau était parmi eux, car elle n’appartenait pas à son monde, mais à leur monde.</page>
   </book>
-  <book ID="Sonnet" Title="{{W|une feuille de papier cramponnée}}">
+  <book ID="Sonnet" Title="{{W|une feuille de papier froissée}}">
     <page>
-Quand mes quatre membres ont envie de courir et que je sens mes murs se fermer, quand l’esprit fatigué ne peut concevoir le plaisir et que Hindriarch dit que tout ce que je fais est le péché. Mais alors votre hache de sparring partage l’air et alors mon cœur monte à la hauteur du fuseau. Alors quand vous passez vos doigts à travers vos cheveux, c’est quand je sais que tout va bien. Ce que vous devez avoir, nous sommes pour les champs de Lah ? Nos parents ne nous soulageront pas quand nous nous blessons. Quel gain avons-nous à abattre des arbres avec une scie ? Notre village ne reviendra pas au passé. Mais à la fin, mes pieds sont liés à errer, et donc je pars, mais je laisse mon cœur à la maison.
+Lorsque mes quatre pieds n’aspirent qu’à courir
+et que je sens mes murs peu à peu s’approcher
+Lorsque mon esprit las ne conçoit nul plaisir
+et que la Hindriarche en tout me dit pécher
+
+Mais alors ta hache, à l’exercice, fend l’air
+et voilà que mon cœur jusqu’au Spindle parvient
+Et quand ta main se perd au fil de ta crinière
+c’est alors que je sais enfin que tout va bien
+
+À quoi bon tous ces champs où l’on soigne le lah ?
+Nos parents ne vont pas guérir nos cœurs blessés
+Que nous sert de scier chaque arbre qui est là ?
+Bey Lah ne saura pas revenir au passé.
+
+Mais mes pieds, à la fin, ont soif de l’horizon
+et je m’en vais ; mon cœur, lui, reste à la maison.
       </page>
   </book>
   <book ID="CouncilAtGammaRock" Title="{{W|Conseil à Gamma Rock}}">
@@ -1066,7 +1100,7 @@ Au début de la session, le président a appelé à la récitation des rapports 
 Les rapports étant terminés, le président a appelé au début de la discussion de nuit. Huit gardes sont montés sur le podium et ont lancé une discussion sur les ksars des gens de la montagne et leur utilisation de la contrecarpe à picot. Une brève manifestation martiale s’ensuivit.
 
 [[{{w|Résolutions}}]]
-La présidence a reconnu un directeur qui avait demandé à monter sur le podium avec une équipe de camarades pour motiver leur proposition, et la présidente a accepté. Ils ont ensuite formulé leur résolution, qui prévoyait de limiter la prestation des services de la Fellowship aux seules communautés gouvernées par des moyens démocratiques (la Yd Freehold a été citée comme exemplaire) ou qui avaient voté collectivement pour éviter une telle gouvernance. Le Président a précisé que la proposition comprenait le retrait des gardiens des communautés en violation de ces critères, au moment où la salle a encore éclaté en flammes. Il y a eu des cris et des armes ont été tirées. Incapable de rétablir l’ordre, le président a envoyé le sergent aux armes, qui a entré dans la dispute, et - encouragé par plusieurs de ses députés - a mis fin à la mêlée et a averti les deux groupes. Une fois la salle réglée, une motion pour convoquer la question a été controversée acceptée, et le vote a été compté. La résolution a échoué par un vote majoritaire. Un orateur du groupe de contre-résolution a été reconnu par le président et a proposé une motion ad hoc pour " expulser les chattels traîtres de la pute violette ".
+La présidence a reconnu un directeur qui avait demandé à monter sur le podium avec une équipe de camarades pour motiver leur proposition, et la présidente a accepté. Ils ont ensuite formulé leur résolution, qui prévoyait de limiter la prestation des services de la Fellowship aux seules communautés gouvernées par des moyens démocratiques (le Domaine libre d’Yd a été cité en exemple) ou qui avaient voté collectivement pour éviter une telle gouvernance. Le Président a précisé que la proposition comprenait le retrait des gardiens des communautés en violation de ces critères, au moment où la salle a encore éclaté en flammes. Il y a eu des cris et des armes ont été tirées. Incapable de rétablir l’ordre, le président a envoyé le sergent aux armes, qui a entré dans la dispute, et - encouragé par plusieurs de ses députés - a mis fin à la mêlée et a averti les deux groupes. Une fois la salle réglée, une motion pour convoquer la question a été controversée acceptée, et le vote a été compté. La résolution a échoué par un vote majoritaire. Un orateur du groupe de contre-résolution a été reconnu par le président et a proposé une motion ad hoc pour " expulser les chattels traîtres de la pute violette ".
 
 La salle a éclaté en un tumulte de cris, et ne parvenant pas à retrouver l’ordre, la chaise a frappé le marteau et la session a été abruptement annulée.
 
@@ -1127,7 +1161,7 @@ Nous nous réveillâmes et pleurâmes pendant des jours.
       </page>
   </book>
   <book ID="MurmursPrayer" Title="{{W|La prière des murmureurs}}">
-    <page>{{C|Note de l’éditeur : Voici un extrait du journal de voyage de Kaylenn Sand-Shell, qui a généreusement fait don de ses volumes en cuir au monastère du cœur illustre de Chrome.}}
+    <page>{{C|Note de l’éditeur : ce qui suit est un extrait du journal de voyage de Kaylenn Sand-Shell, qui a généreusement fait don de ses volumes reliés de cuir au Monastère de l’Illustre Cœur de Chrome. Puissent-ils y être préservés à jamais.}}
 
 Dans les avant-postes du Templier Putus, les valeurs fondamentales de l’ordre restent immuables comme partout ailleurs : dévouement à un arbre généalogique aussi grand et sans branches que la Spindle de Qud, subordination totale de ceux qu’ils considèrent comme inférieurs, et l’éradication totale de l’intelligence mutante. Les croyances culturelles qui entourent ces croyances fondamentales sont moins immuables dans ces colonies frontalières, comme c’est souvent le cas dans les territoires occupés. Pendant mes voyages, j’ai remarqué une mythologie récurrente dans les ruines des avant-postes abandonnés d’Oudin au nord des Sunderlies.
 
@@ -1158,7 +1192,7 @@ Mes frustrations se sont atténuées plus tôt que prévu, cependant, quand j’
         </page>
   </book>
   <book ID="InMaqqomYd" Title="{{W|À Maqqom Yd}}">
-    <page>{{C|Note de l’éditeur : Voici un extrait du journal de voyage de Kaylenn Sand-Shell, qui a généreusement fait don de ses volumes en cuir au monastère du cœur illustre de Chrome.}}
+    <page>{{C|Note de l’éditeur : ce qui suit est un extrait du journal de voyage de Kaylenn Sand-Shell, qui a généreusement fait don de ses volumes reliés de cuir au Monastère de l’Illustre Cœur de Chrome. Puissent-ils y être préservés à jamais.}}
 
 Pour l’aspirant Vagabond et fidèle à Carthage l’Athlète, peu de vues éveillent l’imagination comme les étendues de corail et les bassins épongés du récif palladien. Je déclare ici ce qui est connu comme un fait : que le grand bâtiment en ruines est creusé par le lac Hinnom et ses fleurs d’algues, que les ruisseaux de soupe de la Forêt Arco-Rouge qui s’écoulent à l’est se déversent sous leur canopée de spores et sur les pieds à filets de l’esh blanc, et que du nord aussi, les mangroves bordent la côte et percer leurs racines à travers le têtu pour boire le liquide d’algues.
 
@@ -1166,7 +1200,7 @@ Bien sûr, les dangers du récif sont nombreux, et déborderaient la plupart des
 
 Avant d’être un treillis pour la ville de corail, le réseau de palladium semble avoir été quelque chose comme un immense réseau d’infrastructures des Dévoreurs. Peu d’élaborations sur ce point étaient à part pour l’existence d’un composant hydraulique, et que l’ensemble du complexe a été aidé dans sa construction par le monstrueux galgallim. Les spectres de cette méga-structure et de ses aliases cryptographiques m’ont hanté en me plongeant dans les contours de la côte de la côte. Qud J’ai fait une course à pied dans la campagne, en affinant mes compétences en tant que voyageur. Finalement, avec l’idée d’un Kisu Ux doux, il était enfin temps que je me déplace. J’ai emporté mon sac, glissé dans mes bottes les plus secs et les plus springs, et a aventuré de Qippur dans le buisson de l’est. Le corbeau-lueur m’aurait fait traverser la Forêt arc-en-ciel, mais, plus avisée, je longeai la lisière de la jungle. Après une marche de trois jours, les arbres se sont éclaircis et les aurores d’algues du lac Hinnom ont éclaté en vue. Il y avait de la paix sur le lac. Les es sont magnifiques ; ils mordent leurs pattes étalées jusqu’à ce qu’un osé vole, puis ils se précipitent dans un nuage de plumes. Je me suis installé dans un rythme calme vers l’est, méditant sur le labyrinthe des symbiotes devant moi, jusqu’à ce qu’un après-midi le ciel a commencé à s’obscurcir et un thpthpthp bruyant s’est élevé dans mes oreilles. Trois choses à la grenouille tendue m’ont saisi les épaules, mais je les ai repoussées et j’ai rapidement fait du sprint. J’ai sauté et fait du dard mais j’ai été rapidement submergé, et ce n’est que mes pattes constantes pratiquées dans la manœuvre qui m’ont permis de ramener une galette de canne de terre de mon sac et de la voiler avant que ma fin ne me surprenne.
 
-J’ai fini par arriver au récif, où j’ai dû me débarrasser de mon rêve. QudEn un quart de temps, j’ai vu un tétrad de kaleidoslugs autour du cône de l’escargot énigmatique, une gelée, un nuage de plasma sur un mangeur de mémoire, et une polycule de tyranes de langue dévorant une équipe d’interdicteurs. Un soir, un groupe de musiciens de la région du nord-est est sorti et a absorbé le spongebed, mélangeant avec ses sons naturels. Je suis allé à la source, j’ai fini par observer le tuyau vert et doré de la Yd Freehold brillant dans l’air nocturne, et l’excitation a gonflé en moi. Bien sûr, j’avais entendu parler de la communauté lyrique niché dans la éponge, mais pour avoir la chance de la voir, et de parler avec ses habitants... j’étais à côté de moi. Sous l’arc de tuyau, j’ai été chaleureusement accueilli par l’un de ses élèves svardym, et après avoir avalé une plaque de Tongue et de Cheek, j’ai parcouru les couloirs caleidoscopiques de ses sous-vêtements avant de m’installer sur une chaise à étoiles dans le salon aquatique et de rêve. J’ai eu une réception chaleureuse à la main d’un autre ancien svardym et on m’a proposé une sortie anticipée. Mon orgueil m’interdit de dire plus. J’ai passé un cycle d’une semaine de plus à dessiner les autochtones de l’arcologie des coraux et à prendre des notes éducatives. Mais une dernière expérience me reste. En me dirigeant vers le nord vers la brousse et en sortant du récif, j’ai fait tomber un polyp sur le treillis et j’ai découvert par hasard un bulbe gonflé de rayonnement solaire. Mon esprit s’est efforcé de comprendre ce qu’il voyait : des roues brillantes se déplaçaient autour d’un noyau hypnotique, les prismes des éclairs tiraient la lumière du Soleil de la Salée élevée, et à travers la feuille d’iris étirée, de nombreux yeux regardaient.
+J’ai fini par arriver au récif, où j’ai dû me débarrasser de mon rêve. QudEn un quart de temps, j’ai vu un tétrad de caléidoslugs autour du cône de l’escargot énigmatique, une gelée, un nuage de plasma sur un mangeur de mémoire, et une polycule de tyranes de langue dévorant une équipe d’interdicteurs. Un soir, un groupe de musiciens de la région du nord-est est sorti et a absorbé le spongebed, mélangeant avec ses sons naturels. Je suis allé à la source, j’ai fini par observer le tuyau vert et doré du Domaine libre d’Yd brillant dans l’air nocturne, et l’excitation a gonflé en moi. Bien sûr, j’avais entendu parler de la communauté lyrique niché dans la éponge, mais pour avoir la chance de la voir, et de parler avec ses habitants... j’étais à côté de moi. Sous l’arc de tuyau, j’ai été chaleureusement accueilli par l’un de ses élèves svardym, et après avoir avalé une plaque de Tongue et de Cheek, j’ai parcouru les couloirs caleidoscopiques de ses sous-vêtements avant de m’installer sur une chaise à étoiles dans le salon aquatique et de rêve. J’ai eu une réception chaleureuse à la main d’un autre ancien svardym et on m’a proposé une sortie anticipée. Mon orgueil m’interdit de dire plus. J’ai passé un cycle d’une semaine de plus à dessiner les autochtones de l’arcologie des coraux et à prendre des notes éducatives. Mais une dernière expérience me reste. En me dirigeant vers le nord vers la brousse et en sortant du récif, j’ai fait tomber un polyp sur le treillis et j’ai découvert par hasard un bulbe gonflé de rayonnement solaire. Mon esprit s’est efforcé de comprendre ce qu’il voyait : des roues brillantes se déplaçaient autour d’un noyau hypnotique, les prismes des éclairs tiraient la lumière du Soleil de la Salée élevée, et à travers la feuille d’iris étirée, de nombreux yeux regardaient.
 
 C’est ainsi que j’ai quitté le récif, regardant dans le passé lointain des Dévoreurs, et le faisant regarder en arrière.
       </page>
@@ -1221,21 +1255,36 @@ Dans l’air mystique de Jeweled Dusk, un cercle de fermiers se serrent les main
 Depuis la première fête de Ut yara Ux, les villageois de Joppa ont festoyé sur des matz chauds à la pomme.</page>
   </book>
   <book ID="LoveinBeyLah" Title="{{W|Un récit d’amour à Bey Lah}}">
-    <page>Une fois, dans les derniers jours de l’Hindriarchie, avant de mettre fin à la pratique, une parie sans importance particulière se retrouva consignée au gulag. Bien qu’elle ne porte pas d’honneur, dans ses mains saisissantes elle tenait le cœur brûlant du champion du village, librement donné - car les deux étaient tombés amoureux bien avant la condamnation de l’hérétique.
+    <page>Il était une fois, aux derniers jours de la hindriarchie, avant que l’on ne mît fin à cette pratique, une paria sans importance particulière qui se vit reléguée au goulag. Bien qu’elle-même ne portât nul honneur, elle étreignait entre ses mains le cœur brûlant du champion du village, donné de plein gré... car tous deux s’étaient épris l’un de l’autre bien avant la condamnation de l’hérétique.
 
-Quand la jalouse hindriarch découvre le cœur manquant de son champion bien-aimé, elle jure une vengeance cruelle sur le paria.
+      Quand la jalouse Hindriarche découvrit que le cœur de son champion bien-aimé avait disparu, elle jura de tirer de la paria une cruelle vengeance. Puisant à de sombres forces, elle ensorcela l’ancien amant de la paria et lui ordonna de voler de nouveau le cœur de celle-ci, pour le livrer au poing broyeur de la Hindriarche.
 
-Face à son ex-amant, le paria s’attachait fortement à son cœur et à celui du champion. Entre eux s’engagea une bataille de volonté, et la paria était trop faible pour gagner.
+      Face à son ancien amant, la paria serra bien fort son cœur et celui du champion. Entre eux s’engagea une bataille de volontés, et la paria était trop faible pour vaincre.
 
-Puis, à l’heure du crépuscule sous l’ombre de la spindle, les hindren de Bey Lah virent une image à l’horizon de justice imminente. C’était =name=, et sur son arrivée ils firent tomber le méchant hindriarch et réunirent les amants pour se rétablir et unir leurs cœurs. Après leur départ, les gens de Bey Lah construisirent un monument à =name=, et de là en arrière ils appelèrent les amants Heartsmith.
+      Alors, au crépuscule, à l’ombre du Spindle, les hindren de Bey Lah virent à l’horizon l’image d’une justice imminente. C’était =name=, dont l’arrivée terrassa la méchante Hindriarche et réunit les amants, afin de réparer et de joindre leurs cœurs. Après son départ, le peuple de Bey Lah éleva un monument à =name=, et lui donna dès lors le nom de Forgecœur.
       </page>
   </book>
   <book ID="FearinBeyLah" Title="{{W|Un récit de peur à Bey Lah}}">
-    <page>Dans les petits jours de Bey Lah, entre Way Back Then et Back Then, un hindren a pris les chemins en silence en marchant en l’éloge.
+    <page>Aux petits jours de Bey Lah, entre Il y a Bien Longtemps et Il y a Longtemps,
+      un hindren prit les sentiers, éloge funèbre qui marche et se tait.
 
-      Le tronc d’arbre noirci de diamant, rendu immortel par la foudre comme un arconaute d’un œil de Lithofex fixé dans le moment précis de la mort pour toujours. Dans celui-ci, un morceau. Les hindren ont regardé, gratté dans un gratte-ciel plein de cœur le corps préservé et beau d’un amour naissant dont la chance de prospérer était venue et est partie.
+      Non loin du village, il trouva un charnier de charmes,
+      éclaboussé de carbone et vernissé de temps.
+      Vie morte de longue date, singeant les formes de la vie.
 
-      Les hindrens ont crié, un morceau de vie vivant pour la dernière fois au centre des dunes salées de l’histoire.
+      Matière d’arbre noircie en diamant,
+      rendue immortelle par la foudre, comme un arconaute par l’œil d’un Lithofex,
+      Figée à jamais dans l’instant précis de la mort.
+
+      Là-dedans, un lambeau.
+
+      Le hindren y vit, griffonnée à traits pleins de cœur,
+      la dépouille belle et préservée
+      d’un amour naissant dont la chance de fleurir était venue, puis passée.
+
+      Le hindren frémit, lambeau de vie
+      Vivant ses derniers instants au centre
+      des dunes de sel de l’histoire, vitrifiées par l’atome.
       </page>
   </book>
   <book ID="EndCredits" Title="Crédits de fin">

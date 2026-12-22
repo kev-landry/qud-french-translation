@@ -49,7 +49,8 @@ namespace LanguagesOfQudFrench
 
         /// <summary>The routes that the game-side patches feed.</summary>
         public static readonly string[] Routes = { "MessageLog", "Popup", "PopupOption", "Landmark", "Description", "NameTag", "Interruption",
-            "ChoiceTag", "Dialogue", "Statue", "ParticleText", "ScreenTitle", "Ability" };
+            "ChoiceTag", "Dialogue", "Statue", "ParticleText", "ScreenTitle", "Ability",
+            "Journal", "Quest" };
 
         /// <summary>Longer texts (books, conversations) are never rule-built sentences.</summary>
         public const int MaxTextLength = 600;
@@ -233,6 +234,31 @@ namespace LanguagesOfQudFrench
             string result, ruleId;
             TryApply(route, text, out result, out ruleId);
             return result;
+        }
+
+        /// <summary>
+        /// <paramref name="text"/> followed by the English of each entry of
+        /// <paramref name="map"/> whose French it contains, in any case. For a text that the
+        /// game searches for an English name and does not display.
+        /// </summary>
+        public string AppendEnglish(string map, string text)
+        {
+            Dictionary<string, string> entries;
+            if (string.IsNullOrEmpty(text) || !maps.TryGetValue(map, out entries)) return text;
+            StringBuilder builder = new StringBuilder(text);
+            foreach (KeyValuePair<string, string> entry in entries)
+            {
+                if (text.IndexOf(entry.Value, StringComparison.OrdinalIgnoreCase) >= 0) builder.Append('\n').Append(entry.Key);
+            }
+            return builder.ToString();
+        }
+
+        /// <summary>The French of <paramref name="text"/> in <paramref name="map"/>, or the text unchanged.</summary>
+        public string TranslateWord(string map, string text)
+        {
+            Dictionary<string, string> entries;
+            string french;
+            return text != null && maps.TryGetValue(map, out entries) && entries.TryGetValue(text, out french) ? french : text;
         }
 
         private string CheckCaptures(Piece[] template, Regex regex, HashSet<string> used)

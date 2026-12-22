@@ -103,13 +103,13 @@
     <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="Swarmshade Tree_blue" Load="Merge">
-    <part Name="Render" DisplayName="arbre de l’ombre de la ronde"/>
-    <part Name="Description" Short="Une nébuleuse de feuilles épanouies qui s’épanouissent avec des ruisseaux secs et des boutons de coléoptères."/>
+    <part Name="Render" DisplayName="arbre d’ombre-essaim"/>
+    <part Name="Description" Short="Une nébuleuse de feuilles en fer de bêche bruisse, comme un ruisseau à sec, comme des scarabées qui grignotent."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Swarmshade Tree" Load="Merge">
-    <part Name="Render" DisplayName="arbre de l’ombre de la ronde"/>
-    <part Name="Description" Short="Une nébuleuse de feuilles épanouies qui s’épanouissent avec des ruisseaux secs et des boutons de coléoptères."/>
+    <part Name="Render" DisplayName="arbre d’ombre-essaim"/>
+    <part Name="Description" Short="Une nébuleuse de feuilles en fer de bêche bruisse, comme un ruisseau à sec, comme des scarabées qui grignotent."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ziv Bough_blue" Load="Merge">
@@ -279,52 +279,52 @@
   </object>
   <object Name="Psychal Rhythm Rock" Load="Merge">
     <part Name="Render" DisplayName="roche du rythme psychique"/>
-    <part Name="Description" Short="Les prismes stalactitiques bavardent le matériel de pensée comprimé de milliards à travers la mer psychique."/>
+    <part Name="Description" Short="Des prismes en stalactites fredonnent par saccades, à travers la mer psychique, la matière de pensée comprimée de milliers de milliards d’êtres."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chavvah Branch" Load="Merge">
     <part Name="Render" DisplayName="branche cristalline"/>
-    <part Name="Description" Short="Les micro-colonnes de cristal incandescent sont regroupées en posies denses, et se ramifient dans le ciel comme de magnifiques fractaux. Elles renvoient le clair de lune l’une à l’autre."/>
+    <part Name="Description" Short="Des microcolonnes de cristal incandescent se serrent en bouquets denses et se ramifient dans le ciel en fractales magnifiques. Elles se renvoient le clair de lune de l’une à l’autre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chavvah Dense Leaves" Load="Merge">
     <part Name="Render" DisplayName="feuilles de cristal denses"/>
-    <part Name="Description" Short="Des gouttes de rosée statique brouillent les bords cristallins tranchants. Les flats eux-mêmes sont rayonnants et rugissent sur une brise psychique. En gestalt, ils coulent comme des sequins réversibles à travers la frontière esprit/corps."/>
+    <part Name="Description" Short="Des gouttes de rosée statique estompent les arêtes vives du cristal. Les plats, eux, rayonnent et bruissent sous une brise psychique. Vus d’ensemble, ils ondoient comme des sequins réversibles par-dessus la frontière entre l’esprit et le corps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chavvah Sparse Leaves" Load="Merge">
-    <part Name="Render" DisplayName="feuilles de cristal rares"/>
-    <part Name="Description" Short="Des gouttes de rosée statique brouillent les bords cristallins tranchants. Les flats eux-mêmes sont rayonnants et rugissent sur une brise psychique. En gestalt, ils coulent comme des sequins réversibles à travers la frontière esprit/corps."/>
+    <part Name="Render" DisplayName="feuilles de cristal clairsemées"/>
+    <part Name="Description" Short="Des gouttes de rosée statique estompent les arêtes vives du cristal. Les plats, eux, rayonnent et bruissent sous une brise psychique. Vus d’ensemble, ils ondoient comme des sequins réversibles par-dessus la frontière entre l’esprit et le corps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chavvah Chime Left" Load="Merge">
-    <part Name="Render" DisplayName="roche à la crête"/>
-    <part Name="Description" Short="Ses coins ont été cire par la statique et ses cornes cristallines brûlent par la lumière de la lune transduite. Elle sonne en tons proches et lointains."/>
+    <part Name="Render" DisplayName="roche carillonnante"/>
+    <part Name="Description" Short="La statique a poli ses angles à la cire, et ses cormes de cristal brûlent d’un clair de lune transmué. Elle carillonne sur des tons proches et lointains."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chavvah Chime Right" Load="Merge">
-    <part Name="Render" DisplayName="roche à la crête"/>
-    <part Name="Description" Short="Ses coins ont été cire par la statique et ses cornes cristallines brûlent par la lumière de la lune transduite. Elle sonne en tons proches et lointains."/>
+    <part Name="Render" DisplayName="roche carillonnante"/>
+    <part Name="Description" Short="La statique a poli ses angles à la cire, et ses cormes de cristal brûlent d’un clair de lune transmué. Elle carillonne sur des tons proches et lointains."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chavvah Taproot Floor" Load="Merge">
-    <part Name="Render" DisplayName="racine cristalline"/>
-    <part Name="Description" Short="Les petits pousses de cristal ont été écrasés par le poids pur de l’ego en un transducteur de pensée transitoire douce, robuste et équitable. Les émotions désalignées et les souvenirs cristallisent à mesure qu’ils montent le long de la racine."/>
+    <part Name="Render" DisplayName="racine pivotante cristalline"/>
+    <part Name="Description" Short="De petites pousses de cristal, broyées par le seul poids de l’ego, forment un transducteur large, trapu et équant de Soft pensant et fugace. Émotions et souvenirs, décohérés, cristallisent à mesure qu’ils remontent la racine."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Crystalline Root" Load="Merge">
     <part Name="Render" DisplayName="racine cristalline"/>
-    <part Name="Description" Short="Des fibres hexagonales de fil de cristal délicat traversent la terre et poussent la lueur psychique ambiante jusqu’aux cloches de la sagesse."/>
+    <part Name="Description" Short="Des fibres hexagonales de cristal délicat serpentent à travers la terre et poussent la lueur psychique ambiante, par le phloème, jusqu’aux carillons pensants."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Crystalline Radicle" Load="Merge">
-    <part Name="Render" DisplayName="racine cristalline jeune"/>
-    <part Name="Description" Short="Les fibres hexagonales de fil de cristal fragile, récemment déversé, traversent la terre et vibrent avec une plénitude pré-psychologique. Elles émettent une lumière ténue."/>
+    <part Name="Render" DisplayName="jeune racine cristalline"/>
+    <part Name="Description" Short="Des fibres hexagonales de cristal délicat, tout juste mué, serpentent à travers la terre et vibrent d’une plénitude pré-psychique. Elles rayonnent une première lueur."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TauSoft" Load="Merge">
-    <part Name="Render" DisplayName="lueur douce"/>
-    <part Name="Description" Short="Les racines du cœur s’enfilent dans le lien psychologique des arbres de cristal, brûlant à la lumière des émotions gazeuses, tous les morceaux de l’ordre ambiant dans le sol et la roche animés par une déformation dimensionnelle plus profonde. C’est une rive sur la mer psychique."/>
+    <part Name="Render" DisplayName="soft luisant"/>
+    <part Name="Description" Short="Des racines-cœurs s’emmêlent au nœud psychique béant de l’arbre de cristal. Elles brûlent de la lumière d’une matière à ressentir, gazeuse : toutes les parcelles d’ordre ambiant de la terre et de la roche, qu’anime une torsion plus profonde des dimensions. C’est un rivage de la mer psychique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseStalagmite" Load="Merge">

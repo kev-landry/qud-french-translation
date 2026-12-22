@@ -192,7 +192,7 @@ screen-trade	ScreenTitle	^(?<title>TRADE)$	{title:screen-title}
 
 # --- Conversations --------------------------------------------------------------
 # GetChoiceTagEvent: the parts of XRL.World.Conversations.Parts that write E.Tag.
-choice-label	ChoiceTag	^\[(?<label>Fight|Accept Quest|Accept Quest - level-based reward|Complete Quest Step|Complete Quest|Complete Quest - level-based reward|Select limb to infect)\]$	[{label:choice-tag}]
+choice-label	ChoiceTag	^\[(?<label>Fight|Accept Quest|Accept Quest - level-based reward|Complete Quest Step|Complete Quest|Complete Quest - level-based reward|Select limb to infect|victory|greater victory)\]$	[{label:choice-tag}]
 choice-water-ritual	ChoiceTag	^\[begin water ritual; (?<n>\d+) dram of (?<liquid>.+)\]$	[commencer le rituel de l’eau ; {n} dram {liquid:de}]
 choice-learn-recipe	ChoiceTag	^\[learn to cook (?<recipe>.+): (?<cost>[+-]?\d+) reputation\]$	[apprendre une recette, {recipe} : {cost} de réputation]
 choice-skill-points	ChoiceTag	^\[gain (?<n>\d+) (?<unit>skill points): (?<cost>[+-]?\d+) reputation\]$	[obtenir {n} {unit:choice-tag} : {cost} de réputation]
@@ -207,6 +207,13 @@ ritual-reputation	Dialogue	^Your reputation with (?<faction>.+) is (?<n>-?\d+)\.
 # --- Statues: RandomStatue.SetCreature ------------------------------------------
 statue-name	Statue	^(?<material>stone|marble|wood) (?<type>statue|carving) of (?<who>.+)$	{type:statue} {material:statue} {who:de}
 statue-description	Statue	^This (?<type>statue|carving) worked from (?<material>stone|marble|wood) intricately depicts (?<who>.+):$	{type:this-statue} {material:statue} représente {who} dans les moindres détails :
+# PlayerMuralController.updatePlayerMural
+mural-name	Statue	^mural of (?<who>.+)$	fresque {who:de}
+
+# --- The inquiry of Bey Lah: KithAndKinFinale.Reward -----------------------------
+inquiry-reward-scrap	Popup	^In return for your service, you receive:\n\n(?<items>[\s\S]+)\nfailed energy relay x(?<relays>\d+)\nfried processing core x(?<cores>\d+)\ncracked robotics housing x(?<housings>\d+)\n(?<disks>[\s\S]+)?$	En échange de vos services, vous recevez :\n\n{items}\nrelais d’énergie défaillant x{relays}\nnoyau de calcul grillé x{cores}\nboîtier robotique fêlé x{housings}{?\n{disks}}
+inquiry-reward	Popup	^In return for your service, you receive:\n\n(?<items>[\s\S]+)$	En échange de vos services, vous recevez :\n\n{items}
+choose-reward	Popup	^Choose a reward$	Choisissez une récompense
 
 # --- Texts that float above a creature: GameObject.ParticleText -------------------
 # SixDayZealot.ZealotDeclaim: the line without its quotation marks.
@@ -234,3 +241,37 @@ rifle-somebody	MessageLog	^Somebody rifles through (?<what>.+?)(?: to their (?<w
 rifle	MessageLog	^(?<who>[^":!?]+?) (?<verb>rifles|rifle) through (?<what>.+)\.$	{who} {verb:rifle} {what}.
 rifle-place	MessageLog,Popup	^Rifling through (?<what>.+), (?:you|vous) piece together clues and determine the location of:\n\n(?<note>[\s\S]+)$	En fouillant {what}, vous recoupez des indices et découvrez l’emplacement de ceci :\n\n{note}
 rifle-conclusion	MessageLog,Popup	^Rifling through (?<what>.+), (?:you|vous) piece together clues and arrive at the following conclusion:\n\n(?<note>[\s\S]+)$	En fouillant {what}, vous recoupez des indices et arrivez à cette conclusion :\n\n{note}
+
+# --- The chronicle of the player: JournalAPI.AddAccomplishment ---------------------
+# Saved with the game: an entry written before a rule existed stays in English.
+journal-journey	Journal	^You journeyed to (?<place>.+)\.$	Vous avez voyagé jusqu’{place:famous-place:a}.
+journal-rename-place	Journal	^You stopped calling a location '(?<old>.+?)' and start calling it '(?<name>.+)'\.$	Un lieu que vous appeliez « {old} » porte désormais pour vous le nom de « {name} ».
+journal-name-place	Journal	^You started calling a location '(?<name>.+)'\.$	Vous avez donné à un lieu le nom de « {name} ».
+journal-nickname	Journal	^You started calling (?<what>.+) by the name '(?<name>.+)'\.$	Vous avez pris l’habitude d’appeler {what} « {name} ».
+journal-name-item	Journal	^You named (?<what>.+?) '(?<name>.+)'\.$	Vous avez nommé {what} « {name} ».
+journal-water-ritual	Journal	^In sacred ritual you shared your (?<liquid>.+) with (?<who>.+)\.$	Lors d’un rituel sacré, vous avez partagé votre {liquid} avec {who}.
+journal-klanq-cure	Journal	^To the dismay of fungi everywhere, you cured the Pax Klanq infection on your (?<part>.+)\.$	Au grand désarroi des champignons du monde entier, vous avez guéri l’infection de Pax Klanq sur votre {part}.
+journal-klanq	Journal	^You contracted (?<what>.+) on your (?<part>.+), endearing \S+ to fungi across Qud\.$	Vous avez contracté {what} sur votre {part}, ce qui vous a valu l’affection des champignons de tout Qud.
+journal-dream	Journal	^You woke from a long, convincing dream and returned to your life as the (?<who>.+)\.$	Au sortir d’un long rêve convaincant, vous avez repris votre vie : {who}.
+journal-larva	Journal	^Your larva gestated and you gained the (?<mutation>.+) mutation\.$	Votre larve est arrivée à terme et vous avez acquis la mutation {mutation}.
+journal-genome	Journal	^Your genome destabilized and you gained the (?<mutation>.+) mutation\.$	Votre génome s’est déstabilisé et vous avez acquis la mutation {mutation}.
+journal-convinced	Journal	^You convinced (?<who>.+) to join your cause\.$	Vous avez convaincu {who} de rejoindre votre cause.
+journal-rebuked	Journal	^You rebuked (?<who>.+) into submission\.$	À force de réprimandes, vous avez soumis {who}.
+journal-animated	Journal	^You imbued (?<what>.+) with life\. Why\?$	Vous avez donné vie {what:a}. Pourquoi ?
+journal-psyche-kept	Journal	^You slew (?<who>.+) and encoded their psyche's psionic bits on the holographic boundary of your own psyche\.$	Vous avez tué {who} et encodé les bits psioniques de sa psyché sur la frontière holographique de la vôtre.
+journal-psyche-lost	Journal	^You slew (?<who>.+) and watched their psyche radiate into nothingness\.$	Vous avez tué {who} et regardé sa psyché se dissiper dans le néant.
+journal-slew	Journal	^You slew (?<who>.+)\.$	Vous avez tué {who}.
+journal-ate	Journal	^You ate (?<what>.+)\.$	Vous avez mangé {what}.
+journal-read	Journal	^You read (?<what>.+)\.$	Vous avez lu {what}.
+journal-relic	Journal	^You recovered the historic relic, (?<what>.+)\.$	Vous avez retrouvé une relique historique : {what}.
+journal-death	Journal	^On the (?<day>.+?) of (?<month>.+?), (?<reason>vous .+)$	Le {day} {month:de}, {reason}
+journal-fixed	Journal	^(?<text>You had the feeling of being watched, .+|You learned a cosmic truth, .+|You found a new home for a young people\.|While dimensionally lost, .+|You crossed into (?:Brightsheol|the Thin World).+|You crossed into Brightsheol\.|You died and were entombed .+|You were reconstituted .+)$	{text:journal}
+
+# --- The quest of Pax Klanq: SpreadPax -------------------------------------------
+# A step is read as two lines, its name and its text (FrenchQuestPatch).
+klanq-quest	Quest	^(?<text>Spread Klanq around Qud in 4 Ways of Your Choosing|Conspiring with its eponymous .+)$	{text:journal}
+klanq-gospel	Quest	^Bless the (?<day>.+?) of (?<month>.+?), when =name= cemented a historic alliance with the godhead Klanq and the two became one! Together the being known as Klanq-=name= puffed the Royal Vapor into every nook and crevice of Qud\.$	Béni soit le {day} {month:de}, quand =name= scella une alliance historique avec la déité Klanq et que les deux ne firent plus qu’un ! Ensemble, l’être connu sous le nom de Klanq-=name= souffla la Vapeur royale dans les moindres recoins de Qud.
+klanq-deep	Quest	^Spread Klanq Deep in the Earth\nPuff Klanq spores at a depth of at least (?<n>\d+) levels\.$	Répandre Klanq dans les profondeurs de la terre\nSoufflez des spores de Klanq à au moins {n:niveau|niveaux} de profondeur.
+klanq-faction	Quest	^Spread Klanq to .+\nPuff Klanq spores on a sentient member of the (?<who>.+) faction\.$	Répandre Klanq chez {who}\nSoufflez des spores de Klanq sur un être doué de raison de la faction {who:de}.
+klanq-item	Quest	^Spread Klanq onto .+\nPuff Klanq spores onto (?<what>.+)$	Répandre Klanq sur {what}\nSoufflez des spores de Klanq sur {what}.
+klanq-place	Quest	^Spread Klanq (?:in|at) .+\nPuff Klanq spores in the vicinity of (?<place>.+)\.$	Répandre Klanq {place:famous-place:a}\nSoufflez des spores de Klanq aux environs {place:famous-place:de}.

@@ -246,7 +246,7 @@
   </object>
   <object Name="TerrainEynRoj" Load="Merge">
     <part Name="Render" DisplayName="Eyn Roj"/>
-    <part Name="Description" Short="Enveloppé dans une clairière de marbre est le tronc de Chavvah. Ses feuilles tombées sont comme un tapis miroir, et le rêve chantait un chant psychique."/>
+    <part Name="Description" Short="Niché dans une clairière de marbre se dresse le tronc fendu de Chavvah, l’Arbre de la Vie. Ses feuilles tombées s’étendent en tapis de miroirs, et les roitelets oniriques y grésillent un cantique psychique."/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
     <tag Name="IndefiniteArticle" Value="*delete"/>
     <tag Name="DefiniteArticle" Value="*delete"/>

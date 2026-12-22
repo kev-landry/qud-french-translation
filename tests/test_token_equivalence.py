@@ -123,6 +123,17 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.assertEqual(([], []), self.difference(["=player.reflexive="], []))
         self.assertEqual(([], ["=player.reflexive="]), self.difference([], ["=player.reflexive="]))
 
+    def test_a_possessive_may_be_left_out_of_a_gesture_only(self):
+        token = "=pronouns.possessive="
+        self.assertEqual(([], []), token_difference([token], [], RULES, [token]))
+        self.assertEqual(([token], []), token_difference([token], [], RULES))
+        # One gesture excuses one omission.
+        self.assertEqual(([token], []), token_difference([token, token], [], RULES, [token]))
+        self.assertEqual((["=subject.name="], []), token_difference(["=subject.name="], [], RULES, ["=subject.name="]))
+
+    def test_the_word_for_friend_may_be_added(self):
+        self.assertEqual(([], []), self.difference([], ["=player.formalAddressTerm="]))
+
     def test_number_choice_may_be_added(self):
         self.assertEqual(([], []), self.difference(["=player.They="], ["=player.They=", "=player.ifPlural:devinrent:devint="]))
         self.assertEqual(([], []), self.difference([], ["=ifplayerplural:vous:te="]))

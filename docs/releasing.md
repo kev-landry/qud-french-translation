@@ -49,16 +49,16 @@ run. `smoke` separately compiles the sources against the installed game.
 Review new and resolved findings, route coverage and CI before release.
 
 The exact file list is in [mod_payload.py](../tools/mod_payload.py). Update it
-when adding or removing files. The current directory contains 72 files:
+when adding or removing files. The current directory contains 87 files:
 
 | Path | Purpose |
 |---|---|
 | `manifest.json` | Identity, version and directory selection |
 | `LICENSE`, `CREDITS.md` | Scope, attribution and notices |
 | `languages/registry/languages.xml` | Offer French in the language picker, even in English |
-| `languages/lang-fr/*.fr.xml` | 42 translation tables |
+| `languages/lang-fr/*.fr.xml` | 44 translation tables |
 | `languages/lang-fr/HistorySpice.jsonc` | French chronicle fragments; root `lang` must also be `fr` |
-| `languages/lang-fr/CODE/*.cs` | 14 sources compiled by the game |
+| `languages/lang-fr/CODE/*.cs` | 25 sources compiled by the game |
 | `languages/lang-fr/GRAMMAR/*.tsv` | 11 lexicons for grammar, names and equipment slots |
 | `languages/lang-fr/ROUTES/*.tsv` | 2 files for messages assembled in code |
 
@@ -83,8 +83,8 @@ Use only one copy. On Windows the parent is
    compilation or patches, no `[QudFR]` lines or mod errors.
 4. Choose Français, restart and repeat in a **new** game. Look for French
    chronicles and slots such as « Main gauche ». Check `languages/lang-fr`,
-   compilation and Harmony success, `TranslatorFrench`, four route summaries
-   with zero failures and no data errors. Investigate any log errors and
+   compilation and Harmony success, `TranslatorFrench`, one route summary per
+   patch class (18) with zero failures and no data errors. Investigate any log errors and
    document remaining string misses. Do not reuse a save across languages.
 5. Compare the package manifest and `languages/` byte for byte with the tested
    copy. Keep the candidate local until the maintainer clears all blockers.

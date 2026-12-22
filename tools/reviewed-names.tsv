@@ -8,7 +8,7 @@ A3	AphorismsAboutBirds	{{W|Aphorismes sur les oiseaux}}	Book title.
 A3	ArtlessBeauty	{{W|Beauté sans art}}	Book title.
 A3	Bethsaida	Bethsaïda	Proper name inherited from BaseNephal.
 A2	Biodynamic Cell	{{c|cellule}} {{r|biodynamique}}	Head noun cellule precedes the separately styled complement.
-A3	BloodandFear	{{W|Sang et peur : sur le cycle de vie de Lah}}	Book title.
+A3	BloodandFear	{{W|Sang et peur : sur le cycle de vie du lah}}	Book title.
 A3	Canticles3	{{W|Cantiques chromiques, versets XVII-XXIV}}	Book title.
 A2	Combustion Cell	{{c|cellule}} à {{K|combustion}}	Head noun cellule precedes the separately styled complement.
 A2	Congealed Blaze	{{blaze|feu}} figé	Head noun feu precedes the separately styled complement.
@@ -23,13 +23,13 @@ A3	CouncilAtGammaRock	{{W|Conseil à Gamma Rock}}	Book title.
 A3	Crime and Punishment	{{W|Crime et punition}}	Book title.
 A2	Dagasha's Spur	{{K sequence|éperon}} de {{K-K-K-K-c-C-Y-C-c sequence|Dagasha}}	Head noun éperon precedes the separately styled complement.
 A3	DarkCalculus	{{W|Sur les origines et la nature du calcul obscur}}	Book title.
-A3	DisquisitionOnTheMaladyOfTheMimic	{{W|Découverte sur la maladie du mimétique}}	Book title.
+A3	DisquisitionOnTheMaladyOfTheMimic	{{W|Disquisition sur la maladie du mimétique}}	Book title.
 A3	Earth Gate E	Porte de la Terre	Named location or landmark.
 A3	Earth Gate W	Porte de la Terre	Named location or landmark.
 A3	Ehalcodon	{{M|Ehalcodon}}	Proper name inherited from BaseNephal.
 A2	Electrobow	{{W|arc}} {{c|électrique}}	Head noun arc precedes the separately styled complement.
 A3	EtaandtheEarthling1	{{W|Eta et le Terrestre, Canto I}}	Book title.
-A3	FaunsoftheMeadow	{{W|Faune des prairies}}	Book title.
+A3	FaunsoftheMeadow	{{W|Faons de la prairie}}	Book title.
 A2	Fidget Cell	{{c|cellule}} à {{w|agitation}}	Head noun cellule precedes the separately styled complement.
 A2	Fist of the Ape God	{{r|Poing de la}} {{Y|Divinité singe}}	Head noun Poing precedes the separately styled complement.
 A3	Fist of the Ape God	{{r|Poing de la}} {{Y|Divinité singe}}	Individual weapon name.
@@ -74,8 +74,6 @@ A2	SkybearJetpack	{{R-r-w-W-Y-y sequence|flume-volant}} de {{b-B-C-c sequence|l�
 A2	Solar Cell	{{c|cellule}} {{W|solaire}}	Head noun cellule precedes the separately styled complement.
 A2	Solar Pumping Station	{{c|station de pompage}} {{W|solaire}}	Head noun station precedes the separately styled complement.
 A2	Strength Exo	{{K-y-K-K-K-K-K-K-K-K sequence|exosquelette}} {{W-W-W-W-W-R sequence|motorisé}}	Head noun exosquelette precedes the separately styled complement.
-A3	TauNoLonger	{{M|Tau-No-Longer}}	Proper name inherited from BaseTau.
-A3	TauWanderer	{{M|Tau errant}}	Proper name inherited from BaseTau.
 A2	Telemetric Visor	{{C|visière}} {{telemetric|télémétrique}}	Head noun visière precedes the separately styled complement.
 A3	TerrainBrightsheol	Brightsheol	Named location or landmark.
 A3	TerrainObservationLune	Lune d’observation	Named location or landmark.

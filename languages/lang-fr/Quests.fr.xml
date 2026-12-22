@@ -18,8 +18,8 @@
     <step ID="Find Mamon Souldrinker" Name="Trouver Mamon Souldrinker">
       <text>Rendez-vous au village barbicorne et trouvez Mamon Souldrinker.</text>
     </step>
-    <step ID="Recover the Amaranthine Prism" Name="Récupérer le prisme amaranthin">
-      <text>Rapportez le prisme amaranthin au gardien Indrix.</text>
+    <step ID="Recover the Amaranthine Prism" Name="Récupérer le prisme amarante">
+      <text>Rapportez le prisme amarante au Gardien Indrix.</text>
     </step>
   </quest>
   <quest ID="Fetch Argyve a Knickknack" Name="Un bibelot pour Argyve" Accomplishment="Vous avez apporté un bibelot à un vieil homme." Hagiograph="Dans un temple d’eau et de vigne, =name= enseigna à un vieil homme la valeur du chrome." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random|capitalize=, =name= scella =player.possessive= amitié avec la Guilde des Bricoleurs en épousant Argyve.">
@@ -158,18 +158,18 @@
       <text>Rendez-vous au village caché de Bey Lah et enquêtez sur les problèmes qui l’affligent.</text>
     </step>
   </quest>
-  <quest ID="Find Eskhind" Name="Trouver Eskhind" Accomplishment="Vous avez retrouvé la paria hindren Eskhind et ses sœurs dans un arbre évidé." Hagiograph="Souvenez-vous ! =name= réprimanda la paria Eskhind, qui avait fui son destin. Dès lors, on la connut sous le nom d’Eskhind la Douce." Gospel="Au mois de =month= de l’an =year=, l’accusée Eskhind provoqua =name= en duel pour connaître l’emplacement de l’héritage hindren Kindrish. =name= remporta le duel et convainquit Eskhind de retourner à Bey Lah.">
+  <quest ID="Find Eskhind" Name="Trouver Eskhind" Accomplishment="Vous avez retrouvé la paria hindren Eskhind et ses sœurs dans un arbre creux." Hagiograph="Souvenez-vous ! =name= réprimanda la paria Eskhind, qui avait fui son destin. Dès lors, on la connut sous le nom d’Eskhind la Douce." Gospel="Au mois de =month= de l’an =year=, l’accusée Eskhind provoqua =name= en duel pour connaître l’emplacement de l’héritage hindren Kindrish. =name= remporta le duel et convainquit Eskhind de retourner à Bey Lah.">
     <step ID="Find Eskhind" Name="Trouver Eskhind">
       <text>Trouvez Eskhind et récupérez Kindrish.</text>
     </step>
-    <step ID="Speak to Warden Neelahind" Name="Parler à la gardienne Neelahind">
-      <text>Parlez à la gardienne Neelahind, qui était très proche d’Eskhind.</text>
+    <step ID="Speak to Warden Neelahind" Name="Parler à la Gardienne Neelahind">
+      <text>Parlez à la Gardienne Neelahind, qui était très proche d’Eskhind.</text>
     </step>
     <step ID="Deliver News of Eskhind" Name="Rapporter des nouvelles d’Eskhind">
       <text>Rapportez à Keh ce que vous avez appris sur Eskhind.</text>
     </step>
   </quest>
-  <quest ID="Love and Fear" Name="L’amour et la peur" Accomplishment="Vous avez retrouvé et rendu un poème d’amour abandonné." Hagiograph="Quelle inspiration que =name=, dont l’intervention racheta si bien Eskhind la Douce qu’elle demanda la main de la plus grande championne de Bey Lah !" Gospel="Dans le cœur calciné d’une souche, =name= scella =player.possessive= amitié avec les hindren de Bey Lah en épousant Eskhind et la gardienne Neelahind.">
+  <quest ID="Love and Fear" Name="L’amour et la peur" Accomplishment="Vous avez retrouvé et rendu un poème d’amour abandonné." Hagiograph="Quelle inspiration que =name=, dont l’intervention racheta si bien Eskhind la Douce qu’elle demanda la main de la plus grande championne de Bey Lah !" Gospel="Dans le cœur calciné d’une souche, =name= scella =player.possessive:m= amitié avec les hindren de Bey Lah en épousant Eskhind et la Gardienne Neelahind.">
     <step ID="Rescue an Imperiled Love" Name="Sauver un amour en péril">
       <text>Intervenez avant que le destin des amants ne soit scellé.</text>
     </step>
@@ -177,15 +177,15 @@
       <text>Remettez la feuille de papier froissée à son auteur ou à la personne à qui elle était destinée.</text>
     </step>
   </quest>
-  <quest ID="Kith and Kin" Name="Amis et famille" Accomplishment="Pour le meilleur ou pour le pire, vous avez élucidé la disparition de Kindrish et aidé la gardienne Neelahind à rendre justice à Bey Lah." Hagiograph="Sauveur béni ! =name= apporta paix et prospérité aux hindren tourmentés de la prairie de Bey Lah." Gospel="S’opposant aux voleurs et aux autorités qui les favorisent, =name= mena une enquête dans le village de Bey Lah. Grâce à l’esprit =spice:elements.entity@elements[random].adjectives.!random= de =player.t's=, la gardienne Neelahind put rendre justice.">
-    <step ID="Brief Warden Neelahind" Name="Informer la gardienne Neelahind">
-      <text>Expliquez à la gardienne de Bey Lah que les circonstances du vol de Kindrish sont contestées.</text>
+  <quest ID="Kith and Kin" Name="Amis et famille" Accomplishment="Pour le meilleur ou pour le pire, vous avez élucidé la disparition de Kindrish et aidé la Gardienne Neelahind à rendre justice à Bey Lah." Hagiograph="Ô salut béni ! =name= apporta paix et prospérité au peuple-cerf tourmenté de la prairie de Bey Lah." Gospel="S’opposant aux voleurs et aux autorités qui les favorisent, =name= mena une enquête dans le village de Bey Lah. Grâce à l’esprit =spice:elements.entity@elements[random].adjectives.!random= de =player.t's=, la Gardienne Neelahind put rendre justice.">
+    <step ID="Brief Warden Neelahind" Name="Informer la Gardienne Neelahind">
+      <text>Expliquez à la Gardienne de Bey Lah que les circonstances du vol de Kindrish sont contestées.</text>
     </step>
     <step ID="Discover all the evidence" Name="Découvrir toutes les preuves">
       <text>Trouvez toutes les preuves qui pourraient mener au voleur.</text>
     </step>
     <step ID="Accuse the thief" Name="Accuser le voleur">
-      <text>Présentez vos preuves à la gardienne Neelahind et accusez la personne qui a volé Kindrish.</text>
+      <text>Présentez vos preuves à la Gardienne Neelahind et accusez la personne qui a volé Kindrish.</text>
     </step>
   </quest>
   <quest ID="The Buried Watchers" Name="Les veilleurs ensevelis" Accomplishment="Vous avez rendu visite à une communauté de mopango établie dans la Tombe." Hagiograph="Dans les profondeurs de la Tombe des Dévoreurs à Omonporch, =name= découvrit un clan de mopango en plein rituel secret. Iel accueillit le sultan parmi les siens et révéla ses secrets à =player.objective=." Gospel="Dans les profondeurs de la Tombe des Dévoreurs à Omonporch, =name= découvrit un clan de mopango en plein rituel secret. Iel accueillit le =sultanTerm= parmi les siens et révéla ses secrets à =player.objective=.">
@@ -229,29 +229,29 @@
   </quest>
   <quest ID="Landing Pads" Name="Pistes d’atterrissage">
     <step ID="Consult Settlements" Name="Consulter les communautés">
-      <text>Convainquez les dirigeants d’au moins trois communautés d’offrir un refuge aux slynths.</text>
+      <text>Convainquez les dirigeants d’au moins trois communautés d’offrir un refuge aux slynth.</text>
     </step>
     <step ID="Sanctuary Candidates" Name="Refuges possibles">
-      <text>Ces factions ont accepté d’accueillir les slynths.</text>
+      <text>Ces factions ont accepté d’accueillir les slynth.</text>
     </step>
-    <step ID="Bid the Slynth to Choose" Name="Demander aux slynths de choisir">
-      <text>Dites à Thah de réunir les slynths afin qu’ils prennent une décision.</text>
+    <step ID="Bid the Slynth to Choose" Name="Demander aux slynth de choisir">
+      <text>Dites à Thah de réunir les slynth afin qu’ils prennent une décision.</text>
     </step>
   </quest>
   <quest ID="Return to the Hydropon" Name="Retour à l’Hydropon">
     <step ID="Return to the Hydropon" Name="Retourner à l’Hydropon">
-      <text>Une fois les slynths installés dans leur nouveau foyer, parlez à Thah à l’Hydropon.</text>
+      <text>Une fois les slynth installés dans leur nouveau foyer, parlez à Thah à l’Hydropon.</text>
     </step>
   </quest>
-  <quest ID="If, Then, Else" Name="Si, alors, sinon" Accomplishment="Vous avez aidé Chavvah, l’Arbre de Vie, à accomplir le rituel de -elseing et à se séparer pour toujours de l’un de ses carillons-entités." Hagiograph="Beauté de la soustraction ! L’Émondeur =name= tailla l’Arbre de Vie pour lui donner une forme plus esthétique." Gospel="Agissant en accord avec les nombreuses volontés de l’Arbre de Vie, =name= apporta une pierre de transit au Soft lumineux sous le tronc de Chavvah. Là, =player.subjective= accomplit un rituel secret et regagna la surface à jamais transformé.">
+  <quest ID="If, Then, Else" Name="Si, alors, sinon" Accomplishment="Vous avez aidé Chavvah, l’Arbre de la Vie, à accomplir le rituel du -sinon et à se séparer pour toujours de l’un de ses carillons-entités." Hagiograph="Beauté de la soustraction ! Sécateur au poing, =name= tailla l’Arbre de la Vie pour lui donner une forme plus esthétique." Gospel="Agissant en accord avec les nombreuses volontés de l’Arbre de la Vie, =name= apporta une pierre de transit au Soft lumineux sous le tronc de Chavvah. Là, =player.subjective= accomplit un rituel secret et regagna la surface, et rien en =player.objective= ne fut plus jamais pareil.">
     <step ID="Gather Tau's Chime" Name="Récupérer le carillon de Tau">
       <text>Récupérez le carillon de Tau sur sa branche du Keter.</text>
     </step>
-    <step ID="Go to the Bottom of Taproot" Name="Atteindre l’extrémité de Taproot">
+    <step ID="Go to the Bottom of Taproot" Name="Atteindre le fond de la Racine pivotante">
       <text>Descendez le long de la racine pivotante de Chavvah jusqu’à son extrémité, 40 strates plus bas.</text>
     </step>
     <step ID="Reunite Tau with Her Chime" Name="Réunir Tau et son carillon">
-      <text>Mettez son carillon en contact avec Taproot et achevez le rituel de -elseing.</text>
+      <text>Mettez son carillon en contact avec la Racine pivotante et achevez le rituel du -sinon.</text>
     </step>
     <step ID="Return to the Keter" Name="Retourner au Keter">
       <text>Retournez au Keter et parlez à Dyvvrach.</text>

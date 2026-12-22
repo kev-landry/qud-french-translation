@@ -1,3 +1,4 @@
+using XRL;
 using XRL.World.Text.Attributes;
 using XRL.World.Text.Delegates;
 
@@ -77,6 +78,17 @@ namespace LanguagesOfQudFrench
         {
             if (Context.Value.Length == 0) return;
             Context.Value.Rebase(FrenchGrammar.Le(Context.Value.ToString(), FrenchGrammarData.Lexicon));
+        }
+
+        /// <summary>
+        /// =EskhindRoadDirection=: the game keeps the direction of the hollow tree of Bey Lah
+        /// by its English name ("north"), and shows it as it is.
+        /// </summary>
+        [VariableReplacer(new string[] { "EskhindRoadDirection" }, Override = true)]
+        public static string EskhindRoadDirection(VariableContext Context)
+        {
+            string direction = The.Game == null ? null : The.Game.GetStringGameState("EskhindRoadDirection");
+            return FrenchRoutes.TranslateWord("road-direction", direction ?? "");
         }
 
         /// <summary>

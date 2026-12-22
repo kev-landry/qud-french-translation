@@ -10,7 +10,7 @@ The mod rewrites these sentences on their way to the screen. This page describes
 how, and how to add a rule.
 
 The code is in `languages/lang-fr/CODE/` (`RoutePatches.fr.cs`, `FrenchRoutes.cs`,
-`FrenchBodyParts.cs`), the rules in `languages/lang-fr/ROUTES/` and the body part
+`FrenchBodyParts.cs`, and `InventoryCategories.fr.cs` for `ScreenTitle`), the rules in `languages/lang-fr/ROUTES/` and the body part
 words in `languages/lang-fr/GRAMMAR/`.
 
 ## Routes
@@ -29,10 +29,12 @@ mod: the mod ships no binary.
 | `Interruption` | what stops an automatic action, « Vous cessez d’explorer : … » | `AutoAct.Interrupt(string, …)` |
 | `ChoiceTag` | the tag after a choice of a conversation, `[Accept Quest]` | `GetChoiceTagEvent.For` |
 | `Dialogue` | the reputation that the water ritual adds under a line of dialogue | `WaterRitual.HandleEvent(DisplayTextEvent)` |
-| `Statue` | the name of the statue of a creature and the first line of its description; both are saved with the object | `RandomStatue.SetCreature` |
+| `Statue` | the name of the statue of a creature and the first line of its description, and the name of a mural of the player; they are saved with the object | `RandomStatue.SetCreature`, `PlayerMuralController.updatePlayerMural` |
 | `ParticleText` | a text that floats above a creature | the `ParticleText` methods of `GameObject` |
 | `ScreenTitle` | a title fixed in the scene of the game | `TradeScreen.UpdateTitleBars` (`InventoryCategories.fr.cs`) |
 | `Ability` | the name of an activated ability written in the code, « Prowl », and its description | `ActivatedAbilities.AddAbility`, `GameObject.SetActivatedAbilityDisplayName`, `ActivatedAbilityEntry.Read` (saved games) |
+| `Journal` | an entry of the chronicle of the player, « You journeyed to Red Rock. »; it is saved with the game | `JournalAPI.AddAccomplishment` |
+| `Quest` | the quest of Pax Klanq: its name, the texts of its end, and each step as two lines (its name, its text) | `XRLGame.StartQuest`, `SpreadPax.Init` |
 | `NameTag` | a tag after a name, `[swimming]` or `(capacitor: Full)`; the result agrees with the name | none: `FrenchDescriptionBuilder` (`NameBuilder.fr.cs`) hands it over |
 | (body parts) | name of a body part or equipment slot | `BodyPart.GetCardinalName`, `GetOrdinalName`, `GetCardinalDescription`, `GetOrdinalDescription` |
 
@@ -48,7 +50,23 @@ When the game loads the mod in French, each patch class writes one line to `Play
 ```
 
 A failure is logged as `[QudFR] Route patch failed` and leaves the other patches in
-place.
+place. Other patches write the same line without being routes: `Faction`, `Title`,
+`LiquidName` and `FilterBar` (the filters of the trade screen) give a French name,
+`EndgameTombstone` gives the credits the sentence that the summary screen reads in
+`Strings.fr.xml`, `Inquiry` and `InquiryOutcome` give the English words of the inquiry of
+Bey Lah in French (*trade*, *Hindriarch Esk*; map `inquiry`), `ZoneSearch` and `ZoneName` are described below.
+
+### Names that the game searches
+
+Two methods look for an English place in the *displayed* name of the zone:
+`ZoneManager.SetActiveZone` writes a journal entry the first time that the player enters
+the Asphalt Mines or the Tomb of the Eaters, and `SpreadPax.Check` completes a step of the
+quest of Pax Klanq. With a French name neither would ever happen. While they run, the
+patches `ZoneSearch` and `ZoneName` add the English of the place after its name, from the
+map `zone-name` of `ROUTES/maps.tsv`; what is displayed does not change.
+
+**When you rename one of these places in `Worlds.fr.xml`, change its line in the map**:
+`tests/test_zone_names.py` fails otherwise.
 
 ## Rules
 
