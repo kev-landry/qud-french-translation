@@ -1,7 +1,11 @@
 # Recaler les tables françaises sur un nouvel export
 
 La fusion compare deux exports anglais et les XML français. Elle déplace les
-traductions existantes et prépare des listes de travail. Utilisez Bash, Git,
+traductions existantes et prépare des listes de travail. Les exports anglais viennent du
+dépôt [gnarf/caves-of-qud-example-language](https://github.com/gnarf/caves-of-qud-example-language),
+tenu par Corey Frang, qui développe l’interface du jeu : une étiquette par version.
+
+Utilisez Bash, Git,
 CPython 3.11+ et `rsync`, depuis la racine d’une copie de travail propre.
 
 ## 1. Choisir les révisions

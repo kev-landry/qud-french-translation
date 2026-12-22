@@ -323,6 +323,10 @@ included:
 
 The words are in `Genders.fr.xml` and `PronounSets.fr.xml`.
 
+`=x.species=` and `=x.apparentSpecies=` read the map `species` of `ROUTES/maps.tsv`: the
+game gives an English word (*human*), which its code also compares. A species that is not
+in the map stays in English.
+
 ## What the checks accept
 
 `tools/dev.sh check` (T1) compares the tokens of a
@@ -371,11 +375,9 @@ What the French tokens do not handle yet, so that a translator knows when to
 write around them:
 
 - Present tense only (see *Limits* under *Verbs*).
-- About 380 values of the tables hold a bare possessive without a form, which gives the
+- 110 values of the tables hold a bare possessive without a form, which gives the
   possessor's own word (*sa* for a female possessor, whatever the noun);
   `translations/todo/possessives.jsonl` lists them.
-- `=x.species=` and `=x.apparentSpecies=` read the map `species` of `ROUTES/maps.tsv`:
-  the game gives an English word (*human*), which its code also compares.
 - A creature's name does not agree with its sex: a female hunter is still
   *chasseur*.
 - An English verb missing from `GRAMMAR/english-verbs.tsv` that ends like a French
@@ -393,8 +395,9 @@ write around them:
 - `=n.cardinal.no=` before a hard-coded noun is masculine (*aucun pénalité*): write
   `=n.cardinal.no.things:pénalité=`, which agrees.
 - A few names and reasons are written in the game's code without a table or a route:
-  *defending their village* (`VillageCoda`), *space inverter* (`SwapOnHit`), the quest
-  steps of `SpreadPax`, and about 45 entries of the player's chronicle (*You journeyed to
-  Red Rock.*) that reach `JournalAPI.AddAccomplishment` without a table.
+  *defending their village* (`VillageCoda`), *space inverter* (`SwapOnHit`), the faction
+  names of the epilogue (`EndGame`), the articles in the description of a golem
+  (`GolemQuestSelection`), and the mural and gospel texts of the entries that the code adds
+  to the player's chronicle. The entries themselves have rules (`Journal` route).
 - A pronoun set made by the player whose possessive is not a French determiner is
   shown as it is.

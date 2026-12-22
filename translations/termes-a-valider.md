@@ -10,7 +10,7 @@ fige dans `translations/glossary.json` / je corrige les fichiers en conséquence
 | `-sib` (suffixe du rituel de l'eau, ex. "water-sib") | Dialogues + messages de réputation | ✅ fait : `frère de l'eau` | OK |
 | `-kin` (suffixe du rituel de l'eau, ex. "water-kin") | Dialogues (rare) | ✅ fait : `parent de l'eau` | OK |
 | `Chrome-Tauted` (épithète de créature légendaire) | Naming.fr.xml | `Chromé-Vanté` | |
-| Répliques Snapjaw en anglais cassé ("live and drink, ehehe.", "gnaa! live and drink!", "ehh, what for you talk me?") | Dialogues Snapjaw | « que l’eau te garde, ehehe. », « gnaa ! que l’eau te garde ! », « ehh, pourquoi vous me parlez ? » | formule validée ; le reste est à relire |
+| Répliques Snapjaw en anglais cassé ("live and drink, ehehe.", "gnaa! live and drink!", "ehh, what for you talk me?") | Dialogues Snapjaw | « que l’eau te garde, ehehe. », « gnaa ! que l’eau te garde ! », « ehh, pourquoi toi parler moi ? » | formule validée ; répliques réécrites le 2026-12-22 |
 | `Ayuh.` (interjection régionale, façon "yeah") | Dialogue Rokhas | `Ouaip.` | |
 | `gyre wight of Qas/Qon` (nom de créature) | Creatures.fr.xml | `revenant du Gyre de Qas/Qon` | |
 | `Cragmensch`, `Svardym`, `Yanshufim`, `Naphtaali`, `Issachari` (noms de peuples/tribus) | Factions, dialogues | laissés tels quels (noms propres) | |

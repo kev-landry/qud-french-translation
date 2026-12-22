@@ -17,7 +17,7 @@ Ce fork est en développement. La [fiche Workshop](https://steamcommunity.com/sh
 ## 🙋 Vous avez repéré une erreur ?
 
 Il reste des passages en anglais et des tournures maladroites,
-surtout dans les livres, les dialogues et les textes
+surtout dans les livres, les quêtes, les descriptions d’objets et les textes
 procéduraux.
 
 > [!NOTE]
@@ -44,14 +44,29 @@ procéduraux.
 
 ## ✨ Ce qui est traduit
 
-| | |
-|---|---|
-| 📚 **Tables de langue** | 44 fichiers XML : objets, créatures, compétences, mutations, quêtes, interface, options, dégâts et causes de mort… |
-| 💬 **Dialogues** | Plus de 4 500 répliques. 108 conversations sur 207 sont réécrites, avec une voix par personnage ; les autres sont encore une traduction automatique |
-| 📜 **Chroniques procédurales** | Les 5 765 fragments de l'histoire des sultans (`HistorySpice`) |
-| ⚔️ **Messages générés par le code** | 141 règles pour le combat, les menus, le commerce, les capacités, les repères… |
-| 🔤 **Grammaire** | Articles, genres, pluriels, conjugaison et ordre des adjectifs calculés en français pour les noms que le jeu insère |
-| 📖 **Terminologie** | Un [glossaire](translations/glossary.json) commun pour les termes propres à Qud |
+Presque tous les textes du jeu ont une version française, mais pas de la même qualité :
+une partie est réécrite depuis l’anglais, le reste est encore une première traduction
+automatique. Peu de ces textes ont été relus en jeu.
+
+| | Contenu | État |
+|---|---|---|
+| 💬 **Dialogues** | 208 conversations, plus de 4 500 répliques | ✅ Réécrits, une voix par personnage |
+| 🐾 **Créatures** | Noms et descriptions, chérubins compris | ✅ Descriptions réécrites, noms corrigés |
+| 📜 **Chroniques** | 5 765 fragments : sultans, villages, quêtes, cuisine (`HistorySpice`) | 🟡 Sultans et villages réécrits ; quêtes de village et noms de plats à reprendre |
+| ⚔️ **Phrases écrites dans le code** | 199 règles : combat, morts, commerce, rituel de l’eau, capacités, journal… | 🟡 Une partie ; plusieurs centaines d’autres mêlent encore français et anglais |
+| 🩸 **Dégâts et propriétés** | Dégâts et causes de mort, propriétés des objets et des repas | ✅ Traduits, avec les accords |
+| 🖥️ **Interface, compétences, mutations, manuel** | Menus, options, messages, effets, descriptions | 🟡 Traduits, corrigés par endroits |
+| 📖 **Livres et quêtes** | Livres du jeu, journal de quêtes | 🟠 Quelques textes réécrits, le reste à reprendre |
+| 🎒 **Objets, meubles, murs, plats** | Noms et descriptions, avec quelques créatures cachées | 🟠 Noms revus ; environ 1 500 descriptions encore automatiques |
+
+Deux choses servent à tous ces textes :
+
+- 🔤 **la grammaire** : articles, genres, pluriels, contractions, possessifs, conjugaison et
+  ordre des adjectifs sont calculés en français pour les noms que le jeu insère ;
+- 📚 **le [glossaire](translations/glossary.json)** : une seule traduction par terme propre à Qud.
+
+Les chiffres détaillés, et la façon de les obtenir, sont dans
+[l’état de la traduction](TRANSLATION_STATUS.md).
 
 ---
 
@@ -84,9 +99,10 @@ Rien n'est accepté sans relecture.
 <summary><b>Règles de traduction essentielles</b></summary>
 
 - ne pas modifier les clés techniques comme `ID`, `Name`, `Context` ou `Load="Merge"` ;
-- traduire uniquement les contenus et attributs visibles ;
-- conserver exactement les jetons tels que `=currentLanguage=`,
-  `=commandKey:CmdUse=`, `{{W|...}}`, `[[...]]` et les entités XML ;
+- traduire uniquement les contenus et attributs visibles, depuis l’anglais et selon le sens ;
+- conserver les jetons tels que `=currentLanguage=` et `=commandKey:CmdUse=`, les couleurs
+  `{{W|...}}`, les `[[...]]` et les entités XML ; seuls le verbe et le mot à accorder d’un
+  jeton se traduisent ;
 - conserver `Lang="fr"` et `Encoding="utf-8"` à la racine des tables ;
 - ne pas traduire les syllabes `prefix`, `infix` et `postfix` de `Naming`, qui servent
   à fabriquer les noms propres procéduraux ;
@@ -101,19 +117,37 @@ Détails, tableau des jetons et exemples dans [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ---
 
+## 👋 Comment c’est fait
+
+J’avais pas mal d’idées sur l’architecture et la façon de traduire, trop pour les envoyer
+PR par PR au mod de ycpk, d’où ce fork.
+
+Je me suis concentré sur l’architecture, sur la logique de traduction (le *provider*, qui gère
+les articles, les accords et les conjugaisons) et sur la création d’un *skill* afin que l’agent
+adapte le texte plutôt que de le traduire mot à mot. Pour le reste, j’utilise des agents IA qui
+traduisent par batchs, puis je teste en jeu ou via le tooling Python.
+
+Je suis fullstack JS/TS à la base et je fais rarement du C#, même si ça a été l’occasion de m’y
+replonger 😅. Si mon C# vous pique les yeux, ou si une phrase sonne faux, n’hésitez pas à
+[proposer une correction](CONTRIBUTING.md) !
+
+---
+
 ## 🛠️ Informations techniques
 
 <details>
 <summary><b>Méthode de traduction et rapports</b></summary>
 
-La traduction combine une première passe automatique locale, une relecture locale
-contextuelle, un glossaire terminologique et des corrections françaises écrites à
-la main pour les règles les plus sensibles : manuel, caractéristiques, compétences,
-mutations, pouvoirs et quêtes principales.
+Le [mod d’origine](https://github.com/YiffyC/CoQ-fr) reposait sur une première passe
+automatique, un glossaire et des corrections ciblées. Dans ce fork, l’IA reprend les textes
+depuis l’anglais, un personnage ou un écran à la fois : lire le contexte dans le jeu, fixer
+la voix et les termes, écrire, puis lancer les vérifications automatiques. Elles portent
+sur les jetons, les couleurs, la typographie et le glossaire, pas sur le sens : la relecture
+en jeu reste nécessaire.
 
-- [`TRANSLATION_STATUS.md`](TRANSLATION_STATUS.md) : état de la couverture, avec ce qui manque
-- `tools/dev.sh check` : contrôle de la typographie et des termes du glossaire, à chaque proposition
-- `tools/dev.sh todo` : ce qu'il reste à traduire, les textes vus en jeu d'abord
+- [`TRANSLATION_STATUS.md`](TRANSLATION_STATUS.md) : état de la traduction, avec ce qui manque
+- `tools/dev.sh check` : vérifications et tests, lancés aussi à chaque proposition
+- `tools/dev.sh todo` : les textes vus en anglais dans le jeu
 - [`translations/termes-a-valider.md`](translations/termes-a-valider.md) : termes encore en discussion
 
 Le texte anglais officiel reste la source de la traduction française. Voir les [crédits](CREDITS.md) pour les apports du mod allemand.
@@ -121,15 +155,23 @@ Le texte anglais officiel reste la source de la traduction française. Voir les 
 </details>
 
 <details>
-<summary><b>Sources anglaises officielles</b></summary>
+<summary><b>Textes anglais et montées de version du jeu</b></summary>
 
-Les modèles installés avec le jeu sont ici :
+À chaque nouvelle version du jeu, les tables françaises sont recalées sur le dépôt
+[**gnarf/caves-of-qud-example-language**](https://github.com/gnarf/caves-of-qud-example-language).
+Il est tenu par Corey Frang, qui développe l’interface de Caves of Qud, et contient les textes
+anglais à traduire (`ExampleLanguage`), avec une étiquette par version. On voit donc ce qui a
+changé entre deux versions, par exemple
+[de 212.32 à 212.33](https://github.com/gnarf/caves-of-qud-example-language/compare/212.32...212.33).
 
-```text
-<bibliothèque Steam>\steamapps\common\Caves of Qud\CoQ_Data\StreamingAssets\Base\ExampleLanguage
-```
+- Version suivie aujourd’hui : **2.0.212.33**. Son commit est dans [`tools/export-revision`](tools/export-revision).
+- `tools/dev.sh export` télécharge ces textes ; les vérifications s’en servent aussi.
+- La marche à suivre est dans
+  [Recaler les tables françaises sur un nouvel export](docs/updating-to-a-new-game-version.md).
 
-Exemples de correspondances :
+Les mêmes fichiers sont installés avec le jeu, dans
+`Caves of Qud/CoQ_Data/StreamingAssets/Base/ExampleLanguage`. À chaque table anglaise
+correspond une table française :
 
 ```text
 Options.example.xml  -> languages/lang-fr/Options.fr.xml
@@ -144,7 +186,7 @@ Items.example.xml    -> languages/lang-fr/Items.fr.xml
 
 ```bash
 tools/dev.sh find mark target   # où est ce texte ? Remplacez « mark target » par quelques mots de la phrase vue en jeu
-tools/dev.sh check              # contrôles et tests
+tools/dev.sh check              # vérifications et tests
 tools/dev.sh install            # jeu fermé : copie le mod dans le jeu
 tools/dev.sh run                # lance le jeu
 tools/dev.sh log                # erreurs du mod relevées par le jeu
@@ -169,31 +211,16 @@ languages/
     Strings.fr.xml
     Strings.Conversations.fr.xml
     …
+docs/                guides : jetons, noms, règles de route, publication, mise à jour
+tests/               tests de la grammaire, des règles et des outils
 tools/
-  dev.sh
-  mod_payload.py
+  dev.sh             toutes les commandes : tools/dev.sh help
+  export-revision    version des textes anglais suivie
 translations/
-  glossary.json
-  curated-overrides.json
+  glossary.json      termes fixés
   termes-a-valider.md
+  todo/              listes de travail : textes vus en anglais, changements de version
 ```
-
-</details>
-
-<details>
-<summary><b>Correctif important (0.5.0) : noms procéduraux</b></summary>
-
-Une passe précédente avait traduit mot à mot les fragments phonétiques de
-`Naming.fr.xml` (`prefix`/`infix`/`postfix`), utilisés pour fabriquer les noms
-propres procéduraux des créatures et des lieux : par exemple le fragment `wom`
-était devenu la phrase « le nom de l'entreprise ». Ces fragments sont désormais
-laissés intacts (comme le fait le mod allemand pour tout ce fichier), tandis que
-les épithètes réelles (`value`) et les gabarits de lieux (`template`) ont été
-retraduits proprement, sans article superflu et sans jeton de variable dupliqué
-ou manquant. Les 16 résidus signalés par l'audit linguistique ont également été
-corrigés, ainsi que les règles dynamiques des messages assemblés par le jeu
-(certaines manquaient et quelques-unes contenaient encore des mots allemands
-non traduits, ex. « Euch », « Ihr », hérités du modèle de référence).
 
 </details>
 

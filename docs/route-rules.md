@@ -50,7 +50,9 @@ When the game loads the mod in French, each patch class writes one line to `Play
 ```
 
 A failure is logged as `[QudFR] Route patch failed` and leaves the other patches in
-place. Other patches write the same line without being routes: `Faction`, `Title`,
+place. A route with several patches writes a line for each: `AbilityName` and `SavedAbility`
+for `Ability`, `PlayerMural` for `Statue`, `DeathReason` for `Journal`. Other patches write
+the same line without being routes: `Faction`, `Title`,
 `LiquidName` and `FilterBar` (the filters of the trade screen) give a French name,
 `EndgameTombstone` gives the credits the sentence that the summary screen reads in
 `Strings.fr.xml`, `Cherub` and `CherubDescription` rebuild the name, the powers and the description of a
@@ -175,5 +177,8 @@ part types of the installed game that the data does not cover.
   agreement have a rule.
 - A sentence that the game takes from a table (`DamageTypes`: damage and cause of
   death) is not a matter for a rule.
-- Texts that never pass through a route cannot be reached: labels compared by the
-  game's code, such as the tab names of the journal screen.
+- Texts that never pass through a route cannot be reached: each needs its own patch, as
+  the tabs of the journal have. A text that the game's code compares must stay in
+  English where it is compared, and be translated only where it is displayed.
+- `=locationPath=`, in the messages of the journal, gives the English name of the tab:
+  « Locations > Les repaires », while the tab reads « Lieux ».

@@ -84,7 +84,8 @@ Use only one copy. On Windows the parent is
 4. Choose Français, restart and repeat in a **new** game. Look for French
    chronicles and slots such as « Main gauche ». Check `languages/lang-fr`,
    compilation and Harmony success, `TranslatorFrench`, one route summary per
-   patch class (18) with zero failures and no data errors. Investigate any log errors and
+   patch class (30; `grep -c "\[HarmonyPatch\]" languages/lang-fr/CODE/*.cs` counts
+   them) with zero failures and no data errors. Investigate any log errors and
    document remaining string misses. Do not reuse a save across languages.
 5. Compare the package manifest and `languages/` byte for byte with the tested
    copy. Keep the candidate local until the maintainer clears all blockers.

@@ -20,11 +20,16 @@
   and compute articles, demonstratives, counted nouns, titles, places, factions,
   liquids and body parts in French.
 - Translate damage messages, causes of death, the properties given by items and
-  meals, and 141 kinds of sentences written in the game's code, among them trade,
-  the water ritual, interrupted actions and abilities.
-- Rewrite 108 of the 207 conversations, one voice per character, and the frames and
-  word lists of the chronicles. *Live and drink* becomes « Que l’eau te garde » or
-  « Que l’eau vous garde ».
+  meals, and 199 kinds of sentences written in the game's code, among them trade,
+  the water ritual, interrupted actions, abilities, the player's chronicle, what killed
+  the player and the blows that armor stops.
+- Rewrite the 208 conversations, one voice per character, and the frames and word lists
+  of the chronicles. *Live and drink* becomes « Que l’eau te garde » or « Que l’eau vous
+  garde ».
+- Rewrite the creature descriptions, correct many creature names, and compose the names,
+  powers and descriptions of the cherubim in French.
+- Rewrite the founding stories, welcomes, books and proverbs of the generated villages.
+- Name the tabs of the journal and the species of a creature in French.
 
 ## 0.8.0
 
