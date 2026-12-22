@@ -1,0 +1,18 @@
+# Adjectives that French places before the noun: masculine singular, then the form
+# used before a vowel or a mute h when it differs ("vieil automate").
+#
+# Any other adjective of a displayed name is written after the noun
+# (CODE/FrenchNames.cs). Feminines and plurals come from the usual rules and from
+# adjectives.tsv and plurals.tsv.
+
+petit
+grand
+gros
+vieux	vieil
+jeune
+beau	bel
+joli
+nouveau	nouvel
+bon
+mauvais
+faux

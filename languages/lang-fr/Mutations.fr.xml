@@ -208,10 +208,10 @@
         <p>+<stat Name="SpeedBonus"/> Rapidité</p>
       </leveltext>
     </mutation>
-    <mutation Name="Horns" DisplayName="Cornes" BearerDescription="Les cornées">
+    <mutation Name="Horns" DisplayName="Cornes" BearerDescription="les cornus">
       <description>
         <p>
-          <gametext>Les cornes =horns.A.name.or.plural= =horns.verb:saillir= sortent de votre tête.</gametext>
+          <gametext>=horns.A.name.or.plural= =horns.verb:sortir= de votre tête.</gametext>
         </p>
       </description>
       <leveltext>

@@ -58,9 +58,23 @@ namespace LanguagesOfQudFrench
             Definite,
             Indefinite,
             Partitive,
+            Demonstrative,
         }
 
         private static readonly CultureInfo French = FindFrenchCulture();
+
+        public TranslatorFrench()
+        {
+            try
+            {
+                FrenchDescriptionBuilder.ReplaceKeptBuilders();
+            }
+            catch (Exception error)
+            {
+                // Names made with the builders kept by the game stay in English order.
+                UnityEngine.Debug.LogWarning(FrenchGrammarData.LogPrefix + "Name builders not replaced: " + error);
+            }
+        }
 
         /// <summary>Used by the game to format dates and to compare and sort text.</summary>
         public override CultureInfo GetCultureInfo()
@@ -115,6 +129,11 @@ namespace LanguagesOfQudFrench
                 return PossessiveDeterminer(owner, Params.Object, Params.Word, Params.AsIfKnown, Params.UsingAdjunctNoun, capital);
             }
 
+            // =container.the.name:withIndicativeProximal= passes the game's "this" or "these".
+            if (Params.UseAsDefault != null && IsEnglishDemonstrative(Params.UseAsDefault)
+                && string.Equals(article, Params.UseAsDefault + " ", StringComparison.OrdinalIgnoreCase))
+                return FrenchArticle(ArticleKind.Demonstrative, Params.Object, Params.Word, Params.AsIfKnown, Params.UsingAdjunctNoun, char.IsUpper(article[0]));
+
             PossessedName request = pending;
             string possessor;
             if (request != null && Params.UseAsDefault != null && ReferenceEquals(request.Object, Params.Object)
@@ -130,6 +149,11 @@ namespace LanguagesOfQudFrench
             if (article == EnglishDefinite || article == EnglishDefiniteCapital)
                 return FrenchArticle(ArticleKind.Definite, Params.Object, Params.Word, Params.AsIfKnown, Params.UsingAdjunctNoun, Params.Capital);
             return article;
+        }
+
+        private static bool IsEnglishDemonstrative(string word)
+        {
+            return string.Equals(word, "this", StringComparison.OrdinalIgnoreCase) || string.Equals(word, "these", StringComparison.OrdinalIgnoreCase);
         }
 
         /// <summary>
@@ -186,7 +210,7 @@ namespace LanguagesOfQudFrench
             string article;
             if (plural)
             {
-                article = kind == ArticleKind.Definite ? "les " : "des ";
+                article = kind == ArticleKind.Definite ? "les " : kind == ArticleKind.Demonstrative ? "ces " : "des ";
             }
             else
             {
@@ -196,6 +220,7 @@ namespace LanguagesOfQudFrench
                 NounOf(target, name, asIfKnown, usingAdjunctNoun, kind != ArticleKind.Indefinite, out gender, out elides);
                 if (kind == ArticleKind.Definite) article = FrenchGrammar.DefiniteArticle(gender, false, elides);
                 else if (kind == ArticleKind.Indefinite) article = FrenchGrammar.IndefiniteArticle(gender, false);
+                else if (kind == ArticleKind.Demonstrative) article = FrenchGrammar.Demonstrative(gender, false, elides) + " ";
                 else article = FrenchGrammar.PartitiveArticle(gender, false, elides);
             }
             return capital ? FrenchGrammar.Capitalize(article) : article;
@@ -225,14 +250,21 @@ namespace LanguagesOfQudFrench
             if (name == null)
                 name = target.GetDisplayName(AsIfKnown: asIfKnown, Short: true);
 
-            string firstWord = FrenchGrammar.FirstWord(name);
-            if (!declared) gender = FrenchGrammarData.GenderOfNoun(target, firstWord, name, usingAdjunctNoun);
-            if (needElision) elides = FrenchGrammar.WordElides(firstWord, FrenchGrammarData.Lexicon);
+            // The article elides before the first word, but agrees with the noun: "la petite caisse".
+            if (!declared) gender = FrenchGrammarData.GenderOfNoun(target, FrenchNames.HeadNoun(name, FrenchGrammarData.Lexicon), name, usingAdjunctNoun);
+            if (needElision) elides = FrenchGrammar.Elides(name, FrenchGrammarData.Lexicon);
         }
 
         // ------------------------------------------------------------------
         // Display name
         // ------------------------------------------------------------------
+
+        /// <summary>The builder that puts the parts of a name in French order.</summary>
+        public override DescriptionBuilder CreateDescriptionBuilder(int Cutoff = int.MaxValue, bool BaseOnly = false)
+        {
+            // As in TranslatorBase, the cutoff is set by the caller afterwards.
+            return new FrenchDescriptionBuilder { BaseOnly = BaseOnly };
+        }
 
         /// <summary>
         /// Builds the possessed form the French way: "la dague de Mehmet", "la hache du
@@ -451,7 +483,31 @@ namespace LanguagesOfQudFrench
             if (player || subject.HasProperName) return GenderOfPronouns(subject.GetPronounProvider(AllowSecondPerson: false));
 
             string name = subject.GetDisplayName(Short: true);
-            return GenderOfNoun(subject, FrenchGrammar.FirstWord(name), name, false);
+            return GenderOfNoun(subject, FrenchNames.HeadNoun(name, Lexicon), name, false);
+        }
+
+        /// <summary>
+        /// Gender and number of the adjectives added to <paramref name="name"/>, the
+        /// name of <paramref name="subject"/> without them. Same rules as
+        /// <see cref="GenderForAgreement"/>, which cannot be used while the displayed
+        /// name is being built. An object not understood shows another name ("artefact
+        /// étrange"): the gender its blueprint declares is not the one of that name.
+        /// </summary>
+        public static void AgreementOf(GameObject subject, string name, out FrenchGender gender, out bool plural)
+        {
+            gender = FrenchGender.Masculine;
+            plural = subject != null && subject.GetPlurality();
+            bool declared = subject != null && TryGetDeclaredGender(subject, false, out gender);
+            if (subject != null && subject.HasProperName)
+            {
+                if (!declared) gender = GenderOfPronouns(subject.GetPronounProvider(AllowSecondPerson: false));
+                return;
+            }
+            if (declared && subject.Understood()) return;
+
+            FrenchGender listed;
+            string noun = FrenchNames.HeadNoun(name ?? "", Lexicon);
+            if (noun.Length > 0 && Lexicon.TryGetGender(noun, out listed)) gender = listed;
         }
 
         /// <summary>Feminine when the subject pronoun of the set is "elle" or "elles".</summary>
@@ -541,7 +597,8 @@ namespace LanguagesOfQudFrench
             foreach (string error in errors)
                 UnityEngine.Debug.LogWarning(LogPrefix + "Grammar data: " + error);
             UnityEngine.Debug.Log(LogPrefix + "Grammar data loaded: " + loaded.GenderCount + " genders, " + loaded.ElisionCount + " elision entries, "
-                + loaded.PluralCount + " plurals, " + loaded.AdjectiveCount + " feminines, " + loaded.VerbCount + " verbs, "
+                + loaded.PluralCount + " plurals, " + loaded.AdjectiveCount + " feminines, "
+                + loaded.BeforeNounCount + " adjectives before the noun, " + loaded.EnglishNamePartCount + " English name parts, " + loaded.VerbCount + " verbs, "
                 + loaded.EnglishVerbCount + " English verbs, " + loaded.EnglishAdverbCount + " English adverbs, " + errors.Count + " error(s).");
             return loaded;
         }

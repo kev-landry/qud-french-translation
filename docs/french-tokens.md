@@ -143,6 +143,13 @@ Tokens that only choose between their parameters (`ifPlural`, `isPlural`,
 `=faction.ifPlural:vous méprisent:vous méprise=`. `=n.sign:a diminué:a augmenté=`
 chooses by the sign of a number: zero or less first.
 
+`=n.a.or.cardinal.things:mur:murs=` gives *un mur*, *trois murs*, and
+`=n.a.or.x.things:mur=` *un mur*, *3 murs*. With an object as argument,
+`=n.a.or.cardinal.names#object=`, `=n.a.or.x.things#object=`, `=n.cardinal.names#object=`,
+`=object.countable.name#n=` and `=object.pluralName=` give its French name and plural:
+*une hache à main*, *trois haches à main*, *aucune hache à main*, *deux paires de gants
+en cuir*.
+
 `=object.pluralize=` gives the object's name without article, in the plural.
 `=object.pluralize.word:compagnon=` and `=object.pluralize#word=` give the word in
 the plural when the object is plural.
@@ -162,6 +169,41 @@ elision. `|au` and `|de` then contract it.
 
 The gender is read from `GRAMMAR/genders.tsv`; a noun that is not listed is
 masculine. `|le` is for singular nouns.
+
+`|article` gives *un* or *une* in the same way, and may be followed by `|de` or
+`|au`:
+
+| Table | attaque psychique | saignement du nez | 8 |
+|---|---|---|---|
+| `=source\|article=` | une attaque psychique | un saignement du nez | 8 |
+| `=source\|article\|de=` | d’une attaque psychique | d’un saignement du nez | de 8 |
+
+A number takes no article, whether it comes from `|article` or from
+`=chance.a.number=`: write `=chance.a.number=% de chances`.
+
+## This and that
+
+`=object.this=`, `=object.that=` and their longer names (`indicativeProximal`,
+`indicativeDistal`) stand alone or before a noun in English. In French the word
+agrees with the noun that follows, which is not the name of the object. Give that
+noun, in the singular, as the parameter; the number comes from the object:
+
+| Table | one object | several |
+|---|---|---|
+| `=object.this:arme= =object.pluralize.word:arme=` | cette arme | ces armes |
+| `=object.this:artefact= …` | cet artefact | ces artefacts |
+| `=object.this=` (no noun follows) | cet objet | ces objets |
+
+Two words stand for a noun that the game chooses:
+
+- `=object.this:category= =object.descriptiveCategory:matchPlurality=`: *cette arme*,
+  *cet implant*, *ces objets*;
+- `=pronouns.this:personTerm= =pronouns.personTerm=`: *cet homme*, *cette femme*.
+
+`=object.this.them:appareil= =object.nounIfBareIndicative:appareil=` gives *cet
+appareil* for a thing and the pronoun for a person: write the same noun in both.
+`=object.the.name:withIndicativeProximal=` agrees by itself (*cette hache à main*).
+French has one word for *this* and *that*.
 
 ## Possessives
 
@@ -194,6 +236,19 @@ does: *son*, or *sa* for a female possessor, whatever the noun. The bare possess
 tables that have no form yet are listed in `translations/todo/possessives.jsonl`
 (`tools/list_possessives.py` rebuilds the list).
 
+## Words that name or address a person
+
+`=player.formalAddressTerm=`, `personTerm`, `immaturePersonTerm`, `offspringTerm`,
+`siblingTerm` and `parentTerm` follow the pronouns of the person, the player's own
+included:
+
+| Table | Iseppa | Mehmet | iel | several |
+|---|---|---|---|---|
+| `=player.formalAddressTerm=` | amie | ami | ami | amis |
+| `=player.offspringTerm=` | fille | fils | enfant | enfants |
+
+The words are in `Genders.fr.xml` and `PronounSets.fr.xml`.
+
 ## What the checks accept
 
 `tools/dev.sh check` (T1) compares the tokens of a
@@ -205,6 +260,8 @@ accept the differences listed in `tools/token-equivalences.json`:
   `if`, `sign`), may be translated, but their number and the keep-as-is parameters
   may not change;
 - `pluralize` and `things` may take an irregular plural the source does not have;
+- the words of `threshold` may be translated, not its number;
+- `this` and `that` may take the noun that follows (see *This and that*);
 - the word of `|when.confused:...` may be translated;
 - a bare possessive may take `:m`, `:f` or `:pl`;
 - `=...agree:...=` may be added, and `=...ifPlural:...=` where English has a verb
@@ -213,7 +270,8 @@ accept the differences listed in `tools/token-equivalences.json`:
   also conjugates for the player: `=subject.Does:ne pas pouvoir= atteindre` for
   `=subject.The.name= cannot reach`, `=subject.It.does:avoir= violé` for
   `=subject.They= violated`;
-- a bare number may take its noun: `=amount.things:dégât=` for `=amount= damage`.
+- a bare number may take its noun: `=amount.things:dégât=` for `=amount= damage`,
+  `=radius.things:case=` for `=radius.a.number=-square`.
 
 `tools/convert_verbs.py` converted the English verb parameters of the translated
 values to French; it lists the negative, contracted and past forms it left for a
@@ -232,10 +290,10 @@ write around them:
   *chasseur*.
 - An English verb missing from `GRAMMAR/english-verbs.tsv` that ends like a French
   verb (*butcher*) is conjugated as French without a log line.
-- `countable.name`, `cardinal.names`, `a.or.x.things`, `a.or.cardinal.things` and
-  `a.name.or.plural` are not redefined: they give English plurals, and their
-  parameters must stay as in the source.
+- A plural token applied to a whole displayed name stops at the first preposition: the
+  adjectives that the game adds after it stay in the singular (*épées en acier
+  ensanglantée*). See *What the game adds to a name* in [object names](object-names.md).
 - When the game gives a word without its gender (`=coinflip.if:the =`,
   `=useArticle.if:the=`), no French article fits every case.
-- A pronoun set whose possessive is not a French determiner (*sie/hir*, *xyr*)
-  is shown as it is.
+- A pronoun set made by the player whose possessive is not a French determiner is
+  shown as it is.

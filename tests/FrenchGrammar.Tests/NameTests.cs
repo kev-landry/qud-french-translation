@@ -1,0 +1,125 @@
+using Xunit;
+
+namespace LanguagesOfQudFrench.Tests
+{
+    /// <summary>Order and agreement of the parts of a displayed name (FrenchNames).</summary>
+    public class NameTests
+    {
+        // Places of the parts in the game: XRL.World.DescriptionBuilder.
+        private const int Mark = -800, Adjective = -500, Honorific = -440, Base = 10, Epithet = 70, Title = 540, Clause = 600, Tag = 1100;
+
+        private static FrenchNames.Part Part(string text, int order, bool honorific = false)
+        {
+            return new FrenchNames.Part(text, order, honorific);
+        }
+
+        private static string Compose(FrenchGender gender, bool plural, params FrenchNames.Part[] parts)
+        {
+            return FrenchNames.Compose(parts, null, gender, plural, TestData.Lexicon);
+        }
+
+        [Fact]
+        public void AdjectiveFollowsTheNounAndAgrees()
+        {
+            // Seen in game on 2026-12-22: "mouillé poisson-lueur [swimming]", "taché de vase serpe à vigne en acier".
+            Assert.Equal("poisson-lueur {{B|mouillé}} {{y|[{{B|à la nage}}]}}", Compose(FrenchGender.Masculine, false,
+                Part("{{B|mouillé}}", Adjective - 25), Part("poisson-lueur", Base), Part("{{y|[{{B|à la nage}}]}}", Tag)));
+            Assert.Equal("serpe à vigne en {{Y|acier}} tachée de {{g|vase}}", Compose(FrenchGender.Feminine, false,
+                Part("taché de {{g|vase}}", Adjective - 20), Part("serpe à vigne en {{Y|acier}}", Base)));
+            Assert.Equal("amibe géante {{r|ensanglantée}}", Compose(FrenchGender.Feminine, false,
+                Part("{{r|ensanglanté}}", Adjective), Part("amibe géante", Base)));
+            Assert.Equal("fouilleurs gelés", Compose(FrenchGender.Masculine, true,
+                Part("gelé", Adjective), Part("fouilleurs", Base)));
+        }
+
+        [Fact]
+        public void EnglishAdjectiveNearestToTheNounComesFirst()
+        {
+            Assert.Equal("dague en fer gravée aiguisée tachée de sang", Compose(FrenchGender.Feminine, false,
+                Part("taché de sang", Adjective - 25), Part("aiguisé", Adjective - 20), Part("gravé", Adjective), Part("dague en fer", Base)));
+        }
+
+        [Fact]
+        public void ShortAdjectivesStayBeforeTheNoun()
+        {
+            Assert.Equal("petite roche moussue", Compose(FrenchGender.Feminine, false,
+                Part("petit", Adjective - 20), Part("moussu", Adjective), Part("roche", Base)));
+            Assert.Equal("vieil automate", Compose(FrenchGender.Masculine, false, Part("vieux", Adjective), Part("automate", Base)));
+            Assert.Equal("vieux hibou", Compose(FrenchGender.Masculine, false, Part("vieux", Adjective), Part("hibou", Base)));
+            Assert.Equal("vieille épée", Compose(FrenchGender.Feminine, false, Part("vieux", Adjective), Part("épée", Base)));
+        }
+
+        [Fact]
+        public void HonorificsFrameTheName()
+        {
+            Assert.Equal("Irudad l’Ancien", Compose(FrenchGender.Masculine, false,
+                Part("l’Ancien", Honorific, true), Part("Irudad", Base)));
+            Assert.Equal("Gardien Yrame ensanglanté", Compose(FrenchGender.Masculine, false,
+                Part("ensanglanté", Adjective - 25), Part("Gardien", Honorific, true), Part("Yrame", Base)));
+        }
+
+        [Fact]
+        public void EpithetsTitlesAndClausesStayLast()
+        {
+            Assert.Equal("fouilleur ensanglanté, le balafré", Compose(FrenchGender.Masculine, false,
+                Part("ensanglanté", Adjective), Part("fouilleur", Base), Part(", le balafré", Epithet)));
+            Assert.Equal("Resheph le Pénitent ensanglanté, dernier sultan", Compose(FrenchGender.Masculine, false,
+                Part("ensanglanté", Adjective), Part("Resheph", Base), Part("le Pénitent", Epithet), Part(", dernier sultan", Title)));
+            Assert.Equal("outre scellée de 32 drams d’eau [vide]", Compose(FrenchGender.Feminine, false,
+                Part("scellé", Adjective), Part("outre", Base), Part("de 32 drams d’eau", Clause), Part("[vide]", Tag)));
+        }
+
+        [Fact]
+        public void TextThatIntroducesTheNameStaysFirst()
+        {
+            Assert.Equal("[{{W|Implant}}] - optique nocturne rouillée", Compose(FrenchGender.Feminine, false,
+                Part("rouillé", Adjective), Part("[{{W|Implant}}] -", Adjective + 40), Part("optique nocturne", Base)));
+            string sword = FrenchNames.TranslatePart("{{R|Ezmahil}} the", TestData.Lexicon);
+            Assert.Equal("{{R|Ezmahil}}, épée longue aiguisée", Compose(FrenchGender.Feminine, false,
+                Part(sword, Adjective - 60), Part("aiguisé", Adjective - 20), Part("épée longue", Base)));
+            Assert.Equal("! dague rouillée", Compose(FrenchGender.Feminine, false,
+                Part("!", Mark), Part("rouillé", Adjective), Part("dague", Base)));
+        }
+
+        [Fact]
+        public void ColourCoversTheNameButNotItsTags()
+        {
+            FrenchNames.Part[] parts = { Part("ensanglanté", Adjective), Part("hache", Base), Part("[vide]", Tag) };
+            Assert.Equal("{{r|hache ensanglantée}} [vide]", FrenchNames.Compose(parts, "r", FrenchGender.Feminine, false, TestData.Lexicon));
+            FrenchNames.Part[] untagged = { Part("ensanglanté", Adjective), Part("hache", Base) };
+            Assert.Equal("{{r|hache ensanglantée}}", FrenchNames.Compose(untagged, "r", FrenchGender.Feminine, false, TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("petite caisse", "caisse")]
+        [InlineData("{{K|vieille}} épée longue", "épée")]
+        [InlineData("hache à main", "hache")]
+        [InlineData("faux en acier", "faux")]
+        [InlineData("grand", "grand")]
+        [InlineData("", "")]
+        public void HeadNounSkipsTheAdjectivesBeforeIt(string name, string noun)
+        {
+            Assert.Equal(noun, FrenchNames.HeadNoun(name, TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("mighty", "surpuissant")]
+        [InlineData("{{c|smart}}", "{{c|intelligent}}")]
+        [InlineData("{{Y|lege{{W|n}}dary}}", "{{Y|lége{{W|n}}daire}}")]
+        [InlineData("{{r|ensanglanté}}", "{{r|ensanglanté}}")]
+        public void PartsWrittenInTheCodeAreTranslated(string english, string french)
+        {
+            Assert.Equal(french, FrenchNames.TranslatePart(english, TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("[{{B|assis sur}} {{B|une chaise}}]", "[{{B|assise sur}} {{B|une chaise}}]")]
+        [InlineData("[{{r|fêlé}}]", "[{{r|fêlée}}]")]
+        [InlineData("{{y|[{{B|à la nage}}]}}", "{{y|[{{B|à la nage}}]}}")]
+        [InlineData("{{y|({{W|faible}})}}", "{{y|({{W|faible}})}}")]
+        public void TagsAgree(string tag, string feminine)
+        {
+            Assert.Equal(feminine, FrenchInflection.AgreePhrase(tag, FrenchGender.Feminine, false, TestData.Lexicon));
+        }
+    }
+}

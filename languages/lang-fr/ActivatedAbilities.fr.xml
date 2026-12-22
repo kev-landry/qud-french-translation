@@ -239,7 +239,7 @@
   </ability>
   <ability Command="ToggleHologramEmitter">
     <description>
-      <p>Vous générez <gametext>=maxDecoys.a.or.x.things:holographic decoy=</gametext> de vous-même.</p>
+      <p>Vous générez <gametext>=maxDecoys.a.or.x.things:leurre holographique=</gametext> de vous-même.</p>
       <br/>
       <p>Les appâts se déplacent et leurs reflets attirent l’attention.</p>
       <statline Name="Range" DisplayName="Portée"/>

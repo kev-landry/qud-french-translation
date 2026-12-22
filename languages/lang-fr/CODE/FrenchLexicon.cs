@@ -29,6 +29,8 @@ namespace LanguagesOfQudFrench
         public const string ElisionFile = "elision.tsv";
         public const string PluralsFile = "plurals.tsv";
         public const string AdjectivesFile = "adjectives.tsv";
+        public const string BeforeNounFile = "adjectives-before-noun.tsv";
+        public const string EnglishNamePartsFile = "english-name-parts.tsv";
         public const string VerbsFile = "verbs.tsv";
         public const string EnglishVerbsFile = "english-verbs.tsv";
         public const string EnglishAdverbsFile = "english-adverbs.tsv";
@@ -36,7 +38,8 @@ namespace LanguagesOfQudFrench
         /// <summary>Every data file, in the order they are read.</summary>
         public static readonly string[] Files =
         {
-            GendersFile, ElisionFile, PluralsFile, AdjectivesFile, VerbsFile, EnglishVerbsFile, EnglishAdverbsFile,
+            GendersFile, ElisionFile, PluralsFile, AdjectivesFile, BeforeNounFile, EnglishNamePartsFile,
+            VerbsFile, EnglishVerbsFile, EnglishAdverbsFile,
         };
 
         /// <summary>The present tense of an irregular verb, or of a verb ending.</summary>
@@ -73,6 +76,15 @@ namespace LanguagesOfQudFrench
         private readonly Dictionary<string, string> feminines =
             new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
+        // Adjective placed before its noun, and its form before a vowel or null.
+        private readonly Dictionary<string, string> beforeNoun =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
+        private readonly HashSet<string> beforeNounForms = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+        private readonly Dictionary<string, string> englishNameParts =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
         private readonly Dictionary<string, VerbEntry> verbs =
             new Dictionary<string, VerbEntry>(StringComparer.OrdinalIgnoreCase);
 
@@ -89,6 +101,10 @@ namespace LanguagesOfQudFrench
         public int PluralCount { get { return plurals.Count; } }
 
         public int AdjectiveCount { get { return feminines.Count; } }
+
+        public int BeforeNounCount { get { return beforeNoun.Count; } }
+
+        public int EnglishNamePartCount { get { return englishNameParts.Count; } }
 
         public int VerbCount { get { return verbs.Count; } }
 
@@ -127,6 +143,30 @@ namespace LanguagesOfQudFrench
             return feminines.TryGetValue(masculine, out feminine);
         }
 
+        /// <summary>French of an adjective or title that the game writes in English in a name.</summary>
+        public bool TryGetEnglishNamePart(string english, out string french)
+        {
+            return englishNameParts.TryGetValue(english, out french);
+        }
+
+        /// <summary>Whether an adjective, in the masculine singular, comes before its noun ("petit").</summary>
+        public bool IsBeforeNoun(string masculine)
+        {
+            return beforeNoun.ContainsKey(masculine);
+        }
+
+        /// <summary>Same as <see cref="IsBeforeNoun"/> for any form of the adjective ("petites").</summary>
+        public bool IsFormBeforeNoun(string word)
+        {
+            return beforeNounForms.Contains(word);
+        }
+
+        /// <summary>The masculine singular before a vowel, when it differs: "vieux" gives "vieil".</summary>
+        public bool TryGetFormBeforeVowel(string masculine, out string form)
+        {
+            return beforeNoun.TryGetValue(masculine, out form) && form != null;
+        }
+
         /// <summary>The entry listed for this exact infinitive or ending.</summary>
         public bool TryGetVerb(string infinitive, out VerbEntry entry)
         {
@@ -157,6 +197,8 @@ namespace LanguagesOfQudFrench
             ReadFile(Path.Combine(directory, ElisionFile), errors, 2, 2, lexicon.AddElision);
             ReadFile(Path.Combine(directory, PluralsFile), errors, 2, 2, lexicon.AddPlural);
             ReadFile(Path.Combine(directory, AdjectivesFile), errors, 2, 2, lexicon.AddFeminine);
+            ReadFile(Path.Combine(directory, BeforeNounFile), errors, 1, 2, lexicon.AddBeforeNoun);
+            ReadFile(Path.Combine(directory, EnglishNamePartsFile), errors, 2, 2, lexicon.AddEnglishNamePart);
             ReadFile(Path.Combine(directory, VerbsFile), errors, 4, 5, lexicon.AddVerb);
             ReadFile(Path.Combine(directory, EnglishVerbsFile), errors, 2, 2, lexicon.AddEnglishVerb);
             ReadFile(Path.Combine(directory, EnglishAdverbsFile), errors, 2, 2, lexicon.AddEnglishAdverb);
@@ -205,6 +247,30 @@ namespace LanguagesOfQudFrench
         public string AddFeminine(string[] fields)
         {
             return Add(feminines, fields[0], fields[1]);
+        }
+
+        /// <summary>
+        /// Adds one "adjective [, form before a vowel]" entry: an adjective placed before
+        /// its noun. Its feminine and plural must be known by then. Returns null, or the
+        /// reason it is invalid.
+        /// </summary>
+        public string AddBeforeNoun(string[] fields)
+        {
+            string problem = Add(beforeNoun, fields[0], fields.Length > 1 ? fields[1] : null);
+            if (problem != null) return problem;
+            if (fields.Length > 1) beforeNounForms.Add(fields[1]);
+            foreach (FrenchGender gender in new[] { FrenchGender.Masculine, FrenchGender.Feminine })
+            {
+                beforeNounForms.Add(FrenchInflection.AgreeWord(fields[0], gender, false, this));
+                beforeNounForms.Add(FrenchInflection.AgreeWord(fields[0], gender, true, this));
+            }
+            return null;
+        }
+
+        /// <summary>Adds one "English part of a name, French" entry. Returns null, or the reason it is invalid.</summary>
+        public string AddEnglishNamePart(string[] fields)
+        {
+            return Add(englishNameParts, fields[0], fields[1]);
         }
 
         /// <summary>

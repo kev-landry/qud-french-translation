@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <genders EnableSelection="false" EnableGeneration="false" GenerateGeneric="0" Lang="fr" Encoding="utf-8">
-  <gender Name="neuter" Subjective="il" Objective="le" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="lui-même" UseBareIndicative="true" DoNotReplicateAsPronounSet="true" />
-  <gender Name="nonspecific" PseudoPlural="true" Subjective="iel" Objective="iel" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="soi-même" />
-  <gender Name="neuterperson" Subjective="iel" Objective="iel" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="soi-même" />
+  <gender Name="neuter" Subjective="il" Objective="le" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="lui-même" UseBareIndicative="true" DoNotReplicateAsPronounSet="true"
+    PersonTerm="humain" ImmaturePersonTerm="enfant" FormalAddressTerm="ami" OffspringTerm="enfant" SiblingTerm="adelphe" ParentTerm="parent" />
+  <gender Name="nonspecific" PseudoPlural="true" Subjective="iel" Objective="iel" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="soi-même"
+    PersonTerm="humain" ImmaturePersonTerm="enfant" FormalAddressTerm="ami" OffspringTerm="enfant" SiblingTerm="adelphe" ParentTerm="parent" />
+  <gender Name="neuterperson" Subjective="iel" Objective="iel" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="soi-même"
+    PersonTerm="humain" ImmaturePersonTerm="enfant" FormalAddressTerm="ami" OffspringTerm="enfant" SiblingTerm="adelphe" ParentTerm="parent" />
 
   <gender Name="male" Subjective="il" Objective="lui" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="lui-même"
     PersonTerm="homme" ImmaturePersonTerm="garçon" FormalAddressTerm="ami" OffspringTerm="fils" SiblingTerm="frère" ParentTerm="père" />

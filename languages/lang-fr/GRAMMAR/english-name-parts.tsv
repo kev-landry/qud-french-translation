@@ -1,0 +1,42 @@
+# Parts of a displayed name that the game writes in English in its code, where no
+# table reaches them: English <TAB> French.
+#
+# The English is written without colours; the French takes the colours of the text it
+# replaces. When the English has a colour inside a word ("mi{{R|c}}roserrated"), the
+# French entry gives its own markup. Adjectives are in the masculine singular: the
+# mod makes them agree and places them (CODE/FrenchNames.cs).
+
+# --- Item modifications (ModMighty, ModSmart...) ---
+mighty	surpuissant
+nanochelated	nanochélaté
+overbuilt	surdimensionné
+orthopedic	orthopédique
+smart	intelligent
+anti-gravity	antigravitationnel
+HUD	à affichage tête haute
+keen	affûté
+flare-compensating	antiéblouissant
+legendary	{{Y|lége{{W|n}}daire}}
+massively overloaded	surchargé à l’extrême
+defib	à défibrillateur
+metallized	métallisé
+microserrated	{{Y|mi{{R|c}}roden{{R|t}}elé}}
+heartstopper	d’arrêt cardiaque
+hypervelocity	à hypervitesse
+gearbox	boîte de vitesses
+
+# --- Creatures and effects ---
+gigantic	géant
+mechanical	mécanique
+grafted	greffé
+cyberized	cybernétisé
+chromed	chromé
+lost	perdu
+librarian of the Stilt	bibliothécaire du Stilt
+
+# --- Mines ---
+empty	vide
+disarmed	désamorcé
+
+# --- Switches (PowerSwitch) ---
+deactivated	désactivé

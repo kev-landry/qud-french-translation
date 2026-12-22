@@ -82,3 +82,69 @@ landmark	Bethesda Susa	Bethesda Susa
 landmark	Kyakukya	Kyakukya
 landmark	Omonporch	Omonporch
 landmark	the Yd Freehold	le Domaine libre d’Yd
+
+# Tags after a name (DescriptionBuilder.AddTag): the state of a creature or an item,
+# made to agree with the name when it starts with an adjective, then what stores
+# energy and its level (EnergyStorage.GetChargeStatus). The levels are worded so that
+# they need no agreement.
+name-tag	swimming	à la nage
+name-tag	wading	à gué
+name-tag	cracked	fêlé
+name-tag	sitting	assis
+name-tag	prone	à terre
+name-tag	rusted	rouillé
+name-tag	deactivated	désactivé
+name-tag	stuck	coincé
+name-tag	no cells	aucune cellule
+name-tag	sitting on	assis sur
+name-tag	lying on	allongé sur
+name-tag	enclosed in	enfermé dans
+name-tag	engulfed by	englouti par
+name-tag	stuck in	coincé dans
+power-source	capacitor	condensateur
+power-source	clockwork	mécanisme
+power-source	circuitry	circuits
+power-source	flywheel	volant d’inertie
+power-source	integrated power	alimentation intégrée
+charge	Drained	à plat
+charge	Very Low	très faible
+charge	Low	faible
+charge	Used	à moitié
+charge	Fresh	bonne charge
+charge	Full	pleine charge
+charge	Run Down	remontage épuisé
+charge	Very Run Down	remontage très faible
+charge	Fairly Run Down	remontage faible
+charge	Somewhat Run Down	remontage moyen
+charge	Well-Wound	bon remontage
+charge	Fully Wound	remontage complet
+charge	Stopped	à l’arrêt
+charge	Very Slow	rotation très lente
+charge	Somewhat Slow	rotation assez lente
+charge	Fairly Fast	rotation assez rapide
+charge	Nearly Full Speed	presque à pleine vitesse
+charge	Full Speed	à pleine vitesse
+charge	Slack	sans tension
+charge	Very Slack	tension très faible
+charge	Fairly Slack	tension faible
+charge	Somewhat Slack	tension moyenne
+charge	Tense	bonne tension
+charge	Fully Tensed	tension maximale
+charge	Dark	sans lueur
+charge	Very Dim	lueur très faible
+charge	Somewhat Dim	lueur faible
+charge	Somewhat Bright	lueur moyenne
+charge	Fairly Bright	lueur vive
+charge	Bright	lueur intense
+charge	Gray	gris
+charge	Dark Gray	gris foncé
+charge	Murky Black	noir trouble
+charge	Black	noir
+charge	Deep Black	noir profond
+charge	Pure Black	noir pur
+charge	Exhausted	à bout de forces
+charge	Flagging	forces déclinantes
+charge	Enervated	sans vigueur
+charge	Fatigued	légère fatigue
+charge	Lively	bonne vigueur
+charge	Vigorous	pleine vigueur

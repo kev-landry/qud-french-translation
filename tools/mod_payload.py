@@ -21,11 +21,12 @@ InventoryActions Items Liquids Manual Mods Mutations Naming Options PhysicalPhen
 PronounSets Quests Relics Skills SparkingBaetyls Statistics Strings.Conversations Strings.Extend
 Strings.appendix Strings Subtypes Templates TutorialStaging Walls Widgets WorldTerrain
 Worlds ZoneTerrain'''.split()
-SOURCES = '''FrenchBodyParts FrenchGrammar FrenchInflection FrenchLexicon FrenchNumbers
-FrenchRoutes FrenchVerbs GrammarSelfTest.fr PluralReplacers.fr PossessiveReplacers.fr
-RoutePatches.fr Translator.fr VariableReplacers.fr VerbReplacers.fr'''.split()
-LEXICONS = '''adjectives body-part-modifiers body-parts elision english-adverbs
-english-verbs genders plurals verbs'''.split()
+SOURCES = '''ArticleReplacers.fr DemonstrativeReplacers.fr FrenchBodyParts FrenchGrammar
+FrenchInflection FrenchLexicon FrenchNames FrenchNumbers FrenchRoutes FrenchVerbs
+GrammarSelfTest.fr NameBuilder.fr PersonTermReplacers.fr PluralReplacers.fr PossessiveReplacers.fr RoutePatches.fr
+Translator.fr VariableReplacers.fr VerbReplacers.fr'''.split()
+LEXICONS = '''adjectives adjectives-before-noun body-part-modifiers body-parts elision
+english-adverbs english-name-parts english-verbs genders plurals verbs'''.split()
 FILES = {
     REGISTRY, HISTORY,
     *(FRENCH / f'{name}.fr.xml' for name in TABLES),

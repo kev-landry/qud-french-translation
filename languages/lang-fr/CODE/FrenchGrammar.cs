@@ -207,6 +207,66 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
+        /// The demonstrative before a noun: "ce", "cet" before a vowel or a mute h,
+        /// "cette", "ces". No space follows it.
+        /// </summary>
+        public static string Demonstrative(FrenchGender gender, bool plural, bool elides)
+        {
+            if (plural) return "ces";
+            if (gender == FrenchGender.Feminine) return "cette";
+            return elides ? "cet" : "ce";
+        }
+
+        /// <summary>The demonstrative before <paramref name="noun"/>, whose gender the lexicon gives.</summary>
+        public static string Demonstrative(string noun, bool plural, FrenchLexicon lexicon)
+        {
+            FrenchGender gender = FrenchGender.Masculine;
+            FrenchGender listed;
+            if (lexicon != null && lexicon.TryGetGender(FirstWord(noun), out listed)) gender = listed;
+            return Demonstrative(gender, plural, Elides(noun, lexicon));
+        }
+
+        /// <summary>
+        /// The gender of a phrase that names something: the one the lexicon gives for
+        /// its noun ("petite caisse" follows "caisse"), else masculine.
+        /// </summary>
+        public static FrenchGender GenderOfPhrase(string phrase, FrenchLexicon lexicon)
+        {
+            FrenchGender gender;
+            if (lexicon != null && !string.IsNullOrEmpty(phrase) && lexicon.TryGetGender(FrenchNames.HeadNoun(phrase, lexicon), out gender))
+                return gender;
+            return FrenchGender.Masculine;
+        }
+
+        /// <summary>
+        /// "un" or "une" before a singular phrase that has no article:
+        ///   fouilleur        -> un fouilleur
+        ///   petite caisse    -> une petite caisse
+        /// A phrase that starts with a number or already has an article is returned
+        /// unchanged: "8", "une hache", "l’épée".
+        /// </summary>
+        public static string Un(string phrase, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(phrase)) return "";
+            string first = FirstWord(phrase);
+            if (first.Length == 0 || char.IsDigit(first[0]) || HasArticle(phrase)) return phrase;
+            return IndefiniteArticle(GenderOfPhrase(phrase, lexicon), false) + phrase;
+        }
+
+        private static readonly string[] Articles = { "un", "une", "des", "du", "de", "le", "la", "les" };
+
+        private static bool HasArticle(string phrase)
+        {
+            int start = SkipMarkup(phrase, 0);
+            int next;
+            foreach (string article in Articles)
+            {
+                if (StartsWithWord(phrase, start, article, out next)) return true;
+            }
+            return StartsWithElidedArticle(phrase, start);
+        }
+
+        /// <summary>
         /// Article of an uncountable quantity: "du sable", "de la viande", "de l’eau",
         /// and "des " in the plural.
         /// </summary>

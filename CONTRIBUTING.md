@@ -122,6 +122,7 @@ Tout est dans `languages/lang-fr/`.
 | Factions | `Factions.fr.xml` |
 | Genre des noms, élisions (« le hibou », « l’homme ») | `GRAMMAR/genders.tsv`, `GRAMMAR/elision.tsv` |
 | Conjugaison, pluriels, féminins irréguliers | `GRAMMAR/verbs.tsv`, `GRAMMAR/english-verbs.tsv`, `GRAMMAR/plurals.tsv`, `GRAMMAR/adjectives.tsv` |
+| Adjectifs placés avant le nom ; mots que le jeu ajoute aux noms en anglais | `GRAMMAR/adjectives-before-noun.tsv`, `GRAMMAR/english-name-parts.tsv` |
 
 ## Ce qui se traduit, ce qui ne se touche pas
 
@@ -192,6 +193,11 @@ lui-même ne s’exécute qu’en jeu.
 | Possessif devant un nom masculin, ou féminin commençant par une voyelle | `=subject.its:m=` | fouilleur → son ; fouilleurs → leur ; joueur → votre |
 | Possessif devant un nom féminin | `=subject.its:f=` | fouilleur → sa ; fouilleurs → leur |
 | Possessif devant un nom pluriel | `=subject.its:pl=` | fouilleur → ses ; fouilleurs → leurs ; joueur → vos |
+| « Ce, cet, cette, ces » accordé avec le nom qui suit | `=object.this:arme=` | hache → cette ; gants → ces |
+|  | `=object.this:artefact=` | hache → cet |
+|  | `=object.This:bouclier=` | hache → Ce |
+| « Un, une » devant un mot sans article | `=value\|article=` | « fouilleur » → un fouilleur ; « petite caisse » → une petite caisse |
+|  | `=value\|article\|de=` | « hache à main » → d’une hache à main |
 <!-- token-examples:end -->
 
 À savoir :

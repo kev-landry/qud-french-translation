@@ -1104,7 +1104,7 @@
   </object>
   <object Name="MediumBoulder" Load="Merge">
     <part Name="Render" DisplayName="roche"/>
-    <part Name="SizeAdjective" Adjective="médium"/>
+    <part Name="SizeAdjective" Adjective="moyen"/>
     <part Name="Description" Short="C’est une grosse pierre, plus ancienne que tous les symboles."/>
     <xtagGrammar gender="f"/>
   </object>

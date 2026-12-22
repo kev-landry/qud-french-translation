@@ -72,6 +72,35 @@ namespace LanguagesOfQudFrench.Tests
         }
 
         [Theory]
+        // |article, alone and with the contraction of |de.
+        [InlineData("fouilleur", "un fouilleur", "d’un fouilleur")]
+        [InlineData("hache à main", "une hache à main", "d’une hache à main")]
+        [InlineData("petite caisse", "une petite caisse", "d’une petite caisse")]
+        [InlineData("{{r|hache}}", "une {{r|hache}}", "d’une {{r|hache}}")]
+        // A number and a phrase that has its article do not take another one.
+        [InlineData("8", "8", "de 8")]
+        [InlineData("l’épée", "l’épée", "de l’épée")]
+        [InlineData("une hache", "une hache", "d’une hache")]
+        [InlineData("", "", "")]
+        public void Un_gives_a_bare_phrase_its_article(string phrase, string un, string de)
+        {
+            string result = FrenchGrammar.Un(phrase, TestData.Lexicon);
+            Assert.Equal(un, result);
+            Assert.Equal(de, FrenchGrammar.De(result, TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("arme", false, "cette")]
+        [InlineData("arme", true, "ces")]
+        [InlineData("artefact", false, "cet")]
+        [InlineData("homme", false, "cet")]
+        [InlineData("bouclier", false, "ce")]
+        public void Demonstrative_agrees_with_its_noun(string noun, bool plural, string expected)
+        {
+            Assert.Equal(expected, FrenchGrammar.Demonstrative(noun, plural, TestData.Lexicon));
+        }
+
+        [Theory]
         [InlineData(M, false, "un ")]
         [InlineData(F, false, "une ")]
         [InlineData(M, true, "des ")]

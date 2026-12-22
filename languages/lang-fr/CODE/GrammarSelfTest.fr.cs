@@ -109,10 +109,46 @@ namespace LanguagesOfQudFrench
             if (player != null) Pair("its.item, player", "=subject.its.item#item=", player, axe, "votre hache à main");
             Token("bare possessive", "=subject.its:f=", snapjaw, "sa");
 
+            // Words that address a person, according to their pronouns.
+            Token("form of address", "=subject.formalAddressTerm=", mehmet, "ami");
+            Token("form of address, thing", "=subject.formalAddressTerm=", axe, "ami");
+
+            // "This" agrees with the noun that follows.
+            Token("this, noun", "=subject.this:arme=", axe, "cette");
+            Token("this, person", "=subject.this:personTerm= =subject.personTerm=", mehmet, "cet homme");
+            Token("this, alone", "=subject.This=", axe, "Cet objet");
+            Token("this, name", "=subject.the.name:withIndicativeProximal=", axe, "cette hache à main");
+
+            // "A" before a word, and counted names.
+            Token("a, name", "=subject.name|article=", axe, "une hache à main");
+            Token("counted, plural name", "=subject.pluralName=", axe, "haches à main");
+            Token("counted, plural object", "=subject.countable.name:asIfKnown:plural=", gloves, "paires de gants en cuir");
+
             // Plurals, and 0 and 1 in the singular.
             Check("plural of a name", "haches à main", () => "=word|pluralize=".StartReplace().SetArgument("word", "hache à main").ToString());
             Check("number, zero", "0 tour", () => "=n.things:tour=".StartReplace().SetArgument("n", 0).ToString());
             Check("number, plural", "3 cristaux", () => "=n.things:cristal=".StartReplace().SetArgument("n", 3).ToString());
+
+            // What the game adds to a name: French order and agreement, tags, honorific.
+            Name("adjective and tag", axe, "hache à main tachée de vase [à la nage]", builder =>
+            {
+                builder.AddAdjective("taché de vase", -20);
+                builder.AddTag("[swimming]");
+            });
+            Name("adjectives, one before the noun", moth, "petite phalène-lueur gravée aiguisée", builder =>
+            {
+                builder.AddAdjective("petit", -20);
+                builder.AddAdjective("aiguisé", -20);
+                builder.AddAdjective("gravé");
+            });
+            Name("honorific with an article", mehmet, "Mehmet l’Ancien", builder => builder.AddHonorific("l’Ancien"));
+            Check("builders kept by the game", "French", () =>
+            {
+                GetDisplayNameEvent kept = GetDisplayNameEvent.FromPool();
+                string kind = kept.DB is FrenchDescriptionBuilder ? "French" : "English";
+                GetDisplayNameEvent.ResetTo(ref kept);
+                return kind;
+            });
 
             // Lists and numbers. The game asks for a serial comma, which French does not use.
             Check("list", "a, b et c", () => Translator.MakeAndList(new List<string> { "a", "b", "c" }, true));
@@ -134,6 +170,18 @@ namespace LanguagesOfQudFrench
         {
             Check(label + " " + template, expected,
                 () => template.StartReplace().SetSubject(subject).SetArgument("item", item).StripColors().ToString());
+        }
+
+        private static void Name(string label, GameObject subject, string expected, Action<DescriptionBuilder> add)
+        {
+            Check(label, expected, () =>
+            {
+                DescriptionBuilder builder = DescriptionBuilder.Create();
+                builder.Object = subject;
+                builder.AddBase(subject.DisplayNameBase.Strip());
+                add(builder);
+                return builder.ToString();
+            });
         }
 
         private static void Check(string label, string expected, Func<string> render)

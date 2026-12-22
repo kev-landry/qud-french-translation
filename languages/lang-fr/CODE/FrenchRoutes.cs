@@ -48,7 +48,7 @@ namespace LanguagesOfQudFrench
         public const string MapsFile = "maps.tsv";
 
         /// <summary>The routes that the game-side patches feed.</summary>
-        public static readonly string[] Routes = { "MessageLog", "Popup", "PopupOption", "Landmark" };
+        public static readonly string[] Routes = { "MessageLog", "Popup", "PopupOption", "Landmark", "Description", "NameTag" };
 
         /// <summary>Longer texts (books, conversations) are never rule-built sentences.</summary>
         public const int MaxTextLength = 600;
@@ -585,14 +585,15 @@ namespace LanguagesOfQudFrench
 
             /// <summary>
             /// Whether no colour is lost when the displayed characters flagged in
-            /// <paramref name="rewritten"/> are replaced: none of them is coloured, and
+            /// <paramref name="rewritten"/> are replaced: none of them is coloured, except
+            /// spaces, whose colour does not show, and
             /// every colour code was copied to the result by <see cref="Slice"/>, in the
             /// order of the source (a code colours all the text that follows it).
             /// </summary>
             public bool ColoursSurvive(bool[] rewritten)
             {
                 for (int i = 0; i < rewritten.Length; i++)
-                    if (rewritten[i] && depth[colour[i]] > 0) return false;
+                    if (rewritten[i] && depth[colour[i]] > 0 && Plain[i] != ' ') return false;
 
                 if (codes.Count > 0)
                     for (int i = 2; i < kept.Count; i += 2)

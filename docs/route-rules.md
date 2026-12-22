@@ -15,7 +15,7 @@ words in `languages/lang-fr/GRAMMAR/`.
 
 ## Routes
 
-A route is a place where the game hands over a text. Each one is a Harmony patch
+A route is a place where the game hands over a text. Each one but `NameTag` is a Harmony patch
 in `RoutePatches.fr.cs`, which the game compiles and applies with the rest of the
 mod: the mod ships no binary.
 
@@ -25,6 +25,8 @@ mod: the mod ships no binary.
 | `Popup` | message, title or introduction of a popup | the public methods of `XRL.UI.Popup` that have a `Message`, `Title` or `Intro` parameter, except the `Render…` methods, which draw a popup that is already on screen |
 | `PopupOption` | a choice of a popup menu | the `Options` parameter of the same methods (`PickOption`, `ShowOptionList`, `PickSeveral`…). Conversation choices (`ShowConversation`) come from the conversation tables and are left alone |
 | `Landmark` | directions to a place, in the journal | `LoreGenerator.GenerateLandmarkDirectionsTo(string, bool)` |
+| `Description` | a line that the game adds to the description of a sign | `Chat.HandleEvent(GetShortDescriptionEvent)` |
+| `NameTag` | a tag after a name, `[swimming]` or `(capacitor: Full)`; the result agrees with the name | none: `FrenchDescriptionBuilder` (`NameBuilder.fr.cs`) hands it over |
 | (body parts) | name of a body part or equipment slot | `BodyPart.GetCardinalName`, `GetOrdinalName`, `GetCardinalDescription`, `GetOrdinalDescription` |
 
 The manifest includes `languages/lang-fr` only for French. In English the game

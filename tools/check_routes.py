@@ -18,7 +18,7 @@ from collections import defaultdict
 from re import _parser  # CPython 3.11+; used only to generate examples
 
 # The routes of FrenchRouteRules.Routes.
-ROUTES = {"MessageLog", "Popup", "PopupOption", "Landmark"}
+ROUTES = {"MessageLog", "Popup", "PopupOption", "Landmark", "Description", "NameTag"}
 
 
 def example(tree):

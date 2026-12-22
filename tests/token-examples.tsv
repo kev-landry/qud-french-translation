@@ -96,3 +96,10 @@ Possessif devant un nom féminin	=subject.its:f=	fouilleurs		leur
 Possessif devant un nom pluriel	=subject.its:pl=	fouilleur		ses
 Possessif devant un nom pluriel	=subject.its:pl=	fouilleurs		leurs
 Possessif devant un nom pluriel	=subject.its:pl=	joueur		vos
+« Ce, cet, cette, ces » accordé avec le nom qui suit	=object.this:arme=	hache		cette
+« Ce, cet, cette, ces » accordé avec le nom qui suit	=object.this:artefact=	hache		cet
+« Ce, cet, cette, ces » accordé avec le nom qui suit	=object.This:bouclier=	hache		Ce
+« Ce, cet, cette, ces » accordé avec le nom qui suit	=object.this:arme=	gants		ces
+« Un, une » devant un mot sans article	=value|article=	"fouilleur"		un fouilleur
+« Un, une » devant un mot sans article	=value|article=	"petite caisse"		une petite caisse
+« Un, une » devant un mot sans article	=value|article|de=	"hache à main"		d’une hache à main

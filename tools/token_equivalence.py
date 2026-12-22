@@ -28,10 +28,10 @@ def load_rules(path=RULES_FILE):
         data = json.load(handle)
     return {
         "free": [key.split(".") for key in data["free_parameters"]],
-        "not_free": [key.split(".") for key in data["not_free"]],
         "flags": set(data["flags"]),
         "possessive_keys": [key.split(".") for key in data["possessive_forms"]["keys"]],
         "possessive_forms": set(data["possessive_forms"]["forms"]),
+        "demonstratives": [key.split(".") for key in data["demonstratives"]],
         "french_only": [key.split(".") for key in data["french_only"]],
         "optional_second": [key.split(".") for key in data["optional_second"]],
         "free_postprocessors": {"|" + key for key in data["free_postprocessors"]},
@@ -97,9 +97,9 @@ def canonical(token, rules):
         if segment[0] == ":":
             own.append(index)
 
-    if _matches(name, rules["free"]) and not _matches(name, rules["not_free"]):
+    if _matches(name, rules["free"]):
         for index in own:
-            if segments[index][1:] not in rules["flags"]:
+            if segments[index][1:] not in rules["flags"] and not segments[index][1:].isdigit():
                 segments[index] = ":*"
         # The second word of "tour restant:tours restants" is an irregular plural.
         if len(own) == 2 and segments[own[0]] == segments[own[1]] == ":*" \
@@ -108,6 +108,10 @@ def canonical(token, rules):
     elif _matches(name, rules["possessive_keys"]) and len(own) == 1 \
             and segments[own[0]][1:] in rules["possessive_forms"]:
         del segments[own[0]]
+    elif _matches(name, rules["demonstratives"]):
+        nouns = [index for index in own if segments[index][1:] not in rules["flags"]]
+        if len(nouns) == 1:
+            del segments[nouns[0]]
     for index in range(1, len(segments)):
         if segments[index][0] == ":" and segments[index - 1] in rules["free_postprocessors"]:
             segments[index] = ":*"

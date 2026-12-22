@@ -1513,10 +1513,10 @@
   <string Context="Fungal Biome - Creature Role" ID="friend to fungi">ami des champignons</string>
   <string Context="Rusty Biome - Creature Role" ID="{{r|qudzu}} symbiote">{{r|le qudzu}} symbiote</string>
   <string Context="Rusty Biome - Faction Qudzu Adjective" ID="domesticated" OrderAdjust="0">domestiqué</string>
-  <string Context="Slimy Biome - Creature Adjective (has feet)" ID="web-toed" OrderAdjust="0">à la poupe</string>
-  <string Context="Slimy Biome - Creature Adjective (no feet)" ID="slimy-finned" OrderAdjust="0">à plumes lisse</string>
-  <string Context="Slimy Biome - Creature Adjective" ID="slime-spitting" OrderAdjust="0">à cracher de la vase</string>
-  <string Context="Tarry Biome - Creature Adjective" ID="kindlethumbed" OrderAdjust="0">à poing</string>
+  <string Context="Slimy Biome - Creature Adjective (has feet)" ID="web-toed" OrderAdjust="0">aux pieds palmés</string>
+  <string Context="Slimy Biome - Creature Adjective (no feet)" ID="slimy-finned" OrderAdjust="0">aux nageoires visqueuses</string>
+  <string Context="Slimy Biome - Creature Adjective" ID="slime-spitting" OrderAdjust="0">cracheur de vase</string>
+  <string Context="Tarry Biome - Creature Adjective" ID="kindlethumbed" OrderAdjust="0">aux pouces de braise</string>
   <string Context="Tarry Biome - Creature Adjective" ID="firethumbed" OrderAdjust="0">aux pouces de feu</string>
   <string Context="DynamicQuestConversationHelper reward choice dialog" ID="=spice:quests.thanks.!random|capitalize=. Our village owes you a debt. For now, please choose a reward from our stockpile as payment for your service.">=spice:quests.thanks.!random|capitalize=Notre village vous doit une dette. Pour l’instant, veuillez choisir une récompense de notre stock pour votre service.</string>
   <string Context="DynamicQuestConversationHelper reward choice choice" ID="Live and drink.">Vis et bois.</string>
@@ -2067,7 +2067,7 @@
   <string Context="CookingDomainAgility_UnitAgility Description" ID="+4 Agility">+4 Agilité</string>
   <string Context="CookingDomainArmor_LargeAVBuff_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= +6 AV for 50 turns.">=subject.it.does:gagner= +6 en VA pendant 50 tours.</string>
   <string Context="CookingDomainArmor_LargeAVBuff_ProceduralCookingTriggeredAction Notification" ID="=subject.does:stiffen=.">=subject.does:se raidir=.</string>
-  <string Context="CookingDomainArmor_OnPenetration Description" ID="whenever =subject.thisCreature= =subject.verb:suffer= =tier|article=X or greater physical penetration,">chaque fois que =subject.thisCreature= =subject.verb:subir= une attaque physique qui =tier|article= pénétrations ou plus,</string>
+  <string Context="CookingDomainArmor_OnPenetration Description" ID="whenever =subject.thisCreature= =subject.verb:suffer= =tier|article=X or greater physical penetration,">chaque fois que =subject.thisCreature= =subject.verb:subir= une pénétration physique de =tier|article=X ou plus,</string>
   <string Context="CookingDomainArmor_UnitAV Description" ID="+2 AV">+2 VA</string>
   <string Context="CookingDomainArtifact_IdentifyAllInZone_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:identify= all artifacts on the local map.">=subject.it.does:identifier= tous les artefacts sur la carte locale.</string>
   <string Context="CookingDomainArtifact_IdentifyAllInZone_ProceduralCookingTriggeredAction Message log" ID="=subject.Does:flush= with understanding of =object.a.name=.">=subject.Does:reconnaître= soudain =object.a.name=, dans un éclair de compréhension.</string>
@@ -2204,15 +2204,15 @@
   <string Context="CookingDomainMedicinal_DiseaseResistUnit Description" ID="+3 to saves vs. disease">+3 aux jets de sauvegarde contre les maladies</string>
   <string Context="CookingDomainPhase_Phase_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:phase= out for 20 turns.">=subject.it.does:sortir= de phase pendant 20 tours.</string>
   <string Context="CookingDomainPhase_Phase_ProceduralCookingTriggeredAction Notification" ID="=subject.does:phase= out.">=subject.does:sortir= de phase.</string>
-  <string Context="CookingDomainPhase_Phase_ProceduralCookingTriggeredAction Description" ID="=subject.they= can't be phased for 2 hours.">=subject.they= ne pouvez plus changer de phase pendant 2 heures.</string>
+  <string Context="CookingDomainPhase_Phase_ProceduralCookingTriggeredAction Description" ID="=subject.they= can't be phased for 2 hours.">=subject.it.does:ne plus pouvoir= changer de phase pendant 2 heures.</string>
   <string Context="CookingDomainPhase_Phase_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= phase-anchored.">=subject.does:s’ancrer= en phase.</string>
   <string Context="NoPhase_ProceduralCookingTriggeredAction_Effect Details" ID="Can't be phased.">Changement de phase impossible.</string>
   <string Context="NoPhase_ProceduralCookingTriggeredAction_Effect Message" ID="Your phase remains stable.">Votre phase reste stable.</string>
   <string Context="CookingDomainPhase_OnPhaseIn Description" ID="whenever =subject.thisCreature= =subject.verb:phase= in,">chaque fois que =subject.thisCreature= =subject.verb:revenir= en phase,</string>
   <string Context="CookingDomainPhase_OnPhaseOut Description" ID="whenever =subject.thisCreature= =subject.verb:phase= out,">chaque fois que =subject.thisCreature= =subject.verb:sortir= de phase,</string>
   <string Context="CookingDomainPhase_UnitDoublePhaseDuration Description" ID="Phase effects last twice as long.">Les effets de phase durent deux fois plus longtemps.</string>
-  <string Context="CookingDomainPhase_UnitPhaseOnDamage Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance =subject.they= start phasing for 8-10 turns.">chaque fois que =subject.thisCreature= =subject.verb:subir= des dégâts (=tier.a.number=% de chances), =subject.they= sortez de phase pendant 8-10 tours.</string>
-  <string Context="CookingDomainPhase_UnitPhaseOnDamage Description - unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's a 15-20% chance =subject.they= start phasing for 8-10 turns.">chaque fois que =subject.thisCreature= =subject.verb:subir= des dégâts (15-20% de chances), =subject.they= sortez de phase pendant 8-10 tours.</string>
+  <string Context="CookingDomainPhase_UnitPhaseOnDamage Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance =subject.they= start phasing for 8-10 turns.">chaque fois que =subject.thisCreature= =subject.verb:subir= des dégâts (=tier.a.number=% de chances), =subject.it.does:sortir= de phase pendant 8-10 tours.</string>
+  <string Context="CookingDomainPhase_UnitPhaseOnDamage Description - unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's a 15-20% chance =subject.they= start phasing for 8-10 turns.">chaque fois que =subject.thisCreature= =subject.verb:subir= des dégâts (15-20% de chances), =subject.it.does:sortir= de phase pendant 8-10 tours.</string>
   <string Context="CookingDomainPhotosyntheticSkin_RegenerationUnit Description" ID="=bonus.signed=% to natural healing rate">=bonus.signed=% à la vitesse de guérison naturelle</string>
   <string Context="CookingDomainPhotosyntheticSkin_RegenerationUnit Description - Tier unknown" ID="+20% + (Photosynthetic Skin rank * 10)% to natural healing rate">+20% + (rang de Peau photosynthétique * 10)% à la vitesse de guérison naturelle</string>
   <string Context="CookingDomainPhotosyntheticSkin_UnitQuickness Description" ID="=bonus.signed= Quickness">=bonus.signed= Rapidité</string>
@@ -2487,17 +2487,17 @@
   <string Context="ConfirmMoveInto LiquidPool" ID="There =pool.is= a dangerous-looking =pool.short= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.">Il y =pool.is= un bassin dangereux =pool.short= par là. Marchez =direction.expandedDirection= à nouveau pour entrer =pool.them= et commencez à nager.</string>
   <string Context="ConfirmMoveInto LiquidPool" ID="There =pool.is= =pool.a.name= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.">Il y =pool.is= =pool.a.name= par là. Marchez =direction.expandedDirection= à nouveau pour entrer =pool.them= et commencez à nager.</string>
   <string Context="Describe Unequip Message" ID="=items.AndList:definiteArticles:asPossessed= =items.pluralize:was:were= unequipped.">=items.AndList:definiteArticles:asPossessed= =items.pluralize:a été retiré:ont été retirés= de votre équipement.</string>
-  <string Context="GameObject GetDescriptiveCategory - not understood" ID="artifact">artéfact</string>
+  <string Context="GameObject GetDescriptiveCategory - not understood" ID="artifact">artefact</string>
   <string Context="GameObject GetDescriptiveCategory - creature" ID="creature">créature</string>
   <string Context="GameObject GetDescriptiveCategory - cybernetic base item" ID="implant">implant</string>
   <string Context="GameObject GetDescriptiveCategory - has MissileWeapon or ThrownWeapon" ID="weapon">arme</string>
   <string Context="GameObject GetDescriptiveCategory - has MeleeWeapon and is not Improvised Weapon" ID="weapon">arme</string>
-  <string Context="GameObject GetDescriptiveCategory - techscannable" ID="artifact">artéfact</string>
+  <string Context="GameObject GetDescriptiveCategory - techscannable" ID="artifact">artefact</string>
   <string Context="GameObject GetDescriptiveCategory - bioscannable" ID="organism">organisme</string>
   <string Context="GameObject GetDescriptiveCategory - armor" ID="armor">armure</string>
   <string Context="GameObject GetDescriptiveCategory - shield" ID="shield">bouclier</string>
   <string Context="GameObject GetDescriptiveCategory - nontakeable" ID="object">objet</string>
-  <string Context="GameObject GetDescriptiveCategory - everything else" ID="item">article</string>
+  <string Context="GameObject GetDescriptiveCategory - everything else" ID="item">objet</string>
   <string Context="Customize pronouns popup 'what'" ID="pronoun set">ensemble de pronoms</string>
   <string Context="BaseGlitchPart - Glitch Skills" ID="=subject.The.name's= mind starts to fluctuate in and out of coherence.">=subject.The.name's= l’esprit commence à fluctuer dans et hors de la cohérence.</string>
   <string Context="Mods factory - Loading Status Bar" ID="Loading Mods.xml">Chargement de Mods.xml</string>
@@ -2836,7 +2836,7 @@
   <string Context="Description Recall Menu Console UI (hardcoded key of S)" ID="recall {{W|s}}tory">Rappel {{W|le}}le tory</string>
   <string Context="Description Recall Menu" ID="[=buttons.orList=]">[=buttons.orList=]</string>
   <string Context="MakersMark: Unknown CrafterName" ID="a crafter">un artisan</string>
-  <string Context="MakersMark - Description message" ID="=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.">=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:porter= la marque de =names.andList= (=names.pluralize:artisan=).</string>
+  <string Context="MakersMark - Description message" ID="=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.">=subject.This:category= =subject.descriptiveCategory|pluralize#subject= =subject.verb:porter= la marque de =names.andList= (=names.pluralize:artisan=).</string>
   <string Context="MakersMark - Get Crafter Name" ID="=subject.refname:MakersMark:long:withTitles|strip=">=subject.refname:MakersMark:long:withTitles|strip=</string>
   <string Context="Notes" ID="Notes: =note=">Notes: =note=</string>
   <string Context="OriginalItemType Snapshot =originalItem=" ID="=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=">=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=</string>
@@ -2859,8 +2859,8 @@
   <string Context="Examiner ResultSuccess" ID="You now understand =object.the.name:long=.">Vous comprenez maintenant =object.the.name:long=.</string>
   <string Context="Examiner ResultExceptionalSuccess" ID="You discover something about =snapshot= that was hidden!">Vous découvrez quelque chose sur =snapshot= qui était caché !</string>
   <string Context="Examiner Partial Success snapshotDoesSeem" ID="=item.It.does:seem=">=item.It.does:seem=</string>
-  <string Context="Examiner Result Partial Snapshot Mismatch Variant" ID="You make some progress understanding =snapshot=. =snapshotDoesSeem= to be =object.a.name:single=, and you think =object.it.is= probably a variety of =sample.basename:asIfKnown=; you believe you would be able to recognize an ordinary =sample.one.of.those= now.">Vous faites des progrès en comprenant =snapshot=. =snapshotDoesSeem= être =object.a.name:single=, et vous pensez =object.it.is= probablement une variété de =sample.basename:asIfKnown= ; vous pensez pouvoir reconnaître un homme ordinaire =sample.one.of.those= maintenant.</string>
-  <string Context="Examiner Result Partial Snapshot Match Variant" ID="You make some progress understanding =snapshot=. You think =object.it.is= probably a variety of =sample.basename:asIfKnown=, and you believe you would be able to recognize an ordinary =sample.one.of.those= now.">Vous faites des progrès en comprenant =snapshot=. Vous pensez =object.it.is= probablement une variété de =sample.basename:asIfKnown=, et vous pensez pouvoir reconnaître un homme ordinaire =sample.one.of.those= maintenant.</string>
+  <string Context="Examiner Result Partial Snapshot Mismatch Variant" ID="You make some progress understanding =snapshot=. =snapshotDoesSeem= to be =object.a.name:single=, and you think =object.it.is= probably a variety of =sample.basename:asIfKnown=; you believe you would be able to recognize an ordinary =sample.one.of.those= now.">Vous comprenez un peu mieux =snapshot=. =snapshotDoesSeem= être =object.a.name:single=, et vous pensez qu’=object.it.is= probablement une variété =sample.basename:asIfKnown|de= ; vous pensez pouvoir désormais reconnaître =sample.one.of.those= dans sa version courante.</string>
+  <string Context="Examiner Result Partial Snapshot Match Variant" ID="You make some progress understanding =snapshot=. You think =object.it.is= probably a variety of =sample.basename:asIfKnown=, and you believe you would be able to recognize an ordinary =sample.one.of.those= now.">Vous comprenez un peu mieux =snapshot=. Vous pensez qu’=object.it.is= probablement une variété =sample.basename:asIfKnown|de=, et vous pensez pouvoir désormais reconnaître =sample.one.of.those= dans sa version courante.</string>
   <string Context="Examiner ResultPartialSuccess Snapshot Mismatch" ID="You make some progress understanding =snapshot=. =snapshotDoesSeem= to be =object.a.name:single=.">Vous faites des progrès en comprenant =snapshot=. =snapshotDoesSeem= être =object.a.name:single=.</string>
   <string Context="Examiner ResultPartialSuccess Snapshot Match" ID="You make some progress understanding =snapshot=.">Vous faites des progrès en comprenant =snapshot=.</string>
   <string Context="Examiner Failure" ID="You are puzzled by =object.the.name:long=.">Vous êtes perplexe par =object.the.name:long=.</string>
@@ -3022,7 +3022,7 @@
   <string Context="Arms On Equip Description" ID="Grants =count= =arm.name|pluralize=">Confère =count= =arm.name|pluralize=</string>
   <string Context="Artifact Detection Description" ID="You detect all unidentified artifacts on the local map.">Vous détectez tous les objets non identifiés sur la carte locale.</string>
   <string Context="Attribute Multiplier Description" ID="=percent.signed=% =stat.statDisplayName=">=percent.signed=% =stat.statDisplayName=</string>
-  <string Context="Banner Display Adjective Raised" ID="{{y|[{{g|raised}}]}}" OrderAdjust="-20">{{y|[{{g|élevé}}]}}</string>
+  <string Context="Banner Display Adjective Raised" ID="{{y|[{{g|raised}}]}}" OrderAdjust="-20">{{y|[{{g|hissé}}]}}</string>
   <string Context="Banner Display Adjective" ID="{{y|[{{K|furled}}]}}" OrderAdjust="-20">{{y|[{{K|replié}}]}}</string>
   <string Context="Banner Description" ID="Bestows the {{|=effect.name=}} effect to =factionId.factionName= who can see this item.">Il donne la {{|=effect.name=}} effet à =factionId.factionName= qui peut voir cet objet.</string>
   <string Context="Banner Raise Message" ID="=subject.Does:raise= =object.the.name=.">=subject.Does:raise= =object.the.name=.</string>
@@ -3087,7 +3087,7 @@
   <string Context="DataDisk InventoryActionsEvent Tinker =ingredientList= item name" ID="=subject.name=">=subject.name=</string>
   <string Context="DataDisk InventoryActionsEvent MissingIngredientList" ID="You don't have the required ingredient: =ingredientList.orlist=">Vous n’avez pas l’ingrédient nécessaire : =ingredientList.orlist=</string>
   <string Context="DataDisk InventoryActionsEvent CannotUseIngredient" ID="You cannot use the ingredient!">Vous ne pouvez pas utiliser l’ingrédient !</string>
-  <string Context="DataDisk You tinker up..." ID="=subject.Does:tinker= up =number.a.or.cardinal.names#object=!">=subject.Does:bricoler= à l’étage =number.a.or.cardinal.names#object= !</string>
+  <string Context="DataDisk You tinker up..." ID="=subject.Does:tinker= up =number.a.or.cardinal.names#object=!">=subject.Does:bricoler= =number.a.or.cardinal.names#object= !</string>
   <string Context="DecoyHologramEmitter ChargeDraw Stat M" ID="Medium">Moyenne</string>
   <string Context="DecoyHologramEmitter ChargeDraw Stat L" ID="Low">Basse</string>
   <string Context="DecoyHologramEmitter Hologram Description" ID="Light stammers in parallax to form the image of an object. =subject.description.short=">Des éclairs parallèles forment l’image d’un objet. =subject.description.short=</string>
@@ -3151,7 +3151,7 @@
   <string Context="FactionDeed Popup Message" ID="You add the following entry into the {{K|Annals of Qud}}.&#10;&#10;&quot;On the =date.day= of =date.month=, {{Y|=subject.basename|strip=}} became =positive.if:admired:despised= by =faction.formattedName= for =reason=.&quot;" Value="Vous ajoutez l’entrée suivante aux {{K|Annales de Qud}}.&#10;&#10;« Le =date.day= =date.month|de=, {{Y|=subject.basename|strip=}} se fit =positive.if:admirer:mépriser= par =faction.formattedName= pour =reason=. »"/>
   <string Context="FeelingOnTarget RulesPostfix" ID="=chance=% chance for hostile creatures to wander away disinterestedly when they first notice you">=chance=% de chances pour les créatures hostiles de se détourner désintéressées quand elles vous remarquent pour la première fois</string>
   <string Context="FeelingOnTarget FireEvent CreatureMollified" ID="=subject.Does:decide= =subject.it.does:are= no longer angry at =object.the.name=.">=subject.Does:décider= qu’=subject.it.does:ne plus être= en colère contre =object.the.name=.</string>
-  <string Context="Flaming Display Name Adjective" ID="{{fiery|flaming}}" OrderAdjust="0">{{fiery|fiery}}</string>
+  <string Context="Flaming Display Name Adjective" ID="{{fiery|flaming}}" OrderAdjust="0">{{fiery|enflammé}}</string>
   <string Context="FlareCompensation RulesPostfix Flash" ID="Offers protection against visual flash effects. =part.statusSummary|when#notTinkering|addParens=">Il offre une protection contre les effets flash visuels. =part.statusSummary|when#notTinkering|addParens=</string>
   <string Context="FollowersGetTeleport GetDetails MutationWasAdded" ID="Can use =mutation= at level =tier=.">Vous pouvez utiliser =mutation= au niveau =tier=.</string>
   <string Context="FollowersGetTeleport GetDetails MutationImproved" ID="=tier.signed= =tier.pluralize:level= to =mutation=.">=tier.signed= =tier.pluralize:niveau= à =mutation=.</string>
@@ -3179,7 +3179,7 @@
   <string Context="GeomagneticDisc BeforeThrown Collides With Other Disc" ID="=subject.The.name= and =object.the.name= collide and fall to the ground.">=subject.The.name= et =object.the.name= se heurtent et tombent à terre.</string>
   <string Context="GeomagneticDisc DoThrow PassThrough" ID="=subject.Does:pass= through =object.the.name=!">=subject.Does:passer= à travers =object.the.name= !</string>
   <string Context="GeomagneticDisc SignalFailure" ID="A loud buzz is emitted. The failure glyph flashes on the side of =object.the.name=.">Un bruit fort est émis. Le glyph de défaite clignote sur le côté de =object.the.name=.</string>
-  <string Context="Graffitied DisplayName AddAdjective" ID="{{graffitied|graffitied}}" OrderAdjust="0">{{graffitied|graffitied}}</string>
+  <string Context="Graffitied DisplayName AddAdjective" ID="{{graffitied|graffitied}}" OrderAdjust="0">{{graffitied|couvert de graffitis}}</string>
   <string Context="Graffiti Text" ID="=markovShort:18|obfuscate=">=markovShort:18|obfuscate=</string>
   <string Context="Graffitied AddGraffiti Infix" ID="Graffiti is scrawled across the surface. It reads: &#10;&#10;&quot;=text|color#foreground=&quot;&#10;" Value="Le graffiti est gratté à travers la surface. Il est inscrit : &#10;&#10;&quot;=text|color#foreground=&quot;&#10;"/>
   <string Context="GreaseBoots Behavior Description" ID="You may walk freely over webs.">Vous pouvez marcher librement sur les filets.</string>
@@ -3188,7 +3188,7 @@
   <string Context="Harvestable DefaultVerb" ID="harvest">récolter</string>
   <string Context="Harvestable FromRandomTable ShowSource" ID="=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.">=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= dans =result.a.name=.</string>
   <string Context="Harvestable FromRandomTable" ID="=subject.Does#verb= =result.a.name= =subject.from.its.direction:ifAny#direction=.">=subject.Does#verb= =result.a.name= =subject.from.its.direction:ifAny#direction=.</string>
-  <string Context="Harvestable ShowSource" ID="=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =amount.a.or.cardinal.names#result=.">=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= dans =amount.a.or.cardinal.names#result=.</string>
+  <string Context="Harvestable ShowSource" ID="=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =amount.a.or.cardinal.names#result=.">=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= pour en tirer =amount.a.or.cardinal.names#result=.</string>
   <string Context="Harvestable Harvest" ID="=subject.Does#verb= =amount.a.or.cardinal.names#result= =subject.from.its.direction:ifAny#direction=.">=subject.Does#verb= =amount.a.or.cardinal.names#result= =subject.from.its.direction:ifAny#direction=.</string>
   <string Context="Harvestable Player NothingLeft" ID="There is nothing left to harvest.">Il n’y a plus rien à récolter.</string>
   <string Context="HighBitBonus RulesPostfix" ID="=chance=% chance when disassembling an artifact that you receive =amount= extra =amount.pluralize:bit= of the highest tier">=chance= % de chances de recevoir =amount= =amount.pluralize:bit supplémentaire:bits supplémentaires= du niveau le plus élevé en démontant un artefact</string>
@@ -3197,7 +3197,7 @@
   <string Context="HologramProjector Disappears" ID="=subject.A.name= =subject.verb:disappear= =subject.to.the.direction=.">=subject.A.name= =subject.verb:disappear= =subject.to.the.direction=.</string>
   <string Context="Hookah Fail NoWater" ID="=subject.Does:need= water in =subject.them=.">=subject.Does:avoir= besoin qu’on =subject.them= remplisse d’eau.</string>
   <string Context="Hookah Puffs" ID="=subject.Does:take= a puff on =object.the.name=.">=subject.Does:prendre= une souffle sur =object.the.name=.</string>
-  <string Context="Icy DisplayName Adjective" ID="{{icy|icy}}" OrderAdjust="0">{{icy|glace}}</string>
+  <string Context="Icy DisplayName Adjective" ID="{{icy|icy}}" OrderAdjust="0">{{icy|glacé}}</string>
   <string Context="Insulating RulesPostfix" ID="Severity of cooling effects reduced by =amount=%. Cold damage reduced by =amount=%.">La gravité des effets de refroidissement réduite de =amount=%. Les dégâts causés par le froid sont réduits de =amount=%.</string>
   <string Context="JumpBoost RulesPostfix RangeIncrease" ID="This item increases jump distance by =range.abs=.">Ce point augmente la distance de saut par =range.abs=.</string>
   <string Context="JumpBoost RulesPostfix RangeDecrease" ID="This item decreases jump distance by =range.abs=.">Ce point diminue la distance de saut par =range.abs=.</string>
@@ -3242,10 +3242,10 @@
   <string Context="NaturalWeapon Unequip failure message" ID="You can't remove =object.the.name=.">Vous ne pouvez pas retirer =object.the.name=.</string>
   <string Context="PartsGas NameForStatus Techscanning" ID="GasDispersal">Dispersion de gaz</string>
   <string Context="PartsGas RulesPostfix Always Nearby" ID="Repels gases near =part.operationalScope=. =part.statusSummary|addParens=">Repousse les gaz à proximité =part.operationalScope=. =part.statusSummary|addParens=</string>
-  <string Context="PartsGas RulesPostfix Always CircularRadius" ID="Repels gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=">Repousse les gaz à l’intérieur du rayon carré de =radius.a.number= autour de =part.operationalScope=. =part.statusSummary|addParens=</string>
+  <string Context="PartsGas RulesPostfix Always CircularRadius" ID="Repels gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=">Repousse les gaz dans un rayon de =radius.things:case= autour de =part.operationalScope=. =part.statusSummary|addParens=</string>
   <string Context="PartsGas RulesPostfix Always Squares" ID="Repels gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=">Repousse les gaz à l’intérieur de =radius= carrés autour de =part.operationalScope=. =part.statusSummary|addParens=</string>
   <string Context="PartsGas RulesPostfix Maybe Nearby" ID="=chance=% chance per turn to repel gases near =part.operationalScope=. =part.statusSummary|addParens=">=chance=% de chance par tour de repousser les gaz à proximité de =part.operationalScope=. =part.statusSummary|addParens=</string>
-  <string Context="PartsGas RulesPostfix Maybe CircularRadius" ID="=chance=% chance per turn to repel gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=">=chance=% de chance par tour de repousser les gaz à l’intérieur =radius.a.number=- rayon carré de =part.operationalScope=. =part.statusSummary|addParens=</string>
+  <string Context="PartsGas RulesPostfix Maybe CircularRadius" ID="=chance=% chance per turn to repel gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=">=chance=% de chances par tour de repousser les gaz dans un rayon de =radius.things:case= autour de =part.operationalScope=. =part.statusSummary|addParens=</string>
   <string Context="PartsGas RulesPostfix Maybe Squares" ID="=chance=% chance per turn to repel gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=">=chance=% de chance par tour de repousser les gaz à l’intérieur =radius= carrés de =part.operationalScope=. =part.statusSummary|addParens=</string>
   <string Context="PetPhylactery DisplayName" ID="phylactery of =subject.name=">phylactère =subject.name|de=</string>
   <string Context="PetPhylactery Spawn Activate" ID="=subject.Does:activate= =object.the.name=.">=subject.Does:activate= =object.the.name=.</string>
@@ -3531,7 +3531,7 @@
   <string ID="=subject.Does:swim= through =object.a.name=.">=subject.Does:nager= à travers =object.a.name=.</string>
   <string ID="=subject.Does:wade= through =object.a.name=.">=subject.Does:patauger= à travers =object.a.name=.</string>
   <string Context="Liquid Volume - Water container sorting placeholder" ID="Water Containers">Contenants à eau</string>
-  <string Context="Liquid Volume - Pool swimming depth adjective" ID="deep" OrderAdjust="0">profonde</string>
+  <string Context="Liquid Volume - Pool swimming depth adjective" ID="deep" OrderAdjust="0">profond</string>
   <string Context="Liquid Volume - Base name replace, less than wading depth" ID="puddle">flaque</string>
   <string Context="Liquid Volume - Description Tag (empty, sealed, nocolor)" ID="[empty, sealed]" OrderAdjust="-5">[vide, scellé]</string>
   <string Context="Liquid Volume - Description Tag (empty, sealed)" ID="{{y|[{{K|empty, {{c|sealed}}}}]}}" OrderAdjust="-5">{{y|[{{K|vide, {{c|scellé}}}}]}}</string>
@@ -3762,24 +3762,24 @@
   <string Context="StickyOnHit Message Log" ID="=subject.Does:get= entangled in =object.the.name=!">=subject.Does:s’empêtrer= dans =object.the.name= !</string>
   <string Context="GrapplingGun MissilePenetrateEvent MessageFragmentOrExtraSentence TODO" ID=", but =subject.verb:manage= to latch on anyway">, mais =subject.verb:parvenir= tout de même à s’accrocher</string>
   <string Context="HookOnMissileHit DraggedToward" ID="=subject.Does:are= dragged toward =object.the.name=.">=subject.Does:être= =subject.agree:entraîné= vers =object.the.name=.</string>
-  <string Context="MissilePerformance RulesPostfix PenetrationModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.">Sous tension, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à =subject.their:pl= jets de pénétration.</string>
-  <string Context="MissilePerformance RulesPostfix PenetrationModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à =subject.their:pl= jets de pénétration.</string>
-  <string Context="MissilePerformance RulesPostfix PenetrationCapModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.">Sous tension, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= au maximum de =subject.their:pl= jets de pénétration.</string>
-  <string Context="MissilePerformance RulesPostfix PenetrationCapModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= au maximum de =subject.their:pl= jets de pénétration.</string>
-  <string Context="MissilePerformance RulesPostfix DamageDieModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.">Sous tension, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à la taille de =subject.their:pl= dés de dégâts.</string>
-  <string Context="MissilePerformance RulesPostfix DamageDieModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à la taille de =subject.their:pl= dés de dégâts.</string>
-  <string Context="MissilePerformance RulesPostfix DamageModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.">Sous tension, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à =subject.their:pl= jets de dégâts.</string>
-  <string Context="MissilePerformance RulesPostfix DamageModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à =subject.their:pl= jets de dégâts.</string>
-  <string Context="MissilePerformance RulesPostfix RemoveVorpal Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.">Sous tension, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:ne pas ajuster= =subject.their:f= pénétration sur l’armure de =subject.their:pl= cibles.</string>
-  <string Context="MissilePerformance RulesPostfix RemoveVorpal" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:ne pas ajuster= =subject.their:f= pénétration sur l’armure de =subject.their:pl= cibles.</string>
-  <string Context="MissilePerformance RulesPostfix RemoveOther Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.">Sous tension, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:retirer= l’attribut =attribute= de =subject.their:pl= projectiles.</string>
-  <string Context="MissilePerformance RulesPostfix RemoveOther" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:retirer= l’attribut =attribute= de =subject.their:pl= projectiles.</string>
-  <string Context="MissilePerformance RulesPostfix AddVorpal Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.">Sous tension, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:ajuster= =subject.their:f= pénétration sur l’armure de =subject.their:pl= cibles.</string>
-  <string Context="MissilePerformance RulesPostfix AddVorpal" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:ajuster= =subject.their:f= pénétration sur l’armure de =subject.their:pl= cibles.</string>
-  <string Context="MissilePerformance RulesPostfix AddOther Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.">Sous tension, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:ajouter= l’attribut =attribute= à =subject.their:pl= projectiles.</string>
-  <string Context="MissilePerformance RulesPostfix AddOther" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:ajouter= l’attribut =attribute= à =subject.their:pl= projectiles.</string>
-  <string Context="MissilePerformance RulesPostfix PenetrateCreatures Powered" ID="When powered, =subject.indicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.">Sous tension, =subject.indicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:transpercer= les créatures.</string>
-  <string Context="MissilePerformance RulesPostfix PenetrateCreatures" ID="=subject.IndicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.">=subject.IndicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:transpercer= les créatures.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.">Sous tension, =subject.this:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à =subject.their:pl= jets de pénétration.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.">=subject.This:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à =subject.their:pl= jets de pénétration.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationCapModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.">Sous tension, =subject.this:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= au maximum de =subject.their:pl= jets de pénétration.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationCapModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.">=subject.This:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= au maximum de =subject.their:pl= jets de pénétration.</string>
+  <string Context="MissilePerformance RulesPostfix DamageDieModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.">Sous tension, =subject.this:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à la taille de =subject.their:pl= dés de dégâts.</string>
+  <string Context="MissilePerformance RulesPostfix DamageDieModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.">=subject.This:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à la taille de =subject.their:pl= dés de dégâts.</string>
+  <string Context="MissilePerformance RulesPostfix DamageModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.">Sous tension, =subject.this:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à =subject.their:pl= jets de dégâts.</string>
+  <string Context="MissilePerformance RulesPostfix DamageModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.">=subject.This:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:avoir= =modifier.signed= à =subject.their:pl= jets de dégâts.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveVorpal Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.">Sous tension, =subject.this:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:ne pas ajuster= =subject.their:f= pénétration sur l’armure de =subject.their:pl= cibles.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveVorpal" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.">=subject.This:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:ne pas ajuster= =subject.their:f= pénétration sur l’armure de =subject.their:pl= cibles.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveOther Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.">Sous tension, =subject.this:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:retirer= l’attribut =attribute= de =subject.their:pl= projectiles.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveOther" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.">=subject.This:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:retirer= l’attribut =attribute= de =subject.their:pl= projectiles.</string>
+  <string Context="MissilePerformance RulesPostfix AddVorpal Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.">Sous tension, =subject.this:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:ajuster= =subject.their:f= pénétration sur l’armure de =subject.their:pl= cibles.</string>
+  <string Context="MissilePerformance RulesPostfix AddVorpal" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.">=subject.This:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:ajuster= =subject.their:f= pénétration sur l’armure de =subject.their:pl= cibles.</string>
+  <string Context="MissilePerformance RulesPostfix AddOther Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.">Sous tension, =subject.this:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:ajouter= l’attribut =attribute= à =subject.their:pl= projectiles.</string>
+  <string Context="MissilePerformance RulesPostfix AddOther" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.">=subject.This:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:ajouter= l’attribut =attribute= à =subject.their:pl= projectiles.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrateCreatures Powered" ID="When powered, =subject.indicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.">Sous tension, =subject.indicativeProximal:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:transpercer= les créatures.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrateCreatures" ID="=subject.IndicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.">=subject.IndicativeProximal:category= =subject.descriptiveCategory:matchPlurality= =subject.verb:transpercer= les créatures.</string>
   <string Context="NoteImprovedRateOfFire RulesPostfix Bonus ShotsPerAction" ID="=amount.signed= to =subject.its= shots per action">=amount.signed= à =subject.its:pl= tirs par action</string>
   <string Context="NoteImprovedRateOfFire RulesPostfix Bonus AmmoPerAction" ID="=amount.signed= to =subject.its= ammo per action">=amount.signed= à =subject.its:pl= munitions par action</string>
   <string Context="NoteImprovedRateOfFire RulesPostfix Bonus AmmoCapacityAmount" ID="=amount.signed= to =subject.its= ammo capacity">=amount.signed= à =subject.its:f= capacité de munitions</string>
@@ -3792,13 +3792,14 @@
   <string Context="ModAirfoil Adjective" ID="{{Y|airfoil}}" OrderAdjust="0">{{Y|aérodynamique}}</string>
   <string Context="ModAirfoil Description" ID="Airfoil: This item can be thrown at +4 throwing range.">Aérodynamique : cet objet peut être lancé avec +4 de portée de lancer.</string>
   <string Context="ModBeamSplitter TechScanning NameForStatus" ID="Beamsplitter">Séparateur de faisceau</string>
-  <string Context="ModBeamSplitter Display Adjective" ID="{{R-R-r-r-g-g-G-G-B-B-b-b sequence|beamsplitter}}" OrderAdjust="0">{{R-R-r-r-g-g-G-G-B-B-b-b sequence|séparateur de faisceau}}</string>
+  <string Context="ModBeamSplitter Display Adjective" ID="{{R-R-r-r-g-g-G-G-B-B-b-b sequence|beamsplitter}}" OrderAdjust="0">{{R-R-r-r-g-g-G-G-B-B-b-b sequence|à séparateur de faisceau}}</string>
   <string Context="ModBeamsplitter Description" ID="Fitted with beamsplitter: This weapon has =split.a.number=-way spread with each shot at -1 penetration roll.">Équipé d’un séparateur de faisceau : cette arme tire =split.a.number= faisceaux en éventail, chacun avec -1 au jet de pénétration.</string>
   <string Context="ModBeetlehost Techscanning NameForStatus" ID="AutomataFab">Fabrique d’automates</string>
   <string Context="ModBeetlehost Postfix" ID="When powered, discharges a clockwork beetle friend on hit. Drains cell power quickly.">Lorsqu’il est alimenté, il libère à l’impact une cigale mécanique alliée. Il épuise vite l’énergie de la cellule.</string>
   <string Context="ModBiomech Techscanning NameForStatus" ID="Biomachinery">Machinerie biologique</string>
   <string Context="ModBiomech Description Adjective" ID="{{biomech|biomech}}" OrderAdjust="0">{{biomech|biomécanique}}</string>
   <string Context="ModBiomech Description" ID="Biomech: Has biomechanical power transmission systems.">Biomécanique : dispose de systèmes biomécaniques de transmission d’énergie.</string>
+  <string Context="ModCamo Display Adjective" ID="{{camouflage|camo}}" OrderAdjust="20">{{camouflage|camouflé}}</string>
   <string Context="ModBlinkEscape Techscanning NameForStatus" ID="EmergencyTeleporter">Téléporteur d’urgence</string>
   <string Context="ModBlinkEscape Description" ID="Whenever you're about to take avoidable damage, there's =chance.a.number=% chance you blink away instead.">Chaque fois que vous êtes sur le point de subir des dégâts évitables, vous avez =chance.a.number=% de chances de vous téléporter ailleurs à la place.</string>
   <string ID="Fate intervenes and you deal no damage to =object.the.name=.">Le destin intervient et vous ne faites aucun mal à =object.the.name=.</string>
@@ -3856,7 +3857,7 @@
   <string Context="ModFateCaller Short Description" ID="=chance=% of the time, the Fates have their way.">=chance=% du temps, le Destin impose sa loi.</string>
   <string Context="ModFeathered DisplayName Adjective" ID="{{feathered|feathered}}" OrderAdjust="0">{{feathered|à plumes}}</string>
   <string Context="ModFeathered Short Description" ID="Feathered: This item grants the wearer =amount.signed= reputation with birds.">À plumes : cet objet confère à son porteur =amount.signed= de réputation auprès des oiseaux.</string>
-  <string Context="ModFilters Display Adjective" ID="{{Y|filters}}" OrderAdjust="0">{{Y|filtres}}</string>
+  <string Context="ModFilters Display Adjective" ID="{{Y|filters}}" OrderAdjust="0">{{Y|à filtres}}</string>
   <string Context="ModFilters Short Description" ID="Fitted with filters: This item protects against breathing in dangerous gases.">Équipé de filtres : cet objet protège de l’inhalation de gaz dangereux.</string>
   <string Context="ModFlaming Techscanning NameForStatus" ID="HeatingElement">Élément chauffant</string>
   <string Context="ModFlaming Display Adjective" ID="{{fiery|flaming}}" OrderAdjust="0">{{fiery|enflammé}}</string>
@@ -3883,7 +3884,7 @@
   <string Context="ModGlassArmor Short Description" ID="Reflects =tier=% damage back at your attackers, rounded up.">Renvoie =tier=% des dégâts à vos attaquants, arrondis à l’entier supérieur.</string>
   <string Context="ModGlazed Short Description" ID="=chance=% chance to dismember on hit.">=chance=% de chances de démembrer à l’impact.</string>
   <string Context="ModHardened Techscanning NameForStatus" ID="ElectromagneticShielding">Blindage électromagnétique</string>
-  <string Context="ModHardened Display Adjective" ID="{{mercurial|electromagnetic}} shielding" OrderAdjust="0">blindage {{mercurial|électromagnétique}}</string>
+  <string Context="ModHardened Display Adjective" ID="{{mercurial|electromagnetic}} shielding" OrderAdjust="0">à blindage {{mercurial|électromagnétique}}</string>
   <string Context="ModHardened Description" ID="Electromagnetic shielding: This item is immune to electromagnetic pulses and magnetic pull.">Blindage électromagnétique : cet objet est insensible aux impulsions électromagnétiques et à l’attraction magnétique.</string>
   <string Context="ModHeatSeeking Techscanning NameForStatus" ID="Homing">Tête chercheuse</string>
   <string Context="ModHeatSeeking Display Adjective" ID="homing" OrderAdjust="0">à tête chercheuse</string>
@@ -3973,7 +3974,7 @@
   <string Context="ModPhaseHarmonic Techscanning NameForStatus" ID="PhaseRegulator">Régulateur de phase</string>
   <string Context="ModPhaseHarmonic Display Adjective" ID="{{phase-harmonic|phase-harmonic}}" OrderAdjust="0">{{phase-harmonic|à harmonique de phase}}</string>
   <string Context="ModPhaseHarmonic Description" ID="Phase-Harmonic: This weapon can affect both in-phase and out-of-phase objects.">À harmonique de phase : cette arme peut affecter aussi bien les objets en phase que les objets hors de phase.</string>
-  <string Context="ModPiping Display Adjective" ID="piping" OrderAdjust="0">tuyauterie</string>
+  <string Context="ModPiping Display Adjective" ID="piping" OrderAdjust="0">à tuyauterie</string>
   <string Context="ModPiping Description" ID="Piping: Has hydraulic pipes installed.">Tuyauterie : dispose de tuyaux hydrauliques.</string>
   <string Context="ModPolarized Display Adjective" ID="{{polarized|polarized}}" OrderAdjust="0">{{polarized|polarisé}}</string>
   <string Context="ModPolarized Description" ID="Polarized: The item offers protection against visual flash effects.">Polarisé : cet objet protège des effets d’éblouissement.</string>
@@ -3989,7 +3990,7 @@
   <string Context="ModQuantumReverb Hologram Display Name" ID="hologram of =subject.a.name=">hologramme =subject.a.name|de=</string>
   <string Context="ModQuantumReverb Hologram Description" ID="Light stammers in parallax to form the image of an object. =subject.description.short=">La lumière bégaie en parallaxe pour former l’image d’un objet. =subject.description.short=</string>
   <string Context="ModQuantumReverb Hologram Appear Message" ID="=subject.A.name= =subject.verb:appear=.">=subject.A.name= =subject.verb:apparaître=.</string>
-  <string Context="ModQuantumReverb Display Adjective" ID="{{quantumreverb|quantum reverb}}" OrderAdjust="0">{{quantumreverb|réverbération quantique}}</string>
+  <string Context="ModQuantumReverb Display Adjective" ID="{{quantumreverb|quantum reverb}}" OrderAdjust="0">{{quantumreverb|à réverbération quantique}}</string>
   <string Context="ModQuantumReverb Description" ID="Quantum reverb: When fired, this weapon creates a hologram of its wielder who continues to fire along the same path.">Réverbération quantique : lorsqu’elle tire, cette arme crée un hologramme de son porteur qui continue de tirer selon la même trajectoire.</string>
   <string Context="ModRadioPowered Display Adjective" ID="{{C|radio-powered}}" OrderAdjust="0">{{C|à alimentation radio}}</string>
   <string Context="ModRadioPowered Description" ID="Radio-powered: This item can be recharged via broadcast power.">À alimentation radio : cet objet peut être rechargé par énergie radiodiffusée.</string>
@@ -4011,7 +4012,7 @@
   <string Context="ModScoped Display Adjective" ID="scoped" OrderAdjust="0">à lunette</string>
   <string Context="ModScoped Description" ID="Scoped: This weapon has increased accuracy.">À lunette : cette arme a une précision accrue.</string>
   <string Context="ModSereneVisage Techscanning NameForStatus" ID="SereneVisage">Visage serein</string>
-  <string Context="ModSereneVisage Display Adjective" ID="{{Y|serene}} visage" OrderAdjust="0">visage {{Y|serein}}</string>
+  <string Context="ModSereneVisage Display Adjective" ID="{{Y|serene}} visage" OrderAdjust="0">au visage {{Y|serein}}</string>
   <string Context="ModSereneVisage Description" ID="Serene visage: This item grants bonus Willpower, and reduces the cooldown of Meditate by 40 rounds. It requires both the head and face to wear.">Visage serein : cet objet confère un bonus de Volonté et réduit de 40 tours le temps de recharge de Méditation. Il occupe à la fois la tête et le visage.</string>
   <string Context="ModSerrated Display Adjective" ID="{{Y|serra{{R|t}}ed}}" OrderAdjust="0">{{Y|den{{R|t}}elé}}</string>
   <string Context="ModSerrated Description" ID="Serrated: This weapon has a chance to dismember opponents.">Dentelé : cette arme a une chance de démembrer ses adversaires.</string>
@@ -4041,10 +4042,10 @@
   <string Context="ModSturdy Description" ID="Sturdy: This item cannot break or crack, though it can still be destroyed.">Robuste : cet objet ne peut ni se casser ni se fissurer, mais il peut toujours être détruit.</string>
   <string Context="ModSturdy Instance Description Can't Be Damaged" ID="Sturdy: This item cannot break or crack.">Robuste : cet objet ne peut ni se casser ni se fissurer.</string>
   <string Context="ModSturdy Instance Description" ID="Sturdy: This item cannot break or crack, though it can still be destroyed.">Robuste : cet objet ne peut ni se casser ni se fissurer, mais il peut toujours être détruit.</string>
-  <string Context="ModSuspensor Display Adjective" ID="{{watery|suspensors}}" OrderAdjust="0">{{watery|suspenseurs}}</string>
+  <string Context="ModSuspensor Display Adjective" ID="{{watery|suspensors}}" OrderAdjust="0">{{watery|à suspenseurs}}</string>
   <string Context="ModSuspensor Description" ID="Fitted with suspensors: When powered, this item is weightless.">Équipé de suspenseurs : lorsqu’il est alimenté, cet objet ne pèse rien.</string>
   <string Context="ModTerrifyingVisage Techscanning NameForStatus" ID="TerrifyingVisage">Visage terrifiant</string>
-  <string Context="ModTerrifyingVisage Display Adjective" ID="{{K|terrifying}} visage" OrderAdjust="0">visage {{K|terrifiant}}</string>
+  <string Context="ModTerrifyingVisage Display Adjective" ID="{{K|terrifying}} visage" OrderAdjust="0">au visage {{K|terrifiant}}</string>
   <string Context="ModTerrifying Visage Description" ID="Terrifying visage: This item reduces the cooldowns of =berateName=, =intimidateName=, and =menacingStareName= by 10 rounds. It requires both the head and face to wear.">Visage terrifiant : cet objet réduit de 10 tours les temps de recharge de =berateName=, =intimidateName= et =menacingStareName=. Il occupe à la fois la tête et le visage.</string>
   <string Context="ModTransmuteOnHit Message" ID="=subject.Does:were= transmuted into =object.a.name=.">=subject.Does:être= =subject.agree:transmuté= en =object.a.name=.</string>
   <string Context="ModTransmute =descriptionTerm=" ID="a gemstone">une pierre précieuse</string>
@@ -4052,9 +4053,11 @@
   <string Context="ModTransmuteOnHit Description" ID="=chance=% chance to transmute an enemy into =descriptionTerm= on hit.">=chance=% de chances de transmuter un ennemi en =descriptionTerm= à l’impact.</string>
   <string Context="ModTwoFaced Display Adjective" ID="two-faced" OrderAdjust="0">à deux visages</string>
   <string Context="ModTwoFaced Description" ID="Two-faced: This item grants an additional face slot.">À deux visages : cet objet donne un emplacement de visage supplémentaire.</string>
+  <string Context="ModUrbanCamo Display Adjective" ID="{{urban camouflage|urban camo}}" OrderAdjust="20">{{urban camouflage|à camouflage urbain}}</string>
   <string Context="ModVisor Techscanning NameForStatus" ID="Visor">Visière</string>
   <string Context="ModVisored Display Adjective" ID="visored" OrderAdjust="0">à visière</string>
   <string Context="ModVisored Description" ID="Visored: +1 DV">À visière : +1 VE</string>
+  <string Context="ModWeightless Display Adjective" ID="{{y-K sequence|weightless}}" OrderAdjust="0">{{y-K sequence|sans poids}}</string>
   <string Context="ModWillowy Adjective" ID="willowy" OrderAdjust="0">élancé</string>
   <string Context="ModWillowy ShortDescription" ID="Willowy: This item weighs much less than normal.">Élancé : cet objet pèse beaucoup moins que la normale.</string>
   <string Context="ModWired Techscanning NameForStatus" ID="Wiring">Câblage</string>
@@ -4163,9 +4166,9 @@
   <string Context="Precognition ActivatedAbility End" ID="Precognition - End vision">Précognition - Fin de la vision</string>
   <string Context="Psychometry Failure Examine" ID="Do you want to continue despite being unable to use Psychometry?">Voulez-vous continuer malgré votre incapacité à utiliser la psychométrie ?</string>
   <string Context="Psychometry Failure Repair" ID="Do you want to continue despite being unable to use Psychometry?">Voulez-vous continuer malgré votre incapacité à utiliser la psychométrie ?</string>
-  <string Context="Psychometry Fail Identify" ID="=object.This= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= function.">=object.This= =object.isplural:artefacts:artefact= =object.is= trop complexe pour vous de déchiffrer =object.its= fonction.</string>
+  <string Context="Psychometry Fail Identify" ID="=object.This= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= function.">=object.This:artefact= =object.isplural:artefacts:artefact= =object.is= trop =object.isplural:complexes:complexe= pour que vous déchiffriez =object.its:f= fonction.</string>
   <string Context="Psychometry Success Identify" ID="You flush with understanding of the =object.isplural:artifacts':artifact's= past and determine =object.them= to be =object.a.name:single=.">Vous vous imprégnez de la compréhension du passé =object.isplural:de ces artefacts:de cet artefact= et déterminez =object.them= être =object.a.name:single=.</string>
-  <string Context="Psychometry can't identify" ID="=object.This:single= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= method of construction.">=object.This:single= =object.isplural:artefacts:artefact= =object.is= trop complexe pour vous de déchiffrer =object.its= méthode de construction.</string>
+  <string Context="Psychometry can't identify" ID="=object.This:single= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= method of construction.">=object.This:artefact:single= =object.isplural:artefacts:artefact= =object.is= trop =object.isplural:complexes:complexe= pour que vous déchiffriez =object.its:f= méthode de construction.</string>
   <string Context="Psychometry reverse engineer" ID="You abide the memory of =object.a.or.the==object.shortsingle's= creation. You learn to build =sample.pluralize=.">Vous vous souvenez =object.a.or.the= =object.shortsingle's= création. Vous apprenez à construire =sample.pluralize=.</string>
   <string Context="Psychometry Ability Placeholder Text" ID="To use Psychometry, interact with an artifact and then choose 'read history with Psychometry.">Pour utiliser la psychométrie, interagissez avec un artefact et choisissez ensuite "lire l’histoire avec la psychométrie".</string>
   <string Context="Psychometry Activated Ability Name" ID="Psychometry">Psychométrie</string>
@@ -4203,8 +4206,8 @@
   <string Context="SunderMind Nosebleed death source (for robot)" ID="processor leak">fuite de processeur</string>
   <string Context="SunderMind Nosebleed start (brain)" ID="=subject.The.name's:withTitles= brain begins to hemorrhage.">=subject.The.name's:withTitles= Le cerveau commence à saigner.</string>
   <string Context="SunderMind Nosebleed death source" ID="hemorrhage">hémorragie</string>
-  <string Context="SunderMind Nosebleed death reason" ID="You died from =source|article=.">Vous êtes mort de =source|article=.</string>
-  <string Context="SunderMind damage message" ID="from =source|article=.">à partir de =source|article=.</string>
+  <string Context="SunderMind Nosebleed death reason" ID="You died from =source|article=.">Vous êtes mort =source|article|de=.</string>
+  <string Context="SunderMind damage message" ID="from =source|article=.">à cause =source|article|de=.</string>
   <string Context="SunderMind PenetrationFailure" ID="Your attack fails to penetrate =object.the.name's:withTitles= mental defenses.">Votre attaque ne parvient pas à pénétrer =object.the.name's:withTitles= les défenses mentales.</string>
   <string Context="SunderMind Blast Damage Message" ID="=subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!">=subject.Does:pourfendre= =object.the.name's:withTitles= l’esprit=pens.pens= pour %d dommages !</string>
   <string Context="SunderMind Blast attempt but 0" ID="=subject.Does:attempt= to burrow a channel through the psychic aether and sunder =object.the.name's= mind, but the attack has no effect.">=subject.Does:tenter= Pour creuser un canal à travers l’éther psychique et sunder =object.the.name's= esprit, mais l’attaque n’a pas d’effet.</string>
@@ -4262,7 +4265,7 @@
   <string Context="Elec Gen DrinkCharge Unknown Amount" ID="=subject.Does:touch= =object.the.name=.">=subject.Does:touch= =object.the.name=.</string>
   <string Context="Elec Gen DrinkCharge None Player" ID="You can't seem to drink any of the juice from =object.the.name=.">Vous ne parvenez pas à tirer le moindre jus =object.the.name|de=.</string>
   <string Context="Elec Gen DrinkCharge None" ID="=subject.Does:touch= =object.a.name=.">=subject.Does:touch= =object.a.name=.</string>
-  <string Context="Elec Gen IPS Object Short Description Postfix" ID="Integrated power: When equipped, you can power =object.this.them= =object.nounIfBareIndicative:device= via Electrical Generation.">Alimentation intégrée : une fois l’objet équipé, vous pouvez alimenter =object.this.them= =object.nounIfBareIndicative:device= par Génération électrique.</string>
+  <string Context="Elec Gen IPS Object Short Description Postfix" ID="Integrated power: When equipped, you can power =object.this.them= =object.nounIfBareIndicative:device= via Electrical Generation.">Alimentation intégrée : une fois l’objet équipé, vous pouvez alimenter =object.this.them:appareil= =object.nounIfBareIndicative:appareil= par Génération électrique.</string>
   <string Context="Elec Gen Damage Recharge" ID="=subject.Does:recharge= =amount.things:unit= of electrical charge from the damage.">=subject.Does:recharger= =amount.things:unité= de charge électrique grâce aux dégâts subis.</string>
   <string Context="Elec Gen Damage Recharge Unknown" ID="=subject.Does:seem= to have absorbed some of the electrical charge.">=subject.Does:sembler= avoir absorbé une partie de la charge électrique.</string>
   <string Context="Elec Gen Discharge Target Picker Label" ID="Discharge">Décharge</string>
@@ -4937,7 +4940,7 @@
   <string Context="Replacer =GameObject.skin.of.name= Not Proper Name" ID="=subject.refname= =subject.fragment:Skin:skin=">=subject.refname= =subject.fragment:Skin:skin=</string>
   <string Context="Replacer =GameObject.bone.of.name= Proper Name" ID="=subject.semantic:HardMaterial:bone= of =subject.refname=">=subject.semantic:HardMaterial:bone= de =subject.refname=</string>
   <string Context="Replacer =GameObject.bone.of.name= Not Proper Name" ID="=subject.refname= =subject.semantic:HardMaterial:bone=">=subject.refname= =subject.semantic:HardMaterial:bone=</string>
-  <string Context="Replacer =GameObject.thisCreature= - Other" ID="=subject.this= =subject.pluralize.word:creature=">=subject.this= =subject.pluralize.word:creature=</string>
+  <string Context="Replacer =GameObject.thisCreature= - Other" ID="=subject.this= =subject.pluralize.word:creature=">=subject.this:créature= =subject.pluralize.word:créature=</string>
   <string Context="Default LairName" ID="lair">la grotte</string>
   <string Context="Options Path Delegate Arrow" ID=" -&gt; " Value=" -&gt; "/>
   <string Context="Options Path Delegate Start" ID="Options">Options</string>
@@ -4985,7 +4988,7 @@
   <string Context="numberbox (zero/empty)" ID="[ ]">[ ]</string>
   <string Context="numberbox (value)" ID="[=num=]">[=num=]</string>
   <string Context="numberbox color" ID="[=num|color#shade=]">[=num|color#shade=]</string>
-  <string Context="Delegate =Int32.all.these=" ID="=number.threshold:3:all ==number.threshold:2:these:this=">=number.threshold:3:all ==number.threshold:2:these:this=</string>
+  <string Context="Delegate =Int32.all.these=" ID="=number.threshold:3:all ==number.threshold:2:these:this=">=number.threshold:3:tous ==number.threshold:2:ces:cet=</string>
   <string Context="Delegates Numbers metric suffix for 1000 e.g. K" ID="K">K</string>
   <string Context="Delegates Numbers metric suffix for 1000000 e.g. M" ID="M">M</string>
   <string Context="Replacer =number.bytes= megabytes" ID="=mb:0.00= MB">=mb:0.00= MB</string>
@@ -5008,7 +5011,7 @@
   <string Context="Qas Qon Lair Maker - CradleDisplayName" ID="The chuppah of Qas and Qon">La chuppah de Qas et Qon</string>
   <string Context="Rermadon Lair Maker - CradleDisplayName" ID="The cradle of Rermadon">Le berceau de Rermadon</string>
   <string Context="Shug Lair Maker - CradleDisplayName" ID="The cradle of Shug'ruith">Le berceau de Shug’ruith</string>
-  <string Context="Shug Lair Builder - Creature DisplayNameAdjective" ID="burrowing" OrderAdjust="0">déterrer</string>
+  <string Context="Shug Lair Builder - Creature DisplayNameAdjective" ID="burrowing" OrderAdjust="0">fouisseur</string>
   <string Context="KithAndKinGameState ItemClue 0" ID="I found a bloody patch of fur near the village paths, a sign of recent violence.">J’ai trouvé une tache de fourrure ensanglantée près des chemins du village, signe de violence récente.</string>
   <string Context="KithAndKinGameState ItemClueReveal 0" ID="Is that a patch of hindren fur? There's blood on it...  " Value="C’est une tache de fourrure de hindren ? Il y a du sang dessus...  "/>
   <string Context="KithAndKinGameState ItemClue 1" ID="I discovered a patch of watervine stained red with blood, a sign of recent violence.">J’ai découvert une vigne d’eau tachée de sang, signe de violence récente.</string>
@@ -5092,7 +5095,7 @@
   <string Context="Crypt of Warriors - wall description tutor" ID="In tracery around the margins, tutors instruct pupils in domed amphitheatres.">Dans les traces autour des marges, les tutors instruisent les élèves dans des amphithéâtres dômes.</string>
   <string Context="Crypt of Warriors - wall description priest" ID="In tracery around the margins, priests burn incense inside of thuribles.">Dans les traces autour des marges, les prêtres brûlent de l’encens à l’intérieur des thuribles.</string>
   <string Context="Crypt of Warriors - wall description royal" ID="In tracery around the margins, royals are extolled at sky-kited festivals.">Dans les traces autour des marges, les royaux sont loués lors de festivals de kite aérien.</string>
-  <string Context="Putrid Template, DisplayName Adjective" ID="putrid" OrderAdjust="0">décomposé</string>
+  <string Context="Putrid Template, DisplayName Adjective" ID="putrid" OrderAdjust="0">putride</string>
   <string Context="Village Warden friend reason" ID="defending their village">avoir défendu leur village</string>
   <string Context="Village Warden Conversation dialog" ID="=spice:villages.warden.introDialog.!random=">=spice:villages.warden.introDialog.!random=</string>
   <string Context="Village Warden Conversation response" ID="Live and drink.">Vis et bois.</string>
@@ -5927,11 +5930,11 @@
   <string Context="Rejoinder Particle Text" ID="*rejoinder*">*riposte*</string>
   <string Context="Rejoinder Message" ID="=subject.Does:rejoinder:withTitles= with =subject.poss#object=.">=subject.Does:riposter:withTitles= avec =subject.poss#object=.</string>
   <string Context="Rejoinder Ability Name" ID="Rejoinder">Riposte</string>
-  <string Context="Replacer =GameObject.this.category=" ID="=subject.this= =subject.descriptiveCategory:matchPlurality=">=subject.this= =subject.descriptiveCategory:matchPlurality=</string>
+  <string Context="Replacer =GameObject.this.category=" ID="=subject.this= =subject.descriptiveCategory:matchPlurality=">=subject.this:category= =subject.descriptiveCategory:matchPlurality=</string>
   <string Context="=object.startedBy= player" ID="you started">que vous avez allumé</string>
   <string Context="=object.startedBy= itself" ID="started by =object.itself=">allumé par =object.itself=</string>
   <string Context="=object.startedBy=" ID="started by =object.the.name:includeAdjunctNoun=">allumé par =object.the.name:includeAdjunctNoun=</string>
-  <string Context="=intoWalls#totalWalls= replacer" ID="into =totalWalls.a.or.cardinal.things:wall:walls|color#color=">contre =totalWalls.a.or.cardinal.things:wall:walls|color#color=</string>
+  <string Context="=intoWalls#totalWalls= replacer" ID="into =totalWalls.a.or.cardinal.things:wall:walls|color#color=">contre =totalWalls.a.or.cardinal.things:mur:murs|color#color=</string>
   <string Context="Replacer WithCognomen" ID=", =cognomen=">, =cognomen=</string>
   <string Context="ScriptCallToArms Power Fail" ID="[{{R|!!! ERROR: POWER SYSTEMS HAVE FAILED !!!}}]">[{{R|!!! ERREUR : DÉFAILLANCE DES SYSTÈMES D’ALIMENTATION !!!}}]</string>
   <string Context="ScriptCallToArms Power Insufficient" ID="[{{W|!!! WARNING: INSUFFICIENT POWER !!!}}]">[{{W|!!! AVERTISSEMENT : PUISSANCE INSUFFISANTE !!!}}]</string>

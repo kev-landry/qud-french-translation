@@ -20,6 +20,34 @@ In `objects` tables, the English identifier `object/@Name` is a key. The name to
 - Keep `massNoun="true"` for uncountable materials or quantities. For a single piece of equipment, prefer « une armure » to « de l’armure ». Check inherited values and imposed articles (`iArticle`, `dArticle`, `IndefiniteArticle` and `DefiniteArticle` tags), which take precedence over the usual computation.
 - For a zone in `Worlds.fr.xml`, keep `Name` apart from the article given in `IndefiniteArticle` or `DefiniteArticle`. Do not add an `xtagGrammar` to a zone.
 
+## What the game adds to a name
+
+The game adds adjectives, titles and tags to the name of an object: *wet*, *of the
+Stilt*, *[swimming]*. `CODE/NameBuilder.fr.cs` puts these parts in French order, and
+`CODE/FrenchNames.cs` holds the rules:
+
+| Parts | Displayed name |
+|---|---|
+| `mouillé` + `poisson-lueur` + `[swimming]` | poisson-lueur mouillé [à la nage] |
+| `taché de vase` + `serpe en acier` | serpe en acier tachée de vase |
+| `aiguisé` + `gravé` + `dague` | dague gravée aiguisée |
+| `petit` + `caisse` | petite caisse |
+| `vieux` + `automate` | vieil automate |
+| `Gardien` + `Yrame` (`Honorifics`) | Gardien Yrame |
+| `l’Ancien` + `Irudad` (`Honorifics`) | Irudad l’Ancien |
+
+- Write an adjective in the masculine singular (`profond`, not `profonde`). The mod makes
+  it agree, up to the first preposition: `couvert de sang` gives *couverte de sang*. A
+  word that is not an adjective needs a preposition: `à filtres`, not `filtres`.
+- An adjective goes after the noun unless `GRAMMAR/adjectives-before-noun.tsv` lists it.
+- An honorific goes before the name, or after it when it starts with an article.
+- The adjectives and titles that the game writes in its code, out of reach of the tables,
+  are in `GRAMMAR/english-name-parts.tsv`; its tags are rules of the `NameTag` route
+  ([route rules](route-rules.md)).
+- A plural object takes plural adjectives (*gants en cuir tachés de vase*). A plural
+  *token* applied to the displayed name of a single object stops at the first
+  preposition: *épées en acier ensanglantée*.
+
 ## Review a batch
 
 1. Generate a worksheet from the repository root: `python3 tools/review_names.py /tmp/names.tsv`. The file lists the names, the declared gender and an independent suggestion for each blueprint. It opens in a spreadsheet with tab as the separator. The script does not modify the XML.

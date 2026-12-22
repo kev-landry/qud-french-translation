@@ -318,7 +318,7 @@
   </object>
   <object Name="AppleFarmer" Load="Merge">
     <part Name="Render" DisplayName="cultivateur de pommes"/>
-    <part Name="Description" Short="=pronouns.This= à moustaches =pronouns.personTerm= =verb:porter:afterpronoun= un avant-matériel blanc taché de jus d’étoffes. =pronouns.Possessive= des tapis de poils de sabre contre la peau brune de =pronouns.possessive= du front. =pronouns.possessive= l’avant-bras gauche est accroché à un chiffon mouillé, avec lequel =pronouns.subjective= =verb:frotter:afterpronoun= la saleté de =pronouns.possessive= les mains à chaque instant."/>
+    <part Name="Description" Short="=pronouns.This:personTerm= =pronouns.personTerm= à la carrure solide et à la moustache fournie =verb:porter:afterpronoun= un tablier blanc taché de jus de pomme-étoile. =pronouns.Possessive:pl= cheveux de jais collent à la peau hâlée de =pronouns.possessive:m= front. À =pronouns.possessive:m= avant-bras gauche pend un chiffon mouillé, avec lequel =pronouns.subjective= =verb:frotter:afterpronoun= à tout moment la crasse de =pronouns.possessive:pl= mains."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="AppleFarmerDaughter" Load="Merge">
@@ -3277,7 +3277,7 @@
   </object>
   <object Name="Barathrumite Tinker" Load="Merge">
     <part Name="Render" DisplayName="bricoleur"/>
-    <part Name="DisplayNameFactionAdjective" FactionAdjective="Barathrumite" NonFactionAdjective="l’urshiib"/>
+    <part Name="DisplayNameFactionAdjective" FactionAdjective="Barathrumite" NonFactionAdjective="urshiib"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Barathrumite Arconaut" Load="Merge">
@@ -4010,7 +4010,7 @@
   </object>
   <object Name="BaseNephal" Load="Merge">
     <part Name="Render" DisplayName="néphal"/>
-    <part Name="Honorifics" Ordinary="Les enfants"/>
+    <part Name="Honorifics" Ordinary="Girsh"/>
     <tag Name="StaticLikeReason" Value="une raison dont nul ne se souvient"/>
     <tag Name="StaticHateReason" Value="avoir mangé l’un de leurs petits"/>
     <xtagGrammar Proper="true" gender="m"/>
@@ -4521,7 +4521,7 @@
   </object>
   <object Name="AppleMerchant" Load="Merge">
     <part Name="Render" DisplayName="cultivateur de pommes"/>
-    <part Name="Description" Short="=pronouns.This= à moustaches =pronouns.personTerm= =verb:porter:afterpronoun= un avant-matériel blanc taché de jus d’étoffes. =pronouns.Possessive= des tapis de poils de sabre contre la peau brune de =pronouns.possessive= du front. =pronouns.possessive= l’avant-bras gauche est accroché à un chiffon mouillé, avec lequel =pronouns.subjective= =verb:frotter:afterpronoun= la saleté de =pronouns.possessive= les mains à chaque instant."/>
+    <part Name="Description" Short="=pronouns.This:personTerm= =pronouns.personTerm= à la carrure solide et à la moustache fournie =verb:porter:afterpronoun= un tablier blanc taché de jus de pomme-étoile. =pronouns.Possessive:pl= cheveux de jais collent à la peau hâlée de =pronouns.possessive:m= front. À =pronouns.possessive:m= avant-bras gauche pend un chiffon mouillé, avec lequel =pronouns.subjective= =verb:frotter:afterpronoun= à tout moment la crasse de =pronouns.possessive:pl= mains."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bookbinder" Load="Merge">
@@ -4695,7 +4695,7 @@
   <object Name="ElderBob" Load="Merge">
     <part Name="Render" DisplayName="Irudad"/>
     <part Name="Description" Short="Un sourire chaleureux se répand sur un vieil visage rayé par le temps et un million de miettes de sel. =pronouns.Subjective= =verb:rétrécir:afterpronoun= sous un dos courbé et =verb:tambouriner:afterpronoun= le sol en dessous =pronouns.objective= Une seconde paire de bras s’élève sur la descente de =pronouns.possessive= épaules, où les mains se rejoignent et les doigts s’enroulent pour former un autre visage, celui-ci vide et préhistorique, sans bouche et yeux blancs."/>
-    <part Name="Honorifics" Primary="Le plus âgé"/>
+    <part Name="Honorifics" Primary="l’Ancien"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Nima Ruda" Load="Merge">
@@ -4968,7 +4968,7 @@
   </object>
   <object Name="Erah" Load="Merge">
     <part Name="Render" DisplayName="Erah"/>
-    <part Name="Honorifics" Primary="Cider"/>
+    <part Name="Honorifics" Primary="Cidrière"/>
     <part Name="Description" Short="=pronouns.Subjective= sont clairement aussi agiles que les autres sprogs de bois, mais =pronouns.subjective= =verb:porter:afterpronoun= les signes de vieillesse et les blessures aux bords. =pronouns.possessive= Les yeux de la mer sont blancs maintenant et les cordes de corbeau sur =pronouns.possessive= Une partie de l’épaule se lève, nue et broyée par le souvenir du feu et de la vapeur. =pronouns.possessive= Avent, cuit avec des viscères d’ingrédients, des éclats avec des éclats et des carreaux de chitine sculptée."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>

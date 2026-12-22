@@ -149,3 +149,21 @@ MessageLog	{{G|Vous tirez a bead on l’amibe géante. L’amibe géante est mar
 MessageLog	{{R|You take 1 damage from le fractus' thorns.}}	{{R|You take 1 damage from le fractus' thorns.}}	-	log:2026-12-21
 MessageLog	{{r|Vous manquez avec votre épée longue en {{Y|acier}}!}} [5 vs. 6]	{{r|Vous manquez avec votre épée longue en {{Y|acier}}!}} [5 vs. 6]	-	log:2026-12-21
 Popup	Do you really want to attack la chèvre?	Do you really want to attack la chèvre?	-	log:2026-12-21
+Description	Il reads, 'Herbes et toniques'.	On y lit : « Herbes et toniques ».	sign-reads	screen:2026-12-22
+Description	Il reads, 'Des bottes ici !'	On y lit : « Des bottes ici ! »	sign-reads	code:Chat.cs:130
+Description	Ils read, '← Vers {{Y|Ezra}}'.	On y lit : « ← Vers {{Y|Ezra}} ».	sign-reads	code:Chat.cs:130
+Description	Il bears griffonnage illisible.	On y voit : griffonnage illisible.	sign-bears	code:Chat.cs:124
+Description	Il says, 'Spécimen : rhinox'.	On entend : « Spécimen : rhinox ».	sign-says	code:Chat.cs:107
+MessageLog	Le panneau says, '{{|Livres}}'.	Le panneau indique : « {{|Livres}} ».	chat-sign-says	code:Chat.cs:211
+Popup	Le {{w|bac de clonage}} says, '{{|Spécimen : rhinox}}'.	Le {{w|bac de clonage}} dit : « {{|Spécimen : rhinox}} ».	chat-says	code:Chat.cs:211
+NameTag	{{y|[{{B|swimming}}]}}	{{y|[{{B|à la nage}}]}}	name-tag-state	screen:2026-12-22
+NameTag	{{y|[{{K|no cells}}]}}	{{y|[{{K|aucune cellule}}]}}	name-tag-state	code:EnergyCellRack.cs:178
+NameTag	[{{r|cracked}}]	[{{r|fêlé}}]	name-tag-state	code:ShatteredArmor.cs:191
+NameTag	[{{B|sitting on une chaise}}]	[{{B|assis sur}} {{B|une chaise}}]	name-tag-place	code:Sitting.cs:223
+NameTag	[{{B|engulfed by une {{g|vase}} géante}}]	[{{B|englouti par}} {{B|une {{g|vase}} géante}}]	name-tag-place	code:Engulfed.cs:367
+NameTag	{{y|[1 cell]}}	{{y|[1 cellule]}}	name-tag-cells	code:EnergyCellRack.cs:181
+NameTag	{{y|[3 cells]}}	{{y|[3 cellules]}}	name-tag-cells	code:EnergyCellRack.cs:184
+NameTag	{{y|({{G|Full}})}}	{{y|({{G|pleine charge}})}}	name-tag-charge	code:EnergyCell.cs:331
+NameTag	{{y|(capacitor: {{K|Drained}})}}	{{y|(condensateur : {{K|à plat}})}}	name-tag-source	code:Capacitor.cs:232
+NameTag	{{y|(capacitor: {{W|50%}})}}	{{y|(condensateur : {{W|50%}})}}	name-tag-source-number	code:Capacitor.cs:232
+NameTag	{{y|[{{K|vide}}]}}	{{y|[{{K|vide}}]}}	-	code:LiquidVolume.cs:2895

@@ -5,6 +5,8 @@ using System.Reflection;
 using HarmonyLib;
 using XRL;
 using XRL.Language;
+using XRL.World;
+using XRL.World.Parts;
 
 namespace LanguagesOfQudFrench
 {
@@ -18,6 +20,9 @@ namespace LanguagesOfQudFrench
     ///   Popup         the message, title or introduction of a popup;
     ///   PopupOption   a choice of a popup menu;
     ///   Landmark      the directions to a place, in the journal;
+    ///   Description   what is written on a sign, in its description;
+    ///   NameTag       a tag after a name ("[swimming]"), handed over by
+    ///                 <see cref="FrenchDescriptionBuilder"/> and not by a patch;
     ///   body parts    the name of a body part or equipment slot.
     ///
     /// The game compiles this file with the rest of the mod and applies the patches
@@ -51,6 +56,7 @@ namespace LanguagesOfQudFrench
         private static readonly object Sync = new object();
         private static readonly HashSet<string> Logged = new HashSet<string>();
         private static readonly Dictionary<string, string> BodyPartNames = new Dictionary<string, string>();
+        private static readonly Dictionary<string, string> NameTags = new Dictionary<string, string>();
         private static readonly Dictionary<string, int[]> PatchCounts = new Dictionary<string, int[]>();
         private static volatile Data data;
 
@@ -72,6 +78,7 @@ namespace LanguagesOfQudFrench
                 data = null;
                 Logged.Clear();
                 BodyPartNames.Clear();
+                NameTags.Clear();
             }
         }
 
@@ -99,6 +106,27 @@ namespace LanguagesOfQudFrench
                 LogOnce(FrenchGrammarData.LogPrefix + "Route " + route + " failed: " + error);
                 return text;
             }
+        }
+
+        /// <summary>
+        /// A tag that follows a name, or the same tag. Names are built all the time and
+        /// their tags repeat, so the outcome is remembered.
+        /// </summary>
+        public static string TranslateNameTag(string tag)
+        {
+            if (string.IsNullOrEmpty(tag)) return tag;
+            lock (Sync)
+            {
+                string known;
+                if (NameTags.TryGetValue(tag, out known)) return known ?? tag;
+            }
+            string french = Translate("NameTag", tag);
+            lock (Sync)
+            {
+                if (NameTags.Count >= MaxRemembered) NameTags.Clear();
+                NameTags[tag] = french == tag ? null : french;
+            }
+            return french;
         }
 
         /// <summary>The French name of a body part or equipment slot, or the name unchanged.</summary>
@@ -361,6 +389,40 @@ namespace LanguagesOfQudFrench
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("Landmark", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Descriptions: Chat.HandleEvent(GetShortDescriptionEvent) adds the text of a sign
+    /// to its description, "\nIt reads, 'Herbs and Tonics'.\n". Only the lines that the
+    /// method added go through the route.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchDescriptionPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(Chat), "HandleEvent", new[] { typeof(GetShortDescriptionEvent) });
+            if (method != null) yield return method;
+        }
+
+        public static void Prefix(GetShortDescriptionEvent __0, out int __state)
+        {
+            __state = __0 == null ? 0 : __0.Infix.Length;
+        }
+
+        public static void Postfix(GetShortDescriptionEvent __0, int __state)
+        {
+            if (__0 == null || !FrenchRoutes.Active || __0.Infix.Length <= __state) return;
+            string text = __0.Infix.ToString();
+            string[] lines = text.Substring(__state).Split('\n');
+            for (int i = 0; i < lines.Length; i++) lines[i] = FrenchRoutes.Translate("Description", lines[i]);
+            __0.Infix.Clear().Append(text.Substring(0, __state)).Append(string.Join("\n", lines));
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Description", original, exception);
         }
     }
 

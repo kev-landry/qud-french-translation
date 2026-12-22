@@ -110,3 +110,20 @@ landmark-two-axes-deep	Landmark	^(?<n1>\d+) parasangs? (?<d1>west|east) and (?<n
 landmark-two-axes	Landmark	^(?<n1>\d+) parasangs? (?<d1>west|east) and (?<n2>\d+) parasangs? (?<d2>north|south) of (?<place>.+)$	{n1:parasange|parasanges} {d1:direction} et {n2:parasange|parasanges} {d2:direction} {place:landmark:de}
 landmark-one-axis-deep	Landmark	^(?<n>\d+) parasangs? (?<d>west|east|north|south) of (?<place>.+), (?<depth>\d+) strata deep$	{n:parasange|parasanges} {d:direction} {place:landmark:de}, à {depth:strate|strates} de profondeur
 landmark-one-axis	Landmark	^(?<n>\d+) parasangs? (?<d>west|east|north|south) of (?<place>.+)$	{n:parasange|parasanges} {d:direction} {place:landmark:de}
+
+# --- Signs and other things that hold a text: Chat -----------------------------
+# Chat.HandleEvent(GetShortDescriptionEvent): the subject is a pronoun, which has no
+# gender of its own for a thing. The text comes from a table and is already French.
+sign-reads	Description	^\S+ (?:reads|read), '(?<text>.+)'(?<end>\.)?$	On y lit : « {text} »{?{end}}
+sign-bears	Description	^\S+ (?:bears|bear) (?<text>.+)$	On y voit : {text}
+sign-says	Description	^\S+ (?:says|say), '(?<text>.+)'(?<end>\.)?$	On entend : « {text} »{?{end}}
+# Chat.PerformChat: the same text when the player talks to the sign.
+chat-sign-says	MessageLog,Popup	^(?<who>(?:Le|La|Les|Un|Une|Des) (?:panneau|enseigne)[^":!?]*) (?:says|say), '(?<text>.+)'(?<end>\.)?$	{who} indique : « {text} »{?{end}}
+chat-says	MessageLog,Popup	^(?<who>[^":!?]+) (?:says|say), '(?<text>.+)'(?<end>\.)?$	{who} dit : « {text} »{?{end}}
+
+name-tag-state	NameTag	^\[(?<state>swimming|wading|cracked|sitting|prone|rusted|deactivated|stuck|no cells)\]$	[{state:name-tag}]
+name-tag-place	NameTag	^\[(?<state>sitting on|lying on|enclosed in|engulfed by|stuck in) (?<what>.+)\]$	[{state:name-tag} {what}]
+name-tag-cells	NameTag	^\[(?<n>\d+) cells?\]$	[{n:cellule|cellules}]
+name-tag-charge	NameTag	^\((?<level>[A-Z][A-Za-z -]+)\)$	({level:charge})
+name-tag-source	NameTag	^\((?<source>capacitor|clockwork|circuitry|flywheel|integrated power): (?<level>[A-Z][A-Za-z -]+)\)$	({source:power-source} : {level:charge})
+name-tag-source-number	NameTag	^\((?<source>capacitor|clockwork|circuitry|flywheel|integrated power): (?<level>~?\d+%?)\)$	({source:power-source} : {level})

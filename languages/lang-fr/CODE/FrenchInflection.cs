@@ -30,6 +30,12 @@ namespace LanguagesOfQudFrench
             "par", "contre", "entre", "vers", "chez", "et", "ou", "qui", "que", "comme", "d", "l",
         };
 
+        /// <summary>Whether <paramref name="word"/> ends the part of a noun phrase that agrees.</summary>
+        public static bool EndsAgreement(string word)
+        {
+            return Prepositions.Contains(word);
+        }
+
         // ------------------------------------------------------------------
         // Number
         // ------------------------------------------------------------------
@@ -190,6 +196,12 @@ namespace LanguagesOfQudFrench
                 char c = visible[index];
                 if (c == ' ')
                 {
+                    index++;
+                    continue;
+                }
+                if (c == '[' && head.Count == 0)
+                {
+                    // "[enluminé]", "[assis sur une chaise]"
                     index++;
                     continue;
                 }

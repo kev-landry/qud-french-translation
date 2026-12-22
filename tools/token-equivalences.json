@@ -7,9 +7,7 @@
     "(=subject.Does:vous manquer= for =subject.Does:miss=), a noun to put in the plural",
     "(=n.pluralize:point=), or text that the game only selects (=faction.ifPlural:sont:est=).",
     "Their parameters may differ from the source, except the",
-    "flags, which must stay as they are. The number of parameters must not change.",
-    "not_free lists the game's tokens whose key ends like one of them but which the",
-    "French code does not redefine: their parameters stay as in the source.",
+    "flags and the numbers, which must stay as they are. The number of parameters must not change.",
     "",
     "optional_second: tokens whose second word is an irregular plural. It may be added",
     "or left out: =n.things:tour restant:tours restants= for =n.things:turn=.",
@@ -19,6 +17,9 @@
     "",
     "possessive_forms: bare possessive tokens may take one form parameter that the",
     "source does not have (=subject.its:f= for =subject.its=).",
+    "",
+    "demonstratives: this and that may take one parameter that the source does not have,",
+    "the noun that follows and with which they agree (=object.this:arme=).",
     "",
     "french_only: tokens that only exist in French and may be added to a translation.",
     "",
@@ -44,20 +45,24 @@
     "isPlural", "ifPlural", "ifStack", "ifPluralOrStack", "ifplayerplural",
     "ispluralifknown", "isPluralIfKnown", "ismassorplural", "isMassOrPlural",
     "ismassorpluralifknown", "isMassOrPluralIfKnown", "if", "ternary",
-    "sign"
+    "sign", "threshold", "nounIfBareIndicative"
   ],
   "optional_second": ["pluralize", "plural", "things"],
   "free_postprocessors": ["when.confused"],
-  "not_free": ["a.name.or.plural", "a.or.cardinal.things", "a.or.x.things"],
   "flags": [
     "afterpronoun", "adverb", "avoidPronoun",
     "withTitles", "long", "single", "asIfKnown", "notAsPossessed",
-    "includeAdjunctNoun", "withIndefiniteArticle", "direct"
+    "includeAdjunctNoun", "withIndefiniteArticle", "direct",
+    "pluralStack"
   ],
   "possessive_forms": {
     "keys": ["its", "their", "possessive", "possessiveAdjective"],
     "forms": ["m", "f", "pl"]
   },
+  "demonstratives": [
+    "this", "that", "indicativeProximal", "indicativeDistal",
+    "this.them", "this.they", "that.them", "that.they"
+  ],
   "french_only": ["agree"],
   "addable": ["ifPlural", "isPlural", "ifplural", "isplural"],
   "substitutions": [
@@ -65,7 +70,9 @@
     ["={x}.the.name=", "={x}.does:*="],
     ["={x}.They=", "={x}.Does:*="],
     ["={x}.They=", "={x}.It.does:*="],
+    ["={x}.they=", "={x}.it.does:*="],
     ["={x}.It.does:*=", "={x}.Does:*="],
+    ["={x}.a.number=", "={x}.things:*="],
     ["={x}=", "={x}.things:*="]
   ]
 }

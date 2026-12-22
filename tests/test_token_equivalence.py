@@ -57,9 +57,9 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.different("=object.name|when.confused:coral polyp|article=", "=object.name|when.confused:polype=")
         self.different("=a.name|wrap:(:)=", "=a.name|wrap:[:]=")
 
-    def test_tokens_the_french_code_does_not_redefine(self):
-        self.different("=n.a.or.x.things:item=", "=n.a.or.x.things:objet=")
-        self.different("=object.a.name.or.plural:x=", "=object.a.name.or.plural:y=")
+    def test_words_that_are_counted_may_be_translated(self):
+        self.same("=n.a.or.x.things:item=", "=n.a.or.x.things:objet=")
+        self.same("=n.a.or.cardinal.things:wall:walls=", "=n.a.or.cardinal.things:mur:murs=")
         self.same("=n.cardinal.things:serving=", "=n.cardinal.things:portion=")
 
     def test_malformed_tokens_do_not_fail(self):
@@ -72,6 +72,18 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.different("=subject.its=", "=subject.its:feminine=")
         # The possessed object stays an argument.
         self.different("=subject.its.item#weapon=", "=subject.its.item#arme=")
+
+    def test_demonstrative_takes_the_noun_that_follows(self):
+        self.same("=object.This=", "=object.This:artefact=")
+        self.same("=object.This:single=", "=object.This:artefact:single=")
+        self.same("=object.this.them=", "=object.this.them:appareil=")
+        self.different("=object.This:single=", "=object.This:artefact=")
+        self.different("=object.this=", "=object.this:arme:épée=")
+        self.same("=object.nounIfBareIndicative:device=", "=object.nounIfBareIndicative:appareil=")
+
+    def test_threshold_words_may_be_translated_but_not_its_number(self):
+        self.same("=number.threshold:2:these:this=", "=number.threshold:2:ces:cet=")
+        self.different("=number.threshold:2:these:this=", "=number.threshold:3:ces:cet=")
 
     def test_other_tokens_are_unchanged(self):
         self.assertEqual("=subject.the.name=", canonical("=subject.the.name=", RULES))
@@ -93,6 +105,8 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.assertEqual(accepted, self.difference(["=subject.They="], ["=subject.It.does:avoir="]))
         self.assertEqual(accepted, self.difference(["=target.It.does:were="], ["=target.Does:avoir="]))
         self.assertEqual(accepted, self.difference(["=amount="], ["=amount.things:dégât cosmique="]))
+        self.assertEqual(accepted, self.difference(["=radius.a.number="], ["=radius.things:case="]))
+        self.assertEqual(accepted, self.difference(["=subject.they="], ["=subject.it.does:sortir="]))
 
     def test_a_substitution_keeps_the_subject_and_counts_once(self):
         self.assertEqual((["=subject.The.name="], ["=object.Does:*="]),

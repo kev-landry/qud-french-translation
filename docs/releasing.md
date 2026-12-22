@@ -59,7 +59,7 @@ when adding or removing files. The current directory contains 72 files:
 | `languages/lang-fr/*.fr.xml` | 42 translation tables |
 | `languages/lang-fr/HistorySpice.jsonc` | French chronicle fragments; root `lang` must also be `fr` |
 | `languages/lang-fr/CODE/*.cs` | 14 sources compiled by the game |
-| `languages/lang-fr/GRAMMAR/*.tsv` | 9 lexicons for grammar and equipment slots |
+| `languages/lang-fr/GRAMMAR/*.tsv` | 11 lexicons for grammar, names and equipment slots |
 | `languages/lang-fr/ROUTES/*.tsv` | 2 files for messages assembled in code |
 
 Exclude the repository root, tooling, tests, exports, work lists, logs, workshop

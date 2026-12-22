@@ -55,6 +55,7 @@ namespace LanguagesOfQudFrench.Tests
         private static readonly HashSet<string> Capitalized = new HashSet<string>
         {
             "the.name", "t", "a.name", "does", "doesly", "it.does", "itis", "ithas", "agree", "cardinal.things", "its", "its.item",
+            "this",
         };
 
         // The number of parameters of each form that Render knows.
@@ -62,7 +63,7 @@ namespace LanguagesOfQudFrench.Tests
         {
             { "name", 0 }, { "the.name", 0 }, { "t", 0 }, { "a.name", 0 }, { "an", 0 },
             { "verb", 1 }, { "does", 1 }, { "doesly", 2 }, { "it.does", 1 }, { "is", 0 }, { "itis", 0 }, { "ithas", 0 },
-            { "agree", 1 }, { "its", 1 }, { "its.item", 0 },
+            { "agree", 1 }, { "its", 1 }, { "its.item", 0 }, { "this", 1 },
             { "pluralize", 1 }, { "things", 1 }, { "cardinal.things", 1 }, { "isplural", 2 }, { "ifplural", 2 },
         };
 
@@ -166,6 +167,8 @@ namespace LanguagesOfQudFrench.Tests
                     case "de": value = FrenchGrammar.De(value, TestData.Lexicon); break;
                     case "au": value = FrenchGrammar.A(value); break;
                     case "le": value = FrenchGrammar.Le(value, TestData.Lexicon); break;
+                    // CODE/ArticleReplacers.fr.cs
+                    case "article": value = FrenchGrammar.Un(value, TestData.Lexicon); break;
                     // CODE/PluralReplacers.fr.cs
                     case "pluralize": value = FrenchInflection.PluralOfPhrase(value, TestData.Lexicon); break;
                     case "capitalize": value = FrenchGrammar.Capitalize(value); break;
@@ -237,6 +240,8 @@ namespace LanguagesOfQudFrench.Tests
                     Assert.NotNull(item);
                     return FrenchGrammar.PossessiveDeterminer(thing.Person, item.Gender, item.Plural,
                         FrenchGrammar.Elides(item.Name, TestData.Lexicon)) + item.Name;
+                // CODE/DemonstrativeReplacers.fr.cs
+                case "this": return FrenchGrammar.Demonstrative(parameters[0], thing.Plural, TestData.Lexicon);
                 default: throw new NotSupportedException("token key " + key);
             }
         }
@@ -268,14 +273,14 @@ namespace LanguagesOfQudFrench.Tests
             @"VariablePostProcessorExample\(""(?<input>(?:[^""\\]|\\.)*)"", ""(?<output>(?:[^""\\]|\\.)*)"", new object\[\] \{ \}\)");
 
         /// <summary>
-        /// The [VariablePostProcessorExample] lines of |de, |au, |le and |pluralize, which
+        /// The [VariablePostProcessorExample] lines of |de, |au, |le, |article and |pluralize, which
         /// the game runs with the "testlangreplacers" wish, also hold outside the game.
         /// </summary>
         [Fact]
         public void Post_processor_examples_of_the_code_hold()
         {
             int count = 0;
-            foreach (string file in new[] { "VariableReplacers.fr.cs", "PluralReplacers.fr.cs" })
+            foreach (string file in new[] { "VariableReplacers.fr.cs", "PluralReplacers.fr.cs", "ArticleReplacers.fr.cs" })
             {
                 string source = File.ReadAllText(Path.Combine(TestData.TablesDirectory, "CODE", file));
                 foreach (Match processor in PostProcessor.Matches(source))
@@ -291,6 +296,11 @@ namespace LanguagesOfQudFrench.Tests
                             case "de": value = FrenchGrammar.De(input, TestData.Lexicon); break;
                             case "au": value = FrenchGrammar.A(input); break;
                             case "le": value = FrenchGrammar.Le(input, TestData.Lexicon); break;
+                            // This one has two outputs, without and with a capital.
+                            case "article":
+                                value = FrenchGrammar.Un(input, TestData.Lexicon);
+                                value += ":" + FrenchGrammar.Capitalize(value);
+                                break;
                             case "pluralize": value = FrenchInflection.PluralOfPhrase(input, TestData.Lexicon); break;
                             case "spaceAfter": value = input + (FrenchGrammar.NeedsSpaceAfter(input) ? " " : ""); break;
                             default: continue;
