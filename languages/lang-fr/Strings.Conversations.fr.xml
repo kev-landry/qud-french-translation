@@ -4228,7 +4228,7 @@ Dites-moi, =player.formalAddressTerm=, est-il spectacle plus triste qu’une ten
 Du vin, du fromage, du pain. =player.FormalAddressTerm=, dites-moi, vous faut-il vraiment autre chose ?
   </string>
   <string Context="Conversation vintner.Start.Text.Text7" ID="The kipper and I both know that the finest ingredient is time.">
-Le fumeur de poisson le sait comme moi : le meilleur ingrédient, c’est le temps.
+Le saurisseur le sait comme moi : le meilleur ingrédient, c’est le temps.
   </string>
   <string Context="Conversation vintner.Start.Text.Text8" ID="Greetings, =player.formalAddressTerm=. Try some rose wine? One rose is fair, but as you may know from hanging around the Stiltgrounds, five is death.">
 Salutations, =player.formalAddressTerm|le=. Un peu de vin de rose ? Une rose est belle, mais vous le savez peut-être, à force de traîner sur les terres du Stilt : cinq, c’est la mort.
@@ -5859,7 +5859,7 @@ Franchement, je préfère les champignons comestibles et inertes.
 Que l’eau vous garde en paix, Aloysius.
   </string>
   <string Context="Conversation Aloysius.Children.Text" ID="My chromelings, my machines, my crops. I tend to them and they tend to me.">
-Mes chromelings, mes machines, mes cultures. Je prends soin d’eux et ils prennent soin de moi.
+Mes chromelins, mes machines, mes cultures. Je prends soin d’eux et ils prennent soin de moi.
   </string>
   <string Context="Conversation Aloysius.Children.EndChoice.Text" ID="Live and drink in peace, Aloysius.">
 Que l’eau vous garde en paix, Aloysius.
@@ -7038,7 +7038,7 @@ Je vois, Neek.
 Que l’eau te garde, =subject.formalAddressTerm|le=.
   </string>
   <string Context="Conversation Neek.Rumbling.Text" ID="You felt it too! Every. rock. moved. Wooooooow! It's sort of like a community dance we all performed together. Mafeo. Sparafucile. The chromelings. The rocks. Everyone else.">
-Tu l’as senti aussi ! Chaque. pierre. a bougé. Ouaaaaaaaah ! C’est un peu comme une danse collective qu’on aurait tous faite ensemble. Mafeo. Sparafucile. Les chromelings. Les pierres. Tous les autres.
+Tu l’as senti aussi ! Chaque. pierre. a bougé. Ouaaaaaaaah ! C’est un peu comme une danse collective qu’on aurait tous faite ensemble. Mafeo. Sparafucile. Les chromelins. Les pierres. Tous les autres.
   </string>
   <string Context="Conversation Neek.Rumbling.EndChoice.Text" ID="Live and drink, friend.">
 Que l’eau te garde, =subject.formalAddressTerm|le=.
@@ -7099,8 +7099,8 @@ Puis tu passes en douce devant le bureau d’Otho.
 Puis tu fais un câlin à Shem -1, tu l’entraînes à la bibliothèque et tu lui fais la lecture. Parfois Barathrum et Hortensa y sont, et ils te sourient.
 Puis tu as faim et tu roules vers la cuisine. Tu aspires du miel dans le vase et Dardi te lance un regard noir. Tu dis : « Je blaisante. »
 Puis tu grimpes aux tuyaux et tu chuchotes à Aloysius : « Que l’eau te garde, que l’eau te garde, que l’eau te garde. »
-Puis tu tapotes la tête des chromelings. Tu dis à Ereshkigal : « boum boum boum boum boum je t’aime. »
-Puis tu te faufiles dans la réserve et tu tapotes la tête de tous les chromelings.
+Puis tu tapotes la tête des chromelins. Tu dis à Ereshkigal : « boum boum boum boum boum je t’aime. »
+Puis tu te faufiles dans la réserve et tu tapotes la tête de tous les chromelins.
 Tu fais une sieste dans le fauteuil peptique.
 Puis tu as une idée géniale et tu retournes dans ta chambre pour la noter dans ton carnet.
   </string>

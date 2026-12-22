@@ -118,7 +118,7 @@
   <object Name="Door" Load="Merge">
     <part Name="Render" DisplayName="porte"/>
     <part Name="Description" Short="La feuille est marquée par des années d’empreintes de main et un anneau de flocons rouillés au-dessus des charnières. La porte persiste cependant, son obstination à affirmer « dedans » et « dehors »."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Ajar, fermé, verrouillé, une fois frappé, ouvert, trois fois frappé, deux fois frappé, incontournable, non frappé, non verrouillé"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Entrouvert,Fermé,Verrouillé,Frappé une fois,Ouvert,Trois fois frappé,Deux fois frappé,Infrappable,Jamais frappé,Déverrouillé"/>
     <xtagTextFragments Skin="panneau" PoeticFeatures="moulures charmantes,gonds huilés,poignée engageante"/>
     <tag Name="QuestableVerb" Value="ouvrir,fermer"/>
     <xtagGrammar gender="f"/>
@@ -301,23 +301,23 @@
     <part Name="Render" DisplayName="éolienne en {{w|bois}}"/>
     <part Name="Description" Short="Le voile est attaché à des bras en bois salés qui tournent par la souffle et tournent l’arbre central."/>
     <part Name="Circuitry" NameForStatus="Boîte de vitesses"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Cyclique, généreux, rotatif, vide"/>
-    <tag Name="HeroNameTitleClientele" Value="moulins"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Cyclique,Généreux,Pivoté,Ailé"/>
+    <tag Name="HeroNameTitleClientele" Value="les meuniers"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Millstone" Load="Merge">
     <part Name="Render" DisplayName="pierre de moulin"/>
     <part Name="Description" Short="Des cercles de calcaire, poreux et gris d’huître avec les coquilles des choses anciennes, sont disposés en plaques verticales et tournées l’une contre l’autre pour broyer des grains fibres en farines."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Miller, Grinder, fournisseur"/>
-    <tag Name="HeroNameTitleClientele" Value="Chefs, cuisiniers, céréales, les affamés"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Meunier,Broyeur,Pourvoyeur"/>
+    <tag Name="HeroNameTitleClientele" Value="les chefs,les cuisiniers,les grains,les affamés"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wooden Water Wheel" Load="Merge">
     <part Name="Render" DisplayName="roue à eau en {{w|bois}}"/>
     <part Name="Description" Short="Les pâtes en bois noires et mouillées captent la force du ruisseau qui babille et mettent la roue au ralenti des siècles."/>
     <part Name="Circuitry" NameForStatus="Boîte de vitesses"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Cyclique, généreux, hydrologique, lévique, profligé, remplissant, rotateur"/>
-    <tag Name="HeroNameTitleClientele" Value="Les horloges, les ingénieurs, les moulins"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Cyclique,Généreux,Hydrologique,Prodigue,Dispendieux,Ravitailleur,Rotateur"/>
+    <tag Name="HeroNameTitleClientele" Value="les rouages,les ingénieurs,les meuniers"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Powered Orrery" Load="Merge">
@@ -334,16 +334,16 @@
   <object Name="Electric Generator" Load="Merge">
     <part Name="Render" DisplayName="générateur électrique"/>
     <part Name="Description" Short="Un rotor en cartouche est alimenté par une charge à main et complété par la chaleur solaire."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Généreux, généreux, micro-étoile, généreux, puissant, profligé, remplissant"/>
-    <tag Name="HeroNameTitleClientele" Value="Appareils, cellules d’énergie, réseaux électriques, les épuisés, les injectés, les accros à la puissance, les bricoleurs"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Généreux,Prodigue,Micro-astre,Abondant,Puissant,Dispendieux,Ravitailleur"/>
+    <tag Name="HeroNameTitleClientele" Value="les appareils,les cellules d’énergie,les réseaux électriques,les épuisés,les branchés,les assoiffés de puissance,les bricoleurs"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Induction Charging Station" Load="Merge">
     <part Name="Render" DisplayName="station de charge par induction"/>
     <part Name="Description" Short="Les bobines à induction sont enracinées sous un tapis de liège, où le jus électrique est transféré aux cellules de batterie."/>
     <part Name="Container" Preposition="activé"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Gaussian, inducteur, puissant, réparateur, restaurateur"/>
-    <tag Name="HeroNameTitleClientele" Value="Les cellules énergétiques, les épuisées, les laser-cerveaux, les puissants, les pensées"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Gaussien,Inducteur,Puissant,Ravitailleur,Réparateur"/>
+    <tag Name="HeroNameTitleClientele" Value="les cellules d’énergie,les épuisés,les cervelles de laser,les assoiffés de puissance,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Hydraulic Irrigator" Load="Merge">
@@ -351,8 +351,8 @@
     <part Name="Description" Short="L’acier magnétisé propulse un diaphragme vers le haut et l’eau de vie est propulsée à travers des tuyaux chromés vers les plantes assoiffées."/>
     <part Name="RadiusEventSender" NameForStatus="Système d’irrigation"/>
     <part Name="ChargeSink" NameForStatus="Les moteurs servo"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Liquide, généreux, luxueux, nourrissant, abondant, apporteur d’eau"/>
-    <tag Name="HeroNameTitleClientele" Value="cultures,agriculteurs,plantes,ferme"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Aqueux,Généreux,Prodigue,Nourricier,Abondant,Porteur d’eau"/>
+    <tag Name="HeroNameTitleClientele" Value="les cultures,les fermiers,les plantes,la ferme"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Clockthing_QGirl" Load="Merge">
@@ -394,45 +394,45 @@
     <part Name="Render" DisplayName="centrale électrique {{W|solaire}}"/>
     <part Name="Description" Short="Les photovoltaïques sont disposées sur deux lunes en prise. Elles tournent pour une portée optimale et confèrent de l’énergie solaire à une volante en casque sous vide."/>
     <part Name="ChargeSink" NameForStatus="Gestionnaire des pertes cinétiques"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Basker, phototrope, photovoltaïque, rempli, remplissant"/>
-    <tag Name="HeroNameTitleClientele" Value="Les appareils, les piles, les réseaux électriques, les épuisés, les épuisés, les éclaboussures"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Lézardeur,Phototrope,Photovoltaïque,Abondant,Ravitailleur"/>
+    <tag Name="HeroNameTitleClientele" Value="les appareils,les batteries,les réseaux électriques,les épuisés,les branchés,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Solar Pumping Station" Load="Merge">
     <part Name="Render" DisplayName="{{c|station de pompage}} {{W|solaire}}"/>
     <part Name="Description" Short="Les rayons du soleil sont captés par la photovoltaïque sur la base autour d’un cylindre chromé, et la chaleur est utilisée pour pomper de l’eau dans des tuyaux pour la dispersion."/>
     <part Name="ChargeSink" NameForStatus="Gestionnaire des pertes hydrauliques"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Lymphatique, fluide, remplissante, basque, phototrope, photovoltaïque, pleine"/>
-    <tag Name="HeroNameTitleClientele" Value="hydrauliques, fluides, éclaboussures"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Lymphatique,Ruisselant,Ravitailleur,Lézardeur,Phototrope,Photovoltaïque,Abondant"/>
+    <tag Name="HeroNameTitleClientele" Value="l’hydraulique,l’écoulement,les fluides,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Food Processor" Load="Merge">
     <part Name="Render" DisplayName="transformateur alimentaire"/>
     <part Name="Description" Short="Le métal câblé est carré d’un armoire de tiroirs et de brûleurs pour le brassage, la décoction et le séchage au gel."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Le boucher, le pickler, le conservateur"/>
-    <tag Name="HeroNameTitleClientele" Value="Les chefs, les affamés"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Boucher,Saumureur,Conserveur"/>
+    <tag Name="HeroNameTitleClientele" Value="les chefs,les affamés"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Universal Charging Station" Load="Merge">
     <part Name="Render" DisplayName="station de charge universelle"/>
     <part Name="Description" Short="Les étagères, les plateaux, les plateaux et les berceaux sont fabriqués à partir de métal comme une cage de miel chromée."/>
     <part Name="Container" Preposition="activé"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Catholique, puissant, remplissant, restaurateur"/>
-    <tag Name="HeroNameTitleClientele" Value="Les cellules énergétiques, les épuisées, les laser-cerveaux, les puissants, les pensées"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Catholique,Puissant,Ravitailleur,Réparateur"/>
+    <tag Name="HeroNameTitleClientele" Value="les cellules d’énergie,les épuisés,les cervelles de laser,les assoiffés de puissance,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Hydraulic Turbine" Load="Merge">
     <part Name="Render" DisplayName="turbine {{B|hydraulique}}"/>
     <part Name="Description" Short="Les rotors à chrome parfaitement coupés sont empilés le long d’un puits générateur, et les larges lames d’aile attraper le poussé du liquide et tourner le fil électrique."/>
-    <tag Name="HeroNameTitleDescriptor" Value="L’eau, le lait, le nutrition, la nourriture, le remplissage."/>
-    <tag Name="HeroNameTitleClientele" Value="réseaux électriques, pompes"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Aqueux,Prodigue,Nourricier,Abondant,Ravitailleur"/>
+    <tag Name="HeroNameTitleClientele" Value="les réseaux électriques,les pompes"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Hydraulic Press" Load="Merge">
     <part Name="Render" DisplayName="presse hydraulique"/>
     <part Name="Description" Short="Un piston hydraulique est poussé par un rayon de plaque de cisaillement en métal, dont le fond plat est rayé en rainures par des morceaux de déchets."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Compresseur, concasseur, éclaboussure, écrasement, éclaboussure"/>
-    <tag Name="HeroNameTitleClientele" Value="Les bricoleurs, les fouilleurs, les démolisseurs"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Compresseur,Concasseur,Aplatisseur,Fracasseur,Pressureur"/>
+    <tag Name="HeroNameTitleClientele" Value="les bricoleurs,les récupérateurs,les démolisseurs"/>
     <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -484,22 +484,22 @@
   <object Name="Broadcast Power Station" Load="Merge">
     <part Name="Render" DisplayName="centrale de radiodiffusion"/>
     <part Name="Description" Short="Le métal a été tressé dans un échafaudage électromagnétique, et à travers lui le modulateur façonne l’argile de la bande de base et révèle la forme du nouveau signal."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Tous les soutiens, généreux, généreux, abondant, puissant, profligé, radiofréquent, réapprovisionnant, transmissible, sans fil"/>
-    <tag Name="HeroNameTitleClientele" Value="Les appareils, les enroulés, les épuisés, les accros à la puissance, les réceptifs, les bricoleurs"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Tout-secourable,Généreux,Prodigue,Abondant,Puissant,Dispendieux,Radiofréquent,Ravitailleur,Transmissif,Sans-fil"/>
+    <tag Name="HeroNameTitleClientele" Value="les appareils,les bobinés,les épuisés,les assoiffés de puissance,les réceptifs,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fusion Power Station" Load="Merge">
     <part Name="Render" DisplayName="centrale électrique à {{C|fusion}}"/>
     <part Name="Description" Short="Des particules de matière minuscule sont écrasées derrière la lune d’un cylindre chromé, et la chaleur est utilisée pour pomper l’électricité."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Tout-supportif, ardent, généreux, abondant, micro-étoile, puissant, profligé, réapprovisionnant"/>
-    <tag Name="HeroNameTitleClientele" Value="Appareils, cellules d’énergie, réseaux électriques, les épuisés, les injectés, les accros à la puissance, les bricoleurs"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Tout-secourable,Cœur-de-feu,Généreux,Prodigue,Micro-astre,Abondant,Puissant,Dispendieux,Ravitailleur"/>
+    <tag Name="HeroNameTitleClientele" Value="les appareils,les cellules d’énergie,les réseaux électriques,les épuisés,les branchés,les assoiffés de puissance,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fusion Pumping Station" Load="Merge">
     <part Name="Render" DisplayName="station de pompage à {{C|fusion}}"/>
     <part Name="Description" Short="Des morceaux de matière minuscule sont écrasés derrière la lune d’un cylindre en verre, et la chaleur est utilisée pour pomper l’eau dans des tuyaux pour la dispersion."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Lymphatique, Fluctuante, Remplissante, Microstar, Fuseur"/>
-    <tag Name="HeroNameTitleClientele" Value="hydrauliques, fluides, éclaboussures"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Lymphatique,Ruisselant,Ravitailleur,Micro-astre,Fusionneur"/>
+    <tag Name="HeroNameTitleClientele" Value="l’hydraulique,l’écoulement,les fluides,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Industrial Fan" Load="Merge">
@@ -519,8 +519,8 @@
     <part Name="Enclosing" NameForStatus="Circulation du liquide"/>
     <part Name="RegenTank" NameForStatus="Systèmes de régénération"/>
     <part Name="TemperatureAdjuster" NameForStatus="Contrôle de température"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Thérapeutique, guérisseur, restaurateur, miraculeux"/>
-    <tag Name="HeroNameTitleClientele" Value="Les fatigués, les épuisés, les blessés"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Thérapeutique,Guérisseur,Réparateur,Miraculeux"/>
+    <tag Name="HeroNameTitleClientele" Value="les fatigués,les las,les blessés"/>
     <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -572,15 +572,15 @@
   <object Name="Air Well" Load="Merge">
     <part Name="Render" DisplayName="puits d’air"/>
     <part Name="Description" Short="La pierre a été taillée et façonnée en une coupole rugueuse avec des fenêtres carrées espacées uniformément pour permettre le flux d’air."/>
-    <tag Name="HeroNameTitleDescriptor" Value="L’eau, le condensateur, le dégoût, l’hydratateur, l’irrigateur, l’humidité"/>
-    <tag Name="HeroNameTitleClientele" Value="Le sec, le sec, le salé, le soifé"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Aqueux,Condensatoire,Perlé de rosée,Hydrateur,Irrigateur,Mouillé"/>
+    <tag Name="HeroNameTitleClientele" Value="les desséchés,les gosiers secs,les salés,les assoiffés"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Solar Still" Load="Merge">
     <part Name="Render" DisplayName="distillateur solaire"/>
     <part Name="Description" Short="La chaleur du soleil salé évapore l’eau salée. Quand l’eau se condense à nouveau, elle se sépare en ses éléments purs et impurs : le sel s’accumule sur le sol, tandis que l’eau douce se collecte dans le bassin."/>
-    <tag Name="HeroNameTitleDescriptor" Value="L’eau, le condensateur, le dégoût, l’hydratateur, l’irrigateur, l’humidité"/>
-    <tag Name="HeroNameTitleClientele" Value="Le sec, le sec, le salé, le soifé"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Aqueux,Condensatoire,Perlé de rosée,Hydrateur,Irrigateur,Mouillé"/>
+    <tag Name="HeroNameTitleClientele" Value="les desséchés,les gosiers secs,les salés,les assoiffés"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Solar Condenser" Load="Merge">
@@ -588,8 +588,8 @@
     <part Name="Description" Short="Les flanges de chrome maximisent la surface pour que l’air évaporé se condense en rosée distillée."/>
     <part Name="TemperatureAdjuster" NameForStatus="Système de refroidissement"/>
     <part Name="LiquidProducer" NameForStatus="Système de collecte"/>
-    <tag Name="HeroNameTitleDescriptor" Value="L’eau, le condensateur, le dégoût, l’hydratateur, l’irrigateur, l’humidité"/>
-    <tag Name="HeroNameTitleClientele" Value="Le sec, le sec, le salé, le soifé"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Aqueux,Condensatoire,Perlé de rosée,Hydrateur,Irrigateur,Mouillé"/>
+    <tag Name="HeroNameTitleClientele" Value="les desséchés,les gosiers secs,les salés,les assoiffés"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GritGateChromeBeacon" Load="Merge">
@@ -601,8 +601,8 @@
   <object Name="Reclamation Cist" Load="Merge">
     <part Name="Render" DisplayName="{{r|ciste de récupération}}"/>
     <part Name="Description" Short="Un cercueil en acier, en cuivre et en cathode cache une série d’instruments de précision utilisés pour aspirer des organes de la mort et les remettre à leurs proches."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Biocyclique, crémonne, cubiste, écologique, sanguine"/>
-    <tag Name="HeroNameTitleClientele" Value="Les arcologies, les protéines, les recyclers, la durabilité, les affamés, les vrais"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Biocyclique,Cramoisi,Cubiste,Écologique,Sanguin"/>
+    <tag Name="HeroNameTitleClientele" Value="les arcologies,les protéines,les recycleurs,la durabilité,les affamés,les Purs-souches"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FactoryArm" Load="Merge">
@@ -703,8 +703,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseBed" Load="Merge">
-    <tag Name="HeroNameTitleDescriptor" Value="Ressenti, doux, moelleux, ferme, luxueux, confortable, à feuilles courtes, sans ressort"/>
-    <tag Name="HeroNameTitleClientele" Value="les Las,les Fatigués"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Reposant,Moelleux,Bosselé,Dur,Luxueux,Confortable,Plié en portefeuille,Sans-ressort"/>
+    <tag Name="HeroNameTitleClientele" Value="les las,les fatigués"/>
     <xtagTextFragments Skin="draps" PoeticFeatures="stature allongée,surfaces douces,platitude engageante"/>
     <tag Name="QuestableVerb" Value="dormir dans"/>
   </object>
@@ -721,7 +721,7 @@
   <object Name="Crib" Load="Merge">
     <part Name="Render" DisplayName="lit d’enfant"/>
     <part Name="Description" Short="Les planches de bois sont des mégalithes pour un enfant, les oreillers de plumes sont des prairies froides, voici les limites de leur monde de crépuscule."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Nourrissant, reposant, confortable, protecteur, confortable"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Nourricier,Reposant,Confortable,Protecteur,Douillet"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Folding Cot" Load="Merge">
@@ -738,40 +738,40 @@
   <object Name="Four-Poster Bed" Load="Merge">
     <part Name="Render" DisplayName="lit à quatre colonnes"/>
     <part Name="Description" Short="Le bois était soigneusement transformé en colonnes et décoré. Les draps de coton étaient échangés avec les couturières sur les rives du fleuve Svy, superposés comme une tarte et recouverts de coussins."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Rustique, doux, moelleux, ferme, luxueux, splendide, rêveur"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Reposant,Moelleux,Bosselé,Dur,Luxueux,Splendide,Rêveur"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Medical Bed" Load="Merge">
     <part Name="Render" DisplayName="lit péptique"/>
     <part Name="Description" Short="Le blanc plastique, comme le blanchiment de sel, a été modelé pour un sommeil paisible, une convalescence et un réalignement des humeurs."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Ferm, soignant, réglable, bienfaiteur, péptique, thérapeutique, restaurateur"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Dur,Soignant,Réglable,Samaritain,Peptique,Thérapeutique,Réparateur"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Waterbed" Load="Merge">
     <part Name="Render" DisplayName="lit d’eau"/>
     <part Name="Description" Short="Les lames en bois sont posées à des angles droits, dans le style des collines. À la place d’un coussin de paille, se trouve un matelas en plastique gonflé d’eau onctueuse, une alternative préférée par les flottants qui rêvent des vagues du lac."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Hydraulique, humide, ondulé, montant et descendant"/>
-    <tag Name="HeroNameTitleClientele" Value="Les épuisés, les fatigués, les marins, les flottants"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Hydraulique,Mouillé,Ondoyant,Fluant et refluant"/>
+    <tag Name="HeroNameTitleClientele" Value="les las,les fatigués,le flux et reflux,les marins"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bedger" Load="Merge">
     <part Name="Render" DisplayName="coucher"/>
     <part Name="Description" Short="Les historiens du loisir divisent toutes les époques en trois âges suivants : la période avant que les créatures d’oursine évoluent ou que les civilisations se lèvent pour les admirer, la période entre la prominence de l’oursine et la capacité d’une civilisation à faire des divans à leur image, et de là la période jusqu’à la chute de la civilisation."/>
     <part Name="Bed" NameForStatus="Adaptations orthopédiques"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Doux, confortable, doux, chaleureux"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Moelleux,Douillet,Duveteux,Chaud,Adorable"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Hyperbiotic Bed" Load="Merge">
     <part Name="Render" DisplayName="lit hyperbiotique"/>
     <part Name="Description" Short="Les micro-réacteurs cachés brisent les particules, génèrent de la chaleur et alimentent l’appareil biotique qui rajeunit le sommeil de l’épuisé."/>
     <part Name="Bed" NameForStatus="Systèmes hyperbiotiques"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Thérapeutique, guérisseur, restaurateur, miraculeux"/>
-    <tag Name="HeroNameTitleClientele" Value="Les fatigués, les blessés"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Thérapeutique,Guérisseur,Réparateur,Miraculeux"/>
+    <tag Name="HeroNameTitleClientele" Value="les las,les fatigués,les blessés"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseChair" Load="Merge">
-    <tag Name="HeroNameTitleDescriptor" Value="Confortable, jambes courtes, dos droit, solide, trois jambes"/>
-    <tag Name="HeroNameTitleClientele" Value="Les dos, la région lombaire, les fatigués"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Confortable,Court-sur-pattes,Dos-droit,Robuste,Tripode"/>
+    <tag Name="HeroNameTitleClientele" Value="les dos,les lombaires,les fatigués"/>
     <tag Name="QuestableVerb" Value="prendre place sur"/>
   </object>
   <object Name="Chair" Load="Merge">
@@ -782,7 +782,7 @@
   <object Name="Floor Cushion" Load="Merge">
     <part Name="Render" DisplayName="coussin de sol"/>
     <part Name="Description" Short="Avec des plumes de corbeau-lueur et des fibres de vigne d’eau, ce coussin à boutons permet aux gens de se reposer avec les jambes croisées."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Confortable, récliné, sybarite, doux, voluptueux, épicurien"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Confortable,Incliné,Sybarite,Moelleux,Voluptueux,Épicurien"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Kline" Load="Merge">
@@ -809,73 +809,73 @@
   <object Name="Throne" Load="Merge">
     <part Name="Render" DisplayName="trône"/>
     <part Name="Description" Short="Les ornements en métal gravé et en pierres précieuses désignent l’axe mundi."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Royale, impériale, magnifique, magnanime, pompeuse, cérémonielle, imposante, majestueuse, stately, grande, grandiose, splendide, loyale"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Royal,Impérial,Magnifique,Magnanime,Pompeux,Cérémonieux,Imposant,Majestueux,Solennel,Grand,Grandiose,Splendide,Altier"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Armchair" Load="Merge">
     <part Name="Render" DisplayName="fauteuil"/>
     <part Name="Description" Short="Enveloppé sous le soleil salé par un cuirassé et rempli de plumes de corbeau-lueur pour le repos de son propriétaire."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Luxueux, décadent, confortable, recliné, paresseux, sybarite, doux, voluptueux, épicurien"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Luxueux,Décadent,Confortable,Incliné,Paresseux,Sybarite,Moelleux,Voluptueux,Épicurien"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Medical Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise de peptique"/>
     <part Name="Description" Short="Le blanc plastique comme blanchiment de sel a été contouré pour une digestion idéale et l’harmonie des humeurs."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Cuisinier, réglable, sauveteur, Samaritain, orthopédique, hygiénique, antiseptique, thérapeutique"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Soignant,Réglable,Sauveteur,Samaritain,Orthopédique,Hygiénique,Antiseptique,Thérapeutique"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Massage Chair" Load="Merge">
     <part Name="Render" DisplayName="mousseuse à carcases"/>
     <part Name="Description" Short="Il est équipé d’un rouleau qui tourne une feuille de caoutchouc crevée et broie les rides de son siège."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Le luxe, la décadence, la sybarite, la douceur, la voluptuosité, l’épicurie, le nudisme"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Luxueux,Décadent,Sybarite,Moelleux,Voluptueux,Épicurien,Pétrisseur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Work Chair" Load="Merge">
     <part Name="Render" DisplayName="fauteuil roulant"/>
     <part Name="Description" Short="Le maillage noir est bien ajusté et les roues descendent des lanceurs et des locomotives."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Diligent, ergonomie, productivité, roulement lisse, rétro-régulier, confortable"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Diligent,Ergonomique,Productif,Doux-roulant,Dos-droit,Confortable"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ergomax Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise ergo"/>
     <part Name="Description" Short="Le blanc plastique comme blanchiment salin a été contourné à la posture pour une rumination idéale."/>
     <part Name="Chair" NameForStatus="Systèmes ergonomiques"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Diligent, ergonomie, productif, doux, à l’arrière, confortable, doux, réactif"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Diligent,Ergonomique,Productif,Doux-roulant,Dos-droit,Confortable,Souple,Réactif"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chairbear" Load="Merge">
     <part Name="Render" DisplayName="ours-fauteuil"/>
     <part Name="Description" Short="Les historiens du loisir divisent toutes les époques en trois âges suivants : la période avant que les créatures d’oursine évoluent ou que les civilisations se lèvent pour les admirer, la période entre la prominence de l’oursine et la capacité d’une civilisation à faire des divans à leur image, et de là la période jusqu’à la chute de la civilisation."/>
     <part Name="Chair" NameForStatus="Adaptations ergonomiques"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Luxueux, décadent, confortable, recliné, paresseux, sybarite, doux, voluptueux, épicurien"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Luxueux,Décadent,Confortable,Incliné,Paresseux,Sybarite,Moelleux,Voluptueux,Épicurien"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Torture Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise de torture"/>
     <part Name="Description" Short="Dans son nouveau contexte, la chaise péptique menace. Le sang sec peint le siège en plastique, et ses cathétres se frayent comme un nœud de vers."/>
     <part Name="Chair" NameForStatus="Systèmes d’interrogation améliorés"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Agonizateur, atroce, meurtrier, boucher, cruel, destructeur, exsangueur, impalérateur, piqueur"/>
-    <tag Name="HeroNameTitleClientele" Value="Les inquisiteurs, les interrogateurs, les sadistes, les cruels, les pénitents, les tortureurs"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Tourmenteur,Atroce,Saigneur,Boucher,Cruel,Destructeur,Exsanguinateur,Empaleur,Transperceur"/>
+    <tag Name="HeroNameTitleClientele" Value="les inquisiteurs,les interrogateurs,les sadiques,les cruels,les pénitents,les tortionnaires"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Hyperbiotic Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise hyperbiotique"/>
     <part Name="Description" Short="Les micro-réacteurs cachés brisent les particules, génèrent de la chaleur et alimentent l’appareil biotique qui rend la vie au reclinant blessé."/>
     <part Name="Chair" NameForStatus="Systèmes hyperbiotiques"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Pratiquant, réglable, orthothétique, thérapeutique, guérisseur, restaurateur"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Soignant,Réglable,Orthopédique,Thérapeutique,Guérisseur,Réparateur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gravchair" Load="Merge">
     <part Name="Render" DisplayName="chaise {{K|gravitationnelle}}"/>
     <part Name="Description" Short="Le plastique lisse sur un tour à chaleur a été mélangé dans un design qui évoque l’intuition d’un dévoreur sur la façon dont une balle parfaite déforme l’espace-temps autour de lui."/>
     <part Name="Chair" NameForStatus="Systèmes contragravitationnels"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Luxueux,Décadent,Confortable,Paresseux,Sybarite,Doux,Voluptueux,Épicurien,Cinétique"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Luxueux,Décadent,Confortable,Paresseux,Sybarite,Moelleux,Voluptueux,Épicurien,Cinétique"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ornate Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise ornée"/>
     <part Name="Description" Short="Sous l’amoncellement de coussins se devine le gabarit imposant de son propriétaire ; le dossier est orné de lances stylisées, et les pieds à sangles suggèrent une utilisation détournée au sein même de cette pièce. C’est une chaise chargée de sens."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Confortable, décadent, épicurien, paresseux, luxueux, recliné, doux, sybarite, voluptueux"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Confortable,Décadent,Épicurien,Paresseux,Luxueux,Incliné,Moelleux,Sybarite,Voluptueux"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ornate Bench" Load="Merge">
@@ -886,14 +886,14 @@
   <object Name="Scrapasan" Load="Merge">
     <part Name="Render" DisplayName="chaise de scrapasan"/>
     <part Name="Description" Short="Ce panier en forme de bol de tissus déchirés et de rembourrage s’évanouit avec la promesse d’un simple et confortable embrassement suivi d’une échappée laborieuse."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Comfortable, facile à faire, humble, idyllique, délaissé, grincheux, patchwork, plus, bizarre"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Confortable,Débonnaire,Humble,Idiosyncrasique,Bancal,Bosselé,Rapiécé,Capitonné,Bizarre"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starmchair" Load="Merge">
     <part Name="Render" DisplayName="chaise de l’étoile"/>
     <part Name="Description" Short="Les bras de l’étoile de mer sont remplis de matière végétale, raffermis et fixés autour d’un disque concave à la forme parfaite d’un coussin de sol pour les bipèdes. L’axe du bras maintient le cou droit et droit, et une prairie de sous-épines administre un subtil piquage thérapeutique."/>
     <part Name="Chair" NameForStatus="Adaptations ergonomiques"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Luxueux, décadent, confortable, recliné, paresseux, sybarite, doux, voluptueux, épicurien"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Luxueux,Décadent,Confortable,Incliné,Paresseux,Sybarite,Moelleux,Voluptueux,Épicurien"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Sofa" Load="Merge">
@@ -1278,15 +1278,15 @@
     <part Name="Render" DisplayName="table"/>
     <part Name="Description" Short="Les branches de l’arbre vivant se sont résorbées puis reformées en nœuds dans le tronc. Des siècles plus tard, la scie huilée d’un menuisier des gorges a bouleversé cette géométrie végétale et l’a aplanie pour un usage civil. Cette histoire demeure figée en deux dimensions, poudrée de poussière et rayée au crayon."/>
     <part Name="Container" Preposition="activé"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Planche, mou, niveau, en forme de L, épais, à trois pattes, vagabond"/>
-    <tag Name="HeroNameTitleClientele" Value="Les décorateurs, les relaxés"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Plat,Noueux,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
+    <tag Name="HeroNameTitleClientele" Value="les décorateurs,les détendus"/>
     <xtagTextFragments Skin="glaçure" PoeticFeatures="surfaces planes,facture habile,douce immobilité"/>
     <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metal Table" Load="Merge">
     <part Name="Render" DisplayName="table en métal"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Plat, niveau, en forme de L, solide, à trois pattes, instable"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Plat,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
     <part Name="Description" Short="L’acier était oint de chrome liquide, refroidi et battu en une surface plate et utilisable."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1313,7 +1313,7 @@
     <part Name="Render" DisplayName="mensa basse"/>
     <part Name="Description" Short="Il est rayé en haut où un pilon a écrasé le bois."/>
     <part Name="Container" Preposition="activé"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Planche, mou, niveau, en forme de L, épais, à trois pattes, vagabond"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Plat,Noueux,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
     <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1321,16 +1321,16 @@
     <part Name="Render" DisplayName="table octagonale"/>
     <part Name="Description" Short="Décorée de mandalas peints et façonnée par la main géométrique, la table honore la symétrie et la numérologie."/>
     <part Name="Container" Preposition="activé"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Huit fois, plat, bosselé, niveau, en forme de L, solide, à trois pattes, instable"/>
-    <tag Name="HeroNameTitleClientele" Value="Les décorateurs, les relaxés"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Octuple,Plat,Noueux,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
+    <tag Name="HeroNameTitleClientele" Value="les décorateurs,les détendus"/>
     <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Dresser" Load="Merge">
     <part Name="Render" DisplayName="cabine"/>
     <part Name="Description" Short="Le bois était coupé en tiroirs et placé sur des rails en cuivre pour loger des vêtements."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Planche, mou, niveau, en forme de L, épais, à trois pattes, vagabond"/>
-    <tag Name="HeroNameTitleClientele" Value="Des vêtements, les dandys, la mode"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Plat,Noueux,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
+    <tag Name="HeroNameTitleClientele" Value="les vêtements,les dandys,les élégants"/>
     <tag Name="QuestableVerb" Value="mettre quelque chose dans"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1338,8 +1338,8 @@
     <part Name="Render" DisplayName="table de livres"/>
     <part Name="Description" Short="Les habitants des crevasses de terre ont des tables de mode au style de boîtes de puzzle, et leurs tiroirs sont la maison de l’imagination sténographique."/>
     <part Name="Container" Preposition="activé"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Planche, mou, niveau, en forme de L, épais, à trois pattes, vagabond"/>
-    <tag Name="HeroNameTitleClientele" Value="Des décorateurs, des lecteurs, des relaxés"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Plat,Noueux,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
+    <tag Name="HeroNameTitleClientele" Value="les décorateurs,les lecteurs,les détendus"/>
     <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1433,7 +1433,7 @@
     <part Name="Render" DisplayName="tableau noir"/>
     <part Name="Description" Short="Une plaque d’ardoise, poudrée des restes nébuleux de pensées mises au-dehors, est tenue en l’air par le monstre."/>
     <tag Name="HeroNameTitleDescriptor" Value="Sage,Sophiste,Effaçable,Poussiéreux"/>
-    <tag Name="HeroNameTitleClientele" Value="Sophistes,Bricoleurs,Érudits,Élèves"/>
+    <tag Name="HeroNameTitleClientele" Value="les sophistes,les bricoleurs,les érudits,les élèves"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Display Breadboard" Load="Merge">
@@ -1449,8 +1449,8 @@
   <object Name="Mannequin" Load="Merge">
     <part Name="Render" DisplayName="mannequin"/>
     <part Name="Description" Short="La forme bipède émerge d’un cocon en bois et en fibre de verre."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Bien formé, beau, juste, toujours, étrange, vivant"/>
-    <tag Name="HeroNameTitleClientele" Value="Les sculpteurs, les tailleurs, les tisseurs, les armuriers"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Bien-formé,Beau,Bel,Immobile,Inquiétant,Criant de vérité"/>
+    <tag Name="HeroNameTitleClientele" Value="les sculpteurs,les merciers,les drapiers,les forgerons d’armures"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HamilcrabMannequin" Load="Merge">
@@ -1506,8 +1506,8 @@
   <object Name="Iron Maiden" Load="Merge">
     <part Name="Render" DisplayName="fille de fer"/>
     <part Name="Description" Short="Des épines recouvertes de rouille bordent l’intérieur d’un sarcophage en fer. Insatisfait du calibre des châtiments terrestres, son inventeur cherchait à dépraver même le sommeil reposant de l’éternité."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Agonizateur, meurtrier, boucher, cruel, exsangueur, impal, persécuteur, tortureur"/>
-    <tag Name="HeroNameTitleClientele" Value="Les inquisiteurs, les sadistes, les cruels, les pénitents, les tortureurs"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Tourmenteur,Saigneur,Boucher,Cruel,Exsanguinateur,Empaleur,Transperceur,Tortionnaire"/>
+    <tag Name="HeroNameTitleClientele" Value="les inquisiteurs,les sadiques,les cruels,les pénitents,les tortionnaires"/>
     <xtagTextFragments Skin="pointes" PoeticFeatures="stature imposante,pointes menaçantes,enceinte étouffante"/>
     <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="f"/>

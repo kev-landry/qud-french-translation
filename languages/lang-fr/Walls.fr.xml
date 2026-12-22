@@ -2,8 +2,8 @@
 <objects Lang="fr" Encoding="utf-8">
   <object Name="Wall" Load="Merge">
     <part Name="Description" Short="[mur]"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Fracturé, sans fracture, une fois fracturé, peint, toujours debout, étudié, dur, deux fois fracturé, non peint, non fracturé"/>
-    <tag Name="HeroNameTitleClientele" Value="Les constructeurs, les lâches, les défenseurs, les toits, les assaillants, les stalwarts"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Fissuré,Sans-fissure,Fissuré une fois,Peint,Toujours debout,Clouté,Robuste,Deux fois fissuré,Non-peint,Non-clouté"/>
+    <tag Name="HeroNameTitleClientele" Value="les bâtisseurs,les lâches,les défenseurs,les toits,les assaillis,les vaillants"/>
     <xtagTextFragments Skin="texture" PoeticFeatures="nature imposante,douce immobilité,enceinte rassurante"/>
   </object>
   <object Name="BaseMushroomWall" Load="Merge">
@@ -589,7 +589,7 @@
   </object>
   <object Name="BaseMuralWall" Load="Merge">
     <part Name="Description" Short="sultan_wall"/>
-    <tag Name="HeroNameTitleDescriptor" Value="Résistant, renforcé, non renforcé, sans fissure, fissuré, une fois fissuré, deux fois fissuré, toujours debout, peint, non peint"/>
+    <tag Name="HeroNameTitleDescriptor" Value="Robuste,Clouté,Non-clouté,Sans-fissure,Fissuré,Fissuré une fois,Deux fois fissuré,Toujours debout,Peint,Non-peint"/>
   </object>
   <object Name="BaseMuralLeftend" Load="Merge">
     <part Name="Render" DisplayName="extrémité de fresque"/>

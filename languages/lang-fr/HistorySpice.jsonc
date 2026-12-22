@@ -2715,8 +2715,16 @@
         "vertu"
       ],
       "greetingFriend=": [
-        "ami",
-        "=^:adventurer.!random="
+        "=player.formalAddressTerm=",
+        "=player.formalAddressTerm=",
+        "=player.formalAddressTerm=",
+        "=player.formalAddressTerm=",
+        "=player.formalAddressTerm=",
+        "=player.agree:aventurier=",
+        "=player.agree:errant=",
+        "=player.agree:voyageur=",
+        "=player.agree:vagabond=",
+        "=player.agree:nomade="
       ],
       "listen=": [
         "écoutez",
@@ -2725,10 +2733,10 @@
         "retenez bien mes paroles"
       ],
       "learning=": [
-        "apprentissage",
-        "découverte",
-        "entente",
-        "connaissance"
+        "appris",
+        "découvert",
+        "entendu proclamer",
+        "fait connaissance avec"
       ],
       "kin=": [
         "famille",
@@ -2746,34 +2754,34 @@
         "société"
       ],
       "ways=": [
-        "les moyens",
-        "douane",
-        "culture",
-        "habitudes",
-        "les priorités",
-        "la manière"
+        "nos usages",
+        "nos coutumes",
+        "notre culture",
+        "nos habitudes",
+        "nos priorités",
+        "nos manières"
       ],
       "composed=": [
         "composé",
         "inventé",
-        "à la mode",
+        "façonné",
         "imaginé",
         "consacré"
       ],
       "rituals=": [
-        "rituels",
-        "Rituels",
-        "Rituels de passage",
-        "douane",
-        "pratiques",
-        "cérémonies"
+        "nouveaux rituels",
+        "nouveaux rites",
+        "nouveaux rites de passage",
+        "nouvelles coutumes",
+        "nouvelles pratiques",
+        "nouvelles cérémonies"
       ],
       "services=": [
-        "services",
-        "service",
-        "aide",
-        "travail",
-        "travail"
+        "vos services",
+        "vos bons offices",
+        "votre aide",
+        "votre travail",
+        "votre peine"
       ],
       "helping=": [
         "aide",
@@ -2781,30 +2789,30 @@
         "secours"
       ],
       "task=": [
-        "tâche",
-        "Randonnée",
-        "emploi",
-        "projet",
-        "charge",
-        "une période"
+        "une tâche",
+        "une course",
+        "un travail",
+        "un projet",
+        "une mission",
+        "une besogne"
       ],
       "learned=": [
-        "apprit",
-        "déterminé",
-        "Je l’ai découvert",
-        "vérifié",
-        "rassemblé"
+        "appris",
+        "établi",
+        "découvert",
+        "constaté",
+        "cru comprendre"
       ],
       "learnedOf=": [
-        "apprit de",
-        "apprit à propos",
-        "découvert",
-        "J’ai appris",
-        "est venu sur"
+        "appris l’existence d’un",
+        "entendu parler d’un",
+        "découvert un",
+        "eu vent d’un",
+        "trouvé trace d’un"
       ],
       "visited=": [
         "visité",
-        "=^:trekked.!random= à"
+        "parcouru"
       ],
       "saw=": [
         "vu",
@@ -2812,15 +2820,15 @@
         "découvert"
       ],
       "retrieve=": [
-        "récupérer",
-        "trouver",
-        "récupérer",
-        "la récupération",
-        "sauvetage",
-        "acquérir",
-        "à obtenir",
-        "acheter",
-        "dérivé"
+        "récupérez",
+        "trouvez",
+        "retrouvez",
+        "allez chercher",
+        "rapportez",
+        "acquérez",
+        "obtenez",
+        "dénichez",
+        "mettez la main sur"
       ],
       "traveling=": [
         "de passage",
@@ -2830,7 +2838,7 @@
       "interesting=": [
         "intéressant",
         "intrigant",
-        "délicieux",
+        "charmant",
         "fascinant"
       ],
       "shrine=": [
@@ -2840,11 +2848,11 @@
       ],
       "blessing=": [
         "une bénédiction",
-        "honneur",
+        "un honneur",
         "une faveur",
-        "bénédiction",
-        "le confort",
-        "cadeau"
+        "un bienfait",
+        "un réconfort",
+        "un présent"
       ],
       "despicable=": [
         "méprisable",
@@ -2864,34 +2872,34 @@
         "atrocité"
       ],
       "greatly=": [
-        "très",
+        "grandement",
         "puissamment",
-        "beaucoup",
-        "énormément"
+        "fort",
+        "immensément"
       ],
       "find=": [
-        "trouver",
-        "localisation",
-        "point précis"
+        "le trouvez",
+        "le localisez",
+        "le repérez"
       ],
       "treasures=": [
-        "les trésors",
-        "Les secrets",
-        "les richesses",
-        "les perles",
-        "mystères"
+        "quels trésors",
+        "quels secrets",
+        "quelles richesses",
+        "quelles perles",
+        "quels mystères"
       ],
       "hold=": [
-        "à tenir",
-        "se cacher",
-        "contenir"
+        "détenir",
+        "cacher",
+        "renfermer"
       ],
       "suspiciously=": [
-        "de façon suspectée",
-        "à titre provisoire",
-        "avec prudence",
-        "avec soin",
-        "avec inquiétude"
+        "d’un air soupçonneux",
+        "d’un air hésitant",
+        "d’un air méfiant",
+        "avec précaution",
+        "d’un air anxieux"
       ],
       "plan=": [
         "plan",
@@ -2902,9 +2910,9 @@
         "ruse"
       ],
       "enacting=": [
-        "décrétant",
-        "mise en mouvement",
-        "mise en place"
+        "mets à exécution",
+        "mets en branle",
+        "mets en place"
       ],
       "trek=": [
         "cheminer",
@@ -3562,7 +3570,7 @@
       ],
       "unfortunately=": [
         "malheureusement",
-        "à notre =spice:commonPhrases.woe.!random=",
+        "à notre immense =spice:commonPhrases.woe.!random=",
         "hélas",
         "que =^:illness.!random= nous emporte"
       ],
@@ -3574,9 +3582,9 @@
         "=spice:commonPhrases.ghost.!random|le= =^:fate.!random|de="
       ],
       "reward=": [
-        "récompense",
-        "vous payer pour",
-        "vous indemniser pour"
+        "récompenser",
+        "vous payer",
+        "vous dédommager de"
       ],
       "thank=": [
         "je remercie",
@@ -3589,35 +3597,35 @@
       ],
       "recently=": [
         "récemment",
-        "Il y a un moment",
-        "Il y a peu de temps",
+        "voilà quelque temps",
+        "il y a peu",
         "l’autre jour"
       ],
       "desire=": [
-        "désir",
-        "désireux",
-        "besoin",
-        "convoitise",
-        "nécessiter",
-        "désir",
-        "Je suis en besoin",
-        "ont été utilisées pour",
-        "Il doit avoir",
-        "Il faut que je le saisisse"
+        "je désire =item.ifPlural:les avoir:l’avoir=",
+        "je veux =item.ifPlural:les avoir:l’avoir=",
+        "j’en ai besoin",
+        "je convoite cet objet",
+        "cet objet m’est nécessaire",
+        "je brûle de =item.ifPlural:les avoir:l’avoir=",
+        "cet objet me fait défaut",
+        "cela me serait bien utile",
+        "il me faut cet objet",
+        "il faut que je mette la main dessus"
       ],
       "wouldLikeTo=": [
-        "Je voudrais",
-        "Je voudrais",
-        "besoin de",
-        "doit être"
+        "j’aimerais",
+        "j’adorerais",
+        "il me faut",
+        "je dois"
       ],
       "have=": [
-        "avoir",
-        "acquérir",
-        "Je vais vous aider",
-        "obtenir",
-        "acheter",
-        "snag"
+        "=item.ifPlural:les avoir:l’avoir=",
+        "=item.ifPlural:les acquérir:l’acquérir=",
+        "mettre la main dessus",
+        "=item.ifPlural:les obtenir:l’obtenir=",
+        "en faire l’acquisition",
+        "mettre le grappin dessus"
       ],
       "villageActivityAdj=": [
         "commercial",
@@ -3632,31 +3640,31 @@
         "technologique"
       ],
       "haveYouHeardOf=": [
-        "avez-vous entendu parler de",
-        "Vous êtes au courant ?",
-        "Vous connaissez quelqu’un ?",
-        "Vous avez été présenté"
+        "avez-vous entendu parler",
+        "avez-vous connaissance",
+        "avez-vous eu vent",
+        "vous a-t-on déjà parlé"
       ],
       "ifYouWouldDoTheSame=": [
-        "si vous feriez de même",
-        "si tu le faisais aussi",
-        "si vous le fûtes vous-même"
+        "que vous fassiez de même",
+        "que vous le fassiez aussi",
+        "que vous le fassiez à votre tour"
       ],
       "willYou=": [
-        "Vous voulez ?",
-        "Vous voulez bien ?",
-        "- Je ne sais pas ."
+        "le ferez-vous",
+        "voulez-vous bien",
+        "qu’en dites-vous"
       ],
       "holdDear=": [
-        "Je vous en prie",
-        "chérir",
-        "une valeur si élevée"
+        "chérissons",
+        "aimons",
+        "estimons au plus haut point"
       ],
       "leansIn=": [
-        "s’incline",
-        "Il s’approche.",
-        "incliné vers l’avant",
-        "des murmures"
+        "se penche vers vous",
+        "s’approche tout près",
+        "se penche en avant",
+        "chuchote"
       ],
       "bless=": [
         "bénissez",
@@ -3672,9 +3680,9 @@
         "malédiction sur"
       ],
       "speakTo=": [
-        "parler à",
-        "parler à",
-        "trouver"
+        "parlez à",
+        "causez avec",
+        "allez trouver"
       ],
       "aboveAllElse=": [
         "avant tout",
@@ -4041,8 +4049,8 @@
         "{{emote|*blub blub*}}",
         "{{emote|*blub blub*}}",
         "{{emote|*blub*}}",
-        "{{emote|Je suis un peu dégoûté.}}",
-        "{{emote|Je suis un peu dégoûté.}}"
+        "{{emote|*blub*}}",
+        "{{emote|*blub*}}"
       ],
       "frog=": [
         "{{emote|*crk*}}",
@@ -4071,8 +4079,8 @@
         "{{emote|*HONK*}}",
         "{{emote|*HONK*}}",
         "{{emote|*HOONK*}}",
-        "{{emote|Je suis un homme.}}",
-        "{{emote|Je suis un homme.}}"
+        "{{emote|*HOOOONK*}}",
+        "{{emote|*HOOOOOOOOOONK*}}"
       ]
     },
     "myth": {
@@ -4094,18 +4102,18 @@
     },
     "items": {
       "suffixes=": [
-        "l’icus",
-        "l’Ica",
-        "accusé",
-        "les écouteurs",
-        "la poule",
-        "Écus",
-        "à la",
-        "éca",
+        "icus",
+        "ica",
+        "acus",
+        "ucus",
+        "ocus",
+        "ecus",
+        "aca",
+        "eca",
         "oca",
-        "UCA",
-        "le",
-        "le ycus"
+        "uca",
+        "yca",
+        "ycus"
       ],
       "types=": [
         "=^:weapons.!random=",
@@ -4994,14 +5002,14 @@
       },
       "intro=": [
         "Je cherche du travail.",
-        "Vous avez du travail à faire ?",
-        "Mes services sont disponibles si vous avez du travail à offrir.",
-        "Il y a du travail ici ?"
+        "Auriez-vous de l’ouvrage à confier ?",
+        "Mes services sont à vous, si vous avez du travail à offrir.",
+        "Y a-t-il du travail par ici ?"
       ],
       "thanks=": [
-        "tous nos remerciements, =spice:commonPhrases.adventurer.!random=",
-        "merci de vos services, =spice:commonPhrases.adventurer.!random=",
-        "=spice:commonPhrases.adventurer.!random=, vous avez nos remerciements"
+        "tous nos remerciements, =spice:commonPhrases.greetingFriend.!random=",
+        "merci de vos services, =spice:commonPhrases.greetingFriend.!random=",
+        "=spice:commonPhrases.greetingFriend.!random=, vous avez nos remerciements"
       ],
       "FindaSpecificItem": {
         "sacred": {
@@ -5010,7 +5018,7 @@
             "=^:heyWeUsedTo.!random="
           ],
           "afterLearning=": [
-            "mais après =spice:commonPhrases.learning.!random= le =sanctityOfSacredThing=, nous sommes =^:changedAndComposed.!random="
+            "mais, après avoir =spice:commonPhrases.learning.!random= =sanctityOfSacredThing=, nous avons =^:changedAndComposed.!random="
           ],
           "weUsedTo=": [
             "ma =spice:commonPhrases.kin.!random= et moi =^:spentOurDays.!random=",
@@ -5023,35 +5031,35 @@
           "spentOurDays=": [
             "passions nos journées à =sample.fragment:Activity:activity=",
             "passions tout notre temps à =sample.fragment:Activity:activity=",
-            "ne faisions que =sample.fragment:Activity:activity= à longueur de journée",
+            "passions des journées entières à =sample.fragment:Activity:activity=",
             "passions nos jours à =sample.fragment:Activity:activity="
           ],
           "changedAndComposed=": [
             "=^:changedWays.!random= et =^:composedRituals.!random="
           ],
           "changedWays=": [
-            "a changé notre =spice:commonPhrases.ways.!random="
+            "changé =spice:commonPhrases.ways.!random="
           ],
           "composedRituals=": [
-            "=spice:commonPhrases.composed.!random= nouveaux =spice:commonPhrases.rituals.!random="
+            "=spice:commonPhrases.composed.!random= de =spice:commonPhrases.rituals.!random="
           ],
           "lostOur=": [
-            "=villager.basename|strip= Nous avons perdu notre =item.name=",
-            "notre =item.name= =item.verb:were= volé de nous",
-            "=spice:instancesOf.fate.!random= nous a séparés de notre =item.name="
+            "=villager.basename|strip= a perdu =item.ifPlural:nos:notre= =item.name=",
+            "on nous a volé =item.ifPlural:nos:notre= =item.name=",
+            "=spice:instancesOf.fate.!random= nous a séparés de =item.ifPlural:nos:notre= =item.name="
           ],
           "willingToRecover=": [
-            "Vous êtes prêt à vous rétablir ? =item.them= Pour nous ?",
-            "Vous chercherez =item.them= en sortant et en rentrant =item.them= - À nous ?",
-            "On a besoin de quelqu’un pour se remettre. =item.them=, =spice:commonPhrases.greetingFriend.!random=Tu vas le faire ?"
+            "accepteriez-vous de retrouver ce bien pour nous ?",
+            "iriez-vous chercher ce bien pour nous le rapporter ?",
+            "il nous faut quelqu’un pour retrouver ce bien, =spice:commonPhrases.greetingFriend.!random=. Le ferez-vous ?"
           ],
           "takenTo=": [
-            "ma =spice:commonPhrases.kin.!random= me dit que l’objet se trouve désormais =deliveryTarget|initLowerIfArticle|au=",
-            "on raconte que l’objet se trouve désormais =deliveryTarget|initLowerIfArticle|au=",
-            "j’entends dire que l’objet se trouve désormais =deliveryTarget|initLowerIfArticle|au="
+            "ma =spice:commonPhrases.kin.!random= me dit que l’objet a été emporté =deliveryTarget|initLowerIfArticle|au=",
+            "on raconte que l’objet a été emporté =deliveryTarget|initLowerIfArticle|au=",
+            "j’entends dire que l’objet a été emporté =deliveryTarget|initLowerIfArticle|au="
           ],
           "rewardYou=": [
-            "Nous allons =spice:instancesOf.reward.!random= votre =spice:commonPhrases.services.!random="
+            "nous saurons =spice:instancesOf.reward.!random= =spice:commonPhrases.services.!random="
           ]
         },
         "personal": {
@@ -5060,47 +5068,47 @@
             "=spice:instancesOf.thank.!random= =spice:nouns.!random|le= =spice:adjectives.!random= : vous voici, =spice:commonPhrases.greetingFriend.!random=."
           ],
           "iHaveATask=": [
-            "J’ai une =spice:commonPhrases.task.!random= Pour toi",
-            "J’ai une =spice:commonPhrases.task.!random= qui doit être fait",
-            "Je pourrais t’utiliser pour une =spice:commonPhrases.task.!random=",
-            "Il y a une =spice:commonPhrases.task.!random= Tu pourrais faire pour moi"
+            "j’ai =spice:commonPhrases.task.!random= pour vous",
+            "j’ai =spice:commonPhrases.task.!random= qui attend quelqu’un",
+            "vous me seriez utile pour =spice:commonPhrases.task.!random=",
+            "vous pourriez vous charger d’=spice:commonPhrases.task.!random= pour moi"
           ],
           "rumor=": [
-            "=spice:instancesOf.recently.!random= =^:someoneLearned.!random=",
-            "=spice:instancesOf.recently.!random= =^:iVisited.!random=",
-            "=spice:instancesOf.recently.!random= =^:iLost.!random="
+            "=spice:instancesOf.recently.!random=, =^:someoneLearned.!random=",
+            "=spice:instancesOf.recently.!random=, =^:iVisited.!random=",
+            "=spice:instancesOf.recently.!random=, =^:iLost.!random="
           ],
           "someoneLearned=": [
-            "Je suis là. =spice:commonPhrases.learned.!random= que =^:itemAtPlace.!random=",
-            "=villager.basename|strip= =spice:commonPhrases.learned.!random= que =^:itemAtPlace.!random=",
-            "J’ai été informé que =^:itemAtPlace.!random="
+            "j’ai =spice:commonPhrases.learned.!random= =^:itemAtPlace.!random=",
+            "=villager.basename|strip= dit avoir =spice:commonPhrases.learned.!random= =^:itemAtPlace.!random=",
+            "on m’a signalé =^:itemAtPlace.!random="
           ],
           "itemAtPlace=": [
-            "Il y a une =item.a.name= à proximité de =deliveryTarget|colorSafe=",
-            "=deliveryTarget|colorSafe= abrite =item.a.name=",
-            "=item.a.name= =item.verb:have= est arrivé à =deliveryTarget|colorSafe="
+            "qu’on peut trouver =item.a.name= non loin d’ici, =deliveryTarget|initLowerIfArticle|au|colorSafe=",
+            "qu’on trouve =item.a.name= =deliveryTarget|initLowerIfArticle|au|colorSafe=",
+            "qu’il est arrivé =item.a.name= =deliveryTarget|initLowerIfArticle|au|colorSafe="
           ],
           "iVisited=": [
-            "Je suis là. =spice:commonPhrases.visited.!random= =deliveryTarget|colorSafe= et =spice:commonPhrases.saw.!random= =item.a.name="
+            "j’ai =spice:commonPhrases.visited.!random= =deliveryTarget|initLowerIfArticle|colorSafe= et =spice:commonPhrases.saw.!random= =item.a.name="
           ],
           "iLost=": [
-            "Je suis là. =spice:commonPhrases.visited.!random= =deliveryTarget|colorSafe= et perdu =item.a.name=",
-            "J’ai perdu mon =item.name= à =deliveryTarget|colorSafe="
+            "j’ai =spice:commonPhrases.visited.!random= =deliveryTarget|initLowerIfArticle|colorSafe= et perdu =item.a.name=",
+            "j’ai perdu, =deliveryTarget|initLowerIfArticle|au|colorSafe=, =item.the.name= que j’avais"
           ],
           "loveToHave=": [
-            "=subject.fragment:NeedsItemFor=Je suis là . =spice:instancesOf.desire.!random= =item.them=",
-            "=subject.fragment:NeedsItemFor=, je =spice:instancesOf.wouldLikeTo.!random= =spice:instancesOf.have.!random= =item.them="
+            "=subject.fragment:NeedsItemFor=, =spice:instancesOf.desire.!random=",
+            "=subject.fragment:NeedsItemFor=, =spice:instancesOf.wouldLikeTo.!random= =spice:instancesOf.have.!random="
           ],
           "ifYouRetrieveIt=": [
-            "Si vous =spice:commonPhrases.retrieve.!random= =item.them= pour moi, je =spice:instancesOf.reward.!random= votre =spice:commonPhrases.services.!random=",
-            "=spice:commonPhrases.retrieve.!random= =item.them= Je vais le faire. =spice:instancesOf.reward.!random= votre =spice:commonPhrases.services.!random=",
-            "Je suis prêt à =spice:instancesOf.reward.!random= votre =spice:commonPhrases.services.!random= si vous =spice:commonPhrases.retrieve.!random= =item.them= Pour moi"
+            "si vous =spice:commonPhrases.retrieve.!random= =item.the.name= pour moi, je saurai =spice:instancesOf.reward.!random= =spice:commonPhrases.services.!random=",
+            "=spice:commonPhrases.retrieve.!random= =item.the.name= et je saurai =spice:instancesOf.reward.!random= =spice:commonPhrases.services.!random=",
+            "je m’engage à =spice:instancesOf.reward.!random= =spice:commonPhrases.services.!random= si vous =spice:commonPhrases.retrieve.!random= =item.the.name= pour moi"
           ],
           "willYouDoIt=": [
-            "Vous allez le faire ?",
-            "Vous voulez bien ?",
-            "- Je suis désolé.",
-            "- Je ne sais pas."
+            "voulez-vous bien le faire ?",
+            "voulez-vous bien ?",
+            "qu’en dites-vous ?",
+            "qu’en pensez-vous ?"
           ]
         }
       },
@@ -5113,25 +5121,25 @@
             "des =spice:personNouns.!random|pluralize= =spice:commonPhrases.traveling.!random= ont fait halte dans notre village l’autre jour"
           ],
           "spokeOfPlace=": [
-            "alors que =sample.fragment:GuestActivity:breaking bread= Ils ont parlé d’un =spice:commonPhrases.interesting.!random= lieu, =siteName="
+            "au moment de =sample.fragment:GuestActivity:breaking bread=, ils ont parlé d’un lieu =spice:commonPhrases.interesting.!random=, =siteName|initLowerIfArticle="
           ],
           "wouldYouFindIt=": [
-            "Vous allez nous le trouver ?",
-            "Vous seriez prêt à le localiser ?"
+            "voulez-vous bien le trouver pour nous ?",
+            "accepteriez-vous de le localiser ?"
           ],
           "greatBoon=": [
             "ce serait =spice:commonPhrases.gift.!random|le= qu’attend l’avenir =spice:instancesOf.villageActivityAdj.!random= de notre village"
           ],
           "rewardYou=": [
-            "Nous allons =spice:instancesOf.reward.!random= votre =spice:commonPhrases.services.!random="
+            "nous saurons =spice:instancesOf.reward.!random= =spice:commonPhrases.services.!random="
           ]
         },
         "records": {
           "intro=": [
-            "=spice:commonPhrases.adventurer.!random=, nous avons passé notre temps à =^:poringOver.!random= et =^:weHaveLearned.!random= un lieu des environs oublié de notre peuple, =siteName|initLowerIfArticle="
+            "=spice:commonPhrases.greetingFriend.!random=, nous avons passé notre temps à =^:poringOver.!random= et =^:weHaveLearned.!random= lieu des environs, oublié de notre peuple : =siteName|initLowerIfArticle="
           ],
           "whatTreasures=": [
-            "- Quoi ? =spice:commonPhrases.treasures.!random= Peut-être que cet endroit =spice:commonPhrases.hold.!random="
+            "=spice:commonPhrases.treasures.!random= ce lieu peut-il bien =spice:commonPhrases.hold.!random="
           ],
           "ifYouFindIt=": [
             "si vous =spice:commonPhrases.find.!random= pour nous, =spice:quests.FindaSpecificItem.sacred.rewardYou.!random="
@@ -5143,23 +5151,23 @@
             "interroger des =spice:personNouns.!random|pluralize="
           ],
           "weHaveLearned=": [
-            "Nous sommes =spice:commonPhrases.learnedOf.!random="
+            "avons =spice:commonPhrases.learnedOf.!random="
           ]
         },
         "typeOfDirections": {
           "radius": {
             "intro=": [
-              "On entend qu’il est situé à côté de =landmark.text="
+              "nous avons entendu dire qu’il se trouve à côté =landmark.text|de="
             ]
           },
           "direction": {
             "intro=": [
-              "On entend qu’il est situé quelque part entre =min= et =max= les parasanges =direction.expandedDirection= de =landmark.text="
+              "nous avons entendu dire qu’il se trouve quelque part entre =min= et =max= parasanges =direction.expandedDirection|le|au= =landmark.text|de="
             ]
           },
           "path": {
             "intro=": [
-              "On entend dire que vous pouvez le trouver en suivant le =path= qui passe par =landmark.text= =direction.expandedDirection="
+              "nous avons entendu dire qu’on l’atteint en suivant, vers =direction.expandedDirection|le=, la voie qui passe par =landmark.text="
             ]
           }
         }
@@ -5167,7 +5175,7 @@
       "InteractWithAnObject": {
         "holyitem": {
           "intro=": [
-            "=spice:commonPhrases.adventurer.!random=, =spice:instancesOf.haveYouHeardOf.!random= =item.the.name|strip= =deliveryTarget|initLowerIfArticle|strip|au="
+            "=spice:commonPhrases.greetingFriend.!random=, =spice:instancesOf.haveYouHeardOf.!random= =item.the.name|strip|de= =deliveryTarget|initLowerIfArticle|strip|au="
           ],
           "itIsHoly=": [
             "c’est =spice:commonPhrases.shrine.!random|le= =spice:commonPhrases.sacred.!random= de notre peuple"
@@ -5176,55 +5184,55 @@
             "c’est =spice:commonPhrases.horror.!random|le= =spice:commonPhrases.despicable.!random= qui souille =sacredThing= et tout ce que nous =spice:instancesOf.holdDear.!random="
           ],
           "willInteract=": [
-            "Nous faisons souvent des pèlerinages =verb= =item.them= et réfléchissez =sacredThing="
+            "nous partons souvent en pèlerinage pour =verb= =item.the.name|strip= et contempler =sacredThing="
           ],
           "honorUs=": [
-            "Ça nous honorerait. =spice:instancesOf.ifYouWouldDoTheSame.!random=",
-            "Il serait un =spice:commonPhrases.blessing.!random= =spice:instancesOf.ifYouWouldDoTheSame.!random="
+            "cela nous honorerait =spice:instancesOf.ifYouWouldDoTheSame.!random=",
+            "ce serait =spice:commonPhrases.blessing.!random= =spice:instancesOf.ifYouWouldDoTheSame.!random="
           ],
           "honorUsDesecrate=": [
-            "Ça nous honorerait. =spice:commonPhrases.greatly.!random= si vous =verb= =item.them=",
-            "Il serait un =spice:commonPhrases.blessing.!random= si vous =verb= =item.them="
+            "cela nous honorerait =spice:commonPhrases.greatly.!random= de vous voir =verb= =item.the.name|strip=",
+            "ce serait =spice:commonPhrases.blessing.!random= de vous voir =verb= =item.the.name|strip="
           ],
           "willYou=": [
             "=spice:instancesOf.willYou.!random="
           ],
           "rewardYou=": [
-            "Nous allons =spice:instancesOf.reward.!random= votre =spice:commonPhrases.services.!random="
+            "nous saurons =spice:instancesOf.reward.!random= =spice:commonPhrases.services.!random="
           ]
         },
         "strangeplan": {
           "intro=": [
-            "* regarde autour de lui =spice:commonPhrases.suspiciously.!random=*",
-            "* regarde autour de lui =spice:commonPhrases.suspiciously.!random= et =spice:instancesOf.leansIn.!random=*"
+            "*regarde alentour =spice:commonPhrases.suspiciously.!random=*",
+            "*regarde alentour =spice:commonPhrases.suspiciously.!random= et =spice:instancesOf.leansIn.!random=*"
           ],
           "comeClose=": [
             "=spice:instancesOf.comeClose.!random="
           ],
           "myPlan=": [
-            "Mon plan =plan= Il est presque arrivé à son terme. =^:oneMoreStep.!random|capitalize=",
-            "Mon plan =plan= est presque terminé. =^:oneMoreStep.!random|capitalize=",
-            "J’ai un secret. =plan= Je suis =spice:commonPhrases.enacting.!random="
+            "=plan|le= que je nourris touche au but. =^:oneMoreStep.!random|capitalize=",
+            "=plan|le= que je prépare est presque en place. =^:oneMoreStep.!random|capitalize=",
+            "j’ai en secret =plan|article= que je =spice:commonPhrases.enacting.!random="
           ],
           "oneMoreStep=": [
-            "Il n’y a qu’une seule étape à franchir.",
-            "Il ne reste qu’une seule étape.",
-            "Il ne reste qu’une chose à faire."
+            "il ne reste qu’un pas à franchir",
+            "il ne reste plus qu’une étape",
+            "une seule chose reste à faire"
           ],
           "goTo=": [
-            "J’ai besoin de quelqu’un pour aller =deliveryTarget= et =verb= =item.the.name|strip= Il y a"
+            "il me faut quelqu’un pour aller =deliveryTarget|initLowerIfArticle|au= et y =verb= =item.the.name|strip="
           ],
           "IRewardYou=": [
-            "Je le ferai. =spice:instancesOf.reward.!random= votre =spice:commonPhrases.services.!random="
+            "je saurai =spice:instancesOf.reward.!random= =spice:commonPhrases.services.!random="
           ],
           "byThe_TellNoOne=": [
             "Par =sacredThing=, =^:tellNoOne.!random=",
             "=^:tellNoOne.!random="
           ],
           "tellNoOne=": [
-            "Ne le dis à personne.",
-            "Ne parle à personne de ça.",
-            "Cette conversation n’est jamais arrivée."
+            "n’en dites rien à personne",
+            "n’en parlez à personne",
+            "cette conversation n’a jamais eu lieu"
           ]
         }
       }
@@ -8491,11 +8499,11 @@
               "une fonte de schiste"
             ],
             "baseColor=": [
-              "à l’intérieur",
-              "à l’intérieur",
-              "le",
-              "le",
-              "R"
+              "y",
+              "y",
+              "w",
+              "w",
+              "r"
             ],
             "pluralRegionName=": [
               "canyons du désert"
@@ -8532,9 +8540,9 @@
               "une fonte de pierre"
             ],
             "baseColor=": [
-              "à l’intérieur",
-              "le",
-              "Le"
+              "y",
+              "w",
+              "Y"
             ],
             "pluralRegionName=": [
               "collines"

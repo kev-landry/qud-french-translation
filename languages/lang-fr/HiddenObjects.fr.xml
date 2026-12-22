@@ -1059,8 +1059,8 @@
     <part Name="Description" Short="Un Y brûlant de bois sec et de fer en cupole illumine les domiciles."/>
   </object>
   <object Name="Mechanical Golem" Load="Merge">
-    <part Name="Description" Short="Les déchets métalliques des éléments sont soudés ensemble dans la sculpture des caractéristiques mythiques : =body.features=. Une vieille soupe et des taches de =catalyst= tachent son torse rouillé, et dans la lumière fumante, sa pose évoque la présence d’un mourant =atzmus.creature=. Les membres de fer ont été battus en forme de =armament.skill.snippet=, et au centre de la masse pend le sceau cassé de =hamsa.an=."/>
-    <part Name="Interactable" Action="entrer" Message="=object.Does:être= trop vieux et rouillé pour entrer."/>
+    <part Name="Description" Short="Des métaux de rebut, venus de toute la table des éléments, sont soudés en une sculpture aux traits mythiques : =body.features=. De vieilles coulures, soupe et =catalyst=, tachent son torse rouillé et, dans la lumière qui couve, sa posture évoque une présence à l’agonie : =atzmus.creature=. Des membres de fer ont été battus selon une forme : =armament.skill.snippet=. Et, au centre de la masse, pend, en sceau brisé, =hamsa.an=."/>
+    <part Name="Interactable" Action="entrer" Message="=object.Does:être= bien trop vieux et rouillé pour qu’on y entre."/>
     <part Name="ChargeSink" NameForStatus="PrimeMover"/>
   </object>
   <object Name="Chiliad Slynth Joppa" Load="Merge">

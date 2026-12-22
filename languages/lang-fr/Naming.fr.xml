@@ -886,17 +886,17 @@
     </namestyle>
     <namestyle Name="Baboon Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="le =rings= Le baboon =position="/>
+        <template Name="=position|le= babouin aux =rings="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="rings">
           <value Name="7 anneaux"/>
         </templatevar>
         <templatevar Name="position">
-          <value Name="Le philandère"/>
-          <value Name="Énigmatique"/>
-          <value Name="L’ermite"/>
-          <value Name="Sophistiqué"/>
+          <value Name="Séducteur"/>
+          <value Name="Faiseur d’énigmes"/>
+          <value Name="Ermite"/>
+          <value Name="Dandy"/>
           <value Name="Démagogue"/>
           <value Name="Roi"/>
           <value Name="Reine"/>
@@ -993,20 +993,20 @@
     </namestyle>
     <namestyle Name="Crab Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="l’=adjective= =creatureTypeCap= =position="/>
+        <template Name="=position|le= =creatureTypeCap= =adjective="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="adjective">
-          <value Name="échoant"/>
+          <value Name="résonnant"/>
           <value Name="frénétique"/>
-          <value Name="à plusieurs pattes"/>
+          <value Name="aux nombreuses pattes"/>
           <value Name="massif"/>
-          <value Name="à une seule griffe"/>
-          <value Name="à carapace fissurée"/>
+          <value Name="à une seule pince"/>
+          <value Name="à la carapace fêlée"/>
         </templatevar>
         <templatevar Name="position">
           <value Name="Ancien"/>
-          <value Name="Rampeur-des-Profondeurs"/>
+          <value Name="Rampeur des profondeurs"/>
           <value Name="Goliath"/>
           <value Name="Seigneur"/>
           <value Name="Patriarche"/>
@@ -1046,15 +1046,15 @@
     </namestyle>
     <namestyle Name="Goatfolk Hero Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="Caverne de =epithet="/>
+        <template Name="=epithet="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="epithet">
-          <value Name="Contemplateur d’étoiles"/>
-          <value Name="Mordeur de Cœurs"/>
-          <value Name="Le double-parleur"/>
-          <value Name="Le buveur d’âmes"/>
-          <value Name="Le doigt blanc"/>
+          <value Name="Contemple-Étoiles"/>
+          <value Name="Mord-Cœurs"/>
+          <value Name="Parle-Deux-Fois"/>
+          <value Name="Boit-les-Âmes"/>
+          <value Name="Doigt-Blanc"/>
           <value Name="Corne-Fendue"/>
         </templatevar>
       </templatevars>
@@ -1066,11 +1066,11 @@
       <templatevars Load="Replace">
         <templatevar Name="clan">
           <value Name="Hotur"/>
-          <value Name="L’ibex"/>
-          <value Name="Le soleil"/>
-          <value Name="La langue blanche"/>
-          <value Name="Le Yr"/>
-          <value Name="Le Mnim"/>
+          <value Name="Ibex"/>
+          <value Name="Sol"/>
+          <value Name="Langue-Blanche"/>
+          <value Name="Yr"/>
+          <value Name="Mnim"/>
         </templatevar>
       </templatevars>
     </namestyle>
@@ -1436,25 +1436,25 @@
     </namestyle>
     <namestyle Name="Snapjaw Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="le =adjective= Claquemâchoire =occupation="/>
+        <template Name="=occupation|le= claquemâchoire =adjective="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="adjective">
           <value Name="calleux"/>
           <value Name="redoutable"/>
-          <value Name="véloce"/>
+          <value Name="aux pieds légers"/>
           <value Name="massif"/>
           <value Name="savant"/>
           <value Name="agile"/>
-          <value Name="ferme"/>
+          <value Name="vaillant"/>
         </templatevar>
         <templatevar Name="occupation">
-          <value Name="Tourmenteur d’Ours"/>
-          <value Name="Grondeur de Feu"/>
-          <value Name="Éventreur"/>
+          <value Name="Tourmenteur d’ours"/>
+          <value Name="Grondeur de feu"/>
+          <value Name="Étripeur"/>
           <value Name="Roi"/>
-          <value Name="Fendeur de Crânes"/>
-          <value Name="Dévoreur de Marmots"/>
+          <value Name="Fendeur de crânes"/>
+          <value Name="Croque-marmots"/>
         </templatevar>
       </templatevars>
     </namestyle>
@@ -1649,7 +1649,7 @@
     </namestyle>
     <namestyle Name="Troll Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="le =adjective= troll =occupation="/>
+        <template Name="=occupation|le= troll =adjective="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="adjective">
@@ -1658,16 +1658,16 @@
           <value Name="massif"/>
           <value Name="bestial"/>
           <value Name="frénétique"/>
-          <value Name="peau-caoutchouc"/>
+          <value Name="à peau de caoutchouc"/>
           <value Name="assoiffé de sang"/>
           <value Name="à deux têtes"/>
         </templatevar>
         <templatevar Name="occupation">
-          <value Name="Crâne-collecteur"/>
-          <value Name="Dévoreur de cœur"/>
-          <value Name="Maître de chasse"/>
-          <value Name="Dévoreur d’hommes"/>
-          <value Name="Roi des Cavernes"/>
+          <value Name="Ramasse-crânes"/>
+          <value Name="Croque-cœurs"/>
+          <value Name="Grand-veneur"/>
+          <value Name="Mangeur d’hommes"/>
+          <value Name="Roi des cavernes"/>
         </templatevar>
       </templatevars>
     </namestyle>
@@ -1778,10 +1778,10 @@
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="cognomen">
-          <value Name="Choisie par Shekhinah"/>
-          <value Name="Chromé-Vanté"/>
-          <value Name="Favori des pères argentins"/>
-          <value Name="Baetyl Boy"/>
+          <value Name="élu de Shekhinah"/>
+          <value Name="Tendu-de-Chrome"/>
+          <value Name="favori des Pères d’Argent"/>
+          <value Name="Garçon du bétyle"/>
         </templatevar>
       </templatevars>
     </namestyle>
@@ -1909,7 +1909,7 @@
     </namestyle>
     <namestyle Name="Bear Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="renommé pour son amour du miel =creatureType="/>
+        <template Name="=creatureType= de renom friand de miel"/>
       </templates>
     </namestyle>
     <namestyle Name="Ape" Format="TitleCase" Load="Merge">
@@ -1964,24 +1964,24 @@
     </namestyle>
     <namestyle Name="Ape Hero Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="le =adjective="/>
+        <template Name="=adjective|le="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="adjective">
-          <value Name="Coloré"/>
+          <value Name="Bigarré"/>
           <value Name="Élégant"/>
-          <value Name="À la mode"/>
+          <value Name="Chic"/>
           <value Name="Prismatique"/>
-          <value Name="Élégant"/>
+          <value Name="Stylé"/>
           <value Name="Suave"/>
-          <value Name="Bien habillé"/>
-          <value Name="Bien habillé"/>
+          <value Name="Bien-Vêtu"/>
+          <value Name="Bien-Mis"/>
         </templatevar>
       </templatevars>
     </namestyle>
     <namestyle Name="Ape Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="légendaire =creatureType="/>
+        <template Name="=creatureType= légendaire"/>
       </templates>
     </namestyle>
     <namestyle Name="Robot" Format="TitleCase" Load="Merge">
@@ -2368,22 +2368,22 @@
     </namestyle>
     <namestyle Name="Tortoise Hero Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="le =disposition="/>
+        <template Name="=disposition|le="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="disposition">
           <value Name="Revêche"/>
           <value Name="Cholérique"/>
-          <value Name="Bougon"/>
+          <value Name="Grognon"/>
           <value Name="Morose"/>
-          <value Name="Ronchon"/>
+          <value Name="Geignard"/>
           <value Name="Bourru"/>
         </templatevar>
       </templatevars>
     </namestyle>
     <namestyle Name="Tortoise Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="légendaire =creatureType="/>
+        <template Name="=creatureType= légendaire"/>
       </templates>
     </namestyle>
     <namestyle Name="Fish" Format="TitleCase" Load="Merge">
@@ -2501,7 +2501,7 @@
     </namestyle>
     <namestyle Name="Arachnid Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="la créature légendaire =creatureType= et un tisserand virtuose,"/>
+        <template Name="=creatureType= légendaire et virtuose du tissage"/>
       </templates>
     </namestyle>
     <namestyle Name="Bird" Format="Capitalized" Load="Merge">
@@ -2522,28 +2522,28 @@
     </namestyle>
     <namestyle Name="Bird Hero Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="le =singer="/>
+        <template Name="=singer|le="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="singer">
           <value Name="Barde"/>
           <value Name="Ménestrel"/>
-          <value Name="Chanteur"/>
-          <value Name="Chanteuse"/>
+          <value Name="Chansonnier"/>
+          <value Name="Cantatrice"/>
           <value Name="Troubadour"/>
         </templatevar>
       </templatevars>
     </namestyle>
     <namestyle Name="Bird Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name=".=disposition= =creatureType="/>
+        <template Name="=creatureType= =disposition="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="disposition">
-          <value Name="Méditatif"/>
-          <value Name="Joyeux"/>
-          <value Name="Sévère"/>
-          <value Name="Heureuse"/>
+          <value Name="mélancolique"/>
+          <value Name="allègre"/>
+          <value Name="austère"/>
+          <value Name="folâtre"/>
         </templatevar>
       </templatevars>
     </namestyle>
@@ -2834,18 +2834,18 @@
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="adjective">
-          <value Name="Sabots Rapides"/>
-          <value Name="Bondisseur Véloce"/>
-          <value Name="Batifoleur"/>
-          <value Name="Skitterhoof"/>
-          <value Name="Prancekitter"/>
-          <value Name="Prancekitter"/>
+          <value Name="Sabot-Véloce"/>
+          <value Name="Vif-Bond"/>
+          <value Name="Gambadeur"/>
+          <value Name="Sabot-Furtif"/>
+          <value Name="Caracoleur"/>
+          <value Name="Danse-Cerf-Volant"/>
         </templatevar>
       </templatevars>
     </namestyle>
     <namestyle Name="Antelope Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="légendaire =creatureType="/>
+        <template Name="=creatureType= légendaire"/>
       </templates>
     </namestyle>
     <namestyle Name="Dromad" Format="TitleCase" Load="Merge">
@@ -3079,7 +3079,7 @@
     </namestyle>
     <namestyle Name="Templar Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="Un belliqueux parmi les vrais"/>
+        <template Name="fauteur de guerre parmi les Purs-souches"/>
       </templates>
     </namestyle>
     <namestyle Name="Templar Commander Title" Load="Merge">
@@ -3109,7 +3109,7 @@
     </namestyle>
     <namestyle Name="Templar Mecha Honorific" Load="Merge">
       <templates Load="Replace">
-        <template Name="Mecha Haut"/>
+        <template Name="Haut Mécha"/>
       </templates>
     </namestyle>
     <namestyle Name="Templar Mecha Title" Load="Merge">
@@ -3360,7 +3360,7 @@
     </namestyle>
     <namestyle Name="Barathrumite Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="=adjective= Barathrumite =role="/>
+        <template Name="=role= barathrumite =adjective="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="adjective">
@@ -3369,10 +3369,10 @@
           <value Name="estimé"/>
         </templatevar>
         <templatevar Name="role">
-          <value Name="arconaut"/>
-          <value Name="enseignant"/>
+          <value Name="arconaute"/>
+          <value Name="conférencier"/>
           <value Name="bricoleur"/>
-          <value Name="tuteur"/>
+          <value Name="précepteur"/>
         </templatevar>
       </templatevars>
     </namestyle>
@@ -3541,22 +3541,22 @@
     </namestyle>
     <namestyle Name="Seeker Dervish Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="légendaire =creatureType="/>
+        <template Name="=creatureType= légendaire"/>
       </templates>
     </namestyle>
     <namestyle Name="Pariah Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="=creatureTypeCap= Pariah"/>
+        <template Name="=creatureTypeCap= paria"/>
       </templates>
     </namestyle>
     <namestyle Name="Barathrumite Pariah Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="=creatureTypeCap= Iconoclastes"/>
+        <template Name="=creatureTypeCap= iconoclaste"/>
       </templates>
     </namestyle>
     <namestyle Name="Mechanimist Pariah Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="=creatureTypeCap= Hérétique"/>
+        <template Name="=creatureTypeCap= hérétique"/>
       </templates>
     </namestyle>
     <namestyle Name="Hindren Pariah Hero Title" Load="Merge">
@@ -3566,33 +3566,33 @@
     </namestyle>
     <namestyle Name="General Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="légendaire =creatureType="/>
+        <template Name="=creatureType= légendaire"/>
       </templates>
     </namestyle>
     <namestyle Name="Lair Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="légendaire =creatureType="/>
+        <template Name="=creatureType= légendaire"/>
       </templates>
     </namestyle>
     <namestyle Name="Newly Sentient Being Hero Honorific" Load="Merge">
       <templates Load="Replace">
-        <template Name="=descriptor="/>
+        <template Name="=descriptor|le="/>
       </templates>
     </namestyle>
     <namestyle Name="Newly Sentient Being Hero Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="le =descriptor="/>
+        <template Name="=descriptor|le="/>
       </templates>
     </namestyle>
     <namestyle Name="Newly Sentient Being Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="légendaire =creatureType=" Weight="6"/>
-        <template Name="renommé =creatureType="/>
+        <template Name="=creatureType= légendaire" Weight="6"/>
+        <template Name="=creatureType= de renom"/>
       </templates>
     </namestyle>
     <namestyle Name="Newly Sentient Being Hero Extra Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="ami de =clientele="/>
+        <template Name="ami =clientele|de="/>
       </templates>
     </namestyle>
     <namestyle Name="Mayor Honorific" Load="Merge">
@@ -3602,19 +3602,19 @@
       <templatevars Load="Replace">
         <templatevar Name="mayorSyn">
           <value Name="maire"/>
-          <value Name="vieux"/>
+          <value Name="ancien"/>
         </templatevar>
       </templatevars>
     </namestyle>
     <namestyle Name="Mayor Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="village =mayorSyn="/>
-        <template Name="le village =mayorSyn="/>
+        <template Name="=mayorSyn= du village"/>
+        <template Name="=mayorSyn|le= du village"/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="mayorSyn">
           <value Name="maire"/>
-          <value Name="vieux"/>
+          <value Name="ancien"/>
         </templatevar>
       </templatevars>
     </namestyle>
@@ -3676,7 +3676,7 @@
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="councilorSyn">
-          <value Name="député"/>
+          <value Name="parlementaire"/>
         </templatevar>
         <templatevar Name="councilorSynCap">
           <value Name="Parlementaire"/>
@@ -3705,24 +3705,24 @@
           <value Name="gouverneur"/>
         </templatevar>
         <templatevar Name="viceroySynCap">
-          <value Name="gouverneur"/>
+          <value Name="Gouverneur"/>
         </templatevar>
       </templatevars>
     </namestyle>
     <namestyle Name="Administrator Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="le =wiseAdjective="/>
+        <template Name="=wiseAdjective|le="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="wiseAdjective">
           <value Name="Érudit"/>
           <value Name="Judicieux"/>
-          <value Name="Le sage"/>
+          <value Name="Sage"/>
           <value Name="Sensé"/>
           <value Name="Perspicace"/>
           <value Name="Sophique"/>
           <value Name="Prudent"/>
-          <value Name="Le sage"/>
+          <value Name="Avisé"/>
         </templatevar>
       </templatevars>
     </namestyle>
@@ -3743,25 +3743,25 @@
     </namestyle>
     <namestyle Name="Merchant Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="Marchand du village" Weight="2"/>
-        <template Name="Le marchand du village"/>
+        <template Name="marchand du village" Weight="2"/>
+        <template Name="le marchand du village"/>
       </templates>
     </namestyle>
     <namestyle Name="Dromad Merchant Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="Marchand dromade"/>
+        <template Name="marchand dromade"/>
       </templates>
     </namestyle>
     <namestyle Name="Tinker Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="Bricoleur du village" Weight="2"/>
-        <template Name="Le bricoleur du village"/>
+        <template Name="bricoleur du village" Weight="2"/>
+        <template Name="le bricoleur du village"/>
       </templates>
     </namestyle>
     <namestyle Name="Apothecary Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="Pharmacien du village" Weight="2"/>
-        <template Name="L’apothécaire du village"/>
+        <template Name="apothicaire du village" Weight="2"/>
+        <template Name="l’apothicaire du village"/>
       </templates>
     </namestyle>
     <namestyle Name="GeneralGenderName" Format="TitleCase" Load="Merge">
@@ -4180,12 +4180,12 @@
     </namestyle>
     <namestyle Name="Agolgot Gyre Wight Honorific" Load="Merge">
       <templates Load="Replace">
-        <template Name="Lactateur à tuyaux"/>
+        <template Name="Trayeur de tuyaux"/>
       </templates>
     </namestyle>
     <namestyle Name="Agolgot Gyre Wight Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="De l’Agolgot"/>
+        <template Name="d’Agolgot"/>
       </templates>
     </namestyle>
     <namestyle Name="Agolgot Gyre Wight Title" Load="Merge">
@@ -4195,12 +4195,12 @@
     </namestyle>
     <namestyle Name="Bethsaida Gyre Wight Honorific" Load="Merge">
       <templates Load="Replace">
-        <template Name="Le Gyre-Twin"/>
+        <template Name="Jumeau-du-Gyre"/>
       </templates>
     </namestyle>
     <namestyle Name="Bethsaida Gyre Wight Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="De Bethsaïda"/>
+        <template Name="de Bethsaida"/>
       </templates>
     </namestyle>
     <namestyle Name="Bethsaida Gyre Wight Title" Load="Merge">
@@ -4210,12 +4210,12 @@
     </namestyle>
     <namestyle Name="Shug'ruith Gyre Wight Honorific" Load="Merge">
       <templates Load="Replace">
-        <template Name="Profonde"/>
+        <template Name="Profond"/>
       </templates>
     </namestyle>
     <namestyle Name="Shug'ruith Gyre Wight Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="De Shug’ruith"/>
+        <template Name="de Shug’ruith"/>
       </templates>
     </namestyle>
     <namestyle Name="Shug'ruith Gyre Wight Title" Load="Merge">
@@ -4225,12 +4225,12 @@
     </namestyle>
     <namestyle Name="Rermadon Gyre Wight Honorific" Load="Merge">
       <templates Load="Replace">
-        <template Name="Gasbright"/>
+        <template Name="Gaz-Luisant"/>
       </templates>
     </namestyle>
     <namestyle Name="Rermadon Gyre Wight Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="- Le Rermadon"/>
+        <template Name="-Rermadon"/>
       </templates>
     </namestyle>
     <namestyle Name="Rermadon Gyre Wight Title" Load="Merge">
@@ -4240,12 +4240,12 @@
     </namestyle>
     <namestyle Name="Qas Gyre Wight Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="La demoiselle de Qas"/>
+        <template Name="demoiselle d’honneur de Qas"/>
       </templates>
     </namestyle>
     <namestyle Name="Qon Gyre Wight Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="La demoiselle de Qon"/>
+        <template Name="demoiselle d’honneur de Qon"/>
       </templates>
     </namestyle>
     <namestyle Name="Chiliad Qudish" Format="TitleCase" Load="Merge">

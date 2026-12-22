@@ -1821,7 +1821,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Molly Netting" Load="Merge">
-    <part Name="Render" DisplayName="réseau de moulins"/>
+    <part Name="Render" DisplayName="filet molly"/>
     <part Name="Description" Short="Un ancien rituel de cordes a été utilisé pour tisser un filet de ceintures fibres et de soutien."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3152,13 +3152,13 @@
     <part Name="Description" Short="Un cadavre."/>
   </object>
   <object Name="GenericFace" Load="Merge">
-    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de kippers et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
+    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de saurisseurs et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
   </object>
   <object Name="PlantFace" Load="Merge">
-    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de kippers et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
+    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de saurisseurs et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
   </object>
   <object Name="FungusFace" Load="Merge">
-    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de kippers et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
+    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de saurisseurs et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
   </object>
   <object Name="RobotLimb" Load="Merge">
     <part Name="Description" Short="Un morceau de débris métallique."/>
