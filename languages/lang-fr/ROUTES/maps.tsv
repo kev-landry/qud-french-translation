@@ -232,3 +232,118 @@ charge	Enervated	sans vigueur
 charge	Fatigued	légère fatigue
 charge	Lively	bonne vigueur
 charge	Vigorous	pleine vigueur
+
+# Conversations and the water ritual
+show	shares	indique
+show	share	indiquent
+confide	shares	confie
+confide	share	confient
+tell	shares	raconte
+tell	share	racontent
+choice-tag	Fight	Combattre
+choice-tag	Accept Quest	Accepter la quête
+choice-tag	Accept Quest - level-based reward	Accepter la quête - récompense selon le niveau
+choice-tag	Complete Quest Step	Terminer l’étape de la quête
+choice-tag	Complete Quest	Terminer la quête
+choice-tag	Complete Quest - level-based reward	Terminer la quête - récompense selon le niveau
+choice-tag	Select limb to infect	Choisir le membre à infecter
+choice-tag	skill points	points de compétence
+feeling	Hated by	haine
+feeling	Disliked by	aversion
+feeling	Indifferent to	indifférence
+feeling	Liked by	sympathie
+feeling	Loved by	amour
+
+# Trade screen
+screen-title	TRADE	ÉCHANGE
+trade-action	Look	Regarder
+trade-action	Add to trade	Ajouter à l’échange
+trade-action	Identify	Identifier
+trade-action	Repair	Réparer
+trade-action	Recharge	Recharger
+trade-action	Read	Lire
+
+# Statues
+statue	stone	de pierre
+statue	marble	de marbre
+statue	wood	de bois
+statue	statue	statue
+statue	carving	sculpture
+this-statue	statue	Cette statue
+this-statue	carving	Cette sculpture
+
+# SixDayZealot: the line in the log, with its quotation marks, then above the zealot
+zealot	'Make an offering at the Argent Well! Pay homage to your Fathers!'	« Faites offrande au Puits d’Argent ! Rendez hommage à vos Pères ! »
+zealot	'Cast down your artifacts! You are not worthy of their make!'	« Jetez à terre vos artefacts ! Vous n’êtes pas dignes de leur facture ! »
+zealot	'Piety compels you to deliver your sacred relics to the priests in the cathedral! Cleanse them of your filth!'	« La piété vous commande de remettre vos reliques sacrées aux prêtres de la cathédrale ! Purifiez-les de votre souillure ! »
+zealot	'The Machine commands that you exorcise robots and bring their sacred husks here!'	« La Machine ordonne que vous exorcisiez les robots et rapportiez ici leurs dépouilles sacrées ! »
+zealot	Make an offering at the Argent Well! Pay homage to your Fathers!	Faites offrande au Puits d’Argent ! Rendez hommage à vos Pères !
+zealot	Cast down your artifacts! You are not worthy of their make!	Jetez à terre vos artefacts ! Vous n’êtes pas dignes de leur facture !
+zealot	Piety compels you to deliver your sacred relics to the priests in the cathedral! Cleanse them of your filth!	La piété vous commande de remettre vos reliques sacrées aux prêtres de la cathédrale ! Purifiez-les de votre souillure !
+zealot	The Machine commands that you exorcise robots and bring their sacred husks here!	La Machine ordonne que vous exorcisiez les robots et rapportiez ici leurs dépouilles sacrées !
+
+# Activated abilities whose name is written in the code (route Ability). The names that
+# also exist in a table are the same there.
+ability	Berserk!	Berserk !
+ability	Excavate up	Creuser vers le haut
+ability	Excavate down	Creuser vers le bas
+ability	Clone	Cloner
+ability	Anchor Spikes	Pointes d’ancrage
+ability	Wormhole	Trou de ver
+ability	Pyrokinesis Field	Champ de pyrokinésie
+ability	Stunning Force	Force stupéfiante
+ability	Glitter Bomb	Bombe scintillante
+ability	Fire Suppression	Extinction d’incendie
+ability	Recomposite	Recomposition
+ability	Emergency Recomposite	Recomposition d’urgence
+ability	Alter Visage	Changer de visage
+ability	Inflate Axons	Gonfler les axons
+ability	Medassist Module	Module d’assistance médicale
+ability	Night Vision	Vision nocturne
+ability	Prowl	Rôder
+ability	Imprint with current location	Prendre l’empreinte du lieu
+ability	Recoil	Se téléporter
+ability	Penetrating Radar	Radar pénétrant
+ability	Phase-Adaptive Projectiles	Projectiles à adaptation de phase
+ability	Phase Harmonic Modulator	Modulateur à harmonique de phase
+ability	Fabricate Force Knife	Fabriquer un couteau de force
+ability	Stasis Arena	Arène de stase
+ability	Stasis Entangler	Intriqueur de stase
+ability	Project Stasis Field	Projeter un champ de stase
+ability	Engulf	Engloutir
+ability	Swoop	Attaque en piqué
+ability	Ley Shift	Déplacement de ley
+ability	Aggressive Stance	Posture offensive
+ability	Defensive Stance	Posture défensive
+ability	Dueling Stance	Posture de duel
+ability	En Garde!	En garde !
+ability	Lunge	Fente
+ability	Swipe	Coup de taille
+ability	Lay Mine	Poser une mine
+ability	Set Bomb	Amorcer une bombe
+ability	Wrecking Charge	Charge destructrice
+ability	Run Over	Écraser
+ability	Serenity	Sérénité
+ability	Phase	Se déphaser
+ability	Surface	Remonter à la surface
+ability	Death From Above	La mort vient du ciel
+ability	Telekinesis	Télékinésie
+ability	Telekinetic Throwing	Lancer télékinétique
+ability	Deploy Turret	Déployer une tourelle
+ability	Boost Strength	Accroître la Force
+ability	Boost Agility	Accroître l’Agilité
+ability	Boost Toughness	Accroître l’Endurance
+
+# Garbage: where the pile is, seen from someone out of sight.
+to-the	nord	au nord
+to-the	sud	au sud
+to-the	est	à l’est
+to-the	ouest	à l’ouest
+to-the	nord-ouest	au nord-ouest
+to-the	nord-est	au nord-est
+to-the	sud-ouest	au sud-ouest
+to-the	sud-est	au sud-est
+to-the	en haut	au-dessus
+to-the	en bas	en dessous
+rifle	rifles	fouille
+rifle	rifle	fouillent

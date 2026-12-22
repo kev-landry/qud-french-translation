@@ -1048,9 +1048,9 @@
   </ability>
   <ability Command="CommandBask">
     <description>
-      <p>Vous profitez des rayons du soleil et absorbez ses rayons nutritifs au lieu de manger.</p>
+      <p>Vous vous prélassez au soleil et absorbez ses rayons nourrissants au lieu de prendre un repas.</p>
       <br/>
-      <p>Vous obtenez un effet métabolique spécial pour <stat Name="DurationDay" Unit="jour"/>.</p>
+      <p>Vous obtenez un effet métabolique spécial pendant <stat Name="DurationDay" Unit="jour"/>.</p>
       <br/>
       <statline Name="BonusRegen" DisplayName="Bonus au taux de guérison naturel"/>
       <statline Name="BonusQuickness" DisplayName="Bonus de rapidité"/>
@@ -1058,16 +1058,16 @@
   </ability>
   <ability Command="CommandQuillFling">
     <description>
-      <p>Vous expulsez 10% de votre <stat Name="Quills"/> dans un éclat autour de vous.</p>
-      <p>Vous régénérez <stat Name="Quills"/> au taux approximatif de <stat Name="RegenRate"/> par tour.</p>
-      <p>Si vous tombez en dessous de la moitié de votre <stat Name="Quills"/>, vous perdez <stat Name="AVPenalty"/> VA.</p>
+      <p>Vous projetez 10% de vos <stat Name="Quills"/> tout autour de vous.</p>
+      <p>Vos <stat Name="Quills"/> repoussent au rythme d’environ <stat Name="RegenRate"/> par tour.</p>
+      <p>S’il vous reste moins de la moitié de vos <stat Name="Quills"/>, vous perdez <stat Name="AVPenalty"/> VA.</p>
       <br/>
       <p>
-        <gametext>=quill|capitalize= pénétration :</gametext>
+        <gametext>=quill|capitalize=, pénétration :</gametext>
         <stat Name="QuillPen"/>
       </p>
       <p>
-        <gametext>=quill|capitalize= les dommages :</gametext>
+        <gametext>=quill|capitalize=, dégâts :</gametext>
         <stat Name="QuillDamage"/>
       </p>
     </description>
@@ -1084,18 +1084,18 @@
   </ability>
   <ability Command="CommandSting">
     <description>
-      <p>Vous frappez avec votre piqûre, automatiquement frappant, pénétrant, et appliquant votre <stat Name="VenomType"/> venin.</p>
+      <p>Vous frappez avec votre dard : le coup touche, pénètre et injecte automatiquement votre venin <stat Name="VenomType"/>.</p>
       <br/>
-      <statline Name="StingerPen" DisplayName="Pénétration du piquet"/>
-      <statline Name="StingerDamage" DisplayName="Dégâts du piquet"/>
+      <statline Name="StingerPen" DisplayName="Pénétration du dard"/>
+      <statline Name="StingerDamage" DisplayName="Dégâts du dard"/>
       <switch Name="VenomType">
-        <case Value="paralyzing">
+        <case Value="paralysant">
           <p>Le venin paralyse les adversaires pendant <stat Name="Duration"/>.</p>
         </case>
-        <case Value="confusing">
-          <p>Le venin confond les adversaires pendant <stat Name="Duration"/>.</p>
+        <case Value="de confusion">
+          <p>Le venin plonge les adversaires dans la confusion pendant <stat Name="Duration"/>.</p>
         </case>
-        <case Value="poisonous">
+        <case Value="empoisonné">
           <p>Le venin empoisonne les adversaires pendant <stat Name="Duration"/>.</p>
         </case>
       </switch>

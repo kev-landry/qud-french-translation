@@ -33,6 +33,8 @@
     "=subject.Does:ne pas pouvoir= for =subject.The.name= cannot. A bare number takes",
     "its noun, which then agrees: =amount.things:dégât= for =amount= damage. A name takes",
     "the article that English leaves out: =faction.the.name|de= for =faction.name= chapter.",
+    "A thing is named again after \"dans\", which takes no pronoun: dans =pool.the.name=",
+    "for enter =pool.them=.",
     "",
     "A key matches the end of the token name, with or without a capital initial:",
     "\"does\" matches =subject.Does:...= and =does:...=, \"it.does\" matches",
@@ -76,6 +78,7 @@
     ["={x}.It.does:*=", "={x}.Does:*="],
     ["={x}.a.number=", "={x}.things:*="],
     ["={x}=", "={x}.things:*="],
-    ["={x}.name=", "={x}.the.name="]
+    ["={x}.name=", "={x}.the.name="],
+    ["={x}.them=", "={x}.the.name="]
   ]
 }

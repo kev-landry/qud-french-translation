@@ -2,7 +2,7 @@
 <quests Lang="fr" Encoding="utf-8">
   <quest ID="What's Eating the Watervine?" Name="Qu’est-ce qui dévore la vigne d’eau ?" Accomplishment="Vous avez élucidé le mystère des vignes d’eau rongées et averti les villageois de Joppa de la menace du Girsh." Hagiograph="Au mois de =month= de l’an =year=, =name= passa sous les arches chromées, repoussa la horde de girshlins et sauva les récoltes dépérissantes." Gospel="Lors de la sanglante bataille de Red Rock, =name= affronta les forces réunies des girshlins et des babouins pour libérer les villageois de Joppa. En l’honneur de =player.t's=, ils =spice:history.gospels.Celebration.LateSultanate.!random=.">
     <step ID="Travel to Red Rock" Name="Voyager jusqu’à Red Rock">
-      <text>Voyagez deux parasangs au nord de Joppa jusqu’à Red Rock.</text>
+      <text>Voyagez deux parasanges au nord de Joppa jusqu’à Red Rock.</text>
     </step>
     <step ID="Find the Vermin" Name="Trouver les nuisibles">
       <text>Trouvez les créatures qui mangent la vigne d’eau de Joppa.</text>

@@ -56,7 +56,7 @@
   <faction Name="Barathrumites" DisplayName="Barathrumites" FormatWithArticle="true">
     <ranks>
       <rank Name="apprentice" DisplayName="apprenti"/>
-      <rank Name="journeyfriend" DisplayName="compagnon"/>
+      <rank Name="journeyfriend" DisplayName="ami de route"/>
       <rank Name="disciple" DisplayName="disciple"/>
       <rank Name="meyvn" DisplayName="meyvn"/>
     </ranks>

@@ -158,6 +158,32 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
+        /// The name of a mixed liquid: "salé" + "eau" gives "eau salée", "sanglant" +
+        /// "saumâtre" + "eau" gives "eau saumâtre sanglante".
+        /// </summary>
+        public static string LiquidName(IList<string> adjectives, string noun, FrenchLexicon lexicon)
+        {
+            if (adjectives.Count == 0) return noun;
+            FrenchGender gender;
+            bool plural;
+            FrenchGrammar.GenderAndNumber(noun, lexicon, out gender, out plural);
+            List<Part> parts = new List<Part>();
+            foreach (string adjective in adjectives) parts.Add(new Part(adjective, LastAdjective));
+            parts.Add(new Part(noun, 0));
+            return Compose(parts, null, gender, plural, lexicon);
+        }
+
+        /// <summary>
+        /// A clause that starts with "de", a word of its own in the data of the object:
+        /// "de eau salée" gives "d’eau salée", "de le vin" gives "du vin".
+        /// </summary>
+        public static string ContractClause(string clause, FrenchLexicon lexicon)
+        {
+            return clause.StartsWith("de ", StringComparison.Ordinal) && clause.Length > 3
+                ? FrenchGrammar.De(clause.Substring(3), lexicon) : clause;
+        }
+
+        /// <summary>
         /// The word of <paramref name="name"/> that gives its gender: the first one that
         /// is not an adjective placed before the noun ("petite caisse" gives "caisse").
         /// </summary>

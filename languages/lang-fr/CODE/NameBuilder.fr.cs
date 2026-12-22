@@ -78,6 +78,7 @@ namespace LanguagesOfQudFrench
                         text = FrenchInflection.AgreePhrase(text, gender, plural, FrenchGrammarData.Lexicon);
                     }
                 }
+                if (order > 0) text = FrenchNames.ContractClause(text, FrenchGrammarData.Lexicon);
                 if (text.Length > 0) parts.Add(new FrenchNames.Part(text, order, honorifics.Contains(key)));
             }
             return FrenchNames.Compose(parts, Color, gender, plural, FrenchGrammarData.Lexicon);

@@ -272,9 +272,9 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Phasing" DisplayName="Phasing" BearerDescription="ceux qui passent">
+    <mutation Name="Phasing" DisplayName="Déphasage" BearerDescription="ceux qui se déphasent">
       <description>
-        <p>Vous pouvez passer par des objets solides pendant de courtes périodes.</p>
+        <p>Vous pouvez traverser les objets solides pendant de courts moments.</p>
       </description>
       <leveltext>
         <statline Name="Duration" DisplayName="Durée"/>
@@ -396,54 +396,54 @@
         <p>+300 réputation avec {{w|arachnides}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Stinger (Confusing Venom)" DisplayName="Dard (Venin Confus)" BearerDescription="ceux qui possèdent des dards empoisonnés par un venin confus">
+    <mutation Name="Stinger (Confusing Venom)" DisplayName="Dard (venin de confusion)" BearerDescription="ceux dont le dard porte un venin de confusion">
       <description>
-        <p>Vous portez une queue avec un piquet qui délivre <stat Name="VenomType"/> du venin à vos ennemis.</p>
+        <p>Vous avez une queue terminée par un dard qui injecte à vos ennemis un venin <stat Name="VenomType"/>.</p>
       </description>
       <leveltext>
-        <p>20% de chance sur l’attaque à corps à corps pour piquer votre adversaire (<gametext>=pv=<stat Name="StingerPen"/> =damage=<stat Name="StingerDamage"/>
+        <p>À chaque attaque de mêlée, 20% de chances de piquer votre adversaire (<gametext>=pv=<stat Name="StingerPen"/> =damage=<stat Name="StingerDamage"/>
           </gametext>)</p>
-        <p>Le piquet est une lame longue et ne peut pénétrer qu’une seule fois.</p>
-        <p>Toujours piquer lors d’une charge ou d’un coup de taille.</p>
-        <p>Stinger applique du venin sur les dégâts (seulement 20% de chance si Stinger est votre arme principale).</p>
-        <p>Peut utiliser la capacité de Sting activée pour frapper avec votre piquet et frapper automatiquement et pénétrer.</p>
-        <statline Name="Cooldown" DisplayName="Temps de recharge de Dard"/>
-        <p>Venom trouble les adversaires pour <stat Name="Duration"/>
+        <p>Le dard est une lame longue et ne peut pénétrer qu’une seule fois.</p>
+        <p>Pique toujours lors d’une charge ou d’une fente.</p>
+        <p>Le dard injecte son venin quand il inflige des dégâts (20% de chances seulement si le dard est votre arme principale).</p>
+        <p>La capacité Piquer frappe avec votre dard : le coup touche et pénètre automatiquement.</p>
+        <statline Name="Cooldown" DisplayName="Temps de recharge de Piquer"/>
+        <p>Le venin plonge les adversaires dans la confusion pendant <stat Name="Duration"/>
         </p>
-        <p>+200 réputation avec {{w|arachnides et arachnides}}</p>
+        <p>+200 de réputation auprès des {{w|arachnides}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Stinger (Paralyzing Venom)" DisplayName="Piquet paralysant" BearerDescription="ceux qui possèdent des piquets aux pointes de venin paralysant">
+    <mutation Name="Stinger (Paralyzing Venom)" DisplayName="Dard (venin paralysant)" BearerDescription="ceux dont le dard porte un venin paralysant">
       <description>
-        <p>Vous portez une queue avec un piquet qui délivre <stat Name="VenomType"/> du venin à vos ennemis.</p>
+        <p>Vous avez une queue terminée par un dard qui injecte à vos ennemis un venin <stat Name="VenomType"/>.</p>
       </description>
       <leveltext>
-        <p>20% de chance sur l’attaque à corps à corps pour piquer votre adversaire (<gametext>=pv=<stat Name="StingerPen"/> =damage=<stat Name="StingerDamage"/>
+        <p>À chaque attaque de mêlée, 20% de chances de piquer votre adversaire (<gametext>=pv=<stat Name="StingerPen"/> =damage=<stat Name="StingerDamage"/>
           </gametext>)</p>
-        <p>Le piquet est une lame longue et ne peut pénétrer qu’une seule fois.</p>
-        <p>Toujours piquer lors d’une charge ou d’un coup de taille.</p>
-        <p>Stinger applique du venin sur les dégâts (seulement 20% de chance si Stinger est votre arme principale).</p>
-        <p>Peut utiliser la capacité de Sting activée pour frapper avec votre piquet et frapper automatiquement et pénétrer.</p>
-        <statline Name="Cooldown" DisplayName="Temps de recharge de Dard"/>
-        <p>Venom paralyse les adversaires pendant <stat Name="Duration"/>
+        <p>Le dard est une lame longue et ne peut pénétrer qu’une seule fois.</p>
+        <p>Pique toujours lors d’une charge ou d’une fente.</p>
+        <p>Le dard injecte son venin quand il inflige des dégâts (20% de chances seulement si le dard est votre arme principale).</p>
+        <p>La capacité Piquer frappe avec votre dard : le coup touche et pénètre automatiquement.</p>
+        <statline Name="Cooldown" DisplayName="Temps de recharge de Piquer"/>
+        <p>Le venin paralyse les adversaires pendant <stat Name="Duration"/>
         </p>
-        <p>+200 réputation avec {{w|arachnides et arachnides}}</p>
+        <p>+200 de réputation auprès des {{w|arachnides}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Stinger (Poisoning Venom)" DisplayName="Stinger (Venin empoisonnant)" BearerDescription="ceux qui possèdent des piquets recouverts de venin empoisonnant">
+    <mutation Name="Stinger (Poisoning Venom)" DisplayName="Dard (venin empoisonné)" BearerDescription="ceux dont le dard porte un venin empoisonné">
       <description>
-        <p>Vous portez une queue avec un piquet qui délivre <stat Name="VenomType"/> du venin à vos ennemis.</p>
+        <p>Vous avez une queue terminée par un dard qui injecte à vos ennemis un venin <stat Name="VenomType"/>.</p>
       </description>
       <leveltext>
-        <p>20% de chance sur l’attaque à corps à corps pour piquer votre adversaire <gametext>(=pv=<stat Name="StingerPen"/> =damage=<stat Name="StingerDamage"/>
+        <p>À chaque attaque de mêlée, 20% de chances de piquer votre adversaire <gametext>(=pv=<stat Name="StingerPen"/> =damage=<stat Name="StingerDamage"/>
           </gametext>)</p>
-        <p>Le piquet est une lame longue et ne peut pénétrer qu’une seule fois.</p>
-        <p>Toujours piquer lors d’une charge ou d’un coup de taille.</p>
-        <p>Stinger applique du venin sur les dégâts (seulement 20% de chance si Stinger est votre arme principale).</p>
-        <p>Peut utiliser la capacité de Sting activée pour frapper avec votre piquet et frapper automatiquement et pénétrer.</p>
-        <statline Name="Cooldown" DisplayName="Temps de recharge de Dard"/>
-        <p>Le venin empoisonne les adversaires pendant <stat Name="Duration"/> (augmentation du dommage <stat Name="PoisonDamage"/>)</p>
-        <p>+200 réputation avec {{w|arachnides et arachnides}}</p>
+        <p>Le dard est une lame longue et ne peut pénétrer qu’une seule fois.</p>
+        <p>Pique toujours lors d’une charge ou d’une fente.</p>
+        <p>Le dard injecte son venin quand il inflige des dégâts (20% de chances seulement si le dard est votre arme principale).</p>
+        <p>La capacité Piquer frappe avec votre dard : le coup touche et pénètre automatiquement.</p>
+        <statline Name="Cooldown" DisplayName="Temps de recharge de Piquer"/>
+        <p>Le venin empoisonne les adversaires pendant <stat Name="Duration"/> (incrément de dégâts : <stat Name="PoisonDamage"/>)</p>
+        <p>+200 de réputation auprès des {{w|arachnides}}</p>
       </leveltext>
     </mutation>
     <mutation Name="Thick Fur" DisplayName="Fourrure épaisse" BearerDescription="le fourré épais">

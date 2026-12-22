@@ -33,6 +33,7 @@ Stilt*, *[swimming]*. `CODE/NameBuilder.fr.cs` puts these parts in French order,
 | `aiguisé` + `gravé` + `dague` | dague gravée aiguisée |
 | `petit` + `caisse` | petite caisse |
 | `vieux` + `automate` | vieil automate |
+| `salé` + `eau` (a mixed liquid, `Liquids.fr.xml`) | eau salée |
 | `Gardien` + `Yrame` (`Honorifics`) | Gardien Yrame |
 | `l’Ancien` + `Irudad` (`Honorifics`) | Irudad l’Ancien |
 
@@ -40,6 +41,8 @@ Stilt*, *[swimming]*. `CODE/NameBuilder.fr.cs` puts these parts in French order,
   it agree, up to the first preposition: `couvert de sang` gives *couverte de sang*. A
   word that is not an adjective needs a preposition: `à filtres`, not `filtres`.
 - An adjective goes after the noun unless `GRAMMAR/adjectives-before-noun.tsv` lists it.
+- The `NamePreposition` of a liquid is `de`: the mod contracts it with the name of the
+  liquid (*mare d’eau salée*).
 - An honorific goes before the name, or after it when it starts with an article.
 - The adjectives and titles that the game writes in its code, out of reach of the tables,
   are in `GRAMMAR/english-name-parts.tsv`; its tags are rules of the `NameTag` route

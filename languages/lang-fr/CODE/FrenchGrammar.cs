@@ -239,7 +239,8 @@ namespace LanguagesOfQudFrench
             return gender;
         }
 
-        private static void GenderAndNumber(string phrase, FrenchLexicon lexicon, out FrenchGender gender, out bool plural)
+        /// <summary>The gender and number that the lexicon gives for the noun of a phrase, else masculine singular.</summary>
+        public static void GenderAndNumber(string phrase, FrenchLexicon lexicon, out FrenchGender gender, out bool plural)
         {
             gender = FrenchGender.Masculine;
             plural = false;

@@ -225,3 +225,55 @@ Description	{{rules|Cet implant costs un fewer license point than usual to insta
 Description	{{rules|Ces gants weigh deux pounds less than usual.}}	{{rules|Poids inférieur à la normale : deux livres de moins.}}	note-weight	code:NoteReducedWeight.cs:23
 Description	{{rules|Cette armure has +1 to son dodge value.}}	{{rules|Valeur améliorée : +1 à l’esquive.}}	note-value	code:NoteImprovedDodgeValue.cs:23
 Description	{{rules|Cette armure has -1 to son speed penalty.}}	{{rules|Valeur améliorée : -1 au malus de vitesse.}}	note-value	code:NoteImprovedSpeedPenalty.cs:23
+
+# --- Seen on 2026-12-22: water ritual, trade, zealot, statues
+Popup	Rheasaida Saphakenah shares the location of le Nœud de Qarchepad.	Rheasaida Saphakenah vous indique l’emplacement du Nœud de Qarchepad.	share-place	code:WaterRitualBuySecret.cs:71
+Popup	Rheasaida Saphakenah shares the location of Le Qarchepad Le Nœud.	Rheasaida Saphakenah vous indique l’emplacement de Le Qarchepad Le Nœud.	share-place	log:2026-12-22
+Popup	Mehmet shares a recipe with you.	Mehmet vous confie une recette.	share-recipe	code:WaterRitualBuySecret.cs:51
+Popup	Mehmet shares the recipe for {{W|Ragoût de Joppa}}!	Mehmet vous confie une recette : {{W|Ragoût de Joppa}} !	share-recipe-name	code:WaterRitualCookingRecipe.cs:122
+Popup	Mehmet shares some gossip with you.\n\n"On dit que les antilopes chantent."	Mehmet vous confie une rumeur.\n\n"On dit que les antilopes chantent."	share-gossip	code:WaterRitualBuySecret.cs:56
+Popup	Mehmet shares some gossip with you.	Mehmet vous confie une rumeur.	share-gossip	code:WaterRitualBuySecret.cs:56
+Popup	Mehmet shares an event from the life of a sultan with you.\n\n"Resheph prit une ville."	Mehmet vous raconte un épisode de la vie d’un sultan.\n\n"Resheph prit une ville."	share-sultan	code:WaterRitualBuySecret.cs:77
+MessageLog	The zealot yells {{W|'Make an offering at the Argent Well! Pay homage to your Fathers!'}}	Le zélote hurle : {{W|« Faites offrande au Puits d’Argent ! Rendez hommage à vos Pères ! »}}	zealot-yells	log:2026-12-22
+MessageLog	The zealot yells {{W|'Cast down your artifacts! You are not worthy of their make!'}}	Le zélote hurle : {{W|« Jetez à terre vos artefacts ! Vous n’êtes pas dignes de leur facture ! »}}	zealot-yells	log:2026-12-22
+MessageLog	The zealot yells {{W|'Piety compels you to deliver your sacred relics to the priests in the cathedral! Cleanse them of your filth!'}}	Le zélote hurle : {{W|« La piété vous commande de remettre vos reliques sacrées aux prêtres de la cathédrale ! Purifiez-les de votre souillure ! »}}	zealot-yells	log:2026-12-22
+MessageLog	The zealot yells {{W|'The Machine commands that you exorcise robots and bring their sacred husks here!'}}	Le zélote hurle : {{W|« La Machine ordonne que vous exorcisiez les robots et rapportiez ici leurs dépouilles sacrées ! »}}	zealot-yells	code:SixDayZealot.cs:60
+MessageLog	The zealot mumbles inaudibly, encased in ice.	Le zélote marmonne, inaudible, dans sa gangue de glace.	zealot-frozen	code:SixDayZealot.cs:41
+ParticleText	{{W|Cast down your artifacts! You are not worthy of their make!}}	{{W|Jetez à terre vos artefacts ! Vous n’êtes pas dignes de leur facture !}}	zealot-floating	code:SixDayZealot.cs:63
+ParticleText	&W!	&W!	-	code:constructed
+PopupOption	Look	Regarder	trade-action	log:2026-12-22
+PopupOption	Add to trade	Ajouter à l’échange	trade-action	log:2026-12-22
+PopupOption	regarder	regarder	-	log:2026-12-22
+ChoiceTag	{{K|[begin water ritual; {{r|1}} dram of huile]}}	{{K|[commencer le rituel de l’eau ; {{r|1}} dram d’huile]}}	choice-water-ritual	screen:2026-12-22
+ChoiceTag	{{g|[begin water ritual; {{C|1}} dram of {{B|eau douce}}]}}	{{g|[commencer le rituel de l’eau ; {{C|1}} dram d’{{B|eau douce}}]}}	choice-water-ritual	code:WaterRitualBegin.cs:52
+ChoiceTag	{{R|[Fight]}}	{{R|[Combattre]}}	choice-label	code:StartFight.cs:20
+ChoiceTag	{{W|[Accept Quest - level-based reward]}}	{{W|[Accepter la quête - récompense selon le niveau]}}	choice-label	code:QuestHandler.cs:79
+ChoiceTag	{{g|[learn to cook {{W|Ragoût de Joppa}}: {{C|-50}} reputation]}}	{{g|[apprendre une recette, {{W|Ragoût de Joppa}} : {{C|-50}} de réputation]}}	choice-learn-recipe	code:WaterRitualCookingRecipe.cs:130
+ChoiceTag	{{g|[gain {{C|70}} {{W|skill points}}: {{C|-50}} reputation]}}	{{g|[obtenir {{C|70}} {{W|points de compétence}} : {{C|-50}} de réputation]}}	choice-skill-points	code:WaterRitualSkillPoint.cs:41
+ChoiceTag	{{g|[gain {{M|Carapace}}: {{C|-100}} reputation]}}	{{g|[obtenir {{M|Carapace}} : {{C|-100}} de réputation]}}	choice-gain	code:WaterRitualGainMutation.cs:87
+ChoiceTag	{{g|[become infected with croûte luisante: {{C|-100}} reputation]}}	{{g|[contracter une infection, croûte luisante : {{C|-100}} de réputation]}}	choice-infection	code:WaterRitualFungusColonize.cs:51
+ChoiceTag	{{g|[{{C|-50}} reputation]}}	{{g|[{{C|-50}} de réputation]}}	choice-reputation	code:WaterRitualBuySecret.cs:114
+ChoiceTag	{{C|[Loved by les Barathrumites]}}	{{C|[amour des Barathrumites]}}	choice-feeling	code:RequireReputation.cs:68
+ChoiceTag	{{g|[commercer]}}	{{g|[commercer]}}	-	screen:2026-12-22
+Dialogue	{{y|Your reputation with {{C|les Mécanimistes}} is {{C|100}}.\nRheasaida Saphakenah can award an additional {{C|100}} reputation.}}	{{y|Votre réputation auprès {{C|des Mécanimistes}} est de {{C|100}}.\nRheasaida Saphakenah peut encore vous accorder {{C|100}} de réputation.}}	ritual-reputation	code:WaterRitual.cs:75
+Statue	stone statue of Ataramern	statue de pierre d’Ataramern	statue-name	screen:2026-12-22
+Statue	marble statue of un fouilleur	statue de marbre d’un fouilleur	statue-name	code:RandomStatue.cs:47
+Statue	wood carving of Mehmet	sculpture de bois de Mehmet	statue-name	code:RandomStatue.cs:43
+Statue	This statue worked from stone intricately depicts Ataramern:	Cette statue de pierre représente Ataramern dans les moindres détails :	statue-description	log:2026-12-22
+Statue	This carving worked from wood intricately depicts un fouilleur:	Cette sculpture de bois représente un fouilleur dans les moindres détails :	statue-description	code:RandomStatue.cs:55
+ScreenTitle	TRADE	ÉCHANGE	screen-trade	screen:2026-12-22
+Ability	Tinker Turret  [3 remaining]	Bricoler une tourelle [reste 3]	ability-turret	code:TurretTinker.cs:225
+Ability	Clone [2 left]	Cloner [reste 2]	ability-clone	code:Cloneling.cs:164
+Ability	Lay Mine [fragmentation mk II]	Poser une mine [fragmentation mk II]	ability-mine	code:Miner.cs:202
+Ability	You can use this ability to choose an object to interact with telekinetically. You can also use telekinesis directly by interacting with an object via Look or Interact Nearby.\n\nWhen moving things telekinetically, "move" or "pull" indicates moving something gently, with as little force as needed, minimizing any injuries or damage from accidents. "Hurl" indicates moving something with maximum possible force.	Choisissez un objet à manipuler par télékinésie. Vous pouvez aussi vous en servir directement sur un objet, en le regardant ou en interagissant avec ce qui est à proximité.\n\n« Déplacer » ou « tirer » bouge l’objet en douceur, avec aussi peu de force que possible, pour limiter les blessures et les dégâts accidentels. « Projeter » le bouge avec toute la force possible.	ability-telekinesis	code:Telekinesis.cs:368
+Ability	Normally, one uses one's telekinesis to augment throwing. Toggle this ability to control this behavior.	D’ordinaire, la télékinésie renforce vos lancers. Cette capacité active ou désactive cet effet.	ability-telekinetic-throwing	code:Telekinesis.cs:369
+Ability	Prowl	Rôder	ability	screen:2026-12-22
+Ability	En Garde!	En garde !	ability	code:LongBladesDeathblow.cs:19
+Ability	Déluge de coups	Déluge de coups	-	code:Multiweapon_Flurry.cs:1
+MessageLog	You rifle through les déchets, and find un tuyau de cuivre.	Vous fouillez les déchets et trouvez un tuyau de cuivre.	rifle-find	code:Garbage.cs:190
+MessageLog	{{K|You rifle through les déchets au nord, but you find nothing.}}	{{K|Vous fouillez les déchets au nord sans rien trouver.}}	rifle-nothing	code:Garbage.cs:213
+MessageLog	Somebody rifles through les déchets.	Quelqu’un fouille les déchets.	rifle-somebody	code:Garbage.cs:222
+MessageLog	Somebody rifles through les déchets to their ouest.	Quelqu’un fouille les déchets à l’ouest.	rifle-somebody	code:Garbage.cs:222
+MessageLog	Le {{B|{{B|mouillé}} ramasseur mécanimiste}} rifles through le {{B|{{B|mouillé}} déchets}}.	Le {{B|{{B|mouillé}} ramasseur mécanimiste}} fouille le {{B|{{B|mouillé}} déchets}}.	rifle	log:2026-12-22
+Popup	Rifling through les déchets, vous piece together clues and determine the location of:\n\nun repaire	En fouillant les déchets, vous recoupez des indices et découvrez l’emplacement de ceci :\n\nun repaire	rifle-place	code:Garbage.cs:157
+Popup	Rifling through les déchets, you piece together clues and arrive at the following conclusion:\n\nJoppa est un village.	En fouillant les déchets, vous recoupez des indices et arrivez à cette conclusion :\n\nJoppa est un village.	rifle-conclusion	code:Garbage.cs:162

@@ -51,7 +51,7 @@ BOOLEAN = {"true", "false"}
 # Post-processors that only exist in French (VariableReplacers.fr.cs): a translation
 # may add one of them to a token, as in =object.the.name|de=. Two on the same token
 # would apply one after the other ("à du fouilleur") and are reported.
-FRENCH_POSTPROCESSORS = re.compile(r"\|(?:le|de|au|bodypart)(?=[|=])")
+FRENCH_POSTPROCESSORS = re.compile(r"\|(?:le|de|au|bodypart|category)(?=[|=])")
 # Capitals of titles follow other rules in French ("Activate Force Bracelet", « Activer
 # le bracelet »), and an article must be in lower case to be contracted
 # ("=note.text|initLowerIfArticle|de="): left out of the comparison on both sides.

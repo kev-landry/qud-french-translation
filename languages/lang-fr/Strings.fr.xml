@@ -425,7 +425,7 @@
   <string Context="Character Status Screen Tab Name (Long)" ID="Tinkering">Bricolage</string>
   <string Context="TinkeringStatusScreen SwitchToMods" ID="{{hotkey||[=commandKey:Toggle|strip=]}} switch to modifications">{{hotkey||[=commandKey:Toggle|strip=]}} passer aux modifications</string>
   <string Context="TinkeringStatusScreen SwitchToBuild" ID="{{hotkey||[=commandKey:Toggle|strip=]}} switch to build">{{hotkey||[=commandKey:Toggle|strip=]}} passer à la construction</string>
-  <string Context="TradeLine Category and Collapse" ID="=collapsed.collapsed= =category=">=collapsed.collapsed= =category=</string>
+  <string Context="TradeLine Category and Collapse" ID="=collapsed.collapsed= =category=">=collapsed.collapsed= =category|category=</string>
   <string Context="TradeWindow left column item" ID="=item.long=">=item.long=</string>
   <string Context="TradeWindow right column weight" ID="[{{K|=weight= lbs.}}]">[{{K|=weight= lb}}]</string>
   <string Context="TradeWindow right column value" ID="[=value:0.00|tradeColor#item=]">[=value:0.00|tradeColor#item=]</string>
@@ -1104,10 +1104,10 @@
   <string Context="direction.description (?)" ID="somewhere">quelque part</string>
   <string Context="direction.description (compass)" ID="to the =dir.direction.expanded=">=dir.direction.expanded|le|au=</string>
   <string Context="direction.description.player" ID="=dir.to.the.direction=">=dir.to.the.direction=</string>
-  <string Context="direction.description.actor (D)" ID="below =subject.them=">ci-dessous =subject.them=</string>
-  <string Context="direction.description.actor (U)" ID="above =subject.them=">au-dessus =subject.them=</string>
-  <string Context="direction.description.actor (.)" ID="near =subject.them=">près =subject.them=</string>
-  <string Context="direction.description.actor (compass)" ID="to =subject.its= =dir.direction.expanded=">à =subject.its= =dir.direction.expanded=</string>
+  <string Context="direction.description.actor (D)" ID="below =subject.them=">sous =subject.them=</string>
+  <string Context="direction.description.actor (U)" ID="above =subject.them=">au-dessus de =subject.them=</string>
+  <string Context="direction.description.actor (.)" ID="near =subject.them=">près de =subject.them=</string>
+  <string Context="direction.description.actor (compass)" ID="to =subject.its= =dir.direction.expanded=">à =subject.its:m= =dir.direction.expanded=</string>
   <string Context="direction.description.incoming (D)" ID="from below">d’en bas</string>
   <string Context="direction.description.incoming (U)" ID="from above">d’en haut</string>
   <string Context="direction.description.incoming (.)" ID="from nearby">de près</string>
@@ -1231,7 +1231,7 @@
   <string Context="XRLUITradeUI WillNot Until Pay None" ID="=trader.T= will not trade with you until you pay =trader.them= the {{C|=owed=}} =owed.pluralize:dram= of {{B|fresh water}} you owe =trader.them=.">=trader.T= refusera de commercer avec vous tant que vous n’aurez pas versé à =trader.them= les {{C|=owed=}} =owed.pluralize:dram= d’{{B|eau douce}} que vous devez à =trader.them=.</string>
   <string Context="XRLUITradeUI WillNot Until Pay Some" ID="=trader.T= will not trade with you until you pay =trader.them= the {{C|=owed=}} =owed.pluralize:dram= of {{B|fresh water}} you owe =trader.them=. Do you want to give =trader.them= your {{C|=available=}} =available.pluralize:dram= now?">=trader.T= refusera de commercer avec vous tant que vous n’aurez pas versé à =trader.them= les {{C|=owed=}} =owed.pluralize:dram= d’{{B|eau douce}} que vous devez à =trader.them=. Voulez-vous donner à =trader.them= vos {{C|=available=}} =available.pluralize:dram= maintenant ?</string>
   <string Context="XRLUITradeUI WillNot Until Pay All" ID="=trader.T= will not trade with you until you pay =trader.them= the {{C|=owed=}} =owed.pluralize:dram= of {{B|fresh water}} you owe =trader.them=. Do you want to give it to =trader.them= now?">=trader.T= refusera de commercer avec vous tant que vous n’aurez pas versé à =trader.them= les {{C|=owed=}} =owed.pluralize:dram= d’{{B|eau douce}} que vous devez à =trader.them=. Voulez-vous les donner à =trader.them= maintenant ?</string>
-  <string Context="XRLUITradeUI nothing to trade popup" ID="=subject.Does:have|strip= nothing to trade.">=subject.Does:avoir|strip= rien à échanger.</string>
+  <string Context="XRLUITradeUI nothing to trade popup" ID="=subject.Does:have|strip= nothing to trade.">=subject.Does:n’avoir rien|strip= à échanger.</string>
   <string Context="XRLUITradeUI AddRemove" ID="[{{W|=commandKey:CmdTradeAdd=}}/{{W|=commandKey:CmdTradeRemove=}} Add/Remove]">[{{W|=commandKey:CmdTradeAdd=}}/{{W|=commandKey:CmdTradeRemove=}} Ajouter/retirer]</string>
   <string Context="XRLUITradeUI Offer" ID="[{{W|=commandKey:CmdTradeOffer=}} Offer]">[{{W|=commandKey:CmdTradeOffer=}} Proposer]</string>
   <string Context="TradeUI Name of target inventory - Trader's Inventory" ID="[ =subject.the.name's:withTitles|color:W= inventory ]">[ inventaire : =subject.the.name's:withTitles|color:W= ]</string>
@@ -1242,7 +1242,7 @@
   <string Context="TradeUI ConsoleUI SelectedItemInfo Weight and Price" ID="{{K|=weight=#}} {{=color=|$}}{{C|=price=}}">{{K|=weight=#}} {{=color=|$}}{{C|=price=}}</string>
   <string Context="TradeUI ConsoleUI WeightOnly" ID="=weight=#">=weight=#</string>
   <string Context="TradeUI ConsoleUI SelectedItemInfo RightPrice" ID="{{=color=|$}}{{c|=price=}}">{{=color=|$}}{{c|=price=}}</string>
-  <string Context="TradeUI ConsoleUI CategoryName" ID="[{{y|=category=}}]">[{{y|=category=}}]</string>
+  <string Context="TradeUI ConsoleUI CategoryName" ID="[{{y|=category=}}]">[{{y|=category|category=}}]</string>
   <string Context="TradeUI ConsoleUI SelectedItemInfo RightPrice" ID="{{=color=|$}}{{C|=price=}}">{{=color=|$}}{{C|=price=}}</string>
   <string Context="XRLUITradeUI Inventory" ID="[ {{W|Your inventory}} ]">[ {{W|Votre inventaire}} ]</string>
   <string Context="XRLUITradeUI Owned By Someone" ID="{{R|[ owned by someone else ]}}">{{R|[ propriété de quelqu’un d’autre ]}}</string>
@@ -2482,10 +2482,10 @@
   <string Context="Tutorial Death" ID="Oh, you died. That's okay. It's a very common occurance in the world of Qud.&#10;&#10;Because the tutorial drops you off in Classic mode with permadeath, your character is wiped when you die.&#10;&#10;The good news is: you get to make a whole new character! Now with a little more knowledge than you had before." Value="Oh, vous êtes mort. Ce n’est pas grave. C’est un événement très courant dans le monde de Qud.&#10;&#10;Comme le tutoriel vous dépose en mode Classique avec la mort permanente, votre personnage est effacé quand vous mourez.&#10;&#10;La bonne nouvelle, c’est que vous pouvez créer un tout nouveau personnage ! Cette fois avec un peu plus de connaissances qu’avant."/>
   <string Context="Tutorial Death" ID="Next time, if you want a more forgiving mode of play, try Roleplay, which lets you checkpoint at settlements.&#10;&#10;Or try Wander mode, where most creatures are neutral to you and you gain experience via discovery instead of killing.&#10;&#10;Or keep playing Classic if the challenge appeals to you and you'd like to explore a breadth of character types." Value="La prochaine fois, si vous voulez un mode de jeu plus indulgent, essayez Jeu de rôle, qui vous permet de sauvegarder vos progrès aux colonies.&#10;&#10;Ou essayez le mode Randonnée, où la plupart des créatures vous sont neutres et où vous gagnez de l’expérience par la découverte plutôt qu’en tuant.&#10;&#10;Ou continuez à jouer en Classique si le défi vous plaît et que vous souhaitez explorer un large éventail de types de personnages."/>
   <string Context="Tutorial Death" ID="Whatever you choose next, feel free to return to the tutorial if you need a refresher.&#10;&#10;Live and drink, friend!" Value="Quoi que vous choisissiez ensuite, n’hésitez pas à revenir au tutoriel si vous avez besoin d’un rafraîchissement. Vivez et buvez, ami !"/>
-  <string Context="ConfirmMoveInto LiquidPool Up or Down" ID="There =pool.is= a dangerous-looking =pool.short= that way. Do you want to go =direction.toward= and start swimming?">Il y =pool.is= un bassin dangereux =pool.short= par là. Voulez-vous aller =direction.toward= et commencer à nager ?</string>
-  <string Context="ConfirmMoveInto LiquidPool Up or Down" ID="There =pool.is= =pool.a.name= that way. Do you want to go =direction.toward= and start swimming?">Il y =pool.is= =pool.a.name= par là. Voulez-vous aller =direction.toward= et commencer à nager ?</string>
-  <string Context="ConfirmMoveInto LiquidPool" ID="There =pool.is= a dangerous-looking =pool.short= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.">Il y =pool.is= un bassin dangereux =pool.short= par là. Marchez =direction.expandedDirection= à nouveau pour entrer =pool.them= et commencez à nager.</string>
-  <string Context="ConfirmMoveInto LiquidPool" ID="There =pool.is= =pool.a.name= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.">Il y =pool.is= =pool.a.name= par là. Marchez =direction.expandedDirection= à nouveau pour entrer =pool.them= et commencez à nager.</string>
+  <string Context="ConfirmMoveInto LiquidPool Up or Down" ID="There =pool.is= a dangerous-looking =pool.short= that way. Do you want to go =direction.toward= and start swimming?">Par là, c’=pool.is= une =pool.short= d’aspect dangereux. Voulez-vous aller =direction.toward= et vous mettre à nager ?</string>
+  <string Context="ConfirmMoveInto LiquidPool Up or Down" ID="There =pool.is= =pool.a.name= that way. Do you want to go =direction.toward= and start swimming?">Par là, c’=pool.is= =pool.a.name=. Voulez-vous aller =direction.toward= et vous mettre à nager ?</string>
+  <string Context="ConfirmMoveInto LiquidPool" ID="There =pool.is= a dangerous-looking =pool.short= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.">Par là, c’=pool.is= une =pool.short= d’aspect dangereux. Avancez encore vers =direction.expandedDirection|le= pour entrer dans =pool.the.name= et vous mettre à nager.</string>
+  <string Context="ConfirmMoveInto LiquidPool" ID="There =pool.is= =pool.a.name= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.">Par là, c’=pool.is= =pool.a.name=. Avancez encore vers =direction.expandedDirection|le= pour entrer dans =pool.the.name= et vous mettre à nager.</string>
   <string Context="Describe Unequip Message" ID="=items.AndList:definiteArticles:asPossessed= =items.pluralize:was:were= unequipped.">=items.AndList:definiteArticles:asPossessed= =items.pluralize:a été retiré:ont été retirés= de votre équipement.</string>
   <string Context="GameObject GetDescriptiveCategory - not understood" ID="artifact">artefact</string>
   <string Context="GameObject GetDescriptiveCategory - creature" ID="creature">créature</string>
@@ -2601,7 +2601,7 @@
   <string Context="EskhindSonnetBook Scheme G Choice 1 Line 1" ID="However can I tell my aching heart">Mais je peux dire mon cœur douloureux</string>
   <string Context="EskhindSonnetBook Scheme G Choice 1 Line 2" ID="that our remaining years will be apart?">que nos années restantes seront séparées ?</string>
   <string Context="EskhindSonnetBook Scheme G Choice 2 Line 1" ID="Although I may succumb to nature's fang,">Bien que je puisse succomber aux dents de la nature,</string>
-  <string Context="EskhindSonnetBook Scheme G Choice 2 Line 2" ID="my heart needs more than one square parasang.">Mon cœur a besoin de plus d’un parasang carré.</string>
+  <string Context="EskhindSonnetBook Scheme G Choice 2 Line 2" ID="my heart needs more than one square parasang.">Mon cœur a besoin de plus d’une parasange carrée.</string>
   <string Context="EskhindSonnetBook Scheme G Choice 3 Line 1" ID="But I must leave you if you won't concede">Mais je dois te quitter si tu ne veux pas céder</string>
   <string Context="EskhindSonnetBook Scheme G Choice 3 Line 2" ID="that death will find me should I stay unfreed.">que la mort me trouvera si je reste non libéré.</string>
   <string Context="EskhindSonnetBook Scheme G Choice 4 Line 1" ID="Now knowing I must go and you must stay">Maintenant que je sais que je dois y aller et que tu dois rester</string>
@@ -2655,13 +2655,13 @@
   <string Context="ConversationScript PronounExchange (yours only)" ID="You give =subject.the.name= your =isNew.if:new :=pronouns.">Vous donnez =subject.the.name|au= vos =isNew.if:nouveaux :=pronoms.</string>
   <string Context="activated ability classes" ID="Abilities">Capacités</string>
   <string Context="activated ability classes" ID="Cybernetics">Cybernétique</string>
-  <string Context="activated ability classes" ID="Items">Articles</string>
+  <string Context="activated ability classes" ID="Items">Objets</string>
   <string Context="activated ability classes" ID="Maneuvers">Manœuvres</string>
   <string Context="activated ability classes" ID="Mental Mutations">Mutations mentales</string>
-  <string Context="activated ability classes" ID="Onboard Systems">Systèmes à bord</string>
+  <string Context="activated ability classes" ID="Onboard Systems">Systèmes embarqués</string>
   <string Context="activated ability classes" ID="Physical Mutations">Mutations physiques</string>
   <string Context="activated ability classes" ID="Skills">Compétences</string>
-  <string Context="activated ability classes" ID="Stances">Paroles</string>
+  <string Context="activated ability classes" ID="Stances">Postures</string>
   <string Context="activated ability classes" ID="Tinkering">Bricolage</string>
   <string Context="activated ability classes" ID="Tonics">Toniques</string>
   <string Context="activated ability classes" ID="Vehicle">Véhicule</string>
@@ -2680,11 +2680,11 @@
   <string Context="Combat Attacker Miss Message (with weapon)" ID="=subject.Does:miss= you with =subject.its.item#weapon=! [=hitResult= vs. =dv=]">=subject.Does:vous manquer= avec =subject.its.item#weapon= ! [=hitResult= contre =dv=]</string>
   <string Context="Combat Attacker Miss Message (no weapon)" ID="=subject.Does:miss= you! [=hitResult= vs. =dv=]">=subject.Does:manquer= son attaque contre vous ! [=hitResult= contre =dv=]</string>
   <string Context="CrypticParticleText" ID="{{c|'=CRYPTICWORD='}}">{{c|'=CRYPTICWORD='}}</string>
-  <string Context="Joppa Zealot Yells" ID="Who ventures into the Great Salt Desert, and nearer the Six Day Stilt?">Qui s’aventure dans le Grand Désert de Sel, et plus près du Stilt de Six Jours ?</string>
-  <string Context="Joppa Zealot Yells" ID="Hmm, what of your artifacts? Make an offering of them to Shekhinah at the Sacred Well.">Fais une offrande à Shekhinah au puits sacré.</string>
-  <string Context="Joppa Zealot Yells" ID="The beauty! My stomach is in stirs.">La beauté ! Mon estomac est en tumulte.</string>
-  <string Context="Joppa Zealot Yells" ID="Is it a dybbuk that possesses the robot? It should be sacred and still.">C’est un dybbuk qui possède le robot ? Il devrait être sacré et immobile.</string>
-  <string Context="Joppa Zealot Yell" ID="=subject.Does:yell:withTitles=, {{W|'=message='}}">=subject.Does:yell:withTitles=, {{W|'=message='}}</string>
+  <string Context="Joppa Zealot Yells" ID="Who ventures into the Great Salt Desert, and nearer the Six Day Stilt?">Qui s’aventure dans le Grand Désert de Sel, et plus près du Six Day Stilt ?</string>
+  <string Context="Joppa Zealot Yells" ID="Hmm, what of your artifacts? Make an offering of them to Shekhinah at the Sacred Well.">Hmm, et tes artefacts ? Fais-en l’offrande à Shekhinah, au Puits sacré.</string>
+  <string Context="Joppa Zealot Yells" ID="The beauty! My stomach is in stirs.">Quelle beauté ! J’en ai l’estomac tout retourné.</string>
+  <string Context="Joppa Zealot Yells" ID="Is it a dybbuk that possesses the robot? It should be sacred and still.">Est-ce un dybbuk qui possède ce robot ? Il devrait être sacré et immobile.</string>
+  <string Context="Joppa Zealot Yell" ID="=subject.Does:yell:withTitles=, {{W|'=message='}}">=subject.Does:crier:withTitles= : {{W|« =message= »}}</string>
   <string Context="Slumberling sleepy" ID="=subject.Does:lapse= back into hibernation.">=subject.Does:retomber= en hibernation.</string>
   <string Context="DelegateSpawner - Social Role (Display Name)" ID="delegate for =faction.the.name=">délégué =faction.the.name|de=</string>
   <string Context="XP Gain Message" ID="You gain =amount|color:C= XP!">Vous gagnez =amount|color:C= points d’expérience !</string>
@@ -2821,7 +2821,7 @@
   <string Context="CyberneticsSocialCoprocessor Tech-Scanning Status Name" ID="SocialCoprocessor">Le processeur social</string>
   <string Context="CyberneticsSocialCoprocessor GetCyberneticsBehaviorDescriptionEvent Description" ID="Whenever you perform the water ritual with a new creature, you gain an extra =repBonus= reputation. If you install this implant after you treat with a creature for the first time, you gain =repBonus= reputation the next time you treat with them.&#10;Reputation costs in the water ritual are reduced by =ritualCostReduction=%.&#10;You may Proselytize =proselytizeLimitBonus.things:additional creature=.&#10;Compute power on the local lattice increases this implant's effectiveness." Value="Chaque fois que vous effectuez le rituel de l’eau avec une nouvelle créature, vous gagnez un extra =repBonus=. Si vous installez cet implant après avoir traité une créature pour la première fois, vous gagnez =repBonus= de réputation la prochaine fois que vous traiterez avec elles.&#10;Les coûts de réputation dans le rituel de l’eau sont réduits de =ritualCostReduction=%.&#10;Vous pouvez prosélytiser =proselytizeLimitBonus.things:créature supplémentaire=.&#10;La puissance de calcul sur le réseau local augmente l’efficacité de cet implant."/>
   <string Context="Description Default Text" ID="A really ugly specimen.">Un spécimen vraiment laid.</string>
-  <string Context="Description Weight Text" ID="Weight: =weight= lbs.">Poids : =weight= kg.</string>
+  <string Context="Description Weight Text" ID="Weight: =weight= lbs.">Poids : =weight= lb</string>
   <string Context="Description Physical Feature" ID="=object.name=">=object.name=</string>
   <string Context="Description Equipped Item" ID="=object.name:withTitles=">=object.name:withTitles=</string>
   <string Context="Description LongDescription Gender" ID="Gender: =gender.name=">Sexe : =gender.name=</string>
@@ -2883,7 +2883,7 @@
   <string Context="door open reason" ID=" because you cannot figure out how" Value=" parce que vous ne pouvez pas comprendre comment"/>
   <string Context="EaterUrn engraving" ID="=spice:tombstones.urnIntroByFaction.$faction=&#10;&#10;&#10;=name=&#10;&#10;&#10;&quot;=shortMarkov=&quot;&#10;" Value="=spice:tombstones.urnIntroByFaction.$faction=&#10;&#10;&#10;=name=&#10;&#10;&#10;&quot;=shortMarkov=&quot;&#10;"/>
   <string Context="EaterUrn inscription finalize" ID="=engraving|urn=">=engraving|urn=</string>
-  <string Context="Rebekahs tombstone name" ID="Rebekah">Rébecca</string>
+  <string Context="Rebekahs tombstone name" ID="Rebekah">Rebekah</string>
   <string Context="Rebekahs tombstone engraving" ID="=spice:tombstones.intro.!random=&#10;&#10;=name=&#10;&#10;Succumbed to glotrot.&#10;&#10;=stringgamestate:MarkOfDeath=" Value="=spice:tombstones.intro.!random=&#10;&#10;=name=&#10;&#10;Succomba au glotrot.&#10;&#10;=stringgamestate:MarkOfDeath="/>
   <string Context="Rebekahs tombstone finalize" ID="=engraving|tombstoneRebekah=">=engraving|tombstoneRebekah=</string>
   <string Context="RecomingPlaque Text" ID="&quot;Unwrap thyself of thy grave clothes, and go.&quot;">"Dépouille-toi de tes linges funéraires, et va."</string>
@@ -3026,9 +3026,9 @@
   <string Context="Banner Display Adjective" ID="{{y|[{{K|furled}}]}}" OrderAdjust="-20">{{y|[{{K|replié}}]}}</string>
   <string Context="Banner Description" ID="Bestows the {{|=effect.name=}} effect to =factionId.factionName= who can see this item.">Confère l’effet {{|=effect.name=}} =factionId.factionName|au= ayant cet objet sous les yeux.</string>
   <string Context="Banner Raise Message" ID="=subject.Does:raise= =object.the.name=.">=subject.Does:raise= =object.the.name=.</string>
-  <string Context="BootSequence Default VerbOnBootInitialized" ID="beep">le bip</string>
-  <string Context="BootSequence Default VerbOnBootDone" ID="click">cliquez sur</string>
-  <string Context="BootSequence Default VerbOnBootAborted" ID="bloop">le bloop</string>
+  <string Context="BootSequence Default VerbOnBootInitialized" ID="beep">biper</string>
+  <string Context="BootSequence Default VerbOnBootDone" ID="click">cliqueter</string>
+  <string Context="BootSequence Default VerbOnBootAborted" ID="bloop">gargouiller</string>
   <string Context="BootSequence Boot Message" ID="=subject.Does#verb=.">=subject.Does#verb=.</string>
   <string Context="BootSequence Display Adjective" ID="[{{K|=timeLeft= sec}}]" OrderAdjust="40">[{{K|=timeLeft= sec}}]</string>
   <string Context="Bootsequence Description" ID="=subject.Its= readout indicates that =subject.its= startup sequence will take an estimated =timeLeft.cardinal= more =timeLeft.pluralize:round=.">=subject.Its= la lecture indique que =subject.its= la séquence de démarrage aura besoin d’une estimation =timeLeft.cardinal= plus =timeLeft.pluralize:tour=.</string>
@@ -3528,8 +3528,8 @@
   <string Context="Liquid Volume - Stain of unknown liquid" ID="stained">taché</string>
   <string Context="Liquid Volume - Stain with two liquids" ID="=volume.liquid.stain.name#primary=-and-=volume.liquid.stain.name#secondary=-stained">taché =volume.liquid.stain.name#primary|de= et =volume.liquid.stain.name#secondary|de=</string>
   <string Context="Liquid Volume - Stain with liquid" ID="=volume.liquid.stain.name#primary=-stained">taché =volume.liquid.stain.name#primary|de=</string>
-  <string ID="=subject.Does:swim= through =object.a.name=.">=subject.Does:nager= à travers =object.a.name=.</string>
-  <string ID="=subject.Does:wade= through =object.a.name=.">=subject.Does:patauger= à travers =object.a.name=.</string>
+  <string ID="=subject.Does:swim= through =object.a.name=.">=subject.Does:nager= dans =object.a.name=.</string>
+  <string ID="=subject.Does:wade= through =object.a.name=.">=subject.Does:patauger= dans =object.a.name=.</string>
   <string Context="Liquid Volume - Water container sorting placeholder" ID="Water Containers">Contenants à eau</string>
   <string Context="Liquid Volume - Pool swimming depth adjective" ID="deep" OrderAdjust="0">profond</string>
   <string Context="Liquid Volume - Base name replace, less than wading depth" ID="puddle">flaque</string>
@@ -3559,7 +3559,7 @@
   <string Context="Liquid Volume - Auto collecting description tag (liquid matches)" ID="{{y|[{{c|auto-collecting}}]}}" OrderAdjust="20">{{y|[{{c|collecte automatique}}]}}</string>
   <string Context="Liquid Volume - Short Description replacement for Pools (swimming depth)" ID="Light scatters off the surface of the wide and yawning pool and gets lost in its depths.">La lumière se répand sur la surface du bassin, large et profond, et finit par se perdre dans ses profondeurs.</string>
   <string Context="Liquid Volume - Short Description replacement for Pools (wading depth)" ID="Liquid pools into a cistern of air and ground.">Le liquide s’accumule entre l’air et le sol.</string>
-  <string Context="Liquid Volume - Short Description replacement for Pools" ID="Liquid dots the ground in shallow pools.">Le liquide fait des points dans les bassins peu profonds.</string>
+  <string Context="Liquid Volume - Short Description replacement for Pools" ID="Liquid dots the ground in shallow pools.">Le liquide parsème le sol de flaques peu profondes.</string>
   <string Context="Liquid Volume - Cooking effects description appendix" ID="Adds =types.orList= effects to cooked meals.">Ajoute aux repas cuisinés des effets =types.orList=.</string>
   <string Context="Liquid Volume - Sealed description appendix" ID="Sealed: The liquid contained inside can't be accessed.">Scellé : le liquide qu’il contient est inaccessible.</string>
   <string Context="Liquid Volume - drink failure message" ID="You are unable to drink that.">Vous ne pouvez pas boire ça.</string>
@@ -4276,7 +4276,7 @@
   <string Context="Elec Gen ActivatedAbilityName Power" ID="Power Devices">Alimenter des appareils</string>
   <string ID="=squareSize=x=squareSize=">=squareSize=X=squareSize=</string>
   <string ID="=subject.Does:emit= an electromagnetic pulse." Context="ElectromagneticPulse Emit Message">=subject.Does:émettre= une impulsion électromagnétique.</string>
-  <string Context="EMP Ability Name" ID="Emit Pulse">Émettez un pouls</string>
+  <string Context="EMP Ability Name" ID="Emit Pulse">Émettre une impulsion</string>
   <string Context="Mutation Use Fail BodyPart Too Damaged" ID="Your =part.ordinalName= =part.is= too damaged to do that!">=part.isPlural:Vos:Votre= =part.ordinalName= =part.is= trop =part.agree:endommagé= pour faire ça !</string>
   <string Context="Mutation Use Fail BodyPart Too Damaged (null)" ID="Your =bodyPartType|lower= is too damaged to do that!">Partie du corps trop endommagée pour faire ça : =bodyPartType|bodypart|lower= !</string>
   <string Context="FlamingRay Chargen Variant" ID="=mutation.name= (=bodyPartType=)">=mutation.name= (=bodyPartType|bodypart=)</string>
@@ -4297,9 +4297,9 @@
   <string Context="mutation poison gas ability name" ID="Release Poison Gas">Libérez le gaz toxique</string>
   <string Context="mutation defoliant gas ability name" ID="Release Defoliant">Découpe le défoliant</string>
   <string Context="mutation fungicide gas ability name" ID="Release Fungicide">Le fongicide de libération</string>
-  <string Context="mutation confusion gas ability name" ID="Release Confusion Gas">Libération de gaz de confusion</string>
-  <string Context="mutation normality gas ability name" ID="Release Normality Gas">Gase de libération de la normalité</string>
-  <string Context="mutation glitter dust ability name" ID="Release Glitter Dust">Détachez la poussière</string>
+  <string Context="mutation confusion gas ability name" ID="Release Confusion Gas">Libérer un gaz de confusion</string>
+  <string Context="mutation normality gas ability name" ID="Release Normality Gas">Libérer un gaz de normalité</string>
+  <string Context="mutation glitter dust ability name" ID="Release Glitter Dust">Libérer de la poussière scintillante</string>
   <string Context="mutation gas generation display name" ID="=gas.name|title= Generation">Génération =gas.name|de=</string>
   <string Context="mutation gas generation ability name" ID="Gas Generation">Génération de gaz</string>
   <string ID="=subject.Does:stop= releasing =gas.name=.">=subject.Does:cesser= toute émission =gas.name|de=.</string>
@@ -4316,14 +4316,14 @@
   <string Context="Metamorphosis assume form" ID="=subject.Does:assume= the form of =newBody.a.shortname:withTitles=.">=subject.Does:adopter= la forme de =newBody.a.shortname:withTitles=.</string>
   <string Context="Metamorphosis Error" ID="That creature is of too high a level to duplicate!">Cette créature est trop élevée pour être reproduite !</string>
   <string Context="Metamorphosis ActivatedAbility Name" ID="Metamorphosis">Métamorphose</string>
-  <string Context="Phasing Activated Ability Name" ID="Phase">Phase</string>
+  <string Context="Phasing Activated Ability Name" ID="Phase">Se déphaser</string>
   <string Context="Photosynthetic Skin Bask HostilesNearby" ID="You can't bask with hostiles nearby.">Vous ne pouvez pas vous prélasser avec des ennemis à proximité.</string>
-  <string Context="Photosynthetic Skin Bask NoSunlight" ID="You need sunlight to bask in.">Il faut la lumière du soleil pour s’y reposer.</string>
+  <string Context="Photosynthetic Skin Bask NoSunlight" ID="You need sunlight to bask in.">Il vous faut la lumière du soleil pour vous prélasser.</string>
   <string Context="Photosynthetic Skin Bask Success" ID="=subject.Does:bask= in the sunlight and =subject.verb:absorb= the nourishing rays.">=subject.Does:se prélasser= dans la lumière du soleil et =subject.verb:absorber= les rayons nourrissants.</string>
   <string Context="Photosynthetic Skin Bask Metabolize popup" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#10;&#10;{{W|=effect.details=}}" Value="Vous commencez à métaboliser le repas, obtenant l’effet suivant pour le reste de la journée :&#10;&#10;{{W|=effect.details=}}"/>
   <string Context="Photosynthetic Skin DV Bonus Description" ID="camouflage">camouflage</string>
-  <string Context="Photosynthetic Skin ActivatedAbility Name" ID="Bask">Basque</string>
-  <string Context="Quills ActivatedAbility Name" ID="=abilityName= [=quillsAmount.things#quillsSingular#quillsName= left]">=abilityName= [=quillsAmount.things#quillsSingular#quillsName= à gauche]</string>
+  <string Context="Photosynthetic Skin ActivatedAbility Name" ID="Bask">Bain de soleil</string>
+  <string Context="Quills ActivatedAbility Name" ID="=abilityName= [=quillsAmount.things#quillsSingular#quillsName= left]">=abilityName= [reste =quillsAmount.things#quillsSingular#quillsName=]</string>
   <string Context="Quills AbilityName" ID="=blueprint.tag:AbilityName:Quill Fling=">=blueprint.tag:AbilityName:Quill Fling=</string>
   <string Context="Quills ObjectName" ID="=blueprint.name=">=blueprint.name=</string>
   <string Context="Quills ObjectNameSingular" ID="=blueprint.tag:DisplayNameSingular:quill=">=blueprint.tag:DisplayNameSingular:quill=</string>
@@ -4337,16 +4337,16 @@
   <string Context="Slime Glands spit" ID="=subject.Does:spit= a pool of slime!">=subject.Does:cracher= une flaque de vase !</string>
   <string Context="SlimeGlands Ability Name" ID="Spit Slime">Cracher de la vase</string>
   <string Context="Spinnerets Activated Ability Name" ID="Spin Webs">Tisser des toiles</string>
-  <string Context="Stinger Failure no stinger found" ID="You don't have a stinger.">Vous n’avez pas de point</string>
+  <string Context="Stinger Failure no stinger found" ID="You don't have a stinger.">Vous n’avez pas de dard.</string>
   <string Context="Stinger Target Picker Label" ID="Sting">Piquer</string>
-  <string Context="Stinger Failure, no combat target, but something with combat part" ID="There is no one there you can sting.">Il n’y a personne là-bas que vous puissiez piquer</string>
-  <string Context="Stinger Failure, no combat targets" ID="There is no one there to sting.">Il n’y a personne pour piquer</string>
+  <string Context="Stinger Failure, no combat target, but something with combat part" ID="There is no one there you can sting.">Il n’y a personne ici que vous puissiez piquer.</string>
+  <string Context="Stinger Failure, no combat targets" ID="There is no one there to sting.">Il n’y a personne à piquer ici.</string>
   <string Context="Stinger strike message log" ID="=subject.Does:strike= =object.aForNPCSubject.name= with =subject.their= =stinger.name=!">=subject.Does:frapper= =object.aForNPCSubject.name= avec =subject.their= =stinger.name= !</string>
   <string Context="Stinger Activated Ability Name" ID="Sting">Piquer</string>
-  <string Context="Stinger Resist Venom" ID="=subject.Does:resist= the effects of =object.the.name's:withTitles= venom!">=subject.Does:résister= les effets de =object.the.name's:withTitles= poison !</string>
-  <string Context="Stinger VenomType" ID="poisonous">Toxique</string>
-  <string Context="Stinger VenomType" ID="confusing">Confus</string>
-  <string Context="Stinger VenomType" ID="paralyzing">Paralysant</string>
+  <string Context="Stinger Resist Venom" ID="=subject.Does:resist= the effects of =object.the.name's:withTitles= venom!">=subject.Does:résister= aux effets de =object.the.name's:withTitles= venin !</string>
+  <string Context="Stinger VenomType" ID="poisonous">empoisonné</string>
+  <string Context="Stinger VenomType" ID="confusing">de confusion</string>
+  <string Context="Stinger VenomType" ID="paralyzing">paralysant</string>
   <string Context="ThickFur Extra Physical Feature" ID="thick fur">fourrure épaisse</string>
   <string Context="TwoHeaded shake off effect message log" ID="=subject.Poss#head= =head.isPlural:help:helps= =subject.them= shake off =effect.being.effected#definite=!">=subject.Poss#head= =head.isPlural:aident:aide= =subject.them= à se dégager de =effect.being.effected#definite= !</string>
   <string Context="Wings Confirm long fall" ID="It looks like a long way down =object.the.name= you're above. Are you sure you want to stop flying?">Le fond =object.the.name|de= que vous survolez semble bien loin. Voulez-vous vraiment cesser de voler ?</string>
@@ -4370,46 +4370,47 @@
   <string ID="=subject.An= =subject.verb#ArriveVerb= =subject.to.the.direction=.">=subject.An= =subject.verb#ArriveVerb= =subject.to.the.direction=.</string>
   <string Context="DeathReason Self Kill" ID="You =accidental.if:accidentally :=killed =subject.itself=.">Vous vous êtes =accidental.if:accidentellement :==subject.agree:tué= =subject.itself=.</string>
   <string Context="DeathReason Killed By" ID="You were =accidental.if:accidentally :=killed by =object.an=.">Vous avez été =accidental.if:accidentellement :==subject.agree:tué= par =object.an=.</string>
-  <string Context="Physics (Inventory) Category" ID="Ammo">Ammunition</string>
-  <string Context="Physics (Inventory) Category" ID="Applicators">Les applicateurs</string>
-  <string Context="Physics (Inventory) Category" ID="Armor">Le blindage</string>
-  <string Context="Physics (Inventory) Category" ID="Artifacts">Les artefacts</string>
+  <string Context="Physics (Inventory) Category" ID="*All">Tout</string>
+  <string Context="Physics (Inventory) Category" ID="Ammo">Munitions</string>
+  <string Context="Physics (Inventory) Category" ID="Applicators">Applicateurs</string>
+  <string Context="Physics (Inventory) Category" ID="Armor">Armures</string>
+  <string Context="Physics (Inventory) Category" ID="Artifacts">Artefacts</string>
   <string Context="Physics (Inventory) Category" ID="Books">Livres</string>
-  <string Context="Physics (Inventory) Category" ID="Clothes">Les vêtements</string>
-  <string Context="Physics (Inventory) Category" ID="Corpses">Les cadavres</string>
-  <string Context="Physics (Inventory) Category" ID="Creatures">Les créatures</string>
-  <string Context="Physics (Inventory) Category" ID="Crystal">Crystal</string>
-  <string Context="Physics (Inventory) Category" ID="Cybernetic Implants">Implantations cybernétiques</string>
+  <string Context="Physics (Inventory) Category" ID="Clothes">Vêtements</string>
+  <string Context="Physics (Inventory) Category" ID="Corpses">Cadavres</string>
+  <string Context="Physics (Inventory) Category" ID="Creatures">Créatures</string>
+  <string Context="Physics (Inventory) Category" ID="Crystal">Cristaux</string>
+  <string Context="Physics (Inventory) Category" ID="Cybernetic Implants">Implants cybernétiques</string>
   <string Context="Physics (Inventory) Category" ID="Data Disks">Disques de données</string>
-  <string Context="Physics (Inventory) Category" ID="Energy Cells">Celles énergétiques</string>
-  <string Context="Physics (Inventory) Category" ID="Food">La nourriture</string>
-  <string Context="Physics (Inventory) Category" ID="Fungal Infection">Infection fongique</string>
-  <string Context="Physics (Inventory) Category" ID="Fungus">Les champignons</string>
+  <string Context="Physics (Inventory) Category" ID="Energy Cells">Cellules énergétiques</string>
+  <string Context="Physics (Inventory) Category" ID="Food">Nourriture</string>
+  <string Context="Physics (Inventory) Category" ID="Fungal Infection">Infections fongiques</string>
+  <string Context="Physics (Inventory) Category" ID="Fungus">Champignons</string>
   <string Context="Physics (Inventory) Category" ID="Grenades">Grenades</string>
-  <string Context="Physics (Inventory) Category" ID="Invertebrates">Les invertébrés</string>
+  <string Context="Physics (Inventory) Category" ID="Invertebrates">Invertébrés</string>
   <string Context="Physics (Inventory) Category" ID="Light Sources">Sources lumineuses</string>
-  <string Context="Physics (Inventory) Category" ID="Liquids">Les liquides</string>
+  <string Context="Physics (Inventory) Category" ID="Liquids">Liquides</string>
   <string Context="Physics (Inventory) Category" ID="Meds">Médicaments</string>
-  <string Context="Physics (Inventory) Category" ID="Melee Weapons">Les armes de mêlée</string>
+  <string Context="Physics (Inventory) Category" ID="Melee Weapons">Armes de mêlée</string>
   <string Context="Physics (Inventory) Category" ID="Miscellaneous">Divers</string>
-  <string Context="Physics (Inventory) Category" ID="Missile Weapons">Les armes à projectiles</string>
-  <string Context="Physics (Inventory) Category" ID="Natural Armor">Une armure naturelle</string>
-  <string Context="Physics (Inventory) Category" ID="Natural Missile Weapon">Arme de missiles naturels</string>
+  <string Context="Physics (Inventory) Category" ID="Missile Weapons">Armes à distance</string>
+  <string Context="Physics (Inventory) Category" ID="Natural Armor">Armures naturelles</string>
+  <string Context="Physics (Inventory) Category" ID="Natural Missile Weapon">Armes à distance naturelles</string>
   <string Context="Physics (Inventory) Category" ID="Natural Weapons">Armes naturelles</string>
-  <string Context="Physics (Inventory) Category" ID="Nest">Nid</string>
-  <string Context="Physics (Inventory) Category" ID="Plants">Les plantes</string>
-  <string Context="Physics (Inventory) Category" ID="Projectiles">Les projectiles</string>
-  <string Context="Physics (Inventory) Category" ID="Quest Items">Les articles de quête</string>
-  <string Context="Physics (Inventory) Category" ID="Scrap">Les déchets</string>
-  <string Context="Physics (Inventory) Category" ID="Shields">Les boucliers</string>
+  <string Context="Physics (Inventory) Category" ID="Nest">Nids</string>
+  <string Context="Physics (Inventory) Category" ID="Plants">Plantes</string>
+  <string Context="Physics (Inventory) Category" ID="Projectiles">Projectiles</string>
+  <string Context="Physics (Inventory) Category" ID="Quest Items">Objets de quête</string>
+  <string Context="Physics (Inventory) Category" ID="Scrap">Ferraille</string>
+  <string Context="Physics (Inventory) Category" ID="Shields">Boucliers</string>
   <string Context="Physics (Inventory) Category" ID="Terrain">Terrain</string>
-  <string Context="Physics (Inventory) Category" ID="Thrown Weapons">Les armes lancées</string>
-  <string Context="Physics (Inventory) Category" ID="Tonics">Les toniques</string>
-  <string Context="Physics (Inventory) Category" ID="Tools">Les outils</string>
-  <string Context="Physics (Inventory) Category" ID="Trade Goods">Produits commerciaux</string>
-  <string Context="Physics (Inventory) Category" ID="Trinkets">Les bijoux</string>
-  <string Context="Physics (Inventory) Category" ID="Unknown">Un inconnu</string>
-  <string Context="Physics (Inventory) Category" ID="Water Containers">Contenants à eau</string>
+  <string Context="Physics (Inventory) Category" ID="Thrown Weapons">Armes de jet</string>
+  <string Context="Physics (Inventory) Category" ID="Tonics">Toniques</string>
+  <string Context="Physics (Inventory) Category" ID="Tools">Outils</string>
+  <string Context="Physics (Inventory) Category" ID="Trade Goods">Marchandises</string>
+  <string Context="Physics (Inventory) Category" ID="Trinkets">Babioles</string>
+  <string Context="Physics (Inventory) Category" ID="Unknown">Inconnu</string>
+  <string Context="Physics (Inventory) Category" ID="Water Containers">Récipients d’eau</string>
   <string Context="EnergyCellSocket No Cell DisplayName Tag" ID="{{y|[{{K|no cell}}]}}" OrderAdjust="-5">{{y|[{{K|sans cellule}}]}}</string>
   <string Context="EnergyCellSocket DisplayName Tag" ID="{{y|[=cell.long=]}}" OrderAdjust="-5">{{y|[=cell.long=]}}</string>
   <string Context="EnergyCellSocket Cell Short Description" ID="&#10;{{rules|=cell.name|strip=: =chargeStatus=}}" Value="&#10;{{rules|=cell.name|strip=: =chargeStatus=}}"/>
@@ -4654,8 +4655,8 @@
   <string Context="Multiweapon_Flurry Stat Change DueTo (Mastery)" ID="Multiweapon Mastery">Maîtrise des armes multiples</string>
   <string Context="Multiweapon_Flurry TargetPicker Label" ID="Flurry">Déluge de coups</string>
   <string Context="Multiweapon_Flurry Cannot Reach" ID="You cannot reach =object.the.name= to attack =object.them=.">Vous ne pouvez pas atteindre =object.the.name= pour attaquer =object.them=.</string>
-  <string Context="Multiweapon_Flurry Nothing To Attack" ID="There is nothing there you can attack.">Il n’y a rien là où vous pouvez attaquer.</string>
-  <string Context="Multiweapon_Flurry Attack Message" ID="=subject.Does:launch= into a flurry of attacks!">=subject.Does:lancer= dans une vague d’attaques !</string>
+  <string Context="Multiweapon_Flurry Nothing To Attack" ID="There is nothing there you can attack.">Il n’y a rien à attaquer ici.</string>
+  <string Context="Multiweapon_Flurry Attack Message" ID="=subject.Does:launch= into a flurry of attacks!">=subject.Does:se lancer= dans un déluge de coups !</string>
   <string Context="Multiweapon_Flurry ActivatedAbility Name" ID="Flurry">Déluge de coups</string>
   <string Context="Proselytize Ability Name" ID="Proselytize">Prosélytisme</string>
   <string Context="Proselytize Fail Glotrot" ID="You cannot proselytize without a tongue.">Vous ne pouvez convertir personne sans langue.</string>
@@ -5490,7 +5491,7 @@
   <string Context="Charge Went Past" ID="=subject.Does:charge= right past =object.the.name=!">=subject.Does:passer= en trombe à côté =object.the.name|de= !</string>
   <string Context="Charge Too Far Or Too Close" ID="=subject.Does:charge= =object.the.name=, but =subject.verb:fail= to make contact!">=subject.Does:foncer= sur =object.the.name=, mais =subject.verb:ne pas parvenir= au contact !</string>
   <string Context="Charge Brought Short" ID="=subject.Does:charge=, but =subject.verb:are= brought up short!">=subject.Does:foncer=, mais =subject.verb:être= =subject.agree:arrêté= net !</string>
-  <string Context="AbilityManagerLine Category and Collapse" ID="=collapsed.collapsed= =category=">=collapsed.collapsed= =category=</string>
+  <string Context="AbilityManagerLine Category and Collapse" ID="=collapsed.collapsed= =category=">=collapsed.collapsed= =category|category=</string>
   <string Context="AbilityManagerLine no quickkey available for =key= for this ability" ID="none">aucun</string>
   <string Context="AbilityManagerLine NotEnabled IsAttack" ID="=key=) =ability.name= [attack] [disabled]">=key=) =ability.name= [attaque] [indisponible]</string>
   <string Context="AbilityManagerLine NotEnabled NotAttack" ID="=key=) =ability.name= [disabled]">=key=) =ability.name= [indisponible]</string>

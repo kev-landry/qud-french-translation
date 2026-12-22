@@ -6,6 +6,8 @@ using HarmonyLib;
 using XRL;
 using XRL.Language;
 using XRL.World;
+using XRL.World.Conversations;
+using XRL.World.Conversations.Parts;
 using XRL.World.Parts;
 using XRL.World.Text;
 
@@ -23,6 +25,12 @@ namespace LanguagesOfQudFrench
     ///   Landmark      the directions to a place, in the journal;
     ///   Description   what is written on a sign, or noted of an improved item, in its description;
     ///   Interruption  what stops an automatic action ("you are under attack by…");
+    ///   ChoiceTag     a tag after a choice of a conversation ("[Accept Quest]");
+    ///   Dialogue      what the water ritual adds under a line of dialogue;
+    ///   Statue        the name of the statue of a creature, and the start of its description;
+    ///   ParticleText  a text that floats above a creature;
+    ///   ScreenTitle   the title of the trade screen (InventoryCategories.fr.cs);
+    ///   Ability       the name and the description of an activated ability;
     ///   NameTag       a tag after a name ("[swimming]"), handed over by
     ///                 <see cref="FrenchDescriptionBuilder"/> and not by a patch;
     ///   body parts    the name of a body part or equipment slot.
@@ -129,6 +137,26 @@ namespace LanguagesOfQudFrench
                 NameTags[tag] = french == tag ? null : french;
             }
             return french;
+        }
+
+        /// <summary>
+        /// Rewrites what a method of the game added to <paramref name="builder"/> after
+        /// <paramref name="start"/>: each line apart, or the whole when a colour or a
+        /// sentence covers several lines.
+        /// </summary>
+        public static void TranslateAdded(string route, TextBuilder builder, int start, bool byLine)
+        {
+            if (builder == null || builder.Length <= start || !Active) return;
+            string text = builder.ToString();
+            string added = text.Substring(start), french;
+            if (byLine)
+            {
+                string[] lines = added.Split('\n');
+                for (int i = 0; i < lines.Length; i++) lines[i] = Translate(route, lines[i]);
+                french = string.Join("\n", lines);
+            }
+            else french = Translate(route, added);
+            if (french != added) builder.Clear().Append(text.Substring(0, start)).Append(french);
         }
 
         /// <summary>The French name of a body part or equipment slot, or the name unchanged.</summary>
@@ -425,18 +453,9 @@ namespace LanguagesOfQudFrench
 
         public static void Postfix(GetShortDescriptionEvent __0, int[] __state)
         {
-            if (__0 == null || __state == null || !FrenchRoutes.Active) return;
-            TranslateFrom(__0.Infix, __state[0]);
-            TranslateFrom(__0.Postfix, __state[1]);
-        }
-
-        private static void TranslateFrom(TextBuilder builder, int start)
-        {
-            if (builder.Length <= start) return;
-            string text = builder.ToString();
-            string[] lines = text.Substring(start).Split('\n');
-            for (int i = 0; i < lines.Length; i++) lines[i] = FrenchRoutes.Translate("Description", lines[i]);
-            builder.Clear().Append(text.Substring(0, start)).Append(string.Join("\n", lines));
+            if (__0 == null || __state == null) return;
+            FrenchRoutes.TranslateAdded("Description", __0.Infix, __state[0], byLine: true);
+            FrenchRoutes.TranslateAdded("Description", __0.Postfix, __state[1], byLine: true);
         }
 
         public static Exception Cleanup(MethodBase original, Exception exception)
@@ -472,6 +491,193 @@ namespace LanguagesOfQudFrench
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("Interruption", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Conversations: GetChoiceTagEvent.For gives the tag that follows a choice,
+    /// "[begin water ritual; 1 dram of water]". A tag that comes from a table is
+    /// already French, and no rule matches it.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchChoiceTagPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(GetChoiceTagEvent), "For", new[] { typeof(IConversationElement), typeof(string) });
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            __result = FrenchRoutes.Translate("ChoiceTag", __result);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("ChoiceTag", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Conversations: WaterRitual.HandleEvent(DisplayTextEvent) adds the reputation under
+    /// the line of the speaker, after a separator. One colour covers its two sentences, so
+    /// they are rewritten together.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchDialoguePatch
+    {
+        private const string Separator = "\n\n{{C|-----}}\n";
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.DeclaredMethod(typeof(WaterRitual), "HandleEvent", new[] { typeof(DisplayTextEvent) });
+            if (method != null) yield return method;
+        }
+
+        public static void Prefix(DisplayTextEvent __0, out int __state)
+        {
+            __state = __0 == null || __0.Text == null ? int.MaxValue : __0.Text.Length;
+        }
+
+        public static void Postfix(DisplayTextEvent __0, int __state)
+        {
+            if (__0 == null || __0.Text == null || __0.Text.Length <= __state) return;
+            string added = __0.Text.ToString().Substring(__state);
+            if (added.StartsWith(Separator, StringComparison.Ordinal)) __state += Separator.Length;
+            FrenchRoutes.TranslateAdded("Dialogue", __0.Text, __state, byLine: false);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Dialogue", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Statues: RandomStatue.SetCreature writes the name of the object, "stone statue of
+    /// Mehmet", and the first line of its description, followed by the description of the
+    /// creature. The result is saved with the object: a statue of an older game keeps the
+    /// name it was given.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchStatuePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(RandomStatue), "SetCreature", new[] { typeof(GameObject) });
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(RandomStatue __instance)
+        {
+            GameObject statue = __instance == null ? null : __instance.ParentObject;
+            if (statue == null || !FrenchRoutes.Active) return;
+            if (statue.Render != null) statue.Render.DisplayName = FrenchRoutes.Translate("Statue", statue.Render.DisplayName);
+
+            Description description = statue.GetPart<Description>();
+            if (description == null || description._Short == null) return;
+            int end = description._Short.IndexOf('\n');
+            if (end > 0) description._Short = FrenchRoutes.Translate("Statue", description._Short.Substring(0, end)) + description._Short.Substring(end);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Statue", original, exception);
+        }
+    }
+
+    /// <summary>Texts that float above a creature: the ParticleText methods of GameObject.</summary>
+    [HarmonyPatch]
+    public static class FrenchParticleTextPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (MethodInfo method in typeof(GameObject).GetMethods(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly))
+            {
+                ParameterInfo[] parameters = method.GetParameters();
+                if (method.Name == "ParticleText" && parameters.Length > 0 && parameters[0].ParameterType == typeof(string)) yield return method;
+            }
+        }
+
+        public static void Prefix(ref string __0)
+        {
+            __0 = FrenchRoutes.Translate("ParticleText", __0);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("ParticleText", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Activated abilities whose name is written in the code ("Prowl"), where they are
+    /// given to a creature or renamed.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchAbilityPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (MethodInfo method in typeof(ActivatedAbilities).GetMethods(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly))
+            {
+                ParameterInfo[] parameters = method.GetParameters();
+                if (method.Name == "AddAbility" && parameters.Length > 3 && parameters[0].ParameterType == typeof(string) && parameters[3].Name == "Description") yield return method;
+            }
+        }
+
+        public static void Prefix(ref string __0, ref string __3)
+        {
+            __0 = FrenchRoutes.Translate("Ability", __0);
+            __3 = FrenchRoutes.Translate("Ability", __3);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Ability", original, exception);
+        }
+    }
+
+    [HarmonyPatch]
+    public static class FrenchAbilityNamePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(GameObject), "SetActivatedAbilityDisplayName", new[] { typeof(Guid), typeof(string) });
+            if (method != null) yield return method;
+        }
+
+        public static void Prefix(ref string __1)
+        {
+            __1 = FrenchRoutes.Translate("Ability", __1);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("AbilityName", original, exception);
+        }
+    }
+
+    /// <summary>The abilities of a saved game keep the name they had: translate it when the game is loaded.</summary>
+    [HarmonyPatch]
+    public static class FrenchSavedAbilityPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (MethodInfo method in typeof(ActivatedAbilityEntry).GetMethods(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly))
+                if (method.Name == "Read") yield return method;
+        }
+
+        public static void Postfix(ActivatedAbilityEntry __instance)
+        {
+            __instance.DisplayName = FrenchRoutes.Translate("Ability", __instance.DisplayName);
+            __instance.Description = FrenchRoutes.Translate("Ability", __instance.Description);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("SavedAbility", original, exception);
         }
     }
 

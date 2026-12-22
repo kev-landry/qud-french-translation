@@ -25,17 +25,17 @@
   </object>
   <object Name="TerrainSaltmarsh" Load="Merge">
     <part Name="Render" DisplayName="marais salé"/>
-    <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
+    <part Name="Description" Short="Dans les mares stagnantes, des lys lumineux rivalisent avec le ruban d’étoiles du ciel nocturne. Mais sous le soleil de sel, ils se recroquevillent à l’ombre des herbes de saumure."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSaltmarsh2" Load="Merge">
     <part Name="Render" DisplayName="marais salé"/>
-    <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
+    <part Name="Description" Short="Dans les mares stagnantes, des lys lumineux rivalisent avec le ruban d’étoiles du ciel nocturne. Mais sous le soleil de sel, ils se recroquevillent à l’ombre des herbes de saumure."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainWatervine" Load="Merge">
     <part Name="Render" DisplayName="marais salé"/>
-    <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
+    <part Name="Description" Short="Dans les mares stagnantes, des lys lumineux rivalisent avec le ruban d’étoiles du ciel nocturne. Mais sous le soleil de sel, ils se recroquevillent à l’ombre des herbes de saumure."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSaltdunes" Load="Merge">
@@ -129,7 +129,7 @@
   <object Name="TerrainOpalDuskwaters" Load="Merge">
     <part Name="Render" DisplayName="Eaux crépusculaires d’Opal"/>
     <xtagGrammar Proper="true" gender="f"/>
-    <part Name="Description" Short="L’ombre des branches arrache la chaleur des eaux d’Opal et laisse derrière elle une piscine ombragée."/>
+    <part Name="Description" Short="L’ombrage des ramures essore la tiédeur des eaux de l’Opal et laisse derrière lui un bassin ombreux."/>
   </object>
   <object Name="TerrainRiverYonth" Load="Merge">
     <part Name="Render" DisplayName="rivière Yonth"/>
@@ -172,7 +172,7 @@
   </object>
   <object Name="TerrainJoppaRuins" Load="Merge">
     <part Name="Render" DisplayName="marais salé"/>
-    <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
+    <part Name="Description" Short="Dans les mares stagnantes, des lys lumineux rivalisent avec le ruban d’étoiles du ciel nocturne. Mais sous le soleil de sel, ils se recroquevillent à l’ombre des herbes de saumure."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainTheSpindle" Load="Merge">
@@ -189,7 +189,7 @@
   </object>
   <object Name="TerrainKyakukya" Load="Merge">
     <part Name="Render" DisplayName="Kyakukya"/>
-    <part Name="Description" Short="Voici le village de la jungle des adorateurs du dieu singe et leurs habitations géantes de champignons."/>
+    <part Name="Description" Short="Voici le village, en pleine jungle, des adorateurs du dieu singe, et leurs demeures dans des champignons géants."/>
     <xtagGrammar Proper="true" massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainRedRock" Load="Merge">
@@ -199,12 +199,12 @@
   </object>
   <object Name="TerrainJoppaRedrockChannel" Load="Merge">
     <part Name="Render" DisplayName="marais salé"/>
-    <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
+    <part Name="Description" Short="Dans les mares stagnantes, des lys lumineux rivalisent avec le ruban d’étoiles du ciel nocturne. Mais sous le soleil de sel, ils se recroquevillent à l’ombre des herbes de saumure."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSixDayStilt" Load="Merge">
     <part Name="Render" DisplayName="Six Day Stilt"/>
-    <part Name="Description" Short="Le Stilt de Six Jours s’élève des dunes comme un cadavre de kraken pétrifié, se dirigeant vers les plaines vides."/>
+    <part Name="Description" Short="Le Six Day Stilt se dresse hors des dunes comme un cadavre de kraken pétrifié et pèse de toute sa masse sur les étendues désertes."/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
@@ -221,7 +221,7 @@
   </object>
   <object Name="TerrainRustWell" Load="Merge">
     <part Name="Render" DisplayName="puits de rouille"/>
-    <part Name="Description" Short="Les vignes rouges de qudzu prennent comme leurs trellises des puits de chrome enfoncés dans la terre."/>
+    <part Name="Description" Short="Des lianes rouges de qudzu prennent pour treillis des puits de chrome forés dans la terre."/>
     <xtagGrammar iArticle="le" gender="m"/>
   </object>
   <object Name="TerrainGolgotha" Load="Merge">

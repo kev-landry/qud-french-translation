@@ -4,9 +4,9 @@
     <part Name="Description" Short="Un spécimen horrible."/>
   </object>
   <object Name="Water" Load="Merge">
-    <part Name="Render" DisplayName="piscine"/>
+    <part Name="Render" DisplayName="mare"/>
     <part Name="LiquidVolume" NamePreposition="de"/>
-    <part Name="Description" Short="Une piscine de liquide."/>
+    <part Name="Description" Short="Une mare de liquide."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gas" Load="Merge">

@@ -2960,10 +2960,10 @@ Pouvez-vous me parler de votre village, Joppa ?
 Je suis en quête de travail.
   </string>
   <string Context="Conversation Mehmet.Name" ID="Mehmet, the tongue says. Live and drink, =name=.">
-Mehmet, dit la langue. Vis et bois, =name=.
+Mehmet, à ce que dit la langue. Vis et bois, =name=.
   </string>
   <string Context="Conversation Mehmet.Village.Text" ID="Watervine farm in the lap of the marsh. You've sucked the moisture out a vinewafer, yea? We tend the plant here.">
-Une ferme de vigne d’eau au creux du marais. Vous avez déjà sucé toute l’eau d’une vinewafer, hein ? La plante, c’est ici qu’on la soigne.
+Une ferme de vigne d’eau au creux du marais. Vous avez déjà aspiré l’eau d’un vinewafer, pas vrai ? La plante, c’est ici qu’on la soigne.
   </string>
   <string Context="Conversation Mehmet.VillageMore.Text" ID="Wind off the Great Desert cools a touch and gives up moisture. Just enough. A tongue can taste a hundred kinds of wind, y'know?&#10;&#10;Anywhile, that's where my wandering mind goes. More's about Joppa I say speak to our Elderfriend. Irudad. Up northwise the path.">
 Le vent du Grand Désert fraîchit un brin et lâche son humidité. Juste ce qu’il faut. Une langue peut goûter cent sortes de vent, vous savez ?
@@ -2978,7 +2978,7 @@ Y a quelque chose qui mange notre vigne d’eau, vers la lune des scarabées. Q-
 J’ai goûté un petit éclat rouge dans le bassin. Du schiste, comme on en trouve dans le sol du côté de Red Rock...
   </string>
   <string Context="Conversation Mehmet.WorkMore.Text" ID="Hike there, will you? To Red Rock. Just about two parasangs north of Joppa.&#10;&#10;Kill the vermin and bring one's corpse back, for seein' what it is. Elder will take care to pay you after, waterhand.">
-Allez-y voir, vous voulez bien ? À Red Rock. Deux parasangs, à peu près, au nord de Joppa.
+Allez-y voir, vous voulez bien ? À Red Rock. Deux parasanges, à peu près, au nord de Joppa.
 
 Tuez la vermine et rapportez-en un cadavre, qu’on voie ce que c’est. L’Ancien veillera à vous payer après, main-d’eau.
   </string>
@@ -4049,7 +4049,7 @@ Lune et soleil, =player.formalAddressTerm=. La santé est bonne ?
 Je vous le dis, =player.formalAddressTerm=, mes recettes viennent d’années d’expérience. Il n’y en a pas deux pareilles.
   </string>
   <string Context="Conversation chef.Start.Text.Text2" ID="Finest food for parasangs! Finest food in Qud! Recipes and samples!">
-La meilleure cuisine à des parasangs à la ronde ! La meilleure cuisine de Qud ! Recettes et échantillons !
+La meilleure cuisine à des parasanges à la ronde ! La meilleure cuisine de Qud ! Recettes et échantillons !
   </string>
   <string Context="Conversation chef.Start.Text.Text3" ID="I will share my food-secrets with you, =player.formalAddressTerm=, if you're willing to make it worth my while.">
 Je partagerai avec vous mes secrets de cuisine, =player.formalAddressTerm=, si vous faites en sorte que j’y trouve mon compte.
@@ -4259,7 +4259,7 @@ Le sable est brûlant dehors, =player.formalAddressTerm=. Vos chaussures vous pr
 Bonjour, =player.formalAddressTerm= ! Envie d’être bien =player.agree:chaussé= ?
   </string>
   <string Context="Conversation shoemaker.Start.Text.Text8" ID="Walk a few parasangs in my shoes, =player.formalAddressTerm=, and you'll wonder how you ever did otherwise.">
-Faites quelques parasangs dans mes chaussures, =player.formalAddressTerm=, et vous vous demanderez comment vous avez pu faire autrement.
+Faites quelques parasanges dans mes chaussures, =player.formalAddressTerm=, et vous vous demanderez comment vous avez pu faire autrement.
   </string>
   <string Context="Conversation shoemaker.Start.Text.Text9" ID="Live and drink, =player.formalAddressTerm=.">
 Vis et bois, =player.formalAddressTerm=.
@@ -4364,7 +4364,7 @@ Puissiez-vous trouver un abri convenable et plus de butin que vous ne pouvez en 
 Moi aussi, j’ai couru les routes comme vous, =player.formalAddressTerm=, mais les vieilles blessures, ça ralentit. Chérissez ce temps tant que vous l’avez.
   </string>
   <string Context="Conversation gunsmith.Start.Text.Text8" ID="I wish I could allow you to test my wares in the shop, =player.formalAddressTerm=, but walk a parasang in any direction and you'll find a target.">
-J’aimerais pouvoir vous laisser essayer mes articles dans la boutique, =player.formalAddressTerm=, mais marchez un parasang dans n’importe quelle direction et vous trouverez une cible.
+J’aimerais pouvoir vous laisser essayer mes articles dans la boutique, =player.formalAddressTerm=, mais marchez une parasange dans n’importe quelle direction et vous trouverez une cible.
   </string>
   <string Context="Conversation gunsmith.Start.Text.Text9" ID="Might not want to touch anything on the workbenches, =player.formalAddressTerm=.">
 Mieux vaudrait ne rien toucher sur les établis, =player.formalAddressTerm=.
@@ -8927,7 +8927,7 @@ Je crains que Eskhind ne sache pas utiliser des outils de cuir, encore moins en 
 Je sais ce que vous dites, mais les villageois ont entendu des coups d’armes. Keh est trop âgée pour un combat prolongé comme celui-ci, donc je ne crois pas que ce soit elle.
   </string>
   <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_HeardLoudSplashing" ID="Grand-Doe cannot swim, and panics even near the shallow pools of our paddies. I cannot imagine she would make splashing noises without adding screaming noises to them.">
-Grand-Doe ne sait pas nager, et panique même près des piscines peu profondes de nos champs de riz. Je ne peux pas imaginer qu’elle fasse du bruit en nageant sans ajouter des cris à ce bruit.
+Grand-Doe ne sait pas nager, et panique même près des mares peu profondes de nos rizières. Je l’imagine mal faire tant d’éclaboussures sans y ajouter des hurlements.
   </string>
   <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_CopperNugget" ID="Copper causes Grand-Doe to break out in great welts. She would not have traded for it, and if she saw a trader drop it, surely she would have told them to pick it up. She hates mess.">
 Le cuivre fait éclater Grand-Doe en plaques. Elle n’aurait pas échangé pour ça, et si elle avait vu un commerçant le laisser tomber, elle aurait sûrement dit à ses clients de le ramasser. Elle déteste la saleté.
@@ -10196,7 +10196,7 @@ Pourquoi ne vas-tu pas là-bas toi-même ?
 Cette tâche ne me plaît pas.
   </string>
   <string Context="Conversation Lulihart.How.Text" ID="My water goes to scouts to keep a distant eye on Bey Lah. To make sure that it is still there, still safe.&#10;&#10;I have never been within a parasang of my people's land, but I know exactly where the once-hidden village stands. I will share this knowledge with you if you agree to consider whatever their request may be.">
-Mon eau va aux scouts pour garder un œil sur Bey Lah, pour s’assurer qu’il est toujours là, toujours en sécurité. Je n’ai jamais été dans un parasang de la terre de mon peuple, mais je sais exactement où se trouve le village autrefois caché. Je te partagerai cette connaissance si tu acceptes de considérer ce que leur demande pourrait être.
+Mon eau va aux scouts pour garder un œil sur Bey Lah, pour s’assurer qu’il est toujours là, toujours en sécurité. Je n’ai jamais été dans une parasange de la terre de mon peuple, mais je sais exactement où se trouve le village autrefois caché. Je te partagerai cette connaissance si tu acceptes de considérer ce que leur demande pourrait être.
   </string>
   <string Context="Conversation Lulihart.How.Very WellChoice.Text" ID="Very well, I will go to Bey Lah as you ask.">
 Très bien, je vais à Bey Lah comme vous le demandez.
@@ -13098,7 +13098,7 @@ Il l’a été, jadis.
 Que s’est-il passé ?
   </string>
   <string Context="Conversation Mak.Pond2.Text" ID="Whelp, affix your eyes to that clam right yonder. Go step inside and find your answers.">
-Avorton, fixe tes yeux sur cette huître, là-bas. Entre dedans et trouves-y tes réponses.
+Avorton, fixe tes yeux sur cette palourde, là-bas. Entre dedans et trouves-y tes réponses.
   </string>
   <string Context="Conversation Geeub.Start.Text" ID="{{emote|*long, smoky croak*}}&#10;&#10;Ah, =player.formalAddressTerm=, here at last. Sit. Smoke. Rest.">
 {{emote|*long coassement enfumé*}}
@@ -13673,13 +13673,13 @@ Chavvah ? Le, ah, le... le arbre de la vie ? Permet-il l’union ? Cela, cela es
 J’ai fait mes recherches. Il est temps que les slynth choisissent une nouvelle maison.
   </string>
   <string Context="Conversation Thah.LandingPadsCommentary.Joppa.Text" ID="The village of Joppa has agreed to accept the slynth as their own.">
-Le village de Joppa a accepté les slynth comme leur propre.
+Le village de Joppa a accepté de recevoir les slynth comme les siens.
   </string>
   <string Context="Conversation Thah.LandingPadsCommentary.Mechanimists.Text" ID="The Mechanimists of the Six Day Stilt agreed to accept the slynth as their own.">
-Les mécanimistes du Stilt de Six Jours ont accepté la slynth comme leur propre.
+Les mécanimistes du Six Day Stilt ont accepté de recevoir les slynth comme les leurs.
   </string>
   <string Context="Conversation Thah.LandingPadsCommentary.Barathrumites.Text" ID="The Barathrumites of Grit Gate agreed to accept the slynth as their own.">
-Les Barathrumites de Grit Gate ont accepté la slynth comme leur propre.
+Les Barathrumites de Grit Gate ont accepté de recevoir les slynth comme les leurs.
   </string>
   <string Context="Conversation Thah.LandingPadsCommentary.Kyakukya.Text" ID="The village of Kyakukya has agreed to accept the slynth as their own.">
 Le village de Kyakukya a accepté la slynth comme leur propre.

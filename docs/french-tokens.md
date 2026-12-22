@@ -254,6 +254,9 @@ around it agree with the part:
 `|bodypart` translates a part that the game gives as a plain word:
 `=slotType|bodypart=`.
 
+`|category` does the same for a category of objects that the game gives by its English key
+(`=category|category=` gives « Récipients d’eau » for `Water Containers`).
+
 ## Titles and names of places
 
 French capitalises the first noun of a title and the adjective before it, not every
@@ -330,8 +333,10 @@ accept the differences listed in `tools/token-equivalences.json`:
 - `this` and `that` may take the noun that follows (see *This and that*);
 - the word of `|when.confused:...` may be translated;
 - a bare possessive may take `:m`, `:f` or `:pl`, or the body part that follows it
-  (`=subject.its#part=`), and `|bodypart` may be added like `|le`;
+  (`=subject.its#part=`), and `|bodypart` and `|category` may be added like `|le`;
 - `=faction.name=` may become `=faction.the.name=`, which has the French article;
+- `=object.them=` may become `=object.the.name=`: a thing is named again after *dans* or
+  *sur*, which take no pronoun (*entrer dans la mare*, not *dans elle*);
 - `=...agree:...=` may be added, and `=...ifPlural:...=` where English has a verb
   that does not vary: `=player.They= =player.ifPlural:devinrent:devint=`;
 - a name or a pronoun followed by a hard-coded verb may become a verb token, which

@@ -13,26 +13,26 @@
       </mode>
       <mode ID="Classic" Title="Classique">
         <description>
-          Permadeath : perdez votre personnage quand vous mourrez.
+          Permadeath : si vous mourez, vous perdez votre personnage.
               </description>
       </mode>
       <mode ID="Roleplay" Title="Jeu de rôle">
         <description>
-          Un point de contrôle dans les colonies.
+          Points de sauvegarde dans les colonies.
               </description>
       </mode>
       <mode ID="Wander" Title="Randonnée">
         <description>
-          {{c|∙}} La plupart des créatures commencent à neutres pour vous.
-          {{c|∙}} Pas d’XP pour tuer.
-          {{c|∙}} Plus d’expérience pour les découvertes et pour le rituel de l’eau.
-          {{c|∙}} pour débuter.
+          {{c|∙}} La plupart des créatures sont neutres envers vous au départ.
+          {{c|∙}} Tuer ne rapporte pas d’XP.
+          {{c|∙}} Les découvertes et le rituel de l’eau rapportent plus d’XP.
+          {{c|∙}} Points de sauvegarde dans les colonies.
               </description>
       </mode>
-      <mode ID="Daily" Title="Run quotidienne">
+      <mode ID="Daily" Title="Partie du jour">
         <description>
-          {{c|∙}} Une chance avec un personnage fixe et une graine de monde.
-          {{c|∙}} Actuellement en journée {{W|=now.dayOfYear=}} de {{W|=now.year=}}.
+          {{c|∙}} Un seul essai, avec un personnage et un monde imposés.
+          {{c|∙}} Nous sommes le jour {{W|=now.dayOfYear=}} de {{W|=now.year=}}.
               </description>
       </mode>
     </modes>

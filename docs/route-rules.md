@@ -27,6 +27,12 @@ mod: the mod ships no binary.
 | `Landmark` | directions to a place, in the journal | `LoreGenerator.GenerateLandmarkDirectionsTo(string, bool)` |
 | `Description` | a line that the game adds to the description of a sign or of an improved relic | `HandleEvent(GetShortDescriptionEvent)` of `Chat` and of six `Note…` parts |
 | `Interruption` | what stops an automatic action, « Vous cessez d’explorer : … » | `AutoAct.Interrupt(string, …)` |
+| `ChoiceTag` | the tag after a choice of a conversation, `[Accept Quest]` | `GetChoiceTagEvent.For` |
+| `Dialogue` | the reputation that the water ritual adds under a line of dialogue | `WaterRitual.HandleEvent(DisplayTextEvent)` |
+| `Statue` | the name of the statue of a creature and the first line of its description; both are saved with the object | `RandomStatue.SetCreature` |
+| `ParticleText` | a text that floats above a creature | the `ParticleText` methods of `GameObject` |
+| `ScreenTitle` | a title fixed in the scene of the game | `TradeScreen.UpdateTitleBars` (`InventoryCategories.fr.cs`) |
+| `Ability` | the name of an activated ability written in the code, « Prowl », and its description | `ActivatedAbilities.AddAbility`, `GameObject.SetActivatedAbilityDisplayName`, `ActivatedAbilityEntry.Read` (saved games) |
 | `NameTag` | a tag after a name, `[swimming]` or `(capacitor: Full)`; the result agrees with the name | none: `FrenchDescriptionBuilder` (`NameBuilder.fr.cs`) hands it over |
 | (body parts) | name of a body part or equipment slot | `BodyPart.GetCardinalName`, `GetOrdinalName`, `GetCardinalDescription`, `GetOrdinalDescription` |
 

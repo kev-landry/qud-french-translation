@@ -423,7 +423,7 @@
   </object>
   <object Name="Croc" Load="Merge">
     <part Name="Render" DisplayName="croc"/>
-    <part Name="Description" Short="=pronouns.Possessive= Des écailles crevantes et fissurées ressemblent à des pierres marquées."/>
+    <part Name="Description" Short="=pronouns.Possessive:pl= écailles chenues et fendillées ressemblent à de la pierre gravée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Croc Corpse" Load="Merge">
@@ -431,14 +431,14 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Raw Croc Meat" Load="Merge">
-    <part Name="Render" DisplayName="{{r|viande de crocodile crue}}"/>
-    <part Name="Description" Short="La viande de côtes maigre et collante a été arrachée de l’os enduit de plaquettes."/>
+    <part Name="Render" DisplayName="{{r|viande de croc crue}}"/>
+    <part Name="Description" Short="Une viande de côtes maigre et collante, arrachée à l’os gainé d’écailles."/>
     <part Name="Food" Message="C’est gras mais satisfaisant."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Dog" Load="Merge">
     <part Name="Render" DisplayName="chien sauvage"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:être:afterpronoun= un paquet de poils emêlés."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:être:afterpronoun= une masse grondante de poils emmêlés."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dog Corpse" Load="Merge">
@@ -518,7 +518,7 @@
   </object>
   <object Name="Glowpad" Load="Merge">
     <part Name="Render" DisplayName="nénuphar-lueur"/>
-    <part Name="Description" Short="Un disque de feuille brille à travers des veines lumineuses."/>
+    <part Name="Description" Short="Une feuille en disque luit par ses veines lumineuses."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Goat" Load="Merge">
@@ -815,17 +815,17 @@
   </object>
   <object Name="Mechanimist Pilgrim" Load="Merge">
     <part Name="Render" DisplayName="pèlerin mécanimiste"/>
-    <part Name="Description" Short="Le pèlerin porte un costume d’humilité : une robe simple, un chapeau à large bord, une écharpe de cérule, un dos délaissé et des yeux fatigués."/>
+    <part Name="Description" Short="Le pèlerin porte le costume de l’humilité : robe simple, chapeau à large bord, écharpe céruléenne, dos voûté et yeux las."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Pilgrim Still" Load="Merge">
     <part Name="Render" DisplayName="pèlerin mécanimiste"/>
-    <part Name="Description" Short="Le pèlerin porte un costume d’humilité : une robe simple, un chapeau à large bord, une écharpe de cérule, un dos délaissé et des yeux fatigués."/>
+    <part Name="Description" Short="Le pèlerin porte le costume de l’humilité : robe simple, chapeau à large bord, écharpe céruléenne, dos voûté et yeux las."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechnamist rummager" Load="Merge">
     <part Name="Render" DisplayName="ramasseur mécanimiste"/>
-    <part Name="Description" Short="=pronouns.Possessive= Le revers est enveloppé dans des robes déchirées de la couleur de l’argile. =pronouns.possessive= les lèvres déchirées, et =pronouns.possessive= Les yeux se tournent vers les bijoux."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= bosse disparaît sous une prairie de haillons couleur d’ardoise. Des mèches de barbe emmêlée s’étalent contre =pronouns.possessive:pl= lèvres gercées, et =pronouns.possessive:pl= yeux filent d’un bibelot proche à l’autre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Miner Mk I" Load="Merge">
@@ -883,16 +883,16 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrapbot_Scrapsaw" Load="Merge">
-    <part Name="Render" DisplayName="{{c|scie à ferraille}}"/>
+    <part Name="Render" DisplayName="{{c|scie de ferraille}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Scrapbot Mechanimist" Load="Merge">
     <part Name="Render" DisplayName="robot {{c|de ferraille}} reprogrammé"/>
-    <part Name="RulesDescription" Text="{{y|Réprogrammé par}} Les mécanimistes"/>
+    <part Name="RulesDescription" Text="{{y|Reprogrammé par}} les mécanimistes"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrapbot_Junkshovel" Load="Merge">
-    <part Name="Render" DisplayName="{{c|pelle à écrasement}}"/>
+    <part Name="Render" DisplayName="{{c|pelle de ferraille}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Slugsnout" Load="Merge">
@@ -2249,8 +2249,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Zealot" Load="Merge">
-    <part Name="Render" DisplayName="zélète mécanimiste"/>
-    <part Name="Description" Short="Les engrenages et les rondures de toutes tailles sont encornés aux marges de =pronouns.possessive= corps, et =pronouns.possessive= les lèvres tremblent en récitant la liturgie chromatique."/>
+    <part Name="Render" DisplayName="zélote mécanimiste"/>
+    <part Name="Description" Short="Des engrenages et des cercles de toutes tailles sont tatoués dans les marges de =pronouns.possessive:m= corps, et =pronouns.possessive:pl= lèvres frémissent en récitant la liturgie chromaïque."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Catechist" Load="Merge">
@@ -3219,8 +3219,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Giant Clam" Load="Merge">
-    <part Name="Render" DisplayName="huître gigantesque"/>
-    <part Name="Description" Short="Les demi-couches de calcium en forme d’onde géante sont recouvertes de mousse et d’algues. Elles sont situées à un angle ouvert et accueillant, et le muscle du portail au centre bat avec régularité spatiotemporelle."/>
+    <part Name="Render" DisplayName="palourde géante"/>
+    <part Name="Description" Short="Deux gigantesques demi-coquilles de calcium, ondulées comme un signal, sont poudrées de mousse et d’algues. Elles bâillent selon un angle accueillant, et le muscle-portail en leur centre palpite avec une régularité spatiotemporelle."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PsychicSeekerHunter" Load="Merge">
@@ -4600,8 +4600,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Armorer" Load="Merge">
-    <part Name="Render" DisplayName="armureuse"/>
-    <part Name="Description" Short="Clip de langue entre =pronouns.possessive= un prétexte à chaux de chaux et un baril de =pronouns.possessive= la poitrine. =pronouns.Subjective= =verb:agripper:afterpronoun= un couteau et un marteau pour travailler le cuir et le métal."/>
+    <part Name="Render" DisplayName="forgeronne d’armures"/>
+    <part Name="Description" Short="Des pinces sont coincées entre =pronouns.possessive:m= tablier roussi de suie et le tonneau de =pronouns.possessive:f= poitrine. =pronouns.Subjective= =verb:serrer:afterpronoun= dans ses poings un couteau pivotant et un marteau, pour travailler le cuir et le métal."/>
     <tag Name="StaticLikeReason" Value="leur avoir fabriqué une armure artisanale"/>
     <tag Name="StaticHateReason" Value="avoir refusé de leur fabriquer une armure artisanale"/>
     <xtagGrammar gender="f"/>
@@ -4728,11 +4728,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="WatervineFarmerConvert" Load="Merge">
-    <part Name="Description" Short="=pronouns.Possessive= la kufiya a été coupée et recouverte d’un couvercle, et =pronouns.subjective= =verb:avoir:afterpronoun= a conçu un sac de vin en cuivre pour imiter l’habitude de l’argile des chromiens. Une fasce de vigne d’eau liée avec du fil de cuivre est suspendue sur =pronouns.possessive= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= un pouce à ongles salés sur un talisman de circuit cassé."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= kufiya a été coupée et recousue en capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé un sac à vinewafers pour imiter l’habit ardoise du peuple chromaïque. Une gerbe de vigne d’eau liée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= d’un pouce à l’ongle salé un talisman fait d’un circuit imprimé fêlé."/>
   </object>
   <object Name="PigFarmerConvert" Load="Merge">
     <part Name="Render" DisplayName="éleveur de porcs et mécanimiste converti"/>
-    <part Name="Description" Short="=pronouns.Possessive= la kufiya a été coupée et recouverte d’un couvercle, et =pronouns.subjective= =verb:avoir:afterpronoun= a conçu un sac de pomme pour imiter l’habitude de l’argile des chromiens. Un bâton de berger recouvert de fil de cuivre est suspendu sur =pronouns.possessive= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= un pouce à ongles salés sur un talisman de circuit cassé."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= kufiya a été coupée et recousue en capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé un sac à pommes pour imiter l’habit ardoise du peuple chromaïque. Une houlette gainée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= d’un pouce à l’ongle salé un talisman fait d’un circuit imprimé fêlé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CannibalConvert" Load="Merge">
@@ -4754,7 +4754,7 @@
   </object>
   <object Name="OasisGlowpad" Load="Merge">
     <part Name="Render" DisplayName="nénuphar-lueur aux teintes étranges"/>
-    <part Name="Description" Short="Un disque de feuille brille à travers des veines lumineuses, avec un néon clignotant dans la publicité. =pronouns.possessive= Le pad humide est un trésor de marchandises."/>
+    <part Name="Description" Short="Une feuille en disque luit par ses veines lumineuses et clignote en néon, comme une réclame. Un trésor de marchandises est étalé sur =pronouns.possessive:f= feuille humide."/>
     <part Name="SecretObjectTalk" text="Un nénuphar-lueur {{C|aux teintes étranges}}" message="Vous connaissez maintenant l’emplacement d’un nénuphar-lueur {{C|aux teintes étranges}}."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -4773,8 +4773,8 @@
     <tag Name="SharesRecipeText" Value="Quelle odeur savoureuse ! Apprends-moi à cuisiner le plat préféré des pèlerins du Stilt."/>
   </object>
   <object Name="SixDayZealot" Load="Merge">
-    <part Name="Render" DisplayName="zélète du Stilt de Six Jours"/>
-    <part Name="Description" Short="Les engrenages et les rondures de toutes tailles sont encornés aux marges de =pronouns.possessive= corps, et =pronouns.possessive= les lèvres tremblent en récitant la liturgie chromatique."/>
+    <part Name="Render" DisplayName="zélote du Six Day Stilt"/>
+    <part Name="Description" Short="Des engrenages et des cercles de toutes tailles sont tatoués dans les marges de =pronouns.possessive:m= corps, et =pronouns.possessive:pl= lèvres frémissent en récitant la liturgie chromaïque."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Lulihart" Load="Merge">

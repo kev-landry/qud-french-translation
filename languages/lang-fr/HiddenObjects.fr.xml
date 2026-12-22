@@ -897,7 +897,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Rebekah Hologram" Load="Merge">
-    <part Name="Render" DisplayName="hologramme de Rébecca"/>
+    <part Name="Render" DisplayName="hologramme de Rebekah"/>
     <part Name="Description" Short="La robe coule sur de petites épaules, et un voile latéral donne une forme glissante à un visage incliné à l’angle de l’anonymat. Enfin, libérée de la dentelle de son manchon, une main est mouillée comme une lampe sorcière, et brille en équité."/>
     <xtagGrammar gender="m"/>
   </object>

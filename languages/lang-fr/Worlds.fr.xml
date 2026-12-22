@@ -212,9 +212,9 @@
       <zone Level="11" x="1" y="0" Load="Merge" Name="passage de rivière" NameContext="Bethesda Susa" IndefiniteArticle="un" DefiniteArticle="le"/>
       <zone Level="11" x="1" y="1" Load="Merge" Name="quai détruit" NameContext="Bethesda Susa" IndefiniteArticle="un" DefiniteArticle="le"/>
       <zone Level="11" x="1" y="2" Load="Merge" Name="passage de rivière" NameContext="Bethesda Susa" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="12" x="1" y="1" Load="Merge" Name="piscines de guérison" NameContext="Bethesda Susa" IndefiniteArticle="des" DefiniteArticle="les"/>
-      <zone Level="13" x="1" y="1" Load="Merge" Name="piscines de guérison" NameContext="Bethesda Susa" IndefiniteArticle="des" DefiniteArticle="les"/>
-      <zone Level="14" x="1" y="1" Load="Merge" Name="piscines de guérison" NameContext="Bethesda Susa" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="12" x="1" y="1" Load="Merge" Name="bassins de guérison" NameContext="Bethesda Susa" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="13" x="1" y="1" Load="Merge" Name="bassins de guérison" NameContext="Bethesda Susa" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="14" x="1" y="1" Load="Merge" Name="bassins de guérison" NameContext="Bethesda Susa" IndefiniteArticle="des" DefiniteArticle="les"/>
       <zone Level="15" x="1" y="1" Load="Merge" Name="garde abandonnée" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
       <zone Level="16-17" x="1" y="1" Load="Merge" Name="salle en ruines" NameContext="Bethesda Susa" IndefiniteArticle="la" DefiniteArticle="la"/>
       <zone Level="18" x="1" y="1" Load="Merge" Name="salle en ruines" NameContext="Bethesda Susa" IndefiniteArticle="la" DefiniteArticle="la"/>

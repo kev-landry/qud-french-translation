@@ -108,6 +108,15 @@ stairway-down	Popup	^Would you like to walk to the nearest stairway down\?$	Voul
 regain-bearings	Popup	^You regain your bearings\.$	Vous retrouvez vos repères.
 # EquipmentScreen
 empty-slot	Popup	^You don't have anything to use in that slot\.$	Vous n’avez rien à utiliser dans cet emplacement.
+# WaterRitualBuySecret, WaterRitualCookingRecipe
+share-place	Popup	^(?<who>.+?) (?<verb>shares|share) the location of (?<place>.+)\.$	{who} vous {verb:show} l’emplacement {place:de}.
+share-recipe	Popup	^(?<who>.+?) (?<verb>shares|share) a recipe with you\.$	{who} vous {verb:confide} une recette.
+share-recipe-name	Popup	^(?<who>.+?) (?<verb>shares|share) the recipe for (?<recipe>.+)!$	{who} vous {verb:confide} une recette : {recipe} !
+share-gossip	Popup	^(?<who>.+?) (?<verb>shares|share) some gossip with you\.(?<text>\n\n"[^"]+")?$	{who} vous {verb:confide} une rumeur.{?{text}}
+share-sultan	Popup	^(?<who>.+?) (?<verb>shares|share) an event from the life of a sultan with you\.(?<text>\n\n"[^"]+")$	{who} vous {verb:tell} un épisode de la vie d’un sultan.{text}
+# SixDayZealot.ZealotDeclaim
+zealot-yells	MessageLog,Popup	^The zealot yells (?<line>'.+')$	Le zélote hurle : {line:zealot}
+zealot-frozen	MessageLog,Popup	^The zealot mumbles inaudibly, encased in ice\.$	Le zélote marmonne, inaudible, dans sa gangue de glace.
 # TradeUI, title of the item menu
 trade-select-action	Popup	^select an action$	choisissez une action
 # PointOfInterest.NavigateTo: the game writes "the " before a name that has its own article.
@@ -127,6 +136,8 @@ rapid-advancement	Popup	^You have rapidly advanced (?<mutation>.+) by (?<amount>
 # --- Menu choices -------------------------------------------------------------
 # XRLCore, pause menu
 pause-menu	PopupOption	^(?<label>Control Mapping|Game Info|Save and Quit|Set Checkpoint|Restore Checkpoint)$	{label:pause-menu}
+# TradeUI.ShowVendorActions
+trade-action	PopupOption	^(?<label>Look|Add to trade|Identify|Repair|Recharge|Read)$	{label:trade-action}
 
 # --- Journal: LoreGenerator.GenerateLandmarkDirectionsTo -----------------------
 landmark-near-deep	Landmark	^near (?<place>.+), (?<depth>\d+) strata deep$	près {place:landmark:de}, à {depth:strate|strates} de profondeur
@@ -176,9 +187,50 @@ note-value	Description	^.+ (?:has|have) (?<n>[+-]\d+) to \S+ (?<stat>dodge value
 chat-sign-says	MessageLog,Popup	^(?<who>(?:Le|La|Les|Un|Une|Des) (?:panneau|enseigne)[^":!?]*) (?:says|say), '(?<text>.+)'(?<end>\.)?$	{who} indique : « {text} »{?{end}}
 chat-says	MessageLog,Popup	^(?<who>[^":!?]+) (?:says|say), '(?<text>.+)'(?<end>\.)?$	{who} dit : « {text} »{?{end}}
 
+# --- Titles fixed in the scene of the game: TradeScreen.titleText ------------------
+screen-trade	ScreenTitle	^(?<title>TRADE)$	{title:screen-title}
+
+# --- Conversations --------------------------------------------------------------
+# GetChoiceTagEvent: the parts of XRL.World.Conversations.Parts that write E.Tag.
+choice-label	ChoiceTag	^\[(?<label>Fight|Accept Quest|Accept Quest - level-based reward|Complete Quest Step|Complete Quest|Complete Quest - level-based reward|Select limb to infect)\]$	[{label:choice-tag}]
+choice-water-ritual	ChoiceTag	^\[begin water ritual; (?<n>\d+) dram of (?<liquid>.+)\]$	[commencer le rituel de l’eau ; {n} dram {liquid:de}]
+choice-learn-recipe	ChoiceTag	^\[learn to cook (?<recipe>.+): (?<cost>[+-]?\d+) reputation\]$	[apprendre une recette, {recipe} : {cost} de réputation]
+choice-skill-points	ChoiceTag	^\[gain (?<n>\d+) (?<unit>skill points): (?<cost>[+-]?\d+) reputation\]$	[obtenir {n} {unit:choice-tag} : {cost} de réputation]
+choice-gain	ChoiceTag	^\[gain (?<what>.+): (?<cost>[+-]?\d+) reputation\]$	[obtenir {what} : {cost} de réputation]
+choice-infection	ChoiceTag	^\[become infected with (?<what>.+): (?<cost>[+-]?\d+) reputation\]$	[contracter une infection, {what} : {cost} de réputation]
+choice-reputation	ChoiceTag	^\[(?<cost>[+-]?\d+) reputation\]$	[{cost} de réputation]
+# RequireReputation: the feeling as a noun, since "aimé" would agree with the player.
+choice-feeling	ChoiceTag	^\[(?<feeling>Hated by|Disliked by|Indifferent to|Liked by|Loved by) (?<faction>.+)\]$	[{feeling:feeling} {faction:de}]
+# WaterRitual.HandleEvent(DisplayTextEvent), after the separator
+ritual-reputation	Dialogue	^Your reputation with (?<faction>.+) is (?<n>-?\d+)\.\n(?<who>.+) can award an additional (?<more>\d+) reputation\.$	Votre réputation auprès {faction:de} est de {n}.\n{who} peut encore vous accorder {more} de réputation.
+
+# --- Statues: RandomStatue.SetCreature ------------------------------------------
+statue-name	Statue	^(?<material>stone|marble|wood) (?<type>statue|carving) of (?<who>.+)$	{type:statue} {material:statue} {who:de}
+statue-description	Statue	^This (?<type>statue|carving) worked from (?<material>stone|marble|wood) intricately depicts (?<who>.+):$	{type:this-statue} {material:statue} représente {who} dans les moindres détails :
+
+# --- Texts that float above a creature: GameObject.ParticleText -------------------
+# SixDayZealot.ZealotDeclaim: the line without its quotation marks.
+zealot-floating	ParticleText	^(?<line>Make an offering at the Argent Well! .+|Cast down your artifacts! .+|Piety compels you .+|The Machine commands .+)$	{line:zealot}
+
 name-tag-state	NameTag	^\[(?<state>swimming|wading|cracked|sitting|prone|rusted|deactivated|stuck|no cells)\]$	[{state:name-tag}]
 name-tag-place	NameTag	^\[(?<state>sitting on|lying on|enclosed in|engulfed by|stuck in) (?<what>.+)\]$	[{state:name-tag} {what}]
 name-tag-cells	NameTag	^\[(?<n>\d+) cells?\]$	[{n:cellule|cellules}]
 name-tag-charge	NameTag	^\((?<level>[A-Z][A-Za-z -]+)\)$	({level:charge})
 name-tag-source	NameTag	^\((?<source>capacitor|clockwork|circuitry|flywheel|integrated power): (?<level>[A-Z][A-Za-z -]+)\)$	({source:power-source} : {level:charge})
 name-tag-source-number	NameTag	^\((?<source>capacitor|clockwork|circuitry|flywheel|integrated power): (?<level>~?\d+%?)\)$	({source:power-source} : {level})
+
+# --- Activated abilities: ActivatedAbilities.AddAbility, names written in the code ----
+ability-turret	Ability	^Tinker Turret  \[(?<n>\d+) remaining\]$	Bricoler une tourelle [reste {n}]
+ability-clone	Ability	^Clone \[(?<n>\d+) left\]$	Cloner [reste {n}]
+ability-mine	Ability	^Lay Mine \[(?<mine>.*?) ?mk (?<mark>[IVX]+)\]$	Poser une mine [{mine} mk {mark}]
+ability-telekinesis	Ability	^You can use this ability to choose an object to interact with telekinetically\. You can also use telekinesis directly by interacting with an object via Look or Interact Nearby\.\n\nWhen moving things telekinetically, "move" or "pull" indicates moving something gently, with as little force as needed, minimizing any injuries or damage from accidents\. "Hurl" indicates moving something with maximum possible force\.$	Choisissez un objet à manipuler par télékinésie. Vous pouvez aussi vous en servir directement sur un objet, en le regardant ou en interagissant avec ce qui est à proximité.\n\n« Déplacer » ou « tirer » bouge l’objet en douceur, avec aussi peu de force que possible, pour limiter les blessures et les dégâts accidentels. « Projeter » le bouge avec toute la force possible.
+ability-telekinetic-throwing	Ability	^Normally, one uses one's telekinesis to augment throwing\. Toggle this ability to control this behavior\.$	D’ordinaire, la télékinésie renforce vos lancers. Cette capacité active ou désactive cet effet.
+ability	Ability	^(?<name>[A-Z][A-Za-z -]+!?)$	{name:ability}
+
+# --- Garbage.AttemptRifle ------------------------------------------------------
+rifle-find	MessageLog,Popup	^You rifle through (?<what>.+), and find (?<found>.+)\.$	Vous fouillez {what} et trouvez {found}.
+rifle-nothing	MessageLog,Popup	^You rifle through (?<what>.+), but you find nothing\.$	Vous fouillez {what} sans rien trouver.
+rifle-somebody	MessageLog	^Somebody rifles through (?<what>.+?)(?: to their (?<where>[^ .]+(?: [^ .]+)?))?\.$	Quelqu’un fouille {what}{? {where:to-the}}.
+rifle	MessageLog	^(?<who>[^":!?]+?) (?<verb>rifles|rifle) through (?<what>.+)\.$	{who} {verb:rifle} {what}.
+rifle-place	MessageLog,Popup	^Rifling through (?<what>.+), (?:you|vous) piece together clues and determine the location of:\n\n(?<note>[\s\S]+)$	En fouillant {what}, vous recoupez des indices et découvrez l’emplacement de ceci :\n\n{note}
+rifle-conclusion	MessageLog,Popup	^Rifling through (?<what>.+), (?:you|vous) piece together clues and arrive at the following conclusion:\n\n(?<note>[\s\S]+)$	En fouillant {what}, vous recoupez des indices et arrivez à cette conclusion :\n\n{note}

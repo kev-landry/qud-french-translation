@@ -69,6 +69,31 @@ namespace LanguagesOfQudFrench.Tests
                 Part("scellé", Adjective), Part("outre", Base), Part("de 32 drams d’eau", Clause), Part("[vide]", Tag)));
         }
 
+        [Theory]
+        [InlineData("{{B|eau}}", "{{B|eau}}")]
+        [InlineData("{{B|eau}}", "{{B|eau}} {{Y|salée}}", "{{Y|salé}}")]
+        [InlineData("{{B|eau}}", "{{B|eau}} {{w|saumâtre}} {{r|sanglante}}", "{{r|sanglant}}", "{{w|saumâtre}}")]
+        [InlineData("{{m|vin}}", "{{m|vin}} {{Y|dilué}}", "{{Y|dilué}}")]
+        [InlineData("{{Y|sel}}", "{{Y|sel}} {{C|lumineux}}", "{{C|lumineux}}")]
+        [InlineData("{{slimy|vase}}", "{{slimy|vase}} {{C|lumineuse}}", "{{C|lumineux}}")]
+        [InlineData("{{g|algues}}", "{{g|algues}} {{Y|salées}}", "{{Y|salé}}")]
+        [InlineData("{{brainbrine|saumure cérébrale}}", "{{brainbrine|saumure cérébrale}} {{W|sucrée}}", "{{W|sucré}}")]
+        public void AdjectivesOfALiquidFollowIt(string noun, string expected, params string[] adjectives)
+        {
+            Assert.Equal(expected, FrenchNames.LiquidName(adjectives, noun, TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("de {{B|eau douce}}", "d’{{B|eau douce}}")]
+        [InlineData("de {{m|vin}}", "de {{m|vin}}")]
+        [InlineData("de 32 drams d’eau", "de 32 drams d’eau")]
+        [InlineData("[vide]", "[vide]")]
+        [InlineData("dent", "dent")]
+        public void AClauseIsContracted(string clause, string expected)
+        {
+            Assert.Equal(expected, FrenchNames.ContractClause(clause, TestData.Lexicon));
+        }
+
         [Fact]
         public void TextThatIntroducesTheNameStaysFirst()
         {

@@ -1430,11 +1430,11 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chalkboard" Load="Merge">
-    <part Name="Render" DisplayName="planches à écrire"/>
-    <part Name="Description" Short="La pierre de l’argile est enduite de la pensée externe et maintenue par le monstre."/>
-    <tag Name="HeroNameTitleDescriptor" Value="Sage, sophiste, éliminable, poussière"/>
-    <tag Name="HeroNameTitleClientele" Value="Les sophistes, les penseurs, les érudits, les étudiants"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="tableau noir"/>
+    <part Name="Description" Short="Une plaque d’ardoise, poudrée des restes nébuleux de pensées mises au-dehors, est tenue en l’air par le monstre."/>
+    <tag Name="HeroNameTitleDescriptor" Value="Sage,Sophiste,Effaçable,Poussiéreux"/>
+    <tag Name="HeroNameTitleClientele" Value="Sophistes,Bricoleurs,Érudits,Élèves"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Display Breadboard" Load="Merge">
     <part Name="Render" DisplayName="panneau d’affichage"/>
@@ -1480,7 +1480,7 @@
   </object>
   <object Name="Painting" Load="Merge">
     <part Name="Render" DisplayName="peinture"/>
-    <part Name="Description" Short="L’huile nacrée mouille le lin et coule sur l’établi. À partir du plan de la toile, une image est pressée."/>
+    <part Name="Description" Short="Une huile nacrée mouille le lin écru et a goutté sur le chevalet. Du plan de la toile, une image cherche à sortir."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mushroom Case" Load="Merge">

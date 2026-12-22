@@ -267,9 +267,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gaslight Sword" Load="Merge">
-    <part Name="Render" DisplayName="épée à {{gaslight|lampe à gaz}}"/>
-    <part Name="Description" Short="Par un trou dans la prise de bois, il tire un faisceau de lumière pâle, long et étroit, qui se réchauffe à la température de fusion de l’acier et se déplace."/>
-    <part Name="Gaslight" ChargedName="épée à {{gaslight|lampe à gaz}}" UnchargedName="épée à lampe à gaz"/>
+    <part Name="Render" DisplayName="flissa à {{gaslight|lampe à gaz}}"/>
+    <part Name="Description" Short="Un long faisceau effilé de lumière pâle sort par un trou percé dans la poignée de bois. En mouvement, il chauffe jusqu’à faire fondre l’acier et évide la matière en ronflant."/>
+    <part Name="Gaslight" ChargedName="flissa à {{gaslight|lampe à gaz}}" UnchargedName="flissa à lampe à gaz"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gaslight Chisel" Load="Merge">
@@ -481,7 +481,7 @@
   <object Name="Ceremonial Khopesh" Load="Merge">
     <part Name="Render" DisplayName="vibrokhopesh cérémonial"/>
     <part Name="Description" Short="Un ruban d’azurum traverse la poignée et pilote l’arc extérieur de l’acier fantôme. La lame se fond dans la scripture d’un vers oublié."/>
-    <part Name="BootSequence" VerbOnBootInitialized="le bruit" VerbOnBootDone="hum" VerbOnBootAborted="le claquage"/>
+    <part Name="BootSequence" VerbOnBootInitialized="bourdonner" VerbOnBootDone="ronronner" VerbOnBootAborted="claquer"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Long Sword8" Load="Merge">
@@ -1035,7 +1035,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseShotgunProjectile" Load="Merge">
-    <part Name="Render" DisplayName="explosion de tir"/>
+    <part Name="Render" DisplayName="décharge de plombs"/>
     <part Name="Projectile" PassByVerb="zing"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1437,17 +1437,17 @@
   </object>
   <object Name="Stinger" Load="Merge">
     <part Name="Render" DisplayName="dard"/>
-    <part Name="Description" Short="Une chose de barbe caudale est plantée dans un joyau de rosée empoisonnée."/>
+    <part Name="Description" Short="Une sorte de barbillon caudal, où perle un joyau de rosée venimeuse."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Stinger Poison" Load="Merge">
-    <tag Name="VariantName" Value="Stinger (Venin empoisonnant)"/>
+    <tag Name="VariantName" Value="Dard (venin empoisonné)"/>
   </object>
   <object Name="Stinger Paralysis" Load="Merge">
-    <tag Name="VariantName" Value="Piquet paralysant"/>
+    <tag Name="VariantName" Value="Dard (venin paralysant)"/>
   </object>
   <object Name="Stinger Confusion" Load="Merge">
-    <tag Name="VariantName" Value="Dard (Venin Confus)"/>
+    <tag Name="VariantName" Value="Dard (venin de confusion)"/>
   </object>
   <object Name="Horns" Load="Merge">
     <part Name="Render" DisplayName="cornes"/>
@@ -1732,7 +1732,7 @@
   <object Name="Gas Tumbler" Load="Merge">
     <part Name="Render" DisplayName="bouteille à gaz"/>
     <part Name="Description" Short="Les réservoirs en cristacier coloré sont montés sur un arrière-plan, dont les vannes sortent des pressuriseurs de flux et une coupe de tuyaux permet plusieurs flux d’entrée."/>
-    <part Name="BootSequence" VerbOnBootInitialized="tourner" VerbOnBootDone="le pop" VerbOnBootAborted="éclaboussure"/>
+    <part Name="BootSequence" VerbOnBootInitialized="tournoyer" VerbOnBootDone="éclater" VerbOnBootAborted="crachoter"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Flawless Crysteel Shardmail" Load="Merge">
@@ -1836,10 +1836,10 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gyrocopter Backpack" Load="Merge">
-    <part Name="Render" DisplayName="sac à dos {{b-B-Y-Y-Y-Y-Y-Y-B-b alternation|Gyroptera}}"/>
-    <part Name="Description" Short="Les lames articulées se déploient pour former une vis aérienne qui est soufflée vers le haut par un propulseur aérien monté en dessous. Sur activation, l’équippeur prend le vol."/>
-    <part Name="BootSequence" VerbOnBootInitialized="une toux" VerbOnBootDone="un bruit de moteur" VerbOnBootAborted="éclaboussure"/>
-    <part Name="MechanicalWings" NameForStatus="Le train de conduite" FlightSourceDescription="sac à dos Gyroptera"/>
+    <part Name="Render" DisplayName="{{b-B-Y-Y-Y-Y-Y-Y-B-b alternation|gyrocoptère}} dorsal"/>
+    <part Name="Description" Short="Des pales articulées se déploient en une vis aérienne, soufflée vers le haut par un propulseur d’air monté dessous. Une fois activé, il fait prendre son envol à qui le porte."/>
+    <part Name="BootSequence" VerbOnBootInitialized="tousser" VerbOnBootDone="vrombir" VerbOnBootAborted="crachoter"/>
+    <part Name="MechanicalWings" NameForStatus="Transmission" FlightSourceDescription="gyrocoptère dorsal"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Helping Hands" Load="Merge">
@@ -1865,7 +1865,7 @@
   </object>
   <object Name="Strength Exo" Load="Merge">
     <part Name="Render" DisplayName="{{K-y-K-K-K-K-K-K-K-K sequence|exosquelette}} {{W-W-W-W-W-R sequence|motorisé}}"/>
-    <part Name="BootSequence" VerbOnBootInitialized="hurlement" VerbOnBootDone="hum" VerbOnBootAborted="le thunk"/>
+    <part Name="BootSequence" VerbOnBootInitialized="geindre" VerbOnBootDone="ronronner" VerbOnBootAborted="cogner"/>
     <part Name="EquipStatBoost" NameForStatus="Assistance Servo"/>
     <part Name="Description" Short="Les tubes de la scie se regroupent pour échafauder la forme humaine."/>
     <xtagGrammar gender="m"/>
@@ -2440,7 +2440,7 @@
   <object Name="Rocket Skates" Load="Merge">
     <part Name="Render" DisplayName="{{K|patins}} à {{rocket|fusée}}"/>
     <part Name="Description" Short="La chaussure à ailerons et à roues était devenue le sceau de plusieurs sectes de socionautes par le Sultanat tardif. Pendant des décennies, leurs ancêtres se sont parcourus à travers les pipelines capsules de l’arcologie en pente, le démantelant plaque par plaque, poursuivi par la police mais transporté par leurs patins jusqu’à la sécurité de leurs cachettes de mousse. La métaphore était écrite sur les entrailles de verre de la ville : brûler le passé. Rocket into the future."/>
-    <part Name="BootSequence" VerbOnBootInitialized="une toux" VerbOnBootDone="fwoosh" VerbOnBootAborted="éclaboussure"/>
+    <part Name="BootSequence" VerbOnBootInitialized="tousser" VerbOnBootDone="vrombir" VerbOnBootAborted="crachoter"/>
     <part Name="SaveModifier" NameForStatus="Le train de conduite"/>
     <part Name="TemperatureAdjuster" NameForStatus="Contrôle des émissions"/>
     <xtagGrammar gender="m"/>
@@ -2466,9 +2466,9 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Anti-Gravity Boots" Load="Merge">
-    <part Name="Render" DisplayName="{{K|chaussures anti-gravité}}"/>
-    <part Name="Description" Short="Les bandes ur-métales sur les semelles sont magnétisées par des bobines bosoniques, ce qui produit une bande continue de bulles de masse négative qui repoussent le porteur vers le haut."/>
-    <part Name="MechanicalWings" NameForStatus="Système anti-gravité" FlightSourceDescription="chaussures anti-gravité"/>
+    <part Name="Render" DisplayName="{{K|bottes antigravité}}"/>
+    <part Name="Description" Short="Des bandes d’ur-métal, sous les semelles, sont magnétisées par des bobines bosoniques et produisent un ruban continu de bulles de masse négative qui repoussent vers le haut la personne qui les porte."/>
+    <part Name="MechanicalWings" NameForStatus="Système antigravité" FlightSourceDescription="bottes antigravité"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Kaleidocera Krakows" Load="Merge">
@@ -2698,7 +2698,7 @@
     <part Name="Render" DisplayName="halo {{crystalline|cristallin}}"/>
     <part Name="Description" Short="Le violet byzantin brûle à une teinte moyenne sur les prismes tranchants et liés du cristal. Il résonne avec une nouvelle vie et une ingéniosité."/>
     <part Name="RulesDescription" Text="Vous permet de rafraîchir aléatoirement un temps de recharge lors de son utilisation."/>
-    <part Name="BootSequence" VerbOnBootInitialized="vibrer" VerbOnBootDone="sonner" VerbOnBootAborted="encore"/>
+    <part Name="BootSequence" VerbOnBootInitialized="vibrer" VerbOnBootDone="tinter" VerbOnBootAborted="s’immobiliser"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TauDagger" Load="Merge">
@@ -3369,8 +3369,8 @@
   </object>
   <object Name="NocturnalApex" Load="Merge">
     <part Name="Description" Short="Les rythmes métaboliques des habitants de la Ville Sainte sont synchronisés à leurs rituels diurnes : pendant la journée, reposer dans la prière à l’ombre d’un ziggurat flatté ; pendant la nuit, randonner l’arboreta toxique pour les sacrifices."/>
-    <part Name="Render" DisplayName="{{Y|sommet nocturne}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Une fois par nuit, vous pouvez faire le prowl, en gagnant +6 d’agilité et +10 de vitesse de mouvement pendant 100 tours."/>
+    <part Name="Render" DisplayName="{{Y|prédateur nocturne}}"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Une fois par nuit, vous pouvez rôder : +6 en Agilité et +10 en vitesse de déplacement pendant 100 tours."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="AirCurrentMicrosensor" Load="Merge">
@@ -3393,13 +3393,13 @@
   </object>
   <object Name="PhaseHarmonicModulator" Load="Merge">
     <part Name="Description" Short="Les sommets inversés équilibrent la microstructure d’une unité de contrôle logée dans un disque bionique."/>
-    <part Name="Render" DisplayName="{{Y|modulateur harmonic de phase}}"/>
+    <part Name="Render" DisplayName="{{Y|modulateur à harmonique de phase}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez interagir avec des objets et des créatures en phase et hors phase."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FireSuppressionSystem" Load="Merge">
     <part Name="Description" Short="Le gel activé par la chaleur est stocké dans une capsule bionique et distribué par des tuyaux en caoutchouc sous-cutanés."/>
-    <part Name="Render" DisplayName="{{Y|système de lutte contre les incendies}}"/>
+    <part Name="Render" DisplayName="{{Y|système d’extinction d’incendie}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Il décharge automatiquement le gel retardant à chaque tour."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3489,8 +3489,8 @@
   </object>
   <object Name="MedassistModule" Load="Merge">
     <part Name="Description" Short="Les stents et les applicateurs pneumatiques sont connectés à une unité de contrôle intelligente qui dicte l’injection de colorants protéiques dans les veines."/>
-    <part Name="Render" DisplayName="{{Y|module de médassiste}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Réduit le coût d’action de l’application d’injecteurs de 80%. Peut être chargé avec jusqu’à 8 injecteurs, que le module AI de médiassist appliquera automatiquement au besoin (à sa discrétion) sans coût d’action."/>
+    <part Name="Render" DisplayName="{{Y|module d’assistance médicale}}"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Réduit le coût d’action de l’application d’injecteurs de 80%. Peut être chargé avec jusqu’à 8 injecteurs, que l’IA du module vous administrera d’elle-même quand elle le jugera utile, sans coût d’action."/>
     <part Name="ReduceEnergyCosts" NameForStatus="Système manuelStent"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3605,9 +3605,9 @@
   </object>
   <object Name="Phase-Adaptive Scope" Load="Merge">
     <part Name="Description" Short="Une petite lune de tétraxenonoglas est courbée au rayon Q pour expliquer la parallaxe interdimensionnelle."/>
-    <part Name="Render" DisplayName="{{Y|objectif d’adaptation par phase}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Quand vous tirez un missile ou lancez quelque chose, votre projectile change de phase pour passer par les obstacles et atteindre votre cible."/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="{{Y|lunette à adaptation de phase}}"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Quand vous tirez ou lancez quelque chose, votre projectile change de phase pour traverser les obstacles et atteindre votre cible."/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Schemasoft4" Load="Merge">
     <part Name="Description" Short="Ces puces sont codées pour une classe d’objets de haut niveau."/>
@@ -3654,7 +3654,7 @@
   </object>
   <object Name="StasisProjector" Load="Merge">
     <part Name="Description" Short="Les cristaux se replient le long des angles de calme."/>
-    <part Name="Render" DisplayName="{{Y|projecteur de stasis}}"/>
+    <part Name="Render" DisplayName="{{Y|projecteur de stase}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Activée ; temps de recharge : 100.&#10;Crée jusqu’à 6 cases adjacentes de champ de stasis qui durent environ 5 tours."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3678,7 +3678,7 @@
   </object>
   <object Name="StasisEntangler" Load="Merge">
     <part Name="Description" Short="Les faces de cristal rasés sont matrixées et anglées pour transmettre le calme sur un graphe de sommets vivants."/>
-    <part Name="Render" DisplayName="{{Y|enchevêtrement de stasis}}"/>
+    <part Name="Render" DisplayName="{{Y|intriqueur de stase}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Activée. Temps de recharge 200.&#10;Vous choisissez une créature en ligne de vue. Toutes les autres créatures sont placées dans des champs de stase pendant 15 tours."/>
     <xtagGrammar gender="m"/>
   </object>

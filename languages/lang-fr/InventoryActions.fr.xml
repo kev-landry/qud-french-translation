@@ -177,7 +177,7 @@
     <key>j</key>
   </inventoryAction>
   <inventoryAction Name="LoadTonic">
-    <display>charger dans le module de médassiste</display>
+    <display>charger dans le module d’assistance médicale</display>
     <key>m</key>
   </inventoryAction>
   <inventoryAction Name="ImprintRecoiler">
