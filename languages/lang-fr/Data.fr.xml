@@ -111,7 +111,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownGoggles" Load="Merge">
-    <part Name="Render" DisplayName="lunettes de soleil"/>
+    <part Name="Render" DisplayName="lunettes de protection"/>
     <part Name="Description" Short="Les voyants arrondis sont tenus par une corde."/>
     <xtagGrammar adjunctNoun="paire" gender="f"/>
   </object>

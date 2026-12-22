@@ -4126,7 +4126,7 @@ Hé, ne mangez pas les champigivres trop vite.
 Avez-vous assez de toniques ?
   </string>
   <string Context="Conversation apothecary.Start.Text" ID="Got a fungal infection? You'll want one of my spray bottles to apply the cure.">
-Une infection fongique ? Il vous faudra un de mes vaporisateurs pour appliquer le remède.
+Une infection fongique ? Il vous faudra un de mes flacons pulvérisateurs pour appliquer le remède.
   </string>
   <string Context="Conversation apothecary.Start.Text.2" ID="Get your hands on the Corpus Choliys for disease and fungus cures.">
 Procurez-vous le Corpus Choliys : il donne les remèdes contre les maladies et les champignons.

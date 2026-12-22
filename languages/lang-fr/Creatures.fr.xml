@@ -1376,7 +1376,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Infiltrator" Load="Merge">
-    <part Name="Description" Short="Des poignées radiales circonscrivent un inverteur spatial."/>
+    <part Name="Description" Short="Des poignées radiales circonscrivent un inverseur d’espace."/>
     <part Name="Render" DisplayName="infiltrateur"/>
     <xtagGrammar gender="m"/>
   </object>

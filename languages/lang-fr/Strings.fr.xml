@@ -3277,12 +3277,12 @@
   <string Context="RandomFigurine Material DisplayName" ID="silver">l’argent</string>
   <string Context="RandomFigurine Material DisplayName" ID="gold">l’or</string>
   <string Context="RandomFigurine Material DisplayName" ID="agate">l’agate</string>
-  <string Context="RandomFigurine Material DisplayName" ID="topaz">le topaze</string>
+  <string Context="RandomFigurine Material DisplayName" ID="topaz">la topaze</string>
   <string Context="RandomFigurine Material DisplayName" ID="jasper">le jaspe</string>
   <string Context="RandomFigurine Material DisplayName" ID="amethyst">l’améthyste</string>
   <string Context="RandomFigurine Material DisplayName" ID="sapphire">le saphir</string>
   <string Context="RandomFigurine Material DisplayName" ID="emerald">l’émeraude</string>
-  <string Context="RandomFigurine Material DisplayName" ID="peridot">la peridote</string>
+  <string Context="RandomFigurine Material DisplayName" ID="peridot">le péridot</string>
   <string Context="RandomLongRangeTeleportOnDamage RulesPostfix ShortDescription WhenActivated" ID="When activated, =chance=% chance of being randomly long-range teleported when taking =avoidable.if:avoidable= damage.">Quand elle est activée, =chance=% de risque de téléportation à longue distance lors de la prise de dégâts =avoidable.if:évitables=.</string>
   <string Context="RandomLongRangeTeleportOnDamage RulesPostfix ShortDescription AlwaysOn" ID="=chance=% chance of being randomly long-range teleported when taking =avoidable.if:avoidable= damage.">=chance=% de risque de téléportation à longue distance lors de la prise de dégâts =avoidable.if:évitables=.</string>
   <string Context="ReduceCooldowns RulesPostfix Powered PercentageReduction Inclusive" ID="When powered, provides =min.range#max=% reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.">Lorsqu’il est alimenté, il fournit =min.range#max=% de réduction du temps de recharge =count.isplural:des compétences:de la compétence= =abilities.andList|strip=.</string>

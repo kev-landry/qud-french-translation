@@ -33,7 +33,6 @@
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=GraftedMirrorArm]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=GunRack]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=HighGradeDermalInsulation]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=Hologram Bracelet]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=HolographicVisage]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=HulkHoneyTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=HulkHoneyTonic]#1/part[Name=RulesDescription]#1/@Text"}

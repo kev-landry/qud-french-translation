@@ -9,7 +9,7 @@
   <string Context="genotype.True Kin.extrainfo" ID="Bonus resistances based on arcology of origin">Résistances bonus basées sur l’arcologie d’origine</string>
   <string Context="genotype.True Kin.extrainfo" ID="May rebuke robots">Peut réprimander les robots</string>
   <string Context="subtype.Arconaut.extrainfo" ID="Starts with random junk and artifacts">Commence par des déchets aléatoires et des objets</string>
-  <string Context="subtype.Nomad.extrainfo" ID="Starts with a {{B|recycling suit}}">Commence par un {{B|costume de recyclage}}</string>
+  <string Context="subtype.Nomad.extrainfo" ID="Starts with a {{B|recycling suit}}">Commence avec une {{B|combinaison de recyclage}}</string>
   <string Context="subtype.Tinker.extrainfo" ID="Begins with a number of random artifacts and scrap">Commence par un certain nombre d’artefacts aléatoires et de déchets</string>
   <string Context="subtype.Water Merchant.extrainfo" ID="Allowed entrance to many settlements for purposes of trade">L’entrée dans de nombreux établissements est autorisée à des fins commerciales.</string>
   <string Context="subtype.Water Merchant.extrainfo" ID="Starts with trade goods">Commence par des marchandises</string>
