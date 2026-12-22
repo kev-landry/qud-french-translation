@@ -32,7 +32,17 @@ missile-player	MessageLog	^You (?<hit>hit|critically hit) (?<target>.+) (?<mult>
 missile-unseen-shooter	MessageLog	^Something hits (?<target>.+) (?<mult>\(x\d+\)) with (?<projectile>.+) for (?<n>\d+) damage!$	Quelque chose touche {target} {mult} avec {projectile} et inflige {n:dégât|dégâts} !
 missile-hits-player	MessageLog	^(?<who>.+?) (?<hit>hits|hit|critically hits|critically hit) you (?<mult>\(x\d+\)) with (?<projectile>.+) for (?<n>\d+) damage!$	{who} {hit:hits-you} {mult} avec {projectile} et {hit:inflicts} {n:dégât|dégâts} !
 missile-hits	MessageLog	^(?<who>.+?) (?<hit>hits|hit|critically hits|critically hit) (?<target>.+) (?<mult>\(x\d+\)) with (?<projectile>.+) for (?<n>\d+) damage!$	{who} {hit:hits} {target} {mult} avec {projectile} et {hit:inflicts} {n:dégât|dégâts} !
+# Projectile.Does("hit") when the shooter is not seen: only the direction is named.
+missile-hits-player-from	MessageLog	^(?<what>.+?) (?<hit>hits|hit|critically hits|critically hit) you (?<mult>\(x\d+\)) (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part) for (?<n>\d+) damage!$	{what} {hit:hits-you} {mult} et {hit:inflicts} {n:dégât|dégâts}, en provenance {from} !
+missile-hits-from	MessageLog	^(?<what>.+?) (?<hit>hits|hit|critically hits|critically hit) (?<target>.+) (?<mult>\(x\d+\)) (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part) for (?<n>\d+) damage!$	{what} {hit:hits} {target} {mult} et {hit:inflicts} {n:dégât|dégâts}, en provenance {from} !
 missile-wild-shot	MessageLog	^Your shot goes wild!$	Votre tir s’égare !
+# MissileWeapon.Fire: a shot that misses. The verb is the PassByVerb of the projectile, to
+# which the game adds its English ending: the tables keep it in English for that reason.
+missile-flinch-player	MessageLog	^You flinch away as (?<what>.+) (?<verb>\S+) past (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part)!$	Vous sursautez : {what} vous {verb:pass-by}, en provenance {from} !
+missile-flinch	MessageLog	^(?<who>.+?) (?<verb>flinches|flinch) out of the way of (?<what>.+?)( (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part))?!$	{who} {verb:flinch} pour éviter {what}{? en provenance {from}} !
+missile-pass-player	MessageLog	^(?<what>.+?) (?<verb>\S+) past (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part)(?: you)?!$	{what} vous {verb:pass-by}, en provenance {from} !
+missile-pass-near	MessageLog	^(?<what>.+?) (?<verb>\S+) past (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part)\.$	{what} vous {verb:pass-by}, en provenance {from}.
+missile-pass	MessageLog	^(?<what>.+?) (?<verb>\S+) past (?<who>.+?)( (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part))?!$	{what} {verb:pass-by} {who}{?, en provenance {from}} !
 
 # --- Thrown weapons: GameObject.PerformThrow ----------------------------------
 thrown-player	MessageLog	^You hit (?<target>.+) with (?<weapon>.+) (?<mult>\(x\d+\)) for (?<n>\d+) damage!$	Vous touchez {target} avec {weapon} {mult} et infligez {n:dégât|dégâts} !
@@ -51,6 +61,10 @@ metabolism-cure-malady	MessageLog	^Your regenerative metabolism cures you of a m
 metabolism-cure	MessageLog	^Your regenerative metabolism cures you of (?<effect>.+)\.$	Votre métabolisme régénérateur vous guérit {effect:effect:de}.
 # Pettable
 pet-player	MessageLog,Popup	^You pet (?<target>.+)\.$	Vous caressez {target}.
+# NocturnalApexed.Apply, CyberneticsNocturnalApex
+prowl-start	MessageLog	^You start to prowl\.$	Vous commencez à rôder.
+prowl-used	MessageLog,Popup	^You've already prowled tonight\.$	Vous avez déjà rôdé cette nuit.
+prowl-night	MessageLog,Popup	^You can only prowl at night\.$	Vous ne pouvez rôder que la nuit.
 # GameObject, paralysis check
 paralyzed	MessageLog,Popup	^You are paralyzed!$	La paralysie vous immobilise !
 
@@ -96,6 +110,17 @@ regain-bearings	Popup	^You regain your bearings\.$	Vous retrouvez vos repères.
 empty-slot	Popup	^You don't have anything to use in that slot\.$	Vous n’avez rien à utiliser dans cet emplacement.
 # TradeUI, title of the item menu
 trade-select-action	Popup	^select an action$	choisissez une action
+# PointOfInterest.NavigateTo: the game writes "the " before a name that has its own article.
+place-already-there	Popup	^You are already at (?:the )?(?<place>.+)\.$	Vous êtes déjà sur place : {place}.
+place-nowhere	Popup	^Somehow there seems to be no location for (?:the )?(?<place>.+)\.$	Lieu introuvable : {place}.
+# GameObject.ConfirmUseImportant: a table sentence, with an English verb given by the caller.
+confirm-important	Popup	^(?<head>.+) Voulez-vous vraiment (?<verb>use|load|butcher|disassemble|donate) cet objet (?:up)? ?\?$	{head} Voulez-vous vraiment {verb:confirm-verb} cet objet ?
+# Tonic: Itis + " broken..."
+tonic-unusable	MessageLog,Popup	^\S+'(?:s|re) (?<state>broken|rusted)\.\.\.$	{state:unusable}…
+# VehicleUnpowered
+vehicle-insert	Popup	^Insert an? (?<cell>energy cell|power core) to power (?<what>.+)\.$	Insérez {cell:energy-slot} pour alimenter {what}.
+vehicle-drained	Popup	^(?<cell>.+) (?:is|are) drained or nearly drained\.\n\nRecharge or replace \S+ to power (?<what>.+)\.$	Charge épuisée ou presque : {cell}.\n\nUne recharge ou un remplacement est nécessaire pour alimenter {what}.
+vehicle-lacks	Popup	^(?<what>.+) (?<verb>lacks|lack) the power to act\.$	{what} {verb:lack} d’énergie pour agir.
 # Leveler.RapidAdvancement
 rapid-advancement	Popup	^You have rapidly advanced (?<mutation>.+) by (?<amount>.+) ranks to rank (?<rank>\d+)!$	Vous avez fait progresser rapidement {mutation} de {amount} rangs, jusqu’au rang {rank} !
 
@@ -111,12 +136,42 @@ landmark-two-axes	Landmark	^(?<n1>\d+) parasangs? (?<d1>west|east) and (?<n2>\d+
 landmark-one-axis-deep	Landmark	^(?<n>\d+) parasangs? (?<d>west|east|north|south) of (?<place>.+), (?<depth>\d+) strata deep$	{n:parasange|parasanges} {d:direction} {place:landmark:de}, à {depth:strate|strates} de profondeur
 landmark-one-axis	Landmark	^(?<n>\d+) parasangs? (?<d>west|east|north|south) of (?<place>.+)$	{n:parasange|parasanges} {d:direction} {place:landmark:de}
 
+# --- What stops an automatic action: AutoAct.Interrupt --------------------------
+# The cause goes into "Vous cessez d’explorer : ….": a clause without a capital or a full
+# stop. Directions and names are already French.
+# Combat.MeleeAttackWithWeaponInternal
+stop-attacked	Interruption	^you are under attack by (?<who>.+)$	vous subissez une attaque {who:de}
+stop-fighting	Interruption	^you (?<sense>see|hear) (?<who>.+?) fighting(?<where> .+)?$	vous {sense:sense} {who} se battre{?{where}}
+# MissileWeapon.Fire
+stop-shooting-at	Interruption	^you (?<sense>see|hear) something shooting at (?<who>.+)$	vous {sense:sense} tirer sur {who}
+stop-shot	Interruption	^something is shooting at you$	on vous tire dessus
+stop-shot-or	Interruption	^something is shooting at you or (?<who>.+)$	on tire sur vous ou sur {who}
+# GameObject.Move, Impaler, SlowDangerousMovement, LifeDrain
+stop-way-there	Interruption	^there (?<verb>is|are) (?<who>.+) in your way$	{who} {verb:in-the-way}
+stop-way	Interruption	^(?<who>.+) (?<verb>is|are) in your way$	{who} {verb:in-the-way}
+stop-enter	Interruption	^you chose not to enter (?<what>.+)$	vous avez choisi d’éviter {what}
+stop-step	Interruption	^you don't want to step on (?<what>.+)$	vous ne voulez pas marcher sur {what}
+stop-path	Interruption	^you are (?<where>in|near) the path of (?<what>.+)$	vous êtes {where:path} {what:de}
+stop-distress	Interruption	^you hear a cry of distress from (?<who>.+)$	vous entendez un cri de détresse {who:de}
+# AutoexploreGuard
+stop-stuck	Interruption	^you can't move$	vous ne pouvez plus avancer
+stop-circles	Interruption	^you are going in circles$	vous tournez en rond
+stop-no-progress	Interruption	^you aren't making progress exploring the area$	l’exploration des environs n’avance plus
+# NightVision, NightSightInterpolators
+stop-device	Interruption	^(?<what>.+) (?<verb>has|have) stopped working$	{what} {verb:stopped-working}
+
 # --- Signs and other things that hold a text: Chat -----------------------------
 # Chat.HandleEvent(GetShortDescriptionEvent): the subject is a pronoun, which has no
 # gender of its own for a thing. The text comes from a table and is already French.
 sign-reads	Description	^\S+ (?:reads|read), '(?<text>.+)'(?<end>\.)?$	On y lit : « {text} »{?{end}}
 sign-bears	Description	^\S+ (?:bears|bear) (?<text>.+)$	On y voit : {text}
 sign-says	Description	^\S+ (?:says|say), '(?<text>.+)'(?<end>\.)?$	On entend : « {text} »{?{end}}
+# The notes that RelicGenerator adds to an improved item (NoteExpandedSlots, NoteReducedWeight,
+# NoteReducedLicensePoints, NoteImprovedDodgeValue, NoteImprovedArmorValue, NoteImprovedSpeedPenalty).
+note-slot	Description	^.+ (?:is|are), unusually, able to function in (?<slot>an? \S+)\.$	Fonctionne aussi, chose rare, {slot:relic-slot}.
+note-license	Description	^.+ (?:costs|cost) (?<n>\S+) fewer license (?<unit>point|points) than usual to install\.$	Installation moins coûteuse que d’habitude : {n} {unit:less-unit} de moins.
+note-weight	Description	^.+ (?:weighs|weigh) (?<n>\S+) (?<unit>pound|pounds) less than usual\.$	Poids inférieur à la normale : {n} {unit:less-unit} de moins.
+note-value	Description	^.+ (?:has|have) (?<n>[+-]\d+) to \S+ (?<stat>dodge value|armor value|speed penalty)\.$	Valeur améliorée : {n} {stat:relic-stat}.
 # Chat.PerformChat: the same text when the player talks to the sign.
 chat-sign-says	MessageLog,Popup	^(?<who>(?:Le|La|Les|Un|Une|Des) (?:panneau|enseigne)[^":!?]*) (?:says|say), '(?<text>.+)'(?<end>\.)?$	{who} indique : « {text} »{?{end}}
 chat-says	MessageLog,Popup	^(?<who>[^":!?]+) (?:says|say), '(?<text>.+)'(?<end>\.)?$	{who} dit : « {text} »{?{end}}

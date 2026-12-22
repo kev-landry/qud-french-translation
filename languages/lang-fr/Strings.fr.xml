@@ -3784,7 +3784,7 @@
   <string Context="NoteImprovedRateOfFire RulesPostfix Bonus AmmoPerAction" ID="=amount.signed= to =subject.its= ammo per action">=amount.signed= à =subject.its:pl= munitions par action</string>
   <string Context="NoteImprovedRateOfFire RulesPostfix Bonus AmmoCapacityAmount" ID="=amount.signed= to =subject.its= ammo capacity">=amount.signed= à =subject.its:f= capacité de munitions</string>
   <string Context="PoweredMissilePerformance Techscanning NameForStatus" ID="PerformanceEnhancementSystems">Systèmes d’amélioration des performances</string>
-  <string Context="Projectile Default PassByVerb" ID="whiz">siffler</string>
+  <string Context="Projectile Default PassByVerb" ID="whiz">whiz</string>
   <string Context="Smartgun Local Failure Status" ID="DataProviderNotFound">Données du fournisseur non trouvées</string>
   <string Context="IModification Wish No Modification" ID="No modification specified.">Aucune modification spécifiée.</string>
   <string Context="IModification Wish Modification Unfound" ID="No modification by the name '=modName=' could be found.">Aucune modification du nom de « =modName= » n’a été trouvée.</string>

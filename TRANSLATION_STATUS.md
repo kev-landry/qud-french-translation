@@ -16,8 +16,8 @@ Figures of 2026-12-22, from the tools named in each line:
 | Translations whose English source changed | 190 to review, 130 with changed tokens | `review.jsonl`, `tokens.jsonl` |
 | Strings seen untranslated in game | 54 | `tools/dev.sh todo` |
 | Chronicle fragments (`HistorySpice.jsonc`) | 5,765 texts | `tools/typography.py` (`spice_values`) |
-| Sentences built by the game's code | 61 rules, 55 of them not yet captured in game | `tools/dev.sh check` |
-| Known defects kept for later | 99 (T2 12, M1 8, N1 79) | `tools/check-baseline.jsonl` |
+| Sentences built by the game's code | 108 rules, 100 of them not yet captured in game | `tools/dev.sh check` |
+| Known defects kept for later | 93 (T2 6, M1 8, N1 79) | `tools/check-baseline.jsonl` |
 
 `tools/dev.sh todo` lists what to translate first: the strings that a player has
 seen in English. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to translate one.

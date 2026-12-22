@@ -617,7 +617,7 @@
   </object>
   <object Name="ProjectileSpatSeed" Load="Merge">
     <part Name="Render" DisplayName="semences"/>
-    <part Name="Projectile" PassByVerb="le"/>
+    <part Name="Projectile" PassByVerb="whiz"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseWatervineFarmer" Load="Merge">
@@ -771,7 +771,7 @@
   </object>
   <object Name="Projectile_GlowmothGaze" Load="Merge">
     <part Name="Render" DisplayName="{{G|éclair de néon}}"/>
-    <part Name="Projectile" PassByVerb="le flasher"/>
+    <part Name="Projectile" PassByVerb="flicker"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -906,7 +906,7 @@
   </object>
   <object Name="Projectile_Slugsnout_Slug" Load="Merge">
     <part Name="Render" DisplayName="balle"/>
-    <part Name="Projectile" PassByVerb="le"/>
+    <part Name="Projectile" PassByVerb="whiz"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Slugsnout Tusks" Load="Merge">
@@ -2385,7 +2385,7 @@
   </object>
   <object Name="ProjectileLightLock" Load="Merge">
     <part Name="Render" DisplayName="{{W|photon gras}}"/>
-    <part Name="Projectile" PassByVerb="le craquement"/>
+    <part Name="Projectile" PassByVerb="crackle"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2714,7 +2714,7 @@
   </object>
   <object Name="ProjectileLaserColumn" Load="Merge">
     <part Name="Render" DisplayName="{{Y|colonne laser}}"/>
-    <part Name="Projectile" PassByVerb="le thrum"/>
+    <part Name="Projectile" PassByVerb="thrum"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -2796,7 +2796,7 @@
   </object>
   <object Name="ProjectileStoneGaze" Load="Merge">
     <part Name="Render" DisplayName="{{K|regard méchant}}"/>
-    <part Name="Projectile" PassByVerb="le craquement"/>
+    <part Name="Projectile" PassByVerb="crackle"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2935,7 +2935,7 @@
   </object>
   <object Name="ProjectileSvardymSpit" Load="Merge">
     <part Name="Render" DisplayName="bande de salive"/>
-    <part Name="Projectile" PassByVerb="éjection"/>
+    <part Name="Projectile" PassByVerb="spew"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Svardym Jut" Load="Merge">
@@ -2999,7 +2999,7 @@
   </object>
   <object Name="ProjectileCrungleGaze" Load="Merge">
     <part Name="Render" DisplayName="{{B|regard éclairé}}"/>
-    <part Name="Projectile" PassByVerb="débris"/>
+    <part Name="Projectile" PassByVerb="flutter"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3019,7 +3019,7 @@
   </object>
   <object Name="ProjectileNaserCannon" Load="Merge">
     <part Name="Render" DisplayName="{{K|rayons de naser}}"/>
-    <part Name="Projectile" PassByVerb="le thrum"/>
+    <part Name="Projectile" PassByVerb="thrum"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3035,7 +3035,7 @@
   </object>
   <object Name="ProjectileGammaMothGaze" Load="Merge">
     <part Name="Render" DisplayName="{{M|éclairage}}"/>
-    <part Name="Projectile" PassByVerb="le flasher"/>
+    <part Name="Projectile" PassByVerb="flicker"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3180,7 +3180,7 @@
   </object>
   <object Name="ProjectileShoulderMountedLightCannon" Load="Merge">
     <part Name="Render" DisplayName="{{Y|faisceau de protons}}"/>
-    <part Name="Projectile" PassByVerb="le craquement"/>
+    <part Name="Projectile" PassByVerb="crackle"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3205,7 +3205,7 @@
   </object>
   <object Name="ProjectileVerticalLauncher" Load="Merge">
     <part Name="Render" DisplayName="{{b|faisceau de cible}}"/>
-    <part Name="Projectile" PassByVerb="la traînée"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -4021,7 +4021,7 @@
   </object>
   <object Name="ProjectileIrisdualBeam" Load="Merge">
     <part Name="Render" DisplayName="{{rainbow|éclair de néon}}"/>
-    <part Name="Projectile" PassByVerb="le flasher"/>
+    <part Name="Projectile" PassByVerb="flicker"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>

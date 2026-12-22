@@ -49,7 +49,7 @@ procéduraux.
 | 📚 **Tables de langue** | 44 fichiers XML : objets, créatures, compétences, mutations, quêtes, interface, options, causes de mort… |
 | 💬 **Dialogues** | Plus de 4 500 répliques, retravaillées pour sonner naturel en français |
 | 📜 **Chroniques procédurales** | Les 5 765 fragments de l'histoire des sultans (`HistorySpice`) |
-| ⚔️ **Messages générés par le code** | 61 règles pour le combat, les menus, les repères… |
+| ⚔️ **Messages générés par le code** | 108 règles pour le combat, les menus, les repères… |
 | 🔤 **Grammaire** | Genres, articles et accords dynamiques gérés autant que possible |
 | 📖 **Terminologie** | Un [glossaire](translations/glossary.json) commun pour les termes propres à Qud |
 

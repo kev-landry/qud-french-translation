@@ -538,7 +538,7 @@
   </object>
   <object Name="BaseLeadSlugProjectile" Load="Merge">
     <part Name="Render" DisplayName="balle de plomb"/>
-    <part Name="Projectile" PassByVerb="le"/>
+    <part Name="Projectile" PassByVerb="whiz"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Lead Slug" Load="Merge">
@@ -579,7 +579,7 @@
   </object>
   <object Name="ProjectileLaserRifle" Load="Merge">
     <part Name="Render" DisplayName="{{C|rayons laser}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -605,7 +605,7 @@
   </object>
   <object Name="ProjectileFreezeRay" Load="Merge">
     <part Name="Render" DisplayName="{{C|faisceau énergétique}}"/>
-    <part Name="Projectile" PassByVerb="la craquage"/>
+    <part Name="Projectile" PassByVerb="crackle"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Hypertractor" Load="Merge">
@@ -647,7 +647,7 @@
   </object>
   <object Name="ProjectilePhaseCannon" Load="Merge">
     <part Name="Render" DisplayName="{{M|éclat d’énergie}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <part Name="TreatAsSolid" Message="=subject.T= =verb:s’effondrer= sous la pression de la normalité."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -673,7 +673,7 @@
   </object>
   <object Name="ProjectileElectrobow" Load="Merge">
     <part Name="Render" DisplayName="{{W|éclat d’énergie}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Turbow" Load="Merge">
@@ -685,7 +685,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseArrowProjectile" Load="Merge">
-    <part Name="Projectile" PassByVerb="sifflement"/>
+    <part Name="Projectile" PassByVerb="whistle"/>
   </object>
   <object Name="Wooden Arrow" Load="Merge">
     <part Name="Render" DisplayName="flèche de bois"/>
@@ -769,7 +769,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseRocketProjectile" Load="Merge">
-    <part Name="Projectile" PassByVerb="sifflement"/>
+    <part Name="Projectile" PassByVerb="whoosh"/>
   </object>
   <object Name="Chaingun" Load="Merge">
     <part Name="Render" DisplayName="mitrailleuse"/>
@@ -802,7 +802,7 @@
   </object>
   <object Name="ProjectileFlamethrower" Load="Merge">
     <part Name="Render" DisplayName="{{R|cour de flammes}}"/>
-    <part Name="Projectile" PassByVerb="sifflement"/>
+    <part Name="Projectile" PassByVerb="whoosh"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Defoliant Gas Pump" Load="Merge">
@@ -812,7 +812,7 @@
   </object>
   <object Name="ProjectileDefoliantGasStream" Load="Merge">
     <part Name="Render" DisplayName="{{defoliant|flux de gaz}}"/>
-    <part Name="Projectile" PassByVerb="le flasher"/>
+    <part Name="Projectile" PassByVerb="flicker"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Fungicide Gas Pump" Load="Merge">
@@ -822,7 +822,7 @@
   </object>
   <object Name="ProjectileFungicideGasStream" Load="Merge">
     <part Name="Render" DisplayName="{{fungicide|flux de gaz}}"/>
-    <part Name="Projectile" PassByVerb="se précipiter"/>
+    <part Name="Projectile" PassByVerb="rush"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mortar Tube" Load="Merge">
@@ -832,7 +832,7 @@
   </object>
   <object Name="ProjectileMortar" Load="Merge">
     <part Name="Render" DisplayName="obus de mortier"/>
-    <part Name="Projectile" PassByVerb="le bruit"/>
+    <part Name="Projectile" PassByVerb="hurtle"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Normality Gas Pump" Load="Merge">
@@ -842,7 +842,7 @@
   </object>
   <object Name="ProjectileNormalityGasStream" Load="Merge">
     <part Name="Render" DisplayName="flux de gaz"/>
-    <part Name="Projectile" PassByVerb="se précipiter"/>
+    <part Name="Projectile" PassByVerb="rush"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Arc Cannon" Load="Merge">
@@ -852,7 +852,7 @@
   </object>
   <object Name="ProjectileArcCannon" Load="Merge">
     <part Name="Render" DisplayName="{{W|arc électrique}}"/>
-    <part Name="Projectile" PassByVerb="saut"/>
+    <part Name="Projectile" PassByVerb="leap"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Linear Cannon" Load="Merge">
@@ -864,7 +864,7 @@
   </object>
   <object Name="ProjectileLinearCannon" Load="Merge">
     <part Name="Render" DisplayName="{{y|projectile de fusil linéaire}}"/>
-    <part Name="Projectile" PassByVerb="lancer"/>
+    <part Name="Projectile" PassByVerb="dart"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Blast Cannon" Load="Merge">
@@ -875,7 +875,7 @@
   </object>
   <object Name="ProjectileBlastCannon" Load="Merge">
     <part Name="Render" DisplayName="{{R|énergie sous pression}}"/>
-    <part Name="Projectile" PassByVerb="le thrum"/>
+    <part Name="Projectile" PassByVerb="thrum"/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Swarm Rack" Load="Merge">
@@ -904,7 +904,7 @@
   </object>
   <object Name="ProjectileGrapplingGun" Load="Merge">
     <part Name="Render" DisplayName="grappin"/>
-    <part Name="Projectile" PassByVerb="le bruit"/>
+    <part Name="Projectile" PassByVerb="hurtle"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chain Pistol" Load="Merge">
@@ -919,7 +919,7 @@
   </object>
   <object Name="ProjectileLaserPistol" Load="Merge">
     <part Name="Render" DisplayName="{{C|rayons laser}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -940,7 +940,7 @@
   </object>
   <object Name="ProjectileElectroPistol" Load="Merge">
     <part Name="Render" DisplayName="{{W|paquet ion}}"/>
-    <part Name="Projectile" PassByVerb="mouche"/>
+    <part Name="Projectile" PassByVerb="fly"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nullray Pistol" Load="Merge">
@@ -950,7 +950,7 @@
   </object>
   <object Name="ProjectileNullray" Load="Merge">
     <part Name="Render" DisplayName="{{K|rayon de néant}}"/>
-    <part Name="Projectile" PassByVerb="passe"/>
+    <part Name="Projectile" PassByVerb="pass"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Hand Rail" Load="Merge">
@@ -960,7 +960,7 @@
   </object>
   <object Name="ProjectileHandrail" Load="Merge">
     <part Name="Render" DisplayName="{{W|photon long}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -972,12 +972,12 @@
   </object>
   <object Name="ProjectileDiThermoBeamHeat" Load="Merge">
     <part Name="Render" DisplayName="{{R|rayons de chaleur}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileDiThermoBeamCold" Load="Merge">
     <part Name="Render" DisplayName="{{C|rayons froids}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Blood-Gradient Hand Vacuum" Load="Merge">
@@ -990,7 +990,7 @@
   </object>
   <object Name="ProjectileBloodGradientHandVacuumPulse" Load="Merge">
     <part Name="Render" DisplayName="{{r|vide dans le plasma sanguin}}"/>
-    <part Name="Projectile" PassByVerb="le cri"/>
+    <part Name="Projectile" PassByVerb="screech"/>
     <part Name="TreatAsSolid" Message="=subject.T= =verb:s’effondrer= sous la pression de la normalité."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1001,7 +1001,7 @@
   </object>
   <object Name="ProjectileSpaserPistol" Load="Merge">
     <part Name="Render" DisplayName="{{G|plasmon}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Space Inverter" Load="Merge">
@@ -1023,7 +1023,7 @@
   </object>
   <object Name="ProjectilePsychalFleshgun" Load="Merge">
     <part Name="Render" DisplayName="{{m|pouls psychique}}"/>
-    <part Name="Projectile" PassByVerb="tourbillon"/>
+    <part Name="Projectile" PassByVerb="swirl"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Longreach Grappling Gun" Load="Merge">
@@ -1033,7 +1033,7 @@
   </object>
   <object Name="BaseShotgunProjectile" Load="Merge">
     <part Name="Render" DisplayName="explosion de tir"/>
-    <part Name="Projectile" PassByVerb="le zing"/>
+    <part Name="Projectile" PassByVerb="zing"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Shotgun Shell" Load="Merge">
@@ -1512,7 +1512,7 @@
   </object>
   <object Name="ProjectileFlamingRay" Load="Merge">
     <part Name="Render" DisplayName="{{R|cour de feu}}"/>
-    <part Name="Projectile" PassByVerb="sifflement"/>
+    <part Name="Projectile" PassByVerb="whoosh"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Icy Vapor" Load="Merge">
@@ -1522,12 +1522,12 @@
   </object>
   <object Name="ProjectileFreezingRay" Load="Merge">
     <part Name="Render" DisplayName="{{C|courant de gel}}"/>
-    <part Name="Projectile" PassByVerb="sifflement"/>
+    <part Name="Projectile" PassByVerb="whoosh"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileLightManipulation" Load="Merge">
     <part Name="Render" DisplayName="{{Y|éclaboussure de lumière}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -2509,7 +2509,7 @@
   </object>
   <object Name="ProjectilePointDefenseLaser" Load="Merge">
     <part Name="Render" DisplayName="{{B|rayons laser}}"/>
-    <part Name="Projectile" PassByVerb="la ligne"/>
+    <part Name="Projectile" PassByVerb="streak"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>

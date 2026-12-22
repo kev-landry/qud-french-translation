@@ -48,7 +48,7 @@ namespace LanguagesOfQudFrench
         public const string MapsFile = "maps.tsv";
 
         /// <summary>The routes that the game-side patches feed.</summary>
-        public static readonly string[] Routes = { "MessageLog", "Popup", "PopupOption", "Landmark", "Description", "NameTag" };
+        public static readonly string[] Routes = { "MessageLog", "Popup", "PopupOption", "Landmark", "Description", "NameTag", "Interruption" };
 
         /// <summary>Longer texts (books, conversations) are never rule-built sentences.</summary>
         public const int MaxTextLength = 600;

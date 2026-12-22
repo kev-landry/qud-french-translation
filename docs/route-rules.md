@@ -25,7 +25,8 @@ mod: the mod ships no binary.
 | `Popup` | message, title or introduction of a popup | the public methods of `XRL.UI.Popup` that have a `Message`, `Title` or `Intro` parameter, except the `Render…` methods, which draw a popup that is already on screen |
 | `PopupOption` | a choice of a popup menu | the `Options` parameter of the same methods (`PickOption`, `ShowOptionList`, `PickSeveral`…). Conversation choices (`ShowConversation`) come from the conversation tables and are left alone |
 | `Landmark` | directions to a place, in the journal | `LoreGenerator.GenerateLandmarkDirectionsTo(string, bool)` |
-| `Description` | a line that the game adds to the description of a sign | `Chat.HandleEvent(GetShortDescriptionEvent)` |
+| `Description` | a line that the game adds to the description of a sign or of an improved relic | `HandleEvent(GetShortDescriptionEvent)` of `Chat` and of six `Note…` parts |
+| `Interruption` | what stops an automatic action, « Vous cessez d’explorer : … » | `AutoAct.Interrupt(string, …)` |
 | `NameTag` | a tag after a name, `[swimming]` or `(capacitor: Full)`; the result agrees with the name | none: `FrenchDescriptionBuilder` (`NameBuilder.fr.cs`) hands it over |
 | (body parts) | name of a body part or equipment slot | `BodyPart.GetCardinalName`, `GetOrdinalName`, `GetCardinalDescription`, `GetOrdinalDescription` |
 
@@ -93,6 +94,9 @@ depending on the call: give its rule both routes (`MessageLog,Popup`).
 
 `ROUTES/maps.tsv` holds the fixed translations, one per line: map, English text,
 French text.
+
+The `PassByVerb` of a projectile stays in English in the object tables: the game adds an
+English ending to it (*whizzes*), and the map `pass-by` gives the French of the result.
 
 ## Adding a rule
 

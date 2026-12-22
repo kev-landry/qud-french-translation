@@ -7,6 +7,7 @@ using XRL;
 using XRL.Language;
 using XRL.World;
 using XRL.World.Parts;
+using XRL.World.Text;
 
 namespace LanguagesOfQudFrench
 {
@@ -20,7 +21,8 @@ namespace LanguagesOfQudFrench
     ///   Popup         the message, title or introduction of a popup;
     ///   PopupOption   a choice of a popup menu;
     ///   Landmark      the directions to a place, in the journal;
-    ///   Description   what is written on a sign, in its description;
+    ///   Description   what is written on a sign, or noted of an improved item, in its description;
+    ///   Interruption  what stops an automatic action ("you are under attack by…");
     ///   NameTag       a tag after a name ("[swimming]"), handed over by
     ///                 <see cref="FrenchDescriptionBuilder"/> and not by a patch;
     ///   body parts    the name of a body part or equipment slot.
@@ -394,35 +396,82 @@ namespace LanguagesOfQudFrench
 
     /// <summary>
     /// Descriptions: Chat.HandleEvent(GetShortDescriptionEvent) adds the text of a sign
-    /// to its description, "\nIt reads, 'Herbs and Tonics'.\n". Only the lines that the
-    /// method added go through the route.
+    /// to its description, "\nIt reads, 'Herbs and Tonics'.\n", and the Note… parts say
+    /// what is unusual in an improved item. Only the lines that the method added go
+    /// through the route.
     /// </summary>
     [HarmonyPatch]
     public static class FrenchDescriptionPatch
     {
+        private static readonly Type[] Parts =
+        {
+            typeof(Chat), typeof(NoteExpandedSlots), typeof(NoteReducedLicensePoints), typeof(NoteReducedWeight),
+            typeof(NoteImprovedDodgeValue), typeof(NoteImprovedArmorValue), typeof(NoteImprovedSpeedPenalty)
+        };
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(Chat), "HandleEvent", new[] { typeof(GetShortDescriptionEvent) });
-            if (method != null) yield return method;
+            foreach (Type part in Parts)
+            {
+                MethodInfo method = AccessTools.DeclaredMethod(part, "HandleEvent", new[] { typeof(GetShortDescriptionEvent) });
+                if (method != null) yield return method;
+            }
         }
 
-        public static void Prefix(GetShortDescriptionEvent __0, out int __state)
+        public static void Prefix(GetShortDescriptionEvent __0, out int[] __state)
         {
-            __state = __0 == null ? 0 : __0.Infix.Length;
+            __state = __0 == null ? null : new[] { __0.Infix.Length, __0.Postfix.Length };
         }
 
-        public static void Postfix(GetShortDescriptionEvent __0, int __state)
+        public static void Postfix(GetShortDescriptionEvent __0, int[] __state)
         {
-            if (__0 == null || !FrenchRoutes.Active || __0.Infix.Length <= __state) return;
-            string text = __0.Infix.ToString();
-            string[] lines = text.Substring(__state).Split('\n');
+            if (__0 == null || __state == null || !FrenchRoutes.Active) return;
+            TranslateFrom(__0.Infix, __state[0]);
+            TranslateFrom(__0.Postfix, __state[1]);
+        }
+
+        private static void TranslateFrom(TextBuilder builder, int start)
+        {
+            if (builder.Length <= start) return;
+            string text = builder.ToString();
+            string[] lines = text.Substring(start).Split('\n');
             for (int i = 0; i < lines.Length; i++) lines[i] = FrenchRoutes.Translate("Description", lines[i]);
-            __0.Infix.Clear().Append(text.Substring(0, __state)).Append(string.Join("\n", lines));
+            builder.Clear().Append(text.Substring(0, start)).Append(string.Join("\n", lines));
         }
 
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("Description", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Automatic actions: AutoAct.Interrupt(string, …) puts the cause into the table
+    /// sentence "You stop =autoActDescription= because =because=.". A cause that comes from
+    /// a table is already French, and no rule matches it.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchInterruptionPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            Type type = AccessTools.TypeByName("XRL.World.Capabilities.AutoAct");
+            if (type == null) yield break;
+            foreach (MethodInfo method in type.GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.DeclaredOnly))
+            {
+                ParameterInfo[] parameters = method.GetParameters();
+                if (method.Name == "Interrupt" && parameters.Length > 0 && parameters[0].ParameterType == typeof(string)) yield return method;
+            }
+        }
+
+        public static void Prefix(ref string __0)
+        {
+            __0 = FrenchRoutes.Translate("Interruption", __0);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Interruption", original, exception);
         }
     }
 

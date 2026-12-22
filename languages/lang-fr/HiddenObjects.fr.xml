@@ -449,7 +449,7 @@
   </object>
   <object Name="ProjectileFromShunter" Load="Merge">
     <part Name="Render" DisplayName="{{o|rayon déphasé}}"/>
-    <part Name="Projectile" PassByVerb="décomposé"/>
+    <part Name="Projectile" PassByVerb="discorporate"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>

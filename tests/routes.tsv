@@ -167,3 +167,61 @@ NameTag	{{y|({{G|Full}})}}	{{y|({{G|pleine charge}})}}	name-tag-charge	code:Ener
 NameTag	{{y|(capacitor: {{K|Drained}})}}	{{y|(condensateur : {{K|à plat}})}}	name-tag-source	code:Capacitor.cs:232
 NameTag	{{y|(capacitor: {{W|50%}})}}	{{y|(condensateur : {{W|50%}})}}	name-tag-source-number	code:Capacitor.cs:232
 NameTag	{{y|[{{K|vide}}]}}	{{y|[{{K|vide}}]}}	-	code:LiquidVolume.cs:2895
+
+# --- Shots from an unseen shooter, and shots that miss
+MessageLog	Une flèche en bois hits you (x1) du nord for 3 damage!	Une flèche en bois vous touche (x1) et inflige 3 dégâts, en provenance du nord !	missile-hits-player-from	code:MissileWeapon.cs:2129
+MessageLog	Une flèche en bois critically hits you (x2) de l’est for 1 damage!	Une flèche en bois vous touche de façon critique (x2) et inflige 1 dégât, en provenance de l’est !	missile-hits-player-from	code:MissileWeapon.cs:2120
+MessageLog	Une flèche en bois hits le fouilleur (x1) du sud-ouest for 3 damage!	Une flèche en bois touche le fouilleur (x1) et inflige 3 dégâts, en provenance du sud-ouest !	missile-hits-from	code:MissileWeapon.cs:2173
+MessageLog	You flinch away as une flèche en bois whizzes past du nord!	Vous sursautez : une flèche en bois vous frôle en sifflant, en provenance du nord !	missile-flinch-player	code:MissileWeapon.cs:3407
+MessageLog	You flinch away as {{G|un rayon laser}} streaks past d’en haut!	Vous sursautez : {{G|un rayon laser}} vous frôle comme un éclair, en provenance d’en haut !	missile-flinch-player	code:MissileWeapon.cs:3407
+MessageLog	Le fouilleur flinches out of the way of une flèche en bois!	Le fouilleur s’écarte pour éviter une flèche en bois !	missile-flinch	code:MissileWeapon.cs:3419
+MessageLog	Les fouilleurs flinch out of the way of une flèche en bois de l’ouest!	Les fouilleurs s’écartent pour éviter une flèche en bois en provenance de l’ouest !	missile-flinch	code:MissileWeapon.cs:3419
+MessageLog	Une flèche en bois whizzes past du nord-est you!	Une flèche en bois vous frôle en sifflant, en provenance du nord-est !	missile-pass-player	code:MissileWeapon.cs:3411
+MessageLog	Une balle de plomb whizzes past de quelque part.	Une balle de plomb vous frôle en sifflant, en provenance de quelque part.	missile-pass-near	code:MissileWeapon.cs:3513
+MessageLog	Une flèche en bois whizzes past le coffre!	Une flèche en bois frôle en sifflant le coffre !	missile-pass	code:MissileWeapon.cs:3423
+MessageLog	Une flèche en bois whizzes past le coffre du sud!	Une flèche en bois frôle en sifflant le coffre, en provenance du sud !	missile-pass	code:MissileWeapon.cs:3423
+MessageLog	Le fouilleur walks past le coffre!	Le fouilleur walks past le coffre!	-	code:constructed
+
+# --- Prowling
+MessageLog	{{g|You start to prowl.}}	{{g|Vous commencez à rôder.}}	prowl-start	code:NocturnalApexed.cs:60
+Popup	You've already prowled tonight.	Vous avez déjà rôdé cette nuit.	prowl-used	code:CyberneticsNocturnalApex.cs:98
+Popup	You can only prowl at night.	Vous ne pouvez rôder que la nuit.	prowl-night	code:CyberneticsNocturnalApex.cs:123
+
+# --- Places, important items, vehicles
+Popup	You are already at the Joppa.	Vous êtes déjà sur place : Joppa.	place-already-there	code:PointOfInterest.cs:158
+Popup	You are already at le puits.	Vous êtes déjà sur place : le puits.	place-already-there	code:PointOfInterest.cs:158
+Popup	Somehow there seems to be no location for the Joppa.	Lieu introuvable : Joppa.	place-nowhere	code:PointOfInterest.cs:180
+Popup	L’injecteur de baume est important. Voulez-vous vraiment use cet objet up ?	L’injecteur de baume est important. Voulez-vous vraiment utiliser cet objet ?	confirm-important	code:Tonic.cs:112
+Popup	La flèche en bois est importante. Voulez-vous vraiment load cet objet  ?	La flèche en bois est importante. Voulez-vous vraiment charger cet objet ?	confirm-important	code:MagazineAmmoLoader.cs:390
+Popup	Il's broken...	C’est cassé…	tonic-unusable	code:Tonic.cs:105
+Popup	Ils're rusted...	C’est rouillé…	tonic-unusable	code:Tonic.cs:110
+Popup	Insert an energy cell to power le golem.	Insérez une cellule énergétique pour alimenter le golem.	vehicle-insert	code:VehicleUnpowered.cs:96
+Popup	La cellule chimique is drained or nearly drained.\n\nRecharge or replace elle to power le golem.	Charge épuisée ou presque : La cellule chimique.\n\nUne recharge ou un remplacement est nécessaire pour alimenter le golem.	vehicle-drained	code:VehicleUnpowered.cs:90
+Popup	Le golem lacks the power to act.	Le golem manque d’énergie pour agir.	vehicle-lacks	code:VehicleUnpowered.cs:103
+
+# --- What stops an automatic action
+Interruption	you are under attack by un fouilleur	vous subissez une attaque d’un fouilleur	stop-attacked	code:Combat.cs:1051
+Interruption	you are under attack by des fouilleurs	vous subissez une attaque de fouilleurs	stop-attacked	code:Combat.cs:1051
+Interruption	you see Mehmet fighting	vous voyez Mehmet se battre	stop-fighting	code:Combat.cs:1084
+Interruption	you hear Mehmet fighting au nord	vous entendez Mehmet se battre au nord	stop-fighting	code:Combat.cs:1084
+Interruption	you see something shooting at Mehmet	vous voyez tirer sur Mehmet	stop-shooting-at	code:MissileWeapon.cs:3341
+Interruption	something is shooting at you	on vous tire dessus	stop-shot	code:MissileWeapon.cs:2689
+Interruption	something is shooting at you or Mehmet	on tire sur vous ou sur Mehmet	stop-shot-or	code:MissileWeapon.cs:3345
+Interruption	there is un fouilleur in your way	un fouilleur vous barre la route	stop-way-there	code:GameObject.cs:1818
+Interruption	Iseppa is in your way	Iseppa vous barre la route	stop-way	code:GameObject.cs:1818
+Interruption	you chose not to enter la flaque d’acide	vous avez choisi d’éviter la flaque d’acide	stop-enter	code:GameObject.cs:2028
+Interruption	you don't want to step on les pointes à l’est	vous ne voulez pas marcher sur les pointes à l’est	stop-step	code:Impaler.cs:64
+Interruption	you are in the path of un engin de chantier	vous êtes sur la trajectoire d’un engin de chantier	stop-path	code:SlowDangerousMovement.cs:170
+Interruption	you hear a cry of distress from Mehmet	vous entendez un cri de détresse de Mehmet	stop-distress	code:LifeDrain.cs:139
+Interruption	you can't move	vous ne pouvez plus avancer	stop-stuck	code:AutoexploreGuard.cs:125
+Interruption	you are going in circles	vous tournez en rond	stop-circles	code:AutoexploreGuard.cs:159
+Interruption	you aren't making progress exploring the area	l’exploration des environs n’avance plus	stop-no-progress	code:AutoexploreGuard.cs:164
+Interruption	vos lunettes de vision nocturne have stopped working	vos lunettes de vision nocturne ne fonctionnent plus	stop-device	code:NightVision.cs:39
+Interruption	vous mourez de faim	vous mourez de faim	-	code:constructed
+
+# --- Notes of improved relics
+Description	{{rules|Cet objet is, unusually, able to function in a hand.}}	{{rules|Fonctionne aussi, chose rare, à la main.}}	note-slot	code:NoteExpandedSlots.cs:23
+Description	{{rules|Cet implant costs un fewer license point than usual to install.}}	{{rules|Installation moins coûteuse que d’habitude : un point de licence de moins.}}	note-license	code:NoteReducedLicensePoints.cs:23
+Description	{{rules|Ces gants weigh deux pounds less than usual.}}	{{rules|Poids inférieur à la normale : deux livres de moins.}}	note-weight	code:NoteReducedWeight.cs:23
+Description	{{rules|Cette armure has +1 to son dodge value.}}	{{rules|Valeur améliorée : +1 à l’esquive.}}	note-value	code:NoteImprovedDodgeValue.cs:23
+Description	{{rules|Cette armure has -1 to son speed penalty.}}	{{rules|Valeur améliorée : -1 au malus de vitesse.}}	note-value	code:NoteImprovedSpeedPenalty.cs:23

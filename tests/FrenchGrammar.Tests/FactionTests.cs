@@ -29,8 +29,8 @@ namespace LanguagesOfQudFrench.Tests
         public void A_name_has_no_article_of_its_own()
         {
             string article, rest;
-            Assert.Empty(Factions().Select(faction => (string)faction.Attribute("DisplayName"))
-                .Where(name => FrenchTitles.TryStripArticle(name, out article, out rest)));
+            Assert.DoesNotContain(Factions().Select(faction => (string)faction.Attribute("DisplayName")),
+                name => FrenchTitles.TryStripArticle(name, out article, out rest));
         }
 
         [Fact]

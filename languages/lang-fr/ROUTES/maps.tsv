@@ -46,6 +46,90 @@ loss-term	fuites	fuir
 loss-term	oozing	suinter
 loss-term	écoulement	suinter
 
+# PassByVerb of a projectile (ObjectBlueprints): how a missed shot goes past.
+pass-by	crackles	frôle en crépitant
+pass-by	crackle	frôlent en crépitant
+pass-by	darts	frôle à toute vitesse
+pass-by	dart	frôlent à toute vitesse
+pass-by	discorporates	frôle en se dématérialisant
+pass-by	discorporate	frôlent en se dématérialisant
+pass-by	flickers	frôle en vacillant
+pass-by	flicker	frôlent en vacillant
+pass-by	flutters	frôle en voletant
+pass-by	flutter	frôlent en voletant
+pass-by	flies	frôle en plein vol
+pass-by	fly	frôlent en plein vol
+pass-by	hums	frôle en bourdonnant
+pass-by	hum	frôlent en bourdonnant
+pass-by	hurtles	frôle à toute allure
+pass-by	hurtle	frôlent à toute allure
+pass-by	leaps	frôle d’un bond
+pass-by	leap	frôlent d’un bond
+pass-by	rushes	frôle en trombe
+pass-by	rush	frôlent en trombe
+pass-by	screeches	frôle en hurlant
+pass-by	screech	frôlent en hurlant
+pass-by	sizzles	frôle en grésillant
+pass-by	sizzle	frôlent en grésillant
+pass-by	spews	frôle dans un jaillissement
+pass-by	spew	frôlent dans un jaillissement
+pass-by	streaks	frôle comme un éclair
+pass-by	streak	frôlent comme un éclair
+pass-by	swirls	frôle en tourbillonnant
+pass-by	swirl	frôlent en tourbillonnant
+pass-by	thrums	frôle en vrombissant
+pass-by	thrum	frôlent en vrombissant
+pass-by	whistles	frôle en sifflant
+pass-by	whistle	frôlent en sifflant
+pass-by	whizzes	frôle en sifflant
+pass-by	whiz	frôlent en sifflant
+pass-by	whooshes	frôle dans un souffle
+pass-by	whoosh	frôlent dans un souffle
+pass-by	zings	frôle en sifflant
+pass-by	zing	frôlent en sifflant
+pass-by	zips	frôle à toute vitesse
+pass-by	zip	frôlent à toute vitesse
+pass-by	passes	frôle
+pass-by	pass	frôlent
+flinch	flinches	s’écarte
+flinch	flinch	s’écartent
+lack	lacks	manque
+lack	lack	manquent
+
+# Causes that stop an automatic action.
+sense	see	voyez
+sense	hear	entendez
+in-the-way	is	vous barre la route
+in-the-way	are	vous barrent la route
+path	in	sur la trajectoire
+path	near	près de la trajectoire
+stopped-working	has	ne fonctionne plus
+stopped-working	have	ne fonctionnent plus
+
+# Verbs and names that the code gives to popups.
+confirm-verb	use	utiliser
+confirm-verb	load	charger
+confirm-verb	butcher	dépecer
+confirm-verb	disassemble	démonter
+confirm-verb	donate	donner
+unusable	broken	C’est cassé
+unusable	rusted	C’est rouillé
+energy-slot	energy cell	une cellule énergétique
+energy-slot	power core	un cœur énergétique
+
+# Notes of improved relics.
+relic-slot	a hand	à la main
+relic-slot	an arm	au bras
+relic-slot	a face	sur le visage
+relic-slot	a tail	à la queue
+less-unit	point	point de licence
+less-unit	points	points de licence
+less-unit	pound	livre
+less-unit	pounds	livres
+relic-stat	dodge value	à l’esquive
+relic-stat	armor value	à l’armure
+relic-stat	speed penalty	au malus de vitesse
+
 barehanded	barehanded	à mains nues
 another-wound	from another wound	d’une autre blessure
 toggle	on	activez

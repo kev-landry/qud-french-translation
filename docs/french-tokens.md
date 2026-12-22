@@ -363,5 +363,11 @@ write around them:
   ensanglantée*). See *What the game adds to a name* in [object names](object-names.md).
 - When the game gives a word without its gender (`=coinflip.if:the =`,
   `=useArticle.if:the=`), no French article fits every case.
+- The possessive of a name (`=object.the.name's=`) keeps the English form (*le
+  fouilleur's charge*): write around it where the check allows it.
+- A few names and reasons are written in the game's code without a table or a route:
+  *mural of* (`PlayerMuralController`), *defending their village* (`VillageCoda`), *space
+  inverter* (`SwapOnHit`), the quest steps of `SpreadPax`, the tag *Loved by* of a
+  conversation choice (`RequireReputation`).
 - A pronoun set made by the player whose possessive is not a French determiner is
   shown as it is.
