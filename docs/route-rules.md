@@ -141,7 +141,7 @@ part types of the installed game that the data does not cover.
   related methods). They reach the message log as « Le fouilleur is stunned! »:
   the name is French, the verb English. Only those whose French needs no gender
   agreement have a rule.
-- A sentence that the game takes from a table that the mod does not translate yet
-  (`DamageTypes`: damage and cause of death) is not a matter for a rule.
+- A sentence that the game takes from a table (`DamageTypes`: damage and cause of
+  death) is not a matter for a rule.
 - Texts that never pass through a route cannot be reached: labels compared by the
   game's code, such as the tab names of the journal screen.

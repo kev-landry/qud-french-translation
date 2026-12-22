@@ -133,13 +133,15 @@ the first preposition. In French, **0 and 1 take the singular**.
 
 The parameter of a plural token is a French word: translate it
 (`=value.pluralize:point de vie=` for `=value.pluralize:hitpoint=`). A second
-parameter gives an irregular plural: `=n.pluralize:œil:yeux=`. Words that depart
+parameter gives an irregular plural: `=n.pluralize:œil:yeux=`. It also agrees a
+word that the rules cannot reach: `=n.things:tour restant:tours restants=`. Words that depart
 from the rules are listed in `GRAMMAR/plurals.tsv`, including the first parts of
 compound words that never change (*lance-*, *demi-*).
 
 Tokens that only choose between their parameters (`ifPlural`, `isPlural`,
 `ifPluralOrStack`, `ifplayerplural`, `if`) take French text, plural first:
-`=faction.ifPlural:vous méprisent:vous méprise=`.
+`=faction.ifPlural:vous méprisent:vous méprise=`. `=n.sign:a diminué:a augmenté=`
+chooses by the sign of a number: zero or less first.
 
 `=object.pluralize=` gives the object's name without article, in the plural.
 `=object.pluralize.word:compagnon=` and `=object.pluralize#word=` give the word in
@@ -200,10 +202,18 @@ accept the differences listed in `tools/token-equivalences.json`:
 
 - the parameters of verb and plural tokens, and of tokens that only choose one of
   their parameters (`ifPlural`, `isPlural`, `ifPluralOrStack`, `ifplayerplural`,
-  `if`), may be translated, but their number and the keep-as-is parameters may
-  not change;
+  `if`, `sign`), may be translated, but their number and the keep-as-is parameters
+  may not change;
+- `pluralize` and `things` may take an irregular plural the source does not have;
+- the word of `|when.confused:...` may be translated;
 - a bare possessive may take `:m`, `:f` or `:pl`;
-- `=...agree:...=` may be added.
+- `=...agree:...=` may be added, and `=...ifPlural:...=` where English has a verb
+  that does not vary: `=player.They= =player.ifPlural:devinrent:devint=`;
+- a name or a pronoun followed by a hard-coded verb may become a verb token, which
+  also conjugates for the player: `=subject.Does:ne pas pouvoir= atteindre` for
+  `=subject.The.name= cannot reach`, `=subject.It.does:avoir= violé` for
+  `=subject.They= violated`;
+- a bare number may take its noun: `=amount.things:dégât=` for `=amount= damage`.
 
 `tools/convert_verbs.py` converted the English verb parameters of the translated
 values to French; it lists the negative, contracted and past forms it left for a

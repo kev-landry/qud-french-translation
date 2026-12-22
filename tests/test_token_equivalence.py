@@ -3,7 +3,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
-from token_equivalence import canonical, is_french_only, load_rules  # noqa: E402
+from token_equivalence import canonical, is_french_only, load_rules, token_difference  # noqa: E402
 
 RULES = load_rules()
 
@@ -39,6 +39,23 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.same("=ifplayerplural:ye:thee=", "=ifplayerplural:vous:tu=")
         self.same("=object.ifPluralOrStack:those:that=", "=object.ifPluralOrStack:ceux-là:celui-là=")
         self.different("=faction.ifPlural:are:is=", "=faction.ifPlural:sont=")
+        self.same("=amount.sign:decreased:increased=", "=amount.sign:a diminué:a augmenté=")
+        self.different("=amount.sign:decreased:increased=", "=amount.sign:a diminué=")
+
+    def test_irregular_plural_may_be_added_or_left_out(self):
+        self.same("=n.things:turn=", "=n.things:tour restant:tours restants=")
+        self.same("=n.pluralize:ally=", "=n.pluralize:notre ami:nos amis=")
+        self.same("=n.pluralize:foot:feet=", "=n.pluralize:pied=")
+        self.different("=n.things:turn=", "=n.things:tour:tours:tour=")
+        self.same("=n.cardinal.things:turn=", "=n.cardinal.things:tour restant:tours restants=")
+        # An object has one name: =object.pluralize.word:compagnon= takes one word.
+        self.different("=object.pluralize.word:ally=", "=object.pluralize.word:allié:alliés=")
+
+    def test_postprocessor_word_may_be_translated(self):
+        self.same("=object.name|when.confused:coral polyp|article=",
+                  "=object.name|when.confused:polype de corail|article=")
+        self.different("=object.name|when.confused:coral polyp|article=", "=object.name|when.confused:polype=")
+        self.different("=a.name|wrap:(:)=", "=a.name|wrap:[:]=")
 
     def test_tokens_the_french_code_does_not_redefine(self):
         self.different("=n.a.or.x.things:item=", "=n.a.or.x.things:objet=")
@@ -63,6 +80,33 @@ class TokenEquivalenceTest(unittest.TestCase):
     def test_french_only_tokens(self):
         self.assertTrue(is_french_only("=subject.agree:étourdi=", RULES))
         self.assertFalse(is_french_only("=subject.Does:miss=", RULES))
+
+    def difference(self, english, french):
+        return token_difference([canonical(token, RULES) for token in english],
+                                [canonical(token, RULES) for token in french], RULES)
+
+    def test_verb_token_may_replace_a_subject_followed_by_a_verb(self):
+        accepted = ([], [])
+        self.assertEqual(accepted, self.difference(["=subject.The.name=", "=cell.the.name="],
+                                                   ["=subject.Does:ne pas pouvoir=", "=cell.the.name="]))
+        self.assertEqual(accepted, self.difference(["=target.They="], ["=target.Does:être="]))
+        self.assertEqual(accepted, self.difference(["=subject.They="], ["=subject.It.does:avoir="]))
+        self.assertEqual(accepted, self.difference(["=target.It.does:were="], ["=target.Does:avoir="]))
+        self.assertEqual(accepted, self.difference(["=amount="], ["=amount.things:dégât cosmique="]))
+
+    def test_a_substitution_keeps_the_subject_and_counts_once(self):
+        self.assertEqual((["=subject.The.name="], ["=object.Does:*="]),
+                         self.difference(["=subject.The.name="], ["=object.Does:pouvoir="]))
+        self.assertEqual(([], ["=subject.Does:*="]),
+                         self.difference(["=subject.The.name="], ["=subject.Does:pouvoir=", "=subject.Does:aller="]))
+        self.assertEqual((["=subject.The.name="], []), self.difference(["=subject.The.name="], []))
+        # The other way round loses a verb that the game conjugates.
+        self.assertEqual((["=subject.Does:*="], ["=subject.The.name="]),
+                         self.difference(["=subject.Does:miss="], ["=subject.The.name="]))
+
+    def test_number_choice_may_be_added(self):
+        self.assertEqual(([], []), self.difference(["=player.They="], ["=player.They=", "=player.ifPlural:devinrent:devint="]))
+        self.assertEqual((["=faction.ifPlural:*:*="], []), self.difference(["=faction.ifPlural:are:is="], []))
 
 
 if __name__ == "__main__":

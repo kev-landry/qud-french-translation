@@ -319,7 +319,7 @@ la liste par code détaille juste au-dessus.
 
 | Code | Ce que le contrôle a trouvé | Que faire |
 |---|---|---|
-| `T1` | Les jetons du français ne sont pas ceux de l’anglais | Recopiez les jetons de l’`ID` ; seuls changent le verbe, le mot à accorder et `\|de`, `\|au`, `\|le` |
+| `T1` | Les jetons du français ne sont pas ceux de l’anglais | Recopiez les jetons de l’`ID` ; les seules différences admises sont dans [What the checks accept](docs/french-tokens.md#what-the-checks-accept) |
 | `T2` | Le texte entre deux jetons collés a changé | Laissez les deux jetons collés, comme dans l’`ID` |
 | `B1` | `true` ou `false` a été traduit | Remettez la valeur anglaise |
 | `K1`, `E1` | Un identifiant ou une valeur technique a été modifié | Remettez la valeur anglaise |

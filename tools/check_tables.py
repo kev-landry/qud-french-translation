@@ -44,7 +44,7 @@ from glossary import check_glossary
 from merge3 import MARK, TOKEN, roots_in, string_keys
 from review_names import ARTICLE, named_objects, visible_name
 from table_xml import ENGINE_LOOKUPS, structural_slots
-from token_equivalence import canonical, is_french_only, load_rules
+from token_equivalence import canonical, is_french_only, load_rules, token_difference
 from typography import check_typography, displayed_values
 
 BOOLEAN = {"true", "false"}
@@ -69,6 +69,11 @@ LABELS = {
     "P1": "straight apostrophe in displayed text", "P2": "no space before ? ! : ;",
     "L1": "glossary term not followed", "L2": "protected name changed",
 }
+
+
+# Tables outside Strings whose texts are message templates: their tokens are
+# compared with the English export, as those of a string are with its ID.
+MESSAGE_FAMILIES = {"damagetypes"}
 
 
 def leading_colour(value):
@@ -173,23 +178,27 @@ def stray_delimiter(text):
     return any(s.endswith('=') for s in literals[:-1]) or any(s.startswith('=') for s in literals[1:])
 
 
+def check_tokens(source, value, location, findings):
+    tokens = source_tokens(value)
+    missing, extra = token_difference(ident_tokens(source), tokens, TOKEN_RULES)
+    if missing or extra:
+        findings["T1"].append({**location, "missing": missing, "extra": extra})
+    elif tokens and stray_delimiter(value) and not stray_delimiter(source):
+        findings["T1"].append({**location, "extra": ["="]})
+    elif not value.strip():
+        return
+    elif ident_tokens(source) == tokens and glue(source) != glue(value) \
+            and any(g == "" for g in glue(source)):
+        findings["T2"].append({**location, "value": value})
+
+
 def check_strings(export, lang, findings):
     exported = string_keys(export.get("strings", []))
     for name, context, ident, value in string_entries(lang.get("strings", [])):
         location = {"file": name, "context": context, "id": ident}
-        source = Counter(ident_tokens(ident))
-        tokens = source_tokens(value)
-        target = Counter(tokens)
-        if source != target:
-            findings["T1"].append({**location, "missing": sorted((source - target).elements()),
-                                   "extra": sorted((target - source).elements())})
-        elif tokens and stray_delimiter(value) and not stray_delimiter(ident):
-            findings["T1"].append({**location, "extra": ["="]})
-        elif not value.strip():
+        check_tokens(ident, value, location, findings)
+        if not value.strip():
             continue
-        elif ident_tokens(ident) == tokens and glue(ident) != glue(value) \
-                and any(g == "" for g in glue(ident)):
-            findings["T2"].append({**location, "value": value})
         # Compare with the source: a few English IDs are unbalanced themselves.
         if value.count("{{") - value.count("}}") != ident.count("{{") - ident.count("}}"):
             findings["M1"].append({**location, "value": value})
@@ -215,6 +224,8 @@ def check_structural(export, lang, findings):
                 if key.endswith("/@Load") or key not in source:
                     continue
                 original = source[key]
+                if family in MESSAGE_FAMILIES and original.startswith(MARK):
+                    check_tokens(original.removeprefix(MARK), value, location, findings)
                 record = {**location, "export": original[:80], "value": value[:80]}
                 # Body text often starts with a marker on its own indented line.
                 # Count only internal breaks there, not the XML formatting.

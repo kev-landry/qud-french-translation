@@ -11,10 +11,25 @@
     "not_free lists the game's tokens whose key ends like one of them but which the",
     "French code does not redefine: their parameters stay as in the source.",
     "",
+    "optional_second: tokens whose second word is an irregular plural. It may be added",
+    "or left out: =n.things:tour restant:tours restants= for =n.things:turn=.",
+    "",
+    "free_postprocessors: post-processors whose parameter is a word to translate",
+    "(|when.confused:polype de corail).",
+    "",
     "possessive_forms: bare possessive tokens may take one form parameter that the",
     "source does not have (=subject.its:f= for =subject.its=).",
     "",
     "french_only: tokens that only exist in French and may be added to a translation.",
+    "",
+    "addable: tokens of the game that a translation may add where the English has none",
+    "(=player.ifPlural:devinrent:devint= for the hard-coded verb \"became\").",
+    "",
+    "substitutions: a token of the source, and the token that may take its place in a",
+    "translation, once. {x} is the same subject on both sides. A name followed by a",
+    "hard-coded verb becomes a verb token, which also conjugates for the player:",
+    "=subject.Does:ne pas pouvoir= for =subject.The.name= cannot. A bare number takes",
+    "its noun, which then agrees: =amount.things:dégât= for =amount= damage.",
     "",
     "A key matches the end of the token name, with or without a capital initial:",
     "\"does\" matches =subject.Does:...= and =does:...=, \"it.does\" matches",
@@ -28,8 +43,11 @@
     "isplural", "ifplural",
     "isPlural", "ifPlural", "ifStack", "ifPluralOrStack", "ifplayerplural",
     "ispluralifknown", "isPluralIfKnown", "ismassorplural", "isMassOrPlural",
-    "ismassorpluralifknown", "isMassOrPluralIfKnown", "if", "ternary"
+    "ismassorpluralifknown", "isMassOrPluralIfKnown", "if", "ternary",
+    "sign"
   ],
+  "optional_second": ["pluralize", "plural", "things"],
+  "free_postprocessors": ["when.confused"],
   "not_free": ["a.name.or.plural", "a.or.cardinal.things", "a.or.x.things"],
   "flags": [
     "afterpronoun", "adverb", "avoidPronoun",
@@ -40,5 +58,14 @@
     "keys": ["its", "their", "possessive", "possessiveAdjective"],
     "forms": ["m", "f", "pl"]
   },
-  "french_only": ["agree"]
+  "french_only": ["agree"],
+  "addable": ["ifPlural", "isPlural", "ifplural", "isplural"],
+  "substitutions": [
+    ["={x}.The.name=", "={x}.Does:*="],
+    ["={x}.the.name=", "={x}.does:*="],
+    ["={x}.They=", "={x}.Does:*="],
+    ["={x}.They=", "={x}.It.does:*="],
+    ["={x}.It.does:*=", "={x}.Does:*="],
+    ["={x}=", "={x}.things:*="]
+  ]
 }

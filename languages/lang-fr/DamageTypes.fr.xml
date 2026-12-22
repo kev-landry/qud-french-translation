@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<damageTypes Lang="fr" Encoding="utf-8">
+  <damage Name="AcidEating">
+    <message>=target.Does:subir= =amount.things:dégât= à cause de l’{{G|acide}} !</message>
+  </damage>
+  <damage Name="AcidGas">
+    <message>=target.Does:subir= =amount.things:dégât= à cause de l’{{G|acide}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de l’{{G|acide}} !</messageWithOrigin>
+  </damage>
+  <damage Name="AcidTrap">
+    <message>=target.Does:subir= =amount.things:dégât= à cause d’une gerbe d’acide !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause d’une gerbe d’acide !</messageWithOrigin>
+  </damage>
+  <damage Name="AcidWeapon">
+    <message>=target.Does:subir= =amount.things:dégât= d’acide.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= d’acide à cause =origin.the.name's.item#source|de=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:subir= =amount.things:dégât= d’acide à cause de =origin.its:m= attaque.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="AshPoison">
+    <message>=target.Does:subir= =amount.things:dégât= à cause de la {{W|cendre étouffante}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= {{W|cendre étouffante}} !</messageWithOrigin>
+  </damage>
+  <damage Name="Burning">
+    <message>=target.Does:subir= =amount.things:dégât= à cause du feu !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause du feu =origin.startedBy= !</messageWithOrigin>
+  </damage>
+  <damage Name="ColdWeapon">
+    <message>=target.Does:subir= =amount.things:dégât= de froid.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= de froid à cause =origin.the.name's.item#source|de=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:subir= =amount.things:dégât= de froid à cause de =origin.its:m= attaque.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="CosmicWeapon">
+    <message>=target.Does:subir= =amount.things:dégât cosmique=.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât cosmique= à cause =origin.the.name's.item#source|de=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:subir= =amount.things:dégât cosmique= à cause de =origin.its:m= attaque.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="DefoliantGas">
+    <message>=target.Does:subir= =amount.things:dégât= à cause du {{y|défoliant}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause du {{y|défoliant}} !</messageWithOrigin>
+  </damage>
+  <damage Name="Disintegration">
+    <message>=target.Does:subir= =amount.things:dégât= à cause de la désintégration !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= désintégration !</messageWithOrigin>
+  </damage>
+  <damage Name="ElectricWeapon">
+    <message>=target.Does:subir= =amount.things:dégât électrique=.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât électrique= à cause =origin.the.name's.item#source|de=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:subir= =amount.things:dégât électrique= à cause de =origin.its:m= attaque.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="Falling">
+    <message>=target.Does:subir= =amount.things:dégât= à cause de =target.its:f= chute.</message>
+  </damage>
+  <damage Name="FireTrap">
+    <message>=target.Does:subir= =amount.things:dégât= à cause d’un {{fiery|jet de flammes}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause d’un {{fiery|jet de flammes}} !</messageWithOrigin>
+  </damage>
+  <damage Name="FreezingRay">
+    <message>=target.Does:subir= =amount.things:dégât= à cause de l’effet de gel !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= effet de gel !</messageWithOrigin>
+  </damage>
+  <damage Name="FungicideGas">
+    <message>=target.Does:subir= =amount.things:dégât= à cause du {{y|fongicide}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause du {{y|fongicide}} !</messageWithOrigin>
+  </damage>
+  <damage Name="GasAsh">
+    <message>=target.Does:subir= =amount.things:dégât= à cause de la {{W|cendre étouffante}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= {{W|cendre étouffante}} !</messageWithOrigin>
+  </damage>
+  <damage Name="GasCryo">
+    <message>=target.Does:subir= =amount.things:dégât= à cause de la {{icy|brume cryogénique}}.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de la {{icy|brume cryogénique}}.</messageWithOrigin>
+  </damage>
+  <damage Name="GasPoison">
+    <message>=target.Does:subir= =amount.things:dégât= à cause du {{g|poison}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= {{g|poison}} !</messageWithOrigin>
+  </damage>
+  <damage Name="GeomagneticDisc">
+    <message>=target.Does:subir= =amount.things:dégât=.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause =origin.the.name's.item#source|de=.</messageWithOrigin>
+  </damage>
+  <damage Name="HeatWeapon">
+    <message>=target.Does:subir= =amount.things:dégât= de chaleur.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= de chaleur à cause =origin.the.name's.item#source|de=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:subir= =amount.things:dégât= de chaleur à cause de =origin.its:m= attaque.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="LifeDrain">
+    <message>=target.Does:subir= =amount.things:dégât=.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= drainage de vie.</messageWithOrigin>
+  </damage>
+  <damage Name="LightManipulation">
+    <message>=target.Does:subir= =amount.things:dégât= à cause du faisceau laser ! =penetrations.penetrations=</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= faisceau laser ! =penetrations.penetrations=</messageWithOrigin>
+  </damage>
+  <damage Name="NormalityGas">
+    <message>=target.Does:subir= =amount.things:dégât= à cause du {{y|gaz de normalité}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause du {{y|gaz de normalité}} !</messageWithOrigin>
+  </damage>
+  <damage Name="PistonPress">
+    <message>=target.Does:subir= =amount.things:dégât= en étant =target.agree:écrasé= par une presse mécanique.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= en étant =target.agree:écrasé= par une presse mécanique.</messageWithOrigin>
+  </damage>
+  <damage Name="Plasma">
+    <message>=target.Does:subir= =amount.things:dégât= à cause du {{W|plasma}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause du {{W|plasma}} !</messageWithOrigin>
+  </damage>
+  <damage Name="Quills">
+    <message>=target.Does:subir= =amount.things:dégât= à cause des {{W|=quillsName=}} !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= {{W|=quillsName=}} !</messageWithOrigin>
+  </damage>
+  <damage Name="ShieldSlam">
+    <message>=target.Does:subir= =amount.things:dégât= à cause du coup de bouclier !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause du coup de bouclier !</messageWithOrigin>
+  </damage>
+  <damage Name="Sheyd_Claw">
+    <message>=target.Does:subir= =amount.things:dégât= de laser vorpal onirique ombral.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= de laser vorpal onirique ombral à cause =origin.the.name's.item#source|de=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:subir= =amount.things:dégât= de laser vorpal onirique ombral à cause de =origin.its:m= attaque.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="Slam">
+    <message>=target.Does:subir= =amount.things:dégât= à cause d’une percussion !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.its:f= percussion !</messageWithOrigin>
+  </damage>
+  <damage Name="SlamWalls">
+    <message>=target.Does:subir= =amount.things:dégât= en étant =target.agree:projeté= =intoWalls#totalWalls= !</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= en étant =target.agree:projeté= =intoWalls#totalWalls= !</messageWithOrigin>
+  </damage>
+  <damage Name="UmbralWeapon">
+    <message>=target.Does:subir= =amount.things:dégât ombral=.</message>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât ombral= à cause =origin.the.name's.item#source|de=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:subir= =amount.things:dégât ombral= à cause de =origin.its:m= attaque.</terseMessageWithOrigin>
+  </damage>
+  <deathCategory Name="Default">
+    <deathMessage>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:tué= =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:tué= =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Acid">
+    <deathMessage>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:dissous= =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:dissous= =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Asphyxiation">
+    <deathMessage>=target.Does:être= =accidental.if:accidentellement= =target.agree:mort asphyxié= =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:être= =accidental.if:accidentellement= =target.agree:mort asphyxié= =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Cold">
+    <deathMessage>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:gelé= à mort =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:gelé= à mort =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Disintegration">
+    <deathMessage>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:désintégré= =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:désintégré= =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Drain">
+    <deathMessage>=target.Its:m= essence vitale a été drainée jusqu’à extinction =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Its:m= essence vitale a été drainée jusqu’à extinction =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Electric">
+    <deathMessage>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:électrocuté= =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:électrocuté= =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Falling">
+    <deathMessage>=target.Does:être= =target.agree:tombé= d’une grande hauteur.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:être= =target.agree:tombé= dans =origin.a.name=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Heat">
+    <deathMessage>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:brûlé vif= =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:brûlé vif= =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="HeatNoBurn">
+    <deathMessage>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:cuit= =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:cuit= =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Laser">
+    <deathMessage>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:tué= au laser =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:tué= au laser =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Poison">
+    <deathMessage>=target.Does:être= =accidental.if:accidentellement= =target.agree:mort empoisonné= =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:être= =accidental.if:accidentellement= =target.agree:mort empoisonné= =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Plasma">
+    <deathMessage>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:brûlé= à mort au plasma =reflected.if:à la suite de dégâts renvoyés=.</deathMessage>
+    <deathMessageWithOrigin>=target.Does:avoir= été =accidental.if:accidentellement= =target.agree:brûlé= à mort au plasma =reflected.if:à la suite de dégâts renvoyés= par =responsible.a.damage.source:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Slam">
+    <deathMessage>=target.Does:avoir= été =target.agree:projeté= =intoWalls#totalWalls= par =attacker.a.name:single=.</deathMessage>
+  </deathCategory>
+  <deathCategory Name="SlamWithWeapon">
+    <deathMessage>=target.Does:avoir= été =target.agree:projeté= =intoWalls#totalWalls= par =attacker.a.name:single= avec =weapon.a.name:single=.</deathMessage>
+  </deathCategory>
+</damageTypes>

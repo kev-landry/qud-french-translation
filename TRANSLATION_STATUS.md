@@ -8,7 +8,7 @@ Figures of 2026-12-22, from the tools named in each line:
 
 | What | Figure | How to get it |
 |---|---:|---|
-| Exported tables with a French file | 40 of 42; `DamageTypes` and `PropertyDescriptions` have none | `translations/todo/missing-table.jsonl` |
+| Exported tables with a French file | 41 of 42; `PropertyDescriptions` has none | `translations/todo/missing-table.jsonl` |
 | Displayed values in the French tables | 22,833 | `tools/typography.py` (`displayed_values`) |
 | Values identical to their English source | 2,219, of which 2,131 hold at least one letter; names and values that need no translation are included | same, with `same_text` |
 | Exported strings without a French entry | 839 | `translations/todo/new-strings.jsonl` |

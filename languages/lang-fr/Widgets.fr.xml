@@ -37,11 +37,11 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PistonPressController" Load="Merge">
-    <part Name="Render" DisplayName="presse à machine"/>
+    <part Name="Render" DisplayName="presse mécanique"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PistonPressElement" Load="Merge">
-    <part Name="Render" DisplayName="presse à machine"/>
+    <part Name="Render" DisplayName="presse mécanique"/>
     <part Name="Description" Short="La lumière scintille sur les petites égratignures déchirées dans la surface chromée du tube, d’où le métal a brisé l’os en une soumission râpée."/>
     <xtagGrammar gender="f"/>
   </object>

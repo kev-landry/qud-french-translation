@@ -7,9 +7,13 @@ are equivalent when their canonical forms are equal:
   =subject.Does:miss=          =subject.Does:*=
   =subject.Does:vous manquer=  =subject.Does:*=
   =subject.its:f=              =subject.its=
+
+token_difference() compares whole texts and also accepts the additions and
+substitutions of that file, which need both sides.
 """
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
 RULES_FILE = Path(__file__).resolve().parent / "token-equivalences.json"
@@ -29,7 +33,17 @@ def load_rules(path=RULES_FILE):
         "possessive_keys": [key.split(".") for key in data["possessive_forms"]["keys"]],
         "possessive_forms": set(data["possessive_forms"]["forms"]),
         "french_only": [key.split(".") for key in data["french_only"]],
+        "optional_second": [key.split(".") for key in data["optional_second"]],
+        "free_postprocessors": {"|" + key for key in data["free_postprocessors"]},
+        "addable": [key.split(".") for key in data["addable"]],
+        "substitutions": [(_subject_pattern(source), french) for source, french in data["substitutions"]],
     }
+
+
+def _subject_pattern(source):
+    """A substitution source as a pattern whose group is the subject {x}."""
+    before, after = source.split("{x}")
+    return re.compile(re.escape(before) + r"([\w.@$]+)" + re.escape(after))
 
 
 def _lower_initial(word):
@@ -87,7 +101,38 @@ def canonical(token, rules):
         for index in own:
             if segments[index][1:] not in rules["flags"]:
                 segments[index] = ":*"
+        # The second word of "tour restant:tours restants" is an irregular plural.
+        if len(own) == 2 and segments[own[0]] == segments[own[1]] == ":*" \
+                and _matches(name, rules["optional_second"]):
+            del segments[own[1]]
     elif _matches(name, rules["possessive_keys"]) and len(own) == 1 \
             and segments[own[0]][1:] in rules["possessive_forms"]:
         del segments[own[0]]
+    for index in range(1, len(segments)):
+        if segments[index][0] == ":" and segments[index - 1] in rules["free_postprocessors"]:
+            segments[index] = ":*"
     return "=" + name + "".join(segments) + "="
+
+
+def token_difference(source, target, rules):
+    """Tokens missing from a translation and tokens it adds, as two sorted lists.
+
+    Both arguments are lists of canonical tokens. The additions and substitutions
+    that token-equivalences.json allows are not reported.
+    """
+    missing = Counter(source) - Counter(target)
+    extra = Counter(target) - Counter(source)
+    for token in list(missing.elements()):
+        for pattern, french in rules["substitutions"]:
+            match = pattern.fullmatch(token)
+            if match and extra[french.replace("{x}", match.group(1))] > 0:
+                extra[french.replace("{x}", match.group(1))] -= 1
+                missing[token] -= 1
+                break
+    kept = [token for token in extra.elements() if not _is_addable(token, rules)]
+    return sorted(missing.elements()), sorted(kept)
+
+
+def _is_addable(token, rules):
+    parts = _split(token)
+    return bool(parts) and _matches(parts[0], rules["addable"])

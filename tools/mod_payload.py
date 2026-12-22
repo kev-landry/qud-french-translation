@@ -15,7 +15,7 @@ NOTICES = (Path('LICENSE'), Path('CREDITS.md'))
 
 # Keep this list explicit: a stray .cs would be compiled by the game and a
 # missing lexicon can silently change the text. Review additions here too.
-TABLES = '''ActivatedAbilities Biomes Books ChiliadFactions Creatures Data EffectsDetails
+TABLES = '''ActivatedAbilities Biomes Books ChiliadFactions Creatures DamageTypes Data EffectsDetails
 EmbarkModules Factions Foods Furniture Genders Genotypes HiddenMutations HiddenObjects
 InventoryActions Items Liquids Manual Mods Mutations Naming Options PhysicalPhenomena
 PronounSets Quests Relics Skills SparkingBaetyls Statistics Strings.Conversations Strings.Extend

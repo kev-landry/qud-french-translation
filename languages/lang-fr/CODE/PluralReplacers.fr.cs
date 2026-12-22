@@ -152,15 +152,16 @@ namespace LanguagesOfQudFrench
         [VariableParametrizedExample("portion", "zéro portion:Zéro portion", new object[] { 0 })]
         [VariableParametrizedExample("portion", "une portion:Une portion", new object[] { 1 })]
         [VariableParametrizedExample("portion", "deux portions:Deux portions", new object[] { 2 })]
+        [VariableParametrizedExample("tour restant:tours restants", "deux tours restants:Deux tours restants", new object[] { 2 })]
         public static void CardinalThings(VariableContext Context, int Number)
         {
-            CountedWords(Context, Number, false, Context.GetParameter(0, ""), null);
+            CountedWords(Context, Number, false, Context.GetParameter(0, ""), Context.GetParameter(1));
         }
 
         [VariableReplacer(new string[] { "cardinal.things" }, Override = true, Capitalization = true)]
         public static void CardinalThings(VariableContext Context, long Number)
         {
-            CountedWords(Context, Number, false, Context.GetParameter(0, ""), null);
+            CountedWords(Context, Number, false, Context.GetParameter(0, ""), Context.GetParameter(1));
         }
 
         [VariableReplacer(new string[] { "cardinal.things" }, Override = true, Capitalization = true)]
@@ -183,13 +184,13 @@ namespace LanguagesOfQudFrench
         [VariableParametrizedExample("portion", "deux portions:Deux portions", new object[] { 2 })]
         public static void CardinalNoThings(VariableContext Context, int Number)
         {
-            CountedWords(Context, Number, true, Context.GetParameter(0, ""), null);
+            CountedWords(Context, Number, true, Context.GetParameter(0, ""), Context.GetParameter(1));
         }
 
         [VariableReplacer(new string[] { "cardinal.no.things" }, Override = true, Capitalization = true)]
         public static void CardinalNoThings(VariableContext Context, long Number)
         {
-            CountedWords(Context, Number, true, Context.GetParameter(0, ""), null);
+            CountedWords(Context, Number, true, Context.GetParameter(0, ""), Context.GetParameter(1));
         }
 
         [VariableReplacer(new string[] { "cardinal.no.things" }, Override = true, Capitalization = true)]

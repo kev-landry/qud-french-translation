@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import mod_payload as mod
-from check_tables import check_strings
+from check_tables import check_strings, check_structural
 
 
 class PayloadTests(unittest.TestCase):
@@ -59,6 +59,21 @@ class PayloadTests(unittest.TestCase):
         findings = defaultdict(list)
         check_strings({}, {'strings': [('Strings.fr.xml', table)]}, findings)
         self.assertEqual([row['id'] for row in findings['T1']], ['Language (=currentLanguage=)', '=obj.name='])
+
+    def test_tokens_of_a_message_table_are_compared_with_the_export(self):
+        def table(text):
+            return ET.fromstring(f'<damageTypes><damage Name="Burning"><message>{text}</message></damage></damageTypes>')
+
+        def findings_for(text):
+            findings = defaultdict(list)
+            english = table('▶=target.Does:take= =amount= damage from the fire!')
+            check_structural({'damagetypes': [('DamageTypes.example.xml', english)]},
+                             {'damagetypes': [('DamageTypes.fr.xml', table(text))]}, findings)
+            return {code: [(row['missing'], row['extra']) for row in rows] for code, rows in findings.items()}
+
+        self.assertEqual({}, findings_for('=target.Does:subir= =amount.things:dégât= à cause du feu !'))
+        self.assertEqual({'T1': [(['=target.Does:*='], ['=targt.Does:*='])]},
+                         findings_for('=targt.Does:subir= =amount.things:dégât= à cause du feu !'))
 
     def test_invalid_tables(self):
         path = self.root / mod.FRENCH / 'Items.fr.xml'
