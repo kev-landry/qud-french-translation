@@ -119,8 +119,13 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.assertEqual((["=subject.Does:*="], ["=subject.The.name="]),
                          self.difference(["=subject.Does:miss="], ["=subject.The.name="]))
 
+    def test_a_reflexive_may_be_left_out_but_not_added(self):
+        self.assertEqual(([], []), self.difference(["=player.reflexive="], []))
+        self.assertEqual(([], ["=player.reflexive="]), self.difference([], ["=player.reflexive="]))
+
     def test_number_choice_may_be_added(self):
         self.assertEqual(([], []), self.difference(["=player.They="], ["=player.They=", "=player.ifPlural:devinrent:devint="]))
+        self.assertEqual(([], []), self.difference([], ["=ifplayerplural:vous:te="]))
         self.assertEqual((["=faction.ifPlural:*:*="], []), self.difference(["=faction.ifPlural:are:is="], []))
 
 

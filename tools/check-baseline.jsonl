@@ -6,7 +6,6 @@
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 3]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 4]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
 {"code": "N1", "context": "CodaSystem - Prompt to leave village", "file": "Strings.fr.xml", "id": "Leaving the village will end the game.\n\nType =prompt= to confirm."}
-{"code": "N1", "context": "Tutorial Death", "file": "Strings.fr.xml", "id": "Whatever you choose next, feel free to return to the tutorial if you need a refresher.\n\nLive and drink, friend!"}
 {"code": "N1", "context": "Tutorial ExamineChemcell instruction", "file": "Strings.fr.xml", "id": "Select the Inventory && Equipment tab.\n\nYou can use =commandKey:Page Left= and =commandKey:Page Right= to navigate between tabs."}
 {"code": "N1", "context": "Tutorial ExploreJoppa instruction (gamepad)", "file": "Strings.fr.xml", "id": "You can see a list of points of interest by pressing =commandKey:CmdMoveToPointOfInterest=.\n\nThe list will grow as you explore more of the map."}
 {"code": "N1", "context": "Tutorial ExploreJoppa instruction (kbm)", "file": "Strings.fr.xml", "id": "You can see a list of points of interest by clicking this button or pressing =commandKey:CmdMoveToPointOfInterest=.\n\nThe list will grow as you explore more of the map."}

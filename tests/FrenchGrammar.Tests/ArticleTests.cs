@@ -57,6 +57,11 @@ namespace LanguagesOfQudFrench.Tests
         [InlineData("{{r|ouest}}", "l’{{r|ouest}}", "à l’{{r|ouest}}", "de l’{{r|ouest}}")]
         [InlineData("hache", "la hache", "à la hache", "de la hache")]
         [InlineData("paire", "la paire", "à la paire", "de la paire")]
+        [InlineData("ami", "l’ami", "à l’ami", "de l’ami")]
+        [InlineData("amie", "l’amie", "à l’amie", "de l’amie")]
+        [InlineData("amis", "les amis", "aux amis", "des amis")]
+        [InlineData("amies", "les amies", "aux amies", "des amies")]
+        [InlineData("Mauvaises Terres", "les Mauvaises Terres", "aux Mauvaises Terres", "des Mauvaises Terres")]
         public void Le_gives_a_bare_noun_its_article(string noun, string le, string au, string de)
         {
             string phrase = FrenchGrammar.Le(noun, TestData.Lexicon);

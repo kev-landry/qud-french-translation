@@ -36,6 +36,7 @@ def load_rules(path=RULES_FILE):
         "optional_second": [key.split(".") for key in data["optional_second"]],
         "free_postprocessors": {"|" + key for key in data["free_postprocessors"]},
         "addable": [key.split(".") for key in data["addable"]],
+        "droppable": [key.split(".") for key in data["droppable"]],
         "substitutions": [(_subject_pattern(source), french) for source, french in data["substitutions"]],
     }
 
@@ -124,8 +125,8 @@ def canonical(token, rules):
 def token_difference(source, target, rules):
     """Tokens missing from a translation and tokens it adds, as two sorted lists.
 
-    Both arguments are lists of canonical tokens. The additions and substitutions
-    that token-equivalences.json allows are not reported.
+    Both arguments are lists of canonical tokens. The additions, omissions and
+    substitutions that token-equivalences.json allows are not reported.
     """
     missing = Counter(source) - Counter(target)
     extra = Counter(target) - Counter(source)
@@ -136,10 +137,11 @@ def token_difference(source, target, rules):
                 extra[french.replace("{x}", match.group(1))] -= 1
                 missing[token] -= 1
                 break
-    kept = [token for token in extra.elements() if not _is_addable(token, rules)]
-    return sorted(missing.elements()), sorted(kept)
+    lost = [token for token in missing.elements() if not _is_listed(token, rules["droppable"])]
+    kept = [token for token in extra.elements() if not _is_listed(token, rules["addable"])]
+    return sorted(lost), sorted(kept)
 
 
-def _is_addable(token, rules):
+def _is_listed(token, keys):
     parts = _split(token)
-    return bool(parts) and _matches(parts[0], rules["addable"])
+    return bool(parts) and _matches(parts[0], keys)

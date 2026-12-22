@@ -2,7 +2,7 @@
 <objects Lang="fr" Encoding="utf-8">
   <object Name="Creature" Load="Merge">
     <tag Name="PetResponse" Value="=subject.T= =verb:fixer= à =object.t= C’est pas vrai."/>
-    <tag Name="SimpleConversation" Value="La Lune et le Soleil, la sagesse et la volonté.Que la terre nous donne cette saison.La paix, =player.formalAddressTerm=."/>
+    <tag Name="SimpleConversation" Value="La Lune et le Soleil, la sagesse et la volonté.Que la terre nous donne cette saison.La paix, =player.formalAddressTerm|le=."/>
     <xtagTextFragments Skin="peau" PoeticFeatures="Des dents brillantes, des cheveux grossiers, des yeux coulés" YounglingNoise="*heh*" Activity="se promener dans le vide" VillageActivity="dormir dans nos maisons" NeedsItemFor="Pour ma propre collection, pour apaiser ma cupidité, à cause de sa valeur commerciale" SacredThing="l’acte de procréation" ArableLand="terre arable" ValuedOre="métaux précieux"/>
     <stag Name="HardMaterial" Value="os"/>
   </object>
@@ -173,7 +173,7 @@
   </object>
   <object Name="BaseHumanoid" Load="Merge">
     <xtagTextFragments Skin="peau" PoeticFeatures="Le front haut, les jambes tendues, les yeux pleins d’émerveillement" Activity="En parlant à ses pairs, en chassant et en rassemblant, en se promenant dans les dunes salées." VillageActivity="Dormir dans nos litos et assis dans nos chaises, se reposer, lire des livres, peindre et manger de la musa" NeedsItemFor="Pour ma propre collection, pour apaiser ma cupidité, à cause de sa valeur commerciale, pour inspirer mon art, pour inspirer ma poésie, pour être ma muse, pour aider à la ferme, pour les jeux que nous jouons sous la lune des scarabées" SacredThing="l’acte de procréation, la philosophie, l’alcool, les grains de terre, les fruits de pierre, l’art, la poésie, les repas chauds, le pain et le vin, la poterie, la peinture" ArableLand="terre arable, bétail, la richesse de la terre" ValuedOre="Les métaux précieux, les artefacts, le chrome, le jaspe, la cybernétique, le nectar des Dévoreurs"/>
-    <tag Name="SimpleConversation" Value="La Lune et le Soleil, la sagesse et la volonté.Que la terre nous donne cette saison.La paix, =player.formalAddressTerm=."/>
+    <tag Name="SimpleConversation" Value="La Lune et le Soleil, la sagesse et la volonté.Que la terre nous donne cette saison.La paix, =player.formalAddressTerm|le=."/>
   </object>
   <object Name="BaseApe" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Ruminatif, sage, sensé, rusé, grand, animé, judicieux"/>

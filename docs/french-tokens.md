@@ -314,6 +314,7 @@ included:
 | Table | Iseppa | Mehmet | iel | several |
 |---|---|---|---|---|
 | `=player.formalAddressTerm=` | amie | ami | ami | amis |
+| `=player.formalAddressTerm\|le=` | l’amie | l’ami | l’ami | les amis |
 | `=player.offspringTerm=` | fille | fils | enfant | enfants |
 
 The words are in `Genders.fr.xml` and `PronounSets.fr.xml`.
@@ -339,6 +340,12 @@ accept the differences listed in `tools/token-equivalences.json`:
   *sur*, which take no pronoun (*entrer dans la mare*, not *dans elle*);
 - `=...agree:...=` may be added, and `=...ifPlural:...=` where English has a verb
   that does not vary: `=player.They= =player.ifPlural:devinrent:devint=`;
+- `=...reflexive=` may be left out: English needs it after a verb (*make yourself useful*),
+  the French verb has its own pronoun (*rendez-vous utile*). Keep it only where the
+  sentence insists (*Allez y jeter un œil vous-même*);
+- `=ifplayerplural:vous:te=` may be added for a speaker who says *tu* to a player alone
+  and *vous* to several (the mopango), where English does not say *you*:
+  `Que l’eau =ifplayerplural:vous:te= garde` for *Live and drink*;
 - a name or a pronoun followed by a hard-coded verb may become a verb token, which
   also conjugates for the player: `=subject.Does:ne pas pouvoir= atteindre` for
   `=subject.The.name= cannot reach`, `=subject.It.does:avoir= violé` for

@@ -2,9 +2,9 @@
 <genders EnableSelection="false" EnableGeneration="false" GenerateGeneric="0" Lang="fr" Encoding="utf-8">
   <gender Name="neuter" Subjective="il" Objective="le" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="lui-même" UseBareIndicative="true" DoNotReplicateAsPronounSet="true"
     PersonTerm="humain" ImmaturePersonTerm="enfant" FormalAddressTerm="ami" OffspringTerm="enfant" SiblingTerm="adelphe" ParentTerm="parent" />
-  <gender Name="nonspecific" PseudoPlural="true" Subjective="iel" Objective="iel" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="soi-même"
+  <gender Name="nonspecific" PseudoPlural="true" Subjective="iel" Objective="ellui" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="ellui-même"
     PersonTerm="humain" ImmaturePersonTerm="enfant" FormalAddressTerm="ami" OffspringTerm="enfant" SiblingTerm="adelphe" ParentTerm="parent" />
-  <gender Name="neuterperson" Subjective="iel" Objective="iel" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="soi-même"
+  <gender Name="neuterperson" Subjective="iel" Objective="ellui" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="ellui-même"
     PersonTerm="humain" ImmaturePersonTerm="enfant" FormalAddressTerm="ami" OffspringTerm="enfant" SiblingTerm="adelphe" ParentTerm="parent" />
 
   <gender Name="male" Subjective="il" Objective="lui" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="lui-même"
@@ -26,8 +26,8 @@
     PersonTerm="homme" ImmaturePersonTerm="faon" FormalAddressTerm="cerf" OffspringTerm="fils" SiblingTerm="frère" ParentTerm="père" />
   <gender Name="hindren female" Generic="false" Subjective="elle" Objective="elle" PossessiveAdjective="sa" SubstantivePossessive="la sienne" Reflexive="elle-même"
     PersonTerm="femme" ImmaturePersonTerm="faon" FormalAddressTerm="ma biche" OffspringTerm="fille" SiblingTerm="sœur" ParentTerm="mère" />
-  <gender Name="hartind" Generic="false" PseudoPlural="true" Subjective="iel" Objective="iel" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="soi-même"
+  <gender Name="hartind" Generic="false" PseudoPlural="true" Subjective="iel" Objective="ellui" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="ellui-même"
     PersonTerm="hartind" ImmaturePersonTerm="faon" FormalAddressTerm="hartind" OffspringTerm="enfant" SiblingTerm="adelphe" ParentTerm="parent" />
-  <gender Name="elverson" Generic="false" PseudoPlural="false" Subjective="iel" Objective="iel" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="soi-même"
+  <gender Name="elverson" Generic="false" PseudoPlural="false" Subjective="iel" Objective="ellui" PossessiveAdjective="son" SubstantivePossessive="le sien" Reflexive="ellui-même"
     PersonTerm="personne" ImmaturePersonTerm="enfant" FormalAddressTerm="ami" OffspringTerm="enfant" SiblingTerm="adelphe" ParentTerm="parent" />
 </genders>

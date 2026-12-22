@@ -1249,7 +1249,7 @@
       "nomad": {
         "singular": "nomade",
         "plural": "nomades",
-        "training": "chemineau",
+        "training": "vagabond",
         "actions=": [
           "trouva une nouvelle patrie"
         ],
@@ -2215,7 +2215,7 @@
         "dévastation",
         "friche",
         "plaine",
-        "maleterre",
+        "mauvaises terres",
         "dune",
         "épave",
         "tourbière",
@@ -3556,7 +3556,7 @@
       "comeClose=": [
         "Approchez-vous !",
         "=spice:commonPhrases.greetingFriend.!random= !",
-        "vis et bois, =spice:commonPhrases.greetingFriend.!random=.",
+        "que l’eau vous garde, =spice:commonPhrases.greetingFriend.!random=.",
         "=spice:commonPhrases.listen.!random=, =spice:commonPhrases.greetingFriend.!random=.",
         "par =spice:nouns.!random|le= =spice:adjectives.!random=, =spice:commonPhrases.greetingFriend.!random=, =spice:commonPhrases.listen.!random=."
       ],
@@ -4911,7 +4911,7 @@
         ],
         "introDialog=": [
           "Tenez-vous à carreau, =spice:commonPhrases.adventurer.!random=.",
-          "Vis et bois, =spice:commonPhrases.adventurer.!random=.",
+          "Que l’eau vous garde, =spice:commonPhrases.adventurer.!random=.",
           "Pas d’histoires, =spice:commonPhrases.adventurer.!random=.",
           "Je vous ai à l’œil, =spice:commonPhrases.adventurer.!random=."
         ]
