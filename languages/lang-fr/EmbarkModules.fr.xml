@@ -209,38 +209,38 @@
           Recommandé aux nouveaux joueurs.
               </description>
       </location>
-      <location ID="SaltMarshVillage" Name="{{G|marécage salé}}&#10;village">
+      <location ID="SaltMarshVillage" Name="village&#10;{{G|des marais salés}}">
         <description>
           {{c|∙}} Un village aléatoire dans les marais salés.
-          {{c|∙}} Le village enseigne la récolte.
-          {{c|∙}} +50 réputation avec les insectes et les poissons.
-          {{c|∙}} Commencez avec une paire de {{g|croc{{G|a}}ssins}}.
+          {{c|∙}} Le village enseigne la Récolte.
+          {{c|∙}} +50 de réputation auprès des insectes et des poissons.
+          {{c|∙}} Vous commencez avec une paire de {{g|croc{{G|a}}ssins}}.
               </description>
       </location>
-      <location ID="SaltDuneVillage" Name="{{Y|dunes salées}}&#10;village">
+      <location ID="SaltDuneVillage" Name="village&#10;{{Y|des dunes de sel}}">
         <description>
-          {{c|∙}} Un village aléatoire dans les dunes salées.
-          {{c|∙}} Le village enseigne la voie du jeûne.
-          {{c|∙}} +100 réputation avec les reptiles.
-          {{c|∙}} Commencez avec une bannière {{Y|issach{{r|a}}ri}}.
+          {{c|∙}} Un village aléatoire dans les dunes de sel.
+          {{c|∙}} Le village enseigne la Voie du jeûne.
+          {{c|∙}} +100 de réputation auprès des reptiles.
+          {{c|∙}} Vous commencez avec une bannière {{Y|issach{{r|a}}ri}}.
               </description>
       </location>
-      <location ID="DesertCanyonsVillage" Name="{{W|canyon du désert}}&#10;village">
+      <location ID="DesertCanyonsVillage" Name="village&#10;{{W|des canyons du désert}}">
         <description>
           {{c|∙}} Un village aléatoire dans les canyons du désert.
           {{c|∙}} Le village enseigne le Voyage.
-          {{c|∙}} +50 réputation avec les chevaux, les tortues et les vignes.
+          {{c|∙}} +50 de réputation auprès des équidés, des tortues et des vignes.
               </description>
       </location>
-      <location ID="HillsVillage" Name="{{Y|colline}}&#10;village">
+      <location ID="HillsVillage" Name="village&#10;{{Y|des collines}}">
         <description>
           {{c|∙}} Un village aléatoire dans les collines.
-          {{c|∙}} Le village enseigne le carnage.
-          {{c|∙}} +100 réputation auprès des ermites.
-          {{c|∙}} Commencez avec une bague de cou {{r|tachée de sang}}.
+          {{c|∙}} Le village enseigne la Boucherie.
+          {{c|∙}} +100 de réputation auprès des ermites.
+          {{c|∙}} Vous commencez avec un collier-anneau {{r|taché de sang}}.
               </description>
       </location>
-      <location ID="JoppaTutorial" Name="un caravanserai coulé,">
+      <location ID="JoppaTutorial" Name="un caravansérail englouti">
         <description>
           Vous arrivez à la périphérie de Qud.
               </description>

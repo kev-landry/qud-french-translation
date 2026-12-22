@@ -39,11 +39,11 @@
     </step>
   </quest>
   <quest ID="Weirdwire Conduit... Eureka!" Name="Le conduit Weirdwire… Eurêka !" Accomplishment="Avec votre aide, Argyve a détecté un signal étrange." Hagiograph="Sous les auspices du marais, =name= inventa le conduit Weirdwire et détecta un signal caché." Gospel="Dans un atelier isolé près du village-oasis de Joppa, =name= et =player.possessive= apprenti Argyve inventèrent un appareil évoquant des tambours martelés et des fils brûlants. Ils le baptisèrent conduit Weirdwire.">
-    <step ID="Find 200 Feet of Wire" Name="Trouver 200 pieds de câble">
-      <text>Cherchez 200 pieds de câble dans les puits de rouille, à l’est de Joppa.</text>
+    <step ID="Find 200 Feet of Wire" Name="Trouver 200 pieds de fil">
+      <text>Cherchez 200 pieds de fil dans les puits de rouille, à l’est de Joppa.</text>
     </step>
     <step ID="Return to Argyve" Name="Retourner auprès d’Argyve">
-      <text>Remettez le câble à Argyve.</text>
+      <text>Remettez le fil à Argyve.</text>
     </step>
   </quest>
   <quest ID="A Canticle for Barathrum" Name="Un cantique pour Barathrum" Accomplishment="Vous vous êtes entretenu avec les Barathrumites dans leur enclave de Grit Gate." Hagiograph="=name= écrivit et chanta un cantique pour les paisibles urshiib qui vivent sous terre." Gospel="Dans la jungle occidentale, =name= rencontra un clan d’urshiib en plein rituel secret. Séduits par les yeux en forme de disque de =player.t's=, ils accueillirent =name= parmi eux et révélèrent leurs secrets à =player.objective=.">
@@ -188,7 +188,7 @@
       <text>Présentez vos preuves à la gardienne Neelahind et accusez la personne qui a volé Kindrish.</text>
     </step>
   </quest>
-  <quest ID="The Buried Watchers" Name="Les gardiens ensevelis" Accomplishment="Vous avez rendu visite à une communauté de mopango établie dans la Tombe." Hagiograph="Dans les profondeurs de la Tombe des Dévoreurs à Omonporch, =name= découvrit un clan de mopango en plein rituel secret. Iel accueillit le sultan parmi les siens et révéla ses secrets à =player.objective=." Gospel="Dans les profondeurs de la Tombe des Dévoreurs à Omonporch, =name= découvrit un clan de mopango en plein rituel secret. Iel accueillit le =sultanTerm= parmi les siens et révéla ses secrets à =player.objective=.">
+  <quest ID="The Buried Watchers" Name="Les veilleurs ensevelis" Accomplishment="Vous avez rendu visite à une communauté de mopango établie dans la Tombe." Hagiograph="Dans les profondeurs de la Tombe des Dévoreurs à Omonporch, =name= découvrit un clan de mopango en plein rituel secret. Iel accueillit le sultan parmi les siens et révéla ses secrets à =player.objective=." Gospel="Dans les profondeurs de la Tombe des Dévoreurs à Omonporch, =name= découvrit un clan de mopango en plein rituel secret. Iel accueillit le =sultanTerm= parmi les siens et révéla ses secrets à =player.objective=.">
     <step ID="Visit the Mopango Settlement in the Tomb of the Eaters" Name="Visiter la colonie mopango de la Tombe des Dévoreurs">
       <text>Trouvez Vivira, une tourelle amicale des catacombes du nord-ouest, et dites-lui que Zothom vous envoie.</text>
     </step>
@@ -200,8 +200,8 @@
     <step ID="Recover the Repulsive Device" Name="Récupérer le dispositif répulsif">
       <text>Trouvez k-Goninon dans les Catacombes du Peuple et récupérez le dispositif répulsif.</text>
     </step>
-    <step ID="Speak with the Watchers" Name="Parler aux gardiens">
-      <text>Interrogez les gardiens mopango Dadogom, Doyoba, Gyamyo et Yona au sujet du dispositif répulsif.</text>
+    <step ID="Speak with the Watchers" Name="Parler aux veilleurs">
+      <text>Interrogez les veilleurs mopango Dadogom, Doyoba, Gyamyo et Yona au sujet du dispositif répulsif.</text>
     </step>
     <step ID="Use the Repulsive Device" Name="Utiliser le dispositif répulsif">
       <text>Choisissez la meilleure façon d’employer le dispositif répulsif.</text>

@@ -227,7 +227,7 @@
     </namestyle>
     <namestyle Name="Qudish Salt Dunes Site" Load="Merge">
       <templates Load="Replace">
-        <template Name="Dunes salées =name="/>
+        <template Name="Dunes de sel =name="/>
       </templates>
     </namestyle>
     <namestyle Name="Qudish Salt Marsh Site" Load="Merge">
@@ -3749,7 +3749,7 @@
     </namestyle>
     <namestyle Name="Dromad Merchant Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="Marchand de dromades"/>
+        <template Name="Marchand dromade"/>
       </templates>
     </namestyle>
     <namestyle Name="Tinker Title" Load="Merge">

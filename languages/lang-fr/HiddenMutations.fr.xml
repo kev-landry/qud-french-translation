@@ -64,14 +64,14 @@
     <mutation Name="Liquid Spitter" DisplayName="Spitter liquide" BearerDescription="des spitters liquides"/>
     <mutation Name="Freezing Ultraray" DisplayName="Ultrarayon de gel" BearerDescription="les mains gelées"/>
     <mutation Name="Defensive Chromatophores" DisplayName="Chromatophores défensifs" BearerDescription="ceux qui scintillent"/>
-    <mutation Name="Fire Breath" DisplayName="Respire de feu" BearerDescription="ceux qui soufflent du feu,"/>
-    <mutation Name="Ice Breath" DisplayName="Respiration glacée" BearerDescription="ceux qui respirent de la glace"/>
-    <mutation Name="Normality Breath" DisplayName="Respiration normale" BearerDescription="ceux qui respirent la normalité"/>
-    <mutation Name="Corrosive Breath" DisplayName="Respire corrossif" BearerDescription="ceux qui ont une respiration corrosive"/>
-    <mutation Name="Confusing Breath" DisplayName="Souffle déroutant" BearerDescription="ceux qui ont une respiration confuse,"/>
-    <mutation Name="Stun Breath" DisplayName="Respiration étonnante" BearerDescription="ceux qui ont une respiration étonnante"/>
-    <mutation Name="Poison Breath" DisplayName="Respire toxique" BearerDescription="ceux qui ont une respiration toxique"/>
-    <mutation Name="Sleep Breath" DisplayName="Sommeil" BearerDescription="ceux qui ont un souffle endormant,"/>
+    <mutation Name="Fire Breath" DisplayName="Souffle de feu" BearerDescription="ceux qui soufflent le feu"/>
+    <mutation Name="Ice Breath" DisplayName="Souffle de glace" BearerDescription="ceux qui soufflent la glace"/>
+    <mutation Name="Normality Breath" DisplayName="Souffle de normalité" BearerDescription="ceux qui soufflent la normalité"/>
+    <mutation Name="Corrosive Breath" DisplayName="Souffle corrosif" BearerDescription="ceux au souffle corrosif"/>
+    <mutation Name="Confusing Breath" DisplayName="Souffle de confusion" BearerDescription="ceux au souffle déroutant"/>
+    <mutation Name="Stun Breath" DisplayName="Souffle étourdissant" BearerDescription="ceux au souffle étourdissant"/>
+    <mutation Name="Poison Breath" DisplayName="Souffle toxique" BearerDescription="ceux au souffle toxique"/>
+    <mutation Name="Sleep Breath" DisplayName="Souffle soporifique" BearerDescription="ceux au souffle soporifique"/>
     <mutation Name="Plasma Emission" DisplayName="Émission de plasma," BearerDescription="ceux qui émettent du plasma,">
       <description>
                     <p>Vous libérez une explosion de <stat Name="GasName"/> autour de vous.</p>

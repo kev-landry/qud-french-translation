@@ -1137,17 +1137,17 @@
   <string Context="Stat RollSave SavingThrowDebug" ID="=who= rolled =naturalroll= =roll|wrap:modified to = on =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= with difficulty =basediff= =moddiff|wrap:modified to =">=who= a lancé =naturalroll= =roll|wrap:modified to = sur =stat= sauvegarde =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= avec difficulté =basediff= =moddiff|wrap:modified to =</string>
   <string Context="Stat MakeSave SavingThrowDebug" ID="=who= =success.if:made:failed= =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= =source|wrap:via = on =reallynatural.if:natural= =naturalroll= =roll|wrap:modified to = with difficulty =basediff= =moddiff|wrap:modified to = =godmode.if:(godmode)=">=who= =success.if:réussit:rate= =stat= sauvegarde =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= =source|wrap:via = sur =reallynatural.if:naturel= =naturalroll= =roll|wrap:modified to = avec difficulté =basediff= =moddiff|wrap:modified to = =godmode.if:(mode divin)=</string>
   <string Context="Rules Strings WoundLevel Scanning" ID="{{=healthColor=|=subject.hp=/=subject.baseHp=}} =glyph:AV==subject.combatAV= =glyph:DV==subject.combatDV=">{{=healthColor=|=subject.hp=/=subject.baseHp=}} =glyph:AV==subject.combatAV= =glyph:DV==subject.combatDV=</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{r|Badly Wounded}}">{{r|Blessé grave}}</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{R|Wounded}}">{{R|Blessé}}</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{W|Injured}}">{{W|Blessé}}</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{G|Fine}}">{{G|Très bien.}}</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{Y|Perfect}}">{{Y|C’est parfait.}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{r|Badly Wounded}}">{{r|Blessures graves}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{R|Wounded}}">{{R|Blessures}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{W|Injured}}">{{W|Blessures légères}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{G|Fine}}">{{G|En forme}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{Y|Perfect}}">{{Y|Indemne}}</string>
   <string Context="Rules Strings WoundLevel nonorganic" ID="{{r|Badly Damaged}}">{{r|Dégâts graves}}</string>
   <string Context="Rules Strings WoundLevel nonorganic" ID="{{R|Damaged}}">{{R|Dégâts}}</string>
-  <string Context="Rules Strings WoundLevel nonorganic" ID="{{W|Lightly Damaged}}">{{W|Légerement endommagé}}</string>
-  <string Context="Rules Strings WoundLevel nonorganic" ID="{{G|Fine}}">{{G|Très bien.}}</string>
-  <string Context="Rules Strings WoundLevel nonorganic" ID="{{Y|Perfect}}">{{Y|C’est parfait.}}</string>
-  <string Context="Rules Strings WoundLevel no hp stat" ID="Undamaged">Non endommagé</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{W|Lightly Damaged}}">{{W|Dégâts légers}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{G|Fine}}">{{G|Bon état}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{Y|Perfect}}">{{Y|Parfait état}}</string>
+  <string Context="Rules Strings WoundLevel no hp stat" ID="Undamaged">Aucun dégât</string>
   <string Context="ChavvahSystem - Map Note Title" ID="The roaming keter of Chavvah, Tree of Life">Le keter errant de Chavvah, L’Arbre de la Vie</string>
   <string Context="ChavvahSystem - Reveal Popup - attuned" ID="You touch the chiming rock. White noise carries on a distant wind.">Vous touchez la pierre qui sonne. Le bruit blanc se propage sur un vent lointain.</string>
   <string Context="ChavvahSystem - Reveal Popup" ID="You discover =note.text|initLowerIfArticle=!">Vous découvrez =note.text|initLowerIfArticle= !</string>
@@ -1953,24 +1953,24 @@
   <string Context="Journal Revealed from conversation" ID=" {{K|-learned from =faction.the.name=}}" Value=" {{K|- appris =faction.the.name|de=}}"/>
   <string ID="Loading Conversations.xml">Chargement de Conversations.xml</string>
   <string Context="Conversation Choice - End tag" ID="{{K|[End]}}">{{K|[Fin]}}</string>
-  <string Context="Converstaion AddSlynthCandidate Tag" ID="{{W|[confirm =sanctuary= as a sanctuary option]}}">{{W|[confirme] =sanctuary= comme option de refuge]}}</string>
+  <string Context="Converstaion AddSlynthCandidate Tag" ID="{{W|[confirm =sanctuary= as a sanctuary option]}}">{{W|[confirmer =sanctuary= comme refuge possible]}}</string>
   <string Context="Conversation AddSlynthCandidate Popup" ID="=sanctuary|capitalize= =plural.if:are:is= now a sanctuary option for the slynth.">=sanctuary|capitalize= =plural.if:sont des options:est une option= de refuge pour les slynth.</string>
-  <string Context="Conversation BuildGolem Tag" ID="{{W|[Build Golem]}}">{{W|[Cache Golem]}}</string>
-  <string Context="Conversation ChavvahAttune Accomplishment" ID="You touched the chiming rock and attuned to Chavvah, the Tree of Life.">Vous avez touché la pierre qui sonne et vous avez accordé Chavvah, l’Arbre de la Vie.</string>
-  <string Context="Conversation CrossIntoBrightsheol Tag" ID="{{M|[lesser victory]}}">{{M|[Victoire plus faible]}}</string>
-  <string Context="Conversation GiveArtifact Tag" ID="{{g|[give artifact]}}">{{g|[donner l’artefact]}}</string>
+  <string Context="Conversation BuildGolem Tag" ID="{{W|[Build Golem]}}">{{W|[construire le golem]}}</string>
+  <string Context="Conversation ChavvahAttune Accomplishment" ID="You touched the chiming rock and attuned to Chavvah, the Tree of Life.">Vous avez touché la roche carillonnante et vous êtes mis à l’unisson de Chavvah, l’Arbre de la Vie.</string>
+  <string Context="Conversation CrossIntoBrightsheol Tag" ID="{{M|[lesser victory]}}">{{M|[victoire mineure]}}</string>
+  <string Context="Conversation GiveArtifact Tag" ID="{{g|[give artifact]}}">{{g|[donner un artefact]}}</string>
   <string Context="Conversation GiveArtifact - Error Popup" ID="You have no artifacts to give.">Vous n’avez pas d’artefacts à donner.</string>
   <string Context="Conversation GiveArtifact - Pick Artifact Title" ID="Choose an artifact to give.">Choisissez un artefact à donner.</string>
   <string Context="Conversation GiveArtifact - Error Popup" ID="You can't give that object.">Vous ne pouvez pas donner cet objet.</string>
-  <string Context="Conversation GiveReshephSecret Tag" ID="{{g|[Share secrets from Resheph's life]}}">{{g|[Partagez des secrets de Resheph]}}</string>
-  <string Context="Conversation GiveReshephSecret No secrets to share popup" ID="You do not have any unshared secrets about the life of Resheph.">Vous n’avez pas de secrets non partagés sur la vie de Resheph.</string>
-  <string Context="Conversation GiveReshephSecret Popup Title" ID="Choose secrets about the life of Resheph to share.">Choisissez des secrets sur la vie de Resheph pour partager.</string>
-  <string Context="Conversation GiveReshephSecret Popup" ID="You muse over the =numShared.pluralize:secret= with =object.name|strip= and gain some insight.">Vous vous méditez sur =numShared.pluralize:secret= avec =object.name|strip= et trouvez un aperçu.</string>
+  <string Context="Conversation GiveReshephSecret Tag" ID="{{g|[Share secrets from Resheph's life]}}">{{g|[partager des secrets de la vie de Resheph]}}</string>
+  <string Context="Conversation GiveReshephSecret No secrets to share popup" ID="You do not have any unshared secrets about the life of Resheph.">Vous n’avez aucun secret sur la vie de Resheph que vous n’ayez déjà partagé.</string>
+  <string Context="Conversation GiveReshephSecret Popup Title" ID="Choose secrets about the life of Resheph to share.">Choisissez les secrets de la vie de Resheph à partager.</string>
+  <string Context="Conversation GiveReshephSecret Popup" ID="You muse over the =numShared.pluralize:secret= with =object.name|strip= and gain some insight.">En matière de =numShared.pluralize:secret=, vous méditez avec =object.name|strip= et y gagnez en clairvoyance.</string>
   <string Context="Converation GiveReshephSecret XP popup" ID="You gain {{C|=xp=}} XP.">Vous gagnez {{C|=xp=}} XP.</string>
   <string Context="Conversation GlotrotFilter" ID="=GlotrotWord=.">=GlotrotWord=.</string>
   <string Context="Conversation HaveItem Failure Message" ID="You do not have =amount.threshold:2:enough ==object.name|strip|amount.pluralize=.">Vous n’avez pas =amount.threshold:2:enough ==object.name|strip|amount.pluralize=.</string>
   <string Context="Conversation Water Ritual - Failure Popup" ID="You don't have a high enough reputation with =faction.the.name=.">Vous n’avez pas assez de réputation avec =faction.the.name=.</string>
-  <string Context="Conversation Globals - begin trade option" ID="{{g|[begin trade]}}">{{g|[Commencez le commerce]}}</string>
+  <string Context="Conversation Globals - begin trade option" ID="{{g|[begin trade]}}">{{g|[commercer]}}</string>
   <string Context="Adjusted Effect DisplayName" ID="{{g|adjusted}}">{{g|ajustés}}</string>
   <string Context="AmbientRealityStabilized Effect DisplayName" ID="{{Y|astral friction}}">{{Y|frottement astral}}</string>
   <string Context="AmbientRealityStabilized Effect StateDescription" ID="{{Y|subject to astral friction}}">{{Y|sous réserve de frottement astral}}</string>
@@ -2220,8 +2220,8 @@
   <string Context="CookingDomainPlant_BurgeoningHighTier_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:cause= plants to spontaneously grow in a random nearby area.">=subject.it.does:faire= pousser spontanément des plantes dans une zone proche choisie au hasard.</string>
   <string Context="CookingDomainPlant_BurgeoningHighTier_ProceduralCookingTriggeredAction Notification" ID="Plants burgeon around =subject.the.name=!">Des plantes surgissent autour =subject.the.name|de= !</string>
   <string Context="CookingDomainPlant_OnDamageByPlant Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage from a plant,">chaque fois que =subject.thisCreature= =subject.verb:subir= des dégâts infligés par une plante,</string>
-  <string Context="CookingDomainPlant_UnitPlantReputationLowTier Description" ID="+100 reputation with flowers, roots, succulents, trees, vines, and the Consortium of Phyta">+100 de réputation auprès des fleurs, des racines, des succulents, des arbres, des vignes et du Consortium de Phyta</string>
-  <string Context="CookingDomainPlant_UnitPlantReputationHighTier Description" ID="+200 reputation with flowers, roots, succulents, trees, vines, and the Consortium of Phyta">+200 de réputation auprès des fleurs, des racines, des succulents, des arbres, des vignes et du Consortium de Phyta</string>
+  <string Context="CookingDomainPlant_UnitPlantReputationLowTier Description" ID="+100 reputation with flowers, roots, succulents, trees, vines, and the Consortium of Phyta">+100 de réputation auprès des fleurs, des racines, des succulentes, des arbres, des vignes et du Consortium de Phyta</string>
+  <string Context="CookingDomainPlant_UnitPlantReputationHighTier Description" ID="+200 reputation with flowers, roots, succulents, trees, vines, and the Consortium of Phyta">+200 de réputation auprès des fleurs, des racines, des succulentes, des arbres, des vignes et du Consortium de Phyta</string>
   <string Context="ProceduralCookingEffect DisplayName" ID="{{W|metabolizing}}">{{W|métabolisation}}</string>
   <string Context="ProceduralCookingEffectUnitMutation Snapshot =mutationName=" ID="=mutation.name=">=mutation.name=</string>
   <string Context="ProceduralCookingEffectUnitMutation - Bonus Zero Description" ID="No effect.">Pas d’effet.</string>
@@ -2666,10 +2666,10 @@
   <string Context="activated ability classes" ID="Tonics">Toniques</string>
   <string Context="activated ability classes" ID="Vehicle">Véhicule</string>
   <string Context="ActivatedAbilities Popup Text CannotDoOnWorldMap" ID="You cannot do that on the world map.">Vous ne pouvez pas faire ça sur la carte du monde.</string>
-  <string Context="ActivatedAbilities - Gained new ability" ID="You have gained the activated ability {{Y|=abilityName=}}.">Vous avez acquis la capacité d’activer {{Y|=abilityName=}}.</string>
-  <string Context="ActivatedAbilities - Gained new ability - Hasn't used ability menu much appendix" ID="(press =commandKey:CmdAbilities= to use activated abilities)">(presse) =commandKey:CmdAbilities= pour utiliser les capacités activées</string>
-  <string Context="ActivatedAbilityEntry cant be used" ID="{{C|=ability.name=}} can't be used at this time.">{{C|=ability.name=}} ne peut pas être utilisé à ce moment</string>
-  <string Context="ActivatedAbilityEntry cant be used - cooldown" ID="You must wait {{C|=ability.cooldown.rounds=}} before using {{C|=ability.name=}}.">Vous devez attendre {{C|=ability.cooldown.rounds=}} avant utilisation {{C|=ability.name=}}</string>
+  <string Context="ActivatedAbilities - Gained new ability" ID="You have gained the activated ability {{Y|=abilityName=}}.">Vous avez acquis la capacité activée {{Y|=abilityName=}}.</string>
+  <string Context="ActivatedAbilities - Gained new ability - Hasn't used ability menu much appendix" ID="(press =commandKey:CmdAbilities= to use activated abilities)">(appuyez sur =commandKey:CmdAbilities= pour utiliser les capacités activées)</string>
+  <string Context="ActivatedAbilityEntry cant be used" ID="{{C|=ability.name=}} can't be used at this time.">{{C|=ability.name=}} : inutilisable pour le moment.</string>
+  <string Context="ActivatedAbilityEntry cant be used - cooldown" ID="You must wait {{C|=ability.cooldown.rounds=}} before using {{C|=ability.name=}}.">Vous devez attendre {{C|=ability.cooldown.rounds=}} avant d’utiliser {{C|=ability.name=}}.</string>
   <string Context="AnimatedObject DisplayName Adjective" ID="animated" OrderAdjust="5">animé</string>
   <string Context="BlinkOnDamage Message Log" ID="=subject.Does:blink= away from the danger.">=subject.Does:cligner des yeux= loin du danger</string>
   <string Context="BurnOffGas Message Log" ID="=subject.Does:burn= off =object.a.name=.">=subject.Does:brûler= déconnecté =object.a.name=</string>
@@ -2841,8 +2841,8 @@
   <string Context="Notes" ID="Notes: =note=">Notes: =note=</string>
   <string Context="OriginalItemType Snapshot =originalItem=" ID="=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=">=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=</string>
   <string Context="OriginalItemType Description Prefix" ID="This item is a named =originalItem=.&#10;" Value="Cet article est un nommé =originalItem=.&#10;"/>
-  <string Context="Opening Story Dialog - Joppa" ID="On the =day= of =month=, you arrive at the oasis-hamlet of {{green|Joppa}}, along the far rim of {{Y|Moghra'yi, the Great Salt Desert}}.&#10;&#10;All around you, moisture farmers tend to groves of viridian watervine. There are huts wrought from rock salt and brinestalk.&#10;&#10;On the horizon, {{r|Qud's}} jungles strangle chrome steeples and rusted archways to the earth. Further and beyond, the fabled {{C|Spindle}} rises above the fray and pierces the cloud-ribboned sky." Value="Le =day= de =month=, vous arrivez au hameau-oasis de {{green|Joppa}}, sur le rebord lointain de {{Y|Moghra’yi, le Grand Désert de Sel}}.&#10;&#10;Tout autour de vous, des fermiers d’humidité entretiennent des bosquets de vigne d’eau viridienne. Des huttes y sont bâties en sel gemme et en tige-de-saumure.&#10;&#10;À l’horizon, les jungles de {{r|Qud}} étranglent des clochers de chrome et des arches rouillées vers la terre. Plus loin encore, le légendaire {{C|Spindle}} s’élève au-dessus de la mêlée et perce le ciel zébré de nuages."/>
-  <string Context="Opening Story Dialog - Alternate" ID="On the =day= of =month=, you arrive at the village of {{g|=state.string:villageZeroName=}}.&#10;&#10;On the horizon, {{r|Qud's}} jungles strangle chrome steeples and rusted archways to the earth. Further and beyond, the fabled {{C|Spindle}} rises above the fray and pierces the cloud-ribboned sky." Value="Le =day= de =month=, vous arrivez au village de {{g|=state.string:villageZeroName=}}.&#10;&#10;À l’horizon, les jungles de {{r|Qud}} étranglent des clochers de chrome et des arches rouillées vers la terre. Plus loin encore, le légendaire {{C|Spindle}} s’élève au-dessus de la mêlée et perce le ciel zébré de nuages."/>
+  <string Context="Opening Story Dialog - Joppa" ID="On the =day= of =month=, you arrive at the oasis-hamlet of {{green|Joppa}}, along the far rim of {{Y|Moghra'yi, the Great Salt Desert}}.&#10;&#10;All around you, moisture farmers tend to groves of viridian watervine. There are huts wrought from rock salt and brinestalk.&#10;&#10;On the horizon, {{r|Qud's}} jungles strangle chrome steeples and rusted archways to the earth. Further and beyond, the fabled {{C|Spindle}} rises above the fray and pierces the cloud-ribboned sky." Value="Le =day= de =month=, vous arrivez au hameau-oasis de {{green|Joppa}}, sur le rebord lointain de {{Y|Moghra’yi, le Grand Désert de Sel}}.&#10;&#10;Tout autour de vous, des fermiers d’humidité entretiennent des bosquets de vigne d’eau viridienne. Des huttes y sont bâties en sel gemme et en tige-de-saumure.&#10;&#10;À l’horizon, les jungles de {{r|Qud}} étranglent des clochers de chrome et des arches rouillées, qu’elles tirent vers la terre. Plus loin encore, par-delà, le légendaire {{C|Spindle}} s’élève au-dessus de la mêlée et perce le ciel enrubanné de nuages."/>
+  <string Context="Opening Story Dialog - Alternate" ID="On the =day= of =month=, you arrive at the village of {{g|=state.string:villageZeroName=}}.&#10;&#10;On the horizon, {{r|Qud's}} jungles strangle chrome steeples and rusted archways to the earth. Further and beyond, the fabled {{C|Spindle}} rises above the fray and pierces the cloud-ribboned sky." Value="Le =day= de =month=, vous arrivez au village de {{g|=state.string:villageZeroName=}}.&#10;&#10;À l’horizon, les jungles de {{r|Qud}} étranglent des clochers de chrome et des arches rouillées, qu’elles tirent vers la terre. Plus loin encore, par-delà, le légendaire {{C|Spindle}} s’élève au-dessus de la mêlée et perce le ciel enrubanné de nuages."/>
   <string Context="OpeningStory Accomplishment" ID="On the =day= of =month=, you arrived at =villageName=.">Le =day= de =month=, vous êtes arrivé à =villageName=.</string>
   <string Context="OpeningStory Mural Text" ID="On the auspicious =day= of =month=, =player.name= arrived in =villageName= and began =player.their= prodigious odyssey through Qud.">Le =day= de =month=, propice entre tous, =player.name= arriva à =villageName= et entama =player.their= prodigieuse odyssée à travers Qud.</string>
   <string Context="OpeningStory Gospel" ID="At =spice:time.partsOfDay.!random= under =spice:commonPhrases.strange.!random|article= and =color= sky, the people of =villageName= saw an image on the horizon that looked like =elementNoun|article= bathed in =color=. It was =player.name=, and after =player.subjective= came and left, the people of =villageName= built a monument to =name= and thenceforth called =player.objective= =elementNoun|title=-in-=color|title=.">À =spice:time.partsOfDay.!random= sous =spice:commonPhrases.strange.!random|article= et =color= le ciel, les gens de =villageName= ont vu une image à l’horizon qui ressemblait à =elementNoun|article= baigné dans =color=. C’était =player.name=, et après =player.subjective= est venu et est parti, les gens de =villageName= ont construit un monument à =name= et depuis ce jour-là ont appelé =player.objective= =elementNoun|title=-en-=color|title=.</string>
@@ -2884,9 +2884,9 @@
   <string Context="EaterUrn engraving" ID="=spice:tombstones.urnIntroByFaction.$faction=&#10;&#10;&#10;=name=&#10;&#10;&#10;&quot;=shortMarkov=&quot;&#10;" Value="=spice:tombstones.urnIntroByFaction.$faction=&#10;&#10;&#10;=name=&#10;&#10;&#10;&quot;=shortMarkov=&quot;&#10;"/>
   <string Context="EaterUrn inscription finalize" ID="=engraving|urn=">=engraving|urn=</string>
   <string Context="Rebekahs tombstone name" ID="Rebekah">Rébecca</string>
-  <string Context="Rebekahs tombstone engraving" ID="=spice:tombstones.intro.!random=&#10;&#10;=name=&#10;&#10;Succumbed to glotrot.&#10;&#10;=stringgamestate:MarkOfDeath=" Value="=spice:tombstones.intro.!random=&#10;&#10;=name=&#10;&#10;A succombé au glotrot.&#10;&#10;=stringgamestate:MarkOfDeath="/>
+  <string Context="Rebekahs tombstone engraving" ID="=spice:tombstones.intro.!random=&#10;&#10;=name=&#10;&#10;Succumbed to glotrot.&#10;&#10;=stringgamestate:MarkOfDeath=" Value="=spice:tombstones.intro.!random=&#10;&#10;=name=&#10;&#10;Succomba au glotrot.&#10;&#10;=stringgamestate:MarkOfDeath="/>
   <string Context="Rebekahs tombstone finalize" ID="=engraving|tombstoneRebekah=">=engraving|tombstoneRebekah=</string>
-  <string Context="RecomingPlaque Text" ID="&quot;Unwrap thyself of thy grave clothes, and go.&quot;">"Dévêtez-vous de vos vêtements funéraires et partez."</string>
+  <string Context="RecomingPlaque Text" ID="&quot;Unwrap thyself of thy grave clothes, and go.&quot;">"Dépouille-toi de tes linges funéraires, et va."</string>
   <string Context="RecomingPlaque Inscribed" ID="=text|recomingPlaque=">=text|recomingPlaque=</string>
   <string Context="Shrine prayer message log" ID="=subject.Does:voice= a short prayer beneath =object.the.name=.">=subject.Does:exprimer= une courte prière en dessous de =object.the.name=.</string>
   <string Context="Shrine desecrate message log" ID="=subject.Does:desecrate= =object.the.name=.">=subject.Does:desecrate= =object.the.name=.</string>
@@ -3674,8 +3674,8 @@
   <string Context="MeleeWeapon Description With Ego, Detailed" ID="{{rules|=ego.signed= Ego}}&#10;{{rules|=detailedStats=}}" Value="{{rules|=ego.signed= Égo}}&#10;{{rules|=detailedStats=}}"/>
   <string Context="MeleeWeapon Description With HitBonus, Detailed" ID="{{rules|=hitBonus.signed= To-Hit}}&#10;{{rules|=detailedStats=}}" Value="{{rules|=hitBonus.signed= au toucher}}&#10;{{rules|=detailedStats=}}"/>
   <string Context="MeleeWeapon Description Detailed" ID="{{rules|=detailedStats=}}">{{rules|=detailedStats=}}</string>
-  <string Context="MeleeWeapon DetailedStats No Limit" ID="=stat.Name= Bonus Cap: no limit">=stat.Name= Cap bonus : aucune limite</string>
-  <string Context="MeleeWeapon DetailedStats With Max" ID="=stat.Name= Bonus Cap: =max=">=stat.Name= Cap bonus : =max=</string>
+  <string Context="MeleeWeapon DetailedStats No Limit" ID="=stat.Name= Bonus Cap: no limit">Plafond du bonus =stat.Name|de= : aucun</string>
+  <string Context="MeleeWeapon DetailedStats With Max" ID="=stat.Name= Bonus Cap: =max=">Plafond du bonus =stat.Name|de= : =max=</string>
   <string Context="MeleeWeapon DetailedStats Critical" ID="Weapon Class: =critDesc=">Classe d’arme : =critDesc=</string>
   <string Context="MeleeWeapon OffhandChance Primary" ID="Attack Chance: =chance=%">Chance d’attaque : =chance=%</string>
   <string Context="MeleeWeapon OffhandChance Offhand" ID="Offhand Attack Chance: =chance=%">Chance d’attaque à la main : =chance=%</string>
@@ -4503,9 +4503,9 @@
   <string Context="Campfire CookFromIngredients error" ID="You aren't hungry. Instead, you relax by the warmth of the fire.">Vous n’avez pas faim. Au lieu de cela, vous vous détendez à la chaleur du feu.</string>
   <string Context="Campfire CookFromIngredients ingredient name" ID="=subject.cookingIngredientName=">=subject.cookingIngredientName=</string>
   <string Context="Campfire CookFromIngredients Error" ID="You don't have the Cooking and Gathering skill.">Vous n’avez pas les compétences de cuisine et de rassemblement.</string>
-  <string Context="Campfire CookFromIngredients remaining, selected &lt; max" ID="&#10;{{y|[up to =n= remaining]}}" Value="&#10;{{y|[jusqu’à =n= [Resteur]}}"/>
-  <string Context="Campfire CookFromIngredients remaining, selected = max" ID="&#10;{{y|[0 remaining]}}" Value="&#10;{{y|[0 restant]}}"/>
-  <string Context="Campfire CookFromIngredients - select ingredients cook action" ID="{{W|Cook with the {{=color=|=n=}} selected ingredients.}}=remaining=">{{W|Cuisiner avec le=color=|=n=}} ingrédients sélectionnés.}}=remaining=</string>
+  <string Context="Campfire CookFromIngredients remaining, selected &lt; max" ID="&#10;{{y|[up to =n= remaining]}}" Value="&#10;{{y|[encore =n= au plus]}}"/>
+  <string Context="Campfire CookFromIngredients remaining, selected = max" ID="&#10;{{y|[0 remaining]}}" Value="&#10;{{y|[plus aucun]}}"/>
+  <string Context="Campfire CookFromIngredients - select ingredients cook action" ID="{{W|Cook with the {{=color=|=n=}} selected ingredients.}}=remaining=">{{W|Cuisiner avec les ingrédients sélectionnés ({{=color=|=n=}}).}}=remaining=</string>
   <string Context="Campfire CookFromIngredients ingredient selector menu" ID="=selected.checkbox.color=  =name= {{K|x=count=}}">=selected.checkbox.color=  =name= {{K|X=count=}}</string>
   <string Context="Campfire CookFromIngredients ingredient selector menu title" ID="Choose ingredients to cook with.">Choisissez les ingrédients avec lesquels cuisiner.</string>
   <string Context="Campfire CookFromIngredients Inspired Picker Title" ID="You let inspiration guide you toward a mouthwatering dish.">Vous laissez l’inspiration vous guider vers un plat délicieux.</string>
@@ -4603,10 +4603,10 @@
   <string Context="Cookbook Focus Name" ID="=spice:cooking.cookbooks.focalName.!random=">=spice:cooking.cookbooks.focalName.!random=</string>
   <string Context="Cookbook Finalize Name" ID="{{g|=name|title=}}">{{g|=name|title=}}</string>
   <string Context="Cookbook ChefName for Recipe" ID="Chef =chefName=">Chef de cuisine =chefName=</string>
-  <string Context="Butchery ActivatedAbility Name" ID="Butcher Corpses">Les cadavres des bouchers</string>
+  <string Context="Butchery ActivatedAbility Name" ID="Butcher Corpses">Dépecer les cadavres</string>
   <string Context="CarbideChef Inspired Effect DisplayName" ID="{{M|inspired}}">{{M|inspiré}}</string>
   <string Context="CarbideChef Inspired applied" ID="You swell with inspiration to cook a mouthwatering meal.">Vous êtes inspiré pour préparer un repas délicieux.</string>
-  <string Context="Harvestry Ability Name" ID="Harvest Plants">La récolte des plantes</string>
+  <string Context="Harvestry Ability Name" ID="Harvest Plants">Récolter les plantes</string>
   <string Context="CookingRecipe GetDisplayName" ID="=chefName|'s= =displayName=">=chefName|'s= =displayName=</string>
   <string Context="CookingRecipe GetDisplayName no ChefName" ID="=displayName=">=displayName=</string>
   <string Context="CookingRecipe - multi-ingredient join string" ID=", " Value=", "/>
@@ -4729,7 +4729,7 @@
   <string Context="Survival Skill Terrain Name" ID="plains">plaines</string>
   <string Context="Survival Skill Terrain Name" ID="hills and mountains">collines et montagnes</string>
   <string Context="Survival Skill Terrain Name" ID="desert canyons">canyons du désert</string>
-  <string Context="Survival Skill Terrain Name" ID="salt marsh">marécage salé</string>
+  <string Context="Survival Skill Terrain Name" ID="salt marsh">marais salé</string>
   <string Context="Survival Skill Terrain Name" ID="jungle">la jungle</string>
   <string Context="Survival Skill Terrain Name" ID="rivers and lakes">rivières et lacs</string>
   <string Context="Charge ActivatedAbility Name" ID="Charge">Charge</string>
@@ -4854,32 +4854,32 @@
   <string Context="TargetSelfConfirm" ID="Are you sure you want to target =subject.itself=?">Voulez-vous vraiment vous viser =subject.itself= ?</string>
   <string Context="PopulationManager - Loading Status Bar" ID="Loading PopulationTables.xml">Chargement PopulationTables.xml</string>
   <string Context="Golem Quest Armament" ID="armament">armement</string>
-  <string Context="Golem Quest Atzmus" ID="atzmus">à l’azote</string>
+  <string Context="Golem Quest Atzmus" ID="atzmus">atzmus</string>
   <string Context="Golem Quest Body" ID="body">corps</string>
-  <string Context="Golem Quest Catalyst" ID="catalyst">le catalyseur</string>
+  <string Context="Golem Quest Catalyst" ID="catalyst">catalyseur</string>
   <string Context="Golem Quest Catalyst Liquid" ID="=volume|rules= =volume.pluralize:dram= of =liquid.name=">=volume|rules= =volume.pluralize:dram= =liquid.name|de=</string>
-  <string Context="Golem Quest Hamsa" ID="hamsa">Hamsa</string>
+  <string Context="Golem Quest Hamsa" ID="hamsa">hamsa</string>
   <string Context="Golem Quest Incantation" ID="incantation">incantation</string>
   <string Context="Golem Incantation Unit Body Parts" ID="3 random body parts">3 parties aléatoires du corps</string>
   <string Context="Golem Incantation Unit Motivating Aura" ID="+5 quickness, +20% HP, and +3 to all attributes for nearby followers">+5 rapidité, +20% HP et +3 pour tous les attributs pour les disciples à proximité</string>
   <string Context="Golem Incantation Unit Resist" ID="+75 to all resists">+75 à toutes les résistances</string>
   <string Context="Golem Incantation Unit Sultan" ID="Share effects of worn sultan mask">Partager les effets du masque sultan porté</string>
-  <string Context="Golem Quest Selection No Match" ID="You have nothing that meets the requirement of the =selection=.">Vous n’avez rien qui répond à l’exigence de la =selection=.</string>
+  <string Context="Golem Quest Selection No Match" ID="You have nothing that meets the requirement of the =selection=.">Vous n’avez rien qui convienne pour ceci : =selection=.</string>
   <string Context="Golem Quest Material Selection Pagination Previous" ID="Previous Page">Page précédente</string>
   <string Context="Golem Quest Material Selection Pagination Next" ID="Next Page">Page suivante</string>
-  <string Context="Golem Quest Power Source" ID="ascension power source">source d’alimentation de l’ascension</string>
+  <string Context="Golem Quest Power Source" ID="ascension power source">source d’énergie d’ascension</string>
   <string Context="Golem Quest Power Liquid" ID="=volume|rules= =volume.pluralize:dram= of =liquid.name=">=volume|rules= =volume.pluralize:dram= =liquid.name|de=</string>
   <string Context="Golem Quest Power Chavvah" ID="Chavvah">Chavvah</string>
   <string Context="Golem Quest Shaping Complete" ID="{{C|Your golem is ready for use.}}">{{C|Votre golem est prêt à être utilisé.}}</string>
-  <string Context="Golem Quest Shaping Prefix" ID="The creature is being shaped.">La créature est en train de se former.</string>
-  <string Context="Golem Quest Shaping Duration Soon" ID="It will be finished soon.">Il sera bientôt terminé.</string>
-  <string Context="Golem Quest Shaping Duration Days" ID="It will be finished in =duration.cardinal= =duration.pluralize:day=.">Il sera terminé en =duration.cardinal= =duration.pluralize:jour=.</string>
-  <string Context="Golem Quest Mound Hostiles" ID="You can't do that with hostile creatures nearby.">Vous ne pouvez pas faire ça avec des créatures hostiles à proximité.</string>
+  <string Context="Golem Quest Shaping Prefix" ID="The creature is being shaped.">La créature prend forme.</string>
+  <string Context="Golem Quest Shaping Duration Soon" ID="It will be finished soon.">Elle sera bientôt achevée.</string>
+  <string Context="Golem Quest Shaping Duration Days" ID="It will be finished in =duration.cardinal= =duration.pluralize:day=.">Elle sera achevée dans =duration.cardinal= =duration.pluralize:jour=.</string>
+  <string Context="Golem Quest Mound Hostiles" ID="You can't do that with hostile creatures nearby.">Vous ne pouvez pas faire cela avec des créatures hostiles à proximité.</string>
   <string Context="Golem Quest Mound Build Button" ID="Build">Construire</string>
-  <string Context="Golem Quest Mount Build Key" ID="Backspace">L’espace arrière</string>
-  <string ID="With the help of Pax Klanq and the Barathrumites, you constructed =golem.a.name= to climb the Spindle.">Avec l’aide de Pax Klanq et des Barathrumites, vous avez construit =golem.a.name= pour monter sur le Spindle.</string>
+  <string Context="Golem Quest Mount Build Key" ID="Backspace">Retour arrière</string>
+  <string ID="With the help of Pax Klanq and the Barathrumites, you constructed =golem.a.name= to climb the Spindle.">Avec l’aide de Pax Klanq et des Barathrumites, vous avez construit =golem.a.name= pour gravir le Spindle.</string>
   <string Context="Golem Quest Selection Title" ID="Choose =selection|article=">Choisissez =selection|article=</string>
-  <string Context="Golem Quest Selection Empty" ID="&lt;make a selection&gt;">&lt;make a selection&gt;</string>
+  <string Context="Golem Quest Selection Empty" ID="&lt;make a selection&gt;">&lt;faites un choix&gt;</string>
   <string Context="Settlements Generate Farm Name fallback nameRoot" ID="Urist">Urist</string>
   <string Context="Settlements pig farm name 15%" ID="=spice:commonPhrases.secluded.!random|Article= pig farm">=spice:commonPhrases.secluded.!random|Article= exploitation porcine</string>
   <string Context="Settlements starapple farm name 15%" ID="=spice:commonPhrases.secluded.!random|Article= starapple farm">=spice:commonPhrases.secluded.!random|Article= exploitation de pommes-étoiles</string>
@@ -5099,30 +5099,30 @@
   <string Context="Village Warden friend reason" ID="defending their village">avoir défendu leur village</string>
   <string Context="Village Warden Conversation dialog" ID="=spice:villages.warden.introDialog.!random=">=spice:villages.warden.introDialog.!random=</string>
   <string Context="Village Warden Conversation response" ID="Live and drink.">Vis et bois.</string>
-  <string Context="Village mayor teaches dish conversation prompt" ID="What a savory smell! Teach me to cook the favorite dish of =villageName=.&#10;" Value="Apprends-moi à cuisiner le plat préféré de =villageName=.&#10;"/>
+  <string Context="Village mayor teaches dish conversation prompt" ID="What a savory smell! Teach me to cook the favorite dish of =villageName=.&#10;" Value="Quelle odeur appétissante ! Apprenez-moi à cuisiner le plat préféré de =villageName=.&#10;"/>
   <string Context="Village mayor conversation welcome message" ID="=spice:villages.mayor.introDialog.!random=">=spice:villages.mayor.introDialog.!random=</string>
-  <string Context="Village Mayor conversation prompt" ID="Live and drink, =pronouns.formalAddressTerm=.">vis et bois, =pronouns.formalAddressTerm=.</string>
-  <string Context="Village merchant conversation intro" ID="Welcome, =player.species=. What do you desire?">Bienvenue à vous. =player.species=- Que désirez-vous ?</string>
-  <string Context="Village merchant conversation intro" ID="Come. Browse my wares, =player.formalAddressTerm=.">Venez, parcourez mes marchandises. =player.formalAddressTerm=.</string>
-  <string Context="Village merchant conversation prompt" ID="Live and drink, =pronouns.formalAddressTerm=.">vis et bois, =pronouns.formalAddressTerm=.</string>
-  <string Context="Village apothecary conversation intro low tier" ID="I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.">J’ai le remède pour ce qui vous fait mal. Vous n’avez pas l’air si bien. Vous avez besoin de plus de blé et de miel dans votre alimentation. Cuisinez vos repas avec du blé si vous vous sentez malade. Prenez une maladie assez tôt et vous pouvez la tuer. "Réduire la douleur, étirer le cerveau. " Soyez prudent lorsque vous mâchez l’écorce de bois de sorcière.</string>
+  <string Context="Village Mayor conversation prompt" ID="Live and drink, =pronouns.formalAddressTerm=.">Vis et bois, =pronouns.formalAddressTerm=.</string>
+  <string Context="Village merchant conversation intro" ID="Welcome, =player.species=. What do you desire?">Bienvenue, =player.species=. Que désirez-vous ?</string>
+  <string Context="Village merchant conversation intro" ID="Come. Browse my wares, =player.formalAddressTerm=.">Approchez. Venez voir mes marchandises, =player.formalAddressTerm=.</string>
+  <string Context="Village merchant conversation prompt" ID="Live and drink, =pronouns.formalAddressTerm=.">Vis et bois, =pronouns.formalAddressTerm=.</string>
+  <string Context="Village apothecary conversation intro low tier" ID="I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.">J’ai le remède à ce qui vous fait souffrir.~Vous n’avez pas bonne mine. Il vous faut plus de yuckwheat et de miel dans vos repas.~Cuisinez au yuckwheat si vous vous sentez mal. Une maladie prise assez tôt, ça se tue.~« Apaise la douleur, embrouille la cervelle. » Allez-y doucement quand vous mâchez de l’écorce de bois de sorcière.</string>
   <string Context="Village apothecary conversation prompt" ID="Live and drink.">Vis et bois.</string>
-  <string Context="Village apothecary conversation intro" ID="I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?">J’ai le remède pour ce qui te fait mal. Tu n’es pas si bien. Tu as besoin de plus de blé et de miel dans ton alimentation. Cuisine tes repas avec du blé si tu te sens malade. Tu saisis une maladie assez tôt et tu peux la tuer. "Réduire la douleur, étourdir le cerveau. " Fais attention quand tu mâches l’écorce de bois de sorcière. =player.formalAddressTerm= Passez de l’eau maintenant ou du sang plus tard, votre choix. Si vous venez pour la tarte, vous auriez mieux fait de ne pas conduire des chasseurs d’esprit ici.</string>
-  <string Context="Village tinker conversation intro" ID="Need a gadget repaired or identified, =player.formalAddressTerm=? Or if you're a tinker =player.reflexive=, perhaps you'd like to peruse my schematics?">Il faut réparer un gadget ou l’identifier, =player.formalAddressTerm= ? Ou si vous êtes un bricoleur =player.reflexive=, vous voulez peut-être lire mes schémas ?</string>
-  <string Context="Village tinker conversation prompt" ID="Live and drink, tinker.">vis et bois, le bricoleur.</string>
-  <string Context="Village immigrant conversation intro" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">La Lune et le Soleil, la sagesse et la volonté. Que la terre nous donne cette saison. =player.formalAddressTerm=.</string>
+  <string Context="Village apothecary conversation intro" ID="I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?">J’ai le remède à ce qui vous fait souffrir.~Vous n’avez pas bonne mine. Il vous faut plus de yuckwheat et de miel dans vos repas.~Cuisinez au yuckwheat si vous vous sentez mal. Une maladie prise assez tôt, ça se tue.~« Apaise la douleur, embrouille la cervelle. » Allez-y doucement quand vous mâchez de l’écorce de bois de sorcière.~Vous cherchez un tonique, =player.formalAddressTerm= ? Dépensez de l’eau maintenant ou du sang plus tard, à vous de choisir.~Dons-épineux et yuckwheat à échanger.~Si vous venez pour la tarte d’humilité, j’espère pour vous que vous n’avez pas mené de chasseurs d’esprits jusqu’ici.~Avez-vous assez de toniques ?</string>
+  <string Context="Village tinker conversation intro" ID="Need a gadget repaired or identified, =player.formalAddressTerm=? Or if you're a tinker =player.reflexive=, perhaps you'd like to peruse my schematics?">Un gadget à réparer ou à identifier, =player.formalAddressTerm= ? Ou, si vous bricolez =player.reflexive=, peut-être aimeriez-vous parcourir mes schémas ?</string>
+  <string Context="Village tinker conversation prompt" ID="Live and drink, tinker.">Vis et bois, bricoleur.</string>
+  <string Context="Village immigrant conversation intro" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">Lune et Soleil. Sagesse et volonté.~Que la terre donne pour nous cette saison.~Paix, =player.formalAddressTerm=.</string>
   <string Context="Village pet conversation intro" ID="*does not react*">*ne réagit pas*</string>
   <string Context="Village pet conversation prompt" ID="Live and drink.">Vis et bois.</string>
-  <string Context="Village colonist conversation intro texts" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">La Lune et le Soleil, la sagesse et la volonté. Que la terre nous donne cette saison. =player.formalAddressTerm=.</string>
+  <string Context="Village colonist conversation intro texts" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">Lune et Soleil. Sagesse et volonté.~Que la terre donne pour nous cette saison.~Paix, =player.formalAddressTerm=.</string>
   <string Context="Village pet question answer for single pet" ID="=spice:villages.pet.originStorySingle.!random=">=spice:villages.pet.originStorySingle.!random=</string>
   <string Context="Village pet question answer for single pet" ID="=spice:villages.pet.originStoryMultiple.!random=">=spice:villages.pet.originStoryMultiple.!random=</string>
-  <string Context="Village villager conversation intro" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">La Lune et le Soleil, la sagesse et la volonté. Que la terre nous donne cette saison. =player.formalAddressTerm=.</string>
+  <string Context="Village villager conversation intro" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">Lune et Soleil. Sagesse et volonté.~Que la terre donne pour nous cette saison.~Paix, =player.formalAddressTerm=.</string>
   <string Context="Village reveal string" ID="You discover the abandoned village of =villageName=.">Vous découvrez le village abandonné de =villageName=.</string>
   <string Context="Village reveal string" ID="You discover the village of =villageName=.">Vous découvrez le village de =villageName=.</string>
   <string Context="VillageBase AddVillagerConversation default response" ID="Live and drink.">Vis et bois.</string>
-  <string Context="VillageBase generateVillager default SimpleConversation Prompts" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">La Lune et le Soleil, la sagesse et la volonté. Que la terre nous donne cette saison. =player.formalAddressTerm=.</string>
+  <string Context="VillageBase generateVillager default SimpleConversation Prompts" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">Lune et Soleil. Sagesse et volonté.~Que la terre donne pour nous cette saison.~Paix, =player.formalAddressTerm=.</string>
   <string Context="VillageBase placeStories tattoo" ID="a scene from the history of the village {{M|=villageName=}}{{C|: =story=}}">une scène de l’histoire du village {{M|=villageName=}}{{C|: =story=}}</string>
-  <string Context="VillageBase placeStories crier conversation default" ID="I know a lot about the town!">Je sais beaucoup de choses sur la ville !</string>
+  <string Context="VillageBase placeStories crier conversation default" ID="I know a lot about the town!">J’en sais long sur le village !</string>
   <string Context="VillageBase placeStories crier conversation prompt" ID="Tell me about {{=mainColor=|=snippet=}}...">Parlez-moi de vous.=mainColor=|=snippet=}}...</string>
   <string Context="VillageBase placeStories robot default conversation" ID="I know a lot about the town!">Je sais beaucoup de choses sur la ville !</string>
   <string Context="VillageBase placeStories robot conversation prompt" ID="Tell me about {{=mainColor=|=snippet=}}...">Parlez-moi de vous.=mainColor=|=snippet=}}...</string>
@@ -5182,9 +5182,9 @@
   <string ID="the lair of {{M|Oboroqoru, Ape God}}">le repaire de {{M|Oboroqoru, Dieu du singe}}</string>
   <string ID="You discover a lair. Would you like to investigate?">Vous découvrez un repaire. Voulez-vous l’explorer ?</string>
   <string ID="the lair of Oboroqoru, Ape God">Le repaire d’Oboroqoru, Dieu du singe</string>
-  <string ID="the mouth of {{M|Shug'ruith the Burrower}}">la bouche de {{M|Shug’ruith le bourbier}}</string>
+  <string ID="the mouth of {{M|Shug'ruith the Burrower}}">la bouche de {{M|Shug’ruith le Fouisseur}}</string>
   <string ID="You come upon a yawning pit. Would you like to investigate?">Vous arrivez devant un puits béant. Voulez-vous l’explorer ?</string>
-  <string ID="the cradle of {{M|Shug'ruith the Burrower}}">le berceau de {{M|Shug’ruith le Bourbier}}</string>
+  <string ID="the cradle of {{M|Shug'ruith the Burrower}}">le berceau de {{M|Shug’ruith le Fouisseur}}</string>
   <string ID="the chuppah of {{M|Girsh Qas and Girsh Qon}}">le chuppah de {{M|Girsh Qas et Girsh Qon}}</string>
   <string ID="the cradle of {{M|Girsh Rermadon}}">le berceau de {{M|Girsh Rermadon}}</string>
   <string ID="the cradle of {{M|Girsh Agolgot}}">le berceau de {{M|Girsh Agolgot}}</string>
@@ -5212,7 +5212,7 @@
   <string ID="Generating deep history...">Générer une histoire profonde...</string>
   <string ID="Generating historical sites...">Générer des sites historiques...</string>
   <string ID="abandoned village">village abandonné</string>
-  <string ID="salt marsh">marécage salé</string>
+  <string ID="salt marsh">marais salé</string>
   <string Context="RingGateBuilder GateName PrefixRoot 0" ID="Aleph-">Aleph-</string>
   <string Context="RingGateBuilder GateName PrefixRoot 1" ID="Bet-">Bet-</string>
   <string Context="RingGateBuilder GateName PrefixRoot 2" ID="Gimel-">Gimel-</string>

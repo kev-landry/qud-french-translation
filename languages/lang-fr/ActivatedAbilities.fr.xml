@@ -809,7 +809,7 @@
   </ability>
   <ability Command="CommandBreathe_ConfusionBreather">
     <description>
-      <p>Vous respirez du gaz de confusion.</p>
+      <p>Vous soufflez un gaz de confusion.</p>
       <br/>
       <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="carreaux"/>
       <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
@@ -818,7 +818,7 @@
   </ability>
   <ability Command="CommandBreathe_CorrosiveBreather">
     <description>
-      <p>Vous respirez du gaz corrosif.</p>
+      <p>Vous soufflez un gaz corrosif.</p>
       <br/>
       <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="carreaux"/>
       <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
@@ -827,7 +827,7 @@
   </ability>
   <ability Command="CommandBreathe_FireBreather">
     <description>
-      <p>Vous respirez le feu.</p>
+      <p>Vous soufflez le feu.</p>
       <br/>
       <statline Name="Damage" DisplayName="Dégâts"/>
       <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="carreaux"/>
@@ -837,7 +837,7 @@
   </ability>
   <ability Command="CommandBreathe_IceBreather">
     <description>
-      <p>Vous respirez de la glace.</p>
+      <p>Vous soufflez la glace.</p>
       <br/>
       <statline Name="Damage" DisplayName="Dégâts"/>
       <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="carreaux"/>
@@ -847,7 +847,7 @@
   </ability>
   <ability Command="CommandBreathe_NormalityBreather">
     <description>
-      <p>Vous respirez le gaz de la normalité.</p>
+      <p>Vous soufflez un gaz de normalité.</p>
       <br/>
       <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="carreaux"/>
       <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
@@ -856,7 +856,7 @@
   </ability>
   <ability Command="CommandBreathe_PoisonBreather">
     <description>
-      <p>Vous respirez du gaz toxique.</p>
+      <p>Vous soufflez un gaz toxique.</p>
       <br/>
       <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="carreaux"/>
       <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
@@ -865,7 +865,7 @@
   </ability>
   <ability Command="CommandBreathe_SleepBreather">
     <description>
-      <p>Vous respirez du gaz endormi.</p>
+      <p>Vous soufflez un gaz soporifique.</p>
       <br/>
       <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="carreaux"/>
       <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
@@ -874,7 +874,7 @@
   </ability>
   <ability Command="CommandBreathe_StunBreather">
     <description>
-      <p>Vous respirez du gaz étourdissant.</p>
+      <p>Vous soufflez un gaz étourdissant.</p>
       <br/>
       <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="carreaux"/>
       <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
@@ -1260,7 +1260,7 @@
     <description>Vous tuez les cadavres que vous déplacez.</description>
   </ability>
   <ability Command="CommandHarvestToggle">
-    <description>Vous récoltez les plantes que vous déplacez.</description>
+    <description>Vous récoltez les plantes sur lesquelles vous passez.</description>
   </ability>
   <ability Command="CommandFloorSmash">
     <description>

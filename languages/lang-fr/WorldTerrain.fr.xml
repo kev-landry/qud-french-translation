@@ -24,32 +24,32 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSaltmarsh" Load="Merge">
-    <part Name="Render" DisplayName="marécage salé"/>
+    <part Name="Render" DisplayName="marais salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSaltmarsh2" Load="Merge">
-    <part Name="Render" DisplayName="marécage salé"/>
+    <part Name="Render" DisplayName="marais salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainWatervine" Load="Merge">
-    <part Name="Render" DisplayName="marécage salé"/>
+    <part Name="Render" DisplayName="marais salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSaltdunes" Load="Merge">
-    <part Name="Render" DisplayName="dunes salées"/>
+    <part Name="Render" DisplayName="dunes de sel"/>
     <part Name="Description" Short="Les dunes de la mer d’ivoire sont comme des vagues gelées en place. Il y a des fissures dans le sel de la terre, bouillonnée par le soleil des joyaux, contractée et cassée. L’horizon fond la ciel avec la vaste plaine de Moghra’yi, le Grand désert de sel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainSaltdunes2" Load="Merge">
-    <part Name="Render" DisplayName="dunes salées"/>
+    <part Name="Render" DisplayName="dunes de sel"/>
     <part Name="Description" Short="Les dunes de la mer d’ivoire sont comme des vagues gelées en place. Il y a des fissures dans le sel de la terre, bouillonnée par le soleil des joyaux, contractée et cassée. L’horizon fond la ciel avec la vaste plaine de Moghra’yi, le Grand désert de sel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainTremblezone" Load="Merge">
-    <part Name="Render" DisplayName="dunes salées"/>
+    <part Name="Render" DisplayName="dunes de sel"/>
     <part Name="Description" Short="Les dunes de la mer d’ivoire sont comme des vagues gelées en place. Il y a des fissures dans le sel de la terre, bouillonnée par le soleil des joyaux, contractée et cassée. L’horizon fond la ciel avec la vaste plaine de Moghra’yi, le Grand désert de sel."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -171,7 +171,7 @@
     <xtagGrammar Proper="true" massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainJoppaRuins" Load="Merge">
-    <part Name="Render" DisplayName="marécage salé"/>
+    <part Name="Render" DisplayName="marais salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -198,7 +198,7 @@
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainJoppaRedrockChannel" Load="Merge">
-    <part Name="Render" DisplayName="marécage salé"/>
+    <part Name="Render" DisplayName="marais salé"/>
     <part Name="Description" Short="Dans les piscines stagnantes, les lys lumineux rivalisent avec la bande des étoiles du ciel nocturne. Sous le soleil salé, ils se rétractent dans l’ombre de l’herbe salée."/>
     <xtagGrammar gender="m"/>
   </object>

@@ -242,7 +242,7 @@ Posez une question.
 [[- Le Baccata Yewtarch]]
         </page>
     <page>
-"J’ai regardé dans les cent neuf yeux de Shug’ruith le broyeur".
+"J’ai regardé dans les cent neuf yeux de Shug’ruith le Fouisseur".
 [[-Barathrum le Vieux]]
         </page>
     <page>
@@ -447,7 +447,7 @@ Je dois ma vie à =SEEKERENEMY=Je me suis trompé dans ma hâte d’atteindre le
 Je suis assis près d’un ruisseau de soupe primordiale, bien que des nuages de spores m’entourent, il est trop tard. PtohJe suis le seul à avoir été seul, mais je ne sais pas si je suis seul, je dois faire une dernière séance. Un souvenir d’une vie lointaine, un rêve perdu, s’empare.
       </page>
   </book>
-  <book ID="Corpus" Title="{{W|Le corps des chou-chous}}">
+  <book ID="Corpus" Title="{{W|Corpus Choliys}}">
     <page>[[{{W|Note au lecteur}}]]
 
 On dit souvent que la guérison d’une peste est aussi la cause. Bien qu’il y ait vérité à la maxime, j’ai trouvé qu’elle est bien complétée par une approche plus large et systématique du traitement. Voici un récit des afflictions connues, de leurs symptômes et de leurs remèdes, que j’ai compilés à partir des journaux et des notes personnelles que j’ai rédigées au cours de mes quarante ans de fonction de médecin et pharmacien à la ferme de Kardis. L’abbé Urium du monastère voisin du Cœur Illustre de Chrome a accepté d’instruire les moines du scriptorium à reproduire ce texte pour la postérité ; le lecteur qui trouve de l’usage dans ces notes lui est redevable.
@@ -1073,7 +1073,7 @@ La salle a éclaté en un tumulte de cris, et ne parvenant pas à retrouver l’
 [[{{w|Notes de fin}}]]
       </page>
   </book>
-  <book ID="VaamsLens" Title="{{W|Madame se souvient}}">
+  <book ID="VaamsLens" Title="{{W|Va’am se souvient}}">
     <page>
 Je me souviens, une fois, en regardant le firmament, debout, entre l’oubli et la croissance sauvage, guider et garder, les espaces liminaires, ça n’a peut-être jamais été aussi simple, mais j’ai supporté plus facilement, une fois, devant mes proches, tu m’as volé le firmament, j’étais plus grand, je serai peut-être plus grand à nouveau, avec de l’aide, un jour.
       </page>
@@ -1171,31 +1171,33 @@ J’ai fini par arriver au récif, où j’ai dû me débarrasser de mon rêve. 
 C’est ainsi que j’ai quitté le récif, regardant dans le passé lointain des Dévoreurs, et le faisant regarder en arrière.
       </page>
   </book>
-  <book ID="GolemOperatingManual" Title="{{W|MANUAL pour les grandes créatures}}">
+  <book ID="GolemOperatingManual" Title="{{W|Manuel pour les grandes créatures}}">
     <page>{{c|Auteur : Pax Klanq, texte clarifié par {{m|Q Girl}}}}
 
 
-Les circonstances rendent la jalapie inviable, alors Klanq et les piqûres créent une merveille bioélectrique pour former une grande créature !
+Circonstances rendent guimbarde non viable, alors Klanq et piquants font merveille bioélectrique pour former grande créature ! Vous pilotez. Créature sert à grimper Spindle, mais aussi se promène et écrase des choses.
 
 
-[[{{C|Taille}}]]
-La créature est grande. Elle ne peut porter de " équipement " à moins que " équipement " ne soit géant.
+[[{{C|GRANDE}}]]
+Créature est grande. Peut pas porter « équipement » sauf si « équipement » est gigantesque.
 
 
-[[{{C|Modes de pilotage}}]]
-Les grandes créatures ont deux modes. Les créatures " non pilotées " vous suivent comme un ami, mais agissent à moitié rapidité. Les créatures " pilotées " vous contrôlent comme votre propre corps. Pour " piloter ", entrez dans la créature et asseyez-vous dans la chaise pilote.
+[[{{C|MODES DE PILOTAGE}}]]
+Grande créature a deux modes. Créature « non pilotée » vous suit comme ami, mais agit à moitié rapidité. Créature « pilotée », vous la contrôlez comme votre propre corps. Pour « piloter », entrez dans créature et asseyez-vous dans siège de pilote.
 
 
-[[{{C|- Le contrôle}}]]
-Vous et un ami y êtes. Faites des actions. Asseyez-vous dans la chaise pilote. Lisez le manuel sur la console. Accédez à l’inventaire de la créature via la porte d’inventaire. Sortez par la porte d’exit.
+[[{{C|FOSSE DE CONTRÔLE}}]]
+Dans grande créature se trouve fosse de contrôle. Vous et un ami y tenez. Faites-y des actions. Asseyez-vous dans siège de pilote. Lisez manuel sur console. Accédez à inventaire de créature par trappe d’inventaire. Partez par trappe de sortie.
 
 
-[[{{C|Coin de remodelage}}]]
-Les piqûres installent un coin de remodelage à la Cour des Sultans à Omonporch. Allez-y pour réparer une grande créature, ou la remodeler si elle est détruite. La scorie solaire refroidie est un colmatant de créature, donc il faut avoir 1 dram de scorie solaire pour réparer ou remodeler.
+[[{{C|COIN DE REMODELAGE}}]]
+Piquants installent coin de remodelage dans Cour des sultans à Omonporch. Allez-y pour réparer grande créature, ou la remodeler si détruite. Laitier solaire refroidi est mastic à créature, alors faut avoir 1 dram de laitier solaire pour réparer ou remodeler.
+
+Quand pilotez créature, pouvez vous téléporter jusqu’au coin de remodelage. Ou téléporter créature DEPUIS coin.
 
 
-[[{{C|Le Spindle}}]]
-Quand vous êtes prêt, voyagez au Spindle à Omonporch, entrez dans le canal du Spindle, engagez le verrouillage du Spindle, et grimpez !
+[[{{C|LE SPINDLE}}]]
+Quand tout est prêt, voyagez jusqu’au Spindle à Omonporch, entrez dans canal du Spindle, enclenchez verrouillage du Spindle, et grimpez !
       </page>
   </book>
   <book ID="ModuloMoonStair" Title="{{W|Modulo Escalier de la Lune et l’arbre de vie}}">

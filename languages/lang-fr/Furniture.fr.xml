@@ -844,11 +844,11 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chairbear" Load="Merge">
-    <part Name="Render" DisplayName="souris"/>
+    <part Name="Render" DisplayName="ours-fauteuil"/>
     <part Name="Description" Short="Les historiens du loisir divisent toutes les époques en trois âges suivants : la période avant que les créatures d’oursine évoluent ou que les civilisations se lèvent pour les admirer, la période entre la prominence de l’oursine et la capacité d’une civilisation à faire des divans à leur image, et de là la période jusqu’à la chute de la civilisation."/>
     <part Name="Chair" NameForStatus="Adaptations ergonomiques"/>
     <tag Name="HeroNameTitleDescriptor" Value="Luxueux, décadent, confortable, recliné, paresseux, sybarite, doux, voluptueux, épicurien"/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Torture Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise de torture"/>
@@ -1661,7 +1661,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ShugruithShrine" Load="Merge">
-    <part Name="Render" DisplayName="sanctuaire de Shug’ruith le Bourreau"/>
+    <part Name="Render" DisplayName="sanctuaire de Shug’ruith le Fouisseur"/>
     <part Name="Description" Short="Les épines gravées entourent le monde-devorant, qui creusa les grottes terrestres peuplées par les troglodytes à l’avancée. Les cent-neuf yeux de la légende regardent à travers le temps, et des générations de mousse bordent le sous-vêtement de la bête."/>
     <tag Name="WorshippedAs" Value="Shug’ruith"/>
     <xtagGrammar gender="m"/>
@@ -1768,381 +1768,381 @@
   </object>
   <object Name="Sign" Load="Merge">
     <part Name="Description" Short="Une planche de terre cuite a été peinte avec de l’ocre et du fer broyé."/>
-    <part Name="Chat" Says="[Crabblage indistinct.}"/>
+    <part Name="Chat" Says="[griffonnage illisible.]"/>
   </object>
   <object Name="AppleSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les pommes et les cidres"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Pommes-étoiles et cidre"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="AppleSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Cidre épicé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="AppleSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Des pommes."/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Des pommes. Miam."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BookSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Livres"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BookSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="La sagesse et la connaissance"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Sagesse et savoir"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BookSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Taches d’encre"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BottleSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Doux miel"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BottleSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Jus d’abeille"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BottleSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Le miel collant"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Miel collant"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BootSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les bottes sont là !"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Des bottes ici !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BootSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Botte et chaussure"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Bottes et souliers"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BootSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Cordonnais"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Cordonnerie"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HatSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Chapeaux et chapeaux"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Chapeaux et bonnets"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HatSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Couvrez vos têtes fragiles"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Couvrez vos frêles têtes"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HatSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Chapeaux élégants"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GloveSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Gants et mittes"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Gants et moufles"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GloveSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les manteaux à doigts"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Manteaux à doigts"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GloveSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Portez des gants"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Portez des gants dès maintenant"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CloakSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les manteaux et les couvertures"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Capes et pèlerines"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CloakSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Des manteaux, des capes et plus encore"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Châles, mantes et plus encore"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CloakSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Des manteaux élégants"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Capes élégantes"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ArmorSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Vestes et armures"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Gilets et cottes de mailles"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ArmorSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Toutes sortes d’armures"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Armures en tout genre"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ArmorSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les pièces de peau"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Plastrons"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GunSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Armes et munitions"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Armes à feu et munitions"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GunSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Des pistolets, des fusils et plus encore"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Pistolets, fusils et plus encore"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GunSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les armes !"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Des flingues !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DiscSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Disques de données"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DiscSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Schémas"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DiscSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Construisez vos propres objets"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Fabriquez vos propres artefacts"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="LiquidSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Liquides exotiques"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="LiquidSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Liquides exotiques"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="LiquidSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Liquides exotiques"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="JewelSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Bijoux et accessoires"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Joyaux et bijoux"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="JewelSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Bejeweled Wares"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Marchandises serties de joyaux"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="JewelSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Pierres précieuses et bijoux"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HookahSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Menthe et vin"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Fumée de menthe et vin"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HookahSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Pipe à eau et repos"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Narguilé et repos"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HookahSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Salle de fumée"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Fumoir"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GrenadeSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Explosifs"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GrenadeSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Sphères de boom"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Boules à boum"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GrenadeSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Grenades et plus encore"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PepperSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Apothicaire"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PepperSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Herbes et toniques"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PepperSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les plus simples"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Simples"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FoodSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Denrées alimentaires"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Denrées"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FoodSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Doux et savoureux"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Sucré et salé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FoodSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les aliments épicés"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Mets épicés"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PreserveSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les aliments conservés"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Conserves"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PreserveSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les aliments et les épices"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Vivres et épices"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PreserveSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="La préparation de la cuisine"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Préparation culinaire"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PigSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="[Crabblage indistinct.}"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="[griffonnage illisible.]"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="WineSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Le vin"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Vin"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="WineSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Brasseur à grape"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Breuvage de la sorcière des treilles"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="WineSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Vigneuse"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Vigneron"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ImplantSign1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="La cybernétique"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Cybernétique"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ImplantSign2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les gouttes de chrome"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Tripes de chrome"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ImplantSign3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Organs pour la machine et le peuple"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Organes pour machines et gens"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ArgyveSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Va-t’en !"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Allez-vous-en"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="JoppaNorthSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Au cimetière et au sanctuaire"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Vers le cimetière et le sanctuaire"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="EzraSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="← À Ezra"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="← Vers Ezra"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TamSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les produits de la sauce"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Bazar du sel"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YurlSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les produits de la consortium de Phyta"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Articles raffinés du Consortium de Phyta"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YlaSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Omonporch Réparation de gadgets"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Réparation de gadgets d’Omonporch"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SixshrewSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Consortium Tradepost"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Comptoir du Consortium"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="JoppaMillSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Moulin commun"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Moulin communal"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdColumbariumSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Colombarium"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Columbarium"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdLivingQuartersSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Les quartiers de vie"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Logements"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdMedicalSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Rétablissement"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Convalescence"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdKitchenSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="La cuisine"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Cuisine"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdLibrarySign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Bibliothèque"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdMarketSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Marché"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdWorkshopSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Chat" Says="Atelier"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdManyEyesSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Beaucoup d’yeux"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Mille-Yeux"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdSalonSign" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
-    <part Name="Chat" Says="Salon de la ville"/>
+    <part Name="Render" DisplayName="panneau"/>
+    <part Name="Chat" Says="Salon"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CryptPlaqueTutor" Load="Merge">
@@ -2226,9 +2226,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Golem Mound" Load="Merge">
-    <part Name="Render" DisplayName="montagne de débris et d’argile"/>
-    <part Name="Description" Short="L’argile humide s’accroche à une roue et à une plaque de soudage ; elle est fleurie de diodes, de circuits, de pompes à voile et d’aimants."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="monticule de ferraille et d’argile"/>
+    <part Name="Description" Short="De l’argile humide colle à un tour et à une planche à souder. Elle est fleurie de diodes, de circuits, de pompes à palettes et d’aimants."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="VehicleGolemSupportColumn" Load="Merge">
     <part Name="Render" DisplayName="faisceau de support"/>
@@ -2236,7 +2236,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="VehicleGolemExit" Load="Merge">
-    <part Name="Render" DisplayName="écluse de sortie"/>
+    <part Name="Render" DisplayName="trappe de sortie"/>
     <part Name="Description" Short="Une paire de panneaux chromés rétractables s’appuient sur des voies huilées."/>
     <xtagGrammar iArticle="" gender="f" massNoun="false"/>
   </object>
@@ -2260,7 +2260,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="MechExitHatch" Load="Merge">
-    <part Name="Render" DisplayName="écluse de sortie"/>
+    <part Name="Render" DisplayName="trappe de sortie"/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="MechPilotSeat" Load="Merge">

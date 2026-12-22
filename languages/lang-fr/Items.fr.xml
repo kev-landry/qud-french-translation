@@ -2145,9 +2145,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Blood-stained neck-ring" Load="Merge">
-    <part Name="Render" DisplayName="bague de cou"/>
+    <part Name="Render" DisplayName="collier-anneau"/>
     <part Name="Description" Short="Un tube de cuivre est une gorge improvisée, couverte de sang de vers et de rouille de mer."/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Compass Bracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelet de boussole"/>
@@ -2747,7 +2747,7 @@
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Repulsive Device" Load="Merge">
-    <part Name="Render" DisplayName="{{M|dispositif de répulsion}}"/>
+    <part Name="Render" DisplayName="{{M|dispositif répulsif}}"/>
     <part Name="Description" Short="Bien qu’elle ait la taille et le poids d’un bébé humain, cette forme noire brillante ressemble plus à celui d’un fœtus arraché tôt de l’utérus. À la fin de sa queue se trouve un orifice rempli de dents accrochées, à la recherche éternelle d’un point d’ancrage qu’il ne trouve jamais."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3945,7 +3945,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Bandage" Load="Merge">
-    <part Name="Render" DisplayName="bandeau"/>
+    <part Name="Render" DisplayName="bandage"/>
     <part Name="Description" Short="C’est une gaze de soie de ver, enveloppée dans une tige de bois et adaptée à des saignements intenses."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -4163,9 +4163,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Tattoo Gun" Load="Merge">
-    <part Name="Render" DisplayName="arme à {{b-B-C-c-y-Y sequence|tatouage}}"/>
+    <part Name="Render" DisplayName="pistolet à {{b-B-C-c-y-Y sequence|tatouer}}"/>
     <part Name="Description" Short="L’encre est injectée dans et sous la peau par une aiguille et un moteur rotatif."/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TemplarPhylactery" Load="Merge">
     <part Name="Render" DisplayName="phylactère templier"/>
@@ -4178,7 +4178,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Droid Scrambler" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|dépistage de droïdes}}"/>
+    <part Name="Render" DisplayName="{{Y|brouilleur de droïdes}}"/>
     <part Name="Description" Short="Un discoïde émetteur émet des sons staccato pour créer des interférences sur les bandes de fréquences à courte portée."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -4248,7 +4248,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Metamorphic Polygel" Load="Merge">
-    <part Name="Render" DisplayName="{{metamorphic|polygèle métamorphique}}"/>
+    <part Name="Render" DisplayName="{{metamorphic|polygel métamorphique}}"/>
     <part Name="Description" Short="Le mucus rose se frotte dans le mur intérieur d’une bouteille de verre et commence à prendre la forme de ce qui est de l’autre côté."/>
     <xtagGrammar adjunctNoun="tube" massNoun="true" gender="m"/>
   </object>
@@ -4417,8 +4417,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Trinket" Load="Merge">
-    <part Name="Render" DisplayName="{{c|délices}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="{{c|babiole}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="BoxOfCrayons" Load="Merge">
     <part Name="Render" DisplayName="{{w|boîte de {{R-W-G-B-M-C-Y sequence|crayons}}}}"/>
@@ -4546,7 +4546,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PaxInfection" Load="Merge">
-    <part Name="Render" DisplayName="{{O|clan}}"/>
+    <part Name="Render" DisplayName="{{O|klanq}}"/>
     <part Name="Description" Short="Les lobes de la chair de champignon transdimensionnée tapent une croissance centrale à la séquence des nombres premiers. À l’intérieur, la vie sporelle se prépare à éclater."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -4629,7 +4629,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Wire Strand" Load="Merge">
-    <part Name="Render" DisplayName="{{r|fils de fil}}"/>
+    <part Name="Render" DisplayName="{{r|brin de fil}}"/>
     <part Name="Description" Short="Un câble extrudé à partir de minerai métallique conduit un courant lorsqu’il est joint."/>
     <part Name="DeployableInfrastructure" DeployNoun="câblage" MessageByCountSuffix="&quot; de fil"/>
     <xtagGrammar gender="m"/>

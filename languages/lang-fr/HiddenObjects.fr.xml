@@ -407,21 +407,21 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Sign 1" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Description" Short="Les icônes de Starfire sautent sur une planche en bronze holographique."/>
-    <part Name="Chat" Says="Vers l’ouest : éclat"/>
+    <part Name="Chat" Says="À l’ouest, vers l’éclat"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Sign 2" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Description" Short="Les icônes de Starfire sautent sur une planche en bronze holographique."/>
-    <part Name="Chat" Says="En direction de l’est vers les déménageurs au point de Tifaret"/>
+    <part Name="Chat" Says="À l’est, vers les transporteurs du Point de Tifaret"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Sign 3" Load="Merge">
-    <part Name="Render" DisplayName="signe"/>
+    <part Name="Render" DisplayName="panneau"/>
     <part Name="Description" Short="Les icônes de Starfire sautent sur une planche en bronze holographique."/>
-    <part Name="Chat" Says="À l’est jusqu’au quai"/>
+    <part Name="Chat" Says="À l’est, vers le Quai"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="StationWall" Load="Merge">
@@ -892,7 +892,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Archon Hologram" Load="Merge">
-    <part Name="Render" DisplayName="hologramme de l’ordinateur principal d’archon"/>
+    <part Name="Render" DisplayName="hologramme d’ordinateur principal d’archonte"/>
     <part Name="Description" Short="Une représentation cohérente de l’énergie explosive de l’univers embouteillée dans un ampoule protégée et pistonnée dans une intelligence vaste et bordée. Les grands archons machiniques des Dévoreurs se sont fissurés dans leurs oracula, et, avec des bétyles comme des doigts, ils ont taillé le monde éveillé."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1064,37 +1064,37 @@
     <part Name="ChargeSink" NameForStatus="PrimeMover"/>
   </object>
   <object Name="Chiliad Slynth Joppa" Load="Merge">
-    <part Name="Render" DisplayName="irrigateur à la flèche"/>
+    <part Name="Render" DisplayName="irrigateur slynth"/>
     <part Name="Description" Short="=pronouns.Possessive= Le bord de la feuille tombe comme un chapeau battu et des nuances =pronouns.possessive= Des yeux brillants du soleil salé. =pronouns.Subjective= =verb:manier:afterpronoun= un mangeur de vigne avec des soins pratiqués autour =pronouns.possessive= des racines tendres et écarlateuses."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Grit Gate" Load="Merge">
-    <part Name="Render" DisplayName="moine-clés"/>
+    <part Name="Render" DisplayName="moine-à-clé slynth"/>
     <part Name="Description" Short="=pronouns.Possessive= les tiges des doigts ont atteint une longueur de manœuvre, et =pronouns.subjective= =verb:se tendre:afterpronoun= =pronouns.possessive= l’adhérence des racines au sous-sol pour augmenter le couple de =pronouns.possessive= Le tour de la clé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Bey Lah" Load="Merge">
-    <part Name="Render" DisplayName="scout de la ligne"/>
+    <part Name="Render" DisplayName="éclaireur slynth"/>
     <part Name="Description" Short="=pronouns.Subjective= =verb:renifler:afterpronoun= l’air et =verb:trépigner:afterpronoun= =pronouns.possessive= Les feuilles de poussière poussant et de couleur ocre =pronouns.possessive= couronne et prairie =pronouns.possessive= Des hautes quantités."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Kyakukya" Load="Merge">
-    <part Name="Render" DisplayName="bouches de citron"/>
+    <part Name="Render" DisplayName="bouche-à-cidre slynth"/>
     <part Name="Description" Short="Une troupe de champignons a pris racine symbiotique dans =pronouns.possessive= couronne de fleurs. =pronouns.Possessive= les tiges sont plantées et poivrées d’épices, et =pronouns.subjective= =verb:remuer:afterpronoun= Un coup de poing avec un ladel en bois."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Slynth Ezra" Load="Merge">
-    <part Name="Render" DisplayName="exil de la slynth"/>
+    <part Name="Render" DisplayName="exilé slynth"/>
     <part Name="Description" Short="=pronouns.Possessive= la couronne de fleurs verdures coule vers le bas =pronouns.possessive= les épaules comme voile latéraux, et =pronouns.possessive= Les tiges des doigts se dirigent sur une cathode brillante."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Yd Freehold" Load="Merge">
-    <part Name="Render" DisplayName="piper slynth"/>
+    <part Name="Render" DisplayName="flûtiste slynth"/>
     <part Name="Description" Short="=pronouns.Possessive= Les tiges des doigts se déploient et glissent sur une flûte en bois, et =pronouns.subjective= =verb:traîner les pieds:afterpronoun= une jige latérale sur des racines pliées. =pronouns.possessive= Les fleurs couronnées changent de couleur en heureuse simultanéité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Mechanimists" Load="Merge">
-    <part Name="Render" DisplayName="cantor slynth"/>
+    <part Name="Render" DisplayName="chantre slynth"/>
     <part Name="Description" Short="Le fleur-être met en place le capot diodique de l’église chromique et crépite les pétales secs ensemble à une mesure hymnale. =pronouns.possessive= - Des feuilles au cou."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1104,7 +1104,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Chavvah" Load="Merge">
-    <part Name="Render" DisplayName="slynth cristalline"/>
+    <part Name="Render" DisplayName="slynth de cristal"/>
     <part Name="Description" Short="Une éclaboussure de cristal est placée au cœur de =pronouns.possessive= La couronne fleurie et brille avec la visibilité au lieu des yeux. =pronouns.possessive= corps verdureux, l’air vibre avec un hurlement dégoûtant."/>
     <xtagGrammar gender="f"/>
   </object>

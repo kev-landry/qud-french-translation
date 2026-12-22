@@ -75,12 +75,12 @@
     </cell>
     <cell Name="WatervineCell" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des marais salés" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="marécage salé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="marécage salé souterrain" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="marais salé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="marais salé souterrain" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="SaltMarsh" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des marais salés" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="marécage salé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="marais salé" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="Jungle" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de la jungle" IndefiniteArticle="le" DefiniteArticle="le"/>
@@ -321,7 +321,7 @@
       <zone Level="14" x="1" y="2" Load="Merge" Name="" NameContext="Red Rock"/>
     </cell>
     <cell Name="JoppaRedrockChannel" Load="Merge">
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="marécage salé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="marais salé" IndefiniteArticle="un" DefiniteArticle="le"/>
       <zone Level="14" x="1" y="0" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
       <zone Level="14" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
       <zone Level="14" x="1" y="2" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
@@ -343,11 +343,11 @@
     </cell>
     <cell Name="JoppaTutorialArea" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des marais salés" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="marécage salé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="10" x="1" y="1" Load="Merge" Name="marécage salé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="10" x="1" y="0" Load="Merge" Name="marécage salé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="11" x="1" y="1" Load="Merge" Name="marécage salé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="11" x="1" y="0" Load="Merge" Name="marécage salé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="marais salé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="marais salé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="0" Load="Merge" Name="marais salé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11" x="1" y="1" Load="Merge" Name="marais salé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11" x="1" y="0" Load="Merge" Name="marais salé" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
   </world>
   <world Name="NorthSheva" Load="Merge" DisplayName="La Sheva du Nord">

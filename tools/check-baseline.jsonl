@@ -1,4 +1,3 @@
-{"code": "M1", "context": "Campfire CookFromIngredients - select ingredients cook action", "file": "Strings.fr.xml", "id": "{{W|Cook with the {{=color=|=n=}} selected ingredients.}}=remaining=", "value": "{{W|Cuisiner avec le=color=|=n=}} ingrédients sélectionnés.}}=remaining="}
 {"code": "M1", "context": "VillageBase placeStories crier conversation prompt", "file": "Strings.fr.xml", "id": "Tell me about {{=mainColor=|=snippet=}}...", "value": "Parlez-moi de vous.=mainColor=|=snippet=}}..."}
 {"code": "M1", "context": "VillageBase placeStories robot conversation prompt", "file": "Strings.fr.xml", "id": "Tell me about {{=mainColor=|=snippet=}}...", "value": "Parlez-moi de vous.=mainColor=|=snippet=}}..."}
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=High Priest Eschelstadt]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}

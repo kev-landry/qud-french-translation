@@ -551,7 +551,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Many Eyes" Load="Merge">
-    <part Name="Render" DisplayName="escaliers vers Many Eyes"/>
+    <part Name="Render" DisplayName="escaliers vers Mille-Yeux"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Salon" Load="Merge">
