@@ -529,7 +529,7 @@
     <xtagGrammar iArticle="" gender="m" massNoun="false"/>
   </object>
   <object Name="Mover Baetyl" Load="Merge">
-    <part Name="Render" DisplayName="pilote baétyl"/>
+    <part Name="Render" DisplayName="bétyle mobile"/>
     <part Name="Description" Short="Une lentille de verre s’est écroulée sur la pierre lisse où la chaleur des mathématiques sacrées a brûlé l’air puis refroidi en Q.E.D. Sous ce derme et la couche météoritique, un cœur électrique se frotte sur le champ d’étoiles des aimants et clignote dans la soumission géospatiale."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -893,7 +893,7 @@
   </object>
   <object Name="Archon Hologram" Load="Merge">
     <part Name="Render" DisplayName="hologramme de l’ordinateur principal d’archon"/>
-    <part Name="Description" Short="Une représentation cohérente de l’énergie explosive de l’univers embouteillée dans un ampoule protégée et pistonnée dans une intelligence vaste et bordée. Les grands archons machiniques des Dévoreurs se sont fissurés dans leurs oracula, et, avec des baetyls comme des doigts, ils ont taillé le monde éveillé."/>
+    <part Name="Description" Short="Une représentation cohérente de l’énergie explosive de l’univers embouteillée dans un ampoule protégée et pistonnée dans une intelligence vaste et bordée. Les grands archons machiniques des Dévoreurs se sont fissurés dans leurs oracula, et, avec des bétyles comme des doigts, ils ont taillé le monde éveillé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Rebekah Hologram" Load="Merge">
@@ -1209,7 +1209,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Baetyls" Load="Merge">
-    <part Name="Render" DisplayName="baétyl =creatureRegionAdjective="/>
+    <part Name="Render" DisplayName="bétyle =creatureRegionAdjective="/>
     <part Name="Description" Short="Une sphère cristalline recouverte de mousse s’accroupit dans une observation bien pratiquée."/>
     <part Name="PartsGas" NameForStatus="Répulsion particulaire"/>
     <xtagGrammar gender="m"/>

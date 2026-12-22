@@ -201,28 +201,28 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProceduralCookingIngredient_artifacts" Load="Merge">
-    <tag Name="Description" Value="à base d’objets"/>
+    <tag Name="Description" Value="à base d’artéfacts"/>
   </object>
   <object Name="ProceduralCookingIngredient_thirst" Load="Merge">
     <tag Name="Description" Value="à base d’eau et de soif"/>
   </object>
   <object Name="ProceduralCookingIngredient_secrets" Load="Merge">
-    <tag Name="Description" Value="à base secrète"/>
+    <tag Name="Description" Value="à base de secrets"/>
   </object>
   <object Name="ProceduralCookingIngredient_darkness" Load="Merge">
-    <tag Name="Description" Value="basé sur l’obscurité"/>
+    <tag Name="Description" Value="à base d’obscurité"/>
   </object>
   <object Name="ProceduralCookingIngredient_armor" Load="Merge">
-    <tag Name="Description" Value="à base de blindages"/>
+    <tag Name="Description" Value="à base d’armure"/>
   </object>
   <object Name="ProceduralCookingIngredient_plantMinor" Load="Merge">
-    <tag Name="Description" Value="à base de plantes simples"/>
+    <tag Name="Description" Value="simples à base de plantes"/>
   </object>
   <object Name="ProceduralCookingIngredient_plantHighTier" Load="Merge">
-    <tag Name="Description" Value="puissants à base végétale"/>
+    <tag Name="Description" Value="puissants à base de plantes"/>
   </object>
   <object Name="ProceduralCookingIngredient_electric" Load="Merge">
-    <tag Name="Description" Value="à base électrique"/>
+    <tag Name="Description" Value="à base d’électricité"/>
   </object>
   <object Name="ProceduralCookingIngredient_cold" Load="Merge">
     <tag Name="Description" Value="à base de froid"/>
@@ -231,19 +231,19 @@
     <tag Name="Description" Value="à base de chaleur et de feu"/>
   </object>
   <object Name="ProceduralCookingIngredient_love" Load="Merge">
-    <tag Name="Description" Value="fondée sur l’amour et la loyauté"/>
+    <tag Name="Description" Value="à base d’amour et de loyauté"/>
   </object>
   <object Name="ProceduralCookingIngredient_teleport" Load="Merge">
     <tag Name="Description" Value="à base de téléportation"/>
   </object>
   <object Name="ProceduralCookingIngredient_regenLowtier" Load="Merge">
-    <tag Name="Description" Value="régénération et guérison"/>
+    <tag Name="Description" Value="à base de régénération et de guérison"/>
   </object>
   <object Name="ProceduralCookingIngredient_regenHightier" Load="Merge">
-    <tag Name="Description" Value="régénération puissante et guérison"/>
+    <tag Name="Description" Value="puissants à base de régénération et de guérison"/>
   </object>
   <object Name="ProceduralCookingIngredient_medicinal" Load="Merge">
-    <tag Name="Description" Value="prévention et guérison des maladies"/>
+    <tag Name="Description" Value="à base de prévention et de guérison des maladies"/>
   </object>
   <object Name="ProceduralCookingIngredient_acid" Load="Merge">
     <tag Name="Description" Value="à base d’acide"/>
@@ -252,148 +252,148 @@
     <tag Name="Description" Value="à base de champignons"/>
   </object>
   <object Name="ProceduralCookingIngredient_phase" Load="Merge">
-    <tag Name="Description" Value="à base de phasage"/>
+    <tag Name="Description" Value="à base de phase"/>
   </object>
   <object Name="ProceduralCookingIngredient_HP" Load="Merge">
-    <tag Name="Description" Value="Basé sur les points de vie"/>
+    <tag Name="Description" Value="à base de points de vie"/>
   </object>
   <object Name="ProceduralCookingIngredient_reflectHighTier" Load="Merge">
-    <tag Name="Description" Value="réflexion des dommages puissants"/>
+    <tag Name="Description" Value="puissants à base de renvoi des dégâts"/>
   </object>
   <object Name="ProceduralCookingIngredient_reflect" Load="Merge">
-    <tag Name="Description" Value="réflexion des dommages"/>
+    <tag Name="Description" Value="à base de renvoi des dégâts"/>
   </object>
   <object Name="ProceduralCookingIngredient_willpower" Load="Merge">
-    <tag Name="Description" Value="simple et basée sur la volonté"/>
+    <tag Name="Description" Value="simples à base de Volonté"/>
   </object>
   <object Name="ProceduralCookingIngredient_strength" Load="Merge">
-    <tag Name="Description" Value="basée sur la force"/>
+    <tag Name="Description" Value="à base de Force"/>
   </object>
   <object Name="ProceduralCookingIngredient_burrowing" Load="Merge">
-    <tag Name="Description" Value="à base de creusages"/>
+    <tag Name="Description" Value="à base de creusement"/>
   </object>
   <object Name="ProceduralCookingIngredient_agility" Load="Merge">
-    <tag Name="Description" Value="basée sur l’agilité"/>
+    <tag Name="Description" Value="à base d’Agilité"/>
   </object>
   <object Name="ProceduralCookingIngredient_fear" Load="Merge">
-    <tag Name="Description" Value="fondée sur la peur"/>
+    <tag Name="Description" Value="à base de peur"/>
   </object>
   <object Name="ProceduralCookingIngredient_fireBreath" Load="Merge">
-    <tag Name="Description" Value="respiration de feu"/>
+    <tag Name="Description" Value="de souffle de feu"/>
   </object>
   <object Name="ProceduralCookingIngredient_elderFireBreath" Load="Merge">
-    <tag Name="Description" Value="puissant souffle de feu"/>
+    <tag Name="Description" Value="puissants de souffle de feu"/>
   </object>
   <object Name="ProceduralCookingIngredient_iceBreath" Load="Merge">
-    <tag Name="Description" Value="respiration par glace"/>
+    <tag Name="Description" Value="de souffle de glace"/>
   </object>
   <object Name="ProceduralCookingIngredient_elderIceBreath" Load="Merge">
-    <tag Name="Description" Value="puissante respiration de glace"/>
+    <tag Name="Description" Value="puissants de souffle de glace"/>
   </object>
   <object Name="ProceduralCookingIngredient_corrosiveGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration de gaz corrosifs"/>
+    <tag Name="Description" Value="de souffle de gaz corrosif"/>
   </object>
   <object Name="ProceduralCookingIngredient_elderCorrosiveGasBreath" Load="Merge">
-    <tag Name="Description" Value="puissante respiration de gaz corrosifs"/>
+    <tag Name="Description" Value="puissants de souffle de gaz corrosif"/>
   </object>
   <object Name="ProceduralCookingIngredient_sleepGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration de gaz du sommeil"/>
+    <tag Name="Description" Value="de souffle de gaz du sommeil"/>
   </object>
   <object Name="ProceduralCookingIngredient_elderSleepGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration de gaz du sommeil puissante"/>
+    <tag Name="Description" Value="puissants de souffle de gaz du sommeil"/>
   </object>
   <object Name="ProceduralCookingIngredient_normalityGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration à gaz de normalité"/>
+    <tag Name="Description" Value="de souffle de gaz de normalité"/>
   </object>
   <object Name="ProceduralCookingIngredient_elderNormalityGasBreath" Load="Merge">
-    <tag Name="Description" Value="résistance à la respiration de gaz"/>
+    <tag Name="Description" Value="puissants de souffle de gaz de normalité"/>
   </object>
   <object Name="ProceduralCookingIngredient_poisonGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration de gaz toxiques"/>
+    <tag Name="Description" Value="de souffle de gaz toxique"/>
   </object>
   <object Name="ProceduralCookingIngredient_elderPoisonGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration de gaz toxiques puissante"/>
+    <tag Name="Description" Value="puissants de souffle de gaz toxique"/>
   </object>
   <object Name="ProceduralCookingIngredient_stunGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration par gaz de stupéfaction"/>
+    <tag Name="Description" Value="de souffle de gaz étourdissant"/>
   </object>
   <object Name="ProceduralCookingIngredient_elderStunGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration de gaz de stupéfaction puissante"/>
+    <tag Name="Description" Value="puissants de souffle de gaz étourdissant"/>
   </object>
   <object Name="ProceduralCookingIngredient_confusionGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration de gaz confuse"/>
+    <tag Name="Description" Value="de souffle de gaz de confusion"/>
   </object>
   <object Name="ProceduralCookingIngredient_elderConfusionGasBreath" Load="Merge">
-    <tag Name="Description" Value="respiration de gaz confuse puissante"/>
+    <tag Name="Description" Value="puissants de souffle de gaz de confusion"/>
   </object>
   <object Name="ProceduralCookingIngredient_starch" Load="Merge">
-    <tag Name="Description" Value="une vitesse spéciale basée sur la rapidité"/>
+    <tag Name="Description" Value="spéciaux à base de Rapidité"/>
   </object>
   <object Name="ProceduralCookingIngredient_lignin" Load="Merge">
-    <tag Name="Description" Value="à base de régénération spéciale"/>
+    <tag Name="Description" Value="spéciaux à base de régénération"/>
   </object>
   <object Name="ProceduralCookingIngredient_quicknessMinor" Load="Merge">
-    <tag Name="Description" Value="simple basé sur la rapidité"/>
+    <tag Name="Description" Value="simples à base de Rapidité"/>
   </object>
   <object Name="ProceduralCookingIngredient_density" Load="Merge">
-    <tag Name="Description" Value="à base de densité volatile"/>
+    <tag Name="Description" Value="volatils à base de densité"/>
   </object>
   <object Name="ProceduralCookingIngredient_attributes" Load="Merge">
-    <tag Name="Description" Value="à caractère incertain"/>
+    <tag Name="Description" Value="incertains à base d’attributs"/>
   </object>
   <object Name="ProceduralCookingIngredient_slimeSpitting" Load="Merge">
-    <tag Name="Description" Value="à cracher de la boue"/>
+    <tag Name="Description" Value="de crachat de vase"/>
   </object>
   <object Name="ProceduralCookingIngredient_regenLowtierMinor" Load="Merge">
-    <tag Name="Description" Value="régénération simple et guérison"/>
+    <tag Name="Description" Value="simples à base de régénération et de guérison"/>
   </object>
   <object Name="ProceduralCookingIngredient_coldMinor" Load="Merge">
-    <tag Name="Description" Value="à base de froid simple"/>
+    <tag Name="Description" Value="simples à base de froid"/>
   </object>
   <object Name="ProceduralCookingIngredient_heatMinor" Load="Merge">
-    <tag Name="Description" Value="à base de chaleur simple et de feu"/>
+    <tag Name="Description" Value="simples à base de chaleur et de feu"/>
   </object>
   <object Name="ProceduralCookingIngredient_medicinalMinor" Load="Merge">
-    <tag Name="Description" Value="prévention des maladies"/>
+    <tag Name="Description" Value="simples à base de prévention des maladies"/>
   </object>
   <object Name="ProceduralCookingIngredient_acidMinor" Load="Merge">
-    <tag Name="Description" Value="à base simple d’acide"/>
+    <tag Name="Description" Value="simples à base d’acide"/>
   </object>
   <object Name="ProceduralCookingIngredient_tastyMinor" Load="Merge">
-    <tag Name="Description" Value="à base de goût simple"/>
+    <tag Name="Description" Value="simples à base de goût"/>
   </object>
   <object Name="ProceduralCookingIngredient_cloningMinor" Load="Merge">
-    <tag Name="Description" Value="clonage simple"/>
+    <tag Name="Description" Value="simples de clonage"/>
   </object>
   <object Name="ProceduralCookingIngredient_stabilityMinor" Load="Merge">
-    <tag Name="Description" Value="base de stabilité simple"/>
+    <tag Name="Description" Value="simples à base de stabilité"/>
   </object>
   <object Name="ProceduralCookingIngredient_selfPoison" Load="Merge">
-    <tag Name="Description" Value="auto-empoisonnement"/>
+    <tag Name="Description" Value="d’auto-empoisonnement"/>
   </object>
   <object Name="ProceduralCookingIngredient_selfGlotrot" Load="Merge">
-    <tag Name="Description" Value="auto-maladie"/>
+    <tag Name="Description" Value="d’auto-contamination"/>
   </object>
   <object Name="ProceduralCookingIngredient_rubberLowTier" Load="Merge">
     <tag Name="Description" Value="à base de caoutchouc"/>
   </object>
   <object Name="ProceduralCookingIngredient_rubberHighTier" Load="Merge">
-    <tag Name="Description" Value="à base de caoutchouc puissant"/>
+    <tag Name="Description" Value="puissants à base de caoutchouc"/>
   </object>
   <object Name="ProceduralCookingIngredient_tongue" Load="Merge">
     <tag Name="Description" Value="à base de langue"/>
   </object>
   <object Name="ProceduralCookingIngredient_dissociation" Load="Merge">
-    <tag Name="Description" Value="dissociatif"/>
+    <tag Name="Description" Value="dissociatifs"/>
   </object>
   <object Name="ProceduralCookingIngredient_random" Load="Merge">
-    <tag Name="Description" Value="au hasard"/>
+    <tag Name="Description" Value="aléatoires"/>
   </object>
   <object Name="ProceduralCookingIngredient_randomHighTier" Load="Merge">
-    <tag Name="Description" Value="aléatoire, généralement puissant"/>
+    <tag Name="Description" Value="aléatoires, généralement puissants"/>
   </object>
   <object Name="ProceduralCookingIngredient_ego" Load="Merge">
-    <tag Name="Description" Value="basé sur l’ego"/>
+    <tag Name="Description" Value="à base d’Ego"/>
   </object>
   <object Name="BitType_0_R_Data" Load="Merge">
     <tag Name="DisplayName" Value="{{R|systèmes de puissance de déchets}}"/>

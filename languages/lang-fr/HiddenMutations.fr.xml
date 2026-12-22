@@ -53,16 +53,16 @@
     <mutation Name="Multiple Horns" DisplayName="Plusieurs cornes" BearerDescription="ceux qui possèdent plusieurs cornes"/>
     <mutation Name="Astral" DisplayName="Astral" BearerDescription="l’Astral"/>
     <mutation Name="Decarbonizer" DisplayName="Décarboniseur" BearerDescription="ceux qui extraient du carbone"/>
-    <mutation Name="Lithifying Gaze" DisplayName="Regard pétrifiant" BearerDescription="ceux qui lithifient avec leur regard,"/>
+    <mutation Name="Lithifying Gaze" DisplayName="Regard pétrifiant" BearerDescription="ceux qui pétrifient avec leur regard,"/>
     <mutation Name="Crungling Gaze" DisplayName="Regard répugnant" BearerDescription="ceux qui provoquent des rêves avec leur regard"/>
     <mutation Name="Liquid Font" DisplayName="Fonte liquide" BearerDescription="ceux qui jaillissent des fluides,"/>
     <mutation Name="Irisdual Beam" DisplayName="Faisceau irisduel" BearerDescription="ceux qui projettent des faisceaux"/>
-    <mutation Name="Bilge Sphincter" DisplayName="Sphincter de la bilge" BearerDescription="la flèche scintillée"/>
-    <mutation Name="Crystallinity" DisplayName="Cristalité" BearerDescription="le cristallin"/>
+    <mutation Name="Bilge Sphincter" DisplayName="Sphincter de cale" BearerDescription="la flèche scintillée"/>
+    <mutation Name="Crystallinity" DisplayName="Cristallinité" BearerDescription="le cristallin"/>
     <mutation Name="Fear Aura" DisplayName="Aura de peur" BearerDescription="ceux qui ont des airs effrayants,"/>
     <mutation Name="Burrowing" DisplayName="Creux" BearerDescription="ceux qui creusent sous terre"/>
     <mutation Name="Liquid Spitter" DisplayName="Spitter liquide" BearerDescription="des spitters liquides"/>
-    <mutation Name="Freezing Ultraray" DisplayName="Ultraray congelé" BearerDescription="les mains gelées"/>
+    <mutation Name="Freezing Ultraray" DisplayName="Ultrarayon de gel" BearerDescription="les mains gelées"/>
     <mutation Name="Defensive Chromatophores" DisplayName="Chromatophores défensifs" BearerDescription="ceux qui scintillent"/>
     <mutation Name="Fire Breath" DisplayName="Respire de feu" BearerDescription="ceux qui soufflent du feu,"/>
     <mutation Name="Ice Breath" DisplayName="Respiration glacée" BearerDescription="ceux qui respirent de la glace"/>

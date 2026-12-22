@@ -225,7 +225,7 @@ tunique	f
 
 # Creatures, body parts and scenery
 anguille	f
-baétyl	m
+bétyle	m
 barbe	f
 barbicorne	m
 bec	m
@@ -305,3 +305,43 @@ niveau	m
 rang	m
 repaire	m
 outre	f
+
+# --- Nouns of generated region names ("la République-Jardin d’Abeshur") ---
+ambassade	f
+aristocratie	f
+autarchie	f
+bibliothèque	f
+caserne	f
+cité-état	f
+cour	f
+décharge	f
+demeure	f
+démocratie	f
+garnison	f
+maison	f
+monarchie	f
+oligarchie	f
+prison	f
+province	f
+république	f
+source	f
+taverne	f
+théocratie	f
+
+# --- Liquids (=liquid.name|le=: first word of the names of Liquids.fr.xml) ---
+# "vase" (slime) is not listed: "un vase" is also an object of Furniture.fr.xml.
+boue	f
+cire	f
+convalessence	f
+eau	f
+encre	f
+fange	f
+glu	f
+huile	f
+lave	f
+putrescence	f
+saumure	f
+scorie	f
+sève	f
+soupe	f
+statique	f

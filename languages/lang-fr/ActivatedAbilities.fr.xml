@@ -103,7 +103,7 @@
   </ability>
   <ability Command="CommandCathedraRuby">
     <description>
-      <p>Vous générez un champ de pyrokinesis autour de vous, causant des dégâts et mettant le feu à des choses à l’entour pendant 3 tours.</p>
+      <p>Vous générez un champ de pyrokinésie autour de vous, causant des dégâts et mettant le feu à des choses à l’entour pendant 3 tours.</p>
       <br/>
       <statline Name="Area" DisplayName="Surface de la région"/>
       <statline Name="DamageRound1" DisplayName="Dégâts du premier tour"/>
@@ -305,7 +305,7 @@
       <br/>
       <p>En courant, chaque fois que vous vous déplacez dans une direction, vous courez vers l’ennemi ou l’obstacle le plus proche et vous attaquez.</p>
       <br/>
-      <p>Pour chaque 3 espaces que vous traversez, vous gagnez un bonus +2 pour frapper et un bonus +2 pour la pénétration de votre attaque de déplacement.</p>
+      <p>Pour chaque 3 espaces que vous traversez, vous gagnez un bonus +2 au toucher et un bonus +2 pour la pénétration de votre attaque de déplacement.</p>
       <br/>
       <p>Si vous ne rencontrez pas d’ennemi ou d’obstacle après vingt espaces, vous arrêtez de bouger.</p>
       <br/>
@@ -658,7 +658,7 @@
     <description>
       <p>Vous crachez une flaque d’acide corrosif.</p>
       <br/>
-      <p>Couvre la zone avec de la boue acide.</p>
+      <p>Couvre la zone avec de la vase acide.</p>
       <statline Name="Area" DisplayName="Surface de la région"/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -747,7 +747,7 @@
   </ability>
   <ability Command="CommandMagneticPulse">
     <description>
-      <p>Après un tour d’échauffement, vous émettez une impulsion avec un rayon <stat Name="Radius"/> qui tente de tirer des objets métalliques vers vous, y compris l’équipement des créatures.</p>
+      <p>Après un tour d’échauffement, vous émettez une pulsation d’un rayon de <stat Name="Radius"/> qui tente d’attirer vers vous les objets métalliques, y compris l’équipement des créatures.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -762,7 +762,7 @@
   </ability>
   <ability Command="CommandSlog">
     <description>
-      <p>Vous crachez une piscine de liquide de votre espace dans une zone voisine.</p>
+      <p>Vous crachez sur une zone proche une flaque du liquide présent sur votre case.</p>
       <br/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Area" DisplayName="Surface de la région"/>
@@ -1074,9 +1074,9 @@
   </ability>
   <ability Command="CommandSpitSlime">
     <description>
-      <p>Vous produisez une boue visqueuse que vous pouvez cracher sur les choses.</p>
+      <p>Vous produisez une vase visqueuse que vous pouvez cracher sur les choses.</p>
       <br/>
-      <p>Couvre une zone avec de la boue.</p>
+      <p>Couvre une zone avec de la vase.</p>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Area" DisplayName="Surface de la région"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -1166,7 +1166,7 @@
             <stat Name="DV"/> VE</p>
         </default>
       </switch>
-      <p>- 10 à frapper en combat de mêlée.</p>
+      <p>-10 au toucher en combat de mêlée.</p>
       <switch Name="MissileAccuracy">
         <case Value="Pistol">
           <p>Réduction de la précision avec les armes à feu, sauf les pistolets.</p>
@@ -1333,7 +1333,7 @@
   </ability>
   <ability Command="CommandAggressiveStance">
     <description>
-      <p>En brandissant une longue lame dans votre main principale, vous gagnez +<stat Name="PenBonus"/> à vos rouleaux de pénétration mais -<stat Name="HitPenalty"/> pour frapper.</p>
+      <p>En brandissant une longue lame dans votre main principale, vous gagnez +<stat Name="PenBonus"/> à vos jets de pénétration mais -<stat Name="HitPenalty"/> au toucher.</p>
       <br/>
       <p>Les stations peuvent aussi affecter d’autres compétences.</p>
     </description>
@@ -1354,7 +1354,7 @@
   </ability>
   <ability Command="CommandDuelingStance">
     <description>
-      <p>En brandissant une longue lame dans votre main principale, vous gagnez +<stat Name="HitBonus"/> pour toucher.</p>
+      <p>En brandissant une longue lame dans votre main principale, vous gagnez +<stat Name="HitBonus"/> au toucher.</p>
       <br/>
       <p>Les stations peuvent aussi affecter d’autres compétences.</p>
     </description>
@@ -1387,7 +1387,7 @@
   </ability>
   <ability Command="CommandPersuasionBerate">
     <description>
-      <p>Vous humiliez une créature à proximité, en lui donnant -4 à DV, à frapper, Ego, et Volonté, et -10% à la rapidité.</p>
+      <p>Vous humiliez une créature à proximité, en lui donnant -4 à DV, au toucher, Ego, et Volonté, et -10% à la rapidité.</p>
       <br/>
       <statline Name="Duration" DisplayName="Durée"/>
       <statline Name="Range" DisplayName="Portée"/>

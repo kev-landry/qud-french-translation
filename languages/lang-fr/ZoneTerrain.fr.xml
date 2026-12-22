@@ -485,7 +485,7 @@
   <object Name="SlimyShaft" Load="Merge">
     <part Name="Render" DisplayName="puits gluant"/>
     <part Name="StairsDown" PullMessage="Vous tombez dans le puits gluant !"/>
-    <part Name="Description" Short="Les tons mécaniques sont doux contre les murs mouillés de la boue d’un puits qui s’obscurcit. Un vide est en dessous."/>
+    <part Name="Description" Short="Les tons mécaniques sont doux contre les murs mouillés de vase d’un puits qui s’obscurcit. Un vide est en dessous."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="OpenShaft" Load="Merge">

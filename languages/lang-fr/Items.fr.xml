@@ -1421,11 +1421,11 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Quills" Load="Merge">
-    <part Name="Render" DisplayName="plumes"/>
+    <part Name="Render" DisplayName="piquants"/>
     <part Name="Description" Short="Des centaines de poils fossiles couronnent le corps d’un manteau protecteur."/>
-    <tag Name="AbilityName" Value="Le lancer de plumes"/>
-    <tag Name="DisplayNameSingular" Value="la plume"/>
-    <xtagGrammar gender="f"/>
+    <tag Name="AbilityName" Value="Lancer de piquants"/>
+    <tag Name="DisplayNameSingular" Value="piquant"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Wings" Load="Merge">
     <part Name="Render" DisplayName="ailes"/>
@@ -1841,7 +1841,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mercurial Cloak" Load="Merge">
-    <part Name="Render" DisplayName="couverture {{mercurial|à mercure}}"/>
+    <part Name="Render" DisplayName="cape {{mercurial|mercurielle}}"/>
     <part Name="Description" Short="Le mouvement donne aux oiseaux cousus dans les plis doux de tissu une animation staccato."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -2639,7 +2639,7 @@
   <object Name="SkybearJetpack" Load="Merge">
     <part Name="Render" DisplayName="{{R-r-w-W-Y-y sequence|flume-volant}} de {{b-B-C-c sequence|l’Ours du ciel}}"/>
     <part Name="Description" Short="Deux tourelles de chrome conducteur du soleil surmontent des cylindres de gaz brûlants, qui s’élèvent sur un treillis métallique de piques entourant une sorte de marque de guilde. Une hélice à six branches de fumée, signature de l’engin stellaire par lequel ce volant est forgé, tourne vers le ciel."/>
-    <part Name="RulesDescription" Text="Vous pouvez activer cet élément pour commencer à déserter. En déserter, chaque fois que vous vous déplacez dans une direction, vous déserter jusqu’à 20 espaces vers l’ennemi ou l’obstacle le plus proche et effectuez une attaque. Pour chaque trois espaces que vous déserter, vous obtenez +2 pour frapper et +2 pour pénétration."/>
+    <part Name="RulesDescription" Text="Vous pouvez activer cet élément pour commencer à déserter. En déserter, chaque fois que vous vous déplacez dans une direction, vous déserter jusqu’à 20 espaces vers l’ennemi ou l’obstacle le plus proche et effectuez une attaque. Pour chaque trois espaces que vous déserter, vous obtenez +2 au toucher et +2 pour pénétration."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
@@ -2717,33 +2717,33 @@
   </object>
   <object Name="The Kesil Face" Load="Merge">
     <part Name="Render" DisplayName="visage de {{kesil|Kesil}}"/>
-    <part Name="Description" Short="Les joyaux brillants sont dispersés sur les contours d’un visage galactique, et les bords dessinés entre eux dessinent le contour d’un fou à tranches. L’intérieur du masque est enduit de tracerie brûlée, puis peint avec des irises de shedim et mis à sécher dans une piscine de chaleur statique."/>
+    <part Name="Description" Short="Les joyaux brillants sont dispersés sur les contours d’un visage galactique, et les bords dessinés entre eux dessinent le contour d’un fou à tranches. L’intérieur du masque est enduit de tracerie brûlée, puis peint avec des irises de shedim et mis à sécher dans une piscine de statique tiède."/>
     <part Name="RulesDescription" Text="+1 à tous les niveaux de mutation +6 au niveau de licence de cybernétique"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="The Shemesh Face" Load="Merge">
     <part Name="Render" DisplayName="visage de {{shemesh|Shemesh}}"/>
-    <part Name="Description" Short="Des rubis, cornalines et grenats ardents dessinent un soleil chaleureux et généreux. De minuscules orbes rocheux passent tout près du visage ; au loin, un prisme de cargaison s’allonge dans un vide plus vaste. L’intérieur du masque est strié des arabesques brûlées laissées par son moulage sur un tour au gallium, puis teint avec des iris de shedim pressés et mis à sécher dans un bassin d’électricité statique tiède."/>
+    <part Name="Description" Short="Des rubis, cornalines et grenats ardents dessinent un soleil chaleureux et généreux. De minuscules orbes rocheux passent tout près du visage ; au loin, un prisme de cargaison s’allonge dans un vide plus vaste. L’intérieur du masque est strié des arabesques brûlées laissées par son moulage sur un tour au gallium, puis teint avec des iris de shedim pressés et mis à sécher dans un bassin de statique tiède."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="The Earth Face" Load="Merge">
     <part Name="Render" DisplayName="visage de la {{earth|Terre}}"/>
-    <part Name="Description" Short="Sur le visage, des rubans de nuage d’alabastre circonscrivent une mer de lapis et des forêts de jade. Au milieu de tout cela, un spindle perçoit la rondure extérieure et disparaît au-delà de la composition. L’intérieur du masque est enduit de tracerie brûlée, puis peint avec des irises de shedim et mis à sécher dans une piscine de chaleur statique."/>
+    <part Name="Description" Short="Sur le visage, des rubans de nuage d’alabastre circonscrivent une mer de lapis et des forêts de jade. Au milieu de tout cela, un spindle perçoit la rondure extérieure et disparaît au-delà de la composition. L’intérieur du masque est enduit de tracerie brûlée, puis peint avec des irises de shedim et mis à sécher dans une piscine de statique tiède."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="The Levant Face" Load="Merge">
     <part Name="Render" DisplayName="visage du {{levant|Levant}}"/>
-    <part Name="Description" Short="Les pierres de jaspe se brisent sur les bords du masque et le coule dans une mer pâle de quartz laiteux. Le faisceau de spindle coupe la face large et la symétrie fleurit sous elle. L’intérieur du masque est enfoncé dans des traces brûlées d’où il a été moulé sur un tour de gallium, puis teinté avec les iris de shedim au lait et mis à sécher dans une piscine de calme statique."/>
+    <part Name="Description" Short="Les pierres de jaspe se brisent sur les bords du masque et le coule dans une mer pâle de quartz laiteux. Le faisceau de spindle coupe la face large et la symétrie fleurit sous elle. L’intérieur du masque est enfoncé dans des traces brûlées d’où il a été moulé sur un tour de gallium, puis teinté avec les iris de shedim au lait et mis à sécher dans une piscine de statique tiède."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="The Olive Face" Load="Merge">
     <part Name="Render" DisplayName="visage de l’{{olive|Olivier}}"/>
-    <part Name="Description" Short="Une seule monture de basalte et de malachite incrustée s’ouvre ; une image du Spindle fleurit de son centre et domine l’aspect décoré. L’intérieur du masque est enfoncé dans des traces brûlées d’où il a été moulé sur un tour de gallium, puis teinté avec les iris de shedim au lait et mis à sécher dans une piscine de calme statique."/>
+    <part Name="Description" Short="Une seule monture de basalte et de malachite incrustée s’ouvre ; une image du Spindle fleurit de son centre et domine l’aspect décoré. L’intérieur du masque est enfoncé dans des traces brûlées d’où il a été moulé sur un tour de gallium, puis teinté avec les iris de shedim au lait et mis à sécher dans une piscine de statique tiède."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="The Nil Face" Load="Merge">
     <part Name="Render" DisplayName="visage du {{K|Néant}}"/>
-    <part Name="Description" Short="Une lune inclinée est fissurée à partir de l’endroit où elle a été brisée par le tour de gallium. Les shedim n’avaient plus d’yeux pour colorer la façade floue et finale, et elle était trop longtemps jetée dans une piscine de chaleur statique. L’empire est brisé."/>
+    <part Name="Description" Short="Une lune inclinée est fissurée à partir de l’endroit où elle a été brisée par le tour de gallium. Les shedim n’avaient plus d’yeux pour colorer la façade floue et finale, et elle était trop longtemps jetée dans une piscine de statique tiède. L’empire est brisé."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Repulsive Device" Load="Merge">
@@ -3136,13 +3136,13 @@
     <part Name="Description" Short="Un cadavre."/>
   </object>
   <object Name="GenericFace" Load="Merge">
-    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= du =month=, dans une taverne à proximité du =landmark.nearest=, =name= a rencontré un groupe de kippers et, divinement inspiré par =spice:elements.entity@elements[random].practices.!random=, a cuisiné et festiné sur =this.refname=."/>
+    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de kippers et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
   </object>
   <object Name="PlantFace" Load="Merge">
-    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= du =month=, dans une taverne à proximité du =landmark.nearest=, =name= a rencontré un groupe de kippers et, divinement inspiré par =spice:elements.entity@elements[random].practices.!random=, a cuisiné et festiné sur =this.refname=."/>
+    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de kippers et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
   </object>
   <object Name="FungusFace" Load="Merge">
-    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= du =month=, dans une taverne à proximité du =landmark.nearest=, =name= a rencontré un groupe de kippers et, divinement inspiré par =spice:elements.entity@elements[random].practices.!random=, a cuisiné et festiné sur =this.refname=."/>
+    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de kippers et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
   </object>
   <object Name="RobotLimb" Load="Merge">
     <part Name="Description" Short="Un morceau de débris métallique."/>
@@ -3703,7 +3703,7 @@
   <object Name="CathedraRuby" Load="Merge">
     <part Name="Render" DisplayName="{{Y|cathédra avec tracé de rubis}}"/>
     <part Name="Description" Short="Les ondes de la boue interrompent la géométrie plane du siège géant, les cicatrices d’index jusqu’au moment où les mystaï ont roulé la roche de rubis qui a été taillée dans la terre de la forêt. Les splats et les pieds de griffes sont brûlés et désorganisés ; le rituel de transformation ne finit jamais."/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 vitesse de déplacement&#10;+50 points de vie&#10;+100 capacité de transport&#10;+3 Ego&#10;Vous acquierez la capacité de voler.&#10;&#10;Activé. Temps de recharge 100.&#10;Vous générez un champ de pyrokinèse autour de votre personne.&#10;&#10;Vous ne pouvez pas porter de matériel sur le dos.&#10;Cet implant ne peut pas être désinstallé."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 vitesse de déplacement&#10;+50 points de vie&#10;+100 capacité de transport&#10;+3 Ego&#10;Vous acquierez la capacité de voler.&#10;&#10;Activé. Temps de recharge 100.&#10;Vous générez un champ de pyrokinésie autour de votre personne.&#10;&#10;Vous ne pouvez pas porter de matériel sur le dos.&#10;Cet implant ne peut pas être désinstallé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CathedraWhiteOpal" Load="Merge">
@@ -3921,7 +3921,7 @@
   </object>
   <object Name="Combustion Cell" Load="Merge">
     <part Name="Render" DisplayName="{{c|cellule}} à {{K|combustion}}"/>
-    <part Name="Description" Short="À l’intérieur du fût isolé de la batterie, l’appareil électromotrice déchiffre l’énergie du pétrole et la convertit en charge électrique."/>
+    <part Name="Description" Short="À l’intérieur du fût isolé de la batterie, l’appareil électromotrice déchiffre l’énergie de l’huile et la convertit en charge électrique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Thermoelectric Cell" Load="Merge">
@@ -4288,7 +4288,7 @@
   </object>
   <object Name="Gold Nugget" Load="Merge">
     <part Name="Render" DisplayName="{{W|pépite d’or}}"/>
-    <part Name="Description" Short="Un tas de métal brille dans la teinte du rayonnement lumineux du soleil."/>
+    <part Name="Description" Short="Un tas de métal brille dans la teinte de joaillier de la scorie solaire éclatante."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gemstone" Load="Merge">

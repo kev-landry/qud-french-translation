@@ -463,7 +463,7 @@
   </object>
   <object Name="GiantAmoeba" Load="Merge">
     <part Name="Render" DisplayName="amibe géante"/>
-    <part Name="Description" Short="La boue dans la tache tremblante se décompose en différentes densités. Vous pouvez à peine percevoir la silhouette de quelque chose à l’intérieur."/>
+    <part Name="Description" Short="La vase dans la tache tremblante se décompose en différentes densités. Vous pouvez à peine percevoir la silhouette de quelque chose à l’intérieur."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="GiantAmoeba_Pseudopod" Load="Merge">
@@ -770,7 +770,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Projectile_GlowmothGaze" Load="Merge">
-    <part Name="Render" DisplayName="{{G|éclairage de néon}}"/>
+    <part Name="Render" DisplayName="{{G|éclair de néon}}"/>
     <part Name="Projectile" PassByVerb="le flasher"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
@@ -1687,7 +1687,7 @@
   </object>
   <object Name="Green Goo" Load="Merge">
     <part Name="Render" DisplayName="{{G|gel vert}}"/>
-    <part Name="Description" Short="Un sac gras de gout tourne sur le sol en spirale. Sous =pronouns.possessive= membrane, une école d’anguilles sputbrides glissent pour la liberté."/>
+    <part Name="Description" Short="Un sac gras de glu tourne sur le sol en spirale. Sous =pronouns.possessive= membrane, une école d’anguilles sputbrides glissent pour la liberté."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gooey Pseudopod" Load="Merge">
@@ -1752,7 +1752,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Luminous Hoarshroom" Load="Merge">
-    <part Name="Render" DisplayName="éclairage lumineux"/>
+    <part Name="Render" DisplayName="champigivre lumineux"/>
     <part Name="Description" Short="Les verrues de rime sifflent avec l’exhalation de la vapeur froide, et les glaces comme des doigts de sorcière gelés pointent vers une tache de terre sans signification apparente."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1981,13 +1981,13 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Baetyl" Load="Merge">
-    <part Name="Render" DisplayName="{{G|baétyl}}"/>
+    <part Name="Render" DisplayName="{{G|bétyle}}"/>
     <part Name="PartsGas" NameForStatus="Particulaire Répulsion"/>
     <xtagTextFragments Skin="chassis" PoeticFeatures="Lumière de chrome, diodes à clignotement, ouvertures d’air" YounglingNoise="*Bip* *boop*" Activity="Récomposez la signification des siècles de retournements de bits" VillageActivity="émettant une impulsion monotone" SacredThing="vie artificielle"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SparkingBaetyl" Load="Merge">
-    <part Name="Render" DisplayName="{{W|éclat de baétyl}}"/>
+    <part Name="Render" DisplayName="{{W|éclat de bétyle}}"/>
     <part Name="Description" Short="Une lentille de verre s’est formée sur la pierre lisse où la chaleur des mathématiques sacrées a brûlé l’air puis refroidi en Q.E.D. Sous ce derme et la couche météorite, un cœur électrique se déploie sur le champ d’aimants au cœur de la terre et rayonne une pluie d’étincelles."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2791,7 +2791,7 @@
   </object>
   <object Name="Lithofex" Load="Merge">
     <part Name="Render" DisplayName="litofex"/>
-    <part Name="Description" Short="Les balances =pronouns.possessive= s’élargissent comme =pronouns.subjective= =verb:contracter:afterpronoun= =pronouns.possessive= les articulations pétrifiées et les poudres de poussière sous le sol =pronouns.objective=Sous =pronouns.possessive= les paupières de stalactite, une balle lithifiante est détournée vers le centre."/>
+    <part Name="Description" Short="Les balances =pronouns.possessive= s’élargissent comme =pronouns.subjective= =verb:contracter:afterpronoun= =pronouns.possessive= les articulations pétrifiées et les poudres de poussière sous le sol =pronouns.objective=Sous =pronouns.possessive= les paupières de stalactite, une balle pétrifiante est détournée vers le centre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileStoneGaze" Load="Merge">
@@ -3360,13 +3360,13 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="slimeLichen" Load="Merge">
-    <part Name="Render" DisplayName="suintement géant de {{g|boue}}"/>
-    <part Name="SecretObject" text="Un suintement géant de {{g|boue}}" message="Vous repérez un suintement géant de {{g|boue}}."/>
+    <part Name="Render" DisplayName="suintement géant de {{g|vase}}"/>
+    <part Name="SecretObject" text="Un suintement géant de {{g|vase}}" message="Vous repérez un suintement géant de {{g|vase}}."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="slimeLichen Minor" Load="Merge">
-    <part Name="Render" DisplayName="suintement de {{g|boue}}"/>
-    <part Name="SecretObject" text="Un suintement de {{g|boue}}" message="Vous repérez un suintement de {{g|boue}}."/>
+    <part Name="Render" DisplayName="suintement de {{g|vase}}"/>
+    <part Name="SecretObject" text="Un suintement de {{g|vase}}" message="Vous repérez un suintement de {{g|vase}}."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ciderLichen" Load="Merge">
@@ -4011,8 +4011,8 @@
   <object Name="BaseNephal" Load="Merge">
     <part Name="Render" DisplayName="néphal"/>
     <part Name="Honorifics" Ordinary="Les enfants"/>
-    <tag Name="StaticLikeReason" Value="Pour une raison que personne ne se souvient."/>
-    <tag Name="StaticHateReason" Value="mangent un de leurs petits"/>
+    <tag Name="StaticLikeReason" Value="une raison dont nul ne se souvient"/>
+    <tag Name="StaticHateReason" Value="avoir mangé l’un de leurs petits"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Nephal_Weapon" Load="Merge">
@@ -4020,7 +4020,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileIrisdualBeam" Load="Merge">
-    <part Name="Render" DisplayName="{{rainbow|éclairage de néon}}"/>
+    <part Name="Render" DisplayName="{{rainbow|éclair de néon}}"/>
     <part Name="Projectile" PassByVerb="le flasher"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
@@ -4103,7 +4103,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Baetyl Golem" Load="Merge">
-    <part Name="Render" DisplayName="baétylgolem"/>
+    <part Name="Render" DisplayName="golem de bétyle"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bat Golem" Load="Merge">
@@ -4532,8 +4532,8 @@
   <object Name="Scribe" Load="Merge">
     <part Name="Render" DisplayName="écrivain"/>
     <part Name="Description" Short="=pronouns.Possessive= les lunettes sont brouillées et =pronouns.possessive= les mains sont tachées d’encre."/>
-    <tag Name="StaticLikeReason" Value="illuminant leurs manuscrits"/>
-    <tag Name="StaticHateReason" Value="refusant d’éclairer leurs manuscrits"/>
+    <tag Name="StaticLikeReason" Value="avoir enluminé leurs manuscrits"/>
+    <tag Name="StaticHateReason" Value="avoir refusé d’enluminer leurs manuscrits"/>
     <tag Name="LairName" Value="scriptorium"/>
     <tag Name="LairNameContext" Value="le scriptorium de =subject.refname:long:withTitles:LairName|strip="/>
     <tag Name="LairPulldownMessage" Value="Vous découvrez un scriptorium isolé. Voulez-vous investiguer ?"/>
@@ -4563,29 +4563,29 @@
   <object Name="Shoemaker" Load="Merge">
     <part Name="Render" DisplayName="cordonnier"/>
     <part Name="Description" Short="Des manches suétés glissent à travers un avant-matos en cuir. =pronouns.Subjective= =verb:se tourner:afterpronoun= un poinçon autour =pronouns.possessive= doigts."/>
-    <tag Name="StaticLikeReason" Value="en les fabriquant pour des chaussures artisanales"/>
-    <tag Name="StaticHateReason" Value="refusant de les fabriquer pour des chaussures artisanales"/>
+    <tag Name="StaticLikeReason" Value="leur avoir fabriqué des chaussures artisanales"/>
+    <tag Name="StaticHateReason" Value="avoir refusé de leur fabriquer des chaussures artisanales"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Hatter" Load="Merge">
     <part Name="Render" DisplayName="chapeaudeur"/>
     <part Name="Description" Short="=pronouns.Subjective= =verb:avoir tissé:afterpronoun= une ceinture en cuir entre =pronouns.possessive= doigts. Des peaux de douzaine d’animaux pendent de =pronouns.possessive= épaule."/>
-    <tag Name="StaticLikeReason" Value="en les fabriquant pour des chapeaux artisanaux"/>
-    <tag Name="StaticHateReason" Value="refusant de les fabriquer pour des chapeaux artisanaux"/>
+    <tag Name="StaticLikeReason" Value="leur avoir fabriqué des chapeaux artisanaux"/>
+    <tag Name="StaticHateReason" Value="avoir refusé de leur fabriquer des chapeaux artisanaux"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Glover" Load="Merge">
     <part Name="Render" DisplayName="gantier"/>
     <part Name="Description" Short="Les tranches de gants sont fixées à l’arrière de =pronouns.possessive= mains avec des fils lâches. =pronouns.Subjective= =verb:mordre:afterpronoun= une aiguille pour la sécurité."/>
-    <tag Name="StaticLikeReason" Value="en les fabriquant pour des gants artisanaux"/>
-    <tag Name="StaticHateReason" Value="refusant de leur faire des gants artisanaux"/>
+    <tag Name="StaticLikeReason" Value="leur avoir fabriqué des gants artisanaux"/>
+    <tag Name="StaticHateReason" Value="avoir refusé de leur fabriquer des gants artisanaux"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chef" Load="Merge">
     <part Name="Render" DisplayName="chef"/>
     <part Name="Description" Short="Pâtes et confitures de différentes couleurs =pronouns.possessive= Le grillage comme la palette d’un peintre. =pronouns.possessive= Des coudes larges et à la pâte."/>
-    <tag Name="StaticLikeReason" Value="pour leur faire cuire un repas splendide."/>
-    <tag Name="StaticHateReason" Value="refusant de cuisiner pour eux"/>
+    <tag Name="StaticLikeReason" Value="leur avoir cuisiné un repas splendide"/>
+    <tag Name="StaticHateReason" Value="avoir refusé de leur faire la cuisine"/>
     <tag Name="LairName" Value="cuisine"/>
     <tag Name="LairNameContext" Value="la cuisine de =subject.refname:long:withTitles:LairName|strip="/>
     <tag Name="LairPulldownMessage" Value="Vous découvrez un domicile isolé. Des odeurs douces et savoureuses s’échappent de l’intérieur. Voulez-vous investiguer ?"/>
@@ -4595,22 +4595,22 @@
   <object Name="Haberdasher" Load="Merge">
     <part Name="Render" DisplayName="mercier"/>
     <part Name="Description" Short="Des fils, des fils et des fils s’entrelacent depuis les bobines attachées à =pronouns.possessive= vest. =pronouns.Subjective= =verb:arborer:afterpronoun= un manteau ruché de mode inconnu."/>
-    <tag Name="StaticLikeReason" Value="et les mettant en vêtements de travail,"/>
-    <tag Name="StaticHateReason" Value="refusant de leur faire des manteaux artisanaux"/>
+    <tag Name="StaticLikeReason" Value="leur avoir fabriqué des capes artisanales"/>
+    <tag Name="StaticHateReason" Value="avoir refusé de leur fabriquer des capes artisanales"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Armorer" Load="Merge">
     <part Name="Render" DisplayName="armureuse"/>
     <part Name="Description" Short="Clip de langue entre =pronouns.possessive= un prétexte à chaux de chaux et un baril de =pronouns.possessive= la poitrine. =pronouns.Subjective= =verb:agripper:afterpronoun= un couteau et un marteau pour travailler le cuir et le métal."/>
-    <tag Name="StaticLikeReason" Value="et les fabriquer en armure artisanale."/>
-    <tag Name="StaticHateReason" Value="refusant de les fabriquer comme armure artisanale"/>
+    <tag Name="StaticLikeReason" Value="leur avoir fabriqué une armure artisanale"/>
+    <tag Name="StaticHateReason" Value="avoir refusé de leur fabriquer une armure artisanale"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gunsmith" Load="Merge">
     <part Name="Render" DisplayName="tireur"/>
     <part Name="Description" Short="Un bord de chapeau écrasé recouvre =pronouns.possessive= yeux et un étui en cuir repose sur =pronouns.possessive= épaule. =pronouns.Subjective= =verb:rouler:afterpronoun= une balle de plomb sur =pronouns.possessive= articulations coriaces."/>
-    <tag Name="StaticLikeReason" Value="et leur fabriquer une arme artisanale."/>
-    <tag Name="StaticHateReason" Value="refusant de leur fabriquer une arme artisanale"/>
+    <tag Name="StaticLikeReason" Value="leur avoir fabriqué une arme à feu artisanale"/>
+    <tag Name="StaticHateReason" Value="avoir refusé de leur fabriquer une arme à feu artisanale"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Grenadier" Load="Merge">
@@ -4625,8 +4625,8 @@
     <tag Name="LairNameContext" Value="la distillerie de =subject.refname:long:withTitles:LairName|strip="/>
     <tag Name="LairPulldownMessage" Value="Vous découvrez une distillerie isolée. Voulez-vous investiguer ?"/>
     <tag Name="LairDiscoveredMessage" Value="Vous découvrez la distillerie de =subject.refname:long:withTitles:LairName|strip=."/>
-    <tag Name="StaticLikeReason" Value="Destillerie d’un liquide rare"/>
-    <tag Name="StaticHateReason" Value="refusant de distiller un liquide rare"/>
+    <tag Name="StaticLikeReason" Value="avoir distillé un liquide rare"/>
+    <tag Name="StaticHateReason" Value="avoir refusé de distiller un liquide rare"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Jeweler" Load="Merge">
@@ -4637,8 +4637,8 @@
   <object Name="Gemcutter" Load="Merge">
     <part Name="Render" DisplayName="coupe-gems"/>
     <part Name="Description" Short="Des cicatrices =pronouns.possessive= les mains indiquent où la roue de meulage a glutonnement coupé à travers la pierre et se sont nourris de morceaux de chair."/>
-    <tag Name="StaticLikeReason" Value="les dépeindre de façon favorable sous forme figurée"/>
-    <tag Name="StaticHateReason" Value="les dépeignant de manière défavorable sous forme de figurine"/>
+    <tag Name="StaticLikeReason" Value="avoir façonné à leur effigie une figurine flatteuse"/>
+    <tag Name="StaticHateReason" Value="avoir façonné à leur effigie une figurine peu flatteuse"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DiskMerchant" Load="Merge">
@@ -4653,8 +4653,8 @@
     <tag Name="LairNameContext" Value="le marché des organes de =subject.refname:long:withTitles:LairName|strip="/>
     <tag Name="LairPulldownMessage" Value="Vous découvrez un marché d’organes isolé. Voulez-vous l’explorer ?"/>
     <tag Name="LairDiscoveredMessage" Value="Vous découvrez le marché des organes =subject.refname:long:withTitles:LairName|strip=."/>
-    <tag Name="StaticLikeReason" Value="en stockant un implant rare"/>
-    <tag Name="StaticHateReason" Value="refus de vendre un implant rare"/>
+    <tag Name="StaticLikeReason" Value="avoir eu en stock un implant rare"/>
+    <tag Name="StaticHateReason" Value="avoir refusé de vendre un implant rare"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CrabFarmer" Load="Merge">
@@ -4749,7 +4749,7 @@
     <part Name="Render" DisplayName="Yrame"/>
     <part Name="Honorifics" Primary="Gardien"/>
     <part Name="Description" Short="Les grands changements de l’année =pronouns.possessive= poids entre les pattes arrière et avant. =pronouns.Subjective= =verb:secouer:afterpronoun= une tempête de rouille de la peau des étain de =pronouns.possessive= de grandes cornes, et =pronouns.subjective= =verb:souffler:afterpronoun= un halo d’air gelé de =pronouns.possessive= Des mains à la rhymes."/>
-    <tag Name="staticFaction1" Value="Joppa,friend,défendant leur village"/>
+    <tag Name="staticFaction1" Value="Joppa,friend,avoir défendu leur village"/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="OasisGlowpad" Load="Merge">
@@ -4798,17 +4798,17 @@
   <object Name="Otho" Load="Merge">
     <part Name="Render" DisplayName="Otho"/>
     <part Name="Description" Short="=pronouns.Subjective= =verb:se tenir debout:afterpronoun= Avec une immense importance et une immense tranquillité, comme si nous étions sur un sommet caché mais vital de l’enclave. BarathrumLe nom de la personne, =pronouns.subjective= =verb:avoir conféré:afterpronoun= à =pronouns.reflexive= la tonsure de l’administration et coupé les cheveux de =pronouns.possessive= Le cuir chevelu. =pronouns.Possessive= la museau se rétrécit en proportion des couloirs étroits autour =pronouns.objective=. =pronouns.Possessive= La robe est impeccablement propre. =pronouns.objective= obéissants alors qu’ils se disputent."/>
-    <tag Name="staticFaction3" Value=",dislike,refusant leur entrée dans Grit Gate"/>
-    <tag Name="staticFaction2" Value=",dislike,refusant leur entrée dans Grit Gate"/>
-    <tag Name="staticFaction1" Value=",dislike,refusant leur entrée dans Grit Gate"/>
+    <tag Name="staticFaction3" Value=",dislike,leur avoir refusé l’entrée de Grit Gate"/>
+    <tag Name="staticFaction2" Value=",dislike,leur avoir refusé l’entrée de Grit Gate"/>
+    <tag Name="staticFaction1" Value=",dislike,leur avoir refusé l’entrée de Grit Gate"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Q Girl" Load="Merge">
     <part Name="Render" DisplayName="Q Girl"/>
     <part Name="Description" Short="=pronouns.Subjective= =verb:être:afterpronoun= une opale dans le monochrome.&#10;&#10;=pronouns.Possessive= Les cheveux sont un quasar d’ocre rouge et d’indigo dans la lumière blanche de l’atelier. =pronouns.Possessive= Le cartilage est percé par des anneaux polyédraux qui tournent en antinomie à la simple géométrie de la grotte. =pronouns.possessive= La peau est décorée en lignes furcières, des élaborations fantastiques sur les motifs des circuits jetés. =pronouns.Subjective= =verb:être:afterpronoun= entouré d’appareils de =pronouns.possessive= Grâce à l’harmonie de ces machines, =pronouns.subjective= =verb:couper= une bande à travers la saline entropie qui siffle autour =pronouns.objective= dans un chœur qui s’élance."/>
-    <tag Name="staticFaction3" Value=",friend,développer un modèle mécanique quantique"/>
-    <tag Name="staticFaction2" Value=",dislike,=pronouns.possessive= apparence étrange"/>
-    <tag Name="staticFaction1" Value=",hate,Ils remettent en question la légitimité de leurs hiérarchies."/>
+    <tag Name="staticFaction3" Value=",friend,avoir élaboré un modèle de mécanique quantique"/>
+    <tag Name="staticFaction2" Value=",dislike,=pronouns.possessive:m= apparence singulière"/>
+    <tag Name="staticFaction1" Value=",hate,avoir remis en question la légitimité de leurs hiérarchies"/>
     <tag Name="PronounSet" Value="Elle"/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
@@ -4816,9 +4816,9 @@
     <part Name="Render" DisplayName="Barathrum"/>
     <part Name="Epithets" Primary="Le vieux"/>
     <part Name="Description" Short="L’absurde grimacement de l’âge a fait croître un extra-plume de plumes là où chaque plante avait été, de sorte que le dos incliné de l’ours à l’arc le plus âgé est maintenant plongé dans des aiguilles blanches de toutes les directions et de toutes les longitudes. =pronouns.Subjective= =verb:sembler:afterpronoun= Un monde en un ; une colonne vertébrale crumblée par une chilade d’années, qui tient encore une posture de thérénité et de connaissance. =pronouns.possessive= Les yeux brûlent à l’horizon comme des soleils mourants."/>
-    <tag Name="staticFaction1" Value=",friend,l’invention du Barathrum une montre"/>
-    <tag Name="staticFaction2" Value=",friend,l’invention de l’astrrolabe"/>
-    <tag Name="staticFaction3" Value="Templar,hate,qui servent de contre-exemple aux principes de leur orthodoxe"/>
+    <tag Name="staticFaction1" Value=",friend,avoir inventé l’horloge de Barathrum"/>
+    <tag Name="staticFaction2" Value=",friend,avoir inventé l’astrolabe"/>
+    <tag Name="staticFaction3" Value="Templar,hate,avoir servi de contre-exemple aux préceptes de leur orthodoxie"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Rodanis Y" Load="Merge">
@@ -4952,8 +4952,8 @@
     <part Name="Render" DisplayName="Indrix"/>
     <part Name="Honorifics" Primary="Gardien"/>
     <part Name="Titles" Primary="Paria barbicorne"/>
-    <tag Name="staticFaction2" Value="Goatfolk,hate,une raison pour laquelle =pronouns.subjective= refuse de partager"/>
-    <tag Name="staticFaction1" Value="Kyakukya,friend,défendant leur village"/>
+    <tag Name="staticFaction2" Value="Goatfolk,hate,une raison dont =pronouns.subjective= refuse de parler"/>
+    <tag Name="staticFaction1" Value="Kyakukya,friend,avoir défendu leur village"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Crowsong" Load="Merge">
@@ -4996,7 +4996,7 @@
   <object Name="GolgothaSlog" Load="Merge">
     <part Name="Render" DisplayName="Slog"/>
     <part Name="Epithets" Primary="de la cloque"/>
-    <part Name="Description" Short="Une balle est devenue trop grande pour =pronouns.possessive= Des bulles de bouillon puant s’échappent sur des pores respiratoires de la taille des coudes, et une cinquième phase de matière semblable à de la poubelle fuira =pronouns.possessive= la couche crustée et vers le bas la queue tranchante de =pronouns.possessive= La nature a eu la décence de mettre un terme au corps de la balle commune dans un pied musclé, la queue de la balle est plutôt un tuyau de bilge étouffé par le sphincter qui =pronouns.subjective= =verb:utiliser:afterpronoun= pour vomir de l’eau sale =pronouns.possessive= les environs."/>
+    <part Name="Description" Short="Une balle est devenue trop grande pour =pronouns.possessive= Des bulles de bouillon puant s’échappent sur des pores respiratoires de la taille des coudes, et une cinquième phase de matière semblable à de la poubelle fuira =pronouns.possessive= la couche crustée et vers le bas la queue tranchante de =pronouns.possessive= La nature a eu la décence de mettre un terme au corps de la balle commune dans un pied musclé, la queue de la balle est plutôt un tuyau de cale étouffé par le sphincter qui =pronouns.subjective= =verb:utiliser:afterpronoun= pour cracher de l’eau sale =pronouns.possessive= les environs."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="SharesRecipeText" Value="Tu sais pourquoi je suis ici, Slog."/>
   </object>
@@ -5005,8 +5005,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Bilge Sphincter" Load="Merge">
-    <part Name="Render" DisplayName="{{w|sphincter de la côte}}"/>
-    <part Name="Description" Short="Des bagues mouillées de muscles tremblants se resserrent et vomissent du bouillon corporel dans des ondes péristaltiques."/>
+    <part Name="Render" DisplayName="{{w|sphincter de cale}}"/>
+    <part Name="Description" Short="Des bagues mouillées de muscles tremblants se resserrent et crachent du bouillon corporel dans des ondes péristaltiques."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SlogCorpse" Load="Merge">
@@ -5034,7 +5034,7 @@
   <object Name="Phinae Hoshaiah" Load="Merge">
     <part Name="Render" DisplayName="Phinae Hoshaiah"/>
     <part Name="Titles" Primary="Le grand prêtre du rocher"/>
-    <part Name="Description" Short="Des années passées à proximité du baetyl ont blanchi au chrome les iris de l’antiprêtre. Un schéma de circuit serpente sur =pronouns.possessive= corps, mêlant broderies de robe et givre cutané. Contrairement aux circuits lyriques des seconds Cantiques, celui-ci se développe en une fractale de lui-même, florissant sous l’effet d’une spéciation hérétique née de l’isolement du Roc."/>
+    <part Name="Description" Short="Des années passées à proximité du bétyle ont blanchi au chrome les iris de l’antiprêtre. Un schéma de circuit serpente sur =pronouns.possessive= corps, mêlant broderies de robe et givre cutané. Contrairement aux circuits lyriques des seconds Cantiques, celui-ci se développe en une fractale de lui-même, florissant sous l’effet d’une spéciation hérétique née de l’isolement du Roc."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="BethesdaBaetyl" Load="Merge">
@@ -5058,7 +5058,7 @@
     <part Name="Honorifics" Primary="Gardien"/>
     <part Name="Titles" Ordinary="conservateur réprogrammé"/>
     <part Name="Description" Short="Deux écosystèmes distincts se sont fixés à =pronouns.possessive= peau de paillettes en chrome miroitant : les excroissances mortes et craquantes de la Tombe intérieure et la mue verdoyante de la vie des bosquets. Au fil des années, tandis que le colosse s’adapte au monde extérieur baigné de soleil, le second dévore le premier."/>
-    <tag Name="staticFaction1" Value="Ezra,friend,défendant leur village"/>
+    <tag Name="staticFaction1" Value="Ezra,friend,avoir défendu leur village"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Sixshrew" Load="Merge">
@@ -5212,8 +5212,8 @@
     <part Name="Render" DisplayName="Une"/>
     <part Name="Honorifics" Primary="Gardien"/>
     <part Name="Description" Short="Enveloppé d’un lourd manteau de déchets, portant un masque bestial, et tenant un violon à roue à la main, =pronouns.subjective= =verb:sembler:afterpronoun= plus le rôle d’un joueur de cérémonie que celui d’un défenseur de la village. À proximité, cependant, vous apercevez le manche de =pronouns.possessive= marque, le cul de =pronouns.possessive= arme, et l’égide noire brillante de fullerite non marquée qui =pronouns.subjective= =verb:employer:afterpronoun=. Les yeux d’azur brillant traversent les orbites de =pronouns.possessive= masque à bec, suggérant la menace même =pronouns.possessive= costume était censé annuler."/>
-    <tag Name="staticFaction2" Value="Templar,hate,meurtre de parenté et trahison"/>
-    <tag Name="staticFaction1" Value="YdFreehold,friend,La défense de la propriété"/>
+    <tag Name="staticFaction2" Value="Templar,hate,meurtre des siens et trahison"/>
+    <tag Name="staticFaction1" Value="YdFreehold,friend,avoir défendu le Domaine libre"/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Many Eyes" Load="Merge">

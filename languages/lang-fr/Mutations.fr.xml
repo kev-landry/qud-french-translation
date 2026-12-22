@@ -217,7 +217,7 @@
       <leveltext>
         <p>20% de chance sur l’attaque à corps à corps pour éperonner votre adversaire</p>
         <statline Name="Damage" DisplayName="Augmentation des dégâts"/>
-        <statline Name="ToHitBonus" DisplayName="Bonus de touche"/>
+        <statline Name="ToHitBonus" DisplayName="Bonus au toucher"/>
         <switch Name="LevelMode">
           <case Value="BleedBonus">
             <p>{{rules|Difficulté et intensité des sauvetés contre le saignement accrues}}</p>
@@ -292,9 +292,9 @@
         <p>+200 réputation avec {{w|racines}}, {{w|arbres}}, {{w|vignes}}, et {{w|le consortium de Phyta}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Quills" DisplayName="Piquets" BearerDescription="le piqueté">
+    <mutation Name="Quills" DisplayName="Piquants" BearerDescription="le piqueté">
       <description>
-        <p>Des centaines de piquets pointus comme des aiguilles couvrent votre corps.</p>
+        <p>Des centaines de piquants pointus comme des aiguilles couvrent votre corps.</p>
       </description>
       <leveltext>
         <switch Name="LevelMatch">
@@ -367,13 +367,13 @@
     </mutation>
     <mutation Name="Slime Glands" DisplayName="Glandes de mucus" BearerDescription="Émetteurs de mucus">
       <description>
-        <p>Vous produisez une boue visqueuse que vous pouvez cracher sur les choses.</p>
+        <p>Vous produisez une vase visqueuse que vous pouvez cracher sur les choses.</p>
         <br/>
-        <p>Couvre une zone avec de la boue</p>
+        <p>Couvre une zone avec de la vase</p>
         <statline Name="Range" DisplayName="Portée"/>
         <statline Name="Area" DisplayName="Surface de la région"/>
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
-        <p>Vous pouvez marcher sur la boue sans glisser.</p>
+        <p>Vous pouvez marcher sur la vase sans glisser.</p>
       </description>
       <leveltext/>
     </mutation>
@@ -804,7 +804,7 @@
         <p>Vous pouvez ouvrir les portes de sécurité et utiliser certains dispositifs de sécurité en les touchant.</p>
       </leveltext>
     </mutation>
-    <mutation Name="Pyrokinesis" DisplayName="Pyrokinesis" BearerDescription="les pyromants" BiomeEpithet="plaine de flamme">
+    <mutation Name="Pyrokinesis" DisplayName="Pyrokinésie" BearerDescription="les pyromants" BiomeEpithet="plaine de flamme">
       <description>
         <p>Vous chauffez une zone à proximité avec votre esprit.</p>
       </description>
@@ -934,7 +934,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Temporal Fugue" DisplayName="Fuge temporelle" BearerDescription="fugitifs temporels" BiomeEpithet="centre de l’espace-temps">
+    <mutation Name="Temporal Fugue" DisplayName="Fugue temporelle" BearerDescription="fugitifs temporels" BiomeEpithet="centre de l’espace-temps">
       <description>
         <p>Vous traversez rapidement le temps en créant plusieurs copies de vous-même.</p>
       </description>

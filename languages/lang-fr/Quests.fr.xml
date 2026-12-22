@@ -82,15 +82,15 @@
       <text>Retournez à Grit Gate avec le waydroid et parlez aux Barathrumites.</text>
     </step>
   </quest>
-  <quest ID="Decoding the Signal" Name="Déchiffrer le signal" Accomplishment="Vous avez parlé au baétyl du Temple du Roc et décodé le mystérieux signal." Hagiograph="Bravoure ! =name= plongea dans la gueule d’une banquise béante et s’entretint avec un baétyl dans la langue sacrée." Gospel="Au cœur d’un immense bloc de glace, =name= scella =player.possessive= amitié avec les Mécanimistes en échangeant des vœux murmurés avec un baétyl étincelant.">
+  <quest ID="Decoding the Signal" Name="Déchiffrer le signal" Accomplishment="Vous avez parlé au bétyle du Temple du Roc et décodé le mystérieux signal." Hagiograph="Bravoure ! =name= plongea dans la gueule d’une banquise béante et s’entretint avec un bétyle dans la langue sacrée." Gospel="Au cœur d’un immense bloc de glace, =name= scella =player.possessive= amitié avec les Mécanimistes en échangeant des vœux murmurés avec un bétyle étincelant.">
     <step ID="Get Q Girl's Instructions onto the Data Disk" Name="Enregistrer les instructions de Q Girl sur le disque de données">
-      <text>Parlez à Q Girl dans l’atelier et demandez-lui d’enregistrer sur le disque ses instructions destinées au baétyl.</text>
+      <text>Parlez à Q Girl dans l’atelier et demandez-lui d’enregistrer sur le disque ses instructions destinées au bétyle.</text>
     </step>
     <step ID="Locate the Mechanimist Compound at Bethesda Susa" Name="Trouver l’enceinte mécanimiste de Bethesda Susa">
       <text>Voyagez vers le nord jusqu’à la grande caverne de Bethesda Susa et trouvez le temple des Mécanimistes.</text>
     </step>
     <step ID="Decode the Signal" Name="Déchiffrer le signal">
-      <text>Infiltrez l’enceinte mécanimiste, activez le baétyl et déchiffrez le signal.</text>
+      <text>Infiltrez l’enceinte mécanimiste, activez le bétyle et déchiffrez le signal.</text>
     </step>
     <step ID="Return to Grit Gate" Name="Retourner à Grit Gate">
       <text>Retournez à Grit Gate et parlez à Otho.</text>
@@ -101,7 +101,7 @@
       <text>Traversez le Grand Désert salé pour visiter le grand bazar et la cathédrale des Mécanimistes, où un prosélyte vous a demandé d’offrir un bibelot.</text>
     </step>
   </quest>
-  <quest ID="The Earl of Omonporch" Name="Le comte d’Omonporch" Accomplishment="Vous avez réglé le cas d’Asphodel et sécurisé les terres au pied du Spindle." Hagiograph="Au mois de =month= de l’an =year=, =name= nomma Asphodel le Magnifique comte d’Omonporch et protecteur du Spindle Gjaus." Gospel="En =year=, =name= nomma l’administrateur corrompu Asphodel comte et ministre d’Omonporch. Là, iel imposa la pratique de =spice:elements.entity@elements[random].practices.!random= au nom de =player.t's=.">
+  <quest ID="The Earl of Omonporch" Name="Le comte d’Omonporch" Accomplishment="Vous avez réglé le cas d’Asphodel et sécurisé les terres au pied du Spindle." Hagiograph="Au mois de =month= de l’an =year=, =name= nomma Asphodel le Magnifique comte d’Omonporch et protecteur du Spindle Gjaus." Gospel="En =year=, =name= nomma l’administrateur corrompu Asphodel comte et ministre d’Omonporch. Là, iel imposa la pratique =spice:elements.entity@elements[random].practices.!random|de= au nom de =player.t's=.">
     <step ID="Travel to Omonporch" Name="Se rendre à Omonporch">
       <text>Voyagez vers le nord jusqu’au Spindle d’Omonporch.</text>
     </step>
@@ -238,9 +238,9 @@
       <text>Dites à Thah de réunir les slynths afin qu’ils prennent une décision.</text>
     </step>
   </quest>
-  <quest ID="Return to the Hydropon" Name="Retour à l’hydropon">
-    <step ID="Return to the Hydropon" Name="Retourner à l’hydropon">
-      <text>Une fois les slynths installés dans leur nouveau foyer, parlez à Thah à l’hydropon.</text>
+  <quest ID="Return to the Hydropon" Name="Retour à l’Hydropon">
+    <step ID="Return to the Hydropon" Name="Retourner à l’Hydropon">
+      <text>Une fois les slynths installés dans leur nouveau foyer, parlez à Thah à l’Hydropon.</text>
     </step>
   </quest>
   <quest ID="If, Then, Else" Name="Si, alors, sinon" Accomplishment="Vous avez aidé Chavvah, l’Arbre de Vie, à accomplir le rituel de -elseing et à se séparer pour toujours de l’un de ses carillons-entités." Hagiograph="Beauté de la soustraction ! L’Émondeur =name= tailla l’Arbre de Vie pour lui donner une forme plus esthétique." Gospel="Agissant en accord avec les nombreuses volontés de l’Arbre de Vie, =name= apporta une pierre de transit au Soft lumineux sous le tronc de Chavvah. Là, =player.subjective= accomplit un rituel secret et regagna la surface à jamais transformé.">

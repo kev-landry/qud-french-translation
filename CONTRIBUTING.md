@@ -230,7 +230,39 @@ La [référence des jetons français](docs/french-tokens.md) décrit les cas plu
   phrases hachées, parler d’un automate ou d’un prêcheur.
 - Un nom de capacité, un bouton ou un titre prend une majuscule au premier mot
   seulement : « Marquer la cible », pas « Marquer La Cible ».
+- Dans l’interface, une action s’écrit à l’infinitif (« Réessayer », « Jeter »),
+  un état par un nom (« Chargement… ») et une liste vide par « Aucun » ou
+  « Aucune » suivi du nom.
+- La négation est complète (« ne … pas ») dans l’interface et la narration. Un
+  personnage ne laisse tomber le « ne » que si c’est sa façon de parler.
+- Les jours, les mois, les langues et les adjectifs de peuple s’écrivent en
+  minuscules. Pour un peuple du jeu, suivez la note du glossaire : « un
+  barbicorne » pour un individu, « les Barbicornes » pour la faction.
 - Pas de traduction automatique proposée sans relecture.
+
+**Le sens avant les mots**
+
+- N’ajoutez rien et ne retranchez rien : pas d’explication, pas de formule de
+  politesse que l’anglais n’a pas, pas de réplique crue adoucie.
+- Un mot courant a souvent un sens de jeu. *Roll* est un jet de dés, pas un
+  rouleau ; *save*, un jet de sauvegarde. Avant de choisir, cherchez comment le
+  mot est déjà rendu ailleurs : `tools/dev.sh find roll`.
+- Une expression se traduit d’un bloc : *draw a bead on* veut dire « viser », et
+  ne se traduit pas verbe par verbe.
+- Méfiez-vous des faux amis et des calques :
+
+| Anglais | Pas | Mais |
+|---|---|---|
+| *actually* | actuellement | en réalité |
+| *eventually* | éventuellement | finalement |
+| *definitely* | définitivement | assurément |
+| *consistent* | consistant | cohérent |
+| *to support* | supporter | soutenir, prendre en charge |
+| *character* (d’un récit) | caractère | personnage |
+| *library* | librairie | bibliothèque |
+| *location* | location | lieu, emplacement |
+| *it makes sense* | ça fait sens | cela a du sens |
+| *in charge of* | en charge de | chargé de |
 
 **La typographie**
 

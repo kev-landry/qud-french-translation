@@ -654,8 +654,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Reshaping Nook" Load="Merge">
-    <part Name="Render" DisplayName="coin de remodélisation"/>
-    <part Name="Description" Short="L’arc de verre caractéristique marque l’enceinte comme un coin déchiré et débranché pour un nouvel usage. Une griffe s’étend pour le soudage et le modelage, et dans le sous-roulement, une roue tourne une argile humide fraîche et prête à la fermentation sous le soleil."/>
+    <part Name="Render" DisplayName="coin de remodelage"/>
+    <part Name="Description" Short="L’arc de verre caractéristique marque l’enceinte comme un coin déchiré et débranché pour un nouvel usage. Une griffe s’étend pour le soudage et le modelage, et dans le sous-roulement, une roue tourne une argile humide fraîche et prête pour la fermentation à la scorie solaire."/>
     <property Name="VehicleTerm" Value="golem"/>
     <xtagGrammar gender="m"/>
   </object>

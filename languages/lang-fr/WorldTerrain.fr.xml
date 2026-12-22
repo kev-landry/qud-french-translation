@@ -77,7 +77,7 @@
   </object>
   <object Name="TerrainMoonStair" Load="Merge">
     <part Name="Render" DisplayName="Escalier de la Lune"/>
-    <part Name="Description" Short="Les prismes hexagonaux émergent de lits de marbre noir, et leurs bords se désintègrent comme de la rosée statique chaude. L’Étage murmure à une fréquence basse."/>
+    <part Name="Description" Short="Les prismes hexagonaux émergent de lits de marbre noir, et leurs bords se désintègrent en une rosée de statique tiède. L’Étage murmure à une fréquence basse."/>
     <tag Name="IndefiniteArticle" Value="l’"/>
     <tag Name="DefiniteArticle" Value="l’"/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>

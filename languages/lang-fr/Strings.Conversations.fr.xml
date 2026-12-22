@@ -461,7 +461,7 @@ Soupe primordiale, à catalyser et à faire circuler dans ses artères comme sub
   <string Context="Conversation Barathrum.Power.Text" ID="Yes, the question of power is a trickier one. Our standard power sources might suffice, but they would be vulnerable to electromagnetic attacks on the ascent, and we believe it within the competency of the Putus Templar to execute such an attack.&#10;&#10;This leaves us two options. Klanq and Q Girl have worked out a design for a neutronic battery, free from vulnerabilities on the EM spectrum. But it requires 3 drams of neutron flux. The alternative is remote power, but to carry us across the Spindle's length the source would have to be extraordinary. I would look to Chavvah, the Tree of Life, for a psychic quickening. Reports tell of the resumption of their roaming across the Moon Stair. Seek the trunk at Eyn Roj to begin your investigation, if that's the path you choose.">
 Oui, la question de la puissance est plus complexe. Nos sources d’énergie standard pourraient suffire, mais elles seraient vulnérables aux attaques électromagnétiques lors de l’ascension, et nous croyons que c’est dans la compétence du Templier Putus d’exécuter une telle attaque.
 
-Cela nous laisse deux options. Klanq et Q Girl ont conçu une batterie neutronique, sans vulnérabilité sur le spectre électromagnétique. Mais elle nécessite 3 drames de flux neutronique. L’alternative est l’énergie à distance, mais pour nous porter à travers la longueur du Spindle, la source devrait être extraordinaire. Je me tournerais vers Chavvah, l’Arbre de la Vie, pour un élan psychique. Les rapports disent qu’ils ont repris leur itinéraire à travers l’escalier lunaire. Recherchez le tronc à Eyn Roj pour commencer votre investigation, si c’est le chemin que vous choisissez.
+Cela nous laisse deux options. Klanq et Q Girl ont conçu une batterie neutronique, sans vulnérabilité sur le spectre électromagnétique. Mais elle nécessite 3 drams de flux de neutrons. L’alternative est l’énergie à distance, mais pour nous porter à travers la longueur du Spindle, la source devrait être extraordinaire. Je me tournerais vers Chavvah, l’Arbre de la Vie, pour un élan psychique. Les rapports disent qu’ils ont repris leur itinéraire à travers l’escalier lunaire. Recherchez le tronc à Eyn Roj pour commencer votre investigation, si c’est le chemin que vous choisissez.
   </string>
   <string Context="Conversation Barathrum.AcceptGolem.Text" ID="Yes, =name=! Begin the gathering, and the molding will follow. The materials you choose will influence the being we create, but any such being will be suitable for ascent.&#10;&#10;This is our last task before we make our historic climb, =name=. Be safe and well in doing it. If you have more questions, return here. Klanq and I will be available.">
 Oui, =name= ! Commencez le rassemblement, et le façonnage suivra. Les matériaux que vous choisirez influenceront l’être que nous créons, mais tout être ainsi créé conviendra à l’ascension.
@@ -3128,10 +3128,10 @@ Il faut une personne simple pour s’occuper d’une créature simple. Je n’en
 Que Dieu bénisse ce désordre et vous, =player.formalAddressTerm=.
   </string>
   <string Context="Conversation AmoebaFarmer.Start.Text.Text4" ID="What can I do for you? Need slime?">
-Que puis-je faire pour vous ? Avez-vous besoin de slime ?
+Que puis-je faire pour vous ? Avez-vous besoin de vase ?
   </string>
   <string Context="Conversation AmoebaFarmer.Start.Text.Text5" ID="Have you ever taken a swig of slime? It's not half bad!">
-Avez-vous jamais goûté du slime ? Ce n’est pas si mal.
+Avez-vous jamais goûté de la vase ? Ce n’est pas si mal.
   </string>
   <string Context="Conversation AmoebaFarmer.Start.Text.Text6" ID="I keep my amoebas happy! Or, you know, whatever they got in place of happy.">
 Je garde mes amoebes heureux ! Ou, vous savez, ce qu’ils ont à la place du bonheur.
@@ -3143,7 +3143,7 @@ Regardez leur peau briller sous le soleil salé ? C’est magnifique.
 Ne me faites pas exploser mon amibe.
   </string>
   <string Context="Conversation AmoebaFarmer.Start.Text.Text9" ID="I think I got all the puddles, but watch for slime all the same.">
-Je pense avoir récupéré tous les marais, mais faites attention aux boues.
+Je pense avoir récupéré tous les marais, mais faites attention à la vase.
   </string>
   <string Context="Conversation SnailFarmer.Start.Text.Text" ID="Step in. Take shelter from the salt.">
 Passez à l’intérieur, prenez refuge contre le sel.
@@ -4294,7 +4294,7 @@ Les Barons de l’eau ne se décorent pas avec de l’eau, après tout.
 Je ne t’ai pas remarqué, c’est que je t’ignorais.
   </string>
   <string Context="Conversation Argyve.MumblingWelcome3.Text" ID="{{emote|*mumbling*}} ...waste heat from the thermo cask? Or centrifugal extraction to the p-density of sunslag...">
-{{emote|*mumbling*}} ... chaleur résiduelle du fût thermique ou extraction centrifuge à la densité p du coup de soleil...
+{{emote|*mumbling*}} ... chaleur résiduelle du fût thermique ou extraction centrifuge à la densité p de la scorie solaire...
   </string>
   <string Context="Conversation Argyve.Knickknack.Text" ID="{{emote|*mumbling*}} ...unexpected deviation from the Klanq constant.&#10;&#10;{{emote|*Argyve coughs.*}}&#10;&#10;Must you bother me? What are you, some sort of waterfreak? Faundren-eyed pilgrim? Arconaut? Make =player.reflexive= useful and fetch me a knickknack from one of the caves, then. I may &quot;reward&quot; you.">
 {{emote|*marmonne*}} …un écart inattendu de la constante de Klanq.
@@ -4506,17 +4506,17 @@ Oui.
 Non.
   </string>
   <string Context="Conversation Otho.Signal.Text" ID="The signal is a repeat transmission being broadcast from an unknown source. =V0tinkeraddendum= One of our tinkers, {{m|Q Girl}}, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.&#10;&#10;We've long known the location of a fully functioning {{W|baetyl}} within the bowels of the great hall {{C|Bethesda Susa}}. The Mechanimists have consecrated the site around it and built a temple there. Q Girl claims to have developed a means to decrypt the signal, but she needs the computing power of the baetyl. If you can infiltrate the Mechanimist compound, you may be able to engage the baetyl and decode the signal.">
-Le signal est une transmission répétée émise depuis une source inconnue.=V0tinkeraddendum= L’une de nos bricoleuses, {{m|Q Girl}}, l’a découvert en montant un détecteur à ondes longues. Malheureusement, le signal est chiffré et nous n’avons aucun moyen de le déchiffrer ici. Vous pourriez cependant nous aider.
+Le signal est une transmission répétée émise depuis une source inconnue. =V0tinkeraddendum= L’une de nos bricoleuses, {{m|Q Girl}}, l’a découvert en montant un détecteur à ondes longues. Malheureusement, le signal est chiffré et nous n’avons aucun moyen de le déchiffrer ici. Vous pourriez cependant nous aider.
 
-Nous savons depuis longtemps qu’un {{W|baétyl}} parfaitement fonctionnel se trouve dans les entrailles de la grande salle de {{C|Bethesda Susa}}. Les Mécanimistes ont consacré les lieux et bâti un temple autour. Q Girl affirme avoir mis au point un moyen de déchiffrer le signal, mais il lui faut la puissance de calcul du baétyl. Si vous parvenez à infiltrer le complexe des Mécanimistes, vous pourrez peut-être activer le baétyl et décoder le signal.
+Nous savons depuis longtemps qu’un {{W|bétyle}} parfaitement fonctionnel se trouve dans les entrailles de la grande salle de {{C|Bethesda Susa}}. Les Mécanimistes ont consacré les lieux et bâti un temple autour. Q Girl affirme avoir mis au point un moyen de déchiffrer le signal, mais il lui faut la puissance de calcul du bétyle. Si vous parvenez à infiltrer le complexe des Mécanimistes, vous pourrez peut-être activer le bétyle et décoder le signal.
   </string>
   <string Context="Conversation Otho.Signal.Baetyl?Choice.Text" ID="What is a baetyl?">
-Qu’est-ce qu’un baétyl ?
+Qu’est-ce qu’un bétyle ?
   </string>
   <string Context="Conversation Otho.Baetyl?.Text" ID="They are antique stones located in certain places deep within the caverns of Qud. We believe they are some sort of hyper-advanced machines built by the Eaters. Often one claims to possess a sentience of its own. However, most of them have gone haywire in the eons since their creation; it is rare indeed to discover one whose circuitry is wholly uncorroded.&#10;&#10;The Mechanimists worship this one as an idol, and they will protect it at all costs. You will need to find a way through their host to the baetyl itself.&#10;&#10;Do you believe you can accomplish this task?">
-Ce sont des pierres anciennes situées dans certains endroits profonds des grottes de Qud. Nous pensons qu’elles sont des machines hyper-avancées construites par les dévoreurs. On prétend souvent qu’elles possèdent une forme de conscience. Cependant, la plupart d’entre elles sont devenues défectueuses depuis leur création ; il est rare de trouver un baétyl dont le circuit n’est pas corrompu.
+Ce sont des pierres anciennes situées dans certains endroits profonds des grottes de Qud. Nous pensons qu’elles sont des machines hyper-avancées construites par les dévoreurs. On prétend souvent qu’elles possèdent une forme de conscience. Cependant, la plupart d’entre elles sont devenues défectueuses depuis leur création ; il est rare de trouver un bétyle dont le circuit n’est pas corrompu.
 
-Les mécanimistes l’adorent comme un idole, et ils le protégeront à tout prix. Vous devrez trouver un moyen de passer à travers leur garde pour atteindre le baétyl.
+Les mécanimistes l’adorent comme un idole, et ils le protégeront à tout prix. Vous devrez trouver un moyen de passer à travers leur garde pour atteindre le bétyle.
 
 Croyez-vous pouvoir accomplir cette tâche ?
   </string>
@@ -4527,9 +4527,9 @@ Je le crois.
 Je dois y réfléchir.
   </string>
   <string Context="Conversation Otho.Bethesda1.Text" ID="Good, =factionaddress:Barathrumites=. Speak to {{m|Q Girl}} in the workshop. She'll encode her instructions for the baetyl onto a copy of the disk.&#10;&#10;There's one more thing. The baetyl is located beneath the ancient cryobarrios of the Eaters. Time has worked to erode the mechanisms that contain their cryogenic mist. That freezing vapor billows out of the chambers freely now, cooling the entire cavern. You will want to procure warm clothing to protect =player.reflexive=.&#10;&#10;The spoils of the Mechanimists are yours to keep. Remember, =factionaddress:Barathrumites=, Barathrum will look kindly upon your service.">
-Bien, =factionaddress:Barathrumites=. Allez voir {{m|Q Girl}} dans l’atelier. Elle encodera ses instructions destinées au baétyl sur une copie du disque.
+Bien, =factionaddress:Barathrumites=. Allez voir {{m|Q Girl}} dans l’atelier. Elle encodera ses instructions destinées au bétyle sur une copie du disque.
 
-Encore une chose. Le baétyl se trouve sous les antiques cryobarrios des Dévoreurs. Le temps a rongé les mécanismes qui contenaient leur brume cryogénique. Cette vapeur glaciale s’échappe maintenant librement des salles et refroidit toute la caverne. Procurez-vous des vêtements chauds afin de protéger =player.reflexive=.
+Encore une chose. Le bétyle se trouve sous les antiques cryobarrios des Dévoreurs. Le temps a rongé les mécanismes qui contenaient leur brume cryogénique. Cette vapeur glaciale s’échappe maintenant librement des salles et refroidit toute la caverne. Procurez-vous des vêtements chauds afin de protéger =player.reflexive=.
 
 Le butin des Mécanimistes vous appartient. Souvenez-vous, =factionaddress:Barathrumites= : Barathrum saura apprécier vos services.
   </string>
@@ -4827,7 +4827,7 @@ Vous aimez mes lunettes ?
 Il y a sûrement une centaine de gadgets ici. Qu’est-ce que vous travaillez sur ?
   </string>
   <string Context="Conversation Q Girl.Start3.DiskChoice.Text" ID="Otho informs me that you have a method for decoding the signal. Can you encode your instructions for the baetyl onto this disk?">
-Otho m’a dit que vous aviez une méthode pour décoder le signal. Pouvez-vous encoder vos instructions pour le baetyl sur ce disque ?
+Otho m’a dit que vous aviez une méthode pour décoder le signal. Pouvez-vous encoder vos instructions pour le bétyle sur ce disque ?
   </string>
   <string Context="Conversation Q Girl.Start3.EndChoice.Text" ID="Live and drink, tinker.">
 Vis et bois, bricoleur.
@@ -5284,7 +5284,7 @@ Tu travailles dans une cuisine.
 Vis et bois, le mélangeur de nourriture.
   </string>
   <string Context="Conversation Dardi.Bethesda.Text" ID="Yes! I have braved its wharf in the past, to gather precious convalessence for my experiments.&#10;&#10;Are you going? Dress warmly and mind the trolls.">
-Oui ! J’ai bravé son quai dans le passé pour obtenir de précieuses convalessences pour mes expériences.
+Oui ! J’ai bravé son quai dans le passé pour obtenir de la précieuse convalessence pour mes expériences.
 
 Tu vas y aller ? Habille-toi chaudement et fais attention aux trolls.
   </string>
@@ -5578,7 +5578,7 @@ Pourriez-vous me parler des autres Barathrumites ?
 Êtes-vous un tinker des liquides ?
   </string>
   <string Context="Conversation Hortensa.Bethesda.Text" ID="There are pools of convalessence there. You see, when cryogenic mist condenses, it forms a cool, luminous liquid that's restorative if you're able to bathe in it.&#10;&#10;Oh! And in one of the ruined wards, the Alchemist keeps their shop. Who's the Alchemist, you ask? A sort of enigmatic figure -- amateur liquid-tinker, poet, merchant. Their methods aren't scientific, but they are useful if you're seeking a specific kind of liquid. Just be careful around them, =name=.">
-Il y a des bassins de convalescence là-bas. Vous voyez, quand le brouillard cryogénique se condense, il forme un liquide frais et lumineux qui est restaurateur si vous pouvez vous y baigner. Oh ! Et dans l’une des paroisses ruinées, l’alchimiste garde son atelier. Qui est l’alchimiste, vous demandez-vous ? Une sorte de figure énigmatique : un tinker des liquides amateur, un poète, un marchand. Leurs méthodes ne sont pas scientifiques, mais elles sont utiles si vous cherchez un type spécifique de liquide. Soyez prudent autour d’eux, =name=.
+Il y a des bassins de convalessence là-bas. Vous voyez, quand le brouillard cryogénique se condense, il forme un liquide frais et lumineux qui est restaurateur si vous pouvez vous y baigner. Oh ! Et dans l’une des paroisses ruinées, l’alchimiste garde son atelier. Qui est l’alchimiste, vous demandez-vous ? Une sorte de figure énigmatique : un tinker des liquides amateur, un poète, un marchand. Leurs méthodes ne sont pas scientifiques, mais elles sont utiles si vous cherchez un type spécifique de liquide. Soyez prudent autour d’eux, =name=.
   </string>
   <string Context="Conversation Hortensa.Bethesda.OmonporchChoice.Text" ID="What do you know about Omonporch and the self-appointed Earl?">
 Que savez-vous d’Omonporch et de ce comte qui s’est autoproclamé ?
@@ -6623,7 +6623,7 @@ Quoi ?
 Vis et bois, mon ami.
   </string>
   <string Context="Conversation Neek.Bethesda.Text" ID="It's sort of like this. You go to the baetyl. You talk to it and you say, &quot;Look, where is every beaded bracelet in the jungle? Where is every beaded bracelet in the watervine marsh? Where is every beaded bracelet in the River Svy?&quot;&#10;&#10;Then it tells you and you go get the bracelets.">
-C’est comme ceci. Vous allez au baetyl. Vous lui parlez et vous lui dites : "Regardez, où sont tous les bracelets à perles dans la jungle ? Où sont tous les bracelets à perles dans le marais de la vigne d’eau ? Où sont tous les bracelets à perles dans la rivière Svy ?" Puis il vous dit et vous allez chercher les bracelets.
+C’est comme ceci. Vous allez au bétyle. Vous lui parlez et vous lui dites : "Regardez, où sont tous les bracelets à perles dans la jungle ? Où sont tous les bracelets à perles dans le marais de la vigne d’eau ? Où sont tous les bracelets à perles dans la rivière Svy ?" Puis il vous dit et vous allez chercher les bracelets.
   </string>
   <string Context="Conversation Neek.Bethesda.EndChoice.Text" ID="Live and drink, friend.">
 Vis et bois, mon ami.
@@ -6900,7 +6900,7 @@ Vis et bois, Mafeo.
   <string Context="Conversation Mafeo.WhatWares.Text" ID="Oh, I sell whatever sundries that meet my standards of quality, with some measure of curation. I try to ensure that my shelves carry a bit of many things, but you can count on finding more than enough ammunition and a few recoilers that can lead you back here in difficult times.&#10;&#10;If you have anything in need of identification or repair, I can take care of that for you for a few drams as well.">
 Oh, je vends toutes sortes de trésors qui répondent à mes standards de qualité, avec une certaine sélection. J’essaie de m’assurer que mes étagères portent beaucoup de choses, mais vous pouvez compter sur des munitions en abondance et quelques recoilers qui vous ramèneront ici en cas de besoin.
 
-Si vous avez besoin d’une identification ou d’une réparation, je peux m’en occuper pour quelques drames.
+Si vous avez besoin d’une identification ou d’une réparation, je peux m’en occuper pour quelques drams.
   </string>
   <string Context="Conversation Mafeo.WhatWares.EndChoice.Text" ID="Live and drink, Mafeo.">
 Vis et bois, Mafeo.
@@ -6935,7 +6935,7 @@ Pour préparer, =player.formalAddressTerm=. Barathrum nous a envoyés ici après
 Vis et bois, mon ami.
   </string>
   <string Context="Conversation BethesdaBaetyl.Start.Text" ID="[The Baetyl emits an almost subliminal glow.]">
-[Le Baetyl émet une lueur presque subliminale.]
+[Le bétyle émet une lueur presque subliminale.]
   </string>
   <string Context="Conversation BethesdaBaetyl.Start.EndChoice.Text" ID="[Insert Disk]">
 [Insérez le disque]
@@ -7398,7 +7398,7 @@ Où placer les composants une fois assemblés ?
 J’ai une autre question à vous poser.
   </string>
   <string Context="Conversation PaxKlanq2.Soup.Text" ID="Primordial soup 20 drams. Act as Creature circulatory liquid. Catalyzed and boom! Animating substance. Electromagnets induce sinusoidal flow.">
-La soupe primordiale, 20 drames. Elle sert de liquide circulatoire à la créature. Catalysée, et boom ! C’est une substance animatrice. Les électromagnétiques induisent un flux sinusoïdal.
+La soupe primordiale, 20 drams. Elle sert de liquide circulatoire à la créature. Catalysée, et boom ! C’est une substance animatrice. Les électromagnétiques induisent un flux sinusoïdal.
   </string>
   <string Context="Conversation PaxKlanq2.Body.Text" ID="Body of creature friend to form Creature after. Must follow you and be experience. No worry, friend not consumed in creation.">
 Le corps de ton ami créature te suit et te donne de l’expérience. Ne t’inquiète pas, ton ami ne disparaît pas dans la création.
@@ -7452,7 +7452,7 @@ Une créature vous suit comme un ami. Elle peut entrer dans la créature et pren
 La créature est grande, elle ne peut porter que des équipements géants, comme le kraken ou le saltback.
   </string>
   <string Context="Conversation PaxKlanq2.Damage.Text" ID="Prickles install reshaping nook in Court of Sultans at Omonporch. There, respackle Creature with one dram of sunslag. Or recall creature if lost.">
-Les épingles installent un coin de remodelage à la Cour des Sultans à Omonporch. Là, respackle la créature avec un verre de coups de soleil. Ou rappelez-la si elle est perdue.
+Les épingles installent un coin de remodelage à la Cour des Sultans à Omonporch. Là, respackle la créature avec un dram de scorie solaire. Ou rappelez-la si elle est perdue.
   </string>
   <string Context="Conversation PaxKlanq2.Spindle.Text" ID="Yes! But before then, can walk around with creature. Talk, fight, sleep... the normal. Friend.">
 Oui ! Mais avant cela, tu peux te promener avec la créature. Parler, combattre, dormir… la routine. Ami.
@@ -12341,7 +12341,7 @@ Voyage en toute sécurité.
 Au revoir.
   </string>
   <string Context="Conversation ImperialBiographer.Start3.Text" ID=".....oh... oh? Peace to all who canter in the House of the Coiled Lamb.">
-Paix à tous ceux qui canteront dans la maison de l’agneau enroulé.
+.....oh... oh ? Paix à tous ceux qui caracolent dans la Maison de l’Agneau enroulé.
   </string>
   <string Context="Conversation ImperialBiographer.Start3.BiographerWho.Text" ID="Who are you?">
 - Qui êtes-vous ?
@@ -12368,7 +12368,7 @@ Le sultanat est dissous. Resheph ne règne plus.
 
 Le sultanat a disparu ? Des nouvelles auraient dû m’atteindre.... quelqu’un aurait dû me le dire....
 
-Oh... malheureux, doux ami. Tu as trop longtemps canteré en dehors de la Maison de l’Agneau enroulé, et maintenant tu es doux.
+Oh... malheureux, doux ami. Tu as trop longtemps caracolé en dehors de la Maison de l’Agneau enroulé, et maintenant tu es doux.
   </string>
   <string Context="Conversation ImperialBiographer.Mark.Text" ID="{{emote|Herododicus pauses.}}&#10;&#10;I do. It's... it's... I am required to know the Mark of Death. Otherwise, I wouldn't know when the Coiled Lamb was dea... is no long... when... if he bore the Mark.&#10;&#10;.....oh... Is this... is this a test? Do *you* know the Mark?">
 {{emote|Herododicus marque une pause.}}
@@ -12480,7 +12480,7 @@ Je commence à vérifier les annales du Monde mince...
   <string Context="Conversation ImperialBiographer.DoThat7.Text" ID="Cross-check complete. Your narrative is compiled. Now to engrave it.&#10;&#10;Peace.... peace to all who canter in the House of the Coiled Lamb.">
 La vérification est terminée. Votre récit est compilé. Il est maintenant temps de le graver.
 
-Paix... paix à tous ceux qui chantent dans la maison des Enroulés.
+Paix... paix à tous ceux qui caracolent dans la Maison de l’Agneau enroulé.
   </string>
   <string Context="Conversation ImperialBiographer.DoThat7.EndChoice.Text" ID="Peace, biographer.">
 Paix, biographe.
@@ -12510,7 +12510,7 @@ Je commence à vérifier les annales du Monde mince...
   <string Context="Conversation ImperialBiographer.DoThat7Resheph.Text" ID="Cross-check complete. Your narrative is compiled, Moloch. Now to go engrave it.&#10;&#10;Peace.... peace to all who canter in the House of the Coiled... in Your House, Moloch.">
 La vérification est terminée. Votre récit est compilé, Moloch. Il est maintenant temps de le graver.
 
-Paix... paix à tous ceux qui chantent dans la maison des Enroulés, dans votre maison, Moloch.
+Paix... paix à tous ceux qui caracolent dans la Maison de l’Agneau... dans Votre Maison, Moloch.
   </string>
   <string Context="Conversation ImperialBiographer.DoThat7Resheph.EndChoice.Text" ID="Peace, biographer.">
 Paix, biographe.
@@ -12518,7 +12518,7 @@ Paix, biographe.
   <string Context="Conversation ImperialBiographer.Unfinished.Text" ID="'Tis a saying among the stonemasons, &quot;Never finish a job too early.&quot; By the decretum of Sagittar, old as it is, they have until the Coiled Lamb is... is decom-.. passed... decompassed.... dead, deadlike... to complete their work on the Tomb.&#10;&#10;Bless the Coiled Lamb, peace to those who canter in his house, and let us pray the day never comes!">
 "Il y a un dicton parmi les tailleurs de pierres : "Ne termine jamais un travail trop tôt". Par le décret de Sagittaire, aussi vieux soit-il, ils ont jusqu’à ce que l’Agneau enroulé soit... soit décomposé... mort, mortel... pour terminer leur travail sur la tombe.
 
-Bénissez l’Agneau enroulé, paix à ceux qui chevauchent dans sa demeure, et que nous priions que ce jour n’arrive jamais !"
+Bénissez l’Agneau enroulé, paix à ceux qui caracolent dans sa demeure, et que nous priions que ce jour n’arrive jamais !"
   </string>
   <string Context="Conversation ImperialBiographer.Unfinished.SultanGoneChoice.Text" ID="But Resheph is dead. The sultanate is dissolved.">
 Mais Resheph est mort. Le sultanat est dissous.
@@ -13120,7 +13120,7 @@ Je veux vous demander autre chose.
 Vous régnez sans elle, sans Moloch à Makkum.
   </string>
   <string Context="Conversation Thah.Start.Text" ID="Ah, a stranger. Welcome to the hydropon. I am Thah.">
-Ah, un étranger. Bienvenue dans l’hydropon. Je suis Thah.
+Ah, un étranger. Bienvenue à l’Hydropon. Je suis Thah.
   </string>
   <string Context="Conversation Thah.Start.Greet.Text" ID="Moon and Sun, Thah. I am =name=.">
 La Lune et le Soleil, Thah. =name=.
@@ -13141,7 +13141,7 @@ Bienvenue, =name=. Pardonnez l’austérité de notre berceau. Vous pouvez dîne
 Vous n’avez pas l’air de vous plaire dans vos logements.
   </string>
   <string Context="Conversation Thah.SlynthWhat.Text" ID="We are called slynth, a people grown one by one from a hydroponic cradle containing a cutting of water lily and empowered by sunslag. We are but a handful of generations old, and kept no written history until I was grown, ah, some number of decades ago.">
-On nous appelle slynth, un peuple cultivé un par un à partir d’un berceau hydroponique contenant une coupe de lys d’eau et alimenté par le coup de soleil. Nous ne sommes que quelques générations et n’avons pas gardé d’histoire écrite jusqu’à ce que je sois devenu grand, ah, il y a quelques décennies.
+On nous appelle slynth, un peuple cultivé un par un à partir d’un berceau hydroponique contenant une coupe de lys d’eau et alimenté par la scorie solaire. Nous ne sommes que quelques générations et n’avons pas gardé d’histoire écrite jusqu’à ce que je sois devenu grand, ah, il y a quelques décennies.
   </string>
   <string Context="Conversation Thah.HowAreThings.Text" ID="Well enough. We drink the sun's rays, eat what we scavenge, rest under the shell, and it is. Enough.&#10;&#10;I read and tinker. Some hunt. Others tend the cradle. Each day is like the next. Every so often, someone leaves.&#10;&#10;We, ah, rarely hear from them thereafter. I hope they are all well.">
 On boit les rayons du soleil, on mange ce qu’on dépouille, on se repose sous la coquille, et c’est assez. J’ai lu et je me suis fait des trucs. Certains chassent, d’autres gardent le berceau. Chaque jour est comme l’autre. Chaque fois, quelqu’un part. On en entend rarement parler après. J’espère qu’ils vont tous bien.
@@ -13150,7 +13150,7 @@ On boit les rayons du soleil, on mange ce qu’on dépouille, on se repose sous 
 Vous ne semblez pas content du statu quo.
   </string>
   <string Context="Conversation Thah.Resentment.Text" ID="To be wholly honest, =name=, I grow frustrated.&#10;&#10;We are a young species, grown one by one in yonder sun-touched cradle. Over years, we have increased, but not, ah, not. Not grown.&#10;&#10;Look around you. You see it, yes? This hydropon is no settlement.">
-Pour être honnête, =name=, je commence à en avoir marre. Nous sommes une espèce jeune, nés un par un dans ce berceau illuminé par le soleil. Avec le temps, nous avons grandi, mais pas vraiment. Pas comme on le devrait. Regardez autour de vous. Vous voyez ça, hein ? Ce hydropon n’est pas un village.
+Pour être honnête, =name=, je commence à en avoir marre. Nous sommes une espèce jeune, nés un par un dans ce berceau illuminé par le soleil. Avec le temps, nous avons grandi, mais pas vraiment. Pas comme on le devrait. Regardez autour de vous. Vous voyez ça, hein ? Cet hydropon n’est pas un village.
   </string>
   <string Context="Conversation Thah.Resentment.HelpingChoice.Text" ID="How can I help?">
 Comment puis-je vous aider ?
@@ -13370,51 +13370,51 @@ Carillonner joyeusement.
 Que le sort vous fasse du bien.
   </string>
   <string Context="Conversation Thah.SlynthResolution.Text" ID="Ah, one last little thing, =name=. About your reward... it's not quite finished, but now I know just what it needs.&#10;&#10;Please return to the hydropon after my kin have safely reached their new home and I will give it to you. I will not leave the cradle.">
-Ah, une dernière petite chose, =name=. Je n’ai pas encore tout fini, mais maintenant je sais exactement ce qu’il me manque. Retournez à l’hydropone après que mes proches aient atteint leur nouvelle maison, et je vous le donnerai. Je ne quitterai pas le berceau.
+Ah, une dernière petite chose, =name=. Je n’ai pas encore tout fini, mais maintenant je sais exactement ce qu’il me manque. Retournez à l’Hydropon après que mes proches aient atteint leur nouvelle maison, et je vous le donnerai. Je ne quitterai pas le berceau.
   </string>
   <string Context="Conversation Thah.SlynthResolution.EndChoice.Text" ID="I will. Live and drink.">
 Je le ferai. Vivez et buvez.
   </string>
   <string Context="Conversation Thah.SlynthLeave" ID="Yes, I've decided to stay. It's not that, ah, it's not that I wouldn't enjoy a life of farming. But the thought of leaving the cradle after decades of watching it... I couldn't.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-Oui, j’ai décidé de rester. Ce n’est pas que... ce n’est pas que je ne voudrais pas vivre une vie de culture. Mais l’idée de quitter le berceau après des décennies de le regarder... je ne le pouvais pas. L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
+Oui, j’ai décidé de rester. Ce n’est pas que... ce n’est pas que je ne voudrais pas vivre une vie de culture. Mais l’idée de quitter le berceau après des décennies de le regarder... je ne le pouvais pas. L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.2" ID="Yes, I've stayed. I don't, ah, resent that my kin have found succor in the embrace of faith, but I don't know how to walk that path myself. Someone needs to watch over the hydropon, besides.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-Oui, je suis resté. Je ne ressens pas de colère que ma famille ait trouvé le secours dans l’embrasse de la foi, mais je ne sais pas comment marcher sur ce chemin moi-même. Quelqu’un doit veiller sur l’hydropone, de toute façon. L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
+Oui, je suis resté. Je ne ressens pas de colère que ma famille ait trouvé le secours dans l’embrasse de la foi, mais je ne sais pas comment marcher sur ce chemin moi-même. Quelqu’un doit veiller sur l’Hydropon, de toute façon. L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.3" ID="Yes, I've stayed. I'd love to see the vaunted halls and, ah, bathe in the light of brilliant minds, but when I think about the journey my roots lock up. I feel, ah, unready. Someone must watch over the cradle, besides.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-Oui, je suis resté. J’aimerais voir les salles et me baigner à la lumière de l’esprit brillant, mais quand je pense au voyage, mes racines se ferment. Je ne suis pas prête, il faut surveiller le berceau, en plus. L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
+Oui, je suis resté. J’aimerais voir les salles et me baigner à la lumière de l’esprit brillant, mais quand je pense au voyage, mes racines se ferment. Je ne suis pas prête, il faut surveiller le berceau, en plus. L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.4" ID="Yes, I've decided to stay. It's not that, ah, it's not that I wouldn't enjoy sharing knowledge with the mayor of our new home. But the thought of leaving the cradle after decades of watching it... I couldn't.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-Oui, j’ai décidé de rester. Ce n’est pas que... ce n’est pas que je ne voudrais pas partager mes connaissances avec le maire de notre nouvelle maison. Mais l’idée de quitter le berceau après des décennies de le regarder... je ne le pouvais pas. L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
+Oui, j’ai décidé de rester. Ce n’est pas que... ce n’est pas que je ne voudrais pas partager mes connaissances avec le maire de notre nouvelle maison. Mais l’idée de quitter le berceau après des décennies de le regarder... je ne le pouvais pas. L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.5" ID="Yes, I've stayed. As fascinated as I would be to examine the statuary and bas-reliefs, my favorite mode of, ah, interaction with history is through the written word. Someone must watch over the cradle, besides.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-Oui, je suis resté. Aussi fasciné que j’ai été d’examiner les statues et les bas-reliefs, mon mode préféré d’interaction avec l’histoire est par le mot écrit. Quelqu’un doit veiller sur le berceau, de toute façon. L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
+Oui, je suis resté. Aussi fasciné que j’ai été d’examiner les statues et les bas-reliefs, mon mode préféré d’interaction avec l’histoire est par le mot écrit. Quelqu’un doit veiller sur le berceau, de toute façon. L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.6" ID="Yes, I've decided to stay. The Tomb sounds, ah, cozy, but I cannot fathom making such a macabre place my home. Someone must look over the cradle, besides.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-Oui, j’ai décidé de rester. Le Tombeau semble, ah, confortable, mais je ne peux pas imaginer en faire mon foyer. Il faut surveiller le berceau, en plus. L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
+Oui, j’ai décidé de rester. Le Tombeau semble, ah, confortable, mais je ne peux pas imaginer en faire mon foyer. Il faut surveiller le berceau, en plus. L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.7" ID="Yes, I've stayed. If I am entirely honest, the idea of a life on the road sounds, ah... unpleasant. To me, personally. I have grown accustomed to a life of collection, curation, and study that I don't care to abandon for adventure. Someone must stay to watch over the cradle, besides.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-Oui, j’ai resté. Si je suis totalement honnête, l’idée d’une vie sur la route semble, ah... désagréable pour moi personnellement. J’ai pris l’habitude d’une vie de collection, de curation et d’étude que je ne veux pas abandonner pour l’aventure. Quelqu’un doit rester pour veiller sur le berceau, de toute façon. L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
+Oui, j’ai resté. Si je suis totalement honnête, l’idée d’une vie sur la route semble, ah... désagréable pour moi personnellement. J’ai pris l’habitude d’une vie de collection, de curation et d’étude que je ne veux pas abandonner pour l’aventure. Quelqu’un doit rester pour veiller sur le berceau, de toute façon. L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.8" ID="Yes, I've decided to stay. I don't disbelieve that the Yd Freehold is as safe as you say, but the fears instilled in me when I first learned to read as a fresh sprout haunt me even now. Perhaps in time I will visit, but in the meantime I can look after the cradle, as someone ought to do.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 Oui, j’ai décidé de rester. Je ne doute pas que la maison soit aussi sûre que vous le dites, mais les peurs que j’ai eues quand j’ai appris à lire comme un germe frais me hantent encore maintenant. Peut-être, un jour, je visiterai, mais en attendant, je peux veiller sur le berceau, comme quelqu’un devrait le faire.
 
-L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
+L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.9" ID="Yes, I've decided to stay. The flower fields sound beautiful, and no doubt there is much to learn from the hindren. But the thought of leaving the cradle after decades of watching it... I couldn't.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 Oui, j’ai décidé de rester. Les champs de fleurs sont magnifiques et il y a sans doute beaucoup à apprendre des hindrens, mais la pensée de quitter le berceau après des décennies de le regarder... je ne le pouvais pas.
 
-L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
+L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.10" ID="Yes, I, ah, I remain.&#10;&#10;I badly wish to taste of Chavvah's secrets, but the wonder I feel for such an entity is eclipsed only by the terror of such an experience. I cling to an excuse that the hydropon must be watched and wait. Perhaps someday I will shed that excuse's film and step free.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-Oui, je reste. J’aimerais vraiment goûter aux secrets de Chavvah, mais l’émerveillement que je ressens face à une telle entité est éclipsé seulement par la terreur de telle une expérience. Je me raccroche à l’excuse que l’hydropone doit être veillé et attendu. Peut-être un jour je perdrai le film de cette excuse et me libérerai.
+Oui, je reste. J’aimerais vraiment goûter aux secrets de Chavvah, mais l’émerveillement que je ressens face à une telle entité est éclipsé seulement par la terreur de telle une expérience. Je me raccroche à l’excuse que l’Hydropon doit être veillé et attendu. Peut-être un jour je perdrai le film de cette excuse et me libérerai.
 
-L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
+L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.11" ID="Yes, I've decided to stay. I'm sure =village.name= is a good home for my kin, but I have no particular loathing for =village.profane= and even less reverence for =village.sacred=. Someone must look over the cradle, besides.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 Oui, j’ai décidé de rester. =village.name= est un bon foyer pour ma famille, mais je n’ai pas de haine particulière pour =village.profane= et encore moins de respect pour =village.sacred=. Quelqu’un doit veiller sur le berceau, de toute façon.
 
-L’hydropone est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
+L’Hydropon est encore moins un village maintenant, mais vous pouvez vous reposer ici quand vous le voulez.
   </string>
   <string Context="Conversation Thah.SlynthLeave.EndChoice.Text" ID="Moon and Sun, Thah.">
 La Lune et le Soleil, Thah.
@@ -13537,13 +13537,13 @@ Je vous salue, =player.formalAddressTerm=.
 - Qui êtes-vous ?
   </string>
   <string Context="Conversation SlynthWanderer.Who.Text" ID="I am of slynth, a people grown by hydropon.">
-Je suis de la slynth, un peuple cultivé par l’hydropone.
+Je suis de la slynth, un peuple cultivé par hydropon.
   </string>
   <string Context="Conversation SlynthWanderer.Who.SlynthChoice.Text" ID="What are slynth?">
 Ce sont des slynth ?
   </string>
   <string Context="Conversation SlynthWanderer.Who.HydroponChoice.Text" ID="What is a hydropon?">
-Qu’est-ce qu’un hydropone ?
+Qu’est-ce qu’un hydropon ?
   </string>
   <string Context="Conversation SlynthWanderer.Who.Iseebye.Text" ID="I see. Live and drink.">
 Je vois, vivez et buvez.
@@ -13552,13 +13552,13 @@ Je vois, vivez et buvez.
 Que vois-tu ? Des jambes, une crête lumineuse, des plantes qui poussent dans le soleil et des frères et sœurs.
   </string>
   <string Context="Conversation SlynthWanderer.Slynth.HydroponChoice.Text" ID="What is a hydropon?">
-Qu’est-ce qu’un hydropone ?
+Qu’est-ce qu’un hydropon ?
   </string>
   <string Context="Conversation SlynthWanderer.Hydropon.Text" ID="Cradle glaze in sun-melt. Plant stuff molded to man-shape.&#10;&#10;Within grow slynth. Only slynth, now.">
 Les berceaux sont recouverts de glace fondue par le soleil, les plantes sont façonnées en forme humaine, et à l’intérieur, les slynth grandissent. Seulement des slynth, maintenant.
   </string>
   <string Context="Conversation SlynthWanderer.Hydropon.LocationChoice.Text" ID="Where is the hydropon?">
-Où se trouve l’hydropone ?
+Où se trouve l’Hydropon ?
   </string>
   <string Context="Conversation SlynthWanderer.Hydropon.SlynthChoice.Text" ID="What are slynth?">
 Qu’est-ce que sont les slynth ?

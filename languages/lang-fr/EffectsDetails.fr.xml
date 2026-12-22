@@ -96,25 +96,25 @@
         <switch Name="TongueRotting">
             <case Value="true">
                 <p>La langue est en train de pourrir.</p>
-                <p>Il commence à saigner en mangeant ou en buvant.</p>
+                <p>Commence à saigner en mangeant ou en buvant.</p>
             </case>
             <default>
                 <p>La langue est pourrie.</p>
-                <p>Je ne peux pas parler.</p>
+                <p>Ne peut pas parler.</p>
             </default>
         </switch>
     </template>
   <template ID="Effect.GlotrotOnset.Details">
-        <p>La gorge est douloureuse et la langue enflammée.</p>
+        <p>La gorge est douloureuse et la langue gonflée.</p>
     </template>
   <template ID="Effect.Inspired.Details">
         <p>La prochaine fois que vous cuisinez un repas en choisissant des ingrédients, vous avez le choix entre trois effets générés dynamiquement à appliquer. Vous créez une recette pour l’effet choisi.</p>
     </template>
   <template ID="Effect.Ironshank.Details">
-        <p>Les os de la jambe se fondent aux articulations.</p>
+        <p>Les os de la jambe se soudent aux articulations.</p>
         <p><stat Name="MoveSpeedChange" Filters="signed"/> Vitesse de déplacement</p>
         <p><stat Name="AVChange" Filters="signed"/> VA</p>
-        <p>Continuera à perdre la vitesse de mouvement et à gagner VA jusqu’à ce que la pénalité de vitesse de déplacement atteigne -80.</p>
+        <p>Continuera à perdre de la vitesse de déplacement et à gagner de la VA jusqu’à ce que la pénalité de vitesse de déplacement atteigne -80.</p>
     </template>
   <template ID="Effect.IronshankOnset.Details">
         <p>Les jambes font mal aux articulations.</p>
