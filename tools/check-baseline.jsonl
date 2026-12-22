@@ -27,10 +27,6 @@
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=MimicandMadpole]#1/page[]#3/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=NachamsRibbon]#1/page[]#1/text()"}
 {"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=VaamsLens]#1/page[]#1/text()"}
-{"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=BasePaxKlanq]#1/part[Name=Description]#1/@Short"}
-{"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=Dadogom]#1/part[Name=Description]#1/@Short"}
-{"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=Doyoba]#1/part[Name=Description]#1/@Short"}
-{"code": "N1", "file": "Creatures.fr.xml", "key": "objects/object[Name=Otho]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Furniture.fr.xml", "key": "objects/object[Name=Harp]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BaseNephilimLightCircle]#1/part[Name=RulesDescription]#1/@Text"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BlazeTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}

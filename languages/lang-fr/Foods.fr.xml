@@ -28,8 +28,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Raw Barkbiter Meat" Load="Merge">
-    <part Name="Render" DisplayName="{{r|viande crue de barkbiter}}"/>
-    <part Name="Description" Short="La chair crue de barkbiter est teintée de son propre sang versé."/>
+    <part Name="Render" DisplayName="{{r|viande crue de mordécorce}}"/>
+    <part Name="Description" Short="La chair crue de mordécorce est teintée de son propre sang versé."/>
     <part Name="Food" Message="Ça sentirait mieux salé."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -46,7 +46,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Raw Scorpiock Meat" Load="Merge">
-    <part Name="Render" DisplayName="{{r|viande crue de scorpion}}"/>
+    <part Name="Render" DisplayName="{{r|viande crue de scorpiock}}"/>
     <part Name="Description" Short="Le muscle des insectes est accumulé et plaqué sur des exobones cassées."/>
     <part Name="Food" Message="C’est acidulé."/>
     <xtagGrammar gender="f"/>
@@ -120,7 +120,7 @@
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="Voider Gland" Load="Merge">
-    <part Name="Render" DisplayName="{{B|glande vide}}"/>
+    <part Name="Render" DisplayName="{{B|glande d’anéantisseur}}"/>
     <part Name="Food" Message="Ça fond dans ta bouche."/>
     <part Name="Description" Short="L’espace est réparti entre trois chambres de déplacement pour créer une pression négative autour de l’organe de délocalisation."/>
     <xtagGrammar gender="f" massNoun="false"/>
@@ -141,88 +141,88 @@
     <part Name="Food" Message="La glande éclate avec un pop et remplit ta bouche de son liquide nauséabond."/>
   </object>
   <object Name="FireBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{r|glande de barbe-de-flamme}}"/>
+    <part Name="Render" DisplayName="{{r|glande de barbe-flamme}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et brûle l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="ElderFireBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{R|glande de barbe-de-flamme âgée}}"/>
+    <part Name="Render" DisplayName="{{R|glande de barbe-flamme ancienne}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et brûle l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="IceBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{c|glande de barbe-de-givre}}"/>
+    <part Name="Render" DisplayName="{{c|glande de barbe-grésil}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et gèle l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="ElderIceBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{c|glande de barbe-de-givre âgée}}"/>
+    <part Name="Render" DisplayName="{{c|glande de barbe-grésil ancienne}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et gèle l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="CorrosiveBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{g|glande de barbe-d’acide}}"/>
+    <part Name="Render" DisplayName="{{g|glande de barbe-aigre}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et pique l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="ElderCorrosiveBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{G|glande de barbe-d’acide âgée}}"/>
+    <part Name="Render" DisplayName="{{G|glande de barbe-aigre ancienne}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et pique l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="NormalityBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{y|glande de barbe-de-néant}}"/>
+    <part Name="Render" DisplayName="{{y|glande de barbe-néant}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et polarise l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="ElderNormalityBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|glande de barbe-de-néant âgée}}"/>
+    <part Name="Render" DisplayName="{{Y|glande de barbe-néant ancienne}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et polarise l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="PoisonBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{g|glande de barbe-de-bile}}"/>
+    <part Name="Render" DisplayName="{{g|glande de barbe-fiel}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et pique l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="ElderPoisonBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{G|glande de barbe-de-bile âgée}}"/>
+    <part Name="Render" DisplayName="{{G|glande de barbe-fiel ancienne}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et pique l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="SleepBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{w|glande de barbe-de-rêve}}"/>
+    <part Name="Render" DisplayName="{{w|glande de barbe-rêve}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et humidifie l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="ElderSleepBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{W|glande de barbe-de-rêve âgée}}"/>
+    <part Name="Render" DisplayName="{{W|glande de barbe-rêve ancienne}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et humidifie l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="StunBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{c|glande de barbe-morte}}"/>
+    <part Name="Render" DisplayName="{{c|glande de barbe-figée}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et immobilise l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="ElderStunBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{C|glande de barbe-morte âgée}}"/>
+    <part Name="Render" DisplayName="{{C|glande de barbe-figée ancienne}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et immobilise l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="ConfusionBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{b|glande de barbe-labyrinthe}}"/>
+    <part Name="Render" DisplayName="{{b|glande de barbe-dédale}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et brouille l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="ElderConfusionBreatherGland" Load="Merge">
-    <part Name="Render" DisplayName="{{B|glande de barbe-labyrinthe âgée}}"/>
+    <part Name="Render" DisplayName="{{B|glande de barbe-dédale ancienne}}"/>
     <part Name="Description" Short="La rosée aromatique humecte les replis dégonflés du tissu et brouille l’air alentour."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Yondercane" Load="Merge">
     <part Name="Render" DisplayName="{{W|yondercane}}"/>
-    <part Name="Description" Short="La tige cannelée du yonderbrush emplumé ploie vers un point lointain, comme flou à l’horizon."/>
+    <part Name="Description" Short="La tige cannelée d’une broussaille d’ailleurs emplumée ploie vers un point lointain, comme flou à l’horizon."/>
     <part Name="Food" Message="Ça a le goût de loin."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
@@ -291,7 +291,7 @@
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Lagroot Tuber" Load="Merge">
-    <part Name="Render" DisplayName="tubercule de lagroot"/>
+    <part Name="Render" DisplayName="tubercule de lagracine"/>
     <part Name="Description" Short="Des dendrites féculentes ont été arrachées à la terre et rasées."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
@@ -417,7 +417,7 @@
     <xtagGrammar gender="f" adjunctNoun="" massNoun="false"/>
   </object>
   <object Name="Salthopper Chip" Load="Merge">
-    <part Name="Render" DisplayName="copeau de sauterelle"/>
+    <part Name="Render" DisplayName="copeau de sauterelle des sels"/>
     <part Name="Description" Short="La chitine a été rasée sur le flanc exosquelettique d’une sauterelle des sels capturée, puis battue à sec jusqu’à un craquant croustillant."/>
     <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" gender="m"/>
   </object>
@@ -437,7 +437,7 @@
     <xtagGrammar gender="f" adjunctNoun="" massNoun="false"/>
   </object>
   <object Name="Voider Gland Paste" Load="Merge">
-    <part Name="Render" DisplayName="{{B|pâte de glande vide}}"/>
+    <part Name="Render" DisplayName="{{B|pâte de glande d’anéantisseur}}"/>
     <part Name="Description" Short="Des arciformes de dérivation d’air ont été broyées dans un mortier, mijotées dans la saumure et figées."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
@@ -468,7 +468,7 @@
   </object>
   <object Name="Mashed Lag" Load="Merge">
     <part Name="Render" DisplayName="{{W|lag écrasé}}"/>
-    <part Name="Description" Short="Le tubercule de lagroot épluché a été écrasé, salé et mis en pot."/>
+    <part Name="Description" Short="Le tubercule de lagracine épluché a été écrasé, salé et mis en pot."/>
     <xtagGrammar gender="m" massNoun="true"/>
   </object>
   <object Name="Sun-Dried Banana" Load="Merge">
@@ -527,7 +527,7 @@
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Barkbiter Jerky" Load="Merge">
-    <part Name="Render" DisplayName="{{W|viande de barkbiter séchée}}"/>
+    <part Name="Render" DisplayName="{{W|viande de mordécorce séchée}}"/>
     <part Name="Description" Short="La chair d’ours était coupée en bandes nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
@@ -547,8 +547,8 @@
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Croc Jerky" Load="Merge">
-    <part Name="Render" DisplayName="{{g|viande de croc séchée}}"/>
-    <part Name="Description" Short="La viande de croc était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Render" DisplayName="{{g|viande de croco séchée}}"/>
+    <part Name="Description" Short="La viande de croco était coupée en bandes nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Crab Jerky" Load="Merge">
@@ -572,8 +572,8 @@
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Scorpiock Jerky" Load="Merge">
-    <part Name="Render" DisplayName="{{W|viande de scorpion séchée}}"/>
-    <part Name="Description" Short="La viande de scorpion écrasée était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Render" DisplayName="{{W|viande de scorpiock séchée}}"/>
+    <part Name="Description" Short="La viande de scorpiock écrasée était coupée en bandes nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Fish Jerky" Load="Merge">
@@ -585,82 +585,82 @@
     <part Name="Description" Short="Des tissus humides de brume ont été broyés dans un mortier, mijotés dans la saumure et figés."/>
   </object>
   <object Name="FireBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{r|pâte de glande de barbe-de-flamme}}"/>
+    <part Name="Render" DisplayName="{{r|pâte de glande de barbe-flamme}}"/>
     <part Name="Description" Short="Le tissu brûlé a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderFireBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{R|pâte de glande de barbe-de-flamme concentrée}}"/>
+    <part Name="Render" DisplayName="{{R|pâte de glande de barbe-flamme concentrée}}"/>
     <part Name="Description" Short="Le tissu brûlé a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="IceBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{c|pâte de glande de barbe-de-givre}}"/>
+    <part Name="Render" DisplayName="{{c|pâte de glande de barbe-grésil}}"/>
     <part Name="Description" Short="Le tissu givré a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderIceBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{c|pâte de glande de barbe-de-givre concentrée}}"/>
+    <part Name="Render" DisplayName="{{c|pâte de glande de barbe-grésil concentrée}}"/>
     <part Name="Description" Short="Le tissu givré a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="CorrosiveBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{g|pâte de glande de barbe-d’acide}}"/>
+    <part Name="Render" DisplayName="{{g|pâte de glande de barbe-aigre}}"/>
     <part Name="Description" Short="Le tissu acide a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderCorrosiveBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{G|pâte de glande de barbe-d’acide concentrée}}"/>
+    <part Name="Render" DisplayName="{{G|pâte de glande de barbe-aigre concentrée}}"/>
     <part Name="Description" Short="Le tissu acide a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="NormalityBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{y|pâte de glande de barbe-de-néant}}"/>
+    <part Name="Render" DisplayName="{{y|pâte de glande de barbe-néant}}"/>
     <part Name="Description" Short="Le tissu hexagonal a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderNormalityBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|pâte de glande de barbe-de-néant concentrée}}"/>
+    <part Name="Render" DisplayName="{{Y|pâte de glande de barbe-néant concentrée}}"/>
     <part Name="Description" Short="Le tissu hexagonal a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="PoisonBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{g|pâte de glande de barbe-de-bile}}"/>
+    <part Name="Render" DisplayName="{{g|pâte de glande de barbe-fiel}}"/>
     <part Name="Description" Short="Le tissu toxique a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderPoisonBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{G|pâte de glande de barbe-de-bile concentrée}}"/>
+    <part Name="Render" DisplayName="{{G|pâte de glande de barbe-fiel concentrée}}"/>
     <part Name="Description" Short="Le tissu toxique a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="SleepBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{w|pâte de glande de barbe-de-rêve}}"/>
+    <part Name="Render" DisplayName="{{w|pâte de glande de barbe-rêve}}"/>
     <part Name="Description" Short="Le tissu dégonflé a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderSleepBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{W|pâte de glande de barbe-de-rêve concentrée}}"/>
+    <part Name="Render" DisplayName="{{W|pâte de glande de barbe-rêve concentrée}}"/>
     <part Name="Description" Short="Le tissu dégonflé a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="StunBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{c|pâte de glande de barbe-morte}}"/>
+    <part Name="Render" DisplayName="{{c|pâte de glande de barbe-figée}}"/>
     <part Name="Description" Short="Le tissu immobile a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderStunBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{C|pâte de glande de barbe-morte concentrée}}"/>
+    <part Name="Render" DisplayName="{{C|pâte de glande de barbe-figée concentrée}}"/>
     <part Name="Description" Short="Le tissu immobile a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ConfusionBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{b|pâte de glande de barbe-labyrinthe}}"/>
+    <part Name="Render" DisplayName="{{b|pâte de glande de barbe-dédale}}"/>
     <part Name="Description" Short="Le tissu étrange a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderConfusionBreatherGlandPaste" Load="Merge">
-    <part Name="Render" DisplayName="{{B|pâte de glande de barbe-labyrinthe concentrée}}"/>
+    <part Name="Render" DisplayName="{{B|pâte de glande de barbe-dédale concentrée}}"/>
     <part Name="Description" Short="Le tissu étrange a été broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>

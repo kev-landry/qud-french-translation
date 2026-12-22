@@ -989,6 +989,77 @@ namespace LanguagesOfQudFrench
     }
 
     /// <summary>
+    /// The cherubim, whose spawners write the name, the description and the powers in the
+    /// code (<see cref="FrenchCherubs"/>). All are saved with the creature.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchCherubPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (Type spawner in new[] { typeof(CherubimSpawner), typeof(HexacherubimSpawner) })
+            {
+                MethodInfo spawn = AccessTools.Method(spawner, "HandleEvent", new[] { typeof(BeforeObjectCreatedEvent) });
+                if (spawn != null) yield return spawn;
+            }
+        }
+
+        public static void Postfix(IPart __instance, BeforeObjectCreatedEvent __0)
+        {
+            GameObject cherub = __0.ReplacementObject;
+            if (cherub == null || cherub.Render == null || !FrenchRoutes.Active) return;
+            string name = FrenchCherubs.Name(cherub.Render.DisplayName, word => FrenchRoutes.TranslateWord("cherub-caste", word));
+            // The game puts "hexacherub" in place of the English "cherub".
+            if (__instance is HexacherubimSpawner && name.StartsWith("chérubin", StringComparison.Ordinal)) name = "hexa" + name;
+            cherub.Render.DisplayName = name;
+            foreach (RulesDescription rules in cherub.GetPartsDescendedFrom<RulesDescription>())
+            {
+                if (rules.Text == null) continue;
+                string[] lines = rules.Text.Split('\n');
+                for (int i = 0; i < lines.Length; i++) lines[i] = FrenchRoutes.TranslateWord("cherub-power", lines[i]);
+                rules.Text = string.Join("\n", lines);
+            }
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Cherub", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The description of a cherub. The game's method takes the first word of the name for
+    /// the creature, and fails on a name of one word.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchCherubDescriptionPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo replace = AccessTools.Method(typeof(CherubimSpawner), "ReplaceDescription", new[] { typeof(GameObject), typeof(string), typeof(string) });
+            if (replace != null) yield return replace;
+        }
+
+        public static bool Prefix(GameObject __0, string __1)
+        {
+            string template = FrenchRoutes.TranslateWord("cherub-text", __1);
+            string skin = __0.GetxTag("TextFragments", "Skin");
+            if (template == __1 || string.IsNullOrEmpty(skin)) return true;
+            string kind = __0.HasTag("AlternateCreatureType")
+                ? FrenchRoutes.TranslateWord("cherub-kind", __0.GetTag("AlternateCreatureType"))
+                : FrenchCherubs.Kind(__0.Render.DisplayName);
+            __0.GetPart<Description>()._Short = FrenchCherubs.Describe(template, skin, kind,
+                __0.GetxTag("TextFragments", "PoeticFeatures"), FrenchGrammarData.Lexicon);
+            return false;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("CherubDescription", original, exception);
+        }
+    }
+
+    /// <summary>
     /// Places that the game recognizes by their displayed name. ZoneManager.SetActiveZone
     /// writes a journal entry the first time that the player enters a zone whose name holds
     /// "Asphalt Mines", and SpreadPax.Check completes a step of the quest of Pax Klanq in the

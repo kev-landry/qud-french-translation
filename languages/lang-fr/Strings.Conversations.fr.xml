@@ -4045,7 +4045,7 @@ Je peux réparer, recharger et identifier tout ce que vous avez ! Dans la limite
 Si vous avez un truc auquel vous ne comprenez goutte, donnez-le-moi.
   </string>
   <string Context="Conversation tinker.Start.Text.Text4" ID="You've got to respect a machine. Machines bite harder than any croc.">
-Une machine, ça se respecte. Les machines mordent plus fort que n’importe quel croc.
+Une machine, ça se respecte. Les machines mordent plus fort que n’importe quel croco.
   </string>
   <string Context="Conversation tinker.Start.Text.Text5" ID="You a maker?">
 Vous êtes du métier ?
@@ -4432,7 +4432,7 @@ N’approchez pas du foyer.
 Manteaux pour les mains à vendre ! Épargnez à vos doigts l’indignité d’un départ prématuré !
   </string>
   <string Context="Conversation glover.Start.Text.Text2" ID="Best protect your hands, =player.formalAddressTerm=. You don't know how much you need them until a madpole takes one.">
-Protégez donc vos mains, =player.formalAddressTerm=. On ne sait à quel point on en a besoin que quand un madpole en prend une.
+Protégez donc vos mains, =player.formalAddressTerm=. On ne sait à quel point on en a besoin que quand un têtard fou en prend une.
   </string>
   <string Context="Conversation glover.Start.Text.Text3" ID="Light gloves, heavy gloves, gauntlets. Don't let your hands go bare, =player.formalAddressTerm=.">
 Gants légers, gants lourds, gantelets. Ne laissez pas vos mains nues, =player.formalAddressTerm=.
@@ -4919,7 +4919,7 @@ Allez à la salle de l’ordinateur principal et sondez le schiste autour de Gri
 J’y vais tout de suite.
   </string>
   <string Context="Conversation Otho.BeginCallToArms.Text" ID="With the chrome key card I gave you, you now have access to our power grid. There are chain laser emplacements and force projectors across the enclave. Use Ereshkigal's reconnaissance to decide which defenses to enable. You can also broadcast an overclock command or activate Rodanis Y by interfacing with Ereshkigal.&#10;&#10;Be mindful of the amperage draw, though. If you overdraw the grid, you could cause brownouts.&#10;&#10;Act quickly, =name=! The Templar near us even as we speak.">
-Avec la carte-clé de chrome que je vous ai donnée, vous avez désormais accès à notre réseau électrique. Il y a des tourelles à laser à chaîne et des projecteurs de force dans toute l’enclave. Servez-vous de la reconnaissance d’Ereshkigal pour décider quelles défenses activer. En vous connectant à Ereshkigal, vous pouvez aussi diffuser un ordre de surcadençage ou activer Rodanis Y.
+Avec la carte-clé de chrome que je vous ai donnée, vous avez désormais accès à notre réseau électrique. Il y a des affûts de laser à chaîne et des projecteurs de force dans toute l’enclave. Servez-vous de la reconnaissance d’Ereshkigal pour décider quelles défenses activer. En vous connectant à Ereshkigal, vous pouvez aussi diffuser un ordre de surcadençage ou activer Rodanis Y.
 
 Mais surveillez l’ampérage. Si vous tirez trop sur le réseau, vous pourriez provoquer des baisses de tension.
 
@@ -4947,7 +4947,7 @@ Allez, vite ! Il me tarde d’être détrompé.
 J’y vais tout de suite.
   </string>
   <string Context="Conversation Otho.Start13.Text" ID="You can still activate our defenses, =name=. There are chain laser emplacements and force projectors across the enclave. Use Ereshkigal's reconnaissance to decide which defenses to enable. You can also broadcast an overclock command or activate Rodanis Y by interfacing with Ereshkigal.&#10;&#10;Be mindful of the amperage draw, though. If you overdraw the grid, you could cause brownouts.">
-Vous pouvez encore activer nos défenses, =name=. Il y a des tourelles à laser à chaîne et des projecteurs de force dans toute l’enclave. Servez-vous de la reconnaissance d’Ereshkigal pour décider quelles défenses activer. En vous connectant à Ereshkigal, vous pouvez aussi diffuser un ordre de surcadençage ou activer Rodanis Y.
+Vous pouvez encore activer nos défenses, =name=. Il y a des affûts de laser à chaîne et des projecteurs de force dans toute l’enclave. Servez-vous de la reconnaissance d’Ereshkigal pour décider quelles défenses activer. En vous connectant à Ereshkigal, vous pouvez aussi diffuser un ordre de surcadençage ou activer Rodanis Y.
 
 Mais surveillez l’ampérage. Si vous tirez trop sur le réseau, vous pourriez provoquer des baisses de tension.
   </string>
@@ -5082,7 +5082,7 @@ Employons le peu de temps précieux qui nous reste avant leur arrivée à prépa
 Que puis-je faire ?
   </string>
   <string Context="Conversation Gritgate Mainframe Intercom.BeginCallToArms.Text" ID="With the chrome key card I gave you, you now have access to our power grid. There are chain laser emplacements and force projectors across the enclave. Use Ereshkigal's reconnaissance to decide which defenses to enable. You can also broadcast an overclock command or activate Rodanis Y by interfacing with Ereshkigal.&#10;&#10;Be mindful of the amperage draw, though. If you overdraw the grid, you could cause brownouts.&#10;&#10;Act quickly, =name=! The Templar near us even as we speak.">
-Avec la carte-clé de chrome que je vous ai donnée, vous avez désormais accès à notre réseau électrique. Il y a des tourelles à laser à chaîne et des projecteurs de force dans toute l’enclave. Servez-vous de la reconnaissance d’Ereshkigal pour décider quelles défenses activer. En vous connectant à Ereshkigal, vous pouvez aussi diffuser un ordre de surcadençage ou activer Rodanis Y.
+Avec la carte-clé de chrome que je vous ai donnée, vous avez désormais accès à notre réseau électrique. Il y a des affûts de laser à chaîne et des projecteurs de force dans toute l’enclave. Servez-vous de la reconnaissance d’Ereshkigal pour décider quelles défenses activer. En vous connectant à Ereshkigal, vous pouvez aussi diffuser un ordre de surcadençage ou activer Rodanis Y.
 
 Mais surveillez l’ampérage. Si vous tirez trop sur le réseau, vous pourriez provoquer des baisses de tension.
 

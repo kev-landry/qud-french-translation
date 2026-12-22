@@ -119,7 +119,7 @@
     <part Name="Render" DisplayName="porte"/>
     <part Name="Description" Short="La feuille est marquée par des années d’empreintes de main et un anneau de flocons rouillés au-dessus des charnières. La porte persiste cependant, son obstination à affirmer « dedans » et « dehors »."/>
     <tag Name="HeroNameTitleDescriptor" Value="Ajar, fermé, verrouillé, une fois frappé, ouvert, trois fois frappé, deux fois frappé, incontournable, non frappé, non verrouillé"/>
-    <xtagTextFragments Skin="panneau" PoeticFeatures="Des moules charmantes, des charnières huilées, des boutons invitants"/>
+    <xtagTextFragments Skin="panneau" PoeticFeatures="moulures charmantes,gonds huilés,poignée engageante"/>
     <tag Name="QuestableVerb" Value="ouvrir,fermer"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -295,7 +295,7 @@
     <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="HighTechInstallation" Load="Merge">
-    <xtagTextFragments Skin="machines" PoeticFeatures="- Une hauteur, une pose mécanique, une conduite rythmique."/>
+    <xtagTextFragments Skin="machinerie" PoeticFeatures="stature imposante,pose machinique,tuyauterie rythmique"/>
   </object>
   <object Name="Wooden Wind Turbine" Load="Merge">
     <part Name="Render" DisplayName="éolienne en {{w|bois}}"/>
@@ -705,7 +705,7 @@
   <object Name="BaseBed" Load="Merge">
     <tag Name="HeroNameTitleDescriptor" Value="Ressenti, doux, moelleux, ferme, luxueux, confortable, à feuilles courtes, sans ressort"/>
     <tag Name="HeroNameTitleClientele" Value="les Las,les Fatigués"/>
-    <xtagTextFragments Skin="feuilles" PoeticFeatures="taille reclinée, surfaces douces, flatteur"/>
+    <xtagTextFragments Skin="draps" PoeticFeatures="stature allongée,surfaces douces,platitude engageante"/>
     <tag Name="QuestableVerb" Value="dormir dans"/>
   </object>
   <object Name="Bed" Load="Merge">
@@ -1280,7 +1280,7 @@
     <part Name="Container" Preposition="activé"/>
     <tag Name="HeroNameTitleDescriptor" Value="Planche, mou, niveau, en forme de L, épais, à trois pattes, vagabond"/>
     <tag Name="HeroNameTitleClientele" Value="Les décorateurs, les relaxés"/>
-    <xtagTextFragments Skin="glaçage" PoeticFeatures="Des surfaces plates, de l’art, de la douceur et de la tranquillité."/>
+    <xtagTextFragments Skin="glaçure" PoeticFeatures="surfaces planes,facture habile,douce immobilité"/>
     <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1508,7 +1508,7 @@
     <part Name="Description" Short="Des épines recouvertes de rouille bordent l’intérieur d’un sarcophage en fer. Insatisfait du calibre des châtiments terrestres, son inventeur cherchait à dépraver même le sommeil reposant de l’éternité."/>
     <tag Name="HeroNameTitleDescriptor" Value="Agonizateur, meurtrier, boucher, cruel, exsangueur, impal, persécuteur, tortureur"/>
     <tag Name="HeroNameTitleClientele" Value="Les inquisiteurs, les sadistes, les cruels, les pénitents, les tortureurs"/>
-    <xtagTextFragments Skin="les pointes" PoeticFeatures="Une hauteur élevée, des pointes menaçantes, une enceinte étouffante."/>
+    <xtagTextFragments Skin="pointes" PoeticFeatures="stature imposante,pointes menaçantes,enceinte étouffante"/>
     <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="f"/>
   </object>

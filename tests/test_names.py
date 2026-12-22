@@ -45,6 +45,14 @@ class NameTests(unittest.TestCase):
         self.assertEqual(findings(xml, approved), set())
         self.assertEqual(findings(xml.replace('les babouins', 'babouins'), approved), {'A5'})
 
+    def test_pronoun_set_must_be_a_list_the_game_can_read(self):
+        xml = '<objects><object Name="Q Girl"><tag Name="PronounSet" Value="%s"/></object></objects>'
+        female = 'elle/elle/sa/la sienne/elle-même/femme/fille/amie/fille/sœur/mère'
+        for value in (female, 'plural/' + female, 'xe/xem/xyr'):
+            self.assertEqual(findings(xml % value), set(), value)
+        for value in ('Elle', '', 'elle//sa', female + '/tante'):
+            self.assertEqual(findings(xml % value), {'G3'}, value)
+
     def test_zone_and_other_display_names(self):
         self.assertEqual(findings('<worlds><world><zone Name="le ciel" IndefiniteArticle="le"/></world></worlds>'), {'A4'})
         self.assertEqual(findings('<skills><skill DisplayName="Télépathie"/></skills>'), set())

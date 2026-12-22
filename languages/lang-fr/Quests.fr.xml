@@ -122,7 +122,7 @@
   </quest>
   <quest ID="A Call to Arms" Name="Un appel aux armes" Accomplishment="Vous avez vaillamment défendu Grit Gate contre une attaque des Templiers Putus." Hagiograph="=name= projeta un bataillon de Fils et Filles à travers un gigantesque ordinateur central, couvrant le temple alentour de verre et de gallium." Gospel="Au mois de =month= de l’an =year=, =name= remporta une victoire décisive contre les forces réunies des Templiers lors de la sanglante bataille de Grit Gate. Le gallium brûlant et le verre fracassé dévastèrent tant Grit Gate qu’on la rebaptisa cimetière d’Otho.">
     <step ID="Prepare Defenses" Name="Préparer les défenses">
-      <text>Alimentez les emplacements laser et les projecteurs de force, surcadencez les chromelins et activez Rodanis Y avant l’attaque des Templiers Putus.</text>
+      <text>Alimentez les affûts de laser et les projecteurs de force, surcadencez les chromelins et activez Rodanis Y avant l’attaque des Templiers Putus.</text>
     </step>
     <step ID="Defend Grit Gate" Name="Défendre Grit Gate">
       <text>Défendez Grit Gate contre ses assaillants.</text>

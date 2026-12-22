@@ -185,5 +185,36 @@ namespace LanguagesOfQudFrench.Tests
             Assert.Contains(reason, problem);
             Assert.Equal(0, rules.Count);
         }
+
+        [Theory]
+        [InlineData("glass chérubin babouin", "chérubin babouin de verre")]
+        [InlineData("mechanical glass chérubin babouin mécanique", "chérubin babouin mécanique de verre")]
+        [InlineData("mechanical chérubin ours", "chérubin ours mécanique")]
+        [InlineData("star chérubin chauve-souris", "chérubin chauve-souris stellaire")]
+        [InlineData("chérubin tortue", "chérubin tortue")]
+        [InlineData("", "")]
+        public void Name_of_a_cherub(string name, string expected)
+        {
+            Assert.Equal(expected, FrenchCherubs.Name(name, word => Rules.TranslateWord("cherub-caste", word)));
+        }
+
+        // The two texts of CherubimSpawner, as the game writes them.
+        private const string Cherub = "Gallium veins press against the underside of =pronouns.possessive= crystalline *skin* and gleam warmly. =pronouns.Possessive= body is perfect, and the whole of it is wet with amniotic slick; could =pronouns.subjective= have just now peeled =pronouns.reflexive= off an oil canvas? =verb:Were:afterpronoun= =pronouns.subjective= cast into the material realm by a dreaming, dripping brain? Whatever the embryo, =pronouns.subjective= =verb:are:afterpronoun= now the archetypal *creatureType*; it's all there in impeccable simulacrum: *features*. Perfection is realized.";
+        private const string MechanicalCherub = "Dials tick and vacuum tubes mantle under synthetic *skin* and inside plastic joints. *features* are wrought from a vast and furcate machinery into the ideal form of the *creatureType*. By the artistry of =pronouns.possessive= construction, =pronouns.subjective= closely =verb:resemble:afterpronoun= =pronouns.possessive= referent, but an exposed cog here and an exhaust valve there betray the truth of =pronouns.possessive= nature. =pronouns.Possessive= movements are short and mimetic; =pronouns.subjective= =verb:inhabit:afterpronoun= the valley between the mountains of life and imagination.";
+
+        [Theory]
+        [InlineData(Cherub, "fourrure", "chérubin babouin", "vastes épaules,visage doux,yeux songeurs", " =pronouns.possessive:f= fourrure de cristal ", "l’archétype du babouin ;", " : vastes épaules, visage doux et yeux songeurs. ")]
+        [InlineData(Cherub, "écailles", "chérubin tortue", "iridescence", " =pronouns.possessive:pl= écailles de cristal ", "l’archétype de la tortue ;", " : iridescence. ")]
+        [InlineData(MechanicalCherub, "châssis", "chérubin ours mécanique", "éclat de chrome, diodes clignotantes", " =pronouns.possessive:m= châssis de synthèse ", "la forme idéale de l’ours.", ". Éclat de chrome et diodes clignotantes : ")]
+        public void Description_of_a_cherub(string english, string skin, string name, string features, string skinText, string kindText, string featureText)
+        {
+            string template = Rules.TranslateWord("cherub-text", english);
+            Assert.NotEqual(english, template);
+            string text = FrenchCherubs.Describe(template, skin, FrenchCherubs.Kind(name), features, TestData.Lexicon);
+            Assert.Contains(skinText, text);
+            Assert.Contains(kindText, text);
+            Assert.Contains(featureText, text);
+            Assert.DoesNotContain("*", text);
+        }
     }
 }

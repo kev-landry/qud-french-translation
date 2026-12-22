@@ -53,7 +53,8 @@ A failure is logged as `[QudFR] Route patch failed` and leaves the other patches
 place. Other patches write the same line without being routes: `Faction`, `Title`,
 `LiquidName` and `FilterBar` (the filters of the trade screen) give a French name,
 `EndgameTombstone` gives the credits the sentence that the summary screen reads in
-`Strings.fr.xml`, `Inquiry` and `InquiryOutcome` give the English words of the inquiry of
+`Strings.fr.xml`, `Cherub` and `CherubDescription` rebuild the name, the powers and the description of a
+cherub (maps `cherub-…`), `Inquiry` and `InquiryOutcome` give the English words of the inquiry of
 Bey Lah in French (*trade*, *Hindriarch Esk*; map `inquiry`), `ZoneSearch` and `ZoneName` are described below.
 
 ### Names that the game searches

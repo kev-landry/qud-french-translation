@@ -1013,7 +1013,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Spoken Ionic" Load="Merge">
-    <part Name="Render" DisplayName="{{zetachrome|ionique parlé à travers cœur de covalence}}"/>
+    <part Name="Render" DisplayName="{{zetachrome|Ionique Parlé à travers Cœur de Covalence}}"/>
     <part Name="Description" Short="À la cambrure des rameaux et du tronc de l’arbre, vous déduisez, pour son lieu d’origine, un agencement stellaire d’une géométrie trop complexe pour une naissance naturelle d’étoiles. =pronouns.Possessive:pl= rubans renvoient la lumière comme du verre et dansent sur l’air vicié, étranges fanions d’une civilisation dépouillée de toute familiarité. Ici, au bord de =pronouns.possessive:m= étang étranger, l’être en visite sirote l’eau fraîche par la racine, en une performance déconcertante."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1242,7 +1242,7 @@
   <object Name="Chiliad Creature Chavvah" Load="Merge">
     <part Name="Render" DisplayName="tintinnabule =creatureRegionAdjective="/>
     <part Name="Description" Short="Un cristal qui s’agite déchire les rayons lumineux environnants avec =pronouns.possessive= tourner et faire des cranes."/>
-    <xtagTextFragments PoeticFeatures="peau réfractive, doigts prismatiques, luminosité lucide"/>
+    <xtagTextFragments PoeticFeatures="peau réfringente,doigts de prisme,lueur translucide"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Consortium" Load="Merge">
@@ -1312,13 +1312,13 @@
   </object>
   <object Name="Chiliad Creature Girsh" Load="Merge">
     <part Name="Render" DisplayName="girshlin =creatureRegionAdjective="/>
-    <part Name="Description" Short="Pools de salive d’orchidées étoilées aux extrémités de =pronouns.possessive= Des dents et des gouttes au sol."/>
+    <part Name="Description" Short="De la salive d’orchidée stellaire s’amasse à la pointe de =pronouns.possessive:pl= crocs et goutte au sol."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Goatfolk" Load="Merge">
     <part Name="Render" DisplayName="barbicorne =creatureRegionNoun="/>
     <part Name="Description" Short="=pronouns.Subjective= =verb:se tenir debout:afterpronoun= Avec une arche en cape et des baaaas fièrement au ciel."/>
-    <xtagTextFragments PoeticFeatures="poitrine musclée, cornes en spirale, grognement profond"/>
+    <xtagTextFragments PoeticFeatures="torse musclé,cornes en spirale,grondement grave"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Prey" Load="Merge">
@@ -1332,8 +1332,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Hermits" Load="Merge">
-    <part Name="Render" DisplayName="émir =creatureRegionAdjective="/>
-    <part Name="Description" Short="Une bulle d’aquarium recouverte de verre en kelp garde l’ermité à distance du monde éveillé."/>
+    <part Name="Render" DisplayName="ermite =creatureRegionAdjective="/>
+    <part Name="Description" Short="Une bulle d’aquarium recouverte de verre en kelp garde l’ermite à distance du monde éveillé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Entropic" Load="Merge">
@@ -1437,7 +1437,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Trolls" Load="Merge">
-    <part Name="Render" DisplayName="trolls =creatureRegionNoun="/>
+    <part Name="Render" DisplayName="troll =creatureRegionNoun="/>
     <part Name="Description" Short="Un être rocheux d’argile durcie a des poils et de l’herbe qui poussent entre les fissures de pression sur =pronouns.possessive= épaules et le dos."/>
     <xtagGrammar gender="m"/>
   </object>

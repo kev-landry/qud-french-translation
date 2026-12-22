@@ -154,7 +154,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Rhinox-Skull Maul" Load="Merge">
-    <part Name="Render" DisplayName="maillet en {{g|crâne de rhinocéros}}"/>
+    <part Name="Render" DisplayName="maillet en {{g|crâne de rhinox}}"/>
     <part Name="Description" Short="Un gros os dur comme un diamant avec trois trous de corne fonctionne comme la tête jumbo d’un coup. Un long manche en acier brillant a été traversé par la mâchoire et soudé à l’intérieur."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -530,7 +530,7 @@
     <xtagGrammar Proper="false" gender="m"/>
   </object>
   <object Name="Fist of the Ape God" Load="Merge">
-    <part Name="Render" DisplayName="{{r|Poing de la}} {{Y|Divinité singe}}"/>
+    <part Name="Render" DisplayName="{{r|poing du}} {{Y|dieu singe}}"/>
     <part Name="Description" Short="La vue de ce dernier déploie l’un des rubans de la droite de Time : c’est une relique dans tout ou presque tous les futurs, et le détenteur peut-être =pronouns.possessive= le compagnon des fossiles et le partageur secret."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -656,7 +656,7 @@
   </object>
   <object Name="Short Bow" Load="Merge">
     <part Name="Render" DisplayName="arc court"/>
-    <part Name="Description" Short="L’os arrière d’un sauterelle a été brûlé et plié à un arc recourbé. La corde est tendue aux deux extrémités."/>
+    <part Name="Description" Short="L’os postérieur d’une sauterelle des sels a été nettoyé au feu et courbé en arc à double courbure. Du tendon est tendu d’une encoche à l’autre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Compound Bow" Load="Merge">
@@ -1882,7 +1882,7 @@
   </object>
   <object Name="Kaleidocera Cape" Load="Merge">
     <part Name="Render" DisplayName="cape en {{kaleidoslug|kaleidocera}}"/>
-    <part Name="Description" Short="Les cerates pendent sur la cape comme l’herbe prisme d’une prairie venteuse, reflétant des couleurs riches en bleu céleste, en rouge, en orchidée et en vide ; ensemble, elles brillent à un effet éclatant."/>
+    <part Name="Description" Short="Les cerates pendent sur la cape comme l’herbe prisme d’une prairie venteuse, reflétant des couleurs riches en bleu céleste, en rouge, en orchidée stellaire et en vide ; ensemble, elles brillent à un effet éclatant."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Palladium Mesh Tabard" Load="Merge">
@@ -1922,7 +1922,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Knollworm Skull" Load="Merge">
-    <part Name="Render" DisplayName="crâne de ver"/>
+    <part Name="Render" DisplayName="crâne de ver des tertres"/>
     <part Name="Description" Short="Un bec horrible se penche sur la cavité cérébrale et ombrage le visage sous la lumière effrayante d’un soleil pâle et douloureux."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2329,7 +2329,7 @@
   </object>
   <object Name="Kaleidocera Muffs" Load="Merge">
     <part Name="Render" DisplayName="manchons en {{kaleidoslug|kaleidocera}}"/>
-    <part Name="Description" Short="Les cerates pendent sur les muffins comme des moules cristallins sur un anneau d’arbre, reflétant des couleurs riches en cerule, en rubis, en orchidée et en vide ; ensemble, elles brillent à un effet éclatant."/>
+    <part Name="Description" Short="Les cerates pendent sur les muffins comme des moules cristallins sur un anneau d’arbre, reflétant des couleurs riches en cerule, en rubis, en orchidée stellaire et en vide ; ensemble, elles brillent à un effet éclatant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Precision Nanon Fingers" Load="Merge">
@@ -2473,7 +2473,7 @@
   </object>
   <object Name="Kaleidocera Krakows" Load="Merge">
     <part Name="Render" DisplayName="chaussures en {{kaleidoslug|kaleidocera}}"/>
-    <part Name="Description" Short="Les cerates pendent sur les extrémités de la chaussure comme la lune des chardons enroulée dans le brouillard. Ils reflètent des teintes riches en bleu céleste, rouge, orchidée étoilée et vide ; ensemble, ils brillent à effet resplendissant."/>
+    <part Name="Description" Short="Les cerates pendent sur les extrémités de la chaussure comme la lune des chardons enroulée dans le brouillard. Ils reflètent des teintes riches en bleu céleste, rouge, orchidée stellaire et vide ; ensemble, ils brillent à effet resplendissant."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Zetachrome Pumps" Load="Merge">
@@ -3015,13 +3015,13 @@
     <part Name="Description" Short="Quand ils étaient actifs, les hauts-fourneaux de cristacier ont fait jaillir la boue dans une ceinture de collines qui a cincturé l’ancienne arcologie. =spice.entity:name=En effet, la boue a été extraite et moulée en acier pour former une réplique des épidées en plein essor, puis renforcée par des stoneguts."/>
   </object>
   <object Name="BaseTierBody5_AV" Load="Merge">
-    <part Name="Description" Short="Dans de vastes salles abyssales, une machine à hauteur de cloche presse des sphères noires écrasées en tueur de diamants. Une fois les lumières éteintes, des troupes de magpies coupent des crocs avec des outils de lampes à gaz et les amènent aux forgerons de basse strates."/>
+    <part Name="Description" Short="Dans de vastes salles abyssales, une machine à hauteur de cloche presse des sphères noires écrasées en tueur de diamants. Une fois les lumières éteintes, des troupes de magpies coupent des morceaux avec des outils de lampes à gaz et les amènent aux forgerons de basse strates."/>
   </object>
   <object Name="BaseTierBody5_DV" Load="Merge">
-    <part Name="Description" Short="Dans de vastes salles abyssales, une machine à hauteur de cloche presse des sphères noires écrasées en tueur de diamants. Une fois les lumières éteintes, des troupes de magpies coupent des crochets avec des outils de lampes à gaz et les amènent aux forgerons à basse couche."/>
+    <part Name="Description" Short="Dans de vastes salles abyssales, une machine à hauteur de cloche presse des sphères noires écrasées en tueur de diamants. Une fois les lumières éteintes, des troupes de magpies coupent des morceaux avec des outils de lampes à gaz et les amènent aux forgerons à basse couche."/>
   </object>
   <object Name="BaseTierHead5_AV" Load="Merge">
-    <part Name="Description" Short="Dans de vastes halls abyssaux, une machine à hauteur de cloche presse des sphères noires écrasées en tueur de diamants. Une fois les lumières éteintes, des troupes de magpies coupent des crocs avec des outils de lampes à gaz et les amènent aux forgerons de basse strates."/>
+    <part Name="Description" Short="Dans de vastes halls abyssaux, une machine à hauteur de cloche presse des sphères noires écrasées en tueur de diamants. Une fois les lumières éteintes, des troupes de magpies coupent des morceaux avec des outils de lampes à gaz et les amènent aux forgerons de basse strates."/>
   </object>
   <object Name="BaseTierFace5" Load="Merge">
     <part Name="Description" Short="Les masques ont conservé leur statut sacré dans la vie des Dévoreurs, même s’ils ont perdu la capacité de les coudre dans leur propre visage."/>
@@ -3089,7 +3089,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ogre Ape Pelt" Load="Merge">
-    <part Name="Render" DisplayName="{{W|peau de singe}}"/>
+    <part Name="Render" DisplayName="{{W|peau de singe ogre}}"/>
     <part Name="Description" Short="Un tapis de cheveux gros et dorés est taché de sang dans deux nuances."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -3099,8 +3099,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SalthopperMandible" Load="Merge">
-    <part Name="Render" DisplayName="{{G|mâchoires de sauterelles}}"/>
-    <part Name="Description" Short="Une plaque de chitin blanchi est toujours attachée aux morceaux de la dernière repas d’un sauterelle mort."/>
+    <part Name="Render" DisplayName="{{G|mandibule de sauterelle des sels}}"/>
+    <part Name="Description" Short="Une lame de chitine blanchie, à dents de scie, où collent encore les bribes sanglantes du dernier repas d’une sauterelle des sels morte."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Corpse" Load="Merge">
@@ -3164,39 +3164,39 @@
     <part Name="Description" Short="Un morceau de débris métallique."/>
   </object>
   <object Name="Human Corpse" Load="Merge">
-    <part Name="Render" DisplayName="corps humain"/>
-    <part Name="Description" Short="Les forces de l’abattage ont réorganisé des parties du corps. Vous réfléchissez à la façon dont le réorganisement signifie quelque chose de différent dans chacun de ses contextes : des morceaux sur un tableau de jeu, des courtiers préférés dans la salle d’un roi, et des parties sur un corps."/>
-    <part Name="Food" Message="Un repas dégoûtant."/>
+    <part Name="Render" DisplayName="cadavre humain"/>
+    <part Name="Description" Short="Les forces du carnage ont réagencé les parties du corps. Vous méditez sur ce que réagencer veut dire, qui n’est pas la même chose dans chacun de ses contextes : des pièces sur un plateau de jeu, des courtisans en faveur dans la salle d’un roi, et des parties sur un corps."/>
+    <part Name="Food" Message="Un répugnant repas de tendons."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Charred Corpse" Load="Merge">
-    <part Name="Render" DisplayName="corps carbonisé"/>
-    <part Name="Food" Message="Il est carbonisé."/>
-    <part Name="Description" Short="Le feu a dépouillé la lumière de ce corps. Son immobilité se débat contre le sol changeant."/>
+    <part Name="Render" DisplayName="cadavre carbonisé"/>
+    <part Name="Food" Message="C’est carbonisé."/>
+    <part Name="Description" Short="Le feu a braconné la lumière de ce corps. Son immobilité se tord contre le sol changeant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mangled Corpse" Load="Merge">
-    <part Name="Render" DisplayName="corps déchiré"/>
-    <part Name="Food" Message="C’est pourri."/>
-    <part Name="Description" Short="Les forces de l’abattage ont réorganisé des parties du corps. Vous réfléchissez à la façon dont le réorganisement signifie quelque chose de différent dans chacun de ses contextes : des morceaux sur un tableau de jeu, des courtiers préférés dans la salle d’un roi, et des parties sur un corps."/>
+    <part Name="Render" DisplayName="cadavre mutilé"/>
+    <part Name="Food" Message="C’est putride."/>
+    <part Name="Description" Short="Les forces du carnage ont réagencé les parties du corps. Vous méditez sur ce que réagencer veut dire, qui n’est pas la même chose dans chacun de ses contextes : des pièces sur un plateau de jeu, des courtisans en faveur dans la salle d’un roi, et des parties sur un corps."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ancient Corpse" Load="Merge">
-    <part Name="Render" DisplayName="corps momifié"/>
-    <part Name="Food" Message="Ça a le goût du vide."/>
-    <part Name="Description" Short="Qui a préservé la peau et les entrailles de ce corps mort ? C’était l’air sec de Moghra’yi ? Ou la persévérance passionnante du rituel humain ? A-t-il une importance ?"/>
+    <part Name="Render" DisplayName="cadavre momifié"/>
+    <part Name="Food" Message="Cela a le goût du vide."/>
+    <part Name="Description" Short="Qui a préservé les peaux et les entrailles de cet être immobile ? Fut-ce l’air sec de Moghra’yi ? Ou la persistance attendrie du rituel humain ? Est-ce que cela importe ?"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Fresh Corpse" Load="Merge">
-    <part Name="Render" DisplayName="corps frais"/>
-    <part Name="Food" Message="C’est pourri."/>
-    <part Name="Description" Short="Vous n’aviez jamais considéré l’humidité comme une sorte d’horloge."/>
+    <part Name="Render" DisplayName="cadavre frais"/>
+    <part Name="Food" Message="C’est putride."/>
+    <part Name="Description" Short="Le sang est encore humide. Jamais, jusqu’à présent, vous n’aviez tenu l’humidité pour une sorte d’horloge."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Moldering Corpse" Load="Merge">
-    <part Name="Render" DisplayName="corps pourri"/>
-    <part Name="Food" Message="Il a le goût de moisissures."/>
-    <part Name="Description" Short="Ici se trouve un humanoïde qui n’aurait jamais deviné que son torse protégerait la poussière des gouttes de minuscules champignons, mais il le devrait."/>
+    <part Name="Render" DisplayName="cadavre moisi"/>
+    <part Name="Food" Message="Cela a le goût de moisi."/>
+    <part Name="Description" Short="Ci-gît un humanoïde qui n’aurait jamais deviné que son torse abriterait la poussière des lamelles de minuscules champignons, mais qui aurait dû."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TarBones" Load="Merge">

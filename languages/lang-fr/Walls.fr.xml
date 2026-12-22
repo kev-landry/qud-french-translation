@@ -4,7 +4,7 @@
     <part Name="Description" Short="[mur]"/>
     <tag Name="HeroNameTitleDescriptor" Value="Fracturé, sans fracture, une fois fracturé, peint, toujours debout, étudié, dur, deux fois fracturé, non peint, non fracturé"/>
     <tag Name="HeroNameTitleClientele" Value="Les constructeurs, les lâches, les défenseurs, les toits, les assaillants, les stalwarts"/>
-    <xtagTextFragments Skin="textures" PoeticFeatures="La nature, le calme doux, le confort de l’enceinte"/>
+    <xtagTextFragments Skin="texture" PoeticFeatures="nature imposante,douce immobilité,enceinte rassurante"/>
   </object>
   <object Name="BaseMushroomWall" Load="Merge">
     <part Name="Render" DisplayName="viande de champignon"/>
@@ -77,7 +77,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Orchid Marble" Load="Merge">
-    <part Name="Render" DisplayName="paroi en marbre d’orchidée étoile"/>
+    <part Name="Render" DisplayName="paroi en marbre d’orchidée stellaire"/>
     <part Name="Description" Short="Des êtres à coquilles dures de l’extérieur ont été récupérés des planétisales, brûlés brillamment dans l’échappement magenta de leurs navires de charpentiers, et écrasés ensemble dans une lance astrale pour l’atmosphère."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -644,32 +644,32 @@
   </object>
   <object Name="BaseNephilimWall_Agolgot" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Agolgot"/>
-    <part Name="Description" Short="Des ruisseaux de schélaque gras sont modelés selon les contours du sol et tracent un chemin d’orchidée étoile. L’ensemble de la section est recouvert d’une couche de boue de mort séchée."/>
+    <part Name="Description" Short="Des ruisseaux de schélaque gras sont modelés selon les contours du sol et tracent un chemin d’orchidée stellaire. L’ensemble de la section est recouvert d’une couche de boue de mort séchée."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_Bethsaida" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Bethsaida"/>
-    <part Name="Description" Short="Des ruisseaux de schélaque gras sont modelés selon les contours du sol et tracent un chemin d’orchidée étoile. L’ensemble de la section est recouvert de nerfs bifurqués."/>
+    <part Name="Description" Short="Des ruisseaux de schélaque gras sont modelés selon les contours du sol et tracent un chemin d’orchidée stellaire. L’ensemble de la section est recouvert de nerfs bifurqués."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_Rermadon" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Rermadon"/>
-    <part Name="Description" Short="Des ruisseaux de schélaque gras sont modelés selon les contours du sol et tracent un chemin d’orchidée étoile. L’ensemble de la section est recouvert de gaz d’étoile solidifié."/>
+    <part Name="Description" Short="Des ruisseaux de schélaque gras sont modelés selon les contours du sol et tracent un chemin d’orchidée stellaire. L’ensemble de la section est recouvert de gaz d’étoile solidifié."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_QasQon" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Qas et Qon"/>
-    <part Name="Description" Short="Des ruisseaux de schélaque huileux sont formés en contours de sol et tracent un chemin d’orchidée étoile. La section entière est recouverte d’un revêtement de gaz de rêve solidifié à angle droit."/>
+    <part Name="Description" Short="Des ruisseaux de schélaque huileux sont formés en contours de sol et tracent un chemin d’orchidée stellaire. La section entière est recouverte d’un revêtement de gaz de rêve solidifié à angle droit."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_Shug'rith" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Shug’ruith"/>
-    <part Name="Description" Short="Des ruisseaux de schélacs gras sont formés en contours de sol et tracent un chemin d’orchidée étoile. La section entière est recouverte de gravier et de poussière de schiste."/>
+    <part Name="Description" Short="Des ruisseaux de schélacs gras sont formés en contours de sol et tracent un chemin d’orchidée stellaire. La section entière est recouverte de gravier et de poussière de schiste."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_Shug'rithSpawn" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Shug’ruith spawn"/>
-    <part Name="Description" Short="Des courants en forme de schélaque huileux sont moulés en contours de sol et tracent un chemin d’orchidée étoile. La section entière est recouverte de gravier et de poussière de schiste."/>
+    <part Name="Description" Short="Des courants en forme de schélaque huileux sont moulés en contours de sol et tracent un chemin d’orchidée stellaire. La section entière est recouverte de gravier et de poussière de schiste."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Rubble" Load="Merge">
@@ -716,7 +716,7 @@
     <part Name="Chat" Says="Spécimen : Araignée de phase"/>
   </object>
   <object Name="CryochamberPlaqueRhinox" Load="Merge">
-    <part Name="Chat" Says="Le spécimen est le Rhinox."/>
+    <part Name="Chat" Says="SPÉCIMEN : RHINOX"/>
   </object>
   <object Name="CryochamberPlaqueSkybear" Load="Merge">
     <part Name="Chat" Says="Exemples : Saad Amus, l’ours du ciel, champion du salum"/>

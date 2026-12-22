@@ -19,6 +19,8 @@
   A4  article embedded in a zone name
   A5  obsolete name review decision
   G2  missing or ambiguous gender declaration on a named object
+  G3  pronoun set that the game cannot read: not an explicit list of forms such as
+      il/lui/son, or a list with too many or empty forms
   G1  grammatical gender that the game ignores: xtagGrammar attribute not spelled
       "gender" in lower case, or value that is neither "m" nor "f"
   R1  unknown runtime route
@@ -63,6 +65,11 @@ GESTURE = re.compile(r"\*[^*]+\*")
 # exact name, so another spelling ("Gender") or another value is ignored in game.
 GENDER = re.compile(r"/xtagGrammar\[\]#\d+/@(gender)$", re.I)
 GENDERS = {"m", "f"}
+# PronounSet.Get throws on a name without "/" that is not registered, and
+# PronounSet.ConstructFromName reads at most eleven forms after these prefixes.
+PRONOUN_SET = re.compile(r"/tag\[Name=PronounSet\]#\d+/@Value$")
+PRONOUN_SET_PREFIXES = ("plural", "pseudo-plural", "nonperson")
+PRONOUN_SET_FORMS = 11
 LABELS = {
     "T1": "token multiset mismatch", "T2": "literal changed between adjacent tokens",
     "B1": "translated boolean", "E1": "engine lookup field translated",
@@ -71,6 +78,7 @@ LABELS = {
     "A2": "possible leading colour modifier", "A3": "unexpected upper-case initial",
     "A4": "article in zone name", "A5": "obsolete name decision",
     "G1": "invalid grammatical gender", "G2": "missing or ambiguous gender declaration",
+    "G3": "unreadable pronoun set",
     "R1": "unknown route", "S1": "shadowed rule example",
     "P1": "straight apostrophe in displayed text", "P2": "no space before ? ! : ;",
     "L1": "glossary term not followed", "L2": "protected name changed",
@@ -213,6 +221,15 @@ def check_strings(export, lang, findings):
             findings["N1"].append(location)
 
 
+def readable_pronoun_set(value):
+    """An explicit list of forms, the only kind that a translation has to write."""
+    forms = value.split("/")
+    for prefix in PRONOUN_SET_PREFIXES:
+        if forms[0] == prefix:
+            forms = forms[1:]
+    return 2 <= len(forms) <= PRONOUN_SET_FORMS and all(form.strip() for form in forms)
+
+
 def check_structural(export, lang, findings):
     for family, files in sorted(lang.items()):
         if family == "strings":
@@ -228,6 +245,8 @@ def check_structural(export, lang, findings):
                 gender = GENDER.search(key)
                 if gender and (gender.group(1) != "gender" or value not in GENDERS):
                     findings["G1"].append({**location, "value": value})
+                if PRONOUN_SET.search(key) and not readable_pronoun_set(value):
+                    findings["G3"].append({**location, "value": value})
                 if key.endswith("/@Load") or key not in source:
                     continue
                 original = source[key]

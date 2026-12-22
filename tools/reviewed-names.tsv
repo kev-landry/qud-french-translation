@@ -31,8 +31,7 @@ A2	Electrobow	{{W|arc}} {{c|électrique}}	Head noun arc precedes the separately 
 A3	EtaandtheEarthling1	{{W|Eta et le Terrestre, Canto I}}	Book title.
 A3	FaunsoftheMeadow	{{W|Faons de la prairie}}	Book title.
 A2	Fidget Cell	{{c|cellule}} à {{w|agitation}}	Head noun cellule precedes the separately styled complement.
-A2	Fist of the Ape God	{{r|Poing de la}} {{Y|Divinité singe}}	Head noun Poing precedes the separately styled complement.
-A3	Fist of the Ape God	{{r|Poing de la}} {{Y|Divinité singe}}	Individual weapon name.
+A2	Fist of the Ape God	{{r|poing du}} {{Y|dieu singe}}	Head noun poing precedes the separately styled complement.
 A3	FromEntropytoHierarchy	{{W|Entropie et hiérarchie}}	Book title.
 A3	FromEntropytoHierarchy2	{{W|Entropie et hiérarchie, 2e édition}}	Book title.
 A2	Ghostly Flames	{{fiery|flammes}} {{ghostly|fantomatiques}}	Head noun flammes precedes the separately styled complement.
@@ -73,6 +72,7 @@ A3	Shugruith	Shug’ruith	Proper name inherited from BaseNephal.
 A2	SkybearJetpack	{{R-r-w-W-Y-y sequence|flume-volant}} de {{b-B-C-c sequence|l’Ours du ciel}}	Head noun flume-volant precedes the separately styled complement.
 A2	Solar Cell	{{c|cellule}} {{W|solaire}}	Head noun cellule precedes the separately styled complement.
 A2	Solar Pumping Station	{{c|station de pompage}} {{W|solaire}}	Head noun station precedes the separately styled complement.
+A3	Spoken Ionic	{{zetachrome|Ionique Parlé à travers Cœur de Covalence}}	Proper name, spelled as in its own dialogue.
 A2	Strength Exo	{{K-y-K-K-K-K-K-K-K-K sequence|exosquelette}} {{W-W-W-W-W-R sequence|motorisé}}	Head noun exosquelette precedes the separately styled complement.
 A2	Telemetric Visor	{{C|visière}} {{telemetric|télémétrique}}	Head noun visière precedes the separately styled complement.
 A3	TerrainBrightsheol	Brightsheol	Named location or landmark.

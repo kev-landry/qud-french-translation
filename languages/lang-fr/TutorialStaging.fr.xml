@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <objects Lang="fr" Encoding="utf-8">
   <object Name="TutorialClockworkBeetlePariah" Load="Merge">
-    <part Name="Render" DisplayName="horloge à coléoptère et le paria de son peuple"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="scarabée mécanique et paria de son peuple"/>
+    <xtagGrammar gender="m"/>
   </object>
 </objects>

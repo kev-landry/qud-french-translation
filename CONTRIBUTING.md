@@ -345,6 +345,7 @@ la liste par code détaille juste au-dessus.
 | `A1` à `A4` | Un nom contient un article, une majuscule ou une couleur à vérifier | Suivez la [convention de nommage](docs/object-names.md) |
 | `A5` | Une décision de `tools/reviewed-names.tsv` ne correspond plus au nom | Mettez la ligne à jour ou retirez-la |
 | `G1`, `G2` | Le genre d’un nom manque ou est mal écrit | `<xtagGrammar gender="m"/>` ou `"f"` |
+| `G3` | Un jeu de pronoms (`PronounSet`) que le jeu ne sait pas lire | Écrivez les formes séparées par `/` : `elle/elle/sa/la sienne/elle-même/femme/fille/amie/fille/sœur/mère` |
 | `P1` | Une apostrophe droite `'` dans un texte affiché | `tools/dev.sh typography --fix` |
 | `P2` | Pas d’espace avant `?`, `!`, `:` ou `;` | `tools/dev.sh typography --fix` |
 | `L1` | Un terme du glossaire n’est pas traduit comme le glossaire le dit | Employez le terme du glossaire |

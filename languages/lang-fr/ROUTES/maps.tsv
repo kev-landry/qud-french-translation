@@ -410,3 +410,53 @@ journal	You died and were entombed in the burial chamber of Resheph, the Last Su
 journal	You were reconstituted in the material world with a stronger magnetic charge.	Votre corps s’est reconstitué dans le monde matériel, avec une charge magnétique plus forte.
 journal	Spread Klanq around Qud in 4 Ways of Your Choosing	Répandre Klanq dans Qud de 4 façons de votre choix
 journal	Conspiring with its eponymous mushroom scientist, you spread Klanq throughout Qud.	De connivence avec le savant champignon dont il porte le nom, vous avez répandu Klanq dans tout Qud.
+
+# Cherubim (CherubimSpawner, HexacherubimSpawner): the adjective that the game puts before
+# the name, the creature of a cherub whose name does not give it (AlternateCreatureType),
+# the lines of its powers, and the two descriptions. CODE/FrenchNames.cs (FrenchCherubs)
+# puts the adjective after the name and fills the parts between asterisks.
+cherub-caste	glass	de verre
+cherub-caste	jeweled	paré de joyaux
+cherub-caste	star	stellaire
+cherub-caste	time	du temps
+cherub-caste	salt	de sel
+cherub-caste	ice	de glace
+cherub-caste	learned	érudit
+cherub-caste	mighty	puissant
+cherub-caste	chaotic	chaotique
+cherub-caste	electric	électrique
+cherub-caste	quickened	véloce
+cherub-kind	grazer	brouteur
+cherub-kind	vase	poterie
+cherub-power	This creature belongs to the caste of glass cherubim.	Cette créature appartient à la caste des chérubins de verre.
+cherub-power	This creature belongs to the caste of jeweled cherubim.	Cette créature appartient à la caste des chérubins parés de joyaux.
+cherub-power	This creature belongs to the caste of star cherubim.	Cette créature appartient à la caste des chérubins stellaires.
+cherub-power	This creature belongs to the caste of time cherubim.	Cette créature appartient à la caste des chérubins du temps.
+cherub-power	This creature belongs to the caste of salt cherubim.	Cette créature appartient à la caste des chérubins de sel.
+cherub-power	This creature belongs to the caste of ice cherubim.	Cette créature appartient à la caste des chérubins de glace.
+cherub-power	This creature belongs to the caste of learned cherubim.	Cette créature appartient à la caste des chérubins érudits.
+cherub-power	This creature belongs to the caste of mighty cherubim.	Cette créature appartient à la caste des chérubins puissants.
+cherub-power	This creature belongs to the caste of chaotic cherubim.	Cette créature appartient à la caste des chérubins chaotiques.
+cherub-power	This creature belongs to the caste of electric cherubim.	Cette créature appartient à la caste des chérubins électriques.
+cherub-power	This creature belongs to the caste of quickened cherubim.	Cette créature appartient à la caste des chérubins véloces.
+cherub-power	• Attacks have a 10% chance to dismember.	• Ses attaques ont 10% de chances de démembrer.
+cherub-power	• Reflects 25% damage back at attackers.	• Renvoie 25% des dégâts à ses attaquants.
+cherub-power	• +10 Ego.	• +10 Ego.
+cherub-power	• Attacks have a small chance to transmute opponents into gemstones.	• Ses attaques ont une faible chance de transmuter un ennemi en pierre précieuse.
+cherub-power	• Light Manipulation 10	• Manipulation de la lumière 10
+cherub-power	• Temporal Fugue 10	• Fugue temporelle 10
+cherub-power	• +10 Willpower	• +10 Volonté
+cherub-power	• +100% HP	• +100% de PV
+cherub-power	• +100 Cold Resist	• +100 Résistance au froid
+cherub-power	• Ice Breath 10	• Souffle de glace 10
+cherub-power	• +10 Intelligence	• +10 Intelligence
+cherub-power	• Attacks discharge clockwork beetles.	• Ses attaques libèrent des scarabées mécaniques.
+cherub-power	• +20 Strength	• +20 Force
+cherub-power	• Whenever this creature is about to take damage, there's a 25% chance they blink away instead.	• Chaque fois que cette créature est sur le point de subir des dégâts, elle a 25% de chances de se téléporter ailleurs à la place.
+cherub-power	• Whenever this creature attacks, 50% of the time the Fates have their way.	• Quand cette créature attaque, le Destin impose sa loi 50% du temps.
+cherub-power	• +100 Electrical Resist	• +100 Résistance électrique
+cherub-power	• Electrical Generation 10	• Génération électrique 10
+cherub-power	• +5 Quickness	• +5 Rapidité
+cherub-power	• Teleportation 10	• Téléportation 10
+cherub-text	Gallium veins press against the underside of =pronouns.possessive= crystalline *skin* and gleam warmly. =pronouns.Possessive= body is perfect, and the whole of it is wet with amniotic slick; could =pronouns.subjective= have just now peeled =pronouns.reflexive= off an oil canvas? =verb:Were:afterpronoun= =pronouns.subjective= cast into the material realm by a dreaming, dripping brain? Whatever the embryo, =pronouns.subjective= =verb:are:afterpronoun= now the archetypal *creatureType*; it's all there in impeccable simulacrum: *features*. Perfection is realized.	Des veines de gallium pressent, par en dessous, *skin* de cristal et luisent avec chaleur. =pronouns.Possessive:m= corps est parfait, et tout entier mouillé de glaire amniotique ; vient-on à peine de le décoller d’une toile à l’huile ? Un cerveau rêveur et dégoulinant l’a-t-il jeté dans le règne matériel ? Quel que fût l’embryon, voici désormais l’archétype *creatureType* ; tout y est, en un simulacre impeccable : *features*. La perfection est réalisée.
+cherub-text	Dials tick and vacuum tubes mantle under synthetic *skin* and inside plastic joints. *features* are wrought from a vast and furcate machinery into the ideal form of the *creatureType*. By the artistry of =pronouns.possessive= construction, =pronouns.subjective= closely =verb:resemble:afterpronoun= =pronouns.possessive= referent, but an exposed cog here and an exhaust valve there betray the truth of =pronouns.possessive= nature. =pronouns.Possessive= movements are short and mimetic; =pronouns.subjective= =verb:inhabit:afterpronoun= the valley between the mountains of life and imagination.	Des cadrans tictaquent et des tubes à vide s’empourprent sous *skin* de synthèse et dans des articulations de plastique. *features* : une machinerie vaste et fourchue a tout ouvré dans la forme idéale *creatureType*. Par l’art de =pronouns.possessive:f= construction, =pronouns.subjective= =verb:ressembler:afterpronoun= de près à =pronouns.possessive:m= modèle, mais un rouage à nu par-ci, une soupape d’échappement par-là trahissent la vérité de =pronouns.possessive:f= nature. =pronouns.Possessive:pl= mouvements sont brefs et mimétiques ; =pronouns.subjective= =verb:habiter:afterpronoun= la vallée entre les montagnes de la vie et de l’imagination.

@@ -6292,13 +6292,13 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "pâte de glande vide",
-              "glande vide",
-              "annulateur",
+              "pâte de glande d’anéantisseur",
+              "glande d’anéantisseur",
+              "anéantisseur",
               "l’air"
             ],
             "noun=": [
-              "annulateur",
+              "anéantisseur",
               "pâte",
               "l’air"
             ]
@@ -6443,11 +6443,11 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "la racine",
+              "lagracines",
               "décalage"
             ],
             "noun=": [
-              "la racine",
+              "lagracine",
               "décalage de la purée"
             ]
           },
@@ -6705,14 +6705,14 @@
               "chaud"
             ],
             "nounPlural=": [
-              "pâte de glande de barbe à feu",
+              "pâte de glande de barbe-flamme",
               "flamme ouverte",
               "char",
               "fumée",
-              "la barbe à feu"
+              "barbe-flamme"
             ],
             "noun=": [
-              "la barbe à feu",
+              "barbe-flamme",
               "char",
               "fumée"
             ]
@@ -6741,14 +6741,14 @@
               "chaud"
             ],
             "nounPlural=": [
-              "pâte de glande de barbe à feu concentrée",
+              "pâte de glande de barbe-flamme concentrée",
               "flamme ouverte",
               "char",
               "fumée",
-              "barbe de feu âgée"
+              "barbe-flamme ancienne"
             ],
             "noun=": [
-              "barbe de feu âgée",
+              "barbe-flamme ancienne",
               "char",
               "fumée"
             ]
@@ -6771,13 +6771,13 @@
               "congelé"
             ],
             "nounPlural=": [
-              "pâte de glande de barbe de neige",
+              "pâte de glande de barbe-grésil",
               "glace",
               "la neige",
-              "la barbe de la neige"
+              "barbe-grésil"
             ],
             "noun=": [
-              "la barbe de la neige",
+              "barbe-grésil",
               "glace",
               "la neige"
             ]
@@ -6800,13 +6800,13 @@
               "congelé"
             ],
             "nounPlural=": [
-              "pâte de glande de barbe de neige concentrée",
+              "pâte de glande de barbe-grésil concentrée",
               "glace",
               "la neige",
-              "barbe de la vieille"
+              "barbe-grésil ancienne"
             ],
             "noun=": [
-              "barbe de la vieille",
+              "barbe-grésil ancienne",
               "glace",
               "la neige"
             ]
@@ -6827,12 +6827,12 @@
             ],
             "nounPlural=": [
               "acide",
-              "pâte de glande de barbe",
-              "la barbe de la pâte"
+              "pâte de glande de barbe-aigre",
+              "barbe-aigre"
             ],
             "noun=": [
               "acide",
-              "la barbe de la pâte"
+              "barbe-aigre"
             ]
           },
           "ElderCorrosiveBreatherGlandPaste": {
@@ -6851,12 +6851,12 @@
             ],
             "nounPlural=": [
               "acide",
-              "pâte de glande de barbe tart concentrée",
-              "barbe de vieille"
+              "pâte de glande de barbe-aigre concentrée",
+              "barbe-aigre ancienne"
             ],
             "noun=": [
               "acide",
-              "barbe de vieille"
+              "barbe-aigre ancienne"
             ]
           },
           "NormalityBreatherGlandPaste": {
@@ -6875,13 +6875,13 @@
             "nounPlural=": [
               "nullité",
               "Rien de tout ça",
-              "pâte de glande à barbe",
-              "barbe de néant"
+              "pâte de glande de barbe-néant",
+              "barbe-néant"
             ],
             "noun=": [
               "nullité",
               "Rien de tout ça",
-              "barbe de néant"
+              "barbe-néant"
             ]
           },
           "ElderNormalityBreatherGlandPaste": {
@@ -6900,13 +6900,13 @@
             "nounPlural=": [
               "nullité",
               "Rien de tout ça",
-              "pâte de glande à barbe concentrée",
-              "barbe de vieille"
+              "pâte de glande de barbe-néant concentrée",
+              "barbe-néant ancienne"
             ],
             "noun=": [
               "nullité",
               "Rien de tout ça",
-              "barbe de vieille"
+              "barbe-néant ancienne"
             ]
           },
           "PoisonBreatherGlandPaste": {
@@ -6925,13 +6925,13 @@
             ],
             "nounPlural=": [
               "poison",
-              "pâte de glande biliaire",
-              "barbe de la bile"
+              "pâte de glande de barbe-fiel",
+              "barbe-fiel"
             ],
             "noun=": [
               "poison",
               "Toxine",
-              "barbe de la bile"
+              "barbe-fiel"
             ]
           },
           "ElderPoisonBreatherGlandPaste": {
@@ -6950,13 +6950,13 @@
             ],
             "nounPlural=": [
               "poison",
-              "pâte de glande biliaire concentrée",
-              "barbe gazeuse plus âgée"
+              "pâte de glande de barbe-fiel concentrée",
+              "barbe-fiel ancienne"
             ],
             "noun=": [
               "poison",
               "Toxine",
-              "barbe gazeuse plus âgée"
+              "barbe-fiel ancienne"
             ]
           },
           "SleepBreatherGlandPaste": {
@@ -6974,12 +6974,12 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "pâte de glande de barbe",
-              "barbe de rêve"
+              "pâte de glande de barbe-rêve",
+              "barbe-rêve"
             ],
             "noun=": [
               "le sommeil",
-              "barbe de rêve"
+              "barbe-rêve"
             ]
           },
           "ElderSleepBreatherGlandPaste": {
@@ -6997,12 +6997,12 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "pâte de glande de rêve concentrée",
-              "une barbe de rêve"
+              "pâte de glande de barbe-rêve concentrée",
+              "barbe-rêve ancienne"
             ],
             "noun=": [
               "le sommeil",
-              "une barbe de rêve"
+              "barbe-rêve ancienne"
             ]
           },
           "StunBreatherGlandPaste": {
@@ -7020,11 +7020,11 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "pâte de glande à barbe morte",
-              "barbe morte"
+              "pâte de glande de barbe-figée",
+              "barbe-figée"
             ],
             "noun=": [
-              "barbe morte"
+              "barbe-figée"
             ]
           },
           "ElderStunBreatherGlandPaste": {
@@ -7042,11 +7042,11 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "pâte de glande morte concentrée",
-              "âgée barbe morte"
+              "pâte de glande de barbe-figée concentrée",
+              "barbe-figée ancienne"
             ],
             "noun=": [
-              "âgée barbe morte"
+              "barbe-figée ancienne"
             ]
           },
           "ConfusionBreatherGlandPaste": {
@@ -7064,11 +7064,11 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "pâte de glande de la barbe",
-              "la barbe de la désolation"
+              "pâte de glande de barbe-dédale",
+              "barbe-dédale"
             ],
             "noun=": [
-              "la barbe de la désolation"
+              "barbe-dédale"
             ]
           },
           "ElderConfusionBreatherGlandPaste": {
@@ -7086,11 +7086,11 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "pâte de glande de la barbe de labyrinthe concentrée",
-              "barbe de la vieille"
+              "pâte de glande de barbe-dédale concentrée",
+              "barbe-dédale ancienne"
             ],
             "noun=": [
-              "barbe de la vieille"
+              "barbe-dédale ancienne"
             ]
           },
           "cider": {
@@ -7623,7 +7623,7 @@
             "une épine d’amant éconduit",
             "une dent de sanglier",
             "une corne de caméléon",
-            "une aile de sauterelle",
+            "une aile de sauterelle des sels",
             "une plume de corbeau-lueur",
             "une aile diaphane",
             "=creaturePossessive= =creatureBodyPart=",
@@ -7671,7 +7671,7 @@
             "une épine d’amant éconduit",
             "une dent de sanglier",
             "une corne de caméléon",
-            "une aile de sauterelle",
+            "une aile de sauterelle des sels",
             "une plume de corbeau-lueur",
             "une aile diaphane",
             "=creaturePossessive= =creatureBodyPart=",
@@ -7875,7 +7875,7 @@
             "chair de poisson",
             "saumure",
             "herbe-à-saumure",
-            "joue de poudre folle"
+            "joue de têtard fou"
           ],
           "aIngredients=": [
             "une feuille d’ombre-essaim",
@@ -7887,7 +7887,7 @@
             "une racine de palétuvier chatoyant",
             "une aile diaphane",
             "une feuille de nénuphar-lueur",
-            "une dent de poudre folle",
+            "une dent de têtard fou",
             "un thorax de libellule",
             "=creaturePossessive= =creatureBodyPart=",
             "=creaturePossessive= =creatureBodyPart="
@@ -8063,7 +8063,7 @@
             "une plume de roitelet onirique",
             "une feuille de Chavvah, l’Arbre de Vie",
             "un solide de Platon",
-            "une écaille de coquille-étoile",
+            "une scutelle de carapace étoilée",
             "un brin d’herbe à bruit",
             "=creaturePossessive= =creatureBodyPart=",
             "=creaturePossessive= =creatureBodyPart="

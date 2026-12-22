@@ -223,4 +223,93 @@ namespace LanguagesOfQudFrench
             return part.IndexOf(visible, StringComparison.Ordinal) >= 0 ? part.Replace(visible, french) : french;
         }
     }
+
+    /// <summary>
+    /// Name and description of a cherub, which CherubimSpawner assembles in the code: it
+    /// writes English adjectives before the name ("mechanical glass chérubin babouin
+    /// mécanique") and takes the first word of the name for the creature that the cherub
+    /// is the archetype of ("chérubin").
+    ///
+    /// The tables name a cherub « chérubin » and its creature: « chérubin babouin »,
+    /// « chérubin babouin mécanique ». The English texts and their French are in the
+    /// cherub-… maps of ROUTES/maps.tsv.
+    /// </summary>
+    public static class FrenchCherubs
+    {
+        private const string EnglishMechanical = "mechanical";
+        private const string Mechanical = " mécanique";
+
+        /// <summary>
+        /// The name with its English adjectives in French, after the noun:
+        /// "mechanical glass chérubin babouin mécanique" gives « chérubin babouin
+        /// mécanique de verre ». <paramref name="caste"/> gives the French of an
+        /// adjective, or the same word when it is not one.
+        /// </summary>
+        public static string Name(string name, Func<string, string> caste)
+        {
+            if (string.IsNullOrEmpty(name)) return name;
+            string castes = "";
+            bool mechanical = false;
+            int space;
+            while ((space = name.IndexOf(' ')) > 0)
+            {
+                string word = name.Substring(0, space);
+                if (word == EnglishMechanical) mechanical = true;
+                else
+                {
+                    string french = caste(word);
+                    if (french == word) break;
+                    castes += " " + french;
+                }
+                name = name.Substring(space + 1);
+            }
+            if (mechanical && !name.EndsWith(Mechanical, StringComparison.Ordinal)) name += Mechanical;
+            return name + castes;
+        }
+
+        /// <summary>The creature of a cherub: « babouin » for « chérubin babouin mécanique ».</summary>
+        public static string Kind(string name)
+        {
+            int space = name.IndexOf(' ');
+            string kind = space < 0 ? name : name.Substring(space + 1);
+            return kind.EndsWith(Mechanical, StringComparison.Ordinal) ? kind.Substring(0, kind.Length - Mechanical.Length) : kind;
+        }
+
+        /// <summary>
+        /// The French description from its template:
+        ///   *skin*          the skin with its possessive (« =pronouns.possessive:f= peau »);
+        ///   *creatureType*  the creature after "de" (« du babouin », « de l’ours »);
+        ///   *features*      the features as a list (« vastes épaules, visage doux et yeux
+        ///                   songeurs »), with a capital at the start of a sentence.
+        /// The features come from the table, separated by commas and without an article.
+        /// </summary>
+        public static string Describe(string template, string skin, string kind, string features, FrenchLexicon lexicon)
+        {
+            FrenchGender gender;
+            bool plural;
+            FrenchGrammar.GenderAndNumber(skin, lexicon, out gender, out plural);
+            string form = plural ? "pl" : gender == FrenchGender.Feminine ? "f" : "m";
+            string list = List(features);
+            string text = template
+                .Replace("*skin*", "=pronouns.possessive:" + form + "= " + skin)
+                .Replace("*creatureType*", FrenchGrammar.De(FrenchGrammar.Le(kind, lexicon), lexicon));
+            int start = text.IndexOf("*features*", StringComparison.Ordinal);
+            if (start < 0 || list.Length == 0) return text;
+            if (start >= 2 && text.Substring(start - 2, 2) == ". ") list = char.ToUpperInvariant(list[0]) + list.Substring(1);
+            return text.Replace("*features*", list);
+        }
+
+        private static string List(string features)
+        {
+            List<string> items = new List<string>();
+            foreach (string feature in (features ?? "").Split(','))
+            {
+                if (feature.Trim().Length > 0) items.Add(feature.Trim());
+            }
+            if (items.Count < 2) return string.Concat(items);
+            string last = items[items.Count - 1];
+            items.RemoveAt(items.Count - 1);
+            return string.Join(", ", items) + " et " + last;
+        }
+    }
 }

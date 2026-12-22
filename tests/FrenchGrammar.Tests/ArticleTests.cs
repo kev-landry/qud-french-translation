@@ -79,6 +79,19 @@ namespace LanguagesOfQudFrench.Tests
         }
 
         [Theory]
+        // |de on an object pronoun: "autour =pronouns.objective|de=".
+        [InlineData("elle", "d’elle")]
+        [InlineData("elles", "d’elles")]
+        [InlineData("eux", "d’eux")]
+        [InlineData("ellui", "d’ellui")]
+        [InlineData("lui", "de lui")]
+        [InlineData("vous", "de vous")]
+        public void De_elides_before_a_pronoun(string pronoun, string expected)
+        {
+            Assert.Equal(expected, FrenchGrammar.De(pronoun, TestData.Lexicon));
+        }
+
+        [Theory]
         // |article, alone and with the contraction of |de.
         [InlineData("fouilleur", "un fouilleur", "d’un fouilleur")]
         [InlineData("hache à main", "une hache à main", "d’une hache à main")]
