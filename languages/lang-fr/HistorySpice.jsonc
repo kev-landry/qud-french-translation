@@ -5309,216 +5309,216 @@
       "recipeNames": {
         "foods=": [
           "pain",
-          "boulanger",
-          "la paille",
-          "cuisson",
+          "miche",
+          "salade de chou",
+          "ragoût",
           "soupe",
-          "la broche",
-          "de la borse",
-          "dépôt",
-          "la baclave",
-          "composé",
-          "le haschis",
-          "bouillie",
-          "le matz",
+          "poitrine",
+          "bortsch",
+          "trempette",
+          "baklava",
+          "compote",
+          "hachis",
+          "gruau",
+          "matsa",
           "biscuits",
           "yaourt",
           "goulash",
           "riz",
-          "humus",
-          "le knish",
+          "houmous",
+          "knish",
           "bouillon",
           "kugel",
-          "les latkes",
-          "le schnitzel",
-          "le gâteau",
+          "latkes",
+          "escalope",
+          "crêpe",
           "rôti",
-          "le shawarma",
-          "pâte à plat",
-          "boulettes à la viande",
-          "pâte à pain",
-          "la casserole",
-          "le gâteau",
-          "la pâte à la pâte",
-          "les doughnuts",
-          "le tajine",
-          "le couscous",
-          "le dolma",
-          "le kébab",
+          "shawarma",
+          "galette",
+          "boulettes",
+          "pâtisserie",
+          "gratin",
+          "gâteau",
+          "raviole",
+          "beignet",
+          "tajine",
+          "couscous",
+          "dolma",
+          "kebab",
           "filet"
         ],
         "foodAdj=": [
-          "frite",
-          "à pain",
-          "à la pâte",
-          "rempli",
-          "à base de plantes",
-          "à la purée",
-          "à base de plantes",
-          "Issachari",
-          "Naphtaali",
-          "cuit",
-          "déchiquetés",
-          "à tranches",
-          "à couper",
-          "à la main",
-          "décomposé",
-          "décrits",
-          "à la surface",
-          "marinés",
-          "âgée",
-          "cuit",
-          "croquante",
-          "glacée",
-          "grillée",
-          "mild",
-          "riche",
-          "sautées",
-          "sauvage",
-          "fumante",
-          "étouffée",
-          "épaisse",
-          "tossées",
-          "veloutée"
+          "en friture",
+          "en panure",
+          "à la broche",
+          "à la farce",
+          "aux herbes",
+          "en purée",
+          "aux fines herbes",
+          "à l’issachari",
+          "à la naphtaali",
+          "au four",
+          "en charpie",
+          "en tranches",
+          "en morceaux",
+          "en hachis",
+          "en miettes",
+          "en dés",
+          "au séchoir",
+          "en marinade",
+          "de garde",
+          "à l’eau",
+          "en feuilleté",
+          "au glaçage",
+          "au gril",
+          "en douceur",
+          "au gras",
+          "à la poêle",
+          "de haut goût",
+          "sur plaque brûlante",
+          "à l’étouffée",
+          "en couche épaisse",
+          "en salade",
+          "en velouté"
         ],
         "categorizedFoods": {
           "generic=": [
             "=spice:cooking.recipeNames.foods.!random="
           ],
           "grazed=": [
-            "la paille",
+            "salade de chou",
             "feuilles",
-            "brousse",
+            "buisson",
             "arbustes",
-            "l’herbe",
+            "herbe",
             "racine",
-            "les graines",
+            "graines",
             "épines",
             "foin"
           ],
           "picked=": [
-            "les baies",
+            "baies",
             "feuilles",
-            "les figues",
-            "les tiges",
-            "les pousses",
+            "figues",
+            "tiges",
+            "pousses",
             "racine",
-            "les insectes",
+            "insectes",
             "larves",
-            "les graines",
-            "la coquille"
+            "graines",
+            "écorce"
           ],
           "insects=": [
-            "les insectes",
+            "insectes",
             "larves"
           ],
           "smallmeat=": [
-            "cuisson",
-            "le haschis",
+            "ragoût",
+            "hachis",
             "goulash",
-            "boulettes à la viande"
+            "boulettes"
           ],
           "metal=": [
-            "déchets",
+            "ferraille",
             "alliage",
-            "fil",
-            "à diodes",
-            "circuit"
+            "fil de fer",
+            "diodes",
+            "circuits"
           ],
           "sweet=": [
-            "composé",
-            "pâte à pain",
-            "doughnuts"
+            "compote",
+            "pâtisserie",
+            "beignet"
           ],
           "fish=": [
             "filet"
           ],
           "meat=": [
-            "boule de viande",
-            "la viande rôti",
-            "le hachis",
+            "pain de viande",
+            "poitrine",
+            "hachis",
             "goulash",
-            "le schnitzel",
+            "escalope",
             "rôti",
-            "le shawarma",
-            "boulettes à la viande",
-            "la mijoteuse",
+            "shawarma",
+            "boulettes",
+            "ragoût",
             "tajine",
-            "le kebab"
+            "kebab"
           ],
           "bones=": [
-            "le moelle",
+            "moelle",
             "os"
           ],
           "smallsea=": [
-            "les palourdes",
-            "les moules",
-            "les caracoles",
-            "les algues",
-            "les vers"
+            "palourdes",
+            "moules",
+            "bigorneaux",
+            "algues",
+            "vers"
           ],
           "rocks=": [
-            "les roches",
-            "le gravier",
-            "les cailloux",
-            "la roche"
+            "roches",
+            "gravier",
+            "cailloux",
+            "rocher"
           ],
           "rotted=": [
-            "l’humus",
-            "la pourriture",
-            "le corps mort"
+            "humus",
+            "pourriture",
+            "cadavre"
           ]
         },
         "ingredient1NounPhrase=": [
           "=^:ingredients.$ingredient1.nounPlural.!random=",
-          "=^:foodAdj.!random= =^:ingredients.$ingredient1.nounPlural.!random=",
-          "=^:ingredients.$ingredient1.adj.!random= =dishName="
+          "=^:ingredients.$ingredient1.nounPlural.!random= =^:foodAdj.!random=",
+          "=dishName= =^:ingredients.$ingredient1.adj.!random="
         ],
         "ingredient2NounPhrase=": [
           "=^:ingredients.$ingredient2.nounPlural.!random=",
-          "=^:foodAdj.!random= =^:ingredients.$ingredient2.nounPlural.!random=",
-          "=^:ingredients.$ingredient2.adj.!random= =dishName="
+          "=^:ingredients.$ingredient2.nounPlural.!random= =^:foodAdj.!random=",
+          "=dishName= =^:ingredients.$ingredient2.adj.!random="
         ],
         "ingredient3NounPhrase=": [
           "=^:ingredients.$ingredient3.nounPlural.!random=",
-          "=^:foodAdj.!random= =^:ingredients.$ingredient3.nounPlural.!random=",
-          "=^:ingredients.$ingredient3.adj.!random= =dishName="
+          "=^:ingredients.$ingredient3.nounPlural.!random= =^:foodAdj.!random=",
+          "=dishName= =^:ingredients.$ingredient3.adj.!random="
         ],
         "preposition=": [
           "avec",
-          "à l’intérieur de",
-          "au-dessus de",
+          "sous",
+          "sur",
           "avec",
           "avec",
           "dans",
-          "à la fin"
+          "sur"
         ],
         "suffix=": [
-          "rempli",
-          "à la fois",
-          "frotté"
+          "à la farce",
+          "en saumure",
+          "en friction"
         ],
         "oneIngredientMeal=": [
-          "=^:foodAdj.!random= =^:ingredients.$ingredient1.nounPlural.!random=",
-          "=^:ingredients.$ingredient1.adj.!random= =dishName=",
+          "=^:ingredients.$ingredient1.nounPlural.!random= =^:foodAdj.!random=",
+          "=dishName= =^:ingredients.$ingredient1.adj.!random=",
           "=dishName= =^:preposition.!random= =^:ingredient1NounPhrase.!random="
         ],
         "twoIngredientMeal=": [
-          "=^:ingredients.$ingredient1.adj2.!random= =^:ingredients.$ingredient2.adj1.!random= =dishName=",
-          "=^:ingredients.$ingredient1.adj2.!random=-=^:ingredients.$ingredient2.adj1.!random= =dishName=",
+          "=dishName= =^:ingredients.$ingredient2.adj1.!random= =^:ingredients.$ingredient1.adj2.!random=",
+          "=dishName= =^:ingredients.$ingredient2.adj1.!random= et =^:ingredients.$ingredient1.adj2.!random=",
           "=^:ingredient1NounPhrase.!random= =^:preposition.!random= =^:ingredient2NounPhrase.!random=",
           "=^:ingredient1NounPhrase.!random= et =^:ingredient2NounPhrase.!random=",
-          "=^:ingredients.$ingredient1.noun.!random=-=^:ingredients.$ingredient2.noun.!random= =dishName=",
+          "=dishName= =^:ingredients.$ingredient1.noun.!random=-=^:ingredients.$ingredient2.noun.!random=",
           "=dishName= =^:preposition.!random= =^:ingredient1NounPhrase.!random= et =^:ingredient2NounPhrase.!random=",
           "=^:ingredient1NounPhrase.!random= et =^:ingredient2NounPhrase.!random= =^:preposition.!random= =dishName="
         ],
         "threeIngredientMeal=": [
-          "=^:ingredients.$ingredient1.adj2.!random= =^:ingredients.$ingredient2.adj2.!random= =^:ingredients.$ingredient3.adj1.!random= =dishName=",
+          "=dishName= =^:ingredients.$ingredient3.adj1.!random=, =^:ingredients.$ingredient1.adj2.!random= et =^:ingredients.$ingredient2.adj2.!random=",
           "=^:ingredient3NounPhrase.!random= =^:preposition.!random= =^:ingredient1NounPhrase.!random= et =^:ingredient2NounPhrase.!random=",
           "=^:ingredient1NounPhrase.!random= et =^:ingredient2NounPhrase.!random= =^:preposition.!random= =^:ingredient3NounPhrase.!random=",
-          "=dishName= =^:preposition.!random= =^:ingredient1NounPhrase.!random=, =^:ingredient2NounPhrase.!random=, et =^:ingredient3NounPhrase.!random=",
-          "=^:ingredients.$ingredient1.noun.!random=-=^:ingredients.$ingredient2.noun.!random= =^:ingredient3NounPhrase.!random=",
-          "=^:ingredient3NounPhrase.!random= =^:preposition.!random= =^:ingredient1NounPhrase.!random=, =^:ingredient2NounPhrase.!random=, et =dishName="
+          "=dishName= =^:preposition.!random= =^:ingredient1NounPhrase.!random=, =^:ingredient2NounPhrase.!random= et =^:ingredient3NounPhrase.!random=",
+          "=^:ingredient3NounPhrase.!random= façon =^:ingredients.$ingredient1.noun.!random=-=^:ingredients.$ingredient2.noun.!random=",
+          "=^:ingredient3NounPhrase.!random= =^:preposition.!random= =^:ingredient1NounPhrase.!random=, =^:ingredient2NounPhrase.!random= et =dishName="
         ],
         "ingredients": {
           "Limb": {
@@ -5527,26 +5527,26 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "sang",
-              "la viande",
-              "membre"
+              "au sang",
+              "à la viande",
+              "aux membres"
             ],
             "adj2=": [
-              "- Je suis malade !",
-              "coupé",
-              "démembrés"
+              "en sang",
+              "au couperet",
+              "en pièces détachées"
             ],
             "nounPlural=": [
               "$LimbDisplayName",
-              "la viande",
+              "viande",
               "extrémité",
               "membre",
-              "annexe"
+              "appendice"
             ],
             "noun=": [
               "membre",
-              "annexe",
-              "la viande"
+              "appendice",
+              "viande"
             ]
           },
           "Face": {
@@ -5555,26 +5555,26 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "sang",
-              "la viande",
-              "le visage"
+              "au sang",
+              "à la viande",
+              "au visage"
             ],
             "adj2=": [
-              "- Je suis malade !",
-              "coupé",
-              "démembrés",
-              "le visage"
+              "en sang",
+              "au couperet",
+              "en pièces détachées",
+              "au faciès"
             ],
             "nounPlural=": [
-              "$LimbDisplayName",
-              "la viande",
-              "le visage",
+              "$FaceDisplayName",
+              "viande",
+              "face",
               "visage"
             ],
             "noun=": [
               "visage",
-              "le visage",
-              "la viande"
+              "face",
+              "viande"
             ]
           },
           "Head": {
@@ -5583,27 +5583,27 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "sang",
-              "la viande",
-              "tête",
-              "cerveau"
+              "au sang",
+              "à la viande",
+              "à la tête",
+              "à la cervelle"
             ],
             "adj2=": [
-              "- Je suis malade !",
-              "coupé",
-              "démembrés",
-              "cérébrale"
+              "en sang",
+              "au couperet",
+              "en pièces détachées",
+              "à matière grise"
             ],
             "nounPlural=": [
-              "$LimbDisplayName",
-              "la viande",
+              "$HeadDisplayName",
+              "viande",
               "tête",
-              "cerveau"
+              "cervelle"
             ],
             "noun=": [
               "tête",
-              "cerveau",
-              "la viande"
+              "cervelle",
+              "viande"
             ]
           },
           "Jerky": {
@@ -5612,22 +5612,22 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "la viande"
+              "à la viande"
             ],
             "adj2=": [
-              "à la surface",
-              "dépouillée",
-              "de cœur",
-              "de la viande"
+              "au séchoir",
+              "en lanières",
+              "pour gros appétit",
+              "bien en chair"
             ],
             "nounPlural=": [
-              "les débiles",
-              "la viande"
+              "$JerkyDisplayName",
+              "viande"
             ],
             "noun=": [
-              "débile",
-              "la viande",
-              "la viande"
+              "viande séchée",
+              "viande",
+              "chair"
             ]
           },
           "Vinewafer Sheaf": {
@@ -5636,27 +5636,27 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "la plaquette",
-              "la vigne",
-              "vigne d’eau",
-              "eau"
+              "à la gaufrette",
+              "au vinewafer",
+              "à la vigne d’eau",
+              "à l’eau"
             ],
             "adj2=": [
-              "à eau",
-              "humide",
-              "mouillé"
+              "tout en eau",
+              "en moiteur",
+              "en détrempe"
             ],
             "nounPlural=": [
-              "des wafers",
-              "grappes de raisin",
+              "gaufrettes",
+              "vinewafers",
               "eau douce",
-              "les matz"
+              "matsa"
             ],
             "noun=": [
-              "la plaquette",
-              "la vigne",
-              "l’eau",
-              "le matz"
+              "gaufrette",
+              "vinewafer",
+              "eau",
+              "matsa"
             ]
           },
           "Phase Silk": {
@@ -5665,28 +5665,28 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "phase",
-              "la soie"
+              "en phase",
+              "à la soie"
             ],
             "adj2=": [
-              "la soie",
-              "éclaircir",
-              "éthéros",
               "à la soie",
-              "spectrales",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à reflets mouvants",
+              "à l’éther",
+              "au toucher de soie",
+              "à l’état spectral",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "adj_Special=": [
-              "éclaircir",
-              "éthéros",
-              "spectrales"
+              "à reflets mouvants",
+              "à l’éther",
+              "à l’état spectral"
             ],
             "nounPlural=": [
-              "=^:adj_Special.!random= la soie",
-              "=^:adj_Special.!random= fibre"
+              "soie =^:adj_Special.!random=",
+              "fibre =^:adj_Special.!random="
             ],
             "noun=": [
-              "la soie",
+              "soie",
               "fibre"
             ]
           },
@@ -5696,33 +5696,33 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "phase",
-              "l’ombre",
-              "pétrole",
-              "l’ombre"
+              "en phase",
+              "à l’ombre",
+              "à l’huile",
+              "aux ombres portées"
             ],
             "adj2=": [
-              "éclaircir",
-              "éthéros",
-              "huileuse",
-              "à l’ombre",
-              "à clignotement",
-              "spectrales",
+              "à reflets mouvants",
+              "à l’éther",
+              "en bain d’huile",
+              "sous ombrage",
+              "à lueur vacillante",
+              "à l’état spectral",
               "dans l’ombre",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "huile d’ombre",
-              "l’ombre",
-              "huile d’ombre à la tonicité",
-              "à la tonicité",
-              "l’ombre"
+              "ombre",
+              "tonique à l’huile d’ombre",
+              "tonique",
+              "ombre portée"
             ],
             "noun=": [
               "huile",
-              "l’ombre",
-              "à la tonicité",
-              "l’ombre"
+              "ombre",
+              "tonique",
+              "ombre portée"
             ]
           },
           "Congealed Blaze": {
@@ -5731,31 +5731,31 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "à la pâte à chaux",
-              "flamme",
-              "à la chaleur",
-              "à la pâte",
-              "chaud",
-              "à la pâte à chaux"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "à chaud",
+              "au brasier"
             ],
             "adj2=": [
-              "flamme",
-              "à la chaleur",
-              "à la pâte",
-              "brûlé",
-              "à la pâte brûlée",
-              "épicée",
-              "épicée",
-              "chaud"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "au brasier",
+              "en toast",
+              "au piment",
+              "à chaud"
             ],
             "nounPlural=": [
               "feu",
-              "flamme ouverte",
-              "char",
+              "flamme nue",
+              "charbon",
               "fumée"
             ],
             "noun=": [
-              "char",
+              "charbon",
               "fumée",
               "feu"
             ]
@@ -5766,28 +5766,28 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "à base de plantes",
-              "salvées",
-              "le baume",
-              "de la soude"
+              "aux herbes",
+              "à l’onguent",
+              "au baume",
+              "au calmant"
             ],
             "adj2=": [
-              "la guérison",
-              "médicament",
-              "à base de plantes",
-              "réconfortant"
+              "à vertu guérisseuse",
+              "en cure",
+              "aux simples",
+              "à effet calmant"
             ],
             "nounPlural=": [
-              "le baume",
-              "salvées",
-              "poultice",
-              "à l’anodyne"
+              "baume",
+              "onguent",
+              "cataplasme",
+              "calmant"
             ],
             "noun=": [
-              "le baume",
-              "salvées",
-              "poultice",
-              "à l’anodyne"
+              "baume",
+              "onguent",
+              "cataplasme",
+              "calmant"
             ]
           },
           "Soul Curd": {
@@ -5796,18 +5796,18 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "la vie",
-              "âme"
+              "à la vie",
+              "à l’âme"
             ],
             "adj2=": [
-              "la vie",
-              "âme"
+              "en vie",
+              "à l’âme"
             ],
             "nounPlural=": [
-              "la résistance à l’alcool"
+              "caillé d’âme"
             ],
             "noun=": [
-              "la résistance à l’alcool"
+              "caillé d’âme"
             ]
           },
           "Drop of Nectar": {
@@ -5816,18 +5816,18 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "Dieu"
+              "à saveur de dieu"
             ],
             "adj2=": [
-              "Dieu",
-              "divin",
-              "dévoué"
+              "à saveur de dieu",
+              "à la divine",
+              "en odeur de sainteté"
             ],
             "nounPlural=": [
-              "néctar"
+              "nectar"
             ],
             "noun=": [
-              "néctar"
+              "nectar"
             ]
           },
           "Congealed Love": {
@@ -5836,20 +5836,20 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "l’amour",
-              "La convoitise"
+              "à l’amour",
+              "à la luxure"
             ],
             "adj2=": [
-              "érotique",
-              "Le désir"
+              "à caractère érotique",
+              "en chaleur"
             ],
             "nounPlural=": [
-              "l’amour",
-              "La convoitise"
+              "amour",
+              "luxure"
             ],
             "noun=": [
-              "l’amour",
-              "La convoitise"
+              "amour",
+              "luxure"
             ]
           },
           "Congealed Hulk Honey": {
@@ -5858,23 +5858,23 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "le buff",
-              "grand",
-              "croissance"
+              "au muscle",
+              "en grand",
+              "en pleine croissance"
             ],
             "adj2=": [
-              "dépôt",
-              "le buff",
-              "grand",
-              "croissance"
+              "en format colosse",
+              "au muscle",
+              "en grand",
+              "en pleine croissance"
             ],
             "nounPlural=": [
-              "la poudre de miel",
-              "La mienne"
+              "miel de colosse",
+              "miel"
             ],
             "noun=": [
-              "la poudre de miel",
-              "La mienne"
+              "miel de colosse",
+              "miel"
             ]
           },
           "Congealed Skulk": {
@@ -5883,19 +5883,19 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "dépôt",
-              "débile"
+              "à pas feutrés",
+              "en rampant"
             ],
             "adj2=": [
-              "à la sculpture",
-              "dépôt",
-              "débile"
+              "en tapinois",
+              "à pas feutrés",
+              "en rampant"
             ],
             "nounPlural=": [
-              "les sculptures"
+              "skulk"
             ],
             "noun=": [
-              "la sculpture"
+              "skulk"
             ]
           },
           "Congealed Rubbergum": {
@@ -5904,24 +5904,24 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "en caoutchouc",
-              "réaction",
-              "sauter",
-              "le chou",
-              "le printemps"
+              "au caoutchouc",
+              "au rebond",
+              "en plein saut",
+              "à cloche-pied",
+              "à ressort"
             ],
             "adj2=": [
-              "en caoutchouc",
-              "bouncy",
-              "de la mousse"
+              "au caoutchouc",
+              "à rebonds",
+              "à ressorts"
             ],
             "nounPlural=": [
-              "de la rubberie",
-              "les jouets"
+              "rubbergum",
+              "gomme"
             ],
             "noun=": [
-              "de la rubberie",
-              "les jouets"
+              "rubbergum",
+              "gomme"
             ]
           },
           "Crusty Loaf": {
@@ -5930,23 +5930,23 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "pain",
-              "à la pâte"
+              "au pain",
+              "en toast"
             ],
             "adj2=": [
-              "crépuscule",
-              "à pain",
-              "à la pâte brûlée"
+              "à croquer",
+              "en panure",
+              "en toast"
             ],
             "nounPlural=": [
               "pain",
               "toast",
-              "loaf"
+              "miche"
             ],
             "noun=": [
-              "bread",
+              "pain",
               "toast",
-              "loaf",
+              "miche",
               "cracker"
             ]
           },
@@ -5956,22 +5956,22 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "le sel",
-              "la puce"
+              "au sel",
+              "aux copeaux"
             ],
             "adj2=": [
-              "crépuscule",
-              "à la pâte brûlée",
-              "salés",
-              "salée"
+              "à croquer",
+              "en toast",
+              "en salaison",
+              "au gros sel"
             ],
             "nounPlural=": [
-              "des chips",
-              "le sel"
+              "copeaux",
+              "sel"
             ],
             "noun=": [
-              "la puce",
-              "le sel"
+              "copeau",
+              "sel"
             ]
           },
           "Ekuemekiyyen Greens": {
@@ -5980,15 +5980,15 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "feuille"
+              "à la feuille"
             ],
             "adj2=": [
-              "à feuilles",
-              "végétaux"
+              "en feuilles",
+              "en verdure"
             ],
             "nounPlural=": [
               "feuilles",
-              "les verts"
+              "légumes verts"
             ],
             "noun=": [
               "feuille"
@@ -6000,11 +6000,11 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "cube"
+              "au cube"
             ],
             "adj2=": [
-              "à l’intérieur",
-              "mystère"
+              "en cube",
+              "au mystère"
             ],
             "nounPlural=": [
               "cube",
@@ -6025,26 +6025,26 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "pomme",
-              "jus de pomme",
-              "pomme-étoile",
-              "à la pâte de sauce",
-              "fruits",
-              "la tart"
+              "à la pomme",
+              "au jus de pomme",
+              "à la pomme-étoile",
+              "au balsamique",
+              "aux fruits",
+              "au verjus"
             ],
             "adj2=": [
-              "crépuscule",
-              "à la pâte de sauce",
-              "fraîche",
-              "fruits",
-              "la tart",
-              "doux"
+              "en croustillant",
+              "au balsamique",
+              "en primeur",
+              "aux fruits",
+              "au verjus",
+              "au sucre"
             ],
             "nounPlural=": [
               "pommes",
-              "étoffes de pommes",
-              "la confiture",
-              "confiture de pommes-étoiles",
+              "pommes-étoiles",
+              "confiture",
+              "confiture de pommes",
               "confiture de pommes-étoiles"
             ],
             "noun=": [
@@ -6058,30 +6058,30 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "fruits de la colonne vertébrale",
-              "la colonne vertébrale",
-              "fruits"
+              "au fruit épineux",
+              "aux piquants",
+              "aux fruits"
             ],
             "adj2=": [
-              "épineux",
-              "épineux",
-              "fruits",
-              "doux",
-              "à la pointe",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à piquants",
+              "à épines",
+              "aux fruits",
+              "au sucre",
+              "à gratter",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "fruits de la colonne vertébrale",
-              "les orties",
-              "épines",
-              "la confiture",
-              "la confiture de fruits de la colonne vertébrale",
+              "fruits épineux",
+              "orties",
+              "piquants",
+              "confiture",
+              "confiture de fruits épineux",
               "épines"
             ],
             "noun=": [
-              "fruits de la colonne vertébrale",
-              "l’ortie",
-              "la colonne vertébrale",
+              "fruit épineux",
+              "ortie",
+              "piquant",
               "épine"
             ]
           },
@@ -6091,34 +6091,34 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "à la pâte à chaux",
-              "flamme",
-              "à la chaleur",
-              "à la pâte",
-              "à l’échelle",
-              "chaud"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "en écailles",
+              "à chaud"
             ],
             "adj2=": [
-              "à la pâte à chaux",
-              "flamme",
-              "à la chaleur",
-              "à la pâte",
-              "à l’échelle",
-              "à la pâte brûlée",
-              "épicée",
-              "chaud"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "en écailles",
+              "en toast",
+              "au piment",
+              "à chaud"
             ],
             "nounPlural=": [
-              "queue de leader",
+              "queue d’aubevoile",
               "écailles",
-              "flamme ouverte",
-              "char",
+              "flamme nue",
+              "charbon",
               "fumée"
             ],
             "noun=": [
-              "queue de leader",
-              "l’échelle",
-              "char",
+              "queue d’aubevoile",
+              "écaille",
+              "charbon",
               "fumée"
             ]
           },
@@ -6128,35 +6128,35 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "cuit à la pâte à chaux",
-              "à la flamme",
-              "à la chaleur",
-              "cuit à la pâte",
-              "pâte",
-              "chaud"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "en pâte",
+              "à chaud"
             ],
             "adj2=": [
-              "cuit à la pâte à chaux",
-              "à la flamme",
-              "à la chaleur",
-              "cuit à la pâte",
-              "pâte",
-              "cuit à la pâte brûlée",
-              "épicée",
-              "chaude"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "en pâte",
+              "en toast",
+              "au piment",
+              "à chaud"
             ],
             "nounPlural=": [
-              "pâte de fourmis de feu",
-              "pâte de gaz",
-              "flamme ouverte",
-              "char",
+              "pâte de gastre de fourmi de feu",
+              "pâte de gastre",
+              "flamme nue",
+              "charbon",
               "fumée",
               "fourmi de feu"
             ],
             "noun=": [
-              "déchets",
+              "gastre",
               "fourmi",
-              "char",
+              "charbon",
               "fumée"
             ]
           },
@@ -6166,29 +6166,29 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "champignons",
-              "champignon froid",
-              "champignons",
-              "la salle de randonnée"
+              "aux champignons",
+              "aux champignons froids",
+              "au fongus",
+              "au champigivre"
             ],
             "adj2=": [
-              "lumineux",
-              "à l’éclairage",
-              "rayonnant",
-              "phosphorescentes",
-              "à la congélation",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en lumière",
+              "au halo",
+              "en rayonnement",
+              "au phosphore",
+              "en lyophilisat",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "les champignons",
+              "champigivres",
               "champignons",
-              "les moteurs de lumière",
-              "champignons"
+              "grains de lumière",
+              "fongus"
             ],
             "noun=": [
-              "la salle de randonnée",
-              "champignons",
-              "champignons"
+              "champigivre",
+              "champignon",
+              "fongus"
             ]
           },
           "Pickled Mushrooms": {
@@ -6197,26 +6197,26 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "champignons",
-              "champignon salé",
-              "champignons"
+              "aux champignons",
+              "aux champignons en saumure",
+              "au fongus"
             ],
             "adj2=": [
-              "à l’huile de coco",
-              "salé",
-              "salée",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en marinade",
+              "en saumure",
+              "au gros sel",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "champignons en acide",
+              "champignons marinés",
               "champignons",
-              "eau de champignon épicée",
-              "champignons"
+              "eau de champignons marinés",
+              "fongus"
             ],
             "noun=": [
-              "salle de brins",
-              "champignons",
-              "champignons"
+              "champisel",
+              "champignon",
+              "fongus"
             ]
           },
           "Pickles": {
@@ -6225,25 +6225,25 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "à l’huile de coco",
-              "eau",
-              "la saline"
+              "au vinaigre",
+              "à l’eau",
+              "à la saumure"
             ],
             "adj2=": [
-              "à l’huile de coco",
-              "salé",
-              "salée",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au vinaigre",
+              "en saumure",
+              "au gros sel",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "les acariens",
-              "eau de cidre",
-              "la saline",
+              "cornichons",
+              "eau de cornichon",
+              "saumure",
               "eau"
             ],
             "noun=": [
-              "cucumber",
-              "à la pâte",
+              "concombre",
+              "cornichon",
               "eau"
             ]
           },
@@ -6253,17 +6253,17 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "clignotement",
-              "- Je suis un...",
-              "- Je suis loin.",
-              "Je suis là."
+              "en un clin d’œil",
+              "à distance",
+              "au loin",
+              "là-bas"
             ],
             "adj2=": [
-              "clignotement",
-              "clignotant",
-              "téléportation",
-              "fermentés",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en un clin d’œil",
+              "à éclipses",
+              "en téléportation",
+              "en fermentation",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "canne d’ailleurs",
@@ -6286,29 +6286,29 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "clignotement",
-              "- Je suis un...",
-              "- Je suis loin.",
-              "Je suis là.",
-              "pâte"
+              "en un clin d’œil",
+              "à distance",
+              "au loin",
+              "là-bas",
+              "en pâte"
             ],
             "adj2=": [
-              "clignotement",
-              "clignotant",
-              "téléportation",
-              "pâte",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en un clin d’œil",
+              "à éclipses",
+              "en téléportation",
+              "en pâte",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "pâte de glande d’anéantisseur",
               "glande d’anéantisseur",
               "anéantisseur",
-              "l’air"
+              "air"
             ],
             "noun=": [
               "anéantisseur",
               "pâte",
-              "l’air"
+              "air"
             ]
           },
           "Spark Tick Plasma": {
@@ -6317,21 +6317,21 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "éclaboussure",
-              "électrique",
-              "secousse",
-              "électrique"
+              "à l’étincelle",
+              "à la pile",
+              "à la secousse",
+              "à l’électricité"
             ],
             "adj2=": [
-              "électrique",
-              "crépitant",
-              "éclatant",
-              "voltaic",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à l’électricité",
+              "en crépitements",
+              "à étincelles",
+              "à la pile",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "plasma de tique d’étincelle",
-              "les étincelles",
+              "plasma de tique-étincelle",
+              "étincelles",
               "courant électrique",
               "plasma",
               "électricité",
@@ -6339,9 +6339,9 @@
             ],
             "noun=": [
               "plasma",
-              "éclat",
+              "étincelle",
               "électron",
-              "à hauteur de 20",
+              "volt",
               "secousse"
             ]
           },
@@ -6351,11 +6351,11 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "tout le monde"
+              "à tout"
             ],
             "adj2=": [
-              "tout le monde",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au grand complet",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "tout"
@@ -6370,11 +6370,11 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "sauvage"
+              "à l’état sauvage"
             ],
             "adj2=": [
-              "sauvage",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à l’état sauvage",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "riz sauvage"
@@ -6389,22 +6389,22 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "rêves",
-              "rêveur"
+              "au rêve",
+              "en rêverie"
             ],
             "adj2=": [
-              "rêves",
-              "rêveur",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en rêve",
+              "en rêverie",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "fumée de rêve",
               "rêves",
-              "rêves"
+              "rêveries"
             ],
             "noun=": [
-              "rêves",
-              "rêve de jour"
+              "rêve",
+              "rêverie"
             ]
           },
           "Fermented Yuckwheat Stem": {
@@ -6413,28 +6413,28 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "Je suis désolé.",
-              "à la fin de la période de récolte",
-              "amère"
+              "au beurk",
+              "au yuckwheat",
+              "en amertume"
             ],
             "adj2=": [
-              "à base de plantes",
-              "Je suis un peu dégoûtant.",
-              "à la fin de la période de récolte",
-              "médicinaux",
-              "amère",
-              "amère",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "aux simples",
+              "à faire la grimace",
+              "au yuckwheat",
+              "sur ordonnance",
+              "en amertume",
+              "en âcreté",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "blé de farine fermenté",
-              "à la fin de la période de récolte",
-              "médicaments",
-              "à la fin de la période de récolte"
+              "yuckwheat fermenté",
+              "yuckwheat",
+              "remède",
+              "yuckwheat"
             ],
             "noun=": [
-              "à la fin de la période de récolte",
-              "tronc"
+              "yuckwheat",
+              "tige"
             ]
           },
           "Mashed Lag": {
@@ -6443,20 +6443,20 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "décalage"
+              "au lag"
             ],
             "adj2=": [
-              "féculents",
-              "décalage",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en fécule",
+              "au lag",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "lagracines",
-              "décalage"
+              "lagracine",
+              "lag"
             ],
             "noun=": [
               "lagracine",
-              "décalage de la purée"
+              "lag écrasé"
             ]
           },
           "Dried Lah Petals": {
@@ -6465,26 +6465,26 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "la phobie",
-              "Je suis là.",
-              "effrayant"
+              "en phobie",
+              "au lah",
+              "à frissons"
             ],
             "adj2=": [
-              "la phobie",
-              "Je suis là.",
-              "à la fois frotté",
-              "effrayant",
-              "fleurissante",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en phobie",
+              "au lah",
+              "en friction de lah",
+              "à frissons",
+              "en fleurs",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "Je suis là.",
+              "lah",
               "pétales",
-              "fleurs"
+              "fleur"
             ],
             "noun=": [
               "lah",
-              "pétales",
+              "pétale",
               "fleurs"
             ]
           },
@@ -6494,26 +6494,26 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "nuls",
-              "le crépuscule",
-              "noir"
+              "au vide",
+              "au crépuscule",
+              "au noir"
             ],
             "adj2=": [
-              "à l’ombre",
+              "sous ombrage",
+              "entre chien et loup",
+              "en abîme",
               "dans le noir",
-              "abîme",
-              "dans le noir",
-              "le stygien",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en eau du Styx",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "avantages",
+              "vanta",
               "pétales",
               "fleur"
             ],
             "noun=": [
-              "avantages",
-              "pétales",
+              "vanta",
+              "pétale",
               "fleurs"
             ]
           },
@@ -6523,22 +6523,22 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "os"
+              "à l’os"
             ],
             "adj2=": [
-              "le bony",
-              "calcifiés",
-              "à ossification",
-              "épaisseur",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en os",
+              "au calcaire",
+              "en ossification",
+              "en squelette",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "os",
-              "pâte à os"
+              "farine d’os"
             ],
             "noun=": [
               "os",
-              "pâte à os"
+              "farine d’os"
             ]
           },
           "Crushed Grave Moss": {
@@ -6547,18 +6547,18 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "mousse"
+              "à la mousse"
             ],
             "adj2=": [
-              "mossy",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en mousse",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "mousse grave",
+              "mousse des tombes",
               "mousse"
             ],
             "noun=": [
-              "mousse grave",
+              "mousse des tombes",
               "mousse"
             ]
           },
@@ -6568,13 +6568,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "fruits",
-              "doux"
+              "aux fruits",
+              "au sucre"
             ],
             "adj2=": [
-              "fruits",
-              "doux",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au goût de fruit",
+              "au sucre",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "bananes"
@@ -6589,24 +6589,24 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "Je pensais",
-              "l’esprit"
+              "à la pensée",
+              "à l’esprit"
             ],
             "adj2=": [
-              "mémoire",
-              "nostalgique",
-              "psychologique",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "pour mémoire",
+              "en nostalgie",
+              "au psychisme",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "pâte de glande psychique",
               "glande psychique",
-              "les souvenirs"
+              "souvenirs"
             ],
             "noun=": [
-              "psyche",
+              "psyché",
               "pâte",
-              "mémoire"
+              "souvenir"
             ]
           },
           "Mirror Dust": {
@@ -6615,15 +6615,15 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "miroir",
-              "poussière",
-              "le récit"
+              "au miroir",
+              "à la poussière",
+              "au mimétisme"
             ],
             "adj2=": [
-              "à miroir",
-              "réflexif",
-              "verre",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en miroir",
+              "à reflets",
+              "en verre",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "poussière de miroir",
@@ -6640,28 +6640,28 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "en caoutchouc",
-              "réaction",
-              "sauter",
-              "le chou",
-              "printemps",
-              "éponge"
+              "au caoutchouc",
+              "au rebond",
+              "en plein saut",
+              "à cloche-pied",
+              "à ressort",
+              "à l’éponge"
             ],
             "adj2=": [
-              "en caoutchouc",
-              "bouncy",
-              "de la mousse",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au caoutchouc",
+              "à rebonds",
+              "à ressorts",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "éponge",
               "éponge de bop",
-              "la joue"
+              "joue de bop"
             ],
             "noun=": [
               "éponge",
-              "le boff",
-              "la joue"
+              "bop",
+              "joue"
             ]
           },
           "Fermented Tongue": {
@@ -6670,23 +6670,23 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "langue",
-              "la bouteille",
-              "parler"
+              "à la langue",
+              "à la glotte",
+              "à la parole"
             ],
             "adj2=": [
-              "langue",
-              "la bouteille",
-              "langue",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en pleine conversation",
+              "à la langue",
+              "à la glotte",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "langue",
-              "la bouteille"
+              "glotte"
             ],
             "noun=": [
               "langue",
-              "le glot"
+              "glotte"
             ]
           },
           "FireBreatherGlandPaste": {
@@ -6695,33 +6695,33 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "à la pâte à chaux",
-              "flamme",
-              "à la chaleur",
-              "à la pâte",
-              "pâte",
-              "chaud"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "en pâte",
+              "à chaud"
             ],
             "adj2=": [
-              "à la pâte à chaux",
-              "flamme",
-              "à la chaleur",
-              "rôti",
-              "pâte",
-              "à la pâte brûlée",
-              "épicée",
-              "chaud"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "en pâte",
+              "en toast",
+              "au piment",
+              "à chaud"
             ],
             "nounPlural=": [
               "pâte de glande de barbe-flamme",
-              "flamme ouverte",
-              "char",
+              "flamme nue",
+              "charbon",
               "fumée",
               "barbe-flamme"
             ],
             "noun=": [
               "barbe-flamme",
-              "char",
+              "charbon",
               "fumée"
             ]
           },
@@ -6731,33 +6731,33 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "à la pâte à chaux",
-              "flamme",
-              "à la chaleur",
-              "à la pâte",
-              "pâte",
-              "chaud"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "en pâte",
+              "à chaud"
             ],
             "adj2=": [
-              "à la pâte à chaux",
-              "flamme",
-              "à la chaleur",
-              "rôti",
-              "pâte",
-              "à la pâte brûlée",
-              "épicée",
-              "chaud"
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "en pâte",
+              "en toast",
+              "au piment",
+              "à chaud"
             ],
             "nounPlural=": [
               "pâte de glande de barbe-flamme concentrée",
-              "flamme ouverte",
-              "char",
+              "flamme nue",
+              "charbon",
               "fumée",
               "barbe-flamme ancienne"
             ],
             "noun=": [
               "barbe-flamme ancienne",
-              "char",
+              "charbon",
               "fumée"
             ]
           },
@@ -6767,27 +6767,27 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "glace",
-              "glace",
-              "la neige"
+              "en glace",
+              "à la glace",
+              "au grésil"
             ],
             "adj2=": [
-              "glace",
-              "glace",
-              "la neige",
-              "congélation",
-              "congelé"
+              "en glace",
+              "à la glace",
+              "au grésil",
+              "sous zéro",
+              "en glaçons"
             ],
             "nounPlural=": [
               "pâte de glande de barbe-grésil",
               "glace",
-              "la neige",
+              "grésil",
               "barbe-grésil"
             ],
             "noun=": [
               "barbe-grésil",
               "glace",
-              "la neige"
+              "grésil"
             ]
           },
           "ElderIceBreatherGlandPaste": {
@@ -6796,27 +6796,27 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "glace",
-              "glace",
-              "la neige"
+              "en glace",
+              "à la glace",
+              "au grésil"
             ],
             "adj2=": [
-              "glace",
-              "glace",
-              "la neige",
-              "congélation",
-              "congelé"
+              "en glace",
+              "à la glace",
+              "au grésil",
+              "sous zéro",
+              "en glaçons"
             ],
             "nounPlural=": [
               "pâte de glande de barbe-grésil concentrée",
               "glace",
-              "la neige",
+              "grésil",
               "barbe-grésil ancienne"
             ],
             "noun=": [
               "barbe-grésil ancienne",
               "glace",
-              "la neige"
+              "grésil"
             ]
           },
           "CorrosiveBreatherGlandPaste": {
@@ -6825,13 +6825,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "acide"
+              "à l’acide"
             ],
             "adj2=": [
-              "acide",
-              "décomposé",
-              "de la matière",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en milieu acide",
+              "en dissolution",
+              "à effet corrosif",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "acide",
@@ -6849,13 +6849,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "acide"
+              "à l’acide"
             ],
             "adj2=": [
-              "acide",
-              "décomposé",
-              "de la matière",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en milieu acide",
+              "en dissolution",
+              "à effet corrosif",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "acide",
@@ -6873,22 +6873,22 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "nul"
+              "au néant"
             ],
             "adj2=": [
-              "nul",
-              "Rien de tout ça",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au néant",
+              "à rien",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "nullité",
-              "Rien de tout ça",
+              "rien",
               "pâte de glande de barbe-néant",
               "barbe-néant"
             ],
             "noun=": [
               "nullité",
-              "Rien de tout ça",
+              "rien",
               "barbe-néant"
             ]
           },
@@ -6898,22 +6898,22 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "nul"
+              "au néant"
             ],
             "adj2=": [
-              "nul",
-              "Rien de tout ça",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au néant",
+              "à rien",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "nullité",
-              "Rien de tout ça",
+              "rien",
               "pâte de glande de barbe-néant concentrée",
               "barbe-néant ancienne"
             ],
             "noun=": [
               "nullité",
-              "Rien de tout ça",
+              "rien",
               "barbe-néant ancienne"
             ]
           },
@@ -6923,13 +6923,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "poison",
-              "Toxine"
+              "au poison",
+              "à la toxine"
             ],
             "adj2=": [
-              "toxique",
-              "toxique",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à base de poison",
+              "à dose toxique",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "poison",
@@ -6938,7 +6938,7 @@
             ],
             "noun=": [
               "poison",
-              "Toxine",
+              "toxine",
               "barbe-fiel"
             ]
           },
@@ -6948,13 +6948,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "poison",
-              "Toxine"
+              "au poison",
+              "à la toxine"
             ],
             "adj2=": [
-              "toxique",
-              "toxique",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à base de poison",
+              "à dose toxique",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "poison",
@@ -6963,7 +6963,7 @@
             ],
             "noun=": [
               "poison",
-              "Toxine",
+              "toxine",
               "barbe-fiel ancienne"
             ]
           },
@@ -6973,20 +6973,20 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "le sommeil"
+              "au sommeil"
             ],
             "adj2=": [
-              "somnolent",
-              "paresseux",
-              "somnolence",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au bord du sommeil",
+              "à la paresseuse",
+              "en somnolence",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "pâte de glande de barbe-rêve",
               "barbe-rêve"
             ],
             "noun=": [
-              "le sommeil",
+              "sommeil",
               "barbe-rêve"
             ]
           },
@@ -6996,20 +6996,20 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "le sommeil"
+              "au sommeil"
             ],
             "adj2=": [
-              "somnolent",
-              "paresseux",
-              "somnolence",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au bord du sommeil",
+              "à la paresseuse",
+              "en somnolence",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "pâte de glande de barbe-rêve concentrée",
               "barbe-rêve ancienne"
             ],
             "noun=": [
-              "le sommeil",
+              "sommeil",
               "barbe-rêve ancienne"
             ]
           },
@@ -7019,13 +7019,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "étourdissement",
-              "encore"
+              "à l’étourdie",
+              "à l’arrêt"
             ],
             "adj2=": [
-              "étourdissement",
-              "encore",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à l’étourdie",
+              "à l’arrêt",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "pâte de glande de barbe-figée",
@@ -7041,13 +7041,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "étourdissement",
-              "encore"
+              "à l’étourdie",
+              "à l’arrêt"
             ],
             "adj2=": [
-              "étourdissement",
-              "encore",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à l’étourdie",
+              "à l’arrêt",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "pâte de glande de barbe-figée concentrée",
@@ -7063,13 +7063,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "labyrinthe",
-              "puzzle"
+              "au dédale",
+              "au casse-tête"
             ],
             "adj2=": [
-              "confus",
-              "déconcertant",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en confusion",
+              "en énigme",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "pâte de glande de barbe-dédale",
@@ -7085,13 +7085,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "labyrinthe",
-              "puzzle"
+              "au dédale",
+              "au casse-tête"
             ],
             "adj2=": [
-              "confus",
-              "puzzling",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en confusion",
+              "en énigme",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "pâte de glande de barbe-dédale concentrée",
@@ -7107,15 +7107,15 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "cidre",
-              "épices"
+              "au cidre",
+              "aux épices"
             ],
             "adj2=": [
-              "fermentés",
-              "épicées",
-              "parfumeur",
-              "à moulin",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en fermentation",
+              "aux épices",
+              "en bouquet",
+              "en vin chaud",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "cidre",
@@ -7123,7 +7123,7 @@
             ],
             "noun=": [
               "cidre",
-              "épices"
+              "épice"
             ]
           },
           "convalessence": {
@@ -7132,25 +7132,25 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "cool",
-              "froid",
-              "convalessence",
-              "le baume"
+              "au frais",
+              "à froid",
+              "à la convalessence",
+              "au baume"
             ],
             "adj2=": [
-              "cool",
-              "froid",
-              "Régénération",
-              "réparateur"
+              "au frais",
+              "à froid",
+              "en cure de jouvence",
+              "en convalescence"
             ],
             "nounPlural=": [
               "convalessence",
-              "le baume",
+              "baume",
               "élixir"
             ],
             "noun=": [
               "convalessence",
-              "le baume",
+              "baume",
               "élixir"
             ]
           },
@@ -7160,15 +7160,15 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "doux",
-              "miel"
+              "au sucre",
+              "au miel"
             ],
             "adj2=": [
-              "doux",
-              "à la mielle",
-              "sucré",
-              "collant",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au sucre",
+              "au miel",
+              "au sucre ajouté",
+              "à coller aux dents",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "miel"
@@ -7183,15 +7183,15 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "sel",
-              "la saline"
+              "au sel",
+              "à la saumure"
             ],
             "adj2=": [
-              "salée",
-              "salé",
-              "salés",
-              "délicieux",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "au gros sel",
+              "en saumure",
+              "en salaison",
+              "à s’en lécher les doigts",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "sel"
@@ -7206,19 +7206,19 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "goudron",
-              "asphalte"
+              "au goudron",
+              "à l’asphalte"
             ],
             "adj2=": [
-              "goudronneux",
-              "collant",
-              "visqueux",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en goudron",
+              "à coller aux dents",
+              "en sirop",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "goudron",
               "asphalte",
-              "colles"
+              "colle"
             ],
             "noun=": [
               "goudron",
@@ -7232,31 +7232,31 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "lave",
-              "cuit à la pâte à chaux",
-              "flamme",
-              "à la chaleur",
-              "à la pâte",
-              "chaud"
+              "à la lave",
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "à chaud"
             ],
             "adj2=": [
-              "cuit à la pâte à chaux",
-              "flamme",
-              "à la chaleur",
-              "à la pâte",
-              "magmatique",
-              "à fond",
-              "chaud",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à feu nu",
+              "en flammes",
+              "à feu vif",
+              "à la broche",
+              "en magma",
+              "en fusion",
+              "à chaud",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "lave",
-              "Magma",
+              "magma",
               "fumée"
             ],
             "noun=": [
               "lave",
-              "Magma",
+              "magma",
               "fumée"
             ]
           },
@@ -7266,11 +7266,11 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "vase"
+              "à la vase"
             ],
             "adj2=": [
-              "visqueux",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en pleine vase",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "vase"
@@ -7285,11 +7285,11 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "glu"
+              "à la glu"
             ],
             "adj2=": [
-              "gluant",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en pleine glu",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "glu"
@@ -7304,11 +7304,11 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "boue"
+              "à la boue"
             ],
             "adj2=": [
-              "boueux",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en bouillasse",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "boue"
@@ -7323,11 +7323,11 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "fange"
+              "à la fange"
             ],
             "adj2=": [
-              "suintant",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en suintement",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "fange"
@@ -7342,13 +7342,13 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "acide"
+              "à l’acide"
             ],
             "adj2=": [
-              "acide",
-              "décomposé",
-              "corrosif",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en milieu acide",
+              "en dissolution",
+              "à effet corrosif",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "acide"
@@ -7363,27 +7363,27 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "algues",
-              "déchets",
-              "la pâte",
-              "algues"
+              "aux algues",
+              "à l’écume",
+              "au varech",
+              "au goémon"
             ],
             "adj2=": [
-              "algal",
-              "- Je suis un sale",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en algues",
+              "en écume",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "algues",
-              "déchets",
-              "la pâte",
-              "algues"
+              "écume",
+              "varech",
+              "goémon"
             ],
             "noun=": [
-              "algues",
-              "déchets",
-              "la pâte",
-              "algues"
+              "algue",
+              "écume",
+              "varech",
+              "goémon"
             ]
           },
           "neutronflux": {
@@ -7392,16 +7392,16 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "neutron",
-              "flux"
+              "aux neutrons",
+              "au flux"
             ],
             "adj2=": [
-              "denses",
-              "instable",
-              "compacte",
-              "lourd",
-              "dégénéré",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "à haute densité",
+              "en équilibre instable",
+              "en bloc",
+              "en poids lourd",
+              "en dégénérescence",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "flux",
@@ -7418,16 +7418,16 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "deux fois",
-              "trois fois",
-              "clonés"
+              "en double",
+              "en triple",
+              "en clone"
             ],
             "adj2=": [
-              "clonés",
-              "homogénéisés",
-              "à deux fois cuites",
-              "cuites trois fois",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en clone",
+              "en mélange homogène",
+              "en double cuisson",
+              "en triple cuisson",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
               "breuvage de clonage"
@@ -7442,18 +7442,18 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "d’amidon"
+              "à l’amidon"
             ],
             "adj2=": [
-              "féculents",
-              "rapidement",
-              "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
+              "en fécule",
+              "à vive allure",
+              "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "d’amidon"
+              "amidon"
             ],
             "noun=": [
-              "d’amidon"
+              "amidon"
             ]
           },
           "Lignin": {
@@ -7462,18 +7462,18 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "Lignine"
+              "à la lignine"
             ],
             "adj2=": [
-              "Lignine",
-              "fraîche",
-              "vitalité"
+              "à la lignine",
+              "en primeur",
+              "à effet tonique"
             ],
             "nounPlural=": [
-              "Lignine"
+              "lignine"
             ],
             "noun=": [
-              "Lignine"
+              "lignine"
             ]
           }
         }
@@ -7550,13 +7550,13 @@
             "poil de dromade",
             "squames de dromade",
             "cendre",
-            "cheveux de nomade Issachari"
+            "cheveux de nomade issachari"
           ],
           "aIngredients=": [
             "une plume d’aubevoile",
             "un œuf d’aubevoile",
             "une feuille d’épine-de-chien",
-            "un fil de bannière Issachari",
+            "un fil de bannière issachari",
             "une épine de fractus",
             "=creaturePossessive= =creatureBodyPart=",
             "=creaturePossessive= =creatureBodyPart="
@@ -7793,7 +7793,7 @@
             "débris de métal",
             "débris électroniques",
             "alliage pur",
-            "crachat de Svardym",
+            "crachat de svardym",
             "poil de singe ogre",
             "poudre à canon",
             "squames d’ermite",
@@ -7850,7 +7850,7 @@
             "squames de Dévoreur",
             "paillettes du Spindle",
             "cendre",
-            "flocons de mousse tombale",
+            "flocons de mousse des tombes",
             "poussière d’os",
             "cheveux pétrifiés",
             "offrandes funéraires",
@@ -7929,7 +7929,7 @@
             "substance gluante",
             "charbon des blés",
             "rouille",
-            "fange"
+            "boue"
           ],
           "aIngredients=": [
             "un pied de champignon",
@@ -7976,7 +7976,7 @@
         "LakeHinnom": {
           "someIngredients=": [
             "algues",
-            "coquille d’œuf de Svardym",
+            "coquille d’œuf de svardym",
             "varech",
             "éclats de cristacier",
             "joue de perche",
@@ -7984,11 +7984,11 @@
             "saumure",
             "cheveux d’anguille",
             "éponge de tunnel",
-            "bave de Svardym",
+            "bave de svardym",
             "eau d’algues"
           ],
           "aIngredients=": [
-            "une perche prismatique",
+            "une perche prisme",
             "une écaille de perche",
             "une plume d’esh blanc",
             "un dollar-rebut",
@@ -8008,7 +8008,7 @@
             "corail d’or",
             "palladium",
             "algues",
-            "coquille d’œuf de Svardym",
+            "coquille d’œuf de svardym",
             "débris de cristal",
             "débris de métal",
             "débris électroniques",
@@ -8019,13 +8019,13 @@
             "saumure",
             "cheveux d’anguille",
             "éponge de tunnel",
-            "bave de Svardym",
+            "bave de svardym",
             "eau d’algues"
           ],
           "aIngredients=": [
             "un polype de corail",
             "un étai de palladium",
-            "une perche prismatique",
+            "une perche prisme",
             "une écaille de perche",
             "une plume d’esh blanc",
             "un dollar-rebut",
@@ -8049,7 +8049,7 @@
             "sel algébrique",
             "poussière de quartz",
             "hexagones",
-            "étoffe de pensée comprimée",
+            "matière de pensée comprimée",
             "champignon d’entropie",
             "feuilles d’arbre à glitchs",
             "crins de queue d’unimax",
@@ -8069,7 +8069,7 @@
             "un nombre négatif",
             "un nombre imaginaire",
             "une plume de roitelet onirique",
-            "une feuille de Chavvah, l’Arbre de Vie",
+            "une feuille de Chavvah, l’Arbre de la Vie",
             "un solide de Platon",
             "une scutelle de carapace étoilée",
             "un brin d’herbe à bruit",

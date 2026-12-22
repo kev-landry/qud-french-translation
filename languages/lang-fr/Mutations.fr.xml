@@ -868,16 +868,16 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Sunder Mind" DisplayName="Sunder Mind" BearerDescription="Les déchireurs mentaux" BiomeEpithet="Le cimetière psychique">
+    <mutation Name="Sunder Mind" DisplayName="Déchirement mental" BearerDescription="les déchireurs d’esprits" BiomeEpithet="cimetière psychique">
       <description>
-        <p>Vous déchirez l’esprit d’un ennemi, les laissant trembler dans la douleur.</p>
+        <p>Vous déchirez l’esprit d’un ennemi, le laissant tituber de douleur.</p>
       </description>
       <leveltext>
-        <p>Pendant 10 tours, vous vous engagez dans un combat psychique avec un adversaire, infligeant des dégâts à chaque tour.</p>
-        <p>Prendre une autre action que de passer le tour brisera la connexion.</p>
-        <p>Chaque tour, vous lancez une attaque mentale contre une armure mentale (AM).</p>
+        <p>Pendant 10 tours au plus, vous livrez un combat psychique à un adversaire et lui infligez des dégâts à chaque tour.</p>
+        <p>Toute autre action que passer votre tour rompt la connexion.</p>
+        <p>À chaque tour, vous effectuez une attaque mentale contre l’armure mentale (AM).</p>
         <statline Name="DamageIncrement" DisplayName="Augmentation des dégâts"/>
-        <p>Après le dixième tour, vous infligez des dégâts bonus égaux à la quantité totale de dégâts que vous avez infligés jusqu’à présent.</p>
+        <p>Après le dixième tour, vous infligez des dégâts bonus égaux au total des dégâts infligés jusque-là.</p>
         <statline Name="Range" DisplayName="Portée"/>
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>

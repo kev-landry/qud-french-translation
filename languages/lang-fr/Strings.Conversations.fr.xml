@@ -736,7 +736,7 @@ Je suis ici à cause de votre Gyre et de ses fléaux. Écoutez-moi, je vous le d
 Au prix de grands labeurs j’ai gravi le Spindle, et je souhaite maintenant en savoir plus sur notre monde et les mondes alentour. Me direz-vous ?
   </string>
   <string Context="Conversation Resheph.WhyHere.DestroyChoice.Text" ID="I cannot abide what you've done, and so come to smash order out of thee.">
-Je ne puis souffrir ce que vous avez fait, et je viens donc fracasser l’ordre qui est en toi.
+Je ne puis souffrir ce que vous avez fait, et je viens donc fracasser l’ordre qui est en vous.
   </string>
   <string Context="Conversation Resheph.WhyHere.EndChoice.Text" ID="{{emote|*Tremble in fear.*}}">
 {{emote|*Trembler de peur.*}}
@@ -12594,7 +12594,7 @@ J’espère tout de même =ifplayerplural:vous:te= revoir davantage à l’aveni
 Que l’eau vous garde, Yona.
   </string>
   <string Context="Conversation Yona.Start3.Text" ID="What have we here? Approach, =player.formalAddressTerm=, and be known.">
-Qu’avons-nous là ? Approche, =player.formalAddressTerm=, et fais-toi connaître.
+Qu’avons-nous là ? =ifplayerplural:Approchez:Approche=, =player.formalAddressTerm=, et =ifplayerplural:faites-vous:fais-toi= connaître.
   </string>
   <string Context="Conversation Yona.Start3.DeviceChoice.Text" ID="I seek a use for this repulsive device.">
 Je cherche à quoi peut servir ce dispositif répulsif.
@@ -15671,7 +15671,7 @@ Ou alors, je ne m’en souviens pas. Inutile de s’inquiéter, donc. N’est-ce
 Peut-être que vivre en parasite de Chavvah vous affecte l’esprit.
   </string>
   <string Context="Conversation Santalalotze.Memory.QuestionsChoice.Text" ID="I'd like to ask you about something else.">
-J’aimerais t’interroger sur autre chose.
+J’aimerais vous interroger sur autre chose.
   </string>
   <string Context="Conversation Santalalotze.Memory.EndChoice.Text" ID="Right.">
 En effet.

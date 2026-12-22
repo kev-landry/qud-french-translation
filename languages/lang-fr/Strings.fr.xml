@@ -1461,7 +1461,7 @@
   <string Context="JournalMapNote Category" ID="Miscellaneous">Divers</string>
   <string Context="JournalMapNote Category" ID="Natural Features">Caractéristiques naturelles</string>
   <string Context="JournalMapNote Category" ID="Oddities">Curiosités</string>
-  <string Context="JournalMapNote Category" ID="Settlements">Les établissements</string>
+  <string Context="JournalMapNote Category" ID="Settlements">Les communautés</string>
   <string Context="TwiddleObject - Error out of range (telekinetic)" ID="=subject.does:are= out of your telekinetic range.">=subject.does:être= - Vous êtes hors de votre portée télécinétique.</string>
   <string Context="TwiddleObject - Error out of range" ID="You cannot do that from here.">Vous ne pouvez pas faire ça d’ici.</string>
   <string Context="Journal - Finalize entry text" ID="=text|capitalize=">=text|capitalize=</string>
@@ -1490,7 +1490,7 @@
   <string Context="journal category" ID="Oddities">Curiosités</string>
   <string Context="journal category" ID="Ruins with Becoming Nooks">Les ruines à coins de transformation</string>
   <string Context="journal category" ID="Ruins">Les ruines</string>
-  <string Context="journal category" ID="Settlements">Les établissements</string>
+  <string Context="journal category" ID="Settlements">Les communautés</string>
   <string Context="journal category" ID="Named Locations">Les lieux nommés</string>
   <string Context="journal category" ID="Miscellaneous">Divers</string>
   <string Context="journal category" ID="General">Général</string>
@@ -2691,7 +2691,7 @@
   <string Context="FabricateFromSelf Default FabricateVerb" ID="fabricate">fabrication</string>
   <string Context="FabricateFromSelf Default FabricateSource" ID="the substance of =subject.their= body">la substance de =subject.their= corps</string>
   <string Context="FabricateFromSelf Default FabricateSource (short)" ID="=subject.their= body">=subject.their= corps</string>
-  <string Context="FabricateFromSelf Ability DisplayName" ID="Fabricate =sample.name:asIfKnown|pluralize=">Fabrication =sample.name:asIfKnown|pluralize=</string>
+  <string Context="FabricateFromSelf Ability DisplayName" ID="Fabricate =sample.name:asIfKnown|pluralize=">Fabriquer des =sample.name:asIfKnown|pluralize=</string>
   <string Context="FabricateFromSelf Failure Popup (player only, health too low)" ID="Your health is too weak to do that.">Votre santé est trop faible pour le faire.</string>
   <string Context="FabricateFromSelf MessageLog" ID="=subject.Does#fabricateVerb= =number.a.or.cardinal.names#object= from =source=.">=subject.Does#fabricateVerb= =number.a.or.cardinal.names#object= à partir de =source=.</string>
   <string Context="FabricateFromSelf TakeDamage Message (TODO:TakeDamage rewrite)" ID="from using =sourceShort= as raw materials.">à force d’utiliser =sourceShort= comme matière première.</string>
@@ -3067,12 +3067,12 @@
   <string Context="Cursed RulesPostfix Default" ID="Cannot be removed once equipped.">Il ne peut pas être retiré une fois équipé.</string>
   <string Context="Cursed Unequip Fail" ID="You can't remove =object.the.name=.">Vous ne pouvez pas retirer =object.the.name=.</string>
   <string Context="CyberneticsCreditWedge RulesPostfix" ID="Credits remaining: {{C|=credits==glyph.strip:Credits=}}">Crédits restants : {{C|=credits==glyph.strip:Credits=}}</string>
-  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 0-15 (BaseState, frame=KKKK)" ID="{{K|amaranthine}} prism">{{K|amarante}} prisme</string>
-  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 16-19 (State1, frame=yKKy)" ID="{{K|amara{{y|n}}thine}} prism">{{K|Amara{{y|n}}thine}} prisme</string>
-  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 17-23 (State2, frame=yKyY)" ID="{{K|amar{{y|a{{Y|n}}t}}hine}} prism">{{K|l’amère{{y|à la{{Y|n}}le}}dans le}} prisme</string>
-  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 24-27 (State3, frame=ryYK)" ID="{{K|am{{y|ar{{Y|a{{R|n}}t}}hi}}ne}} prism">{{K|Je suis{{y|le{{Y|à la{{R|n}}le}}Je vous salue .}}ne}} prisme</string>
-  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 28-31 (State4, frame=yYrR)" ID="{{y|am{{Y|a{{y|r{{r|a{{R|n}}t}}h}}i}}ne}} prism">{{y|Je suis{{Y|à la{{y|R{{r|à la{{R|n}}le}}h) le}}Je suis}}ne}} prisme</string>
-  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 32+ (State5, frame=yRYr)" ID="{{r|a{{R|m{{Y|a{{y|r{{r|a{{R|n}}t}}h}}i}}n}}e}} prism">{{r|à la{{R|le{{Y|à la{{y|R{{r|à la{{R|n}}le}}h) le}}Je suis}}n}}Le}} prisme</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 0-15 (BaseState, frame=KKKK)" ID="{{K|amaranthine}} prism">prisme {{K|amarante}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 16-19 (State1, frame=yKKy)" ID="{{K|amara{{y|n}}thine}} prism">prisme {{K|amara{{y|n}}te}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 17-23 (State2, frame=yKyY)" ID="{{K|amar{{y|a{{Y|n}}t}}hine}} prism">prisme {{K|amar{{y|a{{Y|n}}t}}e}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 24-27 (State3, frame=ryYK)" ID="{{K|am{{y|ar{{Y|a{{R|n}}t}}hi}}ne}} prism">prisme {{K|am{{y|ar{{Y|a{{R|n}}t}}e}}}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 28-31 (State4, frame=yYrR)" ID="{{y|am{{Y|a{{y|r{{r|a{{R|n}}t}}h}}i}}ne}} prism">prisme {{y|am{{Y|a{{y|r{{r|a{{R|n}}t}}e}}}}}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 32+ (State5, frame=yRYr)" ID="{{r|a{{R|m{{Y|a{{y|r{{r|a{{R|n}}t}}h}}i}}n}}e}} prism">prisme {{r|a{{R|m{{Y|a{{y|r{{r|a{{R|n}}t}}e}}}}}}}}</string>
   <string Context="CyclopeanPrism AmaranthinePrism PtohDispleasurePopup" ID="From across the psychic sea, you feel the glare of unseen eyes. Someone is disappointed in you.">Du côté opposé de la mer psychique, vous ressentez le regard des yeux invisibles. Quelqu’un est déçu de vous.</string>
   <string Context="DataDisk GetDisplayNameEvent Item" ID=": {{C|=resultingitem=}} &lt;=bitcost=&gt;" OrderAdjust="5">: {{C|=resultingitem=}} &lt;=bitcost=&gt;</string>
   <string Context="DataDisk GetDisplayNameEvent Mod" ID=": [{{W|Item mod}}] - {{C|=modname=}}" OrderAdjust="5">: [{{W|Modification d’objet}}] - {{C|=modname=}}</string>
@@ -4189,34 +4189,34 @@
   <string Context="StunningForce Use Message Other Away" ID="=subject.Does:feel= a concussive blast =dir.from.the.direction=!">=subject.Does:sentir= une explosion cérébrale =dir.from.the.direction= !</string>
   <string Context="StunningForce TargetPicker Label" ID="Stunning Force">Force étonnante</string>
   <string Context="StunningForce ActivatedAbility Name" ID="Stunning Force">Force étonnante</string>
-  <string Context="SunderMind MemberOfPsychicBattle Effect Description" ID="locked in psychic battle">enfermé dans une bataille psychique</string>
-  <string Context="SunderMind Canceled" ID="Your concentration slips and the channel between you and =object.the.name= dissipates into aether.">Votre concentration s’écarte et le canal entre vous et =object.the.name= se dissipe en éther.</string>
-  <string Context="SunderMind Canceled" ID="Your concentration slips and the channel dissipates.">Votre concentration s’effondre et le canal se dissipe.</string>
-  <string Context="SunderMind Start Channeling" ID="You burrow a channel through the psychic aether to =object.the.name= and begin to sunder =object.its= mind!">Vous creusez un canal à travers l’éther psychique pour =object.the.name= et commencez à déchirer =object.its= esprit !</string>
-  <string Context="SunderMind Start Channeling against player" ID="=subject.The.name= =subject.to.the.direction= =subject.verb:burrow= a channel through the psychic aether and =subject.verb:begin= to sunder your mind!">=subject.The.name= =subject.to.the.direction= =subject.verb:creuser= un canal à travers l’éther psychique et =subject.verb:commencer= pour déchirer votre esprit !</string>
-  <string Context="SunderMind death by head explode pt.1" ID="Your sense of self is pulled apart by what feels like a billion years of geologic pressure.">Votre sens de soi est déchiré par ce qui semble être un milliard d’années de pression géologique.</string>
+  <string Context="SunderMind MemberOfPsychicBattle Effect Description" ID="locked in psychic battle">en plein combat psychique</string>
+  <string Context="SunderMind Canceled" ID="Your concentration slips and the channel between you and =object.the.name= dissipates into aether.">Votre concentration se relâche et le canal entre vous et =object.the.name= se dissipe dans l’éther.</string>
+  <string Context="SunderMind Canceled" ID="Your concentration slips and the channel dissipates.">Votre concentration se relâche et le canal se dissipe.</string>
+  <string Context="SunderMind Start Channeling" ID="You burrow a channel through the psychic aether to =object.the.name= and begin to sunder =object.its= mind!">Vous creusez un canal à travers l’éther psychique jusqu’=object.the.name|au= et commencez à déchirer =object.its:m= esprit !</string>
+  <string Context="SunderMind Start Channeling against player" ID="=subject.The.name= =subject.to.the.direction= =subject.verb:burrow= a channel through the psychic aether and =subject.verb:begin= to sunder your mind!">=subject.The.name= =subject.to.the.direction= =subject.verb:creuser= un canal à travers l’éther psychique et =subject.verb:commencer= à déchirer votre esprit !</string>
+  <string Context="SunderMind death by head explode pt.1" ID="Your sense of self is pulled apart by what feels like a billion years of geologic pressure.">Votre moi se disloque sous ce qui semble être un milliard d’années de pression géologique.</string>
   <string Context="SunderMind death by head explode pt.2" ID="Your head explodes!">Votre tête explose !</string>
-  <string Context="SunderMind head explode witnessed" ID="=subject.The.name's:withTitles= head explodes!">=subject.The.name's:withTitles= La tête explose !</string>
-  <string Context="SunderMind DeathReason" ID="Your head was exploded by =object.a.name:withTitles=.">Votre tête a été explosée par =object.a.name:withTitles=.</string>
-  <string Context="SunderMind ThirdPerson DeathReason" ID="=subject.Its= head was exploded by =object.a.name:withTitles=.">=subject.Its= La tête a été explosée par =object.a.name:withTitles=.</string>
-  <string Context="SunderMind Nosebleed death source" ID="psychic attack">attaque psychique</string>
-  <string Context="SunderMind Nosebleed start" ID="=subject.The.name's:withTitles= nose begins to bleed.">=subject.The.name's:withTitles= Le nez commence à saigner.</string>
-  <string Context="SunderMind Nosebleed death source" ID="nosebleed">saignement du nez</string>
-  <string Context="SunderMind Nosebleed start (robot)" ID="=subject.The.name's:withTitles= core begins to leak.">=subject.The.name's:withTitles= Le noyau commence à fuir.</string>
-  <string Context="SunderMind Nosebleed death source (for robot)" ID="processor leak">fuite de processeur</string>
-  <string Context="SunderMind Nosebleed start (brain)" ID="=subject.The.name's:withTitles= brain begins to hemorrhage.">=subject.The.name's:withTitles= Le cerveau commence à saigner.</string>
-  <string Context="SunderMind Nosebleed death source" ID="hemorrhage">hémorragie</string>
-  <string Context="SunderMind Nosebleed death reason" ID="You died from =source|article=.">Vous êtes mort =source|article|de=.</string>
+  <string Context="SunderMind head explode witnessed" ID="=subject.The.name's:withTitles= head explodes!">=subject.The.name's:withTitles= tête explose !</string>
+  <string Context="SunderMind DeathReason" ID="Your head was exploded by =object.a.name:withTitles=.">Votre tête a explosé sous l’assaut =object.a.name:withTitles|de=.</string>
+  <string Context="SunderMind ThirdPerson DeathReason" ID="=subject.Its= head was exploded by =object.a.name:withTitles=.">=subject.Its:f= tête a explosé sous l’assaut =object.a.name:withTitles|de=.</string>
+  <string Context="SunderMind Nosebleed death source" ID="psychic attack">une attaque psychique</string>
+  <string Context="SunderMind Nosebleed start" ID="=subject.The.name's:withTitles= nose begins to bleed.">=subject.The.name's:withTitles= nez commence à saigner.</string>
+  <string Context="SunderMind Nosebleed death source" ID="nosebleed">un saignement de nez</string>
+  <string Context="SunderMind Nosebleed start (robot)" ID="=subject.The.name's:withTitles= core begins to leak.">=subject.The.name's:withTitles= noyau commence à fuir.</string>
+  <string Context="SunderMind Nosebleed death source (for robot)" ID="processor leak">une fuite de processeur</string>
+  <string Context="SunderMind Nosebleed start (brain)" ID="=subject.The.name's:withTitles= brain begins to hemorrhage.">=subject.The.name's:withTitles= cerveau commence à faire une hémorragie.</string>
+  <string Context="SunderMind Nosebleed death source" ID="hemorrhage">une hémorragie</string>
+  <string Context="SunderMind Nosebleed death reason" ID="You died from =source|article=.">Vous avez succombé =source|article|au=.</string>
   <string Context="SunderMind damage message" ID="from =source|article=.">à cause =source|article|de=.</string>
-  <string Context="SunderMind PenetrationFailure" ID="Your attack fails to penetrate =object.the.name's:withTitles= mental defenses.">Votre attaque ne parvient pas à pénétrer =object.the.name's:withTitles= les défenses mentales.</string>
-  <string Context="SunderMind Blast Damage Message" ID="=subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!">=subject.Does:pourfendre= =object.the.name's:withTitles= l’esprit=pens.pens= pour %d dommages !</string>
-  <string Context="SunderMind Blast attempt but 0" ID="=subject.Does:attempt= to burrow a channel through the psychic aether and sunder =object.the.name's= mind, but the attack has no effect.">=subject.Does:tenter= Pour creuser un canal à travers l’éther psychique et sunder =object.the.name's= esprit, mais l’attaque n’a pas d’effet.</string>
-  <string Context="SunderMind Target Picker Title" ID="Sunder Mind">Sunder Mind</string>
+  <string Context="SunderMind PenetrationFailure" ID="Your attack fails to penetrate =object.the.name's:withTitles= mental defenses.">Votre attaque ne parvient pas à pénétrer =object.the.name's:withTitles= défense mentale.</string>
+  <string Context="SunderMind Blast Damage Message" ID="=subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!">=subject.Does:déchirer= =object.the.name's:withTitles= esprit =pens.pens= en infligeant des dégâts (%d) !</string>
+  <string Context="SunderMind Blast attempt but 0" ID="=subject.Does:attempt= to burrow a channel through the psychic aether and sunder =object.the.name's= mind, but the attack has no effect.">=subject.Does:tenter= de creuser un canal à travers l’éther psychique et de déchirer =object.the.name's= esprit, mais l’attaque n’a aucun effet.</string>
+  <string Context="SunderMind Target Picker Title" ID="Sunder Mind">Déchirement mental</string>
   <string Context="SunderMind Confirm Self Target" ID="Are you sure you want to sunder your own mind?">Voulez-vous vraiment déchirer votre propre esprit ?</string>
-  <string Context="SunderMind target slipped" ID="You cannot sufficiently grasp the mind there to sunder it.">Vous ne pouvez pas suffisamment saisir l’esprit pour le déchirer.</string>
-  <string Context="SunderMind no target" ID="There's no target with a mind there.">Il n’y a pas de cible avec un esprit là-bas.</string>
-  <string Context="SunderMind already being sundered" ID="That target is already locked in psychic battle!">Cette cible est déjà enfermée dans une bataille psychique !</string>
-  <string Context="SunderMind Ability Name" ID="Sunder Mind">Sunder Mind</string>
+  <string Context="SunderMind target slipped" ID="You cannot sufficiently grasp the mind there to sunder it.">Vous n’avez pas assez de prise sur cet esprit pour le déchirer.</string>
+  <string Context="SunderMind no target" ID="There's no target with a mind there.">Il n’y a là aucune cible dotée d’un esprit.</string>
+  <string Context="SunderMind already being sundered" ID="That target is already locked in psychic battle!">Cette cible est déjà en plein combat psychique !</string>
+  <string Context="SunderMind Ability Name" ID="Sunder Mind">Déchirement mental</string>
   <string Context="Telepathy Activated Ability Name" ID="Telepathy">Télépathie</string>
   <string Context="Teleportation MovementCapabilities" ID="Teleport">Téléportation</string>
   <string Context="Teleportation TargetPicker Label" ID="Teleport">Téléportation</string>
@@ -5278,7 +5278,7 @@
   <string Context="Belcher Verb (default)" ID="belch">éructer</string>
   <string Context="ModGlassArmor Damage MessageTemplate" ID="=target.Does:take= =amount= damage from =origin.its= glass armor.">=target.Does:subir= des dégâts (=amount=) à cause de =origin.its:m= armure de verre.</string>
   <string Context="Physics ObjectEnteringCellEvent PlayerBlocked" ID="The way is blocked by =object.a.name=.">Le chemin est bloqué par =object.a.name=.</string>
-  <string Context="JournalMapNote Settlement Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Settlements}} section of your journal.">Vous notez un emplacement dans la section {{W|=locationPath|category= &gt; Les établissements}} de votre journal : =note.text=</string>
+  <string Context="JournalMapNote Settlement Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Settlements}} section of your journal.">Vous notez un emplacement dans la section {{W|=locationPath|category= &gt; Les communautés}} de votre journal : =note.text=</string>
   <string Context="HistoricEvent NewGovernment profaneThing" ID="those who =spice:commonPhrases.profane.!random= the king">ceux qui =spice:commonPhrases.profane.!random= le roi</string>
   <string Context="RelicGenerator Hated Factions Description" ID=" There's an engraving of =factionId.factionName= being =spice:instancesOf.disparaged.!random=." Value=" Une gravure représente =factionId.factionName=, que l’on vient =spice:instancesOf.disparaged.!random|de=."/>
   <string Context="Flying Effect DisplayName" ID="flying">en vol</string>
