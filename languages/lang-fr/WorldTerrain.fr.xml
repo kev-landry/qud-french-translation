@@ -145,7 +145,7 @@
   </object>
   <object Name="TerrainLakeHinnom" Load="Merge">
     <part Name="Render" DisplayName="lac Hinnom"/>
-    <part Name="Description" Short="Les doigts de corail poussent du tronc de l’éponge et perçant la floraison des algues, où les échevres blanches affluent en centaines."/>
+    <part Name="Description" Short="Les doigts de corail poussent du tronc de l’éponge et perçant la floraison des algues, où les esh blancs affluent par centaines."/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainPalladiumReef" Load="Merge">

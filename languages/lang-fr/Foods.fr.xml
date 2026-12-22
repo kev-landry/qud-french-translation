@@ -221,10 +221,10 @@
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Yondercane" Load="Merge">
-    <part Name="Render" DisplayName="{{W|yondercane}}"/>
+    <part Name="Render" DisplayName="{{W|canne d’ailleurs}}"/>
     <part Name="Description" Short="La tige cannelée d’une broussaille d’ailleurs emplumée ploie vers un point lointain, comme flou à l’horizon."/>
     <part Name="Food" Message="Ça a le goût de loin."/>
-    <xtagGrammar gender="m" massNoun="false"/>
+    <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Vinewafer" Load="Merge">
     <part Name="Render" DisplayName="vinewafer"/>
@@ -427,9 +427,9 @@
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Fermented Yondercane" Load="Merge">
-    <part Name="Render" DisplayName="{{B|yondercane fermenté}}"/>
+    <part Name="Render" DisplayName="{{B|canne d’ailleurs fermentée}}"/>
     <part Name="Description" Short="Des cristaux de sel vieux de plusieurs semaines tapissent les sillons cannelés d’une tige humide."/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Fermented Yuckwheat Stem" Load="Merge">
     <part Name="Render" DisplayName="{{w|tige de yuckwheat fermentée}}"/>

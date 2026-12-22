@@ -444,7 +444,7 @@
     <tag Name="DisplayCharacter" Value="8"/>
   </object>
   <object Name="Data_Asterisk_SpiceVillage" Load="Merge">
-    <tag Name="Postfix" Value="Il est gravé avec des icônes dédiées à =spice.entity:sacredThing:the act of procreating=."/>
+    <tag Name="Postfix" Value="Des icônes y sont gravées, en hommage =spice.entity:sacredThing:the act of procreating|au=."/>
   </object>
   <object Name="Data_Asterisk_Joppa" Load="Merge">
     <tag Name="DisplayName" Value="Joppa"/>

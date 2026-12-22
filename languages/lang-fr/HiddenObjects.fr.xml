@@ -963,7 +963,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Orchid Limestone" Load="Merge">
-    <part Name="Render" DisplayName="citron d’orchidée"/>
+    <part Name="Render" DisplayName="calcaire d’orchidée stellaire"/>
     <part Name="Description" Short="L’astrocalcite brute fusionnée dans l’échappement des vaisseaux stellaires conserve les géométries biologiques et les teintes colorées de la vie en coquille. Elle sera finalement pressurisée et polie jusqu’à sa forme de maçonnerie."/>
     <xtagGrammar massNoun="false" gender="m"/>
   </object>
@@ -998,9 +998,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Orchid Lily" Load="Merge">
-    <part Name="Render" DisplayName="fleur étoilée des orchidées"/>
+    <part Name="Render" DisplayName="lis d’orchidée stellaire"/>
     <part Name="Description" Short="Cinq lobes verdâtres tombent d’une fleur étoilée de la couleur d’un gaz d’échappement brûlant. Ils flottent en cercles, poussés par un impulsion rhizomique."/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Nails of Jy" Load="Merge">
     <part Name="Render" DisplayName="ongles de Jy"/>
@@ -1174,7 +1174,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Amaranthine Dust" Load="Merge">
-    <part Name="Render" DisplayName="{{r|poussière d’amaranthine}}"/>
+    <part Name="Render" DisplayName="{{r|poussière amarante}}"/>
     <part Name="Description" Short="Le cristal sombre a été brisé et réduit en poussière. Un million de mondes de soi ont été effondrés."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1485,8 +1485,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Fangs" Load="Merge">
-    <part Name="Render" DisplayName="dents"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="crocs"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Pincer" Load="Merge">
     <part Name="Render" DisplayName="griffe"/>

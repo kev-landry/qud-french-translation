@@ -3084,12 +3084,12 @@
     </namestyle>
     <namestyle Name="Templar Commander Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="Chevalier commandant du Saint Temple"/>
+        <template Name="Chevalier commandeur du Saint Temple"/>
       </templates>
     </namestyle>
     <namestyle Name="Templar Wraith Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="Templier des Raiths-Chevaliers du Honorum binaire"/>
+        <template Name="Chevalier-spectre templier de l’Honorum binaire"/>
       </templates>
     </namestyle>
     <namestyle Name="Templar Grand Newfather Title" Load="Merge">

@@ -2685,7 +2685,7 @@
         "profanent",
         "raillent",
         "méprisent",
-        "violent",
+        "outragent",
         "insultent"
       ],
       "misuse=": [
@@ -3678,8 +3678,8 @@
       ],
       "aboveAllElse=": [
         "avant tout",
-        "tout ce qui arrive",
-        "Tant que vous êtes respectueux",
+        "quoi qu’il arrive",
+        "pour peu que vous nous respectiez",
         "selon nos coutumes"
       ],
       "letItAlwaysBeSo=": [
@@ -3970,14 +3970,14 @@
       "nul autre que =spice:personNouns.!random|le= ne peut connaître =sacredThing=",
       "=spice:placeNouns.!random|le|au= gît =spice:instancesOf.divineFeeling.!random|le=",
       "=spice:placeNouns.!random|le|au= gît =spice:instancesOf.profaneFeeling.!random|le=",
-      "on n’échange pas =sacredThing= contre =valuedOre=",
+      "on n’échange pas =sacredThing= contre quantité =valuedOre|de=",
       "plantez des graines dans =arableLand= et récoltez =sacredThing=",
       "=spice:personNouns.!random|le= =spice:adjectives.!random= connaît =spice:commonPhrases.sanctity.!random|le= =sacredThing|de=",
       "=spice:personNouns.!random|le= =spice:adjectives.!random= connaît =spice:commonPhrases.profanity.!random|le= =profaneThing|de=",
       "=activity= mène =profaneThing|au=",
       "=activity= n’est pas une façon d’honorer =sacredThing=",
-      "accueillez les étrangers pour =villageActivity=, mais enseignez-leur =spice:commonPhrases.sanctity.!random|le= =sacredThing|de=",
-      "accueillez les étrangers pour =villageActivity=, mais enseignez-leur =spice:commonPhrases.profanity.!random|le= =profaneThing|de=",
+      "laissez les étrangers =villageActivity=, mais enseignez-leur =spice:commonPhrases.sanctity.!random|le= =sacredThing|de=",
+      "laissez les étrangers =villageActivity=, mais enseignez-leur =spice:commonPhrases.profanity.!random|le= =profaneThing|de=",
       "gardez-vous de =spice:commonPhrases.trek.!random= vers =spice:placeNouns.!random|le=",
       "=spice:nouns.!random|le= d’aujourd’hui vaut =spice:nouns.!random|le= de demain",
       "connaître =sacredThing=, c’est connaître =spice:nouns.!random|le=",
@@ -3993,14 +3993,14 @@
       "=spice:instancesOf.bless.!random= =sacredThing=",
       "=spice:instancesOf.curse.!random= =profaneThing=",
       "nul autre que =spice:personNouns.!random|le= ne peut connaître =sacredThing=",
-      "on n’échange pas =sacredThing= contre =valuedOre=",
+      "on n’échange pas =sacredThing= contre quantité =valuedOre|de=",
       "plantez des graines dans =arableLand= et récoltez =sacredThing=",
       "=spice:personNouns.!random|le= =spice:adjectives.!random= connaît =spice:commonPhrases.sanctity.!random|le= =sacredThing|de=",
       "=spice:personNouns.!random|le= =spice:adjectives.!random= connaît =spice:commonPhrases.profanity.!random|le= =profaneThing|de=",
       "=activity= mène =profaneThing|au=",
       "=activity= n’est pas une façon d’honorer =sacredThing=",
-      "accueillez les étrangers pour =villageActivity=, mais enseignez-leur =spice:commonPhrases.sanctity.!random|le= =sacredThing|de=",
-      "accueillez les étrangers pour =villageActivity=, mais enseignez-leur =spice:commonPhrases.profanity.!random|le= =profaneThing|de=",
+      "laissez les étrangers =villageActivity=, mais enseignez-leur =spice:commonPhrases.sanctity.!random|le= =sacredThing|de=",
+      "laissez les étrangers =villageActivity=, mais enseignez-leur =spice:commonPhrases.profanity.!random|le= =profaneThing|de=",
       "connaître =sacredThing=, c’est connaître =spice:nouns.!random|le=",
       "on ne saurait comparer =sacredThing= =sacredThing|au=",
       "comme =spice:nouns.!random|le= pour =spice:personNouns.!random|le=, ainsi =sacredThing= pour nous",
@@ -4750,21 +4750,21 @@
       "reasonForFounding": {
         "farming": {
           "defaultFoundingText=": [
-            "à cause de la =arableLand= à proximité"
+            "à cause =arableLand|de= des environs"
           ],
           "sacredThing=": [
-            "trouver =arableLand= Pour ceux qui aiment =sacredThing="
+            "la découverte =arableLand|de= pour ceux qui aiment =sacredThing="
           ],
           "profaneThing=": [
-            "ceux qui s’opposent =arableLand= et =sacredThing="
+            "ceux qui s’opposent =arableLand|au= et =sacredThing|au="
           ]
         },
         "escapePersecution": {
           "defaultFoundingText=": [
-            "afin d’échapper à la persécution des méprisants =sacredThing="
+            "pour échapper à la persécution de ceux qui méprisent =sacredThing="
           ],
           "sacredThing=": [
-            "échapper à la persécution pour avoir aimé =sacredThing="
+            "le refuge de ceux qu’on persécute pour leur amour =sacredThing|de="
           ],
           "profaneThing=": [
             "les persécuteurs de ceux qui aiment =sacredThing="
@@ -4772,43 +4772,43 @@
         },
         "monastery": {
           "defaultFoundingText=": [
-            "pour la réflexion sur =sacredThing="
+            "pour la contemplation =sacredThing|de="
           ],
           "sacredThing=": [
-            "la contemplation de =sacredThing="
+            "la contemplation =sacredThing|de="
           ],
           "profaneThing=": [
-            "la profanation de =sacredThing="
+            "la profanation =sacredThing|de="
           ]
         },
         "outpost": {
           "defaultFoundingText=": [
-            "pour défendre =sacredThing= et la pratique de =activity="
+            "pour défendre =sacredThing= et l’art =activity|de="
           ],
           "sacredThing=": [
-            "la défense de =sacredThing="
+            "la défense =sacredThing|de="
           ],
           "profaneThing=": [
-            "l’attaque de =sacredThing="
+            "les attaques contre =sacredThing="
           ]
         },
         "prospecting": {
           "defaultFoundingText=": [
-            "à rechercher =valuedOre="
+            "pour partir en quête =valuedOre|de="
           ],
           "sacredThing=": [
-            "trouver le lieu idéal pour =activity="
+            "la découverte du lieu idéal pour =activity="
           ],
           "profaneThing=": [
-            "la haine de =activity="
+            "ceux qui détestent =activity="
           ]
         },
         "proselytization": {
           "defaultFoundingText=": [
-            "pour répandre l’Évangile de =sacredThing="
+            "pour répandre l’évangile =sacredThing|de="
           ],
           "sacredThing=": [
-            "répandre l’Évangile de =sacredThing="
+            "la propagation de l’évangile =sacredThing|de="
           ],
           "profaneThing=": [
             "ceux qui profanent =sacredThing="
@@ -4816,17 +4816,17 @@
         }
       },
       "SignatureHistoricObject=": [
-        "le plus ancien =var=",
-        "le plus pur =var=",
-        "le =var= de =legendaryFigure="
+        "=var= des premiers temps",
+        "=var= à la pureté sans égale",
+        "=var= de légende"
       ],
       "grewTiredOf=": [
-        "Je me suis lassée de =activity=",
-        "Pendant des années, j’ai passé mon temps =activity="
+        "j’en ai eu assez =activity|de=",
+        "pendant des années, j’ai passé mon temps à =activity="
       ],
       "immigrants": {
         "immigrantPopReason=": [
-          "Après des années de =activity=, nous sommes venus sur ce village et nous avons intégré avec ses villageois."
+          "Après des années à =activity=, nous avons découvert ce village et fait notre place parmi ses habitants."
         ]
       },
       "government": {
@@ -4864,10 +4864,10 @@
       },
       "food": {
         "specialDishNames=": [
-          "=descriptor= =spice:cooking.recipeNames.categorizedFoods.$dishName.!random=",
-          "=descriptor|'s= =spice:cooking.recipeNames.categorizedFoods.$dishName.!random=",
-          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= de la =descriptor=",
-          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= =descriptor="
+          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= façon =descriptor=",
+          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= =descriptor|de=",
+          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= =descriptor|de=",
+          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= façon =descriptor="
         ]
       },
       "festivalName=": [
@@ -4879,10 +4879,10 @@
           "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
         ],
         "settledHere=": [
-          "Je suis venu sur ce village et ses habitants. =^:villageTask.!random=."
+          "j’ai découvert ce village et ses habitants. Ils m’ont demandé =^:villageTask.!random|de=."
         ],
         "villageTask=": [
-          "employer mes compétences magistrales et diriger le village"
+          "mettre en œuvre des talents magistraux et de diriger le village"
         ],
         "introDialog=": [
           "=^:welcome.!random|capitalize=. =^:hereYoullFind.!random|capitalize=. =^:youMayDrink.!random|capitalize=."
@@ -4892,11 +4892,11 @@
           "=spice:commonPhrases.adventurer.!random=, bienvenue au village =spice.entity:name|de="
         ],
         "hereYoullFind=": [
-          "vous trouverez ici de l’ombre et des victuailles, ainsi que d’autres provisions qui vous aideront à mieux fouiller les cavernes de rouille en quête de trésors",
+          "vous trouverez ici ombre et pitance, ainsi que d’autres provisions qui vous aideront à mieux fouiller les cavernes de rouille en quête de trésors",
           "notre =spice:commonPhrases.clan.!random= aime =spice.entity:sacredThing= et abhorre =spice.entity:profaneThing="
         ],
         "youMayDrink=": [
-          "=spice:instancesOf.aboveAllElse.!random=Vous pouvez boire de notre eau douce et vous rassasier de soif."
+          "=spice:instancesOf.aboveAllElse.!random=, vous pouvez boire de notre eau douce et étancher votre soif"
         ]
       },
       "warden": {
@@ -4904,10 +4904,10 @@
           "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
         ],
         "settledHere=": [
-          "Je suis venu sur ce village et ses habitants. =^:villageTask.!random=."
+          "j’ai découvert ce village et ses habitants. Ils m’ont demandé =^:villageTask.!random|de=."
         ],
         "villageTask=": [
-          "Je vais utiliser mes compétences martiales et protéger le village."
+          "mettre en œuvre des talents martiaux et de protéger le village"
         ],
         "introDialog=": [
           "Tenez-vous à carreau, =spice:commonPhrases.adventurer.!random=.",
@@ -4918,68 +4918,68 @@
       },
       "merchant": {
         "reasonIBecame=": [
-          "La =spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
         ],
         "settledHere=": [
-          "Je suis venu sur ce village et ses habitants, et je =^:villageTask.!random=."
+          "j’ai découvert ce village et ses habitants, et =^:villageTask.!random=."
         ],
         "villageTask=": [
-          "J’ai créé une boutique pour mon commerce."
+          "j’ai ouvert une échoppe pour mon commerce"
         ]
       },
       "tinker": {
         "reasonIBecame=": [
-          "J’ai fini par m’ennuyer de =spice:villages.grewTiredOf.!random|capitalize=. J’ai fini par m’installer ici =^:settledHere.!random|capitalize="
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
         ],
         "settledHere=": [
-          "Je suis venu sur ce village et ses habitants, et je =^:villageTask.!random=."
+          "j’ai découvert ce village et ses habitants, et =^:villageTask.!random=."
         ],
         "villageTask=": [
-          "mettre en place un atelier et réparer les gadgets du village"
+          "j’ai monté un atelier, où je répare les gadgets du village"
         ]
       },
       "apothecary": {
         "reasonIBecame=": [
-          "J’ai fini par m’ennuyer de =spice:villages.grewTiredOf.!random|capitalize=. J’ai fini par m’installer ici =^:settledHere.!random|capitalize="
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
         ],
         "settledHere=": [
-          "Je suis venu sur ce village et ses habitants, et je =^:villageTask.!random=."
+          "j’ai découvert ce village et ses habitants, et =^:villageTask.!random=."
         ],
         "villageTask=": [
-          "ouvrir une boutique et mélanger des élixiers"
+          "j’ai ouvert une échoppe, où je mélange des élixirs"
         ]
       },
       "villager": {
         "reasonIBecame=": [
-          "J’ai fini par m’ennuyer de =spice:villages.grewTiredOf.!random|capitalize=. J’ai fini par m’installer ici =^:settledHere.!random|capitalize="
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
         ],
         "settledHere=": [
-          "Je suis venu sur ce village et ses habitants, et je =^:villageTask.!random=."
+          "j’ai découvert ce village et ses habitants, et =^:villageTask.!random=."
         ],
         "villageTask=": [
-          "m’installer"
+          "j’y ai élu domicile"
         ]
       },
       "pet": {
         "originStorySingle=": [
-          "=petName|capitalize= est venu un jour et a commencé =villageActivity=.",
-          "=sample.They= est venu un jour et a commencé =villageActivity=.",
-          "=sample.They've= J’ai été ici aussi longtemps que je me souviens. =villageActivity=.",
-          "=petName|capitalize= =sample.verb:has= J’ai été ici aussi longtemps que je me souviens. =villageActivity=.",
-          "=petName|capitalize= Qui sait ?",
-          "Demandez =sample.them= à vous-même.",
-          "Peut-être =sample.they= pensait que =sample.they= pourrait trouver =valuedOre= ici.",
-          "Oh, =petName|capitalize= ? Je suppose que c’est à cause de =sample.their= amour pour =spice.entity:sacredThing=."
+          "=petName|capitalize= =sample.verb:avoir= débarqué un beau jour et =sample.verb:avoir= commencé à =villageActivity=.",
+          "=sample.They've= débarqué un beau jour et =sample.verb:avoir= commencé à =villageActivity=.",
+          "=sample.They've= toujours été là, du plus loin que je me souvienne, à =villageActivity=.",
+          "=petName|capitalize= =sample.verb:avoir= toujours été là, du plus loin que je me souvienne, à =villageActivity=.",
+          "=petName|capitalize= ? Allez savoir.",
+          "Demandez-=sample.ifPlural:leur:lui= vous-même.",
+          "Peut-être qu’=sample.they= =sample.ifPlural:croyaient:croyait= pouvoir faire provision =valuedOre|de= ici.",
+          "Oh, =petName|capitalize= ? Par amour =spice.entity:sacredThing|de=, j’imagine."
         ],
         "originStoryMultiple=": [
-          "=petNames.andList|capitalize= est venu un jour et a commencé =villageActivity=.",
-          "Ils sont arrivés un jour et ont commencé =villageActivity=.",
-          "Ils sont ici depuis que je me souviens. =villageActivity=.",
-          "=petNames.andList|capitalize= est ici depuis que je me souviens. =villageActivity=.",
-          "=petNames.andList|capitalize= ? Qui sait.",
+          "=petNames.andList|capitalize= ont débarqué un beau jour et ont commencé à =villageActivity=.",
+          "Toute la bande a débarqué un beau jour et a commencé à =villageActivity=.",
+          "Toute la bande a toujours été là, du plus loin que je me souvienne, à =villageActivity=.",
+          "=petNames.andList|capitalize= ont toujours été là, du plus loin que je me souvienne, à =villageActivity=.",
+          "=petNames.andList|capitalize= ? Allez savoir.",
           "Demandez-leur vous-même.",
-          "Peut-être qu’ils pensaient pouvoir trouver =valuedOre= ici.",
-          "Oh, =petNames.andList= ? Je suppose que c’est à cause de leur amour pour =spice.entity:sacredThing=."
+          "Peut-être que la bande croyait pouvoir faire provision =valuedOre|de= ici.",
+          "Oh, =petNames.andList= ? Par amour =spice.entity:sacredThing|de=, j’imagine."
         ]
       }
     },
@@ -6258,18 +6258,18 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "à la côte",
-              "la canne à sucre fermentée",
-              "à la côte",
-              "la canne à sucre fermentée",
-              "l’air"
+              "canne d’ailleurs",
+              "canne d’ailleurs fermentée",
+              "canne d’ailleurs",
+              "canne d’ailleurs fermentée",
+              "air"
             ],
             "noun=": [
-              "à la côte",
-              "la canne à sucre",
-              "à la côte",
-              "la canne à sucre",
-              "l’air"
+              "canne d’ailleurs",
+              "canne",
+              "canne d’ailleurs",
+              "canne",
+              "air"
             ]
           },
           "Voider Gland Paste": {
@@ -7982,7 +7982,7 @@
           "aIngredients=": [
             "une perche prismatique",
             "une écaille de perche",
-            "une plume d’èche blanche",
+            "une plume d’esh blanc",
             "un dollar-rebut",
             "une épine de dollar-rebut",
             "une éponge",
@@ -8019,7 +8019,7 @@
             "un étai de palladium",
             "une perche prismatique",
             "une écaille de perche",
-            "une plume d’èche blanche",
+            "une plume d’esh blanc",
             "un dollar-rebut",
             "une épine de dollar-rebut",
             "une éponge",

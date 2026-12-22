@@ -1264,7 +1264,7 @@
   </ability>
   <ability Command="CommandFloorSmash">
     <description>
-      <p>Après un échauffement de 3 tours, vous lancez une dalle de fulcrete au sol, causant des dégâts et créant un trou dans le carré cible, avec une chance de puits supplémentaires dans les carrés adjacents.</p>
+      <p>Après un échauffement de 3 tours, vous lancez une dalle de fulcrète au sol, causant des dégâts et créant un trou dans le carré cible, avec une chance de puits supplémentaires dans les carrés adjacents.</p>
       <br/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Damage" DisplayName="Dégâts"/>

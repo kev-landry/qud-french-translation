@@ -2518,7 +2518,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Point-Defense Drone" Load="Merge">
-    <part Name="Render" DisplayName="drone de défense de point"/>
+    <part Name="Render" DisplayName="drone de défense rapprochée"/>
     <part Name="Description" Short="C’est un œil robotisé, couvert d’un châssis à fourchette et orné de cils d’antenne. Un minuscule baril sort de sa pupille et vibrera. Le couvercle intérieur est articulé, permettant au drone de scanner les projectiles entrants et de les abattre avec la lumière laser."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3815,7 +3815,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MimicandMadpole" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Mimic et le Poussoir}}"/>
+    <part Name="Render" DisplayName="{{W|Mimétique et Têtard fou}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="OnHumanMimicry" Load="Merge">

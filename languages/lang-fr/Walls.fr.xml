@@ -180,7 +180,7 @@
   </object>
   <object Name="CrysteelPlatedWall" Load="Merge">
     <part Name="Render" DisplayName="paroi de découpe de plaques de cristacier"/>
-    <part Name="Description" Short="Des plaques de cristacier polies sont renforcées par des poutres de fulcrete. Les sons de la vie résonnent à travers leurs espaces vides."/>
+    <part Name="Description" Short="Des plaques de cristacier polies sont renforcées par des poutres de fulcrète. Les sons de la vie résonnent à travers leurs espaces vides."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Foamcrete" Load="Merge">

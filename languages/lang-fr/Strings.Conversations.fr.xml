@@ -12626,7 +12626,7 @@ Pourtant, il n’attaque pas.
 Que l’eau vous garde, veilleur.
   </string>
   <string Context="Conversation Yona.YourCredo.Text" ID="Yes. &quot;Anyone may strike a slumberling once.&quot;">
-Oui. « N’importe qui peut frapper une fois un être endormi. »
+Oui. « N’importe qui peut frapper un somnolin une fois. »
   </string>
   <string Context="Conversation Yona.YourCredo.MeaningChoice.Text" ID="What does that mean?">
 Qu’est-ce que cela signifie ?
@@ -14090,7 +14090,7 @@ Parlons d’autre chose.
   <string Context="Conversation Thah.LandingPadsCommentary.ThahDynamicCommentary" ID="I read a history once that mentioned =village.name=, taking note of their reverence for =village.sacred= and equal loathing of =village.profane=.&#10;&#10;Will my kin accept a life of =village.activity=? I will consult with them.">
 J’ai lu un jour une histoire qui mentionnait =village.name=, et relevait qu’on y vénère =village.sacred= et qu’on y abhorre tout autant =village.profane=.
 
-Les miens accepteront-ils une telle vie (=village.activity=) ? Je les consulterai.
+Les miens accepteront-ils de passer leur vie à =village.activity= ? Je les consulterai.
   </string>
   <string Context="Conversation Thah.LandingPadsCommentary.ThahDynamicCommentary.Dynamic.Text" ID="The village of =village.name= has agreed to accept the slynth as their own.">
 Le village =village.name|de= a accepté d’accueillir les slynth comme les siens.
@@ -14168,7 +14168,7 @@ Après discussion et délibération, nous sommes parvenus à un consensus : les 
 Notre groupe d’émigrants part pour l’Escalier de la Lune au matin.
   </string>
   <string Context="Conversation Thah.SlynthDecision.11" ID="After some discussion and deliberation, we have come to consensus: the slynth shall become citizens of =village.name=. We shall learn the practice of =village.activity=, hold =village.sacred= dear and spurn =village.profane=.&#10;&#10;Our emigration party departs for =village.name= in the morning.">
-Après discussion et délibération, nous sommes parvenus à un consensus : les slynth deviendront citoyens =village.name|de=. Nous apprendrons la pratique du lieu (=village.activity=), nous chérirons =village.sacred= et nous repousserons =village.profane=.
+Après discussion et délibération, nous sommes parvenus à un consensus : les slynth deviendront citoyens =village.name|de=. Nous apprendrons l’art =village.activity|de=, nous chérirons =village.sacred= et nous repousserons =village.profane=.
 
 Notre groupe d’émigrants part pour =village.name= au matin.
   </string>
@@ -14257,7 +14257,7 @@ J’ai grand désir de goûter aux secrets de Chavvah, mais l’émerveillement 
 L’Hydropon est encore moins un village à présent, mais vous pouvez venir vous y reposer quand il vous plaira.
   </string>
   <string Context="Conversation Thah.SlynthLeave.11" ID="Yes, I've decided to stay. I'm sure =village.name= is a good home for my kin, but I have no particular loathing for =village.profane= and even less reverence for =village.sacred=. Someone must look over the cradle, besides.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-Oui, j’ai décidé de rester. Je ne doute pas que =village.name= soit un bon foyer pour les miens, mais je n’ai pas de répugnance particulière pour =village.profane=, et moins encore de révérence pour =village.sacred=. Et puis, il faut bien que quelqu’un garde le berceau.
+Oui, j’ai décidé de rester. Je ne doute pas que les miens trouvent =village.name|au= un bon foyer, mais je n’ai pas de répugnance particulière pour =village.profane=, et moins encore de révérence pour =village.sacred=. Et puis, il faut bien que quelqu’un garde le berceau.
 
 L’Hydropon est encore moins un village à présent, mais vous pouvez venir vous y reposer quand il vous plaira.
   </string>
@@ -14421,31 +14421,31 @@ La fratrie là-bas. Quelqu’un y parle très bien : Thah.
 J’irai peut-être y faire une visite. Que l’eau vous garde.
   </string>
   <string Context="Conversation DynamicVillageMayor.Welcome.Text" ID="Welcome to the village of =village.name=, =spice.commonPhrases.adventurer.!random=">
-Bienvenue au village de =village.name=, =spice.commonPhrases.adventurer.!random=
+Bienvenue au village =village.name|de=, =spice.commonPhrases.adventurer.!random=
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthRequest.Text" ID="Is that so? I imagine you are wondering whether =village.name= will host these slynth, to partake in =village.activity= alongside us.">
-Vraiment ? J’imagine que vous vous demandez si =village.name= accueillera ces slynth, pour qu’ils prennent part avec nous à cette activité : =village.activity=.
+Vraiment ? J’imagine que vous vous demandez si ces slynth trouveront place =village.name|au=, pour =village.activity= à nos côtés.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthRequestAccept.Text" ID="You have done much for =village.name=, =name=, and your request befits your stature. If these slynth will join us in =village.activity= and if they can come to cherish =village.sacred= as we do, then they are welcome here.">
-Vous avez beaucoup fait pour =village.name=, =name=, et votre demande est à la mesure de votre stature. Si ces slynth veulent partager notre activité (=village.activity=) et s’ils apprennent à chérir comme nous =village.sacred=, alors ils sont ici les bienvenus.
+Vous avez beaucoup fait pour =village.name=, =name=, et votre demande est à la mesure de votre stature. Si ces slynth veulent bien =village.activity= avec nous et s’ils apprennent à chérir comme nous =village.sacred=, alors ils sont ici les bienvenus.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, friend.">
 Tous mes remerciements, =subject.agree:ami=.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthRequestReject.Text" ID="We have not come so far from the founding of =village.name= to allow these strangers in. What if they worship =village.profane=? No, we simply cannot do such a great favor for you.">
-Nous n’avons pas fait tout ce chemin depuis la fondation de =village.name= pour laisser entrer ces inconnus. Et s’ils vénèrent =village.profane= ? Non, nous ne pouvons tout simplement pas vous accorder une si grande faveur.
+Nous n’avons pas fait tout ce chemin depuis la fondation =village.name|de= pour laisser entrer ces inconnus. Et s’ils vénèrent =village.profane= ? Non, nous ne pouvons tout simplement pas vous accorder une si grande faveur.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthAbout.Text" ID="Do you have news of the slynth?">
 Avez-vous des nouvelles des slynth ?
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthArrived.Text" ID="Ah, =name=, the slynth are here, and it is a slow process for these plant-folk and the people of =village.name= to grow accustomed to one another. By the goodness of =village.sacred= may the slynth find their place here soon.">
-Ah, =name=, les slynth sont là. Il faut du temps à ce peuple-plante et aux gens de =village.name= pour s’habituer les uns aux autres. Que la bonté de ce que nous tenons pour sacré, =village.sacred=, aide bientôt les slynth à trouver ici leur place.
+Ah, =name=, les slynth sont là. Il faut du temps à ce peuple-plante et aux gens =village.name|de= pour s’habituer les uns aux autres. Par la bonté =village.sacred|de=, puissent les slynth trouver bientôt ici leur place.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthArrived.StartChoice.Text" ID="My thanks, =subject.t=.">
 Merci à vous, =subject.t=.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthSettled.Text" ID="Praise =village.sacred=, the slynth learn our ways and we theirs. Some do not wholly accept the depravity of =village.profane=, but their ways are born of kindness, and so =village.name= will be kind in kind.">
-Gloire =village.sacred|au= ! Les slynth apprennent nos usages et nous les leurs. Certains n’admettent pas tout à fait la dépravation de =village.profane=, mais leurs usages sont nés de la bonté, et =village.name= leur rendra bonté pour bonté.
+Gloire =village.sacred|au= ! Les slynth apprennent nos usages et nous les leurs. Certains n’admettent pas tout à fait la dépravation =village.profane|de=, mais leurs usages sont nés de la bonté, et l’on saura, =village.name|au=, leur rendre bonté pour bonté.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthSettled.StartChoice.Text" ID="My thanks again, =subject.t=.">
 Encore merci, =subject.t=.
