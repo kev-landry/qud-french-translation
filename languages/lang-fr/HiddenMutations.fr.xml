@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <mutations Lang="fr" Encoding="utf-8" Hidden="true" ExcludeFromPool="true">
   <category Name="Physical">
-    <mutation Name="Dark Vision" DisplayName="Vision sombre" BearerDescription="les voyants de l'obscurité">
+    <mutation Name="Dark Vision" DisplayName="Vision sombre" BearerDescription="les voyants de l’obscurité">
       <description/>
       <leveltext>
                     <p>Vous voyez dans le noir.</p>
@@ -12,10 +12,10 @@
                     <p>Vous possédez un odorat exceptionnellement aigu.</p>
                 </description>
       <leveltext>
-                    <p>Vous détectez la présence de créatures à une distance généralement jusqu'à <stat Name="Radius" Unit="carré"/> en fonction du terrain</p>
+                    <p>Vous détectez la présence de créatures à une distance généralement jusqu’à <stat Name="Radius" Unit="carré"/> en fonction du terrain</p>
                     <switch Name="LevelMatch">
-                        <case Value="true"><p>Possibilité d'identifier les créatures détectées à proximité</p></case>
-                        <default><p>{{rules|Une meilleure chance d'identifier les créatures détectées à proximité}}</p></default>
+                        <case Value="true"><p>Possibilité d’identifier les créatures détectées à proximité</p></case>
+                        <default><p>{{rules|Une meilleure chance d’identifier les créatures détectées à proximité}}</p></default>
                     </switch>
                 </leveltext>
     </mutation>
@@ -42,16 +42,16 @@
                 </leveltext>
     </mutation>
     <mutation Name="Wall Climber" DisplayName="Monteur de mur" BearerDescription="les grimpeurs muraux"/>
-    <mutation Name="Spider Webs" DisplayName="Toiles d'araignée" BearerDescription="tisseurs de toiles"/>
+    <mutation Name="Spider Webs" DisplayName="Toiles d’araignée" BearerDescription="tisseurs de toiles"/>
     <mutation Name="Frost Webs" DisplayName="Toiles de gel" BearerDescription="tisseurs de toiles de glace"/>
     <mutation Name="Acid Slime Glands" DisplayName="Glandes de la souche acide" BearerDescription="des éclats acides"/>
     <mutation Name="Sticky Tongue" DisplayName="Langue collante" BearerDescription="ceux qui ont la langue collante,"/>
     <mutation Name="Spore Puff" DisplayName="Puff de spores" BearerDescription="ceux qui soufflent des spores"/>
     <mutation Name="Magnetic Pulse" DisplayName="Pulsation magnétique" BearerDescription="ceux qui émettent des pulsations magnétiques"/>
-    <mutation Name="Urchin Belching" DisplayName="Éructation d'urchins" BearerDescription="ceux qui éructent des urchins"/>
-    <mutation Name="Waveform" DisplayName="Forme d'onde" BearerDescription="ceux qui bondissent le long d'une onde"/>
+    <mutation Name="Urchin Belching" DisplayName="Éructation d’urchins" BearerDescription="ceux qui éructent des urchins"/>
+    <mutation Name="Waveform" DisplayName="Forme d’onde" BearerDescription="ceux qui bondissent le long d’une onde"/>
     <mutation Name="Multiple Horns" DisplayName="Plusieurs cornes" BearerDescription="ceux qui possèdent plusieurs cornes"/>
-    <mutation Name="Astral" DisplayName="Astral" BearerDescription="l'Astral"/>
+    <mutation Name="Astral" DisplayName="Astral" BearerDescription="l’Astral"/>
     <mutation Name="Decarbonizer" DisplayName="Décarboniseur" BearerDescription="ceux qui extraient du carbone"/>
     <mutation Name="Lithifying Gaze" DisplayName="Regard pétrifiant" BearerDescription="ceux qui lithifient avec leur regard,"/>
     <mutation Name="Crungling Gaze" DisplayName="Regard répugnant" BearerDescription="ceux qui provoquent des rêves avec leur regard"/>
@@ -165,9 +165,9 @@
     </mutation>
   </category>
   <category Name="Mental">
-    <mutation Name="Invisibility" DisplayName="Invisibilité" BearerDescription="l'invisible"/>
+    <mutation Name="Invisibility" DisplayName="Invisibilité" BearerDescription="l’invisible"/>
     <mutation Name="Interdiction" DisplayName="Interdiction" BearerDescription="ceux qui interdisent"/>
-    <mutation Name="Ley Shifting" DisplayName="Déplacement de ley" BearerDescription="ceux qui déplacent l'espace-temps"/>
+    <mutation Name="Ley Shifting" DisplayName="Déplacement de ley" BearerDescription="ceux qui déplacent l’espace-temps"/>
     <mutation Name="Quantum Fugue" DisplayName="Fugue quantique" BearerDescription="fugitifs quantiques"/>
     <mutation Name="Reflect Shame" DisplayName="Réfléchissez à la honte" BearerDescription="ceux qui reflètent la honte">
       <description>
@@ -182,7 +182,7 @@
       <leveltext>
                     <statline Name="Area" DisplayName="Zone"/>
                     <switch Name="LevelMatch">
-                        <case Value="true"><p>Les créatures sont repoussées du centre de l'explosion.</p></case>
+                        <case Value="true"><p>Les créatures sont repoussées du centre de l’explosion.</p></case>
                         <default><p>{{rules|Force de poussée accrue}}</p></default>
                     </switch>
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>

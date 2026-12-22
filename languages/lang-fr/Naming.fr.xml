@@ -202,7 +202,7 @@
     </namestyle>
     <namestyle Name="Qudish Lake Hinnom Site" Load="Merge">
       <templates Load="Replace">
-        <template Name="L'eau =name="/>
+        <template Name="L’eau =name="/>
       </templates>
     </namestyle>
     <namestyle Name="Qudish Moon Stair Site" Load="Merge">
@@ -242,7 +242,7 @@
     </namestyle>
     <namestyle Name="Qudish Water Site" Load="Merge">
       <templates Load="Replace">
-        <template Name="L'eau =name="/>
+        <template Name="L’eau =name="/>
       </templates>
     </namestyle>
     <namestyle Name="Eater" Format="TitleCase" Load="Merge">
@@ -895,7 +895,7 @@
         <templatevar Name="position">
           <value Name="Le philandère"/>
           <value Name="Énigmatique"/>
-          <value Name="L'ermite"/>
+          <value Name="L’ermite"/>
           <value Name="Sophistiqué"/>
           <value Name="Démagogue"/>
           <value Name="Roi"/>
@@ -993,7 +993,7 @@
     </namestyle>
     <namestyle Name="Crab Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="l'=adjective= =creatureTypeCap= =position="/>
+        <template Name="l’=adjective= =creatureTypeCap= =position="/>
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="adjective">
@@ -1050,10 +1050,10 @@
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="epithet">
-          <value Name="Contemplateur d'étoiles"/>
+          <value Name="Contemplateur d’étoiles"/>
           <value Name="Mordeur de Cœurs"/>
           <value Name="Le double-parleur"/>
-          <value Name="Le buveur d'âmes"/>
+          <value Name="Le buveur d’âmes"/>
           <value Name="Le doigt blanc"/>
           <value Name="Corne-Fendue"/>
         </templatevar>
@@ -1066,7 +1066,7 @@
       <templatevars Load="Replace">
         <templatevar Name="clan">
           <value Name="Hotur"/>
-          <value Name="L'ibex"/>
+          <value Name="L’ibex"/>
           <value Name="Le soleil"/>
           <value Name="La langue blanche"/>
           <value Name="Le Yr"/>
@@ -3761,7 +3761,7 @@
     <namestyle Name="Apothecary Title" Load="Merge">
       <templates Load="Replace">
         <template Name="Pharmacien du village" Weight="2"/>
-        <template Name="L'apothécaire du village"/>
+        <template Name="L’apothécaire du village"/>
       </templates>
     </namestyle>
     <namestyle Name="GeneralGenderName" Format="TitleCase" Load="Merge">
@@ -4185,7 +4185,7 @@
     </namestyle>
     <namestyle Name="Agolgot Gyre Wight Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="De l'Agolgot"/>
+        <template Name="De l’Agolgot"/>
       </templates>
     </namestyle>
     <namestyle Name="Agolgot Gyre Wight Title" Load="Merge">
@@ -4215,7 +4215,7 @@
     </namestyle>
     <namestyle Name="Shug'ruith Gyre Wight Epithet" Load="Merge">
       <templates Load="Replace">
-        <template Name="De Shug'ruith"/>
+        <template Name="De Shug’ruith"/>
       </templates>
     </namestyle>
     <namestyle Name="Shug'ruith Gyre Wight Title" Load="Merge">

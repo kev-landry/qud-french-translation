@@ -128,7 +128,7 @@
   <faction Name="Foxen" DisplayName="Vulpins">
     <interests>
       <interest Tags="games" Description="Jeux de hasard"/>
-      <interest Tags="rivers" Description="l'emplacement des rivières"/>
+      <interest Tags="rivers" Description="l’emplacement des rivières"/>
     </interests>
   </faction>
   <faction Name="Batfolk" DisplayName="Vesperons">
@@ -150,8 +150,8 @@
   </faction>
   <faction Name="Quetzal Council" DisplayName="Conseil de Quetzal" FormatWithArticle="true">
     <interests>
-      <interest Tags="self-sovereignty" Description="l'autonomie"/>
-      <interest Tags="plaguemitigation" Description="l'atténuation des épidémies"/>
+      <interest Tags="self-sovereignty" Description="l’autonomie"/>
+      <interest Tags="plaguemitigation" Description="l’atténuation des épidémies"/>
     </interests>
   </faction>
   <faction Name="Chiliad Mamon" DisplayName="Les petits-enfants de Mammon" FormatWithArticle="true">

@@ -1,26 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <subtypes Lang="fr" Encoding="utf-8">
   <class ID="Castes" ChargenTitle="choisir une caste" SingularTitle="caste">
-    <category Name="Ekuemekiyye" DisplayName="{{G|Arboréto toxique d'Ekuemekiyye, la ville sainte}}">
+    <category Name="Ekuemekiyye" DisplayName="{{G|Arboréto toxique d’Ekuemekiyye, la ville sainte}}">
       <subtype Name="Horticulturist" DisplayName="Horticulteur"/>
       <subtype Name="Priest of All Suns" DisplayName="Prêtre de tous les cieux"/>
       <subtype Name="Priest of All Moons" DisplayName="Prêtre de toutes les lunes"/>
       <subtype Name="Syzygyrior" DisplayName="Syndic"/>
     </category>
-    <category Name="Ibul" DisplayName="{{C|Arcologie glacée d'Ibul}}">
+    <category Name="Ibul" DisplayName="{{C|Arcologie glacée d’Ibul}}">
       <subtype Name="Artifex" DisplayName="Artificier"/>
       <subtype Name="Consul" DisplayName="Consulat"/>
       <subtype Name="Praetorian" DisplayName="Prétoire"/>
       <subtype Name="Eunuch" DisplayName="Éunuque"/>
     </category>
     <category Name="Yawningmoon" DisplayName="{{R|Mortiers Crustaux de Yawningmoon}}">
-      <subtype Name="Child of the Hearth" DisplayName="Enfant de l'Âtre"/>
+      <subtype Name="Child of the Hearth" DisplayName="Enfant de l’Âtre"/>
       <subtype Name="Child of the Wheel" DisplayName="Enfant de la roue"/>
-      <subtype Name="Child of the Deep" DisplayName="Enfant de l'abîme"/>
+      <subtype Name="Child of the Deep" DisplayName="Enfant de l’abîme"/>
       <subtype Name="Fuming God-Child" DisplayName="Enfant-Dieu fumant"/>
     </category>
   </class>
-  <class ID="Callings" ChargenTitle="choisir d'appeler" SingularTitle="appel">
+  <class ID="Callings" ChargenTitle="choisir d’appeler" SingularTitle="appel">
     <subtype Name="Apostle" DisplayName="Apôtre"/>
     <subtype Name="Arconaut" DisplayName="Arconaute">
       </subtype>
@@ -34,9 +34,9 @@
     <subtype Name="Tinker" DisplayName="Bricoleur">
       </subtype>
     <subtype Name="Warden" DisplayName="Gardien"/>
-    <subtype Name="Water Merchant" DisplayName="Commerçant de l'eau">
+    <subtype Name="Water Merchant" DisplayName="Commerçant de l’eau">
       </subtype>
-    <subtype Name="Watervine Farmer" DisplayName="Cultivateur de vignes d'eau">
+    <subtype Name="Watervine Farmer" DisplayName="Cultivateur de vignes d’eau">
       </subtype>
   </class>
 </subtypes>

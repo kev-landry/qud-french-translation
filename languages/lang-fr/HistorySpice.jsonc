@@ -41,7 +41,7 @@
           "visage transparent",
           "cheveux de sable",
           "yeux miroirés",
-          "réputation d'avoir tué quelqu'un =^:murdermethods.!random="
+          "réputation d’avoir tué quelqu’un =^:murdermethods.!random="
         ],
         "babeTrait=": [
           "avec sa bouche pleine de =^:materials.!random=",
@@ -63,8 +63,8 @@
         "weddingConditions=": [
           "dans une cathédrale en vitraux",
           "dans une salle de miroirs",
-          "à l'intérieur d'un prisme colossal",
-          "lors d'une tempête de verre torrentielle"
+          "à l’intérieur d’un prisme colossal",
+          "lors d’une tempête de verre torrentielle"
         ],
         "mythicalBattleVista=": [
           "couverts par une =var= Lune"
@@ -124,11 +124,11 @@
         ],
         "inspirationsVerbPhrase=": [
           "Il a découvert une trousse de =^:adjectives.!random= =^:nounsPlural.!random=",
-          "J'ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
+          "J’ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= yeux",
-          "réputation d'avoir tué quelqu'un par =^:murdermethods.!random=",
+          "réputation d’avoir tué quelqu’un par =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -150,7 +150,7 @@
         ],
         "weddingConditions=": [
           "décorées de =^:nounsPlural.!random= et =^:nounsPlural.!random=",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
           "La taille profonde dans un lac de =^:materials.!random="
         ],
@@ -197,14 +197,14 @@
           "par la prédiction de =spice:pronouns.possessive.!random= la fin"
         ],
         "inspirationsVerbPhrase=": [
-          "J'ai repéré un objet non identifié dans le ciel nocturne.",
-          "et j'ai vu une étoile tomber.",
+          "J’ai repéré un objet non identifié dans le ciel nocturne.",
+          "et j’ai vu une étoile tomber.",
           "Il a rencontré une trousse de =^:adjectives.!random= =^:nounsPlural.!random=",
-          "J'ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
+          "J’ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= les yeux",
-          "réputation pour avoir tué quelqu'un =^:murdermethods.!random=",
+          "réputation pour avoir tué quelqu’un =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -226,7 +226,7 @@
         ],
         "weddingConditions=": [
           "tout en récitant les propriétés de =spice.entity:possessivePronoun= étoile préférée",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
           "La taille profonde dans un lac de =^:materials.!random="
         ],
@@ -261,24 +261,24 @@
         ],
         "practices=": [
           "regarder le sable passer à travers une hourglass",
-          "adorant le passé, le présent et l'avenir",
+          "adorant le passé, le présent et l’avenir",
           "arrêt du temps",
           "accumulation =^:nounsPlural.!random="
         ],
         "murdermethods=": [
           "par piégeage =spice:pronouns.object.!random= dans =^:nouns.!random|article=",
           "avec une dague en =^:materials.!random=",
-          "en laissant l'entropie se nourrir =spice:pronouns.possessive.!random= la viande"
+          "en laissant l’entropie se nourrir =spice:pronouns.possessive.!random= la viande"
         ],
         "inspirationsVerbPhrase=": [
           "Il est tombé dans un puits et a vécu une centaine de vies.",
-          "Il vint à la rencontre d'une rivière qui coulait en arrière.",
+          "Il vint à la rencontre d’une rivière qui coulait en arrière.",
           "Il a rencontré une trousse de =^:adjectives.!random= =^:nounsPlural.!random=",
-          "J'ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
+          "J’ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= les yeux",
-          "réputation pour avoir tué quelqu'un =^:murdermethods.!random=",
+          "réputation pour avoir tué quelqu’un =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -289,18 +289,18 @@
         "ravaging=": [
           "mener des raids de minuit sur les villages"
         ],
-        "ruinReason": "avec des portails errants vers d'autres lieux et temps",
+        "ruinReason": "avec des portails errants vers d’autres lieux et temps",
         "ruinDescription": "Les extrémités de la réalité",
         "thingsTheyDid=": [
           "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
         ],
         "mythicalEvent=": [
-          "à la =var= J'ai arrêté de travailler dans chaque maison.",
+          "à la =var= J’ai arrêté de travailler dans chaque maison.",
           "un célèbre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= a terminé =spice:pronouns.possessive.!random= travail sur une légende =var="
         ],
         "weddingConditions=": [
           "dans une cérémonie qui a duré une année entière",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
           "La taille profonde dans un lac de =^:materials.!random="
         ],
@@ -321,7 +321,7 @@
         "nouns=": [
           "une pincée de sel",
           "un drame de saumure",
-          "racine d'épices",
+          "racine d’épices",
           "feuille"
         ],
         "nounsPlural=": [
@@ -332,20 +332,20 @@
         ],
         "practices=": [
           "assaisonnement des aliments",
-          "jeûne à l'eau"
+          "jeûne à l’eau"
         ],
         "murdermethods=": [
-          "en retirant l'humidité de sa peau",
+          "en retirant l’humidité de sa peau",
           "en lui versant du sel dans les yeux",
           "par empoisonnement =spice:pronouns.possessive.!random= eau"
         ],
         "inspirationsVerbPhrase=": [
           "Il a traversé une étendue de sel sans vie et a trébuché sur un monolithe mystérieux",
-          "J'ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
+          "J’ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= yeux",
-          "réputation d'avoir tué quelqu'un =^:murdermethods.!random=",
+          "réputation d’avoir tué quelqu’un =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -366,10 +366,10 @@
           "un célèbre =^.set:@professions.!random:$prof= =spice:professions.$prof.singular= termina =spice:pronouns.possessive.!random= travail sur une légende =var="
         ],
         "weddingConditions=": [
-          "après avoir refusé de boire de l'eau pendant =spice:instancesOf.twoToTen.!random= jours",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "après avoir refusé de boire de l’eau pendant =spice:instancesOf.twoToTen.!random= jours",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
-          "jusqu'à la taille dans un lac de =^:materials.!random="
+          "jusqu’à la taille dans un lac de =^:materials.!random="
         ],
         "mythicalBattleVista=": [
           "en mâchant le =var= feuille"
@@ -403,7 +403,7 @@
           "glaces"
         ],
         "practices=": [
-          "se déposer jusqu'au cou dans la neige",
+          "se déposer jusqu’au cou dans la neige",
           "sculpture sur glace",
           "encaser les choses dans la glace",
           "en faisant une marche spirituelle à travers la toundra",
@@ -416,11 +416,11 @@
         ],
         "inspirationsVerbPhrase=": [
           "Il a fait une marche solitaire à travers une toundre sans vie",
-          "J'ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
+          "J’ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= les yeux",
-          "réputation pour avoir tué quelqu'un =^:murdermethods.!random=",
+          "réputation pour avoir tué quelqu’un =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -429,7 +429,7 @@
           "avec =^:adjectives.!random|article= =^:nouns.!random= dans chaque main"
         ],
         "ravaging=": [
-          "volant de l'huile des lampes à chaleur dans les villages"
+          "volant de l’huile des lampes à chaleur dans les villages"
         ],
         "ruinReason": "dévasté par des vents glacés",
         "ruinDescription": "des bourrasques écorchantes",
@@ -441,24 +441,24 @@
           "un célèbre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= terminé =spice:pronouns.possessive.!random= travailler sur une légende =var="
         ],
         "weddingConditions=": [
-          "alors qu'il est nu à des températures de gel",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "alors qu’il est nu à des températures de gel",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
           "La taille profonde dans un lac de =^:materials.!random="
         ],
         "mythicalBattleVista=": [
-          "dans le mince et =var= l'air"
+          "dans le mince et =var= l’air"
         ]
       },
       "scholarship": {
         "materials=": [
-          "l'encre",
+          "l’encre",
           "outils de montage",
           "disques de données"
         ],
         "adjectives=": [
           "philosophique",
-          "à l'esprit",
+          "à l’esprit",
           "curieux"
         ],
         "nouns=": [
@@ -468,7 +468,7 @@
         ],
         "nounsPlural=": [
           "les plumes",
-          "à l'encre",
+          "à l’encre",
           "rouleaux"
         ],
         "practices=": [
@@ -478,15 +478,15 @@
         "murdermethods=": [
           "en le remplissant de désespoir existentiel",
           "en inventant et en libérant des coléoptères horlogers",
-          "en l'écrivant dans les annales de l'histoire"
+          "en l’écrivant dans les annales de l’histoire"
         ],
         "inspirationsVerbPhrase=": [
           "Il réfléchissait à la nature des choses dans la solitude.",
-          "J'ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
+          "J’ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= les yeux",
-          "réputation pour avoir tué quelqu'un =^:murdermethods.!random=",
+          "réputation pour avoir tué quelqu’un =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -508,7 +508,7 @@
         ],
         "weddingConditions=": [
           "en récitant =spice.entity:possessivePronoun= Traité préféré",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
           "La taille profonde dans un lac de =^:materials.!random="
         ],
@@ -532,7 +532,7 @@
           "commandant"
         ],
         "nouns=": [
-          "l'épée",
+          "l’épée",
           "la mace",
           "la hache",
           "gants en fer",
@@ -568,18 +568,18 @@
           "peser des objets sur une balance et ensuite briser la balance après ne pas avoir aimé les résultats"
         ],
         "murdermethods=": [
-          "avec =^:nouns.!random|article= à l'intérieur =^:materials.!random=",
+          "avec =^:nouns.!random|article= à l’intérieur =^:materials.!random=",
           "en étouffant la vie de =spice:pronouns.object.!random=",
           "par abattage de =spice:pronouns.possessive.!random= tout le clan"
         ],
         "inspirationsVerbPhrase=": [
-          "s'être disputé dans une taverne",
-          "a traversé un champ de crânes et d'os",
-          "J'ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
+          "s’être disputé dans une taverne",
+          "a traversé un champ de crânes et d’os",
+          "J’ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= yeux",
-          "réputation d'avoir tué quelqu'un =^:murdermethods.!random=",
+          "réputation d’avoir tué quelqu’un =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -602,9 +602,9 @@
         ],
         "weddingConditions=": [
           "après avoir tué un ennemi =^:murdermethods.!random=",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
-          "jusqu'à la taille dans un lac de =^:materials.!random="
+          "jusqu’à la taille dans un lac de =^:materials.!random="
         ],
         "mythicalBattleVista=": [
           "qui se dressent avec =var= présence"
@@ -617,7 +617,7 @@
           "La chance",
           "le destin",
           "argent",
-          "l'or",
+          "l’or",
           "platine"
         ],
         "adjectives=": [
@@ -653,22 +653,22 @@
           "roulement de dés =spice:numbers.!random=-côtés",
           "lancer des pièces",
           "déterminer les résultats par hasard",
-          "lancer des os pour prédire l'avenir",
+          "lancer des os pour prédire l’avenir",
           "interprétation des présages du vol observé des oiseaux"
         ],
         "murdermethods=": [
-          "avec =^:nouns.!random|article= à l'intérieur =^:materials.!random=",
-          "en jetant une pièce et en acceptant de tuer l'un ou l'autre =spice:pronouns.object.!random= ou =spice.entity:objectPronoun=Autonomie basée sur le résultat",
-          "avec un revolver chargé d'une seule balle"
+          "avec =^:nouns.!random|article= à l’intérieur =^:materials.!random=",
+          "en jetant une pièce et en acceptant de tuer l’un ou l’autre =spice:pronouns.object.!random= ou =spice.entity:objectPronoun=Autonomie basée sur le résultat",
+          "avec un revolver chargé d’une seule balle"
         ],
         "inspirationsVerbPhrase=": [
           "Il est tombé dans une fissure et a survécu contre toute attente.",
-          "J'ai regardé une pièce tomber sur les têtes dix fois de suite.",
-          "J'ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
+          "J’ai regardé une pièce tomber sur les têtes dix fois de suite.",
+          "J’ai eu un rêve où =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= les yeux",
-          "réputation pour avoir tué quelqu'un =^:murdermethods.!random=",
+          "réputation pour avoir tué quelqu’un =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -690,7 +690,7 @@
         ],
         "weddingConditions=": [
           "après avoir choisi un conjoint au hasard",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
           "La taille profonde dans un lac de =^:materials.!random="
         ],
@@ -717,10 +717,10 @@
           "numérique",
           "logique",
           "électrique",
-          "à l'ordinateur",
+          "à l’ordinateur",
           "électrique",
           "à câbles",
-          "à l'or",
+          "à l’or",
           "enroulé"
         ],
         "nouns=": [
@@ -745,18 +745,18 @@
           "câblage =spice:elements.!random.nounsPlural.!random= à =spice:elements.!random.nounsPlural.!random="
         ],
         "murdermethods=": [
-          "avec =^:nouns.!random|article= à l'intérieur =^:materials.!random=",
+          "avec =^:nouns.!random|article= à l’intérieur =^:materials.!random=",
           "avec soudage malveillant",
           "par câblage =spice:pronouns.object.!random= à des centaines de =^:nounsPlural.!random=",
           "par division par zéro"
         ],
         "inspirationsVerbPhrase=": [
-          "a rencontré une version informatisée de =spice.entity:objectPronoun=l'autonomie",
-          "J'ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
+          "a rencontré une version informatisée de =spice.entity:objectPronoun=l’autonomie",
+          "J’ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= les yeux",
-          "réputation pour avoir tué quelqu'un =^:murdermethods.!random=",
+          "réputation pour avoir tué quelqu’un =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -778,12 +778,12 @@
         ],
         "weddingConditions=": [
           "en travaillant à distance",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
           "La taille profonde dans un lac de =^:materials.!random="
         ],
         "mythicalBattleVista=": [
-          "à l'intérieur d'un =var= machine"
+          "à l’intérieur d’un =var= machine"
         ]
       },
       "travel": {
@@ -841,18 +841,18 @@
           "en partant à une aventure pour trouver un célèbre =spice:elements.!random.nouns.!random="
         ],
         "murdermethods=": [
-          "avec =^:nouns.!random|article= à l'intérieur =^:materials.!random=",
-          "en poursuivant =spice:pronouns.object.!random= à l'épuisement",
+          "avec =^:nouns.!random|article= à l’intérieur =^:materials.!random=",
+          "en poursuivant =spice:pronouns.object.!random= à l’épuisement",
           "par cuisson =spice:pronouns.object.!random= pour la subsistance"
         ],
         "inspirationsVerbPhrase=": [
           "rompu le pain avec un pèlerin",
           "se rendirent dans un sanctuaire sacré",
-          "J'ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
+          "J’ai eu un rêve qui =spice.entity:subjectPronoun= était =^:practices.!random="
         ],
         "quality=": [
           "=^:adjectives.!random= les yeux",
-          "réputation pour avoir tué quelqu'un =^:murdermethods.!random=",
+          "réputation pour avoir tué quelqu’un =^:murdermethods.!random=",
           "=^:adjectives.!random= visage"
         ],
         "babeTrait=": [
@@ -873,13 +873,13 @@
           "un célèbre =^.set:@professions.!random:$prof= =spice:professions.$prof.singular= terminé =spice:pronouns.possessive.!random= travailler sur une légende =var="
         ],
         "weddingConditions=": [
-          "au terme d'une grande pèlerinage,",
-          "à l'intérieur d'une colossale =^:nouns.!random=",
+          "au terme d’une grande pèlerinage,",
+          "à l’intérieur d’une colossale =^:nouns.!random=",
           "dans une cathédrale ornée de =^:nounsPlural.!random=",
           "La taille profonde dans un lac de =^:materials.!random="
         ],
         "mythicalBattleVista=": [
-          "compte tenu de l'ouragan et =var= sable"
+          "compte tenu de l’ouragan et =var= sable"
         ]
       }
     },
@@ -943,7 +943,7 @@
         "plural": "scribes",
         "training": "souligner",
         "actions=": [
-          "enregistré les événements de l'année précédente de =spice.entity:possessivePronoun= vie"
+          "enregistré les événements de l’année précédente de =spice.entity:possessivePronoun= vie"
         ],
         "guildhall": "scriptoriaire",
         "forged": "enregistré",
@@ -961,7 +961,7 @@
         "plural": "philosophes",
         "training": "étudiant",
         "actions=": [
-          "Réflexion sur le sens de l'expérience"
+          "Réflexion sur le sens de l’expérience"
         ],
         "guildhall": "collège",
         "forged": "formulé",
@@ -979,7 +979,7 @@
         "plural": "scientifiques",
         "training": "étudiant",
         "actions=": [
-          "a formé une hypothèse sur l'événement"
+          "a formé une hypothèse sur l’événement"
         ],
         "guildhall": "laboratoire",
         "forged": "formulé",
@@ -1005,9 +1005,9 @@
         "items=": [
           "compte"
         ],
-        "studying": "interprétation de l'histoire de",
+        "studying": "interprétation de l’histoire de",
         "foundingVerbTombInscription=": [
-          "interpréter l'histoire de =var= et =activity="
+          "interpréter l’histoire de =var= et =activity="
         ]
       },
       "cook": {
@@ -1042,7 +1042,7 @@
         "items=": [
           "artefact"
         ],
-        "studying": "excavation de l'antiquité",
+        "studying": "excavation de l’antiquité",
         "foundingVerbTombInscription=": [
           "fouiller des anciennes =var= qui ont été utilisés pour =activity="
         ]
@@ -1070,13 +1070,13 @@
         "plural": "astrologues",
         "training": "étudiant",
         "actions=": [
-          "a donné une lecture d'horoscope"
+          "a donné une lecture d’horoscope"
         ],
         "guildhall": "observatoire",
         "forged": "fabriqué",
         "forge": "fabrication",
         "items=": [
-          "Lire l'horoscope"
+          "Lire l’horoscope"
         ],
         "studying": "en cartographiant les étoiles à la forme de",
         "foundingVerbTombInscription=": [
@@ -1094,11 +1094,11 @@
         "forged": "a inventé",
         "forge": "inventer",
         "items=": [
-          "outil de l'étoile"
+          "outil de l’étoile"
         ],
         "studying": "en cartographiant les étoiles à la forme de",
         "foundingVerbTombInscription=": [
-          "utilisez =var= pour découvrir comment nous pourrions nous y prendre pour =activity= depuis l'espace"
+          "utilisez =var= pour découvrir comment nous pourrions nous y prendre pour =activity= depuis l’espace"
         ]
       },
       "stargazer": {
@@ -1116,17 +1116,17 @@
         ],
         "studying": "Comment les extraterrestres pourraient utiliser",
         "foundingVerbTombInscription=": [
-          "utilisation de =var= pour découvrir comment nous pourrions aller à travers =activity= depuis l'espace"
+          "utilisation de =var= pour découvrir comment nous pourrions aller à travers =activity= depuis l’espace"
         ]
       },
       "winter eremite": {
-        "singular": "éremite d'hiver",
-        "plural": "éremites d'hiver",
+        "singular": "éremite d’hiver",
+        "plural": "éremites d’hiver",
         "training": "récluse",
         "actions=": [
           "la sagesse dispensée à un prix élevé"
         ],
-        "guildhall": "l'érémité",
+        "guildhall": "l’érémité",
         "forged": "révélé",
         "forge": "révélation",
         "items=": [
@@ -1134,7 +1134,7 @@
         ],
         "studying": "chantant en dévotion de",
         "foundingVerbTombInscription=": [
-          "chant dans la dévotion de l'utilisation de =var= pour =activity="
+          "chant dans la dévotion de l’utilisation de =var= pour =activity="
         ]
       },
       "soldier": {
@@ -1251,7 +1251,7 @@
         "plural": "Nomades",
         "training": "débauché",
         "actions=": [
-          "J'ai trouvé une nouvelle maison."
+          "J’ai trouvé une nouvelle maison."
         ],
         "guildhall": "la yurt",
         "forged": "trouvé",
@@ -1366,9 +1366,9 @@
     "personNouns=": [
       "=spice:commonPhrases.scion.!random=",
       "=spice:commonPhrases.pretender.!random=",
-      "L'ombre de =spice:commonPhrases.ghost.!random=",
+      "L’ombre de =spice:commonPhrases.ghost.!random=",
       "Le conjoint de =spice:commonPhrases.spouse.!random=",
-      "L'aventurier de =spice:commonPhrases.adventurer.!random=",
+      "L’aventurier de =spice:commonPhrases.adventurer.!random=",
       "Le sauveur de =spice:commonPhrases.savior.!random=",
       "=spice:professions.!random.singular=",
       "=spice:instancesOf.warrior.!random=",
@@ -1385,7 +1385,7 @@
       "=spice:commonPhrases.shrine.!random="
     ],
     "jewelry=": [
-      "l'amulette",
+      "l’amulette",
       "le bracelet",
       "un talisman",
       "une bague",
@@ -1415,10 +1415,10 @@
       "rouge",
       "bleu",
       "vert",
-      "déchets d'ivoire",
+      "déchets d’ivoire",
       "argent",
       "éboine",
-      "de l'ambre",
+      "de l’ambre",
       "cyan",
       "jaune",
       "de couleur violette",
@@ -1431,7 +1431,7 @@
       "écarlate",
       "la soie de maïs",
       "la magnolie",
-      "déchets d'ivoire",
+      "déchets d’ivoire",
       "argent",
       "platine",
       "éboine",
@@ -1442,25 +1442,25 @@
       "borgogne",
       "fuchsia",
       "rouge vif",
-      "l'ambre",
+      "l’ambre",
       "citrine",
       "la marron rouge",
       "marron",
       "corail",
       "la marguerite",
-      "l'aurelion",
+      "l’aurelion",
       "chartreuse",
       "cyan",
       "mousse verte",
       "pistaches",
       "de couleur turquoise",
       "viridienne",
-      "de l'eau",
+      "de l’eau",
       "le cerulean",
-      "de l'azur",
+      "de l’azur",
       "le cobalt",
       "indigo",
-      "d'autres produits"
+      "d’autres produits"
     ],
     "ordinal=": [
       "- 1er",
@@ -1503,7 +1503,7 @@
       "coronalisé",
       "transversale",
       "avant",
-      "à l'arrière",
+      "à l’arrière",
       "dorsal",
       "ventral",
       "médial",
@@ -1622,7 +1622,7 @@
       "logement"
     ],
     "metals=": [
-      "de l'aluminium",
+      "de l’aluminium",
       "à la poudre",
       "de laine",
       "bronze",
@@ -1630,7 +1630,7 @@
       "de chrome",
       "le cobalt",
       "le cuivre",
-      "l'or",
+      "l’or",
       "fer",
       "plomb",
       "Magnésium",
@@ -1674,7 +1674,7 @@
     ],
     "anatomicalPrefixes=": [
       "- le sous-",
-      "- l'hypo-",
+      "- l’hypo-",
       "- le système de sécurité",
       "- le",
       "- Je suis super...",
@@ -1688,7 +1688,7 @@
     "gossip": {
       "twoFaction=": [
         "=f1= a volé =item.a==item.name|strip= à =f2=.",
-        "=f1= a vendu =item.a==item.name|strip= à =f2= pour trop d'argent.",
+        "=f1= a vendu =item.a==item.name|strip= à =f2= pour trop d’argent.",
         "=f1= a tué un chef de =f2=.",
         "=f1= a jeté un doute sur la croyance de =f2=.",
         "=f1= a insulté les femmes de =f2=.",
@@ -1700,25 +1700,25 @@
         "=f1= a battu =f2= à plusieurs reprises à la mise en dés.",
         "=f1= a libéré des serpents dans un camp de =f2=.",
         "=f1= méprisa un célèbre poète vénéré par =f2=.",
-        "=f1= empoisonna l'eau douce de =f2=.",
+        "=f1= empoisonna l’eau douce de =f2=.",
         "=f1= fit passer pour un chef de =f2=.",
         "=f1= mena une équipe de raids sur un camp de =f2=.",
         "=f1= prépara un repas rance à =f2=.",
         "=f1= raconta des blagues de merde à =f2=.",
         "=f1= alluma un feu de phare pour avertir les ennemis de =f2=.",
-        "=f1= refusa l'entrée d'une bibliothèque locale à =f2=.",
+        "=f1= refusa l’entrée d’une bibliothèque locale à =f2=.",
         "=f1= vendit à un aventurier une carte pour une caisse de trésor appartenant à =f2=.",
         "=f1= mangea un tas de fruits appartenant à =f2=.",
         "=f1= réprogramma un robot appartenant à =f2=.",
-        "=f1= brûla un chef de =f2= dans l'effigie.",
+        "=f1= brûla un chef de =f2= dans l’effigie.",
         "=f1= a donné =f2= les lectures horoscopiques défavorables.",
-        "=f1= a remis en question l'origine de la lune, insultant les croyances de =f2=.",
+        "=f1= a remis en question l’origine de la lune, insultant les croyances de =f2=.",
         "=f1= a loué un être très entropique, insultant =f2=."
       ],
       "leadIns=": [
         "Vous avez entendu ?",
-        "J'ai entendu ça.",
-        "Quelqu'un m'a dit que",
+        "J’ai entendu ça.",
+        "Quelqu’un m’a dit que",
         "On dit que",
         "Les oiseaux disent que"
       ]
@@ -1863,8 +1863,8 @@
     },
     "commonPhrases": {
       "astral=": [
-        "à l'astral",
-        "l'ombre",
+        "à l’astral",
+        "l’ombre",
         "spectrales",
         "illusionniste",
         "sublime",
@@ -1918,7 +1918,7 @@
       ],
       "voice=": [
         "voix",
-        "à l'excès",
+        "à l’excès",
         "dire",
         "le son"
       ],
@@ -2021,7 +2021,7 @@
         "le culte",
         "idolâtrie",
         "rituels",
-        "l'amour"
+        "l’amour"
       ],
       "morality=": [
         "la morale",
@@ -2079,10 +2079,10 @@
       "oneStarryNight=": [
         "Une soirée étoilée",
         "dans la nuit de la pleine lune,",
-        "à l'aube du =spice:myth.mythicDays.!random=",
+        "à l’aube du =spice:myth.mythicDays.!random=",
         "Une nuit sous la lune des scarabées",
         "une journée heureuse",
-        "à l'anniversaire d'une grande bataille"
+        "à l’anniversaire d’une grande bataille"
       ],
       "scion=": [
         "enfant",
@@ -2100,10 +2100,10 @@
         "Il est monté sur le trône",
         "Il a pris la couronne.",
         "Il est monté à la couronne",
-        "proclamé =spice.entity:objectPronoun= sultan de l'autonomie",
+        "proclamé =spice.entity:objectPronoun= sultan de l’autonomie",
         "Il a pris les rênes du pouvoir.",
         "Il a pris la couronne",
-        "et il prit le sceptre d'or,"
+        "et il prit le sceptre d’or,"
       ],
       "killed=": [
         "tuée",
@@ -2127,7 +2127,7 @@
         "curieux",
         "Rares",
         "merveilleux",
-        "C'est étrange"
+        "C’est étrange"
       ],
       "slaughtered=": [
         "abattus",
@@ -2166,7 +2166,7 @@
       "allThroughout=": [
         "dans",
         "dans toute la région",
-        "dans l'ensemble des"
+        "dans l’ensemble des"
       ],
       "scourge=": [
         "le fléau",
@@ -2196,11 +2196,11 @@
         "finesse",
         "agilité",
         "compétences",
-        "l'art",
+        "l’art",
         "artisane",
         "la habileté",
         "la force",
-        "l'expertise"
+        "l’expertise"
       ],
       "lostInTavern=": [
         "dans un jeu de dés",
@@ -2335,10 +2335,10 @@
       "whileTraveling=": [
         "en voyageant",
         "comme =spice.entity:subjectPronoun= à cheval",
-        "lors d'une randonnée",
-        "lors d'une expédition",
-        "alors qu'ils étaient en expédition",
-        "alors qu'ils faisaient une randonnée"
+        "lors d’une randonnée",
+        "lors d’une expédition",
+        "alors qu’ils étaient en expédition",
+        "alors qu’ils faisaient une randonnée"
       ],
       "luckily=": [
         "Heureusement !",
@@ -2378,7 +2378,7 @@
       ],
       "ghost=": [
         "Un fantôme",
-        "l'ombre",
+        "l’ombre",
         "le spectre",
         "le diable",
         "le revenant"
@@ -2389,25 +2389,25 @@
         "en silence"
       ],
       "someone=": [
-        "Quelqu'un",
-        "Quelqu'un",
+        "Quelqu’un",
+        "Quelqu’un",
         "Une personne mystérieuse.",
         "un enfant",
         "une femme",
         "un homme",
         "un bébé",
-        "Quelqu'un",
-        "Quelqu'un",
-        "Quelqu'un",
-        "Quelqu'un",
-        "Quelqu'un",
+        "Quelqu’un",
+        "Quelqu’un",
+        "Quelqu’un",
+        "Quelqu’un",
+        "Quelqu’un",
         "Une personne mystérieuse.",
         "un enfant",
         "une femme",
         "un homme",
-        "Quelqu'un",
-        "Quelqu'un",
-        "Quelqu'un"
+        "Quelqu’un",
+        "Quelqu’un",
+        "Quelqu’un"
       ],
       "group=": [
         "groupe",
@@ -2415,8 +2415,8 @@
         "organisation",
         "partie",
         "la cabale",
-        "groupe d'amis",
-        "groupe d'amants"
+        "groupe d’amis",
+        "groupe d’amants"
       ],
       "farm=": [
         "exploitation agricole",
@@ -2467,18 +2467,18 @@
         "default=": [
           "=spice:commonPhrases.spouse.!random="
         ],
-        "_failureredirect": "spice.commonPhrases.spousePar sexe.par défaut"
+        "_failureredirect": "spice.commonPhrases.spouseByGender.default"
       },
       "marriage=": [
         "mariage",
-        "l'union",
+        "l’union",
         "rejoindre",
         "marié",
         "mariage",
         "mariage",
         "mariage",
         "promis",
-        "l'amour",
+        "l’amour",
         "le plaisir",
         "dévotion"
       ],
@@ -2490,7 +2490,7 @@
         "bénédiction"
       ],
       "inHonorOf=": [
-        "en l'honneur du =^:occasion.!random=",
+        "en l’honneur du =^:occasion.!random=",
         "pour honorer le =^:occasion.!random=",
         "pour montrer leur reconnaissance",
         "en célébration de la =^:occasion.!random=",
@@ -2500,7 +2500,7 @@
         "occasion",
         "cérémonie",
         "affaire",
-        "l'union"
+        "l’union"
       ],
       "picks=": [
         "les choix",
@@ -2510,7 +2510,7 @@
       ],
       "bodyOfWater=": [
         "la mer",
-        "l'océan",
+        "l’océan",
         "lac",
         "la lagune",
         "étang",
@@ -2605,7 +2605,7 @@
         "avant la première =spice:personNouns.!random= parcouru Qud",
         "au début des jours après le règne de Resheph",
         "Il y a longtemps",
-        "lorsque le =^:larvae.!random= d'abord se sont glissés dans le =spice:placeNouns.!random="
+        "lorsque le =^:larvae.!random= d’abord se sont glissés dans le =spice:placeNouns.!random="
       ],
       "practice=": [
         "pratique",
@@ -2629,12 +2629,12 @@
         "révérence",
         "émerveillement",
         "le culte",
-        "l'adoration",
+        "l’adoration",
         "dévotion",
         "la piété",
         "dédification",
-        "l'amour",
-        "l'honneur"
+        "l’amour",
+        "l’honneur"
       ],
       "sacred=": [
         "sacré",
@@ -2697,8 +2697,8 @@
         "le blasphème",
         "obscénité",
         "blasphème",
-        "l'impiété",
-        "l'irrévérence"
+        "l’impiété",
+        "l’irrévérence"
       ],
       "harm=": [
         "les dommages",
@@ -2777,7 +2777,7 @@
       ],
       "helping=": [
         "aide",
-        "d'assistance",
+        "d’assistance",
         "aide"
       ],
       "task=": [
@@ -2791,7 +2791,7 @@
       "learned=": [
         "apprit",
         "déterminé",
-        "Je l'ai découvert",
+        "Je l’ai découvert",
         "vérifié",
         "rassemblé"
       ],
@@ -2799,7 +2799,7 @@
         "apprit de",
         "apprit à propos",
         "découvert",
-        "J'ai appris",
+        "J’ai appris",
         "est venu sur"
       ],
       "visited=": [
@@ -2836,7 +2836,7 @@
       "shrine=": [
         "rélicie",
         "sanctuaire",
-        "l'autel"
+        "l’autel"
       ],
       "blessing=": [
         "une bénédiction",
@@ -2861,7 +2861,7 @@
         "abomination",
         "honte",
         "une anathème",
-        "l'atrocité"
+        "l’atrocité"
       ],
       "greatly=": [
         "très",
@@ -2896,7 +2896,7 @@
       "plan=": [
         "plan",
         "régime",
-        "l'idée",
+        "l’idée",
         "stratagème",
         "détournement",
         "ruse"
@@ -2959,7 +2959,7 @@
         "pour toujours",
         "pour toujours",
         "maintenant et pour toujours",
-        "dans l'éternité."
+        "dans l’éternité."
       ],
       "hark=": [
         "le charbon",
@@ -3016,7 +3016,7 @@
         "protection",
         "soutien",
         "encouragement",
-        "d'amélioration",
+        "d’amélioration",
         "le patronage"
       ],
       "prohibited=": [
@@ -3062,7 +3062,7 @@
         "artful",
         "maîtrise",
         "sly",
-        "à l'esprit",
+        "à l’esprit",
         "creative",
         "dramatic",
         "exquisite",
@@ -3083,12 +3083,12 @@
         "couché",
         "à la main",
         "à la gorge",
-        "à l'échafaudage"
+        "à l’échafaudage"
       ],
       "honoring=": [
         "honorer",
         "défense",
-        "l'amour"
+        "l’amour"
       ],
       "sacked=": [
         "sacké",
@@ -3145,7 +3145,7 @@
         "Ligue",
         "conspiration",
         "fédération",
-        "l'union",
+        "l’union",
         "fête"
       ],
       "fate=": [
@@ -3285,14 +3285,14 @@
       ],
       "justice=": [
         "justice",
-        "l'amour",
+        "l’amour",
         "la vérité",
-        "l'égalité",
+        "l’égalité",
         "la parité",
         "la foi",
         "la grâce",
         "la vertu",
-        "l'honneur",
+        "l’honneur",
         "les bienfaits"
       ],
       "criedOut=": [
@@ -3314,7 +3314,7 @@
         "célébrée"
       ],
       "unseated=": [
-        "à l'intérieur",
+        "à l’intérieur",
         "dépossédée",
         "déposés",
         "détrôné",
@@ -3393,13 +3393,13 @@
       ],
       "venerated=": [
         "soulevés sur des chaises",
-        "jetés dans l'air joyeux",
+        "jetés dans l’air joyeux",
         "vénérés comme des idoles",
-        "et ils seront nourris d'une délicieuse fête."
+        "et ils seront nourris d’une délicieuse fête."
       ],
       "disparaged=": [
-        "jeté d'une falaise",
-        "humilié lors d'un banquet",
+        "jeté d’une falaise",
+        "humilié lors d’un banquet",
         "lancé en orbite",
         "pris au piège =spice:elements.!random.nounsPlural.!random="
       ],
@@ -3410,13 +3410,13 @@
       ],
       "backToLife=": [
         "=spice.entity:name= avait fait semblant =spice.entity:possessivePronoun= la mort =^:fakedDeath.!random=",
-        "=spice:commonPhrases.sultanClone.!random= C'était lui qui était mort.",
+        "=spice:commonPhrases.sultanClone.!random= C’était lui qui était mort.",
         "=spice.entity:name|'s= La vie avait été sauvée en secret. =^:lifeSaveReasons.!random="
       ],
       "fakedDeath=": [
         "en forçant un paysan à se faire passer pour =spice.entity:objectPronoun=",
         "en changeant de lieu avec =spice.entity:possessivePronoun= jumelle",
-        "avec l'utilisation intelligente d'un hologramme réaliste"
+        "avec l’utilisation intelligente d’un hologramme réaliste"
       ],
       "lifeSaveReasons=": [
         "avec une chirurgie cybernétique",
@@ -3440,7 +3440,7 @@
         "goutte de sang",
         "consommation",
         "rouille cérébrale",
-        "à l'heure de la fête",
+        "à l’heure de la fête",
         "le scurvy",
         "acariens cérébraux",
         "la lèpre",
@@ -3460,7 +3460,7 @@
       ],
       "ascensionReasons_VAR=": [
         "de =var= =var2=",
-        "=spice.entity:name= l'a exigé.",
+        "=spice.entity:name= l’a exigé.",
         "de =var= =var2="
       ],
       "sultanKnownFor=": [
@@ -3468,14 +3468,14 @@
         "réputation pour =spice:elements.entity@elements[random].practices.!random="
       ],
       "countered=": [
-        "Tu as tué chacun d'eux. =spice:elements.entity@elements[random].murdermethods.!random=",
-        "passé la journée =spice:elements.entity@elements[random].practices.!random=, puis a poursuivi =spice.entity:possessivePronoun= régner comme si rien n'était arrivé",
-        "rassuré =spice.entity:possessivePronoun= conseillers par =spice:commonPhrases.calmly.!random= expliquant pourquoi =spice.entity:subjectPronoun= ne s'accordait pas"
+        "Tu as tué chacun d’eux. =spice:elements.entity@elements[random].murdermethods.!random=",
+        "passé la journée =spice:elements.entity@elements[random].practices.!random=, puis a poursuivi =spice.entity:possessivePronoun= régner comme si rien n’était arrivé",
+        "rassuré =spice.entity:possessivePronoun= conseillers par =spice:commonPhrases.calmly.!random= expliquant pourquoi =spice.entity:subjectPronoun= ne s’accordait pas"
       ],
       "forestPlaces=": [
         "glen",
         "la plaine",
-        "de l'autre",
+        "de l’autre",
         "Dale est",
         "la vallée",
         "gorge",
@@ -3490,7 +3490,7 @@
       "farmyPrefixes=": [
         "le sel",
         "très loin",
-        "à l'intérieur",
+        "à l’intérieur",
         "étroite"
       ],
       "starapplefarmyPrefixes=": [
@@ -3535,7 +3535,7 @@
         "sagesse",
         "prudence",
         "jugement",
-        "l'amour",
+        "l’amour",
         "la sainteté",
         "divinité"
       ],
@@ -3555,7 +3555,7 @@
       ],
       "comeClose=": [
         "Approchez-vous !",
-        "=spice:commonPhrases.greetingFriend.!random=!",
+        "=spice:commonPhrases.greetingFriend.!random= !",
         "vis et bois, =spice:commonPhrases.greetingFriend.!random=.",
         "=spice:commonPhrases.listen.!random=, =spice:commonPhrases.greetingFriend.!random=.",
         "par le =spice:adjectives.!random= =spice:nouns.!random=, =spice:commonPhrases.greetingFriend.!random=, =spice:commonPhrases.listen.!random=."
@@ -3591,7 +3591,7 @@
         "récemment",
         "Il y a un moment",
         "Il y a peu de temps",
-        "l'autre jour"
+        "l’autre jour"
       ],
       "desire=": [
         "désir",
@@ -3634,7 +3634,7 @@
       "haveYouHeardOf=": [
         "avez-vous entendu parler de",
         "Vous êtes au courant ?",
-        "Vous connaissez quelqu'un ?",
+        "Vous connaissez quelqu’un ?",
         "Vous avez été présenté"
       ],
       "ifYouWouldDoTheSame=": [
@@ -3653,9 +3653,9 @@
         "une valeur si élevée"
       ],
       "leansIn=": [
-        "s'incline",
-        "Il s'approche.",
-        "incliné vers l'avant",
+        "s’incline",
+        "Il s’approche.",
+        "incliné vers l’avant",
         "des murmures"
       ],
       "bless=": [
@@ -3688,7 +3688,7 @@
         "Je suis désolé. =spice:commonPhrases.forever.!random="
       ],
       "flockedTo=": [
-        "s'est accumulé vers",
+        "s’est accumulé vers",
         "assemblés en troupeaux à",
         "accumulés à",
         "rassemblés en troupeaux"
@@ -3752,10 +3752,10 @@
         "flux de neutrons",
         "la lave",
         "acide",
-        "l'eau de chaux noire",
+        "l’eau de chaux noire",
         "gout vert",
         "boue brune",
-        "à l'asphalte",
+        "à l’asphalte",
         "la lave",
         "acide",
         "la cire fondue"
@@ -3773,8 +3773,8 @@
         "dans le temps"
       ],
       "lostInterestIn=": [
-        "perte d'intérêt pour",
-        "J'ai oublié le =spice:commonPhrases.importance.!random= de",
+        "perte d’intérêt pour",
+        "J’ai oublié le =spice:commonPhrases.importance.!random= de",
         "renoncé",
         "rejeté"
       ],
@@ -3784,14 +3784,14 @@
       ],
       "forAllTime=": [
         "pour toujours",
-        "pour l' éternité",
+        "pour l’éternité",
         "encore une fois",
         "jamais plus"
       ],
       "furnitureStuckPreposition=": [
         "dans",
         "sous",
-        "à l'intérieur",
+        "à l’intérieur",
         "derrière"
       ],
       "bodyPartMaimed=": [
@@ -3828,7 +3828,7 @@
         "champion",
         "mercenaire",
         "dueliste",
-        "Le peuple de l'épée",
+        "Le peuple de l’épée",
         "Les hacheurs",
         "Le peuple des daguers",
         "les hommes à main armée",
@@ -3856,9 +3856,9 @@
         "moine",
         "le prêtre",
         "païens",
-        "d'anchoire",
+        "d’anchoire",
         "prêtresse",
-        "l'apostasie"
+        "l’apostasie"
       ],
       "kindred=": [
         "parentes",
@@ -3883,7 +3883,7 @@
       ],
       "tutorAdj=": [
         "sage",
-        "à l'esprit",
+        "à l’esprit",
         "apprit",
         "élève",
         "controversé",
@@ -3956,7 +3956,7 @@
       ],
       "tar=": [
         "étalon",
-        "à l'asphalte",
+        "à l’asphalte",
         "le goop",
         "résine",
         "colle",
@@ -3975,18 +3975,18 @@
       "le =spice:adjectives.!random= =spice:personNouns.!random= connaît la =spice:commonPhrases.sanctity.!random= de =sacredThing=",
       "le =spice:adjectives.!random= =spice:personNouns.!random= connaît la =spice:commonPhrases.profanity.!random= de =profaneThing=",
       "=activity= conduit à =profaneThing=",
-      "=activity= n'est pas la bonne façon de =spice:instancesOf.bless.!random= =sacredThing=",
+      "=activity= n’est pas la bonne façon de =spice:instancesOf.bless.!random= =sacredThing=",
       "accueillez les étrangers =villageActivity=, mais leur apprenez la =spice:commonPhrases.sanctity.!random= de =sacredThing=",
       "accueillez les étrangers =villageActivity=, mais leur apprenez la =spice:commonPhrases.profanity.!random= de =profaneThing=",
       "ne =spice:commonPhrases.trek.!random= pas vers la =spice:placeNouns.!random=",
-      "une =spice:nouns.!random= aujourd'hui vaut une =spice:nouns.!random= demain",
+      "une =spice:nouns.!random= aujourd’hui vaut une =spice:nouns.!random= demain",
       "savoir =sacredThing= signifie connaître le =spice:nouns.!random=",
       "=sacredThing= ne peut être comparé à =sacredThing=",
       "comme le =spice:nouns.!random= à la =spice:personNouns.!random=, si =sacredThing= à nous",
       "=sacredThing= réside dans le =spice:commonPhrases.hearth.!random=",
       "Ne demandez pas =spice:personNouns.!random= pour enseigner =spice:commonPhrases.sanctity.!random=",
       "Gardez un œil sur votre =spice:nouns.!random=",
-      "mieux être =spice:adjectives.!random= que d'être =spice:adjectives.!random=",
+      "mieux être =spice:adjectives.!random= que d’être =spice:adjectives.!random=",
       "trouver =spice:commonPhrases.sanctity.!random= dans chaque =spice:nouns.!random="
     ],
     "proverbsCoda=": [
@@ -4018,9 +4018,9 @@
     ],
     "lovesick=": [
       "=text|removeLastPeriod=Mais quel était le but ?",
-      "=text= Mais c' est vrai . =lover.refname:withDefiniteArticle:long:withTitles= Je t'aimais pas, alors quoi importe ?",
+      "=text= Mais c’est vrai . =lover.refname:withDefiniteArticle:long:withTitles= Je t’aimais pas, alors quoi importe ?",
       "Alors que ton cœur se desséchait, =text|initLower=",
-      "=text= Tu l'as fait pour =lover.refname:withDefiniteArticle:long:withTitles=Tu as fait tout ça pour =lover.refname:withDefiniteArticle=.",
+      "=text= Tu l’as fait pour =lover.refname:withDefiniteArticle:long:withTitles=Tu as fait tout ça pour =lover.refname:withDefiniteArticle=.",
       "=text.stutterize:{{emote|*sob*}}=",
       "=text|removeLastPeriod= et tout le temps que tu pleurais."
     ],
@@ -4077,25 +4077,25 @@
     },
     "myth": {
       "mythicDays=": [
-        "premier jour d'automne",
+        "premier jour d’automne",
         "premier jour du printemps",
-        "premier jour d'été",
-        "premier jour d'hiver",
-        "solstice d'été",
-        "solstice d'hiver"
+        "premier jour d’été",
+        "premier jour d’hiver",
+        "solstice d’été",
+        "solstice d’hiver"
       ],
       "mythicPrepPlaces=": [
         "sur une pierre sacrée,",
-        "sur la rive d'une rivière ancienne",
-        "dans la bouche d'une loupe",
-        "dans une coupe d'arbres sacrés,",
+        "sur la rive d’une rivière ancienne",
+        "dans la bouche d’une loupe",
+        "dans une coupe d’arbres sacrés,",
         "sur une plateforme flottante en chrome poli"
       ]
     },
     "items": {
       "suffixes=": [
-        "l'icus",
-        "l'Ica",
+        "l’icus",
+        "l’Ica",
         "accusé",
         "les écouteurs",
         "la poule",
@@ -4113,7 +4113,7 @@
         "=^:misc.!random="
       ],
       "weapons=": [
-        "l'épée",
+        "l’épée",
         "la hache",
         "marteau",
         "poignard",
@@ -4137,12 +4137,12 @@
         "cadeau",
         "joie",
         "victoire",
-        "l'enlèvement",
+        "l’enlèvement",
         "charme",
         "bienveillance",
         "la fierté",
         "la merveille",
-        "l'extase",
+        "l’extase",
         "joyau",
         "prix",
         "le plaisir",
@@ -4170,10 +4170,10 @@
         "mère",
         "père",
         "Compagnon",
-        "l'amant",
+        "l’amant",
         "la flamme",
         "demandeur",
-        "l'ennemi",
+        "l’ennemi",
         "compétiteur",
         "étoile",
         "le soleil",
@@ -4300,7 +4300,7 @@
       ],
       "void=": [
         "vide",
-        "l'arrière",
+        "l’arrière",
         "le vide",
         "la néhilité",
         "nullité",
@@ -4310,7 +4310,7 @@
         "le golfe",
         "écart",
         "Lacunes",
-        "l'utérus",
+        "l’utérus",
         "Le néant",
         "le schisme"
       ],
@@ -4318,7 +4318,7 @@
         "à vide",
         "vacant",
         "trou",
-        "à l'état stérile",
+        "à l’état stérile",
         "pâle",
         "sans tache",
         "blanc",
@@ -4339,7 +4339,7 @@
       ],
       "Beguiling=": [
         "Charmant =cult=",
-        "=cult= et l'amour"
+        "=cult= et l’amour"
       ],
       "Burgeoning=": [
         "Le vertant =cult=",
@@ -4347,7 +4347,7 @@
       ],
       "Clairvoyance=": [
         "Tout-voyant =cult=",
-        "=cult= et l'œil"
+        "=cult= et l’œil"
       ],
       "Confusion=": [
         "Entropique =cult=",
@@ -4355,13 +4355,13 @@
       ],
       "Cryokinesis=": [
         "Frigide =cult=",
-        "=cult=, L' Aspect de l' Hiver"
+        "=cult=, L’Aspect de l’Hiver"
       ],
       "Domination=": [
         "Tyrannique =cult="
       ],
       "Disintegration=": [
-        "=cult=, L'aspect de la =^:void.!random="
+        "=cult=, L’aspect de la =^:void.!random="
       ],
       "Ego Projection=": [
         "Le récit de la culte =cult=",
@@ -4381,7 +4381,7 @@
       ],
       "Mass Mind=": [
         "Unité =cult=",
-        "=cult=, Aspect de l' Unité"
+        "=cult=, Aspect de l’Unité"
       ],
       "Mental Mirror=": [
         "Deux faces =cult=",
@@ -4406,11 +4406,11 @@
       ],
       "Stunning Force=": [
         "violente =cult=",
-        "=cult=, Aspect d'inertie"
+        "=cult=, Aspect d’inertie"
       ],
       "Sunder Mind=": [
         "cerveau =cult=",
-        "=cult= et l'esprit"
+        "=cult= et l’esprit"
       ],
       "Syphon Vim=": [
         "vampirique =cult=",
@@ -4425,7 +4425,7 @@
         "enracinés =cult="
       ],
       "Teleport Other=": [
-        "à l'échec =cult=",
+        "à l’échec =cult=",
         "débile =cult="
       ],
       "Time Dilation=": [
@@ -4472,17 +4472,17 @@
         "Le corps de",
         "Le corps de Jésus repose ici",
         "En mémoire de",
-        "Dans le souvenir plein d'amour de"
+        "Dans le souvenir plein d’amour de"
       ],
       "genericUrnIntro=": [
         "En mémoire de",
-        "Dans le souvenir plein d'amour de",
+        "Dans le souvenir plein d’amour de",
         "Rêver en paix",
         "Ici se trouvent les restes de"
       ],
       "barathrumiteUrnIntro=": [
         "En mémoire de",
-        "Dans le souvenir plein d'amour de",
+        "Dans le souvenir plein d’amour de",
         "Rêver en paix",
         "Ici se trouvent les restes de"
       ],
@@ -4501,7 +4501,7 @@
         "Ici, sous le Gjaus, il y a",
         "En mémoire de",
         "Reposez-vous à la lumière de Gjaus",
-        "Dans le souvenir plein d'amour de",
+        "Dans le souvenir plein d’amour de",
         "Rêver en paix",
         "Rêver à la lumière de Gjaus"
       ],
@@ -4510,20 +4510,20 @@
         "YdFreehold": "=spice:tombstones.ydFreeholderUrnIntro.!random=",
         "Barathrumites": "=spice:tombstones.barathrumiteUrnIntro.!random=",
         "generic": "=spice:tombstones.genericUrnIntro.!random=",
-        "_failureredirect": "Spices.tombstones.urnIntroByFaction.generic"
+        "_failureredirect": "spice.tombstones.urnIntroByFaction.generic"
       },
       "cryptIntroSingular=": [
         "Il reste ici=maybeFamilyCognomen|spaceBefore=",
         "Il est là=maybeFamilyCognomen|spaceBefore=",
-        "Les mensonges à l'intérieur=maybeFamilyCognomen|spaceBefore=",
-        "Résidus à l'intérieur=maybeFamilyCognomen|spaceBefore=",
+        "Les mensonges à l’intérieur=maybeFamilyCognomen|spaceBefore=",
+        "Résidus à l’intérieur=maybeFamilyCognomen|spaceBefore=",
         "Il est ici sous Gjaus=maybeFamilyCognomen|spaceBefore="
       ],
       "cryptIntroPlural=": [
         "Ici, reposez-vous=maybeFamilyCognomen|spaceBefore=",
         "Je suis là.=maybeFamilyCognomen|spaceBefore=",
-        "Le mensonge à l'intérieur=maybeFamilyCognomen|spaceBefore=",
-        "À l'intérieur du repos=maybeFamilyCognomen|spaceBefore=",
+        "Le mensonge à l’intérieur=maybeFamilyCognomen|spaceBefore=",
+        "À l’intérieur du repos=maybeFamilyCognomen|spaceBefore=",
         "Ils sont ici sous Gjaus=maybeFamilyCognomen|spaceBefore="
       ],
       "cryptPlaque": {
@@ -4594,7 +4594,7 @@
           "familyWords=": [
             "Notre =spice:nouns.!random= =markovSeed:is=",
             "Nous =markovSeed:are,do,see,feel,know,have,say,go,take=",
-            "=spice:commonPhrases.hark.!random=! =shortMarkov="
+            "=spice:commonPhrases.hark.!random= ! =shortMarkov="
           ]
         }
       },
@@ -4611,8 +4611,8 @@
       ],
       "furnitureDeath=": [
         "écrasé sous =furnitureName-an=",
-        "piégé à l'intérieur de =furnitureName-an=",
-        "Je l'ai =their= =bodyPartName= collé =spice:instancesOf.furnitureStuckPreposition.!random= =furnitureName-an="
+        "piégé à l’intérieur de =furnitureName-an=",
+        "Je l’ai =their= =bodyPartName= collé =spice:instancesOf.furnitureStuckPreposition.!random= =furnitureName-an="
       ],
       "martyrDeath=": [
         "=spice:instancesOf.murdered.!random= pour =spice:commonPhrases.honoring.!random= =sacredThing=",
@@ -4628,7 +4628,7 @@
         "Poussé par =dude.a.name:withTitles|strip=",
         "Il a été trompé en sautant dans une piscine de lave par =dude.a.name:withTitles|strip=",
         "Noyé dans un lac par =dude.a.name:withTitles|strip=",
-        "Jetté dans une piscine d'acide par =dude.a.name:withTitles|strip="
+        "Jetté dans une piscine d’acide par =dude.a.name:withTitles|strip="
       ],
       "itemDeath1=": [
         "Tué dans un duel sur =item.a.name|strip=",
@@ -4639,8 +4639,8 @@
       "itemDeath2=": [
         "Crushé à mort par une chute =item.name|strip=",
         "[x3]Crushé à mort par une chute =item.name:asIfKnown|strip=",
-        "Il est tombé d'un rocher pour retrouver un objet perdu. =item.name|strip=",
-        "[x3]C'est tombé d'une falaise pour récupérer un objet perdu =item.name:asIfKnown|strip="
+        "Il est tombé d’un rocher pour retrouver un objet perdu. =item.name|strip=",
+        "[x3]C’est tombé d’une falaise pour récupérer un objet perdu =item.name:asIfKnown|strip="
       ],
       "factionDeath=": [
         "Tué dans des circonstances mystérieuses par =faction.the.name=",
@@ -4649,7 +4649,7 @@
         "Assassiné après avoir déshonoré =faction.the.name=",
         "Tué après avoir préparé un repas rance pour =faction.the.name=",
         "Brûlé au bûcher par =faction.the.name=",
-        "Jetté d'une falaise par =faction.the.name=",
+        "Jetté d’une falaise par =faction.the.name=",
         "Enterré vivant par =faction.the.name=",
         "Cérébré en représailles pour avoir volé =faction.the.name=",
         "Égorgé en représailles pour avoir volé =faction.the.name=",
@@ -4662,7 +4662,7 @@
       ],
       "foodDeath=": [
         "Étouffé par =food.a.name|strip=",
-        "J'ai trop mangé =food.shortname|strip=",
+        "J’ai trop mangé =food.shortname|strip=",
         "Il est mort de malnutrition après avoir mangé seulement =food.shortname|strip="
       ],
       "tonicDeath1=": [
@@ -4692,17 +4692,17 @@
         "[x3]Mettez sur =grenade.a.name:asIfKnown|strip=",
         "Il est avalé =grenade.a.name|strip=",
         "[x3]Avalé =grenade.a.name:asIfKnown|strip=",
-        "J'ai oublié =grenade.a.name|strip=",
+        "J’ai oublié =grenade.a.name|strip=",
         "[x3]Oublie de =grenade.a.name:asIfKnown|strip=",
         "Il a été renversé sur =grenade.a.name|strip=",
-        "[x3]C'est écrasé =grenade.a.name:asIfKnown|strip="
+        "[x3]C’est écrasé =grenade.a.name:asIfKnown|strip="
       ],
       "bookDeath1=": [
         "Il a été frappé à la tête avec une copie de =book.name:asIfKnown|strip=",
         "Brûlée sur le bûcher pour promulgation de =book.name:asIfKnown|strip="
       ],
       "bookDeath2=": [
-        "Il est devenu obsédé par =book.name:asIfKnown|strip= et j'ai oublié de manger"
+        "Il est devenu obsédé par =book.name:asIfKnown|strip= et j’ai oublié de manger"
       ],
       "lightDeath=": [
         "Brûlé à mort par =light.a.name|strip=",
@@ -4711,12 +4711,12 @@
         "[x3]Immolé dans =light.a.name:asIfKnown|strip=",
         "Enveloppé par la flamme par =light.a.name|strip=",
         "[x3]Enveloppé par la flamme par =light.a.name:asIfKnown|strip=",
-        "S'est endormi sur =light.a.name|strip=",
-        "[x3]S'est endormi sur =light.a.name:asIfKnown|strip="
+        "S’est endormi sur =light.a.name|strip=",
+        "[x3]S’est endormi sur =light.a.name:asIfKnown|strip="
       ],
       "liquidDeath=": [
-        "A bu d'un empoisonné =liquid.name:includeAdjunctNoun|strip=",
-        "[x3]A bu de l'intoxiqué =liquid.name:asIfKnown:includeAdjunctNoun|strip="
+        "A bu d’un empoisonné =liquid.name:includeAdjunctNoun|strip=",
+        "[x3]A bu de l’intoxiqué =liquid.name:asIfKnown:includeAdjunctNoun|strip="
       ],
       "apeDeath=": [
         "A fait trop de bruits de moqueries à =ape.a.name:withTitles|strip=",
@@ -4756,12 +4756,12 @@
             "trouver =arableLand= Pour ceux qui aiment =sacredThing="
           ],
           "profaneThing=": [
-            "ceux qui s'opposent =arableLand= et =sacredThing="
+            "ceux qui s’opposent =arableLand= et =sacredThing="
           ]
         },
         "escapePersecution": {
           "defaultFoundingText=": [
-            "afin d'échapper à la persécution des méprisants =sacredThing="
+            "afin d’échapper à la persécution des méprisants =sacredThing="
           ],
           "sacredThing=": [
             "échapper à la persécution pour avoir aimé =sacredThing="
@@ -4789,7 +4789,7 @@
             "la défense de =sacredThing="
           ],
           "profaneThing=": [
-            "l'attaque de =sacredThing="
+            "l’attaque de =sacredThing="
           ]
         },
         "prospecting": {
@@ -4805,10 +4805,10 @@
         },
         "proselytization": {
           "defaultFoundingText=": [
-            "pour répandre l'Évangile de =sacredThing="
+            "pour répandre l’Évangile de =sacredThing="
           ],
           "sacredThing=": [
-            "répandre l'Évangile de =sacredThing="
+            "répandre l’Évangile de =sacredThing="
           ],
           "profaneThing=": [
             "ceux qui profanent =sacredThing="
@@ -4822,7 +4822,7 @@
       ],
       "grewTiredOf=": [
         "Je me suis lassée de =activity=",
-        "Pendant des années, j'ai passé mon temps =activity="
+        "Pendant des années, j’ai passé mon temps =activity="
       ],
       "immigrants": {
         "immigrantPopReason=": [
@@ -4892,7 +4892,7 @@
           "=spice:commonPhrases.adventurer.!random=Bienvenue dans le village de =spice.entity:name="
         ],
         "hereYoullFind=": [
-          "Vous trouverez ici une ombre et un petit troupeau, ainsi que d'autres provisions pour vous aider à mieux fouiller les grottes de rouille à la recherche de trésors.",
+          "Vous trouverez ici une ombre et un petit troupeau, ainsi que d’autres provisions pour vous aider à mieux fouiller les grottes de rouille à la recherche de trésors.",
           "Nous sommes un =spice:commonPhrases.clan.!random= qui =spice:commonPhrases.love.!random= =spice.entity:sacredThing= et =spice:commonPhrases.abhor.!random= =spice.entity:profaneThing="
         ],
         "youMayDrink=": [
@@ -4924,12 +4924,12 @@
           "Je suis venu sur ce village et ses habitants, et je =^:villageTask.!random=."
         ],
         "villageTask=": [
-          "J'ai créé une boutique pour mon commerce."
+          "J’ai créé une boutique pour mon commerce."
         ]
       },
       "tinker": {
         "reasonIBecame=": [
-          "J'ai fini par m'ennuyer de =spice:villages.grewTiredOf.!random|capitalize=. J'ai fini par m'installer ici =^:settledHere.!random|capitalize="
+          "J’ai fini par m’ennuyer de =spice:villages.grewTiredOf.!random|capitalize=. J’ai fini par m’installer ici =^:settledHere.!random|capitalize="
         ],
         "settledHere=": [
           "Je suis venu sur ce village et ses habitants, et je =^:villageTask.!random=."
@@ -4940,7 +4940,7 @@
       },
       "apothecary": {
         "reasonIBecame=": [
-          "J'ai fini par m'ennuyer de =spice:villages.grewTiredOf.!random|capitalize=. J'ai fini par m'installer ici =^:settledHere.!random|capitalize="
+          "J’ai fini par m’ennuyer de =spice:villages.grewTiredOf.!random|capitalize=. J’ai fini par m’installer ici =^:settledHere.!random|capitalize="
         ],
         "settledHere=": [
           "Je suis venu sur ce village et ses habitants, et je =^:villageTask.!random=."
@@ -4951,25 +4951,25 @@
       },
       "villager": {
         "reasonIBecame=": [
-          "J'ai fini par m'ennuyer de =spice:villages.grewTiredOf.!random|capitalize=. J'ai fini par m'installer ici =^:settledHere.!random|capitalize="
+          "J’ai fini par m’ennuyer de =spice:villages.grewTiredOf.!random|capitalize=. J’ai fini par m’installer ici =^:settledHere.!random|capitalize="
         ],
         "settledHere=": [
           "Je suis venu sur ce village et ses habitants, et je =^:villageTask.!random=."
         ],
         "villageTask=": [
-          "m'installer"
+          "m’installer"
         ]
       },
       "pet": {
         "originStorySingle=": [
           "=petName|capitalize= est venu un jour et a commencé =villageActivity=.",
           "=sample.They= est venu un jour et a commencé =villageActivity=.",
-          "=sample.They've= J'ai été ici aussi longtemps que je me souviens. =villageActivity=.",
-          "=petName|capitalize= =sample.verb:has= J'ai été ici aussi longtemps que je me souviens. =villageActivity=.",
+          "=sample.They've= J’ai été ici aussi longtemps que je me souviens. =villageActivity=.",
+          "=petName|capitalize= =sample.verb:has= J’ai été ici aussi longtemps que je me souviens. =villageActivity=.",
           "=petName|capitalize= Qui sait ?",
           "Demandez =sample.them= à vous-même.",
           "Peut-être =sample.they= pensait que =sample.they= pourrait trouver =valuedOre= ici.",
-          "Oh, =petName|capitalize= ? Je suppose que c'est à cause de =sample.their= amour pour =spice.entity:sacredThing=."
+          "Oh, =petName|capitalize= ? Je suppose que c’est à cause de =sample.their= amour pour =spice.entity:sacredThing=."
         ],
         "originStoryMultiple=": [
           "=petNames.andList|capitalize= est venu un jour et a commencé =villageActivity=.",
@@ -4978,8 +4978,8 @@
           "=petNames.andList|capitalize= est ici depuis que je me souviens. =villageActivity=.",
           "=petNames.andList|capitalize= ? Qui sait.",
           "Demandez-leur vous-même.",
-          "Peut-être qu'ils pensaient pouvoir trouver =valuedOre= ici.",
-          "Oh, =petNames.andList= ? Je suppose que c'est à cause de leur amour pour =spice.entity:sacredThing=."
+          "Peut-être qu’ils pensaient pouvoir trouver =valuedOre= ici.",
+          "Oh, =petNames.andList= ? Je suppose que c’est à cause de leur amour pour =spice.entity:sacredThing=."
         ]
       }
     },
@@ -5043,12 +5043,12 @@
           "willingToRecover=": [
             "Vous êtes prêt à vous rétablir ? =item.them= Pour nous ?",
             "Vous chercherez =item.them= en sortant et en rentrant =item.them= - À nous ?",
-            "On a besoin de quelqu'un pour se remettre. =item.them=, =spice:commonPhrases.greetingFriend.!random=Tu vas le faire ?"
+            "On a besoin de quelqu’un pour se remettre. =item.them=, =spice:commonPhrases.greetingFriend.!random=Tu vas le faire ?"
           ],
           "takenTo=": [
             "Mon père =spice:commonPhrases.kin.!random= Je vous en prie, dites-moi =item.them= =item.verb:have= ont été emmenés à =deliveryTarget=",
             "On entend =item.them= =item.verb:have= ont été emmenés à =deliveryTarget=",
-            "Je l'ai entendu. =item.them= =item.verb:have= ont été emmenés à =deliveryTarget="
+            "Je l’ai entendu. =item.them= =item.verb:have= ont été emmenés à =deliveryTarget="
           ],
           "rewardYou=": [
             "Nous allons =spice:instancesOf.reward.!random= votre =spice:commonPhrases.services.!random="
@@ -5060,9 +5060,9 @@
             "=spice:instancesOf.thank.!random= le =spice:adjectives.!random= =spice:nouns.!random= que vous êtes ici, =spice:commonPhrases.greetingFriend.!random=."
           ],
           "iHaveATask=": [
-            "J' ai une =spice:commonPhrases.task.!random= Pour toi",
-            "J' ai une =spice:commonPhrases.task.!random= qui doit être fait",
-            "Je pourrais t' utiliser pour une =spice:commonPhrases.task.!random=",
+            "J’ai une =spice:commonPhrases.task.!random= Pour toi",
+            "J’ai une =spice:commonPhrases.task.!random= qui doit être fait",
+            "Je pourrais t’utiliser pour une =spice:commonPhrases.task.!random=",
             "Il y a une =spice:commonPhrases.task.!random= Tu pourrais faire pour moi"
           ],
           "rumor=": [
@@ -5073,7 +5073,7 @@
           "someoneLearned=": [
             "Je suis là. =spice:commonPhrases.learned.!random= que =^:itemAtPlace.!random=",
             "=villager.basename|strip= =spice:commonPhrases.learned.!random= que =^:itemAtPlace.!random=",
-            "J'ai été informé que =^:itemAtPlace.!random="
+            "J’ai été informé que =^:itemAtPlace.!random="
           ],
           "itemAtPlace=": [
             "Il y a une =item.a.name= à proximité de =deliveryTarget|colorSafe=",
@@ -5085,7 +5085,7 @@
           ],
           "iLost=": [
             "Je suis là. =spice:commonPhrases.visited.!random= =deliveryTarget|colorSafe= et perdu =item.a.name=",
-            "J'ai perdu mon =item.name= à =deliveryTarget|colorSafe="
+            "J’ai perdu mon =item.name= à =deliveryTarget|colorSafe="
           ],
           "loveToHave=": [
             "=subject.fragment:NeedsItemFor=Je suis là . =spice:instancesOf.desire.!random= =item.them=",
@@ -5110,10 +5110,10 @@
             "=spice:quests.FindaSpecificItem.personal.intro.!random="
           ],
           "cameToOurVillage=": [
-            "=spice:commonPhrases.traveling.!random= =spice:personNouns.!random|pluralize= Il est venu dans notre village l'autre jour."
+            "=spice:commonPhrases.traveling.!random= =spice:personNouns.!random|pluralize= Il est venu dans notre village l’autre jour."
           ],
           "spokeOfPlace=": [
-            "alors que =sample.fragment:GuestActivity:breaking bread= Ils ont parlé d'un =spice:commonPhrases.interesting.!random= lieu, =siteName="
+            "alors que =sample.fragment:GuestActivity:breaking bread= Ils ont parlé d’un =spice:commonPhrases.interesting.!random= lieu, =siteName="
           ],
           "wouldYouFindIt=": [
             "Vous allez nous le trouver ?",
@@ -5149,12 +5149,12 @@
         "typeOfDirections": {
           "radius": {
             "intro=": [
-              "On entend qu'il est situé à côté de =landmark.text="
+              "On entend qu’il est situé à côté de =landmark.text="
             ]
           },
           "direction": {
             "intro=": [
-              "On entend qu'il est situé quelque part entre =min= et =max= les parasanges =direction.expandedDirection= de =landmark.text="
+              "On entend qu’il est situé quelque part entre =min= et =max= les parasanges =direction.expandedDirection= de =landmark.text="
             ]
           },
           "path": {
@@ -5204,15 +5204,15 @@
           "myPlan=": [
             "Mon plan =plan= Il est presque arrivé à son terme. =^:oneMoreStep.!random|capitalize=",
             "Mon plan =plan= est presque terminé. =^:oneMoreStep.!random|capitalize=",
-            "J'ai un secret. =plan= Je suis =spice:commonPhrases.enacting.!random="
+            "J’ai un secret. =plan= Je suis =spice:commonPhrases.enacting.!random="
           ],
           "oneMoreStep=": [
-            "Il n'y a qu'une seule étape à franchir.",
-            "Il ne reste qu'une seule étape.",
-            "Il ne reste qu'une chose à faire."
+            "Il n’y a qu’une seule étape à franchir.",
+            "Il ne reste qu’une seule étape.",
+            "Il ne reste qu’une chose à faire."
           ],
           "goTo=": [
-            "J'ai besoin de quelqu'un pour aller =deliveryTarget= et =verb= =item.the.name|strip= Il y a"
+            "J’ai besoin de quelqu’un pour aller =deliveryTarget= et =verb= =item.the.name|strip= Il y a"
           ],
           "IRewardYou=": [
             "Je le ferai. =spice:instancesOf.reward.!random= votre =spice:commonPhrases.services.!random="
@@ -5224,7 +5224,7 @@
           "tellNoOne=": [
             "Ne le dis à personne.",
             "Ne parle à personne de ça.",
-            "Cette conversation n'est jamais arrivée."
+            "Cette conversation n’est jamais arrivée."
           ]
         }
       }
@@ -5285,17 +5285,17 @@
           "=spice:commonPhrases.cooking.!random= =spice:adjectives.!random= =spice:commonPhrases.recipes.!random="
         ],
         "focalName=": [
-          "=focus=Le: =spice:nouns.!random= de =spice:commonPhrases.cooking.!random=",
+          "=focus=Le : =spice:nouns.!random= de =spice:commonPhrases.cooking.!random=",
           "Les =spice:nouns.!random= de =focus=",
           "=spice:commonPhrases.cooking.!random= avec =focus=",
-          "=focus=: =MARKOVTITLE=",
-          "=focus=: =MARKOVTITLE=",
-          "=focus=: =MARKOVTITLE=",
+          "=focus= : =MARKOVTITLE=",
+          "=focus= : =MARKOVTITLE=",
+          "=focus= : =MARKOVTITLE=",
           "=spice:adjectives.!random= =spice:commonPhrases.recipes.!random= avec =focus=",
           "=spice:commonPhrases.cooking.!random= =spice:adjectives.!random= =spice:commonPhrases.recipes.!random= avec =focus="
         ],
         "cookingPrefix=": [
-          "=spice:commonPhrases.cooking.!random=:"
+          "=spice:commonPhrases.cooking.!random= :"
         ]
       },
       "recipeNames": {
@@ -5347,7 +5347,7 @@
           "à base de plantes",
           "à la purée",
           "à base de plantes",
-          "Issahari",
+          "Issachari",
           "Naphtaali",
           "cuit",
           "déchiquetés",
@@ -5382,7 +5382,7 @@
             "feuilles",
             "brousse",
             "arbustes",
-            "l'herbe",
+            "l’herbe",
             "racine",
             "les graines",
             "épines",
@@ -5456,7 +5456,7 @@
             "la roche"
           ],
           "rotted=": [
-            "l'humus",
+            "l’humus",
             "la pourriture",
             "le corps mort"
           ]
@@ -5478,7 +5478,7 @@
         ],
         "preposition=": [
           "avec",
-          "à l'intérieur de",
+          "à l’intérieur de",
           "au-dessus de",
           "avec",
           "avec",
@@ -5647,7 +5647,7 @@
             "noun=": [
               "la plaquette",
               "la vigne",
-              "l'eau",
+              "l’eau",
               "le matz"
             ]
           },
@@ -5689,32 +5689,32 @@
             ],
             "adj1=": [
               "phase",
-              "l'ombre",
+              "l’ombre",
               "pétrole",
-              "l'ombre"
+              "l’ombre"
             ],
             "adj2=": [
               "éclaircir",
               "éthéros",
               "huileuse",
-              "à l'ombre",
+              "à l’ombre",
               "à clignotement",
               "spectrales",
-              "dans l'ombre",
+              "dans l’ombre",
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
               "huile d’ombre",
-              "l'ombre",
+              "l’ombre",
               "huile d’ombre à la tonicité",
               "à la tonicité",
-              "l'ombre"
+              "l’ombre"
             ],
             "noun=": [
               "huile",
-              "l'ombre",
+              "l’ombre",
               "à la tonicité",
-              "l'ombre"
+              "l’ombre"
             ]
           },
           "Congealed Blaze": {
@@ -5773,13 +5773,13 @@
               "le baume",
               "salvées",
               "poultice",
-              "à l'anodyne"
+              "à l’anodyne"
             ],
             "noun=": [
               "le baume",
               "salvées",
               "poultice",
-              "à l'anodyne"
+              "à l’anodyne"
             ]
           },
           "Soul Curd": {
@@ -5796,10 +5796,10 @@
               "âme"
             ],
             "nounPlural=": [
-              "la résistance à l'alcool"
+              "la résistance à l’alcool"
             ],
             "noun=": [
-              "la résistance à l'alcool"
+              "la résistance à l’alcool"
             ]
           },
           "Drop of Nectar": {
@@ -5828,7 +5828,7 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "l'amour",
+              "l’amour",
               "La convoitise"
             ],
             "adj2=": [
@@ -5836,11 +5836,11 @@
               "Le désir"
             ],
             "nounPlural=": [
-              "l'amour",
+              "l’amour",
               "La convoitise"
             ],
             "noun=": [
-              "l'amour",
+              "l’amour",
               "La convoitise"
             ]
           },
@@ -5995,7 +5995,7 @@
               "cube"
             ],
             "adj2=": [
-              "à l'intérieur",
+              "à l’intérieur",
               "mystère"
             ],
             "nounPlural=": [
@@ -6072,7 +6072,7 @@
             ],
             "noun=": [
               "fruits de la colonne vertébrale",
-              "l'ortie",
+              "l’ortie",
               "la colonne vertébrale",
               "épine"
             ]
@@ -6087,7 +6087,7 @@
               "flamme",
               "à la chaleur",
               "à la pâte",
-              "à l'échelle",
+              "à l’échelle",
               "chaud"
             ],
             "adj2=": [
@@ -6095,7 +6095,7 @@
               "flamme",
               "à la chaleur",
               "à la pâte",
-              "à l'échelle",
+              "à l’échelle",
               "à la pâte brûlée",
               "épicée",
               "chaud"
@@ -6109,7 +6109,7 @@
             ],
             "noun=": [
               "queue de leader",
-              "l'échelle",
+              "l’échelle",
               "char",
               "fumée"
             ]
@@ -6165,7 +6165,7 @@
             ],
             "adj2=": [
               "lumineux",
-              "à l'éclairage",
+              "à l’éclairage",
               "rayonnant",
               "phosphorescentes",
               "à la congélation",
@@ -6194,7 +6194,7 @@
               "champignons"
             ],
             "adj2=": [
-              "à l'huile de coco",
+              "à l’huile de coco",
               "salé",
               "salée",
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
@@ -6217,12 +6217,12 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "à l'huile de coco",
+              "à l’huile de coco",
               "eau",
               "la saline"
             ],
             "adj2=": [
-              "à l'huile de coco",
+              "à l’huile de coco",
               "salé",
               "salée",
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
@@ -6262,14 +6262,14 @@
               "la canne à sucre fermentée",
               "à la côte",
               "la canne à sucre fermentée",
-              "l'air"
+              "l’air"
             ],
             "noun=": [
               "à la côte",
               "la canne à sucre",
               "à la côte",
               "la canne à sucre",
-              "l'air"
+              "l’air"
             ]
           },
           "Voider Gland Paste": {
@@ -6295,12 +6295,12 @@
               "pâte de glande vide",
               "glande vide",
               "annulateur",
-              "l'air"
+              "l’air"
             ],
             "noun=": [
               "annulateur",
               "pâte",
-              "l'air"
+              "l’air"
             ]
           },
           "Spark Tick Plasma": {
@@ -6322,7 +6322,7 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "plasma de tique d'étincelle",
+              "plasma de tique d’étincelle",
               "les étincelles",
               "courant électrique",
               "plasma",
@@ -6491,7 +6491,7 @@
               "noir"
             ],
             "adj2=": [
-              "à l'ombre",
+              "à l’ombre",
               "dans le noir",
               "abîme",
               "dans le noir",
@@ -6582,7 +6582,7 @@
             ],
             "adj1=": [
               "Je pensais",
-              "l'esprit"
+              "l’esprit"
             ],
             "adj2=": [
               "mémoire",
@@ -7199,7 +7199,7 @@
             ],
             "adj1=": [
               "étalon",
-              "à l'asphalte"
+              "à l’asphalte"
             ],
             "adj2=": [
               "goudronneux",
@@ -7209,12 +7209,12 @@
             ],
             "nounPlural=": [
               "étalons",
-              "à l'asphalte",
+              "à l’asphalte",
               "colles"
             ],
             "noun=": [
               "étalon",
-              "à l'asphalte",
+              "à l’asphalte",
               "colle"
             ]
           },
@@ -7434,7 +7434,7 @@
               "=^:adj2.!random="
             ],
             "adj1=": [
-              "d'amidon"
+              "d’amidon"
             ],
             "adj2=": [
               "féculents",
@@ -7442,10 +7442,10 @@
               "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random="
             ],
             "nounPlural=": [
-              "d'amidon"
+              "d’amidon"
             ],
             "noun=": [
-              "d'amidon"
+              "d’amidon"
             ]
           },
           "Lignin": {
@@ -7486,7 +7486,7 @@
             "la soie",
             "le bulgur",
             "la cardamome",
-            "l'anis",
+            "l’anis",
             "les baies",
             "la cannelle",
             "le cumin",
@@ -7517,10 +7517,10 @@
             "des graines de soja",
             "des épices de chichope",
             "des graines de sésame",
-            "de l'anise",
+            "de l’anise",
             "une baie",
             "un abricot",
-            "des semences d'eau",
+            "des semences d’eau",
             "une racine de yyrabra"
           ],
           "aInedible=": [
@@ -7542,13 +7542,13 @@
             "cheveux trempés",
             "la peau de la mouche",
             "les cendres",
-            "Chevelures nomades de l'Issahari"
+            "Chevelures nomades de l’Issachari"
           ],
           "aIngredients=": [
             "plume de plumeur",
             "œuf de la tête",
             "feuille de canne à épine",
-            "fil d'une bannière Issachari",
+            "fil d’une bannière Issachari",
             "épine de fractus",
             "=creaturePossessive= =creatureBodyPart=",
             "=creaturePossessive= =creatureBodyPart="
@@ -7591,18 +7591,18 @@
           ],
           "aEdible=": [
             "feuille de nénuphar-lueur",
-            "une lame d'herbe",
+            "une lame d’herbe",
             "des ailes translucides",
-            "un drame d'eau",
+            "un drame d’eau",
             "feuille de canne à épine",
             "=creaturePossessive= =creatureBodyPart=",
             "=creaturePossessive= =creatureBodyPart="
           ],
           "aInedible=": [
             "feuille de nénuphar-lueur",
-            "une lame d'herbe",
+            "une lame d’herbe",
             "des ailes translucides",
-            "un drame d'eau",
+            "un drame d’eau",
             "feuille de canne à épine",
             "=creaturePossessive= =creatureBodyPart=",
             "La =creaturePossessive= =creatureBodyPart="
@@ -7613,14 +7613,14 @@
             "rouille",
             "épis de graines",
             "poils de chien",
-            "les rayures d'une coquille de tortue",
+            "les rayures d’une coquille de tortue",
             "cheveux équimax",
             "épine de chien",
             "de schiste"
           ],
           "aIngredients=": [
             "de la pâte de schiste",
-            "Une épine d'un amant délaissé",
+            "Une épine d’un amant délaissé",
             "dent de sanglier",
             "corne de chaméléon",
             "ailes de sauterelles",
@@ -7635,16 +7635,16 @@
             "du schiste",
             "pierre de calcaire",
             "poussière",
-            "l'argile",
+            "l’argile",
             "gravier",
             "cheveux équimax",
             "la pâte",
             "coquille de tortue",
-            "la peau d'un ermite",
+            "la peau d’un ermite",
             "poils de chèvre"
           ],
           "aIngredients=": [
-            "une lame d'herbe",
+            "une lame d’herbe",
             "de la pâte de schiste",
             "corne de chaméléon",
             "Petite pierre",
@@ -7659,7 +7659,7 @@
             "rouille",
             "épis de graines",
             "poils de chien",
-            "les rayures d'une coquille de tortue",
+            "les rayures d’une coquille de tortue",
             "cheveux équimax",
             "épine de chien",
             "de schiste",
@@ -7668,7 +7668,7 @@
           ],
           "aIngredients=": [
             "pétales de fleurs",
-            "Une épine d'un amant délaissé",
+            "Une épine d’un amant délaissé",
             "dent de sanglier",
             "corne de chaméléon",
             "ailes de sauterelles",
@@ -7687,7 +7687,7 @@
             "sang de sang de sang",
             "la citine de la betterave",
             "cheveux épais",
-            "la poussière d'un ermite",
+            "la poussière d’un ermite",
             "salive de limace",
             "chitine des insectes"
           ],
@@ -7696,7 +7696,7 @@
             "corne de caméléon",
             "un éclat de corne de barbicorne",
             "feuille de couverture",
-            "racine de l'ombre de la rune",
+            "racine de l’ombre de la rune",
             "feuille ziv",
             "racine ziv",
             "feuille de taille",
@@ -7718,7 +7718,7 @@
             "membrane violette",
             "une orange étouffée",
             "écorce de nimbus",
-            "poussière d'orchidée étoile",
+            "poussière d’orchidée étoile",
             "air déplacé",
             "racine de la boue"
           ],
@@ -7756,14 +7756,14 @@
             "sang de sang",
             "la citine de la betterave",
             "cheveux de skunk",
-            "la peau d'un ermite",
+            "la peau d’un ermite",
             "salive de limace",
             "chitin des scarabées"
           ],
           "aIngredients=": [
             "antenne torréfiée",
             "muscadeuse",
-            "boulon d'une tourelle de fusil",
+            "boulon d’une tourelle de fusil",
             "attenuateur de lumière",
             "ailes translucides",
             "corne de chaméléon",
@@ -7788,13 +7788,13 @@
             "crachat de Svardym",
             "poils de singe",
             "poudre à canon",
-            "la peau d'un ermite",
+            "la peau d’un ermite",
             "coupe de plomb",
             "la peau astrale",
             "membrane violette",
             "une orange étouffée",
             "écorce de nimbus",
-            "poussière d'orchidée étoile",
+            "poussière d’orchidée étoile",
             "air déplacé",
             "racine de la boue",
             "des morceaux de cristacier",
@@ -7849,7 +7849,7 @@
             "gelée digestive",
             "chalèche de marbre",
             "jus de sarcophage",
-            "saline d'os"
+            "saline d’os"
           ],
           "aIngredients=": [
             "os",
@@ -7857,7 +7857,7 @@
             "un groupe de cheveux",
             "un morceau de marbre",
             "feuille de vigne",
-            "l'aile synthétique",
+            "l’aile synthétique",
             "os",
             "os brûlés",
             "écaillage de mopango",
@@ -7879,7 +7879,7 @@
           ],
           "aIngredients=": [
             "feuille de couverture",
-            "racine de l'ombre de la rune",
+            "racine de l’ombre de la rune",
             "feuille ziv",
             "racine ziv",
             "feuille de palmier étoile",
@@ -7898,7 +7898,7 @@
             "du schiste",
             "pierre de calcaire",
             "poussière",
-            "l'argile",
+            "l’argile",
             "gravier",
             "poils de chien",
             "poils de chèvre",
@@ -7906,7 +7906,7 @@
           ],
           "aIngredients=": [
             "une plaque de schiste",
-            "os d'un cannibale",
+            "os d’un cannibale",
             "petite pierre",
             "caillou",
             "=creaturePossessive= =creatureBodyPart=",
@@ -7942,7 +7942,7 @@
             "de la chalèche de marbre",
             "matière végétale",
             "poils de gibbon",
-            "Les pétales d'asphodélite",
+            "Les pétales d’asphodélite",
             "déchets",
             "de la résine de cristal",
             "déchets métalliques",
@@ -7952,7 +7952,7 @@
           "aIngredients=": [
             "feuille de banane",
             "peau de banane",
-            "une lame d'herbe",
+            "une lame d’herbe",
             "une pièce déchiquetée du faisceau",
             "pierre de roche",
             "ailes translucides",
@@ -7968,21 +7968,21 @@
         "LakeHinnom": {
           "someIngredients=": [
             "les algues",
-            "coquille d'œuf de svardym",
+            "coquille d’œuf de svardym",
             "la kelp",
             "des morceaux de cristacier",
             "la joue de la perche",
             "viande de poisson",
             "la saline",
-            "poils d'anguille",
+            "poils d’anguille",
             "éponge de tunnel",
             "salive de svardym",
-            "eau d'algues"
+            "eau d’algues"
           ],
           "aIngredients=": [
             "perche prismatique",
             "écaillure de perche",
-            "plume d'éche blanc",
+            "plume d’éche blanc",
             "dollars de déchets",
             "la colonne vertébrale des dollars",
             "éponge",
@@ -7997,7 +7997,7 @@
           "someIngredients=": [
             "corail rouge",
             "coral bleu",
-            "corail d'or",
+            "corail d’or",
             "palladium",
             "les algues",
             "coquille d’œuf de Svardym",
@@ -8009,7 +8009,7 @@
             "la joue de la perche",
             "viande de poisson",
             "la saline",
-            "poils d'anguille",
+            "poils d’anguille",
             "éponge de tunnel",
             "svardym drool",
             "algal water"
@@ -8043,7 +8043,7 @@
             "les hexagones",
             "les pensées compressées",
             "champignon entropie",
-            "feuilles d'arbres de l'arbuste",
+            "feuilles d’arbres de l’arbuste",
             "poils de queue unimax",
             "Le rêve",
             "photons",
@@ -8054,17 +8054,17 @@
             "pétales de cristal",
             "Le rythme psychique",
             "hexagone",
-            "feuille de l'arbre de l'écorce",
+            "feuille de l’arbre de l’écorce",
             "icosahédron",
             "photon",
             "métacrystal",
             "nombre négatif",
             "nombre imaginaire",
             "plume de rêve",
-            "feuille de Chavvah, l'Arbre de la Vie",
+            "feuille de Chavvah, l’Arbre de la Vie",
             "solide platonicien",
             "étoile de coque",
-            "lame de l'herbe bruyante",
+            "lame de l’herbe bruyante",
             "=creaturePossessive= =creatureBodyPart=",
             "=creaturePossessive= =creatureBodyPart="
           ]
@@ -8102,10 +8102,10 @@
             "spores brillantes",
             "spores brillantes",
             "poussière étoile",
-            "restes d'un =spice:history.gospels.EarlySultanate.vehicle.!random=",
-            "restes d'un =spice:history.gospels.EarlySultanate.vehicle.!random=",
+            "restes d’un =spice:history.gospels.EarlySultanate.vehicle.!random=",
+            "restes d’un =spice:history.gospels.EarlySultanate.vehicle.!random=",
             "=spice:commonPhrases.astral.!random= =spice:objectNouns.!random|pluralize=",
-            "liquide d'observation",
+            "liquide d’observation",
             "moustiques forestières",
             "La poussière de la Grande Machine",
             "lumière ultraviolette",
@@ -8118,20 +8118,20 @@
             "les flocons de labyrinthite",
             "fumée de thurible",
             "poussière de chrome en bleu",
-            "poussière d'orchidée étoile"
+            "poussière d’orchidée étoile"
           ],
           "aIngredients=": [
             "=spice:commonPhrases.astral.!random= =spice:objectNouns.!random=",
             "Rapeur de sous-stratum",
             "=spice:adjectives.!random= semences",
-            "Pin d'une corne à plat",
+            "Pin d’une corne à plat",
             "Panneau de ruban solaire",
-            "Pin d'une corne sous-corne",
+            "Pin d’une corne sous-corne",
             "Petit crabe",
-            "Déchirure d'un dôme en verre",
+            "Déchirure d’un dôme en verre",
             "Couplage de force",
             "Magnétisme de déménagement",
-            "Pin d'une corne à coudre",
+            "Pin d’une corne à coudre",
             "Couplage holographique",
             "glyphe écliptique",
             "spore brillante",
@@ -8153,7 +8153,7 @@
             "empyrean",
             "éther",
             "algebraïque",
-            "à l'astral",
+            "à l’astral",
             "lumineux",
             "étoile",
             "haut"
@@ -8236,20 +8236,20 @@
         },
         "CrashedVehicle": {
           "EarlySultanate=": [
-            "Il s'est écrasé sur =spice:history.gospels.EarlySultanate.location.!random|article="
+            "Il s’est écrasé sur =spice:history.gospels.EarlySultanate.location.!random|article="
           ],
           "LateSultanate=": [
-            "Il s'est écrasé dans =spice:history.gospels.LateSultanate.location.!random|article="
+            "Il s’est écrasé dans =spice:history.gospels.LateSultanate.location.!random|article="
           ]
         },
         "MarriageAllianceResult": {
           "EarlySultanate=": [
-            "a permis à =group= de =spice:instancesOf.build.!random= =hall= à l'intérieur du =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
+            "a permis à =group= de =spice:instancesOf.build.!random= =hall= à l’intérieur du =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
             "a démantelé le =spice:history.gospels.EnemyHostName.EarlySultanate.!random= et leurs =spice:commonPhrases.despicable.!random= coutume de =spice:history.gospels.ImmoralPractice.EarlySultanate.!random=",
             "a activé =group= pour commencer =spice:history.gospels.CivilizationActivity.EarlySultanate.!random="
           ],
           "LateSultanate=": [
-            "a permis à =group= de =spice:instancesOf.build.!random= =hall= à l'intérieur du =spice:history.gospels.LateSultanate.adjective.!random= =spice:history.gospels.LateSultanate.location.!random=",
+            "a permis à =group= de =spice:instancesOf.build.!random= =hall= à l’intérieur du =spice:history.gospels.LateSultanate.adjective.!random= =spice:history.gospels.LateSultanate.location.!random=",
             "a démantelé le =spice:history.gospels.EnemyHostName.LateSultanate.!random= et leurs =spice:commonPhrases.despicable.!random= coutume de =spice:history.gospels.ImmoralPractice.LateSultanate.!random=",
             "a activé =group= pour commencer =spice:history.gospels.CivilizationActivity.LateSultanate.!random="
           ]
@@ -8318,18 +8318,18 @@
         },
         "ObjectFoundBy": {
           "EarlySultanate=": [
-            "=spice:commonPhrases.rescued.!random= à partir d'un grand four en cristacier",
+            "=spice:commonPhrases.rescued.!random= à partir d’un grand four en cristacier",
             "dégagé par des émeraudes",
-            "=spice:commonPhrases.found.!random= à l'intérieur d'un =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
-            "=spice:commonPhrases.found.!random= à l'intérieur d'un =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
-            "traînés par le courant d'écoulement",
-            "refroidi sur les sommets de vide de l'univers primitif"
+            "=spice:commonPhrases.found.!random= à l’intérieur d’un =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
+            "=spice:commonPhrases.found.!random= à l’intérieur d’un =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
+            "traînés par le courant d’écoulement",
+            "refroidi sur les sommets de vide de l’univers primitif"
           ],
           "LateSultanate=": [
-            "=spice:commonPhrases.rescued.!random= par des pêcheurs d'ours de la mer des déchets",
+            "=spice:commonPhrases.rescued.!random= par des pêcheurs d’ours de la mer des déchets",
             "=spice:commonPhrases.wrapped.!random= en uuflax",
-            "dérivé des niveaux de la ligne de l'épi de châtaignier",
-            "=spice:commonPhrases.rescued.!random= d'un aquarium de poissons de perch",
+            "dérivé des niveaux de la ligne de l’épi de châtaignier",
+            "=spice:commonPhrases.rescued.!random= d’un aquarium de poissons de perch",
             "polissé sur un tour de tour municipal",
             "=spice:commonPhrases.wrapped.!random= dans le filament ur",
             "=spice:commonPhrases.rescued.!random= des feux des clochettes"
@@ -8340,13 +8340,13 @@
             "Il a grimpé dans les hauts-fourneaux de cristacier",
             "touché le =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
             "Il est monté sur =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
-            "nager le courant d'évier"
+            "nager le courant d’évier"
           ],
           "LateSultanate=": [
             "Il grimpait les belfries brûlant",
-            "J' ai jeté un =spice:objectNouns.!random= dans la mer des déchets",
-            "dérivé des niveaux de la ligne de l'épi de châtaignier",
-            "Il a brisé l'aquarium de poissons de perch",
+            "J’ai jeté un =spice:objectNouns.!random= dans la mer des déchets",
+            "dérivé des niveaux de la ligne de l’épi de châtaignier",
+            "Il a brisé l’aquarium de poissons de perch",
             "se sont enveloppés de filament ur",
             "allumèrent les feux de la tour"
           ]
@@ -8406,21 +8406,21 @@
           "Saltdunes": {
             "over=": [
               "sur les plaines",
-              "à l'abri des déversements de sel empoisonné",
+              "à l’abri des déversements de sel empoisonné",
               "enterré sous les dunes de la demi-lune"
             ]
           },
           "Tremblezone": {
             "over=": [
               "sur les plaines",
-              "à l'abri des déversements de sel empoisonné",
+              "à l’abri des déversements de sel empoisonné",
               "enterré sous les dunes de la demi-lune"
             ]
           },
           "Saltmarsh": {
             "over=": [
               "enveloppés de mouches de feu,",
-              "enracinés dans de l'herbe salée",
+              "enracinés dans de l’herbe salée",
               "dans les eaux marécageuses calmes"
             ],
             "creatureRegionAdjective=": [
@@ -8460,14 +8460,14 @@
           "Watervine": {
             "over=": [
               "enveloppé de lucioles scintillantes",
-              "enracinés dans la vigne d'eau",
+              "enracinés dans la vigne d’eau",
               "dans les eaux marécageuses calmes"
             ]
           },
           "DesertCanyon": {
             "over=": [
               "profondément dans une fissure terrestre",
-              "sous l'ombre labyrinthique",
+              "sous l’ombre labyrinthique",
               "dans le schiste qui se décompose"
             ],
             "creatureRegionAdjective=": [
@@ -8491,8 +8491,8 @@
               "une fonte de schiste"
             ],
             "baseColor=": [
-              "à l'intérieur",
-              "à l'intérieur",
+              "à l’intérieur",
+              "à l’intérieur",
               "le",
               "le",
               "R"
@@ -8532,7 +8532,7 @@
               "une fonte de pierre"
             ],
             "baseColor=": [
-              "à l'intérieur",
+              "à l’intérieur",
               "le",
               "Le"
             ],
@@ -8561,26 +8561,26 @@
             "over=": [
               "caché par la canopée étouffante",
               "entouré par le labyrinthe de racines",
-              "à l'intérieur d'un faisceau de nimbus creux"
+              "à l’intérieur d’un faisceau de nimbus creux"
             ]
           },
           "RiverSvy": {
             "over=": [
               "Inondé par les ruisseaux de Svy",
-              "pourris par l'eau salée",
+              "pourris par l’eau salée",
               "sous les carcasses de géants en chrome"
             ]
           },
           "Water": {
             "over=": [
               "inondé par les ruisseaux de la rivière",
-              "pourris par l'eau salée",
+              "pourris par l’eau salée",
               "sous les carcasses de géants en chrome"
             ]
           },
           "Fungal": {
             "over=": [
-              "à l'intérieur d'une nébuleuse de spores",
+              "à l’intérieur d’une nébuleuse de spores",
               "à travers des ruisseaux de soupe primordiale",
               "sous un kaleidoscope de champignons"
             ]
@@ -8588,7 +8588,7 @@
           "BananaGrove": {
             "over=": [
               "inondé par les ruisseaux de la rivière",
-              "pourris par l'eau salée",
+              "pourris par l’eau salée",
               "sous les carcasses de géants"
             ]
           },
@@ -8596,7 +8596,7 @@
             "over=": [
               "fleurissant avec des algues",
               "à feuilles de corail",
-              "à travers un lit poreux d'éponge"
+              "à travers un lit poreux d’éponge"
             ]
           },
           "PalladiumReef": {
@@ -8631,36 +8631,36 @@
           },
           "Mountains": {
             "over=": [
-              "au sommet d'une forte position",
+              "au sommet d’une forte position",
               "regardant sur la jungle empoisonnée",
               "gravé dans la pierre de calcaire"
             ]
           },
           "OpalDuskwaters": {
             "over=": [
-              "Inondé par les gouts d'Opal",
-              "pourris par l'eau salée",
+              "Inondé par les gouts d’Opal",
+              "pourris par l’eau salée",
               "sous les carcasses chromées de géants"
             ]
           },
           "RiverOpal": {
             "over=": [
-              "Inondé par les gouts d'Opal",
-              "pourris par l'eau salée",
+              "Inondé par les gouts d’Opal",
+              "pourris par l’eau salée",
               "sous les carcasses chromées de géants"
             ]
           },
           "RiverYonth": {
             "over=": [
               "Inondé par les gouts de Yonth",
-              "pourris par l'eau salée",
+              "pourris par l’eau salée",
               "sous les carcasses chromées de géants"
             ]
           },
           "MountainStream": {
             "over=": [
               "inondé par des gouts alluviaux",
-              "pourris par l'eau salée",
+              "pourris par l’eau salée",
               "sous les carcasses de géants"
             ]
           },
@@ -8679,7 +8679,7 @@
               "république",
               "ville-État",
               "la monarchie",
-              "l'aristocratie",
+              "l’aristocratie",
               "Oligarchies",
               "démocratie",
               "la théocratie"
@@ -8728,7 +8728,7 @@
                 "=spice:professions.entity@organizingPrincipleType.plural= rassemblés pour exercer leur art"
               ]
             },
-            "_staticfailureredirect": "Les épice.Histoire.Régions.Organisation Principe.Profésion.Générique.Les choses qu'ils ont faites!"
+            "_staticfailureredirect": "spice.history.regions.organizingPrinciple.profession.generic.thingsTheyDid.!random"
           },
           "function": {
             "gardens": {
@@ -8757,7 +8757,7 @@
                 "bibliothèque"
               ],
               "thingsTheyDid=": [
-                "Les œuvres d'art étaient collectées et chéries."
+                "Les œuvres d’art étaient collectées et chéries."
               ]
             },
             "college": {
@@ -8783,7 +8783,7 @@
             "consulate": {
               "titles=": [
                 "consulat",
-                "l'ambassade"
+                "l’ambassade"
               ],
               "thingsTheyDid=": [
                 "Les Dévoreurs communiquaient avec des cultures plus étranges que leur propre"
@@ -8817,7 +8817,7 @@
             "theaters": {
               "titles=": [
                 "théâtre",
-                "l'hippodrome",
+                "l’hippodrome",
                 "déchets",
                 "Colisée",
                 "salle de gym"
@@ -8943,7 +8943,7 @@
                 "Les Dévoreurs glorifiaient la nature divine de =spice.entity:orgPrincipleStash="
               ]
             },
-            "_staticfailureredirect": "Les épice.Histoire.Régions.Organisation Principe.Religion.Générique.Les choses qu'ils ont faites!"
+            "_staticfailureredirect": "spice.history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random"
           }
         }
       }
@@ -8952,7 +8952,7 @@
       "occlusionReasons=": [
         "débris orbitaux",
         "une tempête de verre",
-        "un troupeau d'oiseaux",
+        "un troupeau d’oiseaux",
         "pluie acide",
         "film à dérive",
         "une anomalie non identifiée"
@@ -8973,11 +8973,11 @@
           "Ils creusent les restes de leurs ancêtres.",
           "brûler un de leurs villages",
           "les battre à plusieurs reprises aux dés",
-          "en lâchant des serpents dans l'un de leurs camps",
+          "en lâchant des serpents dans l’un de leurs camps",
           "mépriser un poète célèbre",
           "envenenner leur eau douce",
-          "se faire passer pour l'un de leurs dirigeants",
-          "conduire un groupe de raids sur l'un de leurs camps",
+          "se faire passer pour l’un de leurs dirigeants",
+          "conduire un groupe de raids sur l’un de leurs camps",
           "leur faire cuire un repas rance",
           "raconter des blagues obscènes",
           "allumer un feu de phare pour avertir leurs ennemis",
@@ -8988,48 +8988,48 @@
           "réprogrammer leur robot préféré",
           "Ruiner la fête de Ut yara Ux",
           "brûlant un de leurs chefs en effigie",
-          "donner à un de leur espèce une lecture de l'horoscope défavorable",
-          "qui remettent en question l'origine de la lune",
+          "donner à un de leur espèce une lecture de l’horoscope défavorable",
+          "qui remettent en question l’origine de la lune",
           "adorant un être très entropieux"
         ],
         "likeReasons=": [
           "louant leur =spice:nouns.!random|pluralize=",
-          "partage d'eau douce avec eux",
+          "partage d’eau douce avec eux",
           "de les faire sentir bienvenus à un dîner",
           "Les avoir sauvé un de leurs petits de se noyer.",
-          "qui ressemblent à l'une de leurs idoles,",
-          "respectant la sainteté d'un lieu de sépulture",
+          "qui ressemblent à l’une de leurs idoles,",
+          "respectant la sainteté d’un lieu de sépulture",
           "adorant les mêmes divinités",
           "assister à un enterrement de leur chef",
           "et qui découvrit une conspiration contre eux,",
           "écrire un poème émouvant",
           "raconter des blagues dégoûtantes",
           "pour leur faire cuire un repas splendide.",
-          "donner à un de leur espèce une lecture favorable de l'horoscope",
+          "donner à un de leur espèce une lecture favorable de l’horoscope",
           "fidèlement adaptant une de leurs pièces",
-          "en versant de l'asphalte sur l'un de leurs ennemis",
+          "en versant de l’asphalte sur l’un de leurs ennemis",
           "expliquant le sens des cantiques chromaïques",
           "réprogrammer leur robot le moins aimé",
           "célébrant le solstice avec ferveur",
-          "fournir un abri lors d'une tempête de verre"
+          "fournir un abri lors d’une tempête de verre"
         ]
       },
       "HEB": {
         "hateReasons=": [
           "inventer les nombres irrationnels",
           "détruire le =spice:adjectives.!random= numéros",
-          "rêver =dimension= dans l'être",
-          "d'inventer le concept de =spice:nouns.!random=",
+          "rêver =dimension= dans l’être",
+          "d’inventer le concept de =spice:nouns.!random=",
           "échanger comment =spice:objectNouns.!random= et =spice:objectNouns.!random= sont perçus",
-          "déformant une poche d'espace-temps en une =spice:history.gospels.EarlySultanate.location.!random="
+          "déformant une poche d’espace-temps en une =spice:history.gospels.EarlySultanate.location.!random="
         ],
         "likeReasons=": [
           "inventer les nombres irrationnels",
           "détruire le =spice:adjectives.!random= numéros",
-          "rêver =dimension= dans l'être",
-          "d'inventer le concept de =spice:nouns.!random=",
+          "rêver =dimension= dans l’être",
+          "d’inventer le concept de =spice:nouns.!random=",
           "échanger comment =spice:objectNouns.!random= et =spice:objectNouns.!random= sont perçus",
-          "déformant une poche d'espace-temps en une =spice:history.gospels.EarlySultanate.location.!random="
+          "déformant une poche d’espace-temps en une =spice:history.gospels.EarlySultanate.location.!random="
         ]
       },
       "_failureredirect": "spice.friendOrFoe.default"

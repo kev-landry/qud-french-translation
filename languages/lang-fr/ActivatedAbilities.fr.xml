@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <activatedabilities Lang="fr" Encoding="utf-8">
   <ability Command="CommandAmputateLimb">
-    <description>Vous amputez un de vos propres membres ou celui d'un compagnon infecté.</description>
+    <description>Vous amputez un de vos propres membres ou celui d’un compagnon infecté.</description>
   </ability>
   <ability Command="CommandFlyToggle">
     <description>
@@ -70,7 +70,7 @@
       <br/>
       <statline Name="Damage" DisplayName="Dégâts"/>
       <statline Name="Range" DisplayName="Portée"/>
-      <statline Name="Knockdown" DisplayName="Jet de Mise à l'arrêt"/>
+      <statline Name="Knockdown" DisplayName="Jet de Mise à l’arrêt"/>
       <statline Name="Daze" DisplayName="Jet de Déséquilibre"/>
     </description>
   </ability>
@@ -96,14 +96,14 @@
   </ability>
   <ability Command="CommandCathedraBlackOpal">
     <description>
-      <p>Vous déchirez l'espace-temps, vous téléportant vers un endroit aléatoire dans Qud.</p>
+      <p>Vous déchirez l’espace-temps, vous téléportant vers un endroit aléatoire dans Qud.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
   <ability Command="CommandCathedraRuby">
     <description>
-      <p>Vous générez un champ de pyrokinesis autour de vous, causant des dégâts et mettant le feu à des choses à l'entour pendant 3 tours.</p>
+      <p>Vous générez un champ de pyrokinesis autour de vous, causant des dégâts et mettant le feu à des choses à l’entour pendant 3 tours.</p>
       <br/>
       <statline Name="Area" DisplayName="Surface de la région"/>
       <statline Name="DamageRound1" DisplayName="Dégâts du premier tour"/>
@@ -114,7 +114,7 @@
   </ability>
   <ability Command="CommandCathedraSapphire">
     <description>
-      <p>Vous invoquez une force de commotion autour de vous. Les créatures sont poussées loin du centre de l'explosion, étourdies, et subissent des dégâts écrasants pendant 3 tours.</p>
+      <p>Vous invoquez une force de commotion autour de vous. Les créatures sont poussées loin du centre de l’explosion, étourdies, et subissent des dégâts écrasants pendant 3 tours.</p>
       <br/>
       <statline Name="Area" DisplayName="Surface de la région"/>
       <statline Name="DamageIncrement" DisplayName="Augmentation des dégâts"/>
@@ -155,7 +155,7 @@
   </ability>
   <ability Command="CommandToggleMedassistModule">
     <description>
-      <p>Applique automatiquement jusqu'à 8 injecteurs chargés, le cas échéant.</p>
+      <p>Applique automatiquement jusqu’à 8 injecteurs chargés, le cas échéant.</p>
       <br/>
       <statline Name="Loadout" DisplayName="Chargement"/>
     </description>
@@ -180,7 +180,7 @@
   </ability>
   <ability Command="CommandActivateOnboardRecoilerTeleporter">
     <description>
-      <p>Vous vous téléportez vers l'emplacement programmé.</p>
+      <p>Vous vous téléportez vers l’emplacement programmé.</p>
       <br/>
       <statline Name="Location" DisplayName="Localisation actuelle"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -188,7 +188,7 @@
   </ability>
   <ability Command="CommandTogglePenetratingRadar">
     <description>
-      <p>Vous obtenez une visibilité totale dans un rayon de <stat Name="Radius"/> autour de vous, bloqués seulement par des champs de force et des inconguités de l'espace-temps.</p>
+      <p>Vous obtenez une visibilité totale dans un rayon de <stat Name="Radius"/> autour de vous, bloqués seulement par des champs de force et des inconguités de l’espace-temps.</p>
       <br/>
     </description>
   </ability>
@@ -209,18 +209,18 @@
     <description>Quand vous tirez un missile ou lancez quelque chose, votre projectile change de phase pour passer à travers les obstacles et atteindre votre cible.</description>
   </ability>
   <ability Command="CommandFabricateForceKnife">
-    <description>Vous fabriquez un couteau de force qui inflige 1d8 de dégâts, possède une valeur de pénétration égale à la valeur de l'armure de sa cible, et a une portée de lancer de +6.</description>
+    <description>Vous fabriquez un couteau de force qui inflige 1d8 de dégâts, possède une valeur de pénétration égale à la valeur de l’armure de sa cible, et a une portée de lancer de +6.</description>
   </ability>
   <ability Command="ProjectStasisField">
     <description>
-      <p>Créer jusqu'à <stat Name="Coverage"/> Les carrés du champ de stase qui durent <stat Name="Duration"/>.</p>
+      <p>Créer jusqu’à <stat Name="Coverage"/> Les carrés du champ de stase qui durent <stat Name="Duration"/>.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
   <ability Command="CommandActivateTetheredRecoilerTeleporter">
     <description>
-      <p>Vous vous téléportez vers l'emplacement lié.</p>
+      <p>Vous vous téléportez vers l’emplacement lié.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       <statline Name="Destination" DisplayName="Destination"/>
@@ -241,7 +241,7 @@
     <description>
       <p>Vous générez <gametext>=maxDecoys.a.or.x.things:holographic decoy=</gametext> de vous-même.</p>
       <br/>
-      <p>Les appâts se déplacent et leurs reflets attirent l'attention.</p>
+      <p>Les appâts se déplacent et leurs reflets attirent l’attention.</p>
       <statline Name="Range" DisplayName="Portée"/>
       <p>
         <stat Name="ChargeDraw"/> tirer une charge par tour.</p>
@@ -258,7 +258,7 @@
   </ability>
   <ability Command="CommandQuickenMind">
     <description>
-      <p>Vous êtes animé par l'énergie créatrice.</p>
+      <p>Vous êtes animé par l’énergie créatrice.</p>
       <br/>
       <switch Name="AbilityAmount">
         <case Value="1">
@@ -276,8 +276,8 @@
       <p>Vous projetez votre esprit dans un robot voisin et contrôlez ses actions pendant que votre propre corps reste en sommeil.</p>
       <br/>
       <p>Attaque technologique contre un robot.</p>
-      <p>Rôle d'attaque: <stat Name="Attack"/> contre le défenseur AM + niveau</p>
-      <p>Une charge élevée est tirée lors de l'activation.</p>
+      <p>Rôle d’attaque : <stat Name="Attack"/> contre le défenseur AM + niveau</p>
+      <p>Une charge élevée est tirée lors de l’activation.</p>
       <p>Un tirage faible est effectué par tour.</p>
       <statline Name="Duration" DisplayName="Durée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -285,7 +285,7 @@
   </ability>
   <ability Command="ConfigureTemperatureController">
     <description>
-      <p>Vous définissez une température cible et vous chauffez ou  refroidissez à chaque tour jusqu'à ce que vous l'atteigniez.</p>
+      <p>Vous définissez une température cible et vous chauffez ou  refroidissez à chaque tour jusqu’à ce que vous l’atteigniez.</p>
       <br/>
       <p>Changement de température par tour : approximativement <stat Name="TemperatureChange"/>%</p>
       <p>Utilisation de la charge par tour : changement de température x<gametext>=chargeuse:0.??=</gametext>
@@ -303,11 +303,11 @@
     <description>
       <p>Vous commencez à vous précipiter dans un panache de flammes et de fumée.</p>
       <br/>
-      <p>En courant, chaque fois que vous vous déplacez dans une direction, vous courez vers l'ennemi ou l'obstacle le plus proche et vous attaquez.</p>
+      <p>En courant, chaque fois que vous vous déplacez dans une direction, vous courez vers l’ennemi ou l’obstacle le plus proche et vous attaquez.</p>
       <br/>
       <p>Pour chaque 3 espaces que vous traversez, vous gagnez un bonus +2 pour frapper et un bonus +2 pour la pénétration de votre attaque de déplacement.</p>
       <br/>
-      <p>Si vous ne rencontrez pas d'ennemi ou d'obstacle après vingt espaces, vous arrêtez de bouger.</p>
+      <p>Si vous ne rencontrez pas d’ennemi ou d’obstacle après vingt espaces, vous arrêtez de bouger.</p>
       <br/>
       <statline Name="Duration" DisplayName="Durée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -324,15 +324,15 @@
   </ability>
   <ability Command="CommandChangeGrip">
     <description>
-      <p>Vous changez le style de prise de votre arme et l'emploiez comme un autre type d'arme.</p>
+      <p>Vous changez le style de prise de votre arme et l’emploiez comme un autre type d’arme.</p>
     </description>
   </ability>
   <ability Command="CommandBeguileCreature">
     <description>
-      <p>Vous trompez une créature voisine pour qu'elle vous serve fidèlement.</p>
+      <p>Vous trompez une créature voisine pour qu’elle vous serve fidèlement.</p>
       <br/>
       <p>Une attaque mentale contre une créature possédant un esprit.</p>
-      <p>Rôle d'attaque: <stat Name="Attack"/> contre le défenseur AM + niveau</p>
+      <p>Rôle d’attaque : <stat Name="Attack"/> contre le défenseur AM + niveau</p>
       <p>Les créatures séduites obtiennent <stat Name="BonusHP"/> Bonus de points de vie</p>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -349,7 +349,7 @@
   </ability>
   <ability Command="CommandClairvoyance">
     <description>
-      <p>Vous obtenez brièvement une vision d'une zone proche.</p>
+      <p>Vous obtenez brièvement une vision d’une zone proche.</p>
       <br/>
       <statline Name="VisionRadius" DisplayName="Rayon de vision"/>
       <statline Name="VisionDuration" DisplayName="Durée de la vision" Unit="tour"/>
@@ -392,10 +392,10 @@
   </ability>
   <ability Command="CommandDominateCreature">
     <description>
-      <p>Vous garrottez l'esprit d'une créature voisine et contrôlez ses actions pendant que votre propre corps est endormi.</p>
+      <p>Vous garrottez l’esprit d’une créature voisine et contrôlez ses actions pendant que votre propre corps est endormi.</p>
       <br/>
       <p>Une attaque mentale contre une créature possédant un esprit.</p>
-      <p>Rôle d'attaque: <stat Name="Attack"/> contre le défenseur AM + niveau</p>
+      <p>Rôle d’attaque : <stat Name="Attack"/> contre le défenseur AM + niveau</p>
       <statline Name="Duration" DisplayName="Durée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -430,7 +430,7 @@
   </ability>
   <ability Command="CommandLeyShift">
     <description>
-      <p>Vous déplacez l'espace-temps dans la région locale.</p>
+      <p>Vous déplacez l’espace-temps dans la région locale.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -468,10 +468,10 @@
   <ability Command="CommandMassMind">
     <description>
       <p>Il renouvelle toutes les mutations mentales.</p>
-      <p>Chaque utilisation attire un peu plus l'attention des intrus psychiques.</p>
+      <p>Chaque utilisation attire un peu plus l’attention des intrus psychiques.</p>
       <br/>
       <statline Name="CooldownNoWillpower" DisplayName="Temps de recharge"/>
-      <p>Le temps de recharge n'est pas affecté par la volonté.</p>
+      <p>Le temps de recharge n’est pas affecté par la volonté.</p>
     </description>
   </ability>
   <ability Command="CommandMentalMirror">
@@ -485,9 +485,9 @@
     <description>
       <p>Vous regardez dans votre proche avenir.</p>
       <br/>
-      <p>Vous pouvez activer ce pouvoir et ensuite revenir au moment où vous l'avez activé.</p>
+      <p>Vous pouvez activer ce pouvoir et ensuite revenir au moment où vous l’avez activé.</p>
       <br/>
-      <statline Name="Duration" DisplayName="Durée entre l'utilisation et la réversion"/>
+      <statline Name="Duration" DisplayName="Durée entre l’utilisation et la réversion"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
@@ -498,12 +498,12 @@
   </ability>
   <ability Command="CommandPsychometryMenu">
     <description>
-      <p>Vous lisez l'histoire des objets en les touchant, en apprenant ce qu'ils font et comment ils ont été faits.</p>
+      <p>Vous lisez l’histoire des objets en les touchant, en apprenant ce qu’ils font et comment ils ont été faits.</p>
       <br/>
-      <p>Identifier infailliblement les artefacts jusqu'au niveau de complexité <stat Name="IdentifyComplexity"/>.</p>
-      <p>Apprenez à construire des artefacts identifiés jusqu'au niveau de complexité <stat Name="ConstructComplexity"/>.</p>
+      <p>Identifier infailliblement les artefacts jusqu’au niveau de complexité <stat Name="IdentifyComplexity"/>.</p>
+      <p>Apprenez à construire des artefacts identifiés jusqu’au niveau de complexité <stat Name="ConstructComplexity"/>.</p>
       <br/>
-      <p>Pour utiliser la psychométrie, interagissez avec un artefact et choisissez "lire l'histoire avec la psychométrie".</p>
+      <p>Pour utiliser la psychométrie, interagissez avec un artefact et choisissez "lire l’histoire avec la psychométrie".</p>
     </description>
   </ability>
   <ability Command="CommandPyrokinesis">
@@ -520,7 +520,7 @@
   </ability>
   <ability Command="CommandSpaceTimeVortex">
     <description>
-      <p>Vous divisez l'espace-temps, envoyant des objets à proximité à travers une fissure dans le tissu cosmique.</p>
+      <p>Vous divisez l’espace-temps, envoyant des objets à proximité à travers une fissure dans le tissu cosmique.</p>
       <br/>
       <p>Il appelle un vortex qui avale tout sur son chemin.</p>
       <p>Vous pouvez entrer dans le vortex pour vous téléporter à un endroit aléatoire dans Qud.</p>
@@ -537,7 +537,7 @@
   </ability>
   <ability Command="CommandStunningForce">
     <description>
-      <p>Vous invoquez une force de commotion dans une zone voisine. Les créatures sont poussées loin du centre de l'explosion, étourdies, et subissent des dégâts écrasants en jusqu'à 3 étapes.</p>
+      <p>Vous invoquez une force de commotion dans une zone voisine. Les créatures sont poussées loin du centre de l’explosion, étourdies, et subissent des dégâts écrasants en jusqu’à 3 étapes.</p>
       <br/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Area" DisplayName="Surface de la région"/>
@@ -547,12 +547,12 @@
   </ability>
   <ability Command="CommandSunderMind">
     <description>
-      <p>Vous déchirez l'esprit d'un ennemi, le laissant tituber dans la douleur.</p>
+      <p>Vous déchirez l’esprit d’un ennemi, le laissant tituber dans la douleur.</p>
       <br/>
       <p>Pendant 10 tours, vous vous engagez dans un combat psychique avec un adversaire, infligeant des dégâts à chaque tour.</p>
       <p>Prendre une autre action que de passer le tour brisera la connexion.</p>
       <p>Chaque tour, vous effectuez une attaque mentale contre AM.</p>
-      <p>Après le dixième tour, vous infligez des dégâts bonus égaux à la quantité totale de dégâts que vous avez infligés jusqu'à présent.</p>
+      <p>Après le dixième tour, vous infligez des dégâts bonus égaux à la quantité totale de dégâts que vous avez infligés jusqu’à présent.</p>
       <br/>
       <statline Name="DamageIncrement" DisplayName="Augmentation des dégâts"/>
       <statline Name="Range" DisplayName="Portée"/>
@@ -561,9 +561,9 @@
   </ability>
   <ability Command="CommandTelepathy">
     <description>
-      <p>Vous pouvez communiquer avec les autres par l'intermédiaire de l'éther psychique.</p>
+      <p>Vous pouvez communiquer avec les autres par l’intermédiaire de l’éther psychique.</p>
       <br/>
-      <p>Parler à n'importe qui en vision.</p>
+      <p>Parler à n’importe qui en vision.</p>
       <p>Vous mettez beaucoup moins de temps pour donner des ordres à vos compagnons.</p>
     </description>
   </ability>
@@ -572,7 +572,7 @@
       <p>Vous vous téléportez vers un endroit proche.</p>
       <br/>
       <p>Téléporter à un endroit aléatoire dans une zone désignée.</p>
-      <statline Name="UncertaintyRadius" DisplayName="Rayon d'incertitude"/>
+      <statline Name="UncertaintyRadius" DisplayName="Rayon d’incertitude"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
@@ -603,7 +603,7 @@
     <description>
       <p>Vous traversez rapidement le temps en créant plusieurs copies de vous-même.</p>
       <br/>
-      <p>Habitez le corps de la copie la plus saine lorsque l'effet expire.</p>
+      <p>Habitez le corps de la copie la plus saine lorsque l’effet expire.</p>
       <statline Name="Copies" DisplayName="Copies"/>
       <statline Name="Duration" DisplayName="Durée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -613,7 +613,7 @@
     <description>
       <p>Vous déformez le temps autour de vous pour ralentir vos ennemis.</p>
       <br/>
-      <p>Les créatures à l'intérieur <stat Name="Range"/> Les espaces sont ralentis en fonction de leur proximité.</p>
+      <p>Les créatures à l’intérieur <stat Name="Range"/> Les espaces sont ralentis en fonction de leur proximité.</p>
       <p>Distance 1: les créatures reçoivent un <stat Name="QuicknessPenalty1"/>% pénalité de rapidité</p>
       <p>Distance 4: les créatures subissent un <stat Name="QuicknessPenalty4"/>% pénalité de rapidité</p>
       <p>Distance 7: les créatures subissent un <stat Name="QuicknessPenalty7"/>% pénalité de rapidité</p>
@@ -625,7 +625,7 @@
     <description>
       <p>Par la seule force de volonté, vous accomplissez des exploits physiques surprenants.</p>
       <br/>
-      <p>Augmentez votre attribut de Force d'un montant égal au double de votre bonus Ego.</p>
+      <p>Augmentez votre attribut de Force d’un montant égal au double de votre bonus Ego.</p>
       <br/>
       <statline Name="Bonus" DisplayName="Bonus de force"/>
       <statline Name="Duration" DisplayName="Durée"/>
@@ -636,9 +636,9 @@
     <description>
       <p>Par la seule force de volonté, vous accomplissez des exploits physiques surprenants.</p>
       <br/>
-      <p>Augmentez votre Agilité d'un montant égal au double de votre bonus Ego.</p>
+      <p>Augmentez votre Agilité d’un montant égal au double de votre bonus Ego.</p>
       <br/>
-      <statline Name="Bonus" DisplayName="Bonus d'agilité"/>
+      <statline Name="Bonus" DisplayName="Bonus d’agilité"/>
       <statline Name="Duration" DisplayName="Durée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -647,16 +647,16 @@
     <description>
       <p>Par la seule force de volonté, vous accomplissez des exploits physiques surprenants.</p>
       <br/>
-      <p>Augmentez votre Dureté d'un montant égal au double de votre bonus Ego.</p>
+      <p>Augmentez votre Dureté d’un montant égal au double de votre bonus Ego.</p>
       <br/>
-      <statline Name="Bonus" DisplayName="Bonus d'Endurance"/>
+      <statline Name="Bonus" DisplayName="Bonus d’Endurance"/>
       <statline Name="Duration" DisplayName="Durée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
   <ability Command="CommandSpitAcid">
     <description>
-      <p>Vous crachez une flaque d'acide corrosif.</p>
+      <p>Vous crachez une flaque d’acide corrosif.</p>
       <br/>
       <p>Couvre la zone avec de la boue acide.</p>
       <statline Name="Area" DisplayName="Surface de la région"/>
@@ -668,7 +668,7 @@
     <description>
       <p>Vous émettez divers oursons dans une zone voisine.</p>
       <br/>
-      <statline Name="Amount" DisplayName="Nombre d'oursons"/>
+      <statline Name="Amount" DisplayName="Nombre d’oursons"/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Radius" DisplayName="Rayon"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -747,14 +747,14 @@
   </ability>
   <ability Command="CommandMagneticPulse">
     <description>
-      <p>Après un tour d'échauffement, vous émettez une impulsion avec un rayon <stat Name="Radius"/> qui tente de tirer des objets métalliques vers vous, y compris l'équipement des créatures.</p>
+      <p>Après un tour d’échauffement, vous émettez une impulsion avec un rayon <stat Name="Radius"/> qui tente de tirer des objets métalliques vers vous, y compris l’équipement des créatures.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
   <ability Command="CommandMassiveCharge">
     <description>
-      <p>Après un tour d'échauffement, vous lancez une charge destructrice, détruisant des murs et poussant des créatures sur votre chemin.</p>
+      <p>Après un tour d’échauffement, vous lancez une charge destructrice, détruisant des murs et poussant des créatures sur votre chemin.</p>
       <br/>
       <statline Name="Distance" DisplayName="Distance de charge"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -766,7 +766,7 @@
       <br/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Area" DisplayName="Surface de la région"/>
-      <statline Name="KnockdownChance" DisplayName="Chance de faire tomber l'adversaire"/>
+      <statline Name="KnockdownChance" DisplayName="Chance de faire tomber l’adversaire"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
@@ -792,7 +792,7 @@
   </ability>
   <ability Command="CommandStickyTongue">
     <description>
-      <p>Après un tour d'échauffement, vous tirez la créature la plus proche vers vous avec votre langue.</p>
+      <p>Après un tour d’échauffement, vous tirez la créature la plus proche vers vous avec votre langue.</p>
       <br/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -883,8 +883,8 @@
   </ability>
   <ability Command="CommandReleaseAdrenaline">
     <description>
-      <p>Vous augmentez le flux d'adrénaline de votre corps pour <stat Name="Duration"/>.</p>
-      <p>Pendant qu'il coule, vous gagnez +<stat Name="QuicknessBonus"/> rapidité et d'autres mutations physiques +<stat Name="MutationBonus"/> le rang.</p>
+      <p>Vous augmentez le flux d’adrénaline de votre corps pour <stat Name="Duration"/>.</p>
+      <p>Pendant qu’il coule, vous gagnez +<stat Name="QuicknessBonus"/> rapidité et d’autres mutations physiques +<stat Name="MutationBonus"/> le rang.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -909,19 +909,19 @@
   <ability Command="CommandDischarge">
     <description>
       <p>Décharge toute charge électrique retenue pour 1d4 dégâts par <stat Name="DischargeChunk"/> La charge.</p>
-      <p>La décharge peut cibler des cibles adjacentes, avec des dégâts réduits, jusqu'à 1 cible par tour. <stat Name="DischargeChunk"/> La charge.</p>
+      <p>La décharge peut cibler des cibles adjacentes, avec des dégâts réduits, jusqu’à 1 cible par tour. <stat Name="DischargeChunk"/> La charge.</p>
       <p>Il faut au moins <stat Name="DischargeChunk"/> une charge pour activer.</p>
       <statline Name="CurrentCharge" DisplayName="Charge courante"/>
     </description>
   </ability>
   <ability Command="CommandToggleProvideCharge">
-    <description>Vous alimentez des appareils équipés qui intègrent une source d'alimentation.</description>
+    <description>Vous alimentez des appareils équipés qui intègrent une source d’alimentation.</description>
   </ability>
   <ability Command="CommandElectromagneticPulse">
     <description>
       <p>Vous générez une impulsion électromagnétique qui désactive les artefacts et machines proches.</p>
       <br/>
-      <p>Surface de la région: <stat Name="Area"/> centrée autour de vous</p>
+      <p>Surface de la région : <stat Name="Area"/> centrée autour de vous</p>
       <statline Name="Duration" DisplayName="Durée désactivée" Unit="tours"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -1029,7 +1029,7 @@
   </ability>
   <ability Command="CommandMetamorphosis">
     <description>
-      <p>Vous prenez la forme de n'importe quelle créature que vous touchez</p>
+      <p>Vous prenez la forme de n’importe quelle créature que vous touchez</p>
       <br/>
       <p>Peut seulement prendre la forme de créatures de niveau <stat Name="MaxLevel"/> ou inférieure</p>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -1063,11 +1063,11 @@
       <p>Si vous tombez en dessous de la moitié de votre <stat Name="Quills"/>, vous perdez <stat Name="AVPenalty"/> VA.</p>
       <br/>
       <p>
-        <gametext>=quill|capitalize= pénétration:</gametext>
+        <gametext>=quill|capitalize= pénétration :</gametext>
         <stat Name="QuillPen"/>
       </p>
       <p>
-        <gametext>=quill|capitalize= les dommages:</gametext>
+        <gametext>=quill|capitalize= les dommages :</gametext>
         <stat Name="QuillDamage"/>
       </p>
     </description>
@@ -1106,7 +1106,7 @@
     <description>
       <p>Vous invoquez une force de repoussement dans la région environnante, repoussant les ennemis.</p>
       <br/>
-      <p>Les créatures sont poussées loin du centre de l'explosion.</p>
+      <p>Les créatures sont poussées loin du centre de l’explosion.</p>
       <statline Name="Area" DisplayName="Surface de la région"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -1144,7 +1144,7 @@
   <ability Command="CommandToggleRunning">
     <description>
       <p>Vous bougez rapidement <switch Name="PowerSkate">
-          <case Value="true">et qu'ils laissent derrière eux une fumée enflammée,</case>
+          <case Value="true">et qu’ils laissent derrière eux une fumée enflammée,</case>
           <default>pour une courte durée</default>
         </switch>.</p>
       <br/>
@@ -1154,7 +1154,7 @@
           <case Value="200">Triple</case>
           <default>+<stat Name="Multiplier"/>%</default>
         </switch> votre vitesse de déplacement pour <switch Name="PowerSkate">
-          <case Value="true">jusqu'à ce que vous soyez à court de carburant</case>
+          <case Value="true">jusqu’à ce que vous soyez à court de carburant</case>
           <default>
             <stat Name="Duration"/>
           </default>
@@ -1184,9 +1184,9 @@
     <description>
       <p>Vous fouillez dans la poubelle, avec un <switch Name="RiflingSkills">
           <case Value="TrashDivining">
-            <stat Name="Chance"/>% de chance de rassembler des indices et d'apprendre un secret aléatoire</case>
+            <stat Name="Chance"/>% de chance de rassembler des indices et d’apprendre un secret aléatoire</case>
           <case Value="Scavenger">Chance de récupérer des déchets de la pile</case>
-          <case Value="Scavenger,TrashDivining">Chance de récupérer des déchets de la pile et un <stat Name="Chance"/>% de chance de rassembler des indices et d'apprendre un secret aléatoire</case>
+          <case Value="Scavenger,TrashDivining">Chance de récupérer des déchets de la pile et un <stat Name="Chance"/>% de chance de rassembler des indices et d’apprendre un secret aléatoire</case>
         </switch>.</p>
     </description>
   </ability>
@@ -1201,7 +1201,7 @@
         <default>
           <p>Vous. <switch Name="Rocket">
               <case Value="true">fusée </case>
-            </switch>sauter dans un espace non occupé <stat Name="Range"/> espaces à l'écart</p>
+            </switch>sauter dans un espace non occupé <stat Name="Range"/> espaces à l’écart</p>
         </default>
       </switch>
       <switch Name="CanJumpOverCreatures">
@@ -1220,7 +1220,7 @@
     <description>
       <p>Vous entrez dans une frénésie de sang, et pour <stat Name="Duration"/> Votre chance de démembrer avec une hache est de 100%.</p>
       <p>Ne peut pas être utilisé si Dismember est en temps de recharge, et utiliser Berserk met Dismember en temps de recharge.</p>
-      <p>Il faut tenir une hache pour l'activer.</p>
+      <p>Il faut tenir une hache pour l’activer.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -1228,7 +1228,7 @@
   <ability Command="CommandToggleDecapitate">
     <description>
       <p>Les têtes sont ajoutées à la liste des membres possibles que vous pouvez démembrer.</p>
-      <p>Couper la seule tête d'une créature les tue instantanément.</p>
+      <p>Couper la seule tête d’une créature les tue instantanément.</p>
       <p>Si la créature a plusieurs têtes, elle commence à saigner abondamment (2-3 dommages par tour ; jet d’Endurance 35).</p>
     </description>
   </ability>
@@ -1237,7 +1237,7 @@
       <p>Vous attaquez un adversaire avec une hache. Si vous touchez et que vous pénétrez, vous démembrez un membre au hasard et ils commencent à saigner.</p>
       <br/>
       <statline Name="BleedDamage" DisplayName="Dommages du saignement" Unit="par tour"/>
-      <p>Sauvegarde du saignement: <gametext>=statistics[Toughness].title=</gametext>
+      <p>Sauvegarde du saignement : <gametext>=statistics[Toughness].title=</gametext>
         <stat Name="BleedSave"/>
       </p>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -1245,11 +1245,11 @@
   </ability>
   <ability Command="CommandAxeHookAndDrag">
     <description>
-      <p>Vous saisissez le membre d'un adversaire avec le talon de votre hache.</p>
+      <p>Vous saisissez le membre d’un adversaire avec le talon de votre hache.</p>
       <p>Si vous réussissez, chaque fois que vous bougez, vous tirez votre adversaire avec vous et vous faites une attaque libre avec votre hache.</p>
       <p>Votre adversaire a une chance de résister au mouvement et une chance de se libérer au début de son tour.</p>
       <br/>
-      <p>Durée : 9 tours ou jusqu'à ce que l'adversaire soit démembré</p>
+      <p>Durée : 9 tours ou jusqu’à ce que l’adversaire soit démembré</p>
       <p>Résistance au mouvement / jet de libération : <gametext>=statistics[Strength].title=</gametext>
         <stat Name="ResistSave"/>
       </p>
@@ -1276,19 +1276,19 @@
     <description>
       <p>Vous hurlez et plongez les claquemâchoires proches dans une frénésie.</p>
       <br/>
-      <statline Name="Radius" DisplayName="Rayon d'effet"/>
+      <statline Name="Radius" DisplayName="Rayon d’effet"/>
       <statline Name="Duration" DisplayName="Durée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
   <ability Command="CommandSubmerge">
-    <description>Vous vous plongez dans un corps d'eau.</description>
+    <description>Vous vous plongez dans un corps d’eau.</description>
   </ability>
   <ability Command="CommandConk">
     <description>
-      <p>Vous attaquez un adversaire à l'aide d'un gourdin. Si vous frappez, vous le paralysez automatiquement pendant 3 à 4 tours.</p>
+      <p>Vous attaquez un adversaire à l’aide d’un gourdin. Si vous frappez, vous le paralysez automatiquement pendant 3 à 4 tours.</p>
       <p>Éblouir un adversaire ébloui les étouffe.</p>
-      <p>Conquérir un adversaire étourdi le fait plutôt tomber inconscient pendant 30 à 40 tours (les adversaires inconscients se réveillent étourdis lorsqu'ils subissent des dommages).</p>
+      <p>Conquérir un adversaire étourdi le fait plutôt tomber inconscient pendant 30 à 40 tours (les adversaires inconscients se réveillent étourdis lorsqu’ils subissent des dommages).</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -1296,9 +1296,9 @@
   <ability Command="CommandCudgelSlam">
     <description>
       <p>Vous attaquez avec un gourdin un adversaire adjacent avec +1 à votre jet de pénétration.</p>
-      <p>Si vous frappez, vous repoussez votre adversaire à l'envers jusqu'à <stat Name="Distance"/> les espaces, poussant d'autres créatures et brisant des murs si leurs AV sont inférieurs à 5 fois votre modificateur de force.</p>
+      <p>Si vous frappez, vous repoussez votre adversaire à l’envers jusqu’à <stat Name="Distance"/> les espaces, poussant d’autres créatures et brisant des murs si leurs AV sont inférieurs à 5 fois votre modificateur de force.</p>
       <p>Les adversaires qui sont poussés sont stupéfiés pendant 1 tour plus un tour supplémentaire pour chaque espace poussé.</p>
-      <p>Les adversaires qui sont poussés à travers ou contre des murs subissent des dégâts supplémentaires d'armes pour chaque mur.</p>
+      <p>Les adversaires qui sont poussés à travers ou contre des murs subissent des dégâts supplémentaires d’armes pour chaque mur.</p>
       <p>Les géants ne sont pas poussés mais sont toujours stupéfiés pendant 1 tour.</p>
       <p>Détruit un mur ou une porte si son AV est inférieur à 5 fois votre modificateur de force.</p>
       <br/>
@@ -1307,9 +1307,9 @@
   </ability>
   <ability Command="CommandSmashUp">
     <description>
-      <p>Pour <stat Name="Duration"/>, vos chances de déconner avec des attaques de gourdin sont de 100% et Slam n'a pas de temps de recharge.</p>
+      <p>Pour <stat Name="Duration"/>, vos chances de déconner avec des attaques de gourdin sont de 100% et Slam n’a pas de temps de recharge.</p>
       <p>Ne peut pas être utilisé si Slam est en temps de recharge, et en utilisant Demolish met Slam en temps de recharge.</p>
-      <p>Il faut tenir un gourdin pour l'activer.</p>
+      <p>Il faut tenir un gourdin pour l’activer.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -1322,7 +1322,7 @@
     </description>
   </ability>
   <ability Command="CommandSingleWeaponFighting">
-    <description>Vous ne tirez pas d'attaques à la main en échange de maîtrise avec une seule arme.</description>
+    <description>Vous ne tirez pas d’attaques à la main en échange de maîtrise avec une seule arme.</description>
   </ability>
   <ability Command="CommandHeavyWeaponsSweep">
     <description>
@@ -1335,19 +1335,19 @@
     <description>
       <p>En brandissant une longue lame dans votre main principale, vous gagnez +<stat Name="PenBonus"/> à vos rouleaux de pénétration mais -<stat Name="HitPenalty"/> pour frapper.</p>
       <br/>
-      <p>Les stations peuvent aussi affecter d'autres compétences.</p>
+      <p>Les stations peuvent aussi affecter d’autres compétences.</p>
     </description>
   </ability>
   <ability Command="CommandDefensiveStance">
     <description>
       <p>En brandissant une longue lame dans votre main principale, vous gagnez +<stat Name="DVBonus"/> à votre DV.</p>
       <br/>
-      <p>Les stations peuvent aussi affecter d'autres compétences.</p>
+      <p>Les stations peuvent aussi affecter d’autres compétences.</p>
     </description>
   </ability>
   <ability Command="CommandDeathblow">
     <description>
-      <p>Pour le prochain <stat Name="Duration"/>Lunge et Swipe n'ont pas de temps de recharge.</p>
+      <p>Pour le prochain <stat Name="Duration"/>Lunge et Swipe n’ont pas de temps de recharge.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -1356,16 +1356,16 @@
     <description>
       <p>En brandissant une longue lame dans votre main principale, vous gagnez +<stat Name="HitBonus"/> pour toucher.</p>
       <br/>
-      <p>Les stations peuvent aussi affecter d'autres compétences.</p>
+      <p>Les stations peuvent aussi affecter d’autres compétences.</p>
     </description>
   </ability>
   <ability Command="CommandLunge">
     <description>
-      <p>{{W|La position agressive}}: Plonge dans un espace vide à un adversaire et attaque avec +2 à votre lancer de pénétration. Vous devez plonger dans l'espace vide.</p>
+      <p>{{W|La position agressive}} : Plonge dans un espace vide à un adversaire et attaque avec +2 à votre lancer de pénétration. Vous devez plonger dans l’espace vide.</p>
       <br/>
-      <p>{{W|Position défensive}}: Attaque un adversaire puis recule de 2 espaces.</p>
+      <p>{{W|Position défensive}} : Attaque un adversaire puis recule de 2 espaces.</p>
       <br/>
-      <p>{{W|Position du duel}}: Attaque un adversaire avec +1 à votre tir de pénétration. L'attaque est garantie pour frapper et pénétrer au moins une fois.</p>
+      <p>{{W|Position du duel}} : Attaque un adversaire avec +1 à votre tir de pénétration. L’attaque est garantie pour frapper et pénétrer au moins une fois.</p>
       <br/>
       <p>Vous devez brandir une lame longue dans votre main principale pour utiliser Lunge.</p>
       <br/>
@@ -1374,7 +1374,7 @@
   </ability>
   <ability Command="CommandSwipe">
     <description>
-      <p>{{W|Position agressive}}: Il attaque tous les adversaires adjacents.</p>
+      <p>{{W|Position agressive}} : Il attaque tous les adversaires adjacents.</p>
       <br/>
       <p>{{W|Posture défensive}} : repousse d’une case toutes les créatures adjacentes et tente de faire trébucher les adversaires (jet de Force ou d’Agilité ; difficulté 30).</p>
       <br/>
@@ -1396,9 +1396,9 @@
   </ability>
   <ability Command="CommandIntimidate">
     <description>
-      <p>Vous terrifiez les créatures hostiles voisines pour qu'elles fuient <stat Name="Duration"/>.</p>
+      <p>Vous terrifiez les créatures hostiles voisines pour qu’elles fuient <stat Name="Duration"/>.</p>
       <br/>
-      <p>Attaque mentale contre les créatures dotées d'esprit.</p>
+      <p>Attaque mentale contre les créatures dotées d’esprit.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -1407,7 +1407,7 @@
     <description>
       <p>Vous fixez un adversaire et vous le faites fuir de terreur.</p>
       <br/>
-      <p>Attaque mentale contre les créatures dotées d'esprit.</p>
+      <p>Attaque mentale contre les créatures dotées d’esprit.</p>
       <br/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -1417,24 +1417,24 @@
     <description>
       <p>Vous persuadez une créature intelligente de vous rejoindre.</p>
       <br/>
-      <p>Attaque basée sur l'ego vs. MA + niveau de personnage</p>
+      <p>Attaque basée sur l’ego vs. MA + niveau de personnage</p>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
   <ability Command="CommandRebukeRobot">
     <description>
-      <p>Vous réprimandez un robot pour qu'il s'éloigne ou se joigne à vous.</p>
+      <p>Vous réprimandez un robot pour qu’il s’éloigne ou se joigne à vous.</p>
       <br/>
-      <p>Attaque basée sur l'ego contre un robot.</p>
+      <p>Attaque basée sur l’ego contre un robot.</p>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
   <ability Command="CommandToggleAkimbo">
-    <description>Chaque fois que vous faites une attaque à distance avec plusieurs armes, vous tirez un coup avec chacune d'elles.</description>
+    <description>Chaque fois que vous faites une attaque à distance avec plusieurs armes, vous tirez un coup avec chacune d’elles.</description>
   </ability>
   <ability Command="CommandPistolEmptyTheClips">
     <description>
-      <p>Tirer un pistolet ne prend qu'une demi-ronde au lieu d'une ronde complète.</p>
+      <p>Tirer un pistolet ne prend qu’une demi-ronde au lieu d’une ronde complète.</p>
       <br/>
       <statline Name="Duration" DisplayName="Durée"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
@@ -1446,16 +1446,16 @@
       <br/>
       <p>Chaque fois que vous tirez sur une cible marquée avec un arc ou un fusil, votre agilité est traitée comme si elle était de 2 points plus élevée pour déterminer votre précision.</p>
       <br/>
-      <p>Vous ne pouvez marquer qu'une seule cible à la fois.</p>
+      <p>Vous ne pouvez marquer qu’une seule cible à la fois.</p>
       <br/>
       <p>Les cibles sont désignées si vous perdez de vue une cible.</p>
     </description>
   </ability>
   <ability Command="CommandDisciplineMeditate">
     <description>
-      <p>Pendant la méditation, vous vous régénérez trois fois plus vite, et les effets négatifs de votre statut s'épuisent trois fois plus vite.</p>
+      <p>Pendant la méditation, vous vous régénérez trois fois plus vite, et les effets négatifs de votre statut s’épuisent trois fois plus vite.</p>
       <br/>
-      <p>La seule action que vous pouvez effectuer pendant la méditation est d'attendre.</p>
+      <p>La seule action que vous pouvez effectuer pendant la méditation est d’attendre.</p>
       <br/>
       <p>Vous arrêtez de méditer si vous prenez des dégâts dans un seul tour dépassant <stat Name="DamageThreshold"/>.</p>
       <br/>
@@ -1479,13 +1479,13 @@
       <p>Chaque fois que vous chargez un adversaire avec un bouclier équipé, vous obtenez une attaque de bouclier Slam gratuite contre eux.</p>
       <br/>
       <statline Name="Damage" DisplayName="Dégâts"/>
-      <statline Name="KnockdownSave" DisplayName="Jet de mise à l'arrêt"/>
+      <statline Name="KnockdownSave" DisplayName="Jet de mise à l’arrêt"/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
   <ability Command="CommandHobble">
     <description>
-      <p>Vous attaquez avec une lame courte dans votre main principale, cherchant un point faible dans l'armure de votre adversaire. Si vous touchez, vous pénétrez exactement une fois et vous déséquilibrez l'adversaire.</p>
+      <p>Vous attaquez avec une lame courte dans votre main principale, cherchant un point faible dans l’armure de votre adversaire. Si vous touchez, vous pénétrez exactement une fois et vous déséquilibrez l’adversaire.</p>
       <br/>
       <statline Name="HobbleEffect" DisplayName="Éffet de déséquilibrement"/>
       <statline Name="HobbleDuration" DisplayName="Durée du déséquilibrement" Unit="tour"/>
@@ -1497,7 +1497,7 @@
   </ability>
   <ability Command="CommandShank">
     <description>
-      <p>Vous faites une attaque de mêlée avec une lame courte dans votre main principale (préférée) ou hors main. Si vous frappez, l'attaque obtient +2 à des lancers de pénétration pour chaque effet de statut négatif dont votre adversaire souffre.</p>
+      <p>Vous faites une attaque de mêlée avec une lame courte dans votre main principale (préférée) ou hors main. Si vous frappez, l’attaque obtient +2 à des lancers de pénétration pour chaque effet de statut négatif dont votre adversaire souffre.</p>
       <br/>
       <statline Name="PrimaryHandCooldown" DisplayName="Temps de recharge de la main principale" Unit="tour"/>
       <statline Name="OffhandCooldown" DisplayName="temps de recharge" Unit="tour"/>
@@ -1520,15 +1520,15 @@
   </ability>
   <ability Command="CommandTacticsJuke">
     <description>
-      <p>Vous déplacez un espace sans coût d'action, en échangeant d'espaces s'il y a une créature dans l'espace cible. </p>
+      <p>Vous déplacez un espace sans coût d’action, en échangeant d’espaces s’il y a une créature dans l’espace cible. </p>
       <br/>
-      <p>Vous pouvez échanger d'espaces avec des créatures hostiles.</p>
+      <p>Vous pouvez échanger d’espaces avec des créatures hostiles.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
   <ability Command="CommandDeployTurret">
-    <description>Vous déployez une arme de missile comme une tourelle statique et l'alimentez en munitions.</description>
+    <description>Vous déployez une arme de missile comme une tourelle statique et l’alimentez en munitions.</description>
   </ability>
   <ability Command="CommandLayMine">
     <description>Vous déployez une grenade comme une mine.</description>

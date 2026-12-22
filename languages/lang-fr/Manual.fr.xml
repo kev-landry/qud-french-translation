@@ -282,7 +282,7 @@ concerné. Si le résultat atteint ou dépasse la difficulté, le jet est réuss
 échoue. Pour certains jets contre les capacités d’une créature, le modificateur d’attribut de
 cette créature s’ajoute également à la difficulté.
 </topic>
-  <topic name="Action Costs" DisplayName="Coûts d'action">
+  <topic name="Action Costs" DisplayName="Coûts d’action">
 Le temps nécessaire pour accomplir une action est représenté par son coût en action. La
 plupart des tâches ont un coût de 1 000. Votre Rapidité augmente la vitesse à laquelle vous
 récupérez ce coût et vous permet ainsi d’agir plus souvent que les créatures plus lentes.
@@ -304,7 +304,7 @@ actions précises à coût réduit, voire nul.
          Écriture et conception supplémentaires - Caelyn Sandel
                     Musique supplémentaire - Brandon Tanner        
                             Tile Art - Samuel Wilson
-                Conception supplémentaire de l'interface utilisateur - Polat Yarisci
+                Conception supplémentaire de l’interface utilisateur - Polat Yarisci
                         Design son - A Shell in the Pit
             QA, Design supplémentaire, &amp;&amp;
               Programmation supplémentaire - Thaumatic Systems        
@@ -313,7 +313,7 @@ actions précises à coût réduit, voire nul.
                       
                       Art de fond - Cyril van der Haegen
                             Art du logo - Laura &amp;&amp; Jeff Bucholtz
-                Gestion communautaire - Ivy Melinda &amp;&amp; l'équipe du maire
+                Gestion communautaire - Ivy Melinda &amp;&amp; l’équipe du maire
 
 
                                 {{C|Publié par}}
@@ -388,7 +388,7 @@ actions précises à coût réduit, voire nul.
                                 mdct
                                 Rusted Jake Matz
                                 Benjamin T. Steed
-                                Xerkie!
+                                Xerkie !
                                 Dij
                                 LongueVanne
                                 50RCERESS
@@ -513,9 +513,9 @@ actions précises à coût réduit, voire nul.
 
 
 {{W|Licence MIT}} {{c|- Texte intégral}}
-  Toute personne qui obtient une copie de ce logiciel et des fichiers de documentation associés (le "Logiciel") est autorisée, gratuitement, à utiliser le Logiciel sans restriction, y compris, sans limitation, les droits d'utilisation, de copie, de modification, de fusion, de publication, de distribution, de sous-licence et/ou de vente de copies du Logiciel, et à autoriser les personnes auxquelles le Logiciel est fourni pour le faire, sous réserve des conditions suivantes : l'avis de copyright ci-dessus et le présent avis d'autorisation doivent être inclus dans toutes les copies ou parties substantielles du Logiciel.
+  Toute personne qui obtient une copie de ce logiciel et des fichiers de documentation associés (le "Logiciel") est autorisée, gratuitement, à utiliser le Logiciel sans restriction, y compris, sans limitation, les droits d’utilisation, de copie, de modification, de fusion, de publication, de distribution, de sous-licence et/ou de vente de copies du Logiciel, et à autoriser les personnes auxquelles le Logiciel est fourni pour le faire, sous réserve des conditions suivantes : l’avis de copyright ci-dessus et le présent avis d’autorisation doivent être inclus dans toutes les copies ou parties substantielles du Logiciel.
 
-  Le logiciel est fourni "tel quel", sans garantie de quelque nature que ce soit, expresse ou implicite, y compris mais sans s'y limiter, les garanties de commercialisation, d'aptitude à un usage particulier et de non-violation. En aucun cas les auteurs ou les titulaires des droits d'auteur ne seront tenus responsables de toute réclamation, dommage ou autre responsabilité, qu'elle soit dans le cadre d'une action contractuelle, délictuelle ou contraire, découlant du logiciel ou de l'utilisation ou d'autres transactions dans le logiciel.]]
+  Le logiciel est fourni "tel quel", sans garantie de quelque nature que ce soit, expresse ou implicite, y compris mais sans s’y limiter, les garanties de commercialisation, d’aptitude à un usage particulier et de non-violation. En aucun cas les auteurs ou les titulaires des droits d’auteur ne seront tenus responsables de toute réclamation, dommage ou autre responsabilité, qu’elle soit dans le cadre d’une action contractuelle, délictuelle ou contraire, découlant du logiciel ou de l’utilisation ou d’autres transactions dans le logiciel.]]
 
 </topic>
 </help>

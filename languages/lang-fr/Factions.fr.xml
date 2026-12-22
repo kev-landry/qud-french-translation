@@ -3,7 +3,7 @@
   <faction Name="Prey" DisplayName="hédonistes qui paissent"/>
   <faction Name="Joppa" DisplayName="habitants de Joppa" FormatWithArticle="true"/>
   <faction Name="Kyakukya" DisplayName="Les villageois de Kyakukya" FormatWithArticle="true"/>
-  <faction Name="Ezra" DisplayName="les villageois d'Ezra" FormatWithArticle="true"/>
+  <faction Name="Ezra" DisplayName="les villageois d’Ezra" FormatWithArticle="true"/>
   <faction Name="Snapjaws" DisplayName="claquemâchoires"/>
   <faction Name="Baboons" DisplayName="les babouins"/>
   <faction Name="Apes" DisplayName="les singes"/>
@@ -45,9 +45,9 @@
       <interest Tags="gyreplagues" WillBuy="false" WillSell="true" Description="les fléaux du Gyre"/>
     </interests>
   </faction>
-  <faction Name="Naphtaali" DisplayName="Tribu des Naphthali" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Naphtaali" DisplayName="Tribu des Naphtaali" FormatWithArticle="true" Plural="false"/>
   <faction Name="Trolls" DisplayName="les trolls"/>
-  <faction Name="Issachari" DisplayName="Tribu des Issahari" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Issachari" DisplayName="Tribu des Issachari" FormatWithArticle="true" Plural="false"/>
   <faction Name="Strangers" DisplayName="Des étrangers mystérieux"/>
   <faction Name="Pariahs" DisplayName="les parias"/>
   <faction Name="Hindren" DisplayName="Hendrén de Bey Lah" FormatWithArticle="true"/>
@@ -72,7 +72,7 @@
   <faction Name="Mamon" DisplayName="Les enfants de Mammon" FormatWithArticle="true"/>
   <faction Name="Seekers" DisplayName="Ceux qui cherchent la Voie sans regard" FormatWithArticle="true"/>
   <faction Name="Wardens" DisplayName="La communion des gardiens" FormatWithArticle="true" Plural="false"/>
-  <faction Name="Water" DisplayName="Barons de l'eau"/>
+  <faction Name="Water" DisplayName="Barons de l’eau"/>
   <faction Name="Flowers" DisplayName="Fleurs"/>
   <faction Name="Roots" DisplayName="Racines"/>
   <faction Name="Fungi" DisplayName="Champignons"/>
@@ -82,8 +82,8 @@
   <faction Name="Trees" DisplayName="Arbres"/>
   <faction Name="Merchants" DisplayName="Le syndicat des marchands" FormatWithArticle="true" Plural="false"/>
   <faction Name="Farmers" DisplayName="La Guilde des agriculteurs" FormatWithArticle="true" Plural="false"/>
-  <faction Name="Resheph" DisplayName="Le culte de l'Agneau enroulé" FormatWithArticle="true" Plural="false"/>
-  <faction Name="Daughters" DisplayName="Les filles de l'exil" FormatWithArticle="true" Plural="true"/>
+  <faction Name="Resheph" DisplayName="Le culte de l’Agneau enroulé" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Daughters" DisplayName="Les filles de l’exil" FormatWithArticle="true" Plural="true"/>
   <faction Name="YdFreehold" DisplayName="les résidents de la propriété libre Yd" FormatWithArticle="true"/>
-  <faction Name="Chavvah" DisplayName="Chavvah, l'Arbre de la Vie" FormatWithArticle="false" Plural="false"/>
+  <faction Name="Chavvah" DisplayName="Chavvah, l’Arbre de la Vie" FormatWithArticle="false" Plural="false"/>
 </factions>

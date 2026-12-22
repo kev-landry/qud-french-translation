@@ -37,7 +37,7 @@ procéduraux.
 |---|---|
 | **Signaler une faute ou un contresens** | Bouton bleu ci-dessus : un petit formulaire à remplir (texte actuel, proposition, capture d'écran en glisser-déposer). |
 | **Signaler un bug** (texte cassé, `=subject.the=` affiché, plantage…) | Bouton rouge ci-dessus. |
-| **Corriger directement** | Ouvrez le fichier dans [`languages/lang-fr/`](languages/lang-fr), cliquez sur ✏️, modifiez, puis *Propose changes*. Pas besoin d'installer git, juste un compte GitHub gratuit. Le guide complet est dans [CONTRIBUTING.md](CONTRIBUTING.md). |
+| **Corriger directement** | Ouvrez le fichier dans [`languages/lang-fr/`](languages/lang-fr), cliquez sur ✏️, modifiez, puis *Propose changes*. Pas besoin d'installer git, juste un compte GitHub gratuit. Le [guide du traducteur](CONTRIBUTING.md) explique tout, de la phrase vue en jeu jusqu'à sa vérification. |
 | **Voir ce qui est déjà signalé** | [Liste des signalements](https://github.com/kev-landry/qud-french-translation/issues), pour éviter les doublons. |
 
 ---
@@ -48,7 +48,7 @@ procéduraux.
 |---|---|
 | 📚 **Tables de langue** | 42 fichiers XML : objets, créatures, compétences, mutations, quêtes, interface, options… Certaines tables manquent encore, dont `DamageTypes`. |
 | 💬 **Dialogues** | Plus de 4 500 répliques, retravaillées pour sonner naturel en français |
-| 📜 **Chroniques procédurales** | Les 5 770 fragments de l'histoire des sultans (`HistorySpice`) |
+| 📜 **Chroniques procédurales** | Les 5 765 fragments de l'histoire des sultans (`HistorySpice`) |
 | ⚔️ **Messages générés par le code** | 61 règles pour le combat, les menus, les repères… |
 | 🔤 **Grammaire** | Genres, articles et accords dynamiques gérés autant que possible |
 | 📖 **Terminologie** | Un [glossaire](translations/glossary.json) commun pour les termes propres à Qud |
@@ -77,7 +77,8 @@ Votre proposition ──► vérification automatique ✅ ──► relecture �
 ```
 
 Chaque proposition est contrôlée automatiquement (fichiers valides, aucune variable
-du jeu supprimée), puis relue avant d'être intégrée. Rien n'est accepté sans relecture.
+du jeu supprimée, typographie, termes du glossaire), puis relue avant d'être intégrée.
+Rien n'est accepté sans relecture.
 
 <details>
 <summary><b>Règles de traduction essentielles</b></summary>
@@ -90,9 +91,11 @@ du jeu supprimée), puis relue avant d'être intégrée. Rien n'est accepté san
 - ne pas traduire les syllabes `prefix`, `infix` et `postfix` de `Naming`, qui servent
   à fabriquer les noms propres procéduraux ;
 - le joueur est vouvoyé ;
+- écrire l'apostrophe typographique `’` dans le texte affiché, et une espace avant
+  `? ! : ;` (`tools/dev.sh typography --fix` le fait pour vous) ;
 - respecter la terminologie de [`translations/glossary.json`](translations/glossary.json).
 
-Détails et exemples dans [CONTRIBUTING.md](CONTRIBUTING.md).
+Détails, tableau des jetons et exemples dans [CONTRIBUTING.md](CONTRIBUTING.md).
 
 </details>
 
@@ -108,9 +111,9 @@ contextuelle, un glossaire terminologique et des corrections françaises écrite
 la main pour les règles les plus sensibles : manuel, caractéristiques, compétences,
 mutations, pouvoirs et quêtes principales.
 
-- [`TRANSLATION_STATUS.md`](TRANSLATION_STATUS.md) : état de la couverture
-- [`TRANSLATION_AUDIT.md`](TRANSLATION_AUDIT.md) : audit linguistique
-- [`TERMINOLOGY_AUDIT.md`](TERMINOLOGY_AUDIT.md) : contrôle d'uniformité du glossaire
+- [`TRANSLATION_STATUS.md`](TRANSLATION_STATUS.md) : état de la couverture, avec ce qui manque
+- `tools/dev.sh check` : contrôle de la typographie et des termes du glossaire, à chaque proposition
+- `tools/dev.sh todo` : ce qu'il reste à traduire, les textes vus en jeu d'abord
 - [`translations/termes-a-valider.md`](translations/termes-a-valider.md) : termes encore en discussion
 
 Le texte anglais officiel reste la source de la traduction française. Voir les [crédits](CREDITS.md) pour les apports du mod allemand.
@@ -140,10 +143,11 @@ Items.example.xml    -> languages/lang-fr/Items.fr.xml
 <summary><b>Installer et valider depuis une copie locale (Linux)</b></summary>
 
 ```bash
-tools/dev.sh check
-tools/dev.sh install
-tools/dev.sh run
-tools/dev.sh log
+tools/dev.sh find mark target   # où est ce texte ? Remplacez « mark target » par quelques mots de la phrase vue en jeu
+tools/dev.sh check              # contrôles et tests
+tools/dev.sh install            # jeu fermé : copie le mod dans le jeu
+tools/dev.sh run                # lance le jeu
+tools/dev.sh log                # erreurs du mod relevées par le jeu
 ```
 
 `tools/dev.sh status` donne les chemins. `tools/dev.sh package` prépare un dossier local dans `.translation-cache/`.

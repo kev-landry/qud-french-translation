@@ -16,7 +16,7 @@
     </template>
   <template ID="Effect.Asleep.Details">
         <switch Name="UsesSleepMode">
-            <case Value="true"><p>En mode économie d'énergie.</p></case>
+            <case Value="true"><p>En mode économie d’énergie.</p></case>
             <default><p>Il est inconscient.</p></default>
         </switch>
         <p>- 12 DV.</p>
@@ -85,8 +85,8 @@
     </template>
   <template ID="Effect.Disguised.Details">
         <switch Name="Appearance">
-            <case Value=""><p>Il a l'apparence d'une autre créature.</p></case>
-            <default><p>A l'apparence de <stat Name="Appearance"/>.</p></default>
+            <case Value=""><p>Il a l’apparence d’une autre créature.</p></case>
+            <default><p>A l’apparence de <stat Name="Appearance"/>.</p></default>
         </switch>
     </template>
   <template ID="Effect.FungalSporeInfection.Details">
@@ -108,13 +108,13 @@
         <p>La gorge est douloureuse et la langue enflammée.</p>
     </template>
   <template ID="Effect.Inspired.Details">
-        <p>La prochaine fois que vous cuisinez un repas en choisissant des ingrédients, vous avez le choix entre trois effets générés dynamiquement à appliquer. Vous créez une recette pour l'effet choisi.</p>
+        <p>La prochaine fois que vous cuisinez un repas en choisissant des ingrédients, vous avez le choix entre trois effets générés dynamiquement à appliquer. Vous créez une recette pour l’effet choisi.</p>
     </template>
   <template ID="Effect.Ironshank.Details">
         <p>Les os de la jambe se fondent aux articulations.</p>
         <p><stat Name="MoveSpeedChange" Filters="signed"/> Vitesse de déplacement</p>
         <p><stat Name="AVChange" Filters="signed"/> VA</p>
-        <p>Continuera à perdre la vitesse de mouvement et à gagner VA jusqu'à ce que la pénalité de vitesse de déplacement atteigne -80.</p>
+        <p>Continuera à perdre la vitesse de mouvement et à gagner VA jusqu’à ce que la pénalité de vitesse de déplacement atteigne -80.</p>
     </template>
   <template ID="Effect.IronshankOnset.Details">
         <p>Les jambes font mal aux articulations.</p>
@@ -129,16 +129,16 @@
         <switch Name="BloodyNose"><case Value="true"><p>Il a un nez en sang.</p></case></switch>
     </template>
   <template ID="Effect.Metamorphed.Details">
-        <p>En supposant la forme d'une autre créature.</p>
+        <p>En supposant la forme d’une autre créature.</p>
     </template>
   <template ID="Effect.Monochrome.Details">
-        <p>Il ne voit que des nuances d'une seule couleur.</p>
+        <p>Il ne voit que des nuances d’une seule couleur.</p>
     </template>
   <template ID="Effect.MonochromeOnset.Details">
         <p>La vision est floue.</p>
     </template>
   <template ID="Effect.Phased.Details">
-        <p>On ne peut pas interagir physiquement avec des créatures et des objets à moins qu'ils ne soient également phasés.</p>
+        <p>On ne peut pas interagir physiquement avec des créatures et des objets à moins qu’ils ne soient également phasés.</p>
         <p>Il peut passer par les solides.</p>
     </template>
   <template ID="Effect.Rebuked.Details">

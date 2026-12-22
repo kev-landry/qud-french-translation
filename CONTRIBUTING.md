@@ -1,38 +1,112 @@
 # Contribuer à Qud en français
 
-Merci de vouloir améliorer la traduction ! Il y a deux façons de participer,
-choisissez celle qui vous convient.
+Merci de vouloir améliorer la traduction ! Ce guide suffit pour corriger une phrase
+et la voir en jeu. Les documents techniques cités en fin de page ne servent que
+pour aller plus loin.
 
-## 1. Signaler un problème (aucune connaissance technique requise)
+## Le parcours en six étapes
 
-Les signalements sont désactivés pour le moment. Une fois les **Issues** activées,
-vous pourrez choisir le formulaire :
+1. **Repérez** une phrase en jeu : une faute, une tournure maladroite, un texte
+   resté en anglais. Notez quelques mots qui se suivent.
+2. **Trouvez** où elle est écrite : `tools/dev.sh find` suivi de ces mots (par
+   exemple `tools/dev.sh find mark target`), ou la recherche de GitHub.
+3. **Corrigez** le texte français, et lui seul.
+4. **Vérifiez** : `tools/dev.sh typography --fix`, puis `tools/dev.sh check`. Sur
+   GitHub, la vérification se lance toute seule quand vous proposez la modification.
+5. **Regardez en jeu** : jeu fermé, `tools/dev.sh install`, puis `tools/dev.sh run`.
+6. **Recommencez** si le résultat ne convient pas, puis proposez la modification.
 
-- [**Erreur de traduction**](https://github.com/kev-landry/qud-french-translation/issues/new?template=erreur-traduction.yml) :
-  faute, contresens, tournure maladroite, texte resté en anglais ;
-- [**Bug du mod**](https://github.com/kev-landry/qud-french-translation/issues/new?template=bug.yml) :
-  texte cassé, variable affichée telle quelle (`=subject.the=`), plantage, affichage incorrect.
+Vous pouvez contribuer de deux façons : directement sur GitHub, sans rien
+installer, ou sous Linux, avec la vérification en jeu.
 
-Pensez à vérifier la [liste des signalements](https://github.com/kev-landry/qud-french-translation/issues)
-pour éviter les doublons.
+### Sur GitHub, sans rien installer
 
-Le plus utile : le **texte anglais d’origine** si vous le connaissez, le texte
-français actuel, votre proposition et une capture d’écran.
-
-## 2. Corriger directement sur GitHub (sans installer git)
-
-1. Ouvrez le fichier concerné dans `languages/lang-fr/` (voir le tableau ci-dessous).
-2. Cliquez sur l’icône ✏️ (*Edit this file*). Pour chercher dans les gros fichiers,
-   utilisez Ctrl+F, ou appuyez sur la touche `.` pour ouvrir l’éditeur complet
-   (github.dev).
+1. Cherchez quelques mots du texte avec la recherche du dépôt (*Search this
+   repository*), ou ouvrez le fichier dans `languages/lang-fr/` (voir
+   [Où trouver quoi](#où-trouver-quoi)).
+2. Cliquez sur ✏️ (*Edit this file*). Dans un gros fichier, la touche `.` ouvre
+   l’éditeur complet (github.dev), où Ctrl+F fonctionne.
 3. Modifiez **uniquement le texte français**.
-4. Cliquez sur *Commit changes…*, décrivez brièvement la correction, puis
-   *Propose changes* → *Create pull request*.
+4. *Commit changes…*, décrivez la correction, puis *Propose changes* et
+   *Create pull request*.
 
-GitHub crée automatiquement votre copie du projet et une *Pull Request* (PR).
-Une vérification automatique se lance, puis un mainteneur relit et fusionne.
+GitHub crée votre copie du projet et une *Pull Request* (PR). La vérification
+automatique se lance ; en cas d’échec, *Details* montre les lignes `NEW`, que la
+section [Les contrôles automatiques](#les-contrôles-automatiques) explique. Un
+mainteneur relit ensuite et fusionne.
 
-### Où trouver quoi ?
+L’apostrophe du projet est `’` et non `'` : copiez-la depuis cette page si votre
+clavier ne l’a pas. Si la vérification ne signale que des `P1` ou des `P2`, ce
+n’est pas grave : le mainteneur les corrige d’une commande avant de fusionner.
+
+### Sous Linux, avec la vérification en jeu
+
+Il vous faut Bash, Git, Python 3.11 ou plus récent, le SDK .NET 10, `rsync`, et le
+jeu sur la branche Steam `lang-experimental` (voir le [README](README.md)).
+Toutes les commandes se lancent depuis la racine du dépôt.
+
+```bash
+tools/dev.sh status                # le jeu est-il trouvé ? « n file(s) differ » : il n’a pas encore vos modifications
+tools/dev.sh find mark target      # où est ce texte ? (vos mots à la place de « mark target »)
+# … modifiez le fichier indiqué …
+tools/dev.sh typography --fix      # ' devient ’, espace avant ? ! : ;
+tools/dev.sh check                 # tout est-il correct ?
+tools/dev.sh install               # jeu fermé : copie le mod dans le jeu
+tools/dev.sh run                   # lance le jeu
+```
+
+Si `status` ne trouve pas le jeu, indiquez `QUD_DIR` (installation) et
+`QUD_DATA_DIR` (données utilisateur). Ne copiez jamais le dépôt entier dans le
+dossier `Mods` : `tools/dev.sh install` y place seulement les fichiers du mod.
+
+`tools/dev.sh find` cherche vos mots dans le français, dans l’anglais et dans le
+`Context`, sans tenir compte des majuscules, des accents, des apostrophes ni des
+couleurs. Dans une phrase, le nom d’une créature ou d’un objet et le verbe qui le
+suit viennent d’un jeton : la commande sait en écarter jusqu’à trois mots au début
+ou à la fin (« the snapjaw rolls on the ground » trouve `… on the ground!`), mais
+elle trouve mieux avec les mots fixes de la phrase. Les résultats exacts viennent en
+premier. Chacun donne le fichier, la ligne, le texte anglais et le texte français :
+
+```text
+languages/lang-fr/Strings.fr.xml:14  [translated]
+  where    Context="Tutorial BattleRemains inventory nudge"
+  English  You should view the tooltip before equipping the axe.
+  French   Consultez l’infobulle avant d’équiper la hache.
+```
+
+Pour un texte que personne n’a encore traduit, elle donne la ligne à ajouter :
+
+```text
+languages/lang-fr/Strings.fr.xml  [missing: no French entry]
+  where    Context="DrawABead Ability Name"
+  English  Mark Target
+  add      <string Context="DrawABead Ability Name" ID="Mark Target">Mark Target</string>
+```
+
+Collez cette ligne dans le fichier indiqué, avant `</strings>`, et remplacez le
+texte anglais placé entre les deux balises par votre traduction, en gardant ses
+jetons. Un même texte anglais sert souvent à plusieurs endroits du jeu : si la
+commande donne plusieurs lignes à ajouter, ajoutez-les toutes, chacune avec son
+`Context`. Si elle ne trouve rien, la phrase est peut-être assemblée par le code du
+jeu : voir les [règles de route](docs/route-rules.md).
+
+Dans les autres tables, un champ peut manquer en français (la description d’une
+capacité ajoutée par une mise à jour du jeu, par exemple). La commande le signale
+par `[missing: no French value in this table]`, avec le fichier et le chemin du
+champ. Recopiez alors l’élément depuis la table anglaise du même nom
+(`tools/dev.sh export` affiche son dossier), au même endroit de la table française
+et sans les marques `▶`, puis traduisez-le.
+
+### Quoi traduire en premier ?
+
+`tools/dev.sh todo` liste d’abord les textes qu’un joueur a réellement vus en
+anglais. Pour y ajouter ceux de votre partie : jeu fermé, `tools/dev.sh debug on` ;
+jouez ; puis `tools/dev.sh todo --record début de partie et combat`. La liste est
+dans `translations/todo/seen-in-game.jsonl` ; un texte en sort dès qu’il est traduit.
+
+## Où trouver quoi
+
+Tout est dans `languages/lang-fr/`.
 
 | Contenu en jeu | Fichier |
 |---|---|
@@ -41,136 +115,220 @@ Une vérification automatique se lance, puis un mainteneur relit et fusionne.
 | Livres | `Books.fr.xml` |
 | Créatures | `Creatures.fr.xml` |
 | Objets | `Items.fr.xml`, `Foods.fr.xml`, `Furniture.fr.xml` |
-| Mutations / compétences / pouvoirs | `Mutations.fr.xml`, `Skills.fr.xml`, `ActivatedAbilities.fr.xml` |
+| Mutations, compétences, pouvoirs | `Mutations.fr.xml`, `Skills.fr.xml`, `ActivatedAbilities.fr.xml` |
 | Quêtes | `Quests.fr.xml` |
 | Manuel du jeu | `Manual.fr.xml` |
-| Chroniques procédurales (histoire des sultans) | `HistorySpice.jsonc` |
+| Chroniques des sultans | `HistorySpice.jsonc` |
 | Factions | `Factions.fr.xml` |
 | Genre des noms, élisions (« le hibou », « l’homme ») | `GRAMMAR/genders.tsv`, `GRAMMAR/elision.tsv` |
 | Conjugaison, pluriels, féminins irréguliers | `GRAMMAR/verbs.tsv`, `GRAMMAR/english-verbs.tsv`, `GRAMMAR/plurals.tsv`, `GRAMMAR/adjectives.tsv` |
 
-Astuce : cherchez un morceau du texte que vous voyez en jeu avec la recherche
-GitHub (en haut à gauche, *Search this repository*).
+## Ce qui se traduit, ce qui ne se touche pas
 
-## Règles à respecter
-
-**Ne pas casser le jeu**
-
-- Ne modifiez **jamais** l’attribut `ID="..."` : c’est le texte anglais servant
-  de clé. Seul le texte entre les balises (ou l’attribut `Value`) se traduit.
-- Gardez **à l’identique** toutes les variables entre signes égal :
-  `=subject.the=`, `=level=`, `=object.name=`… Vous pouvez les déplacer dans
-  la phrase, pas les traduire ni les supprimer. Exception : le verbe des jetons
-  de verbe et le mot des jetons de pluriel s’écrivent en français
-  (`=subject.Does:vous manquer=`, `=n.pluralize:point=`), voir
-  [les jetons français](docs/french-tokens.md).
-- Gardez les codes couleur : `{{W|texte}}`, `&amp;C`, `&amp;y`, `^k`…
-  On traduit le texte à l’intérieur de `{{W|...}}`, pas la lettre.
-- Dans `Naming.fr.xml`, ne touchez pas aux fragments `prefix`, `infix` et
-  `postfix` : ce sont des syllabes pour générer des noms, pas des mots.
-- Ne modifiez pas `CODE/`, `ROUTES/` ni `tools/` sans en parler d’abord dans une Issue.
-  Les phrases que le jeu assemble dans son code (« You hit … for 3 damage! ») ne sont
-  dans aucune table : elles passent par les [règles de route](docs/route-rules.md).
-
-**Articles et genre des noms**
-
-Voir la [convention de nommage et la procédure de relecture par lot](docs/object-names.md).
-
-Le jeu ajoute lui-même l’article devant le nom d’un objet ou d’une créature :
-« la hache à main », « l’automate », « un fouilleur », « des fouilleurs ».
-
-- N’écrivez pas d’article dans un nom (`DisplayName`), et gardez tels quels les
-  jetons `=object.the.name=`, `=object.a.name=`, `=object.t=`…
-- Le genre d’un nom se déclare dans la table de l’objet, avec
-  `<xtagGrammar gender="f"/>` (`m` ou `f`). Les objets dérivés en héritent.
-  À défaut, le jeu cherche le premier mot du nom dans `GRAMMAR/genders.tsv`,
-  puis retient le masculin.
-- `GRAMMAR/elision.tsv` liste les exceptions à l’élision, surtout les mots à
-  « h » aspiré : « le hibou », « la hache », mais « l’homme ».
-- Après « de » ou « à », ajoutez `|de` ou `|au` au jeton, qui se charge de la
-  contraction : `=object.the.name|de=` donne « du fouilleur », « de la hache »,
-  « de l’automate », « des fouilleurs », « d’Agolgot » ; `=object.the.name|au=`
-  donne « au fouilleur », « à la hache », « aux fouilleurs ». Un seul des deux
-  par jeton. Après un article partitif, `|de` le remplace : « du sable » devient
-  « de sable ».
-- Un jeton qui donne un nom sans article (une direction : « nord », « ouest »)
-  le reçoit avec `|le`, élision comprise : `=dir.direction.expanded|le=` donne
-  « le nord », « l’ouest ». Suivi de `|au` ou `|de` : « au nord », « à l’ouest »,
-  « du nord », « de l’ouest ». Ne l’ajoutez pas au nom d’un objet, qui a déjà
-  son article.
-
-**Verbes, pluriels et possessifs**
-
-Voir [les jetons français](docs/french-tokens.md) : le jeton de verbe prend un
-infinitif français qu’il conjugue (`=subject.Does:se glisser=` donne « Le
-fouilleur se glisse », « Vous vous glissez »), `=subject.agree:étourdi=` accorde
-un adjectif, et un possessif seul précise la forme du nom qui suit
-(`=subject.its:f= main` donne « sa main »).
-
-**Cohérence**
-
-- Le joueur est **vouvoyé**.
-- Respectez la terminologie de `translations/glossary.json` (noms de factions,
-  de lieux, de mutations…). Pour changer un terme utilisé partout, ouvrez d’abord
-  une Issue pour en discuter : on le changera partout d’un coup.
-- Typographie du projet : apostrophe droite `'`, espace simple avant `? ! : ;`.
-
-**Qualité**
-
-- Pas de traduction automatique soumise sans relecture.
-- Une PR = un sujet (un dialogue, un livre, un lot de fautes dans un même fichier).
-  Les petites PR sont relues et fusionnées bien plus vite, et évitent les conflits.
-- Si vous pouvez, testez en jeu (branche Steam `lang-experimental`, voir le README).
-
-## Vérification automatique
-
-Chaque PR lance automatiquement `tools/dev.sh package` sous Linux. Cette commande
-exécute d’abord `tools/dev.sh check` pour vérifier notamment les fichiers XML et
-les jetons de traduction. En cas d’échec, cliquez sur *Details* pour voir l’erreur.
-
-Consultez le [guide d’empaquetage](docs/releasing.md) pour connaître la liste
-des fichiers du mod et savoir comment l’installer en local.
-
-### Vérifier une traduction sous Linux
-
-Depuis la racine du dépôt, avec Bash, Git, CPython 3.11 ou plus récent et le
-SDK .NET 10 (pour les tests de grammaire) :
-
-```bash
-tools/dev.sh check
+```xml
+<string Context="Door Open" ID="You open =subject.the.name=.">Vous ouvrez =subject.the.name=.</string>
 ```
 
-Le premier lancement télécharge l’export anglais de référence dans
-`.translation-cache/`. Le jeu n’est pas nécessaire. Corrigez les erreurs `NEW`.
-Si votre correction fait disparaître une erreur connue, retirez uniquement la
-ligne signalée `REMOVE FROM BASELINE` dans `tools/check-baseline.jsonl`.
+- **Se traduit** : le texte entre les balises, ou l’attribut `Value`. Dans les
+  autres fichiers, les attributs de texte : `DisplayName`, `Short`, `Description`…
+- **Ne se touche pas** : `ID="…"`, qui est le texte anglais et sert de clé, ainsi que
+  `Context`, `Name` et les autres identifiants.
+- **Les jetons**, entre deux signes égal, se recopient tels quels. Vous pouvez les
+  déplacer dans la phrase, pas les traduire ni les supprimer. Seules exceptions :
+  le verbe, le mot à accorder et les ajouts `|de`, `|au`, `|le` du
+  [tableau des jetons](#les-jetons).
+- **Les couleurs** se gardent : dans `{{W|texte}}`, on traduit le texte, pas la
+  lettre. Les codes `&amp;C` et `^k` restent tels quels.
+- Dans `Naming.fr.xml`, les fragments `prefix`, `infix` et `postfix` sont des
+  syllabes qui composent des noms, pas des mots.
+- `CODE/`, `ROUTES/` et `tools/` ne se modifient pas sans en parler d’abord.
 
-Pour tester en jeu, lancez `tools/dev.sh status` pour vérifier les chemins.
-Si nécessaire, définissez `QUD_DIR` (installation) et `QUD_DATA_DIR` (données
-utilisateur). Jeu fermé, lancez `tools/dev.sh install` (nécessite `rsync`),
-puis `tools/dev.sh run`. Ne copiez pas le dépôt entier dans `Mods`.
+## Les jetons
 
-Pour repérer les chaînes manquantes, activez `tools/dev.sh debug on` jeu fermé,
-jouez, puis lancez `tools/dev.sh misses`. La commande regroupe les occurrences
-par contexte et identifiant.
+Le jeu remplace un jeton par un nom, un verbe ou un nombre au moment d’afficher la
+phrase. En français, c’est lui qui choisit l’article, la contraction, la
+conjugaison et l’accord : écrivez le jeton, pas le résultat.
 
-Pour repérer les noms dont le genre n’est déclaré nulle part, jouez, puis lancez
-`tools/dev.sh gender-misses` : la commande liste les noms que le jeu a traités
-au masculin faute de donnée, classés par nombre d’objets distincts concernés.
-Regardez d’abord le nom affiché : s’il commence par un adjectif, une matière ou
-une préposition, c’est le nom qu’il faut corriger dans la table, pas le lexique.
+Dans ce tableau, « fouilleur » est un nom masculin, « hache » un nom féminin à
+« h » aspiré, « automate » un nom qui s’élide, « fouilleurs » un pluriel, « Mehmet »
+et « Iseppa » des noms propres, « joueur » la personne qui joue. Chaque résultat est
+calculé par les tests du projet avec les fonctions de grammaire du mod ; le jeton
+lui-même ne s’exécute qu’en jeu.
 
-Pour repérer les phrases que le jeu assemble dans son code et qui restent en
-anglais, jouez avec `tools/dev.sh debug on`, puis lancez `tools/dev.sh routes` :
-la commande liste les phrases réécrites par une règle et celles qui semblent
-encore anglaises, au format de `tests/routes.tsv`. `tools/dev.sh body-parts`
-liste les noms de parties du corps sans français. La marche à suivre est dans
-les [règles de route](docs/route-rules.md).
+<!-- token-examples:start -->
+| Besoin | Jeton | Résultat |
+|---|---|---|
+| Nom avec « le, la, l’, les » | `=subject.the.name=` | fouilleur → le fouilleur ; hache → la hache à main ; automate → l’automate ; fouilleurs → les fouilleurs ; Mehmet → Mehmet |
+|  | `=subject.The.name=` | hache → La hache à main |
+|  | `=subject.t=` | automate → l’automate |
+|  | `=subject.T=` | fouilleur → Le fouilleur |
+| Nom avec « un, une, des » | `=subject.a.name=` | fouilleur → un fouilleur ; hache → une hache à main ; automate → un automate ; fouilleurs → des fouilleurs |
+| Nom après « de » : du, de la, de l’, des, d’ | `=subject.the.name\|de=` | fouilleur → du fouilleur ; hache → de la hache à main ; automate → de l’automate ; fouilleurs → des fouilleurs ; Mehmet → de Mehmet ; Iseppa → d’Iseppa |
+| Nom après « à » : au, à la, à l’, aux | `=subject.the.name\|au=` | fouilleur → au fouilleur ; hache → à la hache à main ; automate → à l’automate ; fouilleurs → aux fouilleurs ; Mehmet → à Mehmet |
+| Article d’un mot que le jeu donne seul (une direction) | `=dir.direction.expanded\|le=` | « nord » → le nord ; « ouest » → l’ouest |
+|  | `=dir.direction.expanded\|le\|au=` | « nord » → au nord ; « ouest » → à l’ouest |
+|  | `=dir.direction.expanded\|le\|de=` | « nord » → du nord ; « ouest » → de l’ouest |
+| Sujet et verbe conjugué | `=subject.Does:glisser=` | fouilleur → Le fouilleur glisse ; fouilleurs → Les fouilleurs glissent ; joueur → Vous glissez |
+| Verbe pronominal | `=subject.Does:se glisser=` | hache → La hache à main se glisse ; joueur → Vous vous glissez |
+| Verbe avec un pronom complément | `=subject.Does:vous manquer=` | fouilleur → Le fouilleur vous manque ; fouilleurs → Les fouilleurs vous manquent |
+| Verbe à la forme négative | `=subject.Does:ne pas pouvoir=` | automate → L’automate ne peut pas ; joueur → Vous ne pouvez pas |
+| Verbe suivi d’un adverbe | `=subject.Does:cliquer:adverb:simplement=` | Mehmet → Mehmet clique simplement |
+|  | `=subject.Doesly:simplement:cliquer=` | Mehmet → Mehmet clique simplement |
+| Verbe seul, sans le sujet | `=subject.verb:frapper=` | fouilleur → frappe ; fouilleurs → frappent ; joueur → frappez |
+| Pronom sujet et verbe | `=subject.it.does:frémir=` | Mehmet → il frémit ; Iseppa → elle frémit ; joueur → vous frémissez |
+| « Être » et « avoir » | `=subject.is=` | fouilleur → est ; fouilleurs → sont ; joueur → êtes |
+|  | `=subject.Itis=` | Iseppa → Elle est |
+|  | `=subject.Ithas=` | Mehmet → Il a ; joueur → Vous avez |
+| Adjectif ou participe accordé avec le sujet | `=subject.agree:étourdi=` | fouilleur → étourdi ; hache → étourdie ; fouilleurs → étourdis |
+|  | `=subject.agree:couvert de sang=` | Iseppa → couverte de sang |
+| Mot au pluriel selon un nombre | `=n.pluralize:point=` | 0 → point ; 1 → point ; 3 → points |
+|  | `=n.pluralize:œil:yeux=` | 2 → yeux |
+| Nombre suivi du mot accordé | `=n.things:tour=` | 0 → 0 tour ; 1 → 1 tour ; 3 → 3 tours |
+| Nombre en lettres suivi du mot accordé | `=n.cardinal.things:portion=` | 1 → une portion ; 3 → trois portions |
+| Texte choisi selon un nombre (pluriel d’abord) | `=n.isplural:sont:est=` | 1 → est ; 3 → sont |
+| Texte choisi selon le sujet (pluriel d’abord) | `=subject.ifPlural:ils n’ont rien:il n’a rien=` | fouilleur → il n’a rien ; fouilleurs → ils n’ont rien |
+| Nom ou groupe de mots mis au pluriel | `=value\|pluralize=` | « hache à main en acier » → haches à main en acier ; « cristal hexagonal » → cristaux hexagonaux ; « lance-flammes » → lance-flammes |
+| Possessif accordé avec un objet du jeton | `=subject.its.item#item=` | fouilleur + dague → sa dague ; fouilleur + épée → son épée ; fouilleur + gants → ses gants ; fouilleurs + dague → leur dague ; joueur + gants → vos gants |
+| Possessif devant un nom masculin, ou féminin commençant par une voyelle | `=subject.its:m=` | fouilleur → son ; fouilleurs → leur ; joueur → votre |
+| Possessif devant un nom féminin | `=subject.its:f=` | fouilleur → sa ; fouilleurs → leur |
+| Possessif devant un nom pluriel | `=subject.its:pl=` | fouilleur → ses ; fouilleurs → leurs ; joueur → vos |
+<!-- token-examples:end -->
 
-Après une modification du code C# de `CODE/`, `tools/dev.sh smoke` le compile
-avec les bibliothèques du jeu installé, sans lancer le jeu. En jeu, le souhait
-`frgrammar` fait passer de vrais objets par les articles, les contractions et la
-forme possédée ; le détail est dans `tools/dev.sh log`.
-`tools/dev.sh help` liste les autres commandes.
+À savoir :
 
-Pour les mises à jour du jeu, consultez la [procédure de recalage des tables](docs/updating-to-a-new-game-version.md).
+- Le mot avant le point (`subject`, `object`, `n`…) désigne ce dont on parle ; il
+  vient du texte anglais et ne change pas.
+- Pour un nom, un sujet suivi de son verbe ou un possessif, une majuscule au nom
+  du jeton en met une au résultat : `=subject.The.name=`, `=subject.Does:glisser=`.
+  Les autres jetons n’ont pas de forme à majuscule.
+- Le verbe d’un jeton s’écrit à l’infinitif, en français. Les verbes réguliers
+  (en -er, en -ir comme « finir », en -dre comme « attendre ») sont conjugués sans
+  rien ajouter ; un verbe irrégulier s’ajoute dans
+  `languages/lang-fr/GRAMMAR/verbs.tsv` s’il n’y est pas, ni lui ni sa terminaison
+  (« venir » couvre « devenir »). `tools/dev.sh check` échoue pour un verbe qu’il ne
+  sait pas conjuguer du tout ; il ne voit pas un verbe irrégulier en -ir conjugué à
+  tort comme « finir ».
+- Le résultat d’un jeton ne se voit qu’en jeu. Hors du jeu, `check` vérifie que les
+  jetons sont ceux de l’anglais ; le tableau ci-dessus montre ce que chaque forme
+  donne.
+- Un seul ajout `|de` ou `|au` par jeton. N’ajoutez pas `|le` au nom d’un objet, qui
+  a déjà son article.
+- Un possessif seul ne connaît pas le nom qui le suit : dites-le-lui avec `:m`,
+  `:f` ou `:pl`, comme dans `=subject.its:f=` suivi de « main ».
+
+La [référence des jetons français](docs/french-tokens.md) décrit les cas plus rares.
+
+## Le style
+
+**Le registre**
+
+- L’interface et la narration **vouvoient** la personne qui joue : « Vous ouvrez
+  la porte », « Voulez-vous vraiment quitter ? ».
+- Un personnage a **une voix**, et la garde d’une réplique à l’autre : il vouvoie
+  par défaut ; s’il tutoie, c’est parce que l’anglais est familier, et il tutoie
+  alors partout. Gardez ce qui fait sa couleur : archaïsmes, tics de langage,
+  phrases hachées, parler d’un automate ou d’un prêcheur.
+- Un nom de capacité, un bouton ou un titre prend une majuscule au premier mot
+  seulement : « Marquer la cible », pas « Marquer La Cible ».
+- Pas de traduction automatique proposée sans relecture.
+
+**La typographie**
+
+- L’apostrophe est l’apostrophe typographique `’`, dans tout texte affiché :
+  « l’eau », « d’Ezra », « aujourd’hui ». L’apostrophe droite `'` ne reste que là où
+  on ne traduit pas : les `ID`, les jetons, les identifiants.
+- Une espace simple avant `?`, `!`, `:` et `;` ; aucune avant la virgule et le point.
+- `tools/dev.sh typography --fix` applique ces deux règles à votre place, sans
+  toucher aux `ID`, aux jetons ni aux couleurs. Seule exception : dans un jeton qui
+  choisit entre deux textes (`=subject.ifPlural:ils n’ont rien:il n’a rien=`), ces
+  textes sont affichés tels quels, et leur apostrophe est corrigée aussi.
+- Un mot que le joueur doit taper pour confirmer (quitter, abandonner, ouvrir
+  l’arche) s’écrit en majuscules, sans accent ni apostrophe : le jeu compare ce
+  qui est tapé à ce mot.
+
+**Les noms d’objets et de créatures**
+
+- Le nom commence par le nom commun, sans article et en minuscules : « hache à
+  main », pas « La Hache à main ». Le jeu ajoute l’article.
+- Le genre se déclare dans la table, avec `<xtagGrammar gender="f"/>` (`m` ou `f`).
+  Les objets dérivés en héritent.
+- `GRAMMAR/elision.tsv` liste les mots qui ne s’élident pas : « le hibou », « la
+  hache ».
+- La [convention de nommage](docs/object-names.md) donne les cas particuliers.
+
+**Le glossaire**
+
+- `translations/glossary.json` fixe la traduction des termes du jeu (`terminology` :
+  factions, lieux, mutations, attributs) et la liste des noms propres qui restent
+  tels quels (`protected_terms` : Qud, Joppa, Resheph…).
+- Pour changer un terme, proposez-le d’abord : il se change partout à la fois.
+
+**La taille d’une proposition**
+
+Une PR, un sujet : un dialogue, un livre, un lot de fautes dans un même fichier.
+Les petites PR sont relues plus vite et évitent les conflits.
+
+## Les contrôles automatiques
+
+`tools/dev.sh check` vérifie le mod sans lancer le jeu ; chaque PR le lance aussi.
+Au premier lancement, il télécharge les textes anglais de référence dans
+`.translation-cache/`. Il affiche les défauts ligne par ligne :
+
+- `NEW` : un défaut que votre modification ajoute. **Corrigez-le.**
+- `REMOVE FROM BASELINE` : un défaut connu que vous venez de corriger. Retirez la
+  ligne indiquée de `tools/check-baseline.jsonl`.
+
+`tools/check-baseline.jsonl` est la liste des défauts déjà connus, à corriger un
+jour. On n’y ajoute jamais une ligne pour faire passer une vérification.
+
+Tout va bien quand la dernière ligne annonce `0 new`, par exemple
+`Findings: 99 total, 0 new, 0 resolved.` : les 99 sont les défauts déjà connus, que
+la liste par code détaille juste au-dessus.
+
+| Code | Ce que le contrôle a trouvé | Que faire |
+|---|---|---|
+| `T1` | Les jetons du français ne sont pas ceux de l’anglais | Recopiez les jetons de l’`ID` ; seuls changent le verbe, le mot à accorder et `\|de`, `\|au`, `\|le` |
+| `T2` | Le texte entre deux jetons collés a changé | Laissez les deux jetons collés, comme dans l’`ID` |
+| `B1` | `true` ou `false` a été traduit | Remettez la valeur anglaise |
+| `K1`, `E1` | Un identifiant ou une valeur technique a été modifié | Remettez la valeur anglaise |
+| `M1` | Une couleur `{{…}}` n’est pas refermée | Comptez les `{{` et les `}}` |
+| `N1` | Les sauts de ligne de l’anglais ont disparu | Remettez-les aux mêmes endroits |
+| `A1` à `A4` | Un nom contient un article, une majuscule ou une couleur à vérifier | Suivez la [convention de nommage](docs/object-names.md) |
+| `A5` | Une décision de `tools/reviewed-names.tsv` ne correspond plus au nom | Mettez la ligne à jour ou retirez-la |
+| `G1`, `G2` | Le genre d’un nom manque ou est mal écrit | `<xtagGrammar gender="m"/>` ou `"f"` |
+| `P1` | Une apostrophe droite `'` dans un texte affiché | `tools/dev.sh typography --fix` |
+| `P2` | Pas d’espace avant `?`, `!`, `:` ou `;` | `tools/dev.sh typography --fix` |
+| `L1` | Un terme du glossaire n’est pas traduit comme le glossaire le dit | Employez le terme du glossaire |
+| `L2` | Un nom propre protégé a été traduit ou mal recopié | Recopiez-le tel quel |
+| `R1`, `S1` | Une règle de route est invalide | Voir les [règles de route](docs/route-rules.md) |
+
+Un contrôle peut se tromper : un nom propre qui garde sa majuscule, un terme anglais
+employé dans un autre sens. L’exception s’écrit alors avec sa raison, dans
+`tools/reviewed-names.tsv` pour un nom et dans `terminology_ignores` du glossaire
+pour un terme, jamais dans `tools/check-baseline.jsonl`.
+
+`check` lance aussi les tests du projet. Ceux de la typographie rejouent la
+correction sur les tables et vérifient qu’elle ne modifie ni un `ID`, ni un jeton
+tel que le jeu le lit, ni une couleur ; ceux des jetons calculent chaque résultat
+du tableau ci-dessus.
+
+## Signaler un problème
+
+Les signalements (*Issues*) sont désactivés pour le moment. D’ici là, proposez la
+correction par une PR, même incomplète, en décrivant ce que vous avez vu : le texte
+anglais d’origine si vous le connaissez, le texte français actuel, votre proposition
+et une capture d’écran.
+
+## Pour aller plus loin
+
+- `tools/dev.sh help` liste toutes les commandes.
+- `tools/dev.sh misses` liste les textes que le jeu n’a pas trouvés, après
+  `tools/dev.sh debug on` ; `tools/dev.sh gender-misses`, les noms dont le genre n’est
+  déclaré nulle part ; `tools/dev.sh routes`, les phrases assemblées par le code du
+  jeu ; `tools/dev.sh log`, ce que le jeu a écrit à propos du mod.
+- [Jetons français](docs/french-tokens.md), [noms d’objets](docs/object-names.md),
+  [règles de route](docs/route-rules.md), [empaquetage](docs/releasing.md),
+  [mise à jour du jeu](docs/updating-to-a-new-game-version.md).
+- Après une modification de `CODE/`, `tools/dev.sh smoke` compile le code avec les
+  bibliothèques du jeu ; en jeu, le souhait `frgrammar` vérifie les articles et les
+  contractions sur de vrais objets.

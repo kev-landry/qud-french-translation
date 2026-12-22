@@ -33,7 +33,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ArspliceHyphaeSpawner" Load="Merge">
-    <part Name="Render" DisplayName="hyphes de l'arsplice"/>
+    <part Name="Render" DisplayName="hyphes de l’arsplice"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PistonPressController" Load="Merge">
@@ -42,7 +42,7 @@
   </object>
   <object Name="PistonPressElement" Load="Merge">
     <part Name="Render" DisplayName="presse à machine"/>
-    <part Name="Description" Short="La lumière scintille sur les petites égratignures déchirées dans la surface chromée du tube, d'où le métal a brisé l'os en une soumission râpée."/>
+    <part Name="Description" Short="La lumière scintille sur les petites égratignures déchirées dans la surface chromée du tube, d’où le métal a brisé l’os en une soumission râpée."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="DummyTinkerScreenObject" Load="Merge">

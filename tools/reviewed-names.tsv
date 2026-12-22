@@ -1,7 +1,7 @@
 # Rule	Blueprint	DisplayName	Reason
-A3	Across1	{{W|À travers Moghra'yi, Vol. I: Les Sunderlies}}	Book title.
-A3	Across2	{{W|À travers Moghra'yi, Vol. II: Athenreach}}	Book title.
-A3	Across3	{{W|À travers Moghra'yi, Vol. III: Oth, la ville libre}}	Book title.
+A3	Across1	{{W|À travers Moghra’yi, Vol. I : Les Sunderlies}}	Book title.
+A3	Across2	{{W|À travers Moghra’yi, Vol. II : Athenreach}}	Book title.
+A3	Across3	{{W|À travers Moghra’yi, Vol. III : Oth, la ville libre}}	Book title.
 A3	Agolgot	Agolgot	Proper name inherited from BaseNephal.
 A2	Antimatter Cell	{{c|cellule}} à {{K|antimatière}}	Head noun cellule precedes the separately styled complement.
 A3	AphorismsAboutBirds	{{W|Aphorismes sur les oiseaux}}	Book title.
@@ -16,7 +16,7 @@ A2	Congealed Hulk Honey	{{w|miel}} de {{G|colosse}} figé	Head noun miel precede
 A2	Congealed Love	{{love|amour}} figé	Head noun amour precedes the separately styled complement.
 A2	Congealed Rubbergum	{{rubbergum|rubbergum}} figé	Head noun rubbergum precedes the separately styled complement.
 A2	Congealed Salve	{{Y|onguent}} figé	Head noun onguent precedes the separately styled complement.
-A2	Congealed Shade Oil	{{shade|huile d'ombre}} figée	Head noun huile precedes the separately styled complement.
+A2	Congealed Shade Oil	{{shade|huile d’ombre}} figée	Head noun huile precedes the separately styled complement.
 A2	Congealed Skulk	{{skulk|skulk}} figé	Head noun skulk precedes the separately styled complement.
 A3	Corpus	{{W|Corps des chou-chous}}	Book title.
 A3	CouncilAtGammaRock	{{W|Conseil à Gamma Rock}}	Book title.
@@ -53,7 +53,7 @@ A2	Luminous Mote	{{W-Y-y-K sequence|particule}} {{W|lumineuse}}	Head noun partic
 A3	Lurking Beth	Beth embusquée	Named creature.
 A3	MerchantAdvertisement	{{W|Publicité}}	Book title.
 A3	MimicandMadpole	{{W|Mimic et le Poussoir}}	Book title.
-A3	ModuloMoonStair	{{W|Modulo Escalier de la Lune et l'arbre de vie}}	Book title.
+A3	ModuloMoonStair	{{W|Modulo Escalier de la Lune et l’arbre de vie}}	Book title.
 A2	MumblesInfection	{{R|infection}} {{M|à}} {{R|marmonnements}}	Head noun infection precedes the separately styled complement.
 A2	MurmurMask	{{Y-y-y-Y sequence|masque}} du {{K-C-K sequence|murmure}}	Head noun masque precedes the separately styled complement.
 A3	MurmursPrayer	{{W|Prière des murmureurs}}	Book title.
@@ -68,7 +68,7 @@ A2	Quilted Shawl	{{C-c sequence|châle}} {{W-w sequence|matelassé}}	Head noun c
 A3	Rermadon	Rermadon	Proper name inherited from BaseNephal.
 A2	Rocket Skates	{{K|patins}} à {{rocket|fusée}}	Head noun patins precedes the separately styled complement.
 A3	Sheyd	Sheyed	Named creature.
-A3	Shugruith	Shug'ruith	Proper name inherited from BaseNephal.
+A3	Shugruith	Shug’ruith	Proper name inherited from BaseNephal.
 A2	SkybearJetpack	{{R-r-w-W-Y-y sequence|flume-volant}} de {{b-B-C-c sequence|l’Ours du ciel}}	Head noun flume-volant precedes the separately styled complement.
 A2	Solar Cell	{{c|cellule}} {{W|solaire}}	Head noun cellule precedes the separately styled complement.
 A2	Solar Pumping Station	{{c|station de pompage}} {{W|solaire}}	Head noun station precedes the separately styled complement.
@@ -77,8 +77,8 @@ A3	TauNoLonger	{{M|Tau-No-Longer}}	Proper name inherited from BaseTau.
 A3	TauWanderer	{{M|Tau errant}}	Proper name inherited from BaseTau.
 A2	Telemetric Visor	{{C|visière}} {{telemetric|télémétrique}}	Head noun visière precedes the separately styled complement.
 A3	TerrainBrightsheol	Brightsheol	Named location or landmark.
-A3	TerrainObservationLune	Lune d'observation	Named location or landmark.
-A3	TerrainObservationLune R	Lune d'observation	Named location or landmark.
+A3	TerrainObservationLune	Lune d’observation	Named location or landmark.
+A3	TerrainObservationLune R	Lune d’observation	Named location or landmark.
 A3	TerrainTzimtzlum	Tzimtzlum	Named location or landmark.
 A2	Thermoelectric Cell	{{c|cellule}} {{R|thermoélectrique}}	Head noun cellule precedes the separately styled complement.
 A2	Vaam's Lens	{{C-c-K-K sequence|lentille}} de {{K-K-K-K-c-C-Y sequence|Vaam}}	Head noun lentille precedes the separately styled complement.
@@ -94,9 +94,9 @@ A1	factions/faction[Name=Chiliad Mamon]#1/@DisplayName	Les petits-enfants de Mam
 A1	factions/faction[Name=Cocci]#1/@DisplayName	les cocci	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Crabs]#1/@DisplayName	les crabes	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Crystal]#1/@DisplayName	des choses de cristal qui brillent	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Daughters]#1/@DisplayName	Les filles de l'exil	Faction name: the article stays until the Faction FormattedName templates are translated.
+A1	factions/faction[Name=Daughters]#1/@DisplayName	Les filles de l’exil	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Dogs]#1/@DisplayName	les chiens	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Ezra]#1/@DisplayName	les villageois d'Ezra	Faction name: the article stays until the Faction FormattedName templates are translated.
+A1	factions/faction[Name=Ezra]#1/@DisplayName	les villageois d’Ezra	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Farmers]#1/@DisplayName	La Guilde des agriculteurs	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Frogs]#1/@DisplayName	les grenouilles	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Gyre Wights]#1/@DisplayName	Les Wights de Gyre	Faction name: the article stays until the Faction FormattedName templates are translated.
@@ -109,7 +109,7 @@ A1	factions/faction[Name=Mamon]#1/@DisplayName	Les enfants de Mammon	Faction nam
 A1	factions/faction[Name=Merchants]#1/@DisplayName	Le syndicat des marchands	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Methanogens]#1/@DisplayName	les méthanogènes	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Pariahs]#1/@DisplayName	les parias	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Resheph]#1/@DisplayName	Le culte de l'Agneau enroulé	Faction name: the article stays until the Faction FormattedName templates are translated.
+A1	factions/faction[Name=Resheph]#1/@DisplayName	Le culte de l’Agneau enroulé	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Rusts]#1/@DisplayName	les rouillons	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Slimes]#1/@DisplayName	les éclats	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	factions/faction[Name=Smuts]#1/@DisplayName	les éclats	Faction name: the article stays until the Faction FormattedName templates are translated.

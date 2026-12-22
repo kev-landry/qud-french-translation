@@ -47,6 +47,10 @@ KEYS = {
 for family in ("activatedabilities", "templates", "mutations"):
     KEYS[family].update(stat=("Name",), statline=("Name",), switch=("Name",), case=("Value",))
 
+# Part attributes read as dictionary keys / enum names by the engine (2.0.212.33),
+# although the export marks them as translatable.
+ENGINE_LOOKUPS = re.compile(r"part\[Name=ArmsOnEquip\]#\d+/@(BaseHands|BaseHand|BaseArm|Category)$")
+
 
 def indexed_nodes(root):
     """Keep the actual parent and track whether a path is safe for deletion.

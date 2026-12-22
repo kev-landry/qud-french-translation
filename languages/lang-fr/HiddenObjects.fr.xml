@@ -2,15 +2,15 @@
 <objects Lang="fr" Encoding="utf-8" ExcludeFromCorpusGeneration="true">
   <object Name="Ehalcodon" Load="Merge">
     <part Name="Render" DisplayName="{{M|Ehalcodon}}"/>
-    <part Name="Description" Short="Une créature d'immensité monte sur la ligne oculaire supérieure et rayonne la lumière divine. Des rongeurs poussiérés par le spindle supportent une forme de créature dessinée comme étant par le rayonnement de fond sensible de ce plan, et des ailes larges et bandées sont tendues pour s'élever sur les vents stellaires. =pronouns.possessive= La peau de verre est réfractée au méta-spéctrum de l'impossibilité et se déverse hors du corps en spirales de cornu."/>
-    <part Name="Honorifics" Ordinary="{{M|Formée d'étoiles}}"/>
+    <part Name="Description" Short="Une créature d’immensité monte sur la ligne oculaire supérieure et rayonne la lumière divine. Des rongeurs poussiérés par le spindle supportent une forme de créature dessinée comme étant par le rayonnement de fond sensible de ce plan, et des ailes larges et bandées sont tendues pour s’élever sur les vents stellaires. =pronouns.possessive= La peau de verre est réfractée au méta-spéctrum de l’impossibilité et se déverse hors du corps en spirales de cornu."/>
+    <part Name="Honorifics" Ordinary="{{M|Formée d’étoiles}}"/>
     <tag Name="PronounSet" Value="qe/qem/qyr"/>
     <part Name="BlowAwayGas" Message="=subject.T= =verb:frapper= =subject.possessive= ailes cerclées et dissipe le =gas= !"/>
-    <part Name="TimeCubeProtection" Message="=subject.T= =verb:entrer= Un cocon de l'espace-temps !"/>
+    <part Name="TimeCubeProtection" Message="=subject.T= =verb:entrer= Un cocon de l’espace-temps !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nephal_Starhoof" Load="Merge">
-    <part Name="Render" DisplayName="étoile de l'empreinte"/>
+    <part Name="Render" DisplayName="étoile de l’empreinte"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Prism Girshling" Load="Merge">
@@ -23,12 +23,12 @@
   </object>
   <object Name="LightCircleEhalcodon" Load="Merge">
     <part Name="Render" DisplayName="cercle de lumière dans l’accord d’{{ehalcodon|Ehalcodon}}"/>
-    <part Name="Description" Short="Des minarets d'étourdissement éjectés de la roue du proto-univers autour d'un point zéro et se flétrissent dans l'iridescence d'un Dieu non déterministe."/>
+    <part Name="Description" Short="Des minarets d’étourdissement éjectés de la roue du proto-univers autour d’un point zéro et se flétrissent dans l’iridescence d’un Dieu non déterministe."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseEaterGreatMachineShrine" Load="Merge">
     <part Name="Render" DisplayName="sanctuaire de la Grande Machine"/>
-    <part Name="Description" Short="Les dévoreurs de marbre s'agenouillent en harmonie avec la Grande Machine, tirant des leviers et des hydrants pour être dirigés et dirigés par la Volonté Computée."/>
+    <part Name="Description" Short="Les dévoreurs de marbre s’agenouillent en harmonie avec la Grande Machine, tirant des leviers et des hydrants pour être dirigés et dirigés par la Volonté Computée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Globe" Load="Merge">
@@ -43,7 +43,7 @@
   </object>
   <object Name="Spindle Ribbon" Load="Merge">
     <part Name="Render" DisplayName="bande à graphène"/>
-    <part Name="Description" Short="Un ruban à bulles de motes de carbone tourné jusqu'à l'épaisseur de peignes de papier contre ses mécanismes d'ancrage et disparaît vers le ciel à un rien taillé."/>
+    <part Name="Description" Short="Un ruban à bulles de motes de carbone tourné jusqu’à l’épaisseur de peignes de papier contre ses mécanismes d’ancrage et disparaît vers le ciel à un rien taillé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Left Spindle Ribbon" Load="Merge">
@@ -56,7 +56,7 @@
   </object>
   <object Name="Spindle Ribbon Top" Load="Merge">
     <part Name="Render" DisplayName="bande à graphène"/>
-    <part Name="Description" Short="Un ruban à bulles de motes de carbone tourné jusqu'à l'épaisseur de peignes de papier contre ses mécanismes d'ancrage et disparaît vers le ciel à un rien taillé."/>
+    <part Name="Description" Short="Un ruban à bulles de motes de carbone tourné jusqu’à l’épaisseur de peignes de papier contre ses mécanismes d’ancrage et disparaît vers le ciel à un rien taillé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Left Spindle Ribbon Top" Load="Merge">
@@ -72,7 +72,7 @@
   </object>
   <object Name="TerrainCosmos" Load="Merge">
     <part Name="Render" DisplayName="cosmos en bijoux"/>
-    <part Name="Description" Short="La frustum de la vue se remplit d'une mosaïque arc-en-ciel de bougies stellaires, adoucies par les îles de poussière sur leurs immenses dégâts, et qui clignotent des yeux dans le mouvement des fusils."/>
+    <part Name="Description" Short="La frustum de la vue se remplit d’une mosaïque arc-en-ciel de bougies stellaires, adoucies par les îles de poussière sur leurs immenses dégâts, et qui clignotent des yeux dans le mouvement des fusils."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainWorld" Load="Merge">
@@ -82,29 +82,29 @@
   </object>
   <object Name="TerrainHalo" Load="Merge">
     <part Name="Render" DisplayName="halo atmosphérique"/>
-    <part Name="Description" Short="Une aura de fuzz aérien tourbillonne au-dessus du marbre, se découlant et se dissolvant en des saisons sans fin, les vents de mer brûlant se refroidissant en brise zéphique, séquencant les rythmes de vie d'un monde respirant."/>
+    <part Name="Description" Short="Une aura de fuzz aérien tourbillonne au-dessus du marbre, se découlant et se dissolvant en des saisons sans fin, les vents de mer brûlant se refroidissant en brise zéphique, séquencant les rythmes de vie d’un monde respirant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainExtrasolarFungi" Load="Merge">
     <part Name="Render" DisplayName="champignons extra-solaris"/>
-    <part Name="Description" Short="Des corps fruitiers gigantesques de couleurs extraordinaires et riches s'attachent aux fourches d'éponge et aux spores de la bouffée."/>
+    <part Name="Description" Short="Des corps fruitiers gigantesques de couleurs extraordinaires et riches s’attachent aux fourches d’éponge et aux spores de la bouffée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSolarRibbon" Load="Merge">
     <part Name="Render" DisplayName="ruban solaire"/>
-    <part Name="Description" Short="Les superélipses de conducteurs plats et ensoleillés sont constituées d'une bande tressée qui est courbée pour mieux capturer la lumière du soleil et son écoulement réfléchi."/>
+    <part Name="Description" Short="Les superélipses de conducteurs plats et ensoleillés sont constituées d’une bande tressée qui est courbée pour mieux capturer la lumière du soleil et son écoulement réfléchi."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSpindleTether" Load="Merge">
     <part Name="Render" DisplayName="amarre du Spindle"/>
-    <part Name="Description" Short="Une bande d'agate bouillonnante se penche vers le nord et plonge dans le puits de nuages, se flétrissant avec une étagère de masse de terre en bas."/>
+    <part Name="Description" Short="Une bande d’agate bouillonnante se penche vers le nord et plonge dans le puits de nuages, se flétrissant avec une étagère de masse de terre en bas."/>
     <xtagGrammar Proper="true" gender="f"/>
     <tag Name="IndefiniteArticle" Value="l’"/>
     <tag Name="DefiniteArticle" Value="l’"/>
   </object>
   <object Name="TerrainSkyBridge" Load="Merge">
     <part Name="Render" DisplayName="pont sud"/>
-    <part Name="Description" Short="Dans l'ombre sombre d'un tunnel sous-stratum, un pont sud traversant l'empyrean émerge, sous-éclairé par les océans rayonnants de soleil."/>
+    <part Name="Description" Short="Dans l’ombre sombre d’un tunnel sous-stratum, un pont sud traversant l’empyrean émerge, sous-éclairé par les océans rayonnants de soleil."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSurfaceStratum" Load="Merge">
@@ -114,7 +114,7 @@
   </object>
   <object Name="TerrainSuperStratum" Load="Merge">
     <part Name="Render" DisplayName="superstrate"/>
-    <part Name="Description" Short="Le composite carré et fibreux s'élève vers le nord au-dessus du Sheva et offre une vue angulaire de la haute table aux étagères inférieures."/>
+    <part Name="Description" Short="Le composite carré et fibreux s’élève vers le nord au-dessus du Sheva et offre une vue angulaire de la haute table aux étagères inférieures."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainUnderstratum" Load="Merge">
@@ -129,7 +129,7 @@
   </object>
   <object Name="TerrainUnderhorn" Load="Merge">
     <part Name="Render" DisplayName="sous-corne"/>
-    <part Name="Description" Short="L'argent hyperconducteur sous-tend les couches basses, semblables à des chauves-souris, et les faisceaux signalent les éclats de terre."/>
+    <part Name="Description" Short="L’argent hyperconducteur sous-tend les couches basses, semblables à des chauves-souris, et les faisceaux signalent les éclats de terre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainMoverRail" Load="Merge">
@@ -139,24 +139,24 @@
   </object>
   <object Name="TerrainMoverStop" Load="Merge">
     <part Name="Render" DisplayName="butée de convoyeur"/>
-    <part Name="Description" Short="Le diamant à verrouillage obtient un verrou magnétique avec les jambes d'un palaquin de mouvement et conclut le rituel de la marche."/>
+    <part Name="Description" Short="Le diamant à verrouillage obtient un verrou magnétique avec les jambes d’un palaquin de mouvement et conclut le rituel de la marche."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainMoverStopRuined" Load="Merge">
     <part Name="Render" DisplayName="arrêt de déménagement détruit"/>
-    <part Name="Description" Short="Les serrures sont ouvertes et la charge magnétique coule à l'extérieur; la capture des moteurs n'est plus possible."/>
+    <part Name="Description" Short="Les serrures sont ouvertes et la charge magnétique coule à l’extérieur ; la capture des moteurs n’est plus possible."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainArrivarium" Load="Merge">
     <part Name="Render" DisplayName="Arrivarium"/>
-    <part Name="Description" Short="La longueur Sheva-wise du fil de la spindle est coincée dans les mécanismes de verrouillage de la chambre d'arrivée."/>
+    <part Name="Description" Short="La longueur Sheva-wise du fil de la spindle est coincée dans les mécanismes de verrouillage de la chambre d’arrivée."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="l’"/>
     <tag Name="DefiniteArticle" Value="l’"/>
   </object>
   <object Name="TerrainEarthGate" Load="Merge">
     <part Name="Render" DisplayName="Porte de la Terre"/>
-    <part Name="Description" Short="Un arc et une porte à épaules réifient le flux d'arbre et de sable terrestre à l'étoile et vice versa. Dans l'orchard de passage, au pied de la porte elle-même, de grands blocs de schiste ancestral entourent les vaisseaux de cérémonie."/>
+    <part Name="Description" Short="Un arc et une porte à épaules réifient le flux d’arbre et de sable terrestre à l’étoile et vice versa. Dans l’orchard de passage, au pied de la porte elle-même, de grands blocs de schiste ancestral entourent les vaisseaux de cérémonie."/>
     <xtagGrammar Proper="true" gender="f"/>
     <tag Name="IndefiniteArticle" Value="la"/>
     <tag Name="DefiniteArticle" Value="la"/>
@@ -164,7 +164,7 @@
   <object Name="TerrainEarthGateFlank" Load="Merge">
     <part Name="Render" DisplayName="Porte de la Terre"/>
     <xtagGrammar Proper="true" gender="f"/>
-    <part Name="Description" Short="Un arc et une porte à épaules réifient le flux d'arbre et de sable terrestre à l'étoile et vice versa. Dans l'orchard de passage, au pied de la porte elle-même, de grands blocs de schiste ancestral entourent les vaisseaux de cérémonie."/>
+    <part Name="Description" Short="Un arc et une porte à épaules réifient le flux d’arbre et de sable terrestre à l’étoile et vice versa. Dans l’orchard de passage, au pied de la porte elle-même, de grands blocs de schiste ancestral entourent les vaisseaux de cérémonie."/>
     <tag Name="IndefiniteArticle" Value="la"/>
     <tag Name="DefiniteArticle" Value="la"/>
   </object>
@@ -177,52 +177,52 @@
   </object>
   <object Name="TerrainNorthernArk" Load="Merge">
     <part Name="Render" DisplayName="Arche du Nord"/>
-    <part Name="Description" Short="Le district de Beldam a eu ses nageoires de nuage de poussière soudées au superstratum et mazées avec du labyrinthite pour protéger l'hypercerveau. À l'intérieur de cette cage électromagnétique et temple quantique, les frémissements du Grand Siach s'échappent de son noyau non déterministe."/>
+    <part Name="Description" Short="Le district de Beldam a eu ses nageoires de nuage de poussière soudées au superstratum et mazées avec du labyrinthite pour protéger l’hypercerveau. À l’intérieur de cette cage électromagnétique et temple quantique, les frémissements du Grand Siach s’échappent de son noyau non déterministe."/>
     <xtagGrammar Proper="true" gender="f"/>
     <tag Name="IndefiniteArticle" Value="l’"/>
     <tag Name="DefiniteArticle" Value="l’"/>
   </object>
   <object Name="TerrainStarfarersQuay" Load="Merge">
     <part Name="Render" DisplayName="quai du voyageur"/>
-    <part Name="Description" Short="Les muqarnas ont effondré le haut dôme qui couvrait le nombril de la route des milliers d'étoiles. Maintenant, les cloches sonnent à travers l'hippodrome sans réponse créaturelle."/>
+    <part Name="Description" Short="Les muqarnas ont effondré le haut dôme qui couvrait le nombril de la route des milliers d’étoiles. Maintenant, les cloches sonnent à travers l’hippodrome sans réponse créaturelle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainStarOrchidTemple" Load="Merge">
-    <part Name="Render" DisplayName="Temple de l'Orchidée stellaire"/>
-    <part Name="Description" Short="Le jardin de l'extérieur, en chaux, dans l'échappement des vaisseaux spatiaux, se déploie sur la basse dacha, avec des colonnes antipodales, des fleurs de la mer, des balustrades et des yeux sur elles-mêmes."/>
+    <part Name="Render" DisplayName="Temple de l’Orchidée stellaire"/>
+    <part Name="Description" Short="Le jardin de l’extérieur, en chaux, dans l’échappement des vaisseaux spatiaux, se déploie sur la basse dacha, avec des colonnes antipodales, des fleurs de la mer, des balustrades et des yeux sur elles-mêmes."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="TerrainGreatMachineTemple" Load="Merge">
     <part Name="Render" DisplayName="temple de la Grande Machine"/>
-    <part Name="Description" Short="Les engrenages en métal étoilé sont couronnés de voiles et flanquent un abacus de mesure continentale. L'huile brûle pour éclairer le temple fonctionnel, qui sert aussi de synagogue à la Paix 72 fois et, en même temps, d'engin pour ses ordonnances."/>
+    <part Name="Description" Short="Les engrenages en métal étoilé sont couronnés de voiles et flanquent un abacus de mesure continentale. L’huile brûle pour éclairer le temple fonctionnel, qui sert aussi de synagogue à la Paix 72 fois et, en même temps, d’engin pour ses ordonnances."/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainDarkMatterMast" Load="Merge">
     <part Name="Render" DisplayName="mâts de matière noire"/>
-    <part Name="Description" Short="Des épaules élevées de matière de chasse à la lumière massif ont été érigées sur les ports de pointe à travers le groupe local; les lignes de ley ont été pliées et de nouveaux canaux de culture fluide ont été forgés."/>
+    <part Name="Description" Short="Des épaules élevées de matière de chasse à la lumière massif ont été érigées sur les ports de pointe à travers le groupe local ; les lignes de ley ont été pliées et de nouveaux canaux de culture fluide ont été forgés."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainStarshipMoor" Load="Merge">
     <part Name="Render" DisplayName="mouillage pour astronefs"/>
-    <part Name="Description" Short="D'immenses jetées lancées dans le vide sont mouchetées de hangars pour astronefs et quadrillées de boulevards de marbre en ruine. Le cosmos constellé de joyaux brille à travers des dômes en quart de sphère."/>
+    <part Name="Description" Short="D’immenses jetées lancées dans le vide sont mouchetées de hangars pour astronefs et quadrillées de boulevards de marbre en ruine. Le cosmos constellé de joyaux brille à travers des dômes en quart de sphère."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainObservationLune" Load="Merge">
-    <part Name="Render" DisplayName="Lune d'observation"/>
+    <part Name="Render" DisplayName="Lune d’observation"/>
     <part Name="Description" Short="Un tambour cyclopé de liquide divinateur est attaché à la couche pour observer le courant mythologique des événements du royaume bouffonné."/>
     <tag Name="IndefiniteArticle" Value="la"/>
     <tag Name="DefiniteArticle" Value="la"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainObservationLune R" Load="Merge">
-    <part Name="Render" DisplayName="Lune d'observation"/>
+    <part Name="Render" DisplayName="Lune d’observation"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainQor" Load="Merge">
     <part Name="Render" DisplayName="royaume de Qor"/>
-    <part Name="Description" Short="Pour quel but les Dévoreurs ont-ils élevé un peuple de conte de fées et laissé croire que leur pennant a survolé l'univers de cristal ?"/>
+    <part Name="Description" Short="Pour quel but les Dévoreurs ont-ils élevé un peuple de conte de fées et laissé croire que leur pennant a survolé l’univers de cristal ?"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
     <xtagGrammar gender="m"/>
@@ -234,7 +234,7 @@
   </object>
   <object Name="TerrainLakeAvalon" Load="Merge">
     <part Name="Render" DisplayName="lac Avalon"/>
-    <part Name="Description" Short="La peau du lac sacré atténue les chants magiques de la forêt et reflète la Grande Lune, ses mers saphirées et ses continents de cendres qui tremblent dans une projection d'eau."/>
+    <part Name="Description" Short="La peau du lac sacré atténue les chants magiques de la forêt et reflète la Grande Lune, ses mers saphirées et ses continents de cendres qui tremblent dans une projection d’eau."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="TerrainGlassDome" Load="Merge">
@@ -244,42 +244,42 @@
   </object>
   <object Name="TerrainSeedVault" Load="Merge">
     <part Name="Render" DisplayName="réserve de semences"/>
-    <part Name="Description" Short="Les citernes murales contiennent les grandes biobankes liquides qui préservent les chiliades de la vie végétale terrestre. L'indice phytonique gravé ainsi les miroirs et prédit les mouvements de la culture ; les marécages se rampent dans la rivière pour chasser le sol fertile, puis se retirent dans les canyons lorsque les clades carnivores prospèrent."/>
+    <part Name="Description" Short="Les citernes murales contiennent les grandes biobankes liquides qui préservent les chiliades de la vie végétale terrestre. L’indice phytonique gravé ainsi les miroirs et prédit les mouvements de la culture ; les marécages se rampent dans la rivière pour chasser le sol fertile, puis se retirent dans les canyons lorsque les clades carnivores prospèrent."/>
     <xtagGrammar Proper="true" gender="f"/>
     <tag Name="IndefiniteArticle" Value="la"/>
     <tag Name="DefiniteArticle" Value="la"/>
   </object>
   <object Name="TerrainConsulate" Load="Merge">
     <part Name="Render" DisplayName="Consulat de Triangulum"/>
-    <part Name="Description" Short="Le triangle en spirale finit par dépeindre l'astérisme qui dégage l'amas d'étoiles. Alpha, Bet et Dalet émergent du noyau galactique et fleurissent, traversent les mêmes traces écliptiques de la Grande Machine et envoient un minyan d'êtres pétales pour prier/jouer un futur couplage en existence."/>
+    <part Name="Description" Short="Le triangle en spirale finit par dépeindre l’astérisme qui dégage l’amas d’étoiles. Alpha, Bet et Dalet émergent du noyau galactique et fleurissent, traversent les mêmes traces écliptiques de la Grande Machine et envoient un minyan d’êtres pétales pour prier/jouer un futur couplage en existence."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
   </object>
   <object Name="TerrainConsulate U" Load="Merge">
     <part Name="Render" DisplayName="Consulat de Triangulum"/>
-    <part Name="Description" Short="Le triangle en spirale finit par dépeindre l'astérisme qui dégage l'amas d'étoiles. Alpha, Bet et Dalet émergent du noyau galactique et fleurissent, traversent les mêmes traces écliptiques de la Grande Machine et envoient un minyan d'êtres pétales pour prier/jouer un futur couplage en existence."/>
+    <part Name="Description" Short="Le triangle en spirale finit par dépeindre l’astérisme qui dégage l’amas d’étoiles. Alpha, Bet et Dalet émergent du noyau galactique et fleurissent, traversent les mêmes traces écliptiques de la Grande Machine et envoient un minyan d’êtres pétales pour prier/jouer un futur couplage en existence."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
   </object>
   <object Name="TerrainJyEgregore L" Load="Merge">
     <part Name="Render" DisplayName="égrégore Jy"/>
-    <part Name="Description" Short="La mystérieuse forme de pensée s'est réveillée d'un courant perdu de sapience locale et s'est accrochée à une mangrove épongeuse dans les bains ultraviolets de la surface. Il y a longtemps qu'elle est desséchée, la masse viscérale transformée en quelque chose plus proche de la pâte à papier."/>
+    <part Name="Description" Short="La mystérieuse forme de pensée s’est réveillée d’un courant perdu de sapience locale et s’est accrochée à une mangrove épongeuse dans les bains ultraviolets de la surface. Il y a longtemps qu’elle est desséchée, la masse viscérale transformée en quelque chose plus proche de la pâte à papier."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="l’"/>
     <tag Name="DefiniteArticle" Value="l’"/>
   </object>
   <object Name="TerrainJyEgregore C" Load="Merge">
     <part Name="Render" DisplayName="égrégore Jy"/>
-    <part Name="Description" Short="La mystérieuse forme de pensée s'est réveillée d'un courant perdu de sapience locale et s'est accrochée à une mangrove épongeuse dans les bains ultraviolets de la surface. Il y a longtemps qu'elle est desséchée, la masse viscérale transformée en quelque chose plus proche de la pâte à papier."/>
+    <part Name="Description" Short="La mystérieuse forme de pensée s’est réveillée d’un courant perdu de sapience locale et s’est accrochée à une mangrove épongeuse dans les bains ultraviolets de la surface. Il y a longtemps qu’elle est desséchée, la masse viscérale transformée en quelque chose plus proche de la pâte à papier."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="l’"/>
     <tag Name="DefiniteArticle" Value="l’"/>
   </object>
   <object Name="TerrainJyEgregore R" Load="Merge">
     <part Name="Render" DisplayName="égrégore Jy"/>
-    <part Name="Description" Short="La mystérieuse forme de pensée s'est réveillée d'un courant perdu de sapience locale et s'est accrochée à une mangrove épongeuse dans les bains ultraviolets de la surface. Il y a longtemps qu'elle est desséchée, la masse viscérale transformée en quelque chose plus proche de la pâte à papier."/>
+    <part Name="Description" Short="La mystérieuse forme de pensée s’est réveillée d’un courant perdu de sapience locale et s’est accrochée à une mangrove épongeuse dans les bains ultraviolets de la surface. Il y a longtemps qu’elle est desséchée, la masse viscérale transformée en quelque chose plus proche de la pâte à papier."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="l’"/>
     <tag Name="DefiniteArticle" Value="l’"/>
@@ -291,16 +291,16 @@
   </object>
   <object Name="TerrainTerrarium" Load="Merge">
     <part Name="Render" DisplayName="terrarium"/>
-    <part Name="Description" Short="Les plantes terrestres et d'autres prospèrent dans la bulle thermique, les racines se frayant un chemin à travers les strates fibres, les feuilles se tournant vers le soleil dans le vide."/>
+    <part Name="Description" Short="Les plantes terrestres et d’autres prospèrent dans la bulle thermique, les racines se frayant un chemin à travers les strates fibres, les feuilles se tournant vers le soleil dans le vide."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainShatteredTerrarium" Load="Merge">
     <part Name="Render" DisplayName="terrarium brisé"/>
-    <part Name="Description" Short="Des croissances étranges et d'autres mutations affectent la vie végétale exposée, le verre vide brisé laissant entrer le soleil, la poussière et les colonies de spores non filtrés."/>
+    <part Name="Description" Short="Des croissances étranges et d’autres mutations affectent la vie végétale exposée, le verre vide brisé laissant entrer le soleil, la poussière et les colonies de spores non filtrés."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainFarmShelf" Load="Merge">
-    <part Name="Render" DisplayName="étagère d'agriculture ultraviolette"/>
+    <part Name="Render" DisplayName="étagère d’agriculture ultraviolette"/>
     <part Name="Description" Short="De grands monticules de terre étaient terrassés et plantés avec des cultures modifiées pour absorber et utiliser le spectre complet de la lumière du soleil."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -323,24 +323,24 @@
   </object>
   <object Name="TerrainLowMedina" Load="Merge">
     <part Name="Render" DisplayName="médina basse"/>
-    <part Name="Description" Short="Les vieux polées de la couche de surface étaient le foyer des clans et des guildes de Dévoreurs qui se sont répandus sur Gjaus dans l'éon primitif avant le Covenat. Ici, ils transportaient leurs premiers cargos stellaires et contemplaient le globe bleu qu'ils s'élevaient dessus avec une merveille brute."/>
+    <part Name="Description" Short="Les vieux polées de la couche de surface étaient le foyer des clans et des guildes de Dévoreurs qui se sont répandus sur Gjaus dans l’éon primitif avant le Covenat. Ici, ils transportaient leurs premiers cargos stellaires et contemplaient le globe bleu qu’ils s’élevaient dessus avec une merveille brute."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainHighMedina" Load="Merge">
     <part Name="Render" DisplayName="médina haute"/>
-    <part Name="Description" Short="Avant même que les premiers Dévoreurs n'aient peuplé la médina basse, lorsque l'arche était préparée pour semer le ciel lointain avec le génome terrestre, le premier poleis est sorti des controverses enthéopolitiques et mythoprosaïques de la construction de Gjaus. De quelque manière que ce soit, ils restent immobiles."/>
+    <part Name="Description" Short="Avant même que les premiers Dévoreurs n’aient peuplé la médina basse, lorsque l’arche était préparée pour semer le ciel lointain avec le génome terrestre, le premier poleis est sorti des controverses enthéopolitiques et mythoprosaïques de la construction de Gjaus. De quelque manière que ce soit, ils restent immobiles."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainBazaarOfSamech" Load="Merge">
     <part Name="Render" DisplayName="bazar de Samech"/>
-    <part Name="Description" Short="Le marché a accumulé dans ses salles de tentes une profusion de soixante étoiles: tapis de milliards de tissus, macroprocesseurs à carrosserie de boeufs, parfums toxiques et pêches froides."/>
+    <part Name="Description" Short="Le marché a accumulé dans ses salles de tentes une profusion de soixante étoiles : tapis de milliards de tissus, macroprocesseurs à carrosserie de boeufs, parfums toxiques et pêches froides."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
   </object>
   <object Name="TerrainOutworldVault" Load="Merge">
-    <part Name="Render" DisplayName="voûte de l'extérieur"/>
-    <part Name="Description" Short="Les plus précieux cadeaux des peuples stellaires étaient conservés dans des chambres fortes en zêtachrome diamantisé, alimentées par un champ de stase. Depuis le convoyeur, rien ne permet de savoir si l'ionisation du temps a affaibli ces palissades spatiotemporelles de l'Ancienne Banque."/>
+    <part Name="Render" DisplayName="voûte de l’extérieur"/>
+    <part Name="Description" Short="Les plus précieux cadeaux des peuples stellaires étaient conservés dans des chambres fortes en zêtachrome diamantisé, alimentées par un champ de stase. Depuis le convoyeur, rien ne permet de savoir si l’ionisation du temps a affaibli ces palissades spatiotemporelles de l’Ancienne Banque."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainTelescope" Load="Merge">
@@ -350,12 +350,12 @@
   </object>
   <object Name="TerrainForceCore" Load="Merge">
     <part Name="Render" DisplayName="forcecore"/>
-    <part Name="Description" Short="Les cages mécaniques stockent la force brute absorbée du dériveur et utilisée pour remodeler l'espace-temps local."/>
+    <part Name="Description" Short="Les cages mécaniques stockent la force brute absorbée du dériveur et utilisée pour remodeler l’espace-temps local."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainForceCore R" Load="Merge">
     <part Name="Render" DisplayName="forcecore"/>
-    <part Name="Description" Short="Les cages mécaniques stockent la force brute absorbée du dériveur et utilisée pour remodeler l'espace-temps local."/>
+    <part Name="Description" Short="Les cages mécaniques stockent la force brute absorbée du dériveur et utilisée pour remodeler l’espace-temps local."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="OmniForcefield" Load="Merge">
@@ -365,13 +365,13 @@
   </object>
   <object Name="Fluent Lock" Load="Merge">
     <part Name="Render" DisplayName="verrouillage fluide"/>
-    <part Name="Description" Short="Une goutte de fluide thixotrope est attirée vers une cuvette par la force centripète. Synchronisé avec ses verrous conjoints, l'ensemble stabilise la Sheva septentrionale en orbite géostationnaire et simule la pression ambiante d'une gravité terrestre."/>
+    <part Name="Description" Short="Une goutte de fluide thixotrope est attirée vers une cuvette par la force centripète. Synchronisé avec ses verrous conjoints, l’ensemble stabilise la Sheva septentrionale en orbite géostationnaire et simule la pression ambiante d’une gravité terrestre."/>
     <part Name="ChargeSink" NameForStatus="Stabilisation orbitale"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Phasic Screw" Load="Merge">
     <part Name="Render" DisplayName="vis à vis phasé"/>
-    <part Name="Description" Short="Les panneaux de quartz tournent en hélices pointues autour d'un pôle magnétique. Leurs visages miroirés reflètent les particules hors des dimensions latérales et à travers la poche affaiblie de l'interspace."/>
+    <part Name="Description" Short="Les panneaux de quartz tournent en hélices pointues autour d’un pôle magnétique. Leurs visages miroirés reflètent les particules hors des dimensions latérales et à travers la poche affaiblie de l’interspace."/>
     <part Name="ChargeSink" NameForStatus="HyperdimensionnelRotary"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -390,38 +390,38 @@
   </object>
   <object Name="ShevaBrazier" Load="Merge">
     <part Name="Render" DisplayName="brasier en suspense"/>
-    <part Name="Description" Short="Les étoiles de l'époque cosmique brûlent dans des nuances d'orchidées et d'indigo."/>
+    <part Name="Description" Short="Les étoiles de l’époque cosmique brûlent dans des nuances d’orchidées et d’indigo."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ShevaBrazierGreen" Load="Merge">
-    <part Name="Description" Short="La boue d'étoiles du cosmos brûle dans des nuances de feuilles et de malachite."/>
+    <part Name="Description" Short="La boue d’étoiles du cosmos brûle dans des nuances de feuilles et de malachite."/>
   </object>
   <object Name="ChevronWall" Load="Merge">
     <part Name="Render" DisplayName="chrome chibur"/>
-    <part Name="Description" Short="Azzurum était navigué à l'étoile depuis une carrière andromédienne, tempéré de chrome, et sculpté à la forme rituelle du chiber pour soutenir la voûte du ciel."/>
+    <part Name="Description" Short="Azzurum était navigué à l’étoile depuis une carrière andromédienne, tempéré de chrome, et sculpté à la forme rituelle du chiber pour soutenir la voûte du ciel."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseShevaHydraulicPipe" Load="Merge">
     <part Name="Render" DisplayName="tuyau ornemental"/>
-    <part Name="Description" Short="Le sable fondu de trente mondes solaires a été soufflé à l'improbabilité topologique et recouvert de boutons d'or sans étoiles."/>
+    <part Name="Description" Short="Le sable fondu de trente mondes solaires a été soufflé à l’improbabilité topologique et recouvert de boutons d’or sans étoiles."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Sign 1" Load="Merge">
     <part Name="Render" DisplayName="signe"/>
     <part Name="Description" Short="Les icônes de Starfire sautent sur une planche en bronze holographique."/>
-    <part Name="Chat" Says="Vers l'ouest : éclat"/>
+    <part Name="Chat" Says="Vers l’ouest : éclat"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Sign 2" Load="Merge">
     <part Name="Render" DisplayName="signe"/>
     <part Name="Description" Short="Les icônes de Starfire sautent sur une planche en bronze holographique."/>
-    <part Name="Chat" Says="En direction de l'est vers les déménageurs au point de Tifaret"/>
+    <part Name="Chat" Says="En direction de l’est vers les déménageurs au point de Tifaret"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Sign 3" Load="Merge">
     <part Name="Render" DisplayName="signe"/>
     <part Name="Description" Short="Les icônes de Starfire sautent sur une planche en bronze holographique."/>
-    <part Name="Chat" Says="À l'est jusqu'au quai"/>
+    <part Name="Chat" Says="À l’est jusqu’au quai"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="StationWall" Load="Merge">
@@ -430,12 +430,12 @@
   </object>
   <object Name="MotedAir" Load="Merge">
     <part Name="Render" DisplayName="vide spatial"/>
-    <part Name="Description" Short="Les photons arc-en-ciel terminent le marathon de millions d'années ici à la pression basse du vide."/>
+    <part Name="Description" Short="Les photons arc-en-ciel terminent le marathon de millions d’années ici à la pression basse du vide."/>
     <xtagGrammar iArticle="le" gender="m"/>
   </object>
   <object Name="VacuumEdgeGlassWall" Load="Merge">
     <part Name="Render" DisplayName="verre à bord du vide"/>
-    <part Name="Description" Short="Le sable a été arraché de la pierre de la terre dans une ferme de pression en orbite à une étoile à neutrons, écrasé dans l'échappement du vaisseau spatial et façonné en panneaux lucents indestructibles. Ils offrent une vue du vide tissé d'étoiles tout en le protégeant."/>
+    <part Name="Description" Short="Le sable a été arraché de la pierre de la terre dans une ferme de pression en orbite à une étoile à neutrons, écrasé dans l’échappement du vaisseau spatial et façonné en panneaux lucents indestructibles. Ils offrent une vue du vide tissé d’étoiles tout en le protégeant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="QuantumReverbLightRail" Load="Merge">
@@ -444,24 +444,24 @@
   </object>
   <object Name="Fromshunter" Load="Merge">
     <part Name="Render" DisplayName="aiguilleur"/>
-    <part Name="Description" Short="Un faisceau de fermeture de match trace les silhouettes des créatures récemment imprimées sur des lignes de layline et mélange le prélèvement pour produire un véritable résultat aléatoire. Des milliers d'années et des centillions de bits passent par un point de gorge du maintenant holographique, puis sont évanescentes en un."/>
+    <part Name="Description" Short="Un faisceau de fermeture de match trace les silhouettes des créatures récemment imprimées sur des lignes de layline et mélange le prélèvement pour produire un véritable résultat aléatoire. Des milliers d’années et des centillions de bits passent par un point de gorge du maintenant holographique, puis sont évanescentes en un."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileFromShunter" Load="Merge">
     <part Name="Render" DisplayName="{{o|rayon déphasé}}"/>
     <part Name="Projectile" PassByVerb="décomposé"/>
-    <part Name="TreatAsSolid" Message="L'obscurité consomme =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gimeleth" Load="Merge">
     <part Name="Render" DisplayName="gémelet"/>
     <part Name="Description" Short="Une grande longueur en métal courbe et flangée reproduit la disposition de la Cour des Sorcières sur la terre fumante de ses trois mains de sculpteurs. Là, sous une lune quincunx, des rhapsodes de guerre sont verrouillés dans un combat cérémoniel."/>
-    <part Name="RulesDescription" Text="Cette arme possède plusieurs prises qui modifient son type d'arme."/>
+    <part Name="RulesDescription" Text="Cette arme possède plusieurs prises qui modifient son type d’arme."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Vessel 1" Load="Merge">
     <part Name="Render" DisplayName="navire en suspension"/>
-    <part Name="Description" Short="Les continents de texture sur la surface du vaisseau sont des artefacts de la main extraterrestre, où l'argile a été jetée dans le feu d'un autre monde brumeux, avant d'être dépouillée de ses chevelures gravitationnelles."/>
+    <part Name="Description" Short="Les continents de texture sur la surface du vaisseau sont des artefacts de la main extraterrestre, où l’argile a été jetée dans le feu d’un autre monde brumeux, avant d’être dépouillée de ses chevelures gravitationnelles."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Vessel 2" Load="Merge">
@@ -470,33 +470,33 @@
   </object>
   <object Name="Bending Gjaus" Load="Merge">
     <part Name="Render" DisplayName="courbe"/>
-    <part Name="Description" Short="Un spindle de vert culminant dans l'air monte un espace topologique invisible et tire des chips étoilées dans ses fissures."/>
+    <part Name="Description" Short="Un spindle de vert culminant dans l’air monte un espace topologique invisible et tire des chips étoilées dans ses fissures."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Moon-and-Sun Shade" Load="Merge">
-    <part Name="Render" DisplayName="lune et l'ombre du soleil"/>
+    <part Name="Render" DisplayName="lune et l’ombre du soleil"/>
     <part Name="Description" Short="Une couronne de feuilles étoilées brillantes et goutteuses jette des ombres fascinantes sur ses racines."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Earth Gate W" Load="Merge">
     <part Name="Render" DisplayName="Porte de la Terre"/>
-    <part Name="Description" Short="Les patines cultivées poussent dans des rainures raccourcies à travers les portes en bronze étoilé. Les innombrables façons d'être sont représentées sur les marges des panneaux en relief: les Dévoreurs soulevent et abaissent les chaînes vers le ciel rayé d'étoiles, avalent la poussière étoilée et le rituel des roues de chariot jusqu'au bord vapeurné de l'existence."/>
+    <part Name="Description" Short="Les patines cultivées poussent dans des rainures raccourcies à travers les portes en bronze étoilé. Les innombrables façons d’être sont représentées sur les marges des panneaux en relief : les Dévoreurs soulevent et abaissent les chaînes vers le ciel rayé d’étoiles, avalent la poussière étoilée et le rituel des roues de chariot jusqu’au bord vapeurné de l’existence."/>
     <xtagGrammar iArticle="la" gender="f"/>
   </object>
   <object Name="Earth Gate E" Load="Merge">
     <part Name="Render" DisplayName="Porte de la Terre"/>
-    <part Name="Description" Short="Les patines cultivées poussent dans des rainures raccourcies à travers les portes en bronze étoilé. Les innombrables façons d'être sont représentées sur les marges des panneaux en relief: les Dévoreurs soulevent et abaissent les chaînes vers le ciel rayé d'étoiles, avalent la poussière étoilée et le rituel des roues de chariot jusqu'au bord vapeurné de l'existence."/>
+    <part Name="Description" Short="Les patines cultivées poussent dans des rainures raccourcies à travers les portes en bronze étoilé. Les innombrables façons d’être sont représentées sur les marges des panneaux en relief : les Dévoreurs soulevent et abaissent les chaînes vers le ciel rayé d’étoiles, avalent la poussière étoilée et le rituel des roues de chariot jusqu’au bord vapeurné de l’existence."/>
     <xtagGrammar iArticle="la" gender="f"/>
   </object>
   <object Name="Sheva Bell" Load="Merge">
     <part Name="Render" DisplayName="cloche chantante"/>
-    <part Name="Description" Short="L'arc sonore de bronze étoilé brillant était jeté contre la bouche parfaite d'un rotachthon et inséré avec un clapet zêtachrome. Quand il est sonné, l'onde sonore se déplace en juxtaposition avec l'expérience subjective de l'auditeur, et les rituels d'être et d'aller sont annoncés."/>
+    <part Name="Description" Short="L’arc sonore de bronze étoilé brillant était jeté contre la bouche parfaite d’un rotachthon et inséré avec un clapet zêtachrome. Quand il est sonné, l’onde sonore se déplace en juxtaposition avec l’expérience subjective de l’auditeur, et les rituels d’être et d’aller sont annoncés."/>
     <part Name="Interactable" Action="le son"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Blueshifted Chrome" Load="Merge">
     <part Name="Render" DisplayName="chrome bleu"/>
-    <part Name="Description" Short="La lumière brille sur les citernes ornementales sculptées, en forme de puits conçues pour garder le liquide frais et fluide. Le minerai de chrome d'où ils sont forgés a été dirigé vers le cadre d'un observateur et verrouillé en couleur par un moteur de stase."/>
+    <part Name="Description" Short="La lumière brille sur les citernes ornementales sculptées, en forme de puits conçues pour garder le liquide frais et fluide. Le minerai de chrome d’où ils sont forgés a été dirigé vers le cadre d’un observateur et verrouillé en couleur par un moteur de stase."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseMoverChute" Load="Merge">
@@ -506,7 +506,7 @@
   </object>
   <object Name="BaseEaterFloorClock" Load="Merge">
     <part Name="Render" DisplayName="écliptique de mouvement"/>
-    <part Name="Description" Short="Les chiffres de feuilles d'or d'un système de nombres non déterministe sont rangés à l'intérieur de la circonférence d'une mosaïque écliptique."/>
+    <part Name="Description" Short="Les chiffres de feuilles d’or d’un système de nombres non déterministe sont rangés à l’intérieur de la circonférence d’une mosaïque écliptique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Rubble Blue" Load="Merge">
@@ -515,27 +515,27 @@
   </object>
   <object Name="Eater Hookah" Load="Merge">
     <part Name="Render" DisplayName="croque dans le suspense"/>
-    <part Name="Description" Short="Un vase d'or rose étoilé flotte au-dessus du sol et est frappé par un bouquet de tiges de cristal."/>
+    <part Name="Description" Short="Un vase d’or rose étoilé flotte au-dessus du sol et est frappé par un bouquet de tiges de cristal."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mover" Load="Merge">
     <part Name="Render" DisplayName="déménageur"/>
-    <part Name="Description" Short="Des éclats de corail et de vie d'arbres provenant des extrémités des mondes grimpent sur les pattes magnétisées du palanquin et se dirigent vers son toit doré."/>
+    <part Name="Description" Short="Des éclats de corail et de vie d’arbres provenant des extrémités des mondes grimpent sur les pattes magnétisées du palanquin et se dirigent vers son toit doré."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mover Exit" Load="Merge">
     <part Name="Render" DisplayName="portail de sortie"/>
-    <part Name="Description" Short="Une sortie renouvelle le moteur avec l'artifice qui est un monde immobile."/>
+    <part Name="Description" Short="Une sortie renouvelle le moteur avec l’artifice qui est un monde immobile."/>
     <xtagGrammar iArticle="" gender="m" massNoun="false"/>
   </object>
   <object Name="Mover Baetyl" Load="Merge">
     <part Name="Render" DisplayName="pilote baétyl"/>
-    <part Name="Description" Short="Une lentille de verre s'est écroulée sur la pierre lisse où la chaleur des mathématiques sacrées a brûlé l'air puis refroidi en Q.E.D. Sous ce derme et la couche météoritique, un cœur électrique se frotte sur le champ d'étoiles des aimants et clignote dans la soumission géospatiale."/>
+    <part Name="Description" Short="Une lentille de verre s’est écroulée sur la pierre lisse où la chaleur des mathématiques sacrées a brûlé l’air puis refroidi en Q.E.D. Sous ce derme et la couche météoritique, un cœur électrique se frotte sur le champ d’étoiles des aimants et clignote dans la soumission géospatiale."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mover Wall" Load="Merge">
     <part Name="Render" DisplayName="étoiles de bronze"/>
-    <part Name="Description" Short="Le bronze hotstar, cybernétiquement placé sur une couche de mésoderm vivant, suppose une tessellation agréable et remplissant l'espace."/>
+    <part Name="Description" Short="Le bronze hotstar, cybernétiquement placé sur une couche de mésoderm vivant, suppose une tessellation agréable et remplissant l’espace."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mover Chair" Load="Merge">
@@ -545,12 +545,12 @@
   </object>
   <object Name="BaseMoverCouch" Load="Merge">
     <part Name="Render" DisplayName="canapé"/>
-    <part Name="Description" Short="Un canapé à arc rassemble les personnes qui se déplacent à travers la tyrannie étouffée de l'ici et de l'aujourd'hui.&#10;"/>
+    <part Name="Description" Short="Un canapé à arc rassemble les personnes qui se déplacent à travers la tyrannie étouffée de l’ici et de l’aujourd’hui.&#10;"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Thurible" Load="Merge">
-    <part Name="Render" DisplayName="encensoir d'or"/>
-    <part Name="Description" Short="Le fer brillant du soleil fondue dans la collision des étoiles à neutrons a été incisé avec des fenêtres fumantes rhombiques et s'est installé sur un crucible de graines brûlantes."/>
+    <part Name="Render" DisplayName="encensoir d’or"/>
+    <part Name="Description" Short="Le fer brillant du soleil fondue dans la collision des étoiles à neutrons a été incisé avec des fenêtres fumantes rhombiques et s’est installé sur un crucible de graines brûlantes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Chimes" Load="Merge">
@@ -586,17 +586,17 @@
   </object>
   <object Name="Eel Grass" Load="Merge">
     <part Name="Render" DisplayName="zostère"/>
-    <part Name="Description" Short="Les souches de déshydratation se détachent dans l'air et sécrètent une cire destinée à se protéger des éclairs de poison de leur soleil nain éloigné."/>
+    <part Name="Description" Short="Les souches de déshydratation se détachent dans l’air et sécrètent une cire destinée à se protéger des éclairs de poison de leur soleil nain éloigné."/>
     <xtagGrammar iArticle="" adjunctNoun="groupe" gender="f"/>
   </object>
   <object Name="Wheel of Qv" Load="Merge">
     <part Name="Render" DisplayName="roue de Qv"/>
-    <part Name="Description" Short="Les spirales de la vigne s'accrochent à la pression d'une dimension cachée de l'espace (qui ne s'active que hors de la densité du fluide étrange dans lequel elles sont habituées à être submergées). &#10;"/>
+    <part Name="Description" Short="Les spirales de la vigne s’accrochent à la pression d’une dimension cachée de l’espace (qui ne s’active que hors de la densité du fluide étrange dans lequel elles sont habituées à être submergées). &#10;"/>
     <xtagGrammar iArticle="" adjunctNoun="groupe" gender="f"/>
   </object>
   <object Name="StarshipGeometricWall" Load="Merge">
     <part Name="Render" DisplayName="parchage géométrique"/>
-    <part Name="Description" Short="Des bandes en foudre, en métal et en mousse protègent l'espace vide et offrent une texture visuelle agréable à l'intérieur plat, ce qui garde le cœur en hauteur sur de longues distances."/>
+    <part Name="Description" Short="Des bandes en foudre, en métal et en mousse protègent l’espace vide et offrent une texture visuelle agréable à l’intérieur plat, ce qui garde le cœur en hauteur sur de longues distances."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="StarshipGeometricWallBright Endcap" Load="Merge">
@@ -623,25 +623,25 @@
   </object>
   <object Name="StarshipBookshelf W" Load="Merge">
     <part Name="Render" DisplayName="étagère intégrée"/>
-    <part Name="Description" Short="Des planches de chêne coupées des arbres d'un monde de béryl sont clouées dans le cloître. Les coussins au pied offrent une vue douce et basse sur les épines arc-en-ciel des codices, chacun un portail vers un coin lointain de l'univers."/>
+    <part Name="Description" Short="Des planches de chêne coupées des arbres d’un monde de béryl sont clouées dans le cloître. Les coussins au pied offrent une vue douce et basse sur les épines arc-en-ciel des codices, chacun un portail vers un coin lointain de l’univers."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="StarshipBookshelf E" Load="Merge">
     <part Name="Render" DisplayName="étagère intégrée"/>
-    <part Name="Description" Short="Des planches de chêne coupées des arbres d'un monde de béryl sont clouées dans le cloître. Les coussins au pied offrent une vue douce et basse sur les épines arc-en-ciel des codices, chacun un portail vers un coin lointain de l'univers."/>
+    <part Name="Description" Short="Des planches de chêne coupées des arbres d’un monde de béryl sont clouées dans le cloître. Les coussins au pied offrent une vue douce et basse sur les épines arc-en-ciel des codices, chacun un portail vers un coin lointain de l’univers."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starship1 Floor Cushion" Load="Merge">
-    <part Name="Description" Short="Les plumes d'un moa de montagne, qui s'étaient pluckées elles-mêmes, ont été insérées dans un coussin en velours il y a des milliers d'années et vendues au bazar de Samech quelque temps après."/>
+    <part Name="Description" Short="Les plumes d’un moa de montagne, qui s’étaient pluckées elles-mêmes, ont été insérées dans un coussin en velours il y a des milliers d’années et vendues au bazar de Samech quelque temps après."/>
   </object>
   <object Name="Starship1 Wooden Table" Load="Merge">
     <part Name="Render" DisplayName="table en chêne"/>
-    <part Name="Description" Short="Le chêne riche et nourri par la pluie était taillé et cloué à des angles simples. La surface présente un canevas marqué pour l'organisation des pensées dans les recoins calmes de l'espace."/>
+    <part Name="Description" Short="Le chêne riche et nourri par la pluie était taillé et cloué à des angles simples. La surface présente un canevas marqué pour l’organisation des pensées dans les recoins calmes de l’espace."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starship1 Wooden Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise en chêne"/>
-    <part Name="Description" Short="Un siège en chêne riche et nourri par la pluie a été conçu par un maître charpentier dans une ville de colline d'un monde éloigné et angulé pour offrir le mélange idéal de contemplation de la vue d'étoiles et de concentration inversée."/>
+    <part Name="Description" Short="Un siège en chêne riche et nourri par la pluie a été conçu par un maître charpentier dans une ville de colline d’un monde éloigné et angulé pour offrir le mélange idéal de contemplation de la vue d’étoiles et de concentration inversée."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starship Pilot Console" Load="Merge">
@@ -652,7 +652,7 @@
   </object>
   <object Name="Starship Copilot Console" Load="Merge">
     <part Name="Render" DisplayName="console de copilote"/>
-    <part Name="Description" Short="Diagnostic des vaisseaux et des ceintures d'étoiles dans la lune de verre et dans les banques de données. Un ensemble de basculements, de balayages et de sphères précises flanquent le tableau de bord sur des panneaux courbes et offrent des possibilités de requête à travers le multiple."/>
+    <part Name="Description" Short="Diagnostic des vaisseaux et des ceintures d’étoiles dans la lune de verre et dans les banques de données. Un ensemble de basculements, de balayages et de sphères précises flanquent le tableau de bord sur des panneaux courbes et offrent des possibilités de requête à travers le multiple."/>
     <part Name="ChargeSink" NameForStatus="Surveillance des vols étoiles"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -663,13 +663,13 @@
   </object>
   <object Name="Starship1 Pilot Seat" Load="Merge">
     <part Name="Render" DisplayName="siège de pilote"/>
-    <part Name="Description" Short="Les coussins des sièges sont en vinyle en cocon et sont couverts d'une nuance d'océan gelé qui se dégage de la chaleur des marées."/>
+    <part Name="Description" Short="Les coussins des sièges sont en vinyle en cocon et sont couverts d’une nuance d’océan gelé qui se dégage de la chaleur des marées."/>
     <part Name="Chair" NameForStatus="Systèmes ergonomiques"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Starship1 Copilot Seat" Load="Merge">
     <part Name="Render" DisplayName="siège du co-pilote"/>
-    <part Name="Description" Short="Les coussins des sièges sont en vinyle en cocon et sont couverts d'une nuance d'océan gelé qui se dégage de la chaleur des marées."/>
+    <part Name="Description" Short="Les coussins des sièges sont en vinyle en cocon et sont couverts d’une nuance d’océan gelé qui se dégage de la chaleur des marées."/>
     <part Name="Chair" NameForStatus="Systèmes ergonomiques"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -680,25 +680,25 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Starship1 Tree Sculpture" Load="Merge">
-    <part Name="Render" DisplayName="sculpture d'arbre triangulaire"/>
-    <part Name="Description" Short="Une statue en bronze ou en bronze est pliée dans le triangle spirale caractéristique d'un amas voisin. Une patine dorée l'entoure de motifs cryptiques et poétiques."/>
+    <part Name="Render" DisplayName="sculpture d’arbre triangulaire"/>
+    <part Name="Description" Short="Une statue en bronze ou en bronze est pliée dans le triangle spirale caractéristique d’un amas voisin. Une patine dorée l’entoure de motifs cryptiques et poétiques."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starship Ornate Potted Plant 2" Load="Merge">
-    <part Name="Description" Short="Les lobes végétaux verts-slip s'étendent du chaudron ancien avec une incision de chrome. Ils vivent et respirent comme leurs cousins liés à la terre, mais leurs données biologiques ont été fusionnées avec la graine d'amaranthine."/>
+    <part Name="Description" Short="Les lobes végétaux verts-slip s’étendent du chaudron ancien avec une incision de chrome. Ils vivent et respirent comme leurs cousins liés à la terre, mais leurs données biologiques ont été fusionnées avec la graine d’amaranthine."/>
   </object>
   <object Name="Starship Ornate Potted Plant 3" Load="Merge">
-    <part Name="Description" Short="Les lobes végétaux verts-slip s'étendent du chaudron ancien avec une incision de chrome. Ils vivent et respirent comme leurs cousins liés à la terre, mais leurs données biologiques ont été fusionnées avec la graine d'amaranthine."/>
+    <part Name="Description" Short="Les lobes végétaux verts-slip s’étendent du chaudron ancien avec une incision de chrome. Ils vivent et respirent comme leurs cousins liés à la terre, mais leurs données biologiques ont été fusionnées avec la graine d’amaranthine."/>
   </object>
   <object Name="Starship1 Power Core" Load="Merge">
     <part Name="Render" DisplayName="hédrone de puissance"/>
-    <part Name="Description" Short="La torche magnétique brûle à l'intérieur de l'hédrone avec les gaz de fusion élevés, et la chambre vibre avec potentiel."/>
+    <part Name="Description" Short="La torche magnétique brûle à l’intérieur de l’hédrone avec les gaz de fusion élevés, et la chambre vibre avec potentiel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starship1 Status Panel" Load="Merge">
     <part Name="Render" DisplayName="panneau de statut"/>
     <part Name="Description" Short="Dans un champ de verre sous vide et de diodes chromées clignotent dans une séquence hédronique."/>
-    <part Name="ChargeSink" NameForStatus="Les diodes d'état hédronique"/>
+    <part Name="ChargeSink" NameForStatus="Les diodes d’état hédronique"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Starship1 Cargo Crate" Load="Merge">
@@ -713,23 +713,23 @@
   </object>
   <object Name="Starship1 Comms" Load="Merge">
     <part Name="Render" DisplayName="rubans de communication"/>
-    <part Name="Description" Short="Une triade de fils câblés suspendus à un axe, chacun muni d'un haut-parleur à six voies."/>
+    <part Name="Description" Short="Une triade de fils câblés suspendus à un axe, chacun muni d’un haut-parleur à six voies."/>
     <part Name="ChargeSink" NameForStatus="Projection vocale"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Carousel Wall" Load="Merge">
     <part Name="Render" DisplayName="branches de crysfoil"/>
-    <part Name="Description" Short="Le tissu de cristacier papyrace se balance dans des vagues douces et aérise l'intérieur du carrosse."/>
+    <part Name="Description" Short="Le tissu de cristacier papyrace se balance dans des vagues douces et aérise l’intérieur du carrosse."/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Star Carousel Infested Wall" Load="Merge">
     <part Name="Render" DisplayName="branches infestées de crysfoil"/>
-    <part Name="Description" Short="Des disques aspirateurs tirent sur la roue de Qv comme des mains humides, accrochent les branches de papier du carrossel, et des piscines d'eau épaisses et viscissantes se forment sous eux."/>
+    <part Name="Description" Short="Des disques aspirateurs tirent sur la roue de Qv comme des mains humides, accrochent les branches de papier du carrossel, et des piscines d’eau épaisses et viscissantes se forment sous eux."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Carousel Pilot Console" Load="Merge">
     <part Name="Render" DisplayName="console pilote"/>
-    <part Name="Description" Short="Un panneau de barres sonores accordées selon des rapports harmoniques brille dans une lumière bleue sculptée. L'espace vibre encore du schéma de commande résiduel des vols passés."/>
+    <part Name="Description" Short="Un panneau de barres sonores accordées selon des rapports harmoniques brille dans une lumière bleue sculptée. L’espace vibre encore du schéma de commande résiduel des vols passés."/>
     <part Name="ChargeSink" NameForStatus="Spirale en piqué"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -743,8 +743,8 @@
   </object>
   <object Name="Star Carousel Passenger Console 1" Load="Merge">
     <part Name="Render" DisplayName="console pilote"/>
-    <part Name="Description" Short="Des représentations audiovisuelles du manifold d'humidité se déploient sur la surface holographique du panneau. Un petit et doux mélange null sonore s'échappe de la lumière de sous-face."/>
-    <part Name="ChargeSink" NameForStatus="L'humidité exotique manifold"/>
+    <part Name="Description" Short="Des représentations audiovisuelles du manifold d’humidité se déploient sur la surface holographique du panneau. Un petit et doux mélange null sonore s’échappe de la lumière de sous-face."/>
+    <part Name="ChargeSink" NameForStatus="L’humidité exotique manifold"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Carousel Passenger Console 2" Load="Merge">
@@ -770,7 +770,7 @@
   </object>
   <object Name="Star Carousel Table" Load="Merge">
     <part Name="Render" DisplayName="stratum caryatide"/>
-    <part Name="Description" Short="Une épaule de calcaire de l'extérieur se termine dans une tête plate et porteuse d'objets. La créature sculptée en flute de pierre offre un regard sans yeux."/>
+    <part Name="Description" Short="Une épaule de calcaire de l’extérieur se termine dans une tête plate et porteuse d’objets. La créature sculptée en flute de pierre offre un regard sans yeux."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Carousel Display Case" Load="Merge">
@@ -780,17 +780,17 @@
   </object>
   <object Name="Star Carousel Power Core" Load="Merge">
     <part Name="Render" DisplayName="noyau de fluide étrange"/>
-    <part Name="Description" Short="Le globe de poids cosmique contient une masse d'eau de brillance stellaire. La substance coule contre le verre, comme la mer, en un instant, puis se heurte au fond le lendemain. Il émet un air de malaise subatomique."/>
+    <part Name="Description" Short="Le globe de poids cosmique contient une masse d’eau de brillance stellaire. La substance coule contre le verre, comme la mer, en un instant, puis se heurte au fond le lendemain. Il émet un air de malaise subatomique."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Carousel Art Sculpture 1" Load="Merge">
     <part Name="Render" DisplayName="bong à humidité"/>
-    <part Name="Description" Short="Un terrarium est colonisé par des mousses humidifiantes et des algues qui prospèrent dans le carrousel sombre. Un seul tige, penchée, s'élève et offre une bouffée fumante provenant de la soupe riche en vie."/>
+    <part Name="Description" Short="Un terrarium est colonisé par des mousses humidifiantes et des algues qui prospèrent dans le carrousel sombre. Un seul tige, penchée, s’élève et offre une bouffée fumante provenant de la soupe riche en vie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Carousel Art Sculpture 2" Load="Merge">
     <part Name="Render" DisplayName="capsule de mousse décorative"/>
-    <part Name="Description" Short="Les clades de mousse de l'extérieur forment des motifs à rubans qui concrétisent leurs dynamiques sociales inconnues. Elles pendent d'un crochet du plafond sous une orbite et dans leurs propriétaires étoilés, elles inspirent la merveille."/>
+    <part Name="Description" Short="Les clades de mousse de l’extérieur forment des motifs à rubans qui concrétisent leurs dynamiques sociales inconnues. Elles pendent d’un crochet du plafond sous une orbite et dans leurs propriétaires étoilés, elles inspirent la merveille."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Carousel Art Sculpture 3" Load="Merge">
@@ -799,31 +799,31 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Carousel Star Chart L" Load="Merge">
-    <part Name="Render" DisplayName="carte d'étoiles holographique"/>
-    <part Name="Description" Short="Un réseau aveuglant de fils de la maison parallélise le mouvement. Leurs systèmes sont reliés dans le manifold par des routes commerciales, des frontières souveraines déplacées et la convergence des amas galactiques. Des ligatures plus petites indiquent les notes personnelles d'un vaste voyage, transformant l'ensemble en une narration hyperdimensionnelle."/>
+    <part Name="Render" DisplayName="carte d’étoiles holographique"/>
+    <part Name="Description" Short="Un réseau aveuglant de fils de la maison parallélise le mouvement. Leurs systèmes sont reliés dans le manifold par des routes commerciales, des frontières souveraines déplacées et la convergence des amas galactiques. Des ligatures plus petites indiquent les notes personnelles d’un vaste voyage, transformant l’ensemble en une narration hyperdimensionnelle."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Carousel Star Chart C" Load="Merge">
-    <part Name="Render" DisplayName="carte d'étoiles holographique"/>
+    <part Name="Render" DisplayName="carte d’étoiles holographique"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Carousel Star Chart R" Load="Merge">
-    <part Name="Render" DisplayName="carte d'étoiles holographique"/>
+    <part Name="Render" DisplayName="carte d’étoiles holographique"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CrysteelBraidWall" Load="Merge">
     <part Name="Render" DisplayName="tresse de cristacier"/>
-    <part Name="Description" Short="Une caste spéciale de greensmith peuplait les médines inférieures des forns à cristacier, où ils siphonnaient le métal encore mou et le tressaient avec leurs propres mains. L'adaptation à la chaleur des marées leur a permis de ne pas revenir à la surface pour assister à l'emploi de leur création, mais les rituels de lune leur ont donné un sens précognitif de ce qui en deviendrait."/>
+    <part Name="Description" Short="Une caste spéciale de greensmith peuplait les médines inférieures des forns à cristacier, où ils siphonnaient le métal encore mou et le tressaient avec leurs propres mains. L’adaptation à la chaleur des marées leur a permis de ne pas revenir à la surface pour assister à l’emploi de leur création, mais les rituels de lune leur ont donné un sens précognitif de ce qui en deviendrait."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="HyperconductiveLabyrinthite" Load="Merge">
     <part Name="Render" DisplayName="labyrinthite hyperconductive"/>
-    <part Name="Description" Short="Des plaques d'or manufacturé, sculptées en un dédale byzantin évoquant une ville, conduisent le courant avec une résistance négative. De vastes arches aux filigranes lumineux protègent le cœur informatique de l'Arche : elles assimilent les électrons entrants au mur d'étincelles et isolent le sanctuaire intérieur des perturbations électromagnétiques."/>
+    <part Name="Description" Short="Des plaques d’or manufacturé, sculptées en un dédale byzantin évoquant une ville, conduisent le courant avec une résistance négative. De vastes arches aux filigranes lumineux protègent le cœur informatique de l’Arche : elles assimilent les électrons entrants au mur d’étincelles et isolent le sanctuaire intérieur des perturbations électromagnétiques."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Red Etz Trellis" Load="Merge">
     <part Name="Render" DisplayName="treillis rouge etz"/>
-    <part Name="Description" Short="Le bois de carmesse de couleur rouge brûlant forme le labyrinthe et le treillis d'une éternité."/>
+    <part Name="Description" Short="Le bois de carmesse de couleur rouge brûlant forme le labyrinthe et le treillis d’une éternité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReshephWall1" Load="Merge">
@@ -839,7 +839,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReshephWall3" Load="Merge">
-    <part Name="Render" DisplayName="panneau d'état de l'ordinateur principal"/>
+    <part Name="Render" DisplayName="panneau d’état de l’ordinateur principal"/>
     <part Name="Description" Short="Dans un champ de verre sous vide et de diodes zêtachromes, les éclairs clignotent."/>
     <part Name="ChargeSink" NameForStatus="Observation qualitative"/>
     <xtagGrammar gender="m"/>
@@ -852,14 +852,14 @@
   </object>
   <object Name="ReshephWall5" Load="Merge">
     <part Name="Render" DisplayName="lecteur photon"/>
-    <part Name="Description" Short="Les têtes laser suivent l'action des galaxies spirales et brûlent des hologrammes sur des plaques de matière noire."/>
+    <part Name="Description" Short="Les têtes laser suivent l’action des galaxies spirales et brûlent des hologrammes sur des plaques de matière noire."/>
     <part Name="ChargeSink" NameForStatus="ParcoursRadiationPalimpsest"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReshephWall6" Load="Merge">
     <part Name="Render" DisplayName="évent normal"/>
-    <part Name="Description" Short="Des bourrasques de cristallisation normale sont forcées à sortir les vents d'échappement pour garder les noyaux informatiques libres et phénoménologiquement pliables."/>
-    <part Name="ChargeSink" NameForStatus="L'orthogonisation à travers le débit"/>
+    <part Name="Description" Short="Des bourrasques de cristallisation normale sont forcées à sortir les vents d’échappement pour garder les noyaux informatiques libres et phénoménologiquement pliables."/>
+    <part Name="ChargeSink" NameForStatus="L’orthogonisation à travers le débit"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReshephWall7" Load="Merge">
@@ -892,13 +892,13 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Archon Hologram" Load="Merge">
-    <part Name="Render" DisplayName="hologramme de l'ordinateur principal d'archon"/>
-    <part Name="Description" Short="Une représentation cohérente de l'énergie explosive de l'univers embouteillée dans un ampoule protégée et pistonnée dans une intelligence vaste et bordée. Les grands archons machiniques des Dévoreurs se sont fissurés dans leurs oracula, et, avec des baetyls comme des doigts, ils ont taillé le monde éveillé."/>
+    <part Name="Render" DisplayName="hologramme de l’ordinateur principal d’archon"/>
+    <part Name="Description" Short="Une représentation cohérente de l’énergie explosive de l’univers embouteillée dans un ampoule protégée et pistonnée dans une intelligence vaste et bordée. Les grands archons machiniques des Dévoreurs se sont fissurés dans leurs oracula, et, avec des baetyls comme des doigts, ils ont taillé le monde éveillé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Rebekah Hologram" Load="Merge">
     <part Name="Render" DisplayName="hologramme de Rébecca"/>
-    <part Name="Description" Short="La robe coule sur de petites épaules, et un voile latéral donne une forme glissante à un visage incliné à l'angle de l'anonymat. Enfin, libérée de la dentelle de son manchon, une main est mouillée comme une lampe sorcière, et brille en équité."/>
+    <part Name="Description" Short="La robe coule sur de petites épaules, et un voile latéral donne une forme glissante à un visage incliné à l’angle de l’anonymat. Enfin, libérée de la dentelle de son manchon, une main est mouillée comme une lampe sorcière, et brille en équité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Resheph Hologram" Load="Merge">
@@ -908,13 +908,13 @@
   </object>
   <object Name="BaseArkCore" Load="Merge">
     <part Name="Render" DisplayName="noyau non déterministe"/>
-    <part Name="Description" Short="Un rideau de bleu, magenta et écarlate suspendu sur la réserve sacrée de lune-et-soleil et d'or hypernova (les spécifications de couleur transmises directement par l'être mécanique qui a suivi les enthéos à l'intérieur). La matérialité brute est titrée à l'extérieur de la limite du conteneur et canalisée en doses gérées vers des processeurs qui la déchiffrent afin de faire l'incalculable : décider à partir de rien."/>
+    <part Name="Description" Short="Un rideau de bleu, magenta et écarlate suspendu sur la réserve sacrée de lune-et-soleil et d’or hypernova (les spécifications de couleur transmises directement par l’être mécanique qui a suivi les enthéos à l’intérieur). La matérialité brute est titrée à l’extérieur de la limite du conteneur et canalisée en doses gérées vers des processeurs qui la déchiffrent afin de faire l’incalculable : décider à partir de rien."/>
     <part Name="ChargeSink" NameForStatus="Matérialité"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sheyd" Load="Merge">
     <part Name="Render" DisplayName="Sheyed"/>
-    <part Name="Description" Short="Les shedim étaient étoilés de leur dieu-lune, négociés dans des rituels de cent ans aux archons mécaniques, et gardés comme animaux de compagnie. Une fois que l'histoire a prolongé le puits sombre du sultanat, ils ont été braconnés à l'extinction pour le lait de leurs précieuses iris."/>
+    <part Name="Description" Short="Les shedim étaient étoilés de leur dieu-lune, négociés dans des rituels de cent ans aux archons mécaniques, et gardés comme animaux de compagnie. Une fois que l’histoire a prolongé le puits sombre du sultanat, ils ont été braconnés à l’extinction pour le lait de leurs précieuses iris."/>
     <tag Name="PetResponse" Value="=subject.T= =verb:chirr=."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -924,7 +924,7 @@
   </object>
   <object Name="Wood-Carved Bookshelf" Load="Merge">
     <part Name="Render" DisplayName="étagère en bois"/>
-    <part Name="Description" Short="Les artisans du bois qui habitent le château imitent l'architecture forestière des gnomes et créent une hutte pour leurs récits de sphères extérieures."/>
+    <part Name="Description" Short="Les artisans du bois qui habitent le château imitent l’architecture forestière des gnomes et créent une hutte pour leurs récits de sphères extérieures."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wood-Carved Bed" Load="Merge">
@@ -934,7 +934,7 @@
   </object>
   <object Name="Wood-Carved Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise en bois"/>
-    <part Name="Description" Short="Les artisans du bois passent toute leur vie en conversation intime avec un seul arbre. À l'âge avancé, lorsque les rythmes de la Lune Grande occupent une part de plus en plus grande de leurs pensées, ils maîtrisent enfin l'art de la vapeur et plient le bois du cœur à leur volonté."/>
+    <part Name="Description" Short="Les artisans du bois passent toute leur vie en conversation intime avec un seul arbre. À l’âge avancé, lorsque les rythmes de la Lune Grande occupent une part de plus en plus grande de leurs pensées, ils maîtrisent enfin l’art de la vapeur et plient le bois du cœur à leur volonté."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wood-Carved Clothespress" Load="Merge">
@@ -944,77 +944,77 @@
   </object>
   <object Name="Wood-Carved Table" Load="Merge">
     <part Name="Render" DisplayName="table en bois"/>
-    <part Name="Description" Short="La courbure consciente de la surface magique se masque comme la peau du monde pour les esprits apprenants qui veulent tracer l'arc de la sorcellerie."/>
+    <part Name="Description" Short="La courbure consciente de la surface magique se masque comme la peau du monde pour les esprits apprenants qui veulent tracer l’arc de la sorcellerie."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Moted Lamp" Load="Merge">
     <part Name="Render" DisplayName="lampe à moteur"/>
-    <part Name="Description" Short="La mousse de fée pollue la colonne et la rend humide par la rosée de l'arc-en-ciel. À l'intérieur de l'ombre, les magies féeriques circulent dans une éternité sphérique."/>
+    <part Name="Description" Short="La mousse de fée pollue la colonne et la rend humide par la rosée de l’arc-en-ciel. À l’intérieur de l’ombre, les magies féeriques circulent dans une éternité sphérique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Qorish Veil" Load="Merge">
     <part Name="Render" DisplayName="voile de la sorcière Qorish"/>
-    <part Name="Description" Short="Quand un chant de pouvoir rugit dans la forêt et s'élance sur la peau du monde, le voile latéral protège les oreilles et les yeux de la sorcière."/>
+    <part Name="Description" Short="Quand un chant de pouvoir rugit dans la forêt et s’élance sur la peau du monde, le voile latéral protège les oreilles et les yeux de la sorcière."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Qorish Gown" Load="Merge">
     <part Name="Render" DisplayName="robe de sorcière Qorish"/>
-    <part Name="Description" Short="La mise en scène microscopique de la manche encode toute l'histoire de la sphère cristalline et de la Grande Lune, du moins du point de vue de la fée. Dans le fond du royaume et du château, le tissu brodé restitue la pression de la main gantée verrouillée dans la danse à la fête masquée."/>
+    <part Name="Description" Short="La mise en scène microscopique de la manche encode toute l’histoire de la sphère cristalline et de la Grande Lune, du moins du point de vue de la fée. Dans le fond du royaume et du château, le tissu brodé restitue la pression de la main gantée verrouillée dans la danse à la fête masquée."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Orchid Limestone" Load="Merge">
-    <part Name="Render" DisplayName="citron d'orchidée"/>
-    <part Name="Description" Short="L'astrocalcite brute fusionnée dans l'échappement des vaisseaux stellaires conserve les géométries biologiques et les teintes colorées de la vie en coquille. Elle sera finalement pressurisée et polie jusqu'à sa forme de maçonnerie."/>
+    <part Name="Render" DisplayName="citron d’orchidée"/>
+    <part Name="Description" Short="L’astrocalcite brute fusionnée dans l’échappement des vaisseaux stellaires conserve les géométries biologiques et les teintes colorées de la vie en coquille. Elle sera finalement pressurisée et polie jusqu’à sa forme de maçonnerie."/>
     <xtagGrammar massNoun="false" gender="m"/>
   </object>
   <object Name="Starship Nozzle" Load="Merge">
     <part Name="Render" DisplayName="buse de la navette spatiale"/>
-    <part Name="Description" Short="Le métal qui avait été extrait de la buse noire d'un vaisseau a été fondu par la Guilde des épuisateurs et jeté sur un échafaudage monumental. Les silhouettes des faunes voids grillés sont encore visibles sur la vernis brûlé."/>
+    <part Name="Description" Short="Le métal qui avait été extrait de la buse noire d’un vaisseau a été fondu par la Guilde des épuisateurs et jeté sur un échafaudage monumental. Les silhouettes des faunes voids grillés sont encore visibles sur la vernis brûlé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseStarOrchidTemplePlaqueEndcap" Load="Merge">
     <part Name="Render" DisplayName="buse de la navette spatiale"/>
-    <part Name="Description" Short="Le métal qui avait été extrait de la buse noire d'un vaisseau a été fondu par la Guilde des épuisateurs et jeté sur un échafaudage monumental. Les silhouettes des faunes voids grillés sont encore visibles sur la vernis brûlé."/>
+    <part Name="Description" Short="Le métal qui avait été extrait de la buse noire d’un vaisseau a été fondu par la Guilde des épuisateurs et jeté sur un échafaudage monumental. Les silhouettes des faunes voids grillés sont encore visibles sur la vernis brûlé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseStarOrchidTemplePlaque" Load="Merge">
-    <part Name="Render" DisplayName="plaque d'inauguration du temple"/>
+    <part Name="Render" DisplayName="plaque d’inauguration du temple"/>
     <part Name="Description" Short=""/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Orchid Temple Projector" Load="Merge">
     <part Name="Render" DisplayName="projecteur de temple"/>
-    <part Name="Description" Short="La poudre hyperdimensionnelle brille sur le disque de projection depuis qu'il a été inondé dans le film savonneux de l'interspace-temps. Le disque est maintenant silencieux, séparé de ses entanglements transcendants, sa base offrant un mur d'ombre pour que la mousse prospère."/>
+    <part Name="Description" Short="La poudre hyperdimensionnelle brille sur le disque de projection depuis qu’il a été inondé dans le film savonneux de l’interspace-temps. Le disque est maintenant silencieux, séparé de ses entanglements transcendants, sa base offrant un mur d’ombre pour que la mousse prospère."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseStarOrchidTempleGate" Load="Merge">
     <part Name="Render" DisplayName="porte du temple"/>
-    <part Name="Description" Short="L'escalier, la scène et la porte de boucle sont gravés en relief en marbre à leur environnement par un filament hyperdimensionnel. La vue holographique du temple d'un autre monde est évanouie, et à la place, des lys locaux remplissent le cadre."/>
+    <part Name="Description" Short="L’escalier, la scène et la porte de boucle sont gravés en relief en marbre à leur environnement par un filament hyperdimensionnel. La vue holographique du temple d’un autre monde est évanouie, et à la place, des lys locaux remplissent le cadre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Engine Crabs" Load="Merge">
     <part Name="Render" DisplayName="crabes à moteur"/>
-    <part Name="Description" Short="Des petits décapodes de coquille chrome ont voyagé dans les étoiles en parasites de moteurs à hédrons, buvant des déchets de torches et mordant à travers une ligne conductive. Maintenant, ils méditent sur leur jardin de retraite, ayant été tirés par la buse d'un vaisseau décommissionné et glissés vers le chantier."/>
+    <part Name="Description" Short="Des petits décapodes de coquille chrome ont voyagé dans les étoiles en parasites de moteurs à hédrons, buvant des déchets de torches et mordant à travers une ligne conductive. Maintenant, ils méditent sur leur jardin de retraite, ayant été tirés par la buse d’un vaisseau décommissionné et glissés vers le chantier."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Orchid Lily" Load="Merge">
     <part Name="Render" DisplayName="fleur étoilée des orchidées"/>
-    <part Name="Description" Short="Cinq lobes verdâtres tombent d'une fleur étoilée de la couleur d'un gaz d'échappement brûlant. Ils flottent en cercles, poussés par un impulsion rhizomique."/>
+    <part Name="Description" Short="Cinq lobes verdâtres tombent d’une fleur étoilée de la couleur d’un gaz d’échappement brûlant. Ils flottent en cercles, poussés par un impulsion rhizomique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Nails of Jy" Load="Merge">
     <part Name="Render" DisplayName="ongles de Jy"/>
-    <part Name="Description" Short="Des pointes rouges de l'extérieur percutent l'air de leur gant terrestre. Quand un souffle artificiel les éparpille, elles brillent et sifflent."/>
+    <part Name="Description" Short="Des pointes rouges de l’extérieur percutent l’air de leur gant terrestre. Quand un souffle artificiel les éparpille, elles brillent et sifflent."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ring of Moss" Load="Merge">
     <part Name="Render" DisplayName="bague de mousse"/>
-    <part Name="Description" Short="Le feuillage de la plante sacrée pousse sur un cercle de tiges mortes et boit à l'ombre du temple."/>
+    <part Name="Description" Short="Le feuillage de la plante sacrée pousse sur un cercle de tiges mortes et boit à l’ombre du temple."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Spoken Ionic" Load="Merge">
     <part Name="Render" DisplayName="{{zetachrome|paroles ioniques du cœur}}"/>
-    <part Name="Description" Short="D'après le tronc et les branches de l'arbre, on peut en déduire une disposition stellaire trop complexe pour la naissance naturelle d'étoiles. =pronouns.Possessive= Les rubans lancent la lumière comme du verre et dansent dans l'air vieilli, étranges éclaboussures d'une civilisation dépourvue de familiarité. =pronouns.possessive= l'étang étranger, le visiteur boit de l'eau fraîche dans une performance confuse."/>
+    <part Name="Description" Short="D’après le tronc et les branches de l’arbre, on peut en déduire une disposition stellaire trop complexe pour la naissance naturelle d’étoiles. =pronouns.Possessive= Les rubans lancent la lumière comme du verre et dansent dans l’air vieilli, étranges éclaboussures d’une civilisation dépourvue de familiarité. =pronouns.possessive= l’étang étranger, le visiteur boit de l’eau fraîche dans une performance confuse."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Coda Player Statue" Load="Merge">
@@ -1028,29 +1028,29 @@
   </object>
   <object Name="Chiliad Village Monument Orb" Load="Merge">
     <part Name="Render" DisplayName="orbe en verre"/>
-    <part Name="Description" Short="Une lentille de verre s'est formée sur la pierre lisse et ses nageoires cinétiques ont été coupées aux pôles."/>
+    <part Name="Description" Short="Une lentille de verre s’est formée sur la pierre lisse et ses nageoires cinétiques ont été coupées aux pôles."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Chest" Load="Merge">
-    <part Name="Description" Short="Des morceaux de cuivre en coins en spirale fixent le fond d'un vieux tronc en bois. En style de ses artisans mollusques, le haut est laissé sans métal et sans insignes."/>
+    <part Name="Description" Short="Des morceaux de cuivre en coins en spirale fixent le fond d’un vieux tronc en bois. En style de ses artisans mollusques, le haut est laissé sans métal et sans insignes."/>
   </object>
   <object Name="Chiliad Bottle" Load="Merge">
     <part Name="Description" Short="Une boucle sur le cou pélagique était tournée pour tenir à de grandes mains de calcaire. Le vaisseau sent le vin et la myrrhe."/>
   </object>
   <object Name="Chiliad Vase" Load="Merge">
-    <part Name="Description" Short="Les poignées de pouce sur les poignées et le cou montrent où le potier s'est précipité pour faire tourner l'argile et allumer le feu de la prochaine commande. Mais les bords de la praticité sont adoucis par une glaçure lente et riche en baies."/>
+    <part Name="Description" Short="Les poignées de pouce sur les poignées et le cou montrent où le potier s’est précipité pour faire tourner l’argile et allumer le feu de la prochaine commande. Mais les bords de la praticité sont adoucis par une glaçure lente et riche en baies."/>
   </object>
   <object Name="Chiliad Basket" Load="Merge">
-    <part Name="Description" Short="Les feuilles de palmier et de ruisseau colorés ont été tirées vers l'ouest pour conserver les rangées. Ses branches secondaires sont teintes d'un rouge sombre, comme celui d'une pomme."/>
+    <part Name="Description" Short="Les feuilles de palmier et de ruisseau colorés ont été tirées vers l’ouest pour conserver les rangées. Ses branches secondaires sont teintes d’un rouge sombre, comme celui d’une pomme."/>
   </object>
   <object Name="Chiliad Floor Cusion" Load="Merge">
-    <part Name="Description" Short="Un dôme d'oreiller en poils de chèvre permet de se reposer sous des angles bas et ensoleillés."/>
+    <part Name="Description" Short="Un dôme d’oreiller en poils de chèvre permet de se reposer sous des angles bas et ensoleillés."/>
   </object>
   <object Name="Chiliad Table" Load="Merge">
-    <part Name="Description" Short="Une grande planche de bois à taille ovale avait été levée sur les jambes et avait fait le tableau de festin pour un roi. Puis un hache de dispute l'avait fendue en morceaux, et ces enfants avaient été emportés et rasés pour fournir à nouveau une surface plate."/>
+    <part Name="Description" Short="Une grande planche de bois à taille ovale avait été levée sur les jambes et avait fait le tableau de festin pour un roi. Puis un hache de dispute l’avait fendue en morceaux, et ces enfants avaient été emportés et rasés pour fournir à nouveau une surface plate."/>
   </object>
   <object Name="Chiliad Oven" Load="Merge">
-    <part Name="Description" Short="La chaleur émanant du feu de l'épaisse cuisinière en terre cuite et l'odeur de nourriture délicieuse, la hauteur de la terrasse est peinte avec les miels et les confits de la nouvelle saison."/>
+    <part Name="Description" Short="La chaleur émanant du feu de l’épaisse cuisinière en terre cuite et l’odeur de nourriture délicieuse, la hauteur de la terrasse est peinte avec les miels et les confits de la nouvelle saison."/>
   </object>
   <object Name="Chiliad Torchpost" Load="Merge">
     <part Name="Description" Short="Un Y brûlant de bois sec et de fer en cupole illumine les domiciles."/>
@@ -1059,7 +1059,7 @@
     <part Name="Description" Short="Un Y brûlant de bois sec et de fer en cupole illumine les domiciles."/>
   </object>
   <object Name="Mechanical Golem" Load="Merge">
-    <part Name="Description" Short="Les déchets métalliques des éléments sont soudés ensemble dans la sculpture des caractéristiques mythiques: =body.features=. Une vieille soupe et des taches de =catalyst= tachent son torse rouillé, et dans la lumière fumante, sa pose évoque la présence d'un mourant =atzmus.creature=. Les membres de fer ont été battus en forme de =armament.skill.snippet=, et au centre de la masse pend le sceau cassé de =hamsa.an=."/>
+    <part Name="Description" Short="Les déchets métalliques des éléments sont soudés ensemble dans la sculpture des caractéristiques mythiques : =body.features=. Une vieille soupe et des taches de =catalyst= tachent son torse rouillé, et dans la lumière fumante, sa pose évoque la présence d’un mourant =atzmus.creature=. Les membres de fer ont été battus en forme de =armament.skill.snippet=, et au centre de la masse pend le sceau cassé de =hamsa.an=."/>
     <part Name="Interactable" Action="entrer" Message="=object.Does:être= trop vieux et rouillé pour entrer."/>
     <part Name="ChargeSink" NameForStatus="PrimeMover"/>
   </object>
@@ -1070,17 +1070,17 @@
   </object>
   <object Name="Chiliad Slynth Grit Gate" Load="Merge">
     <part Name="Render" DisplayName="moine-clés"/>
-    <part Name="Description" Short="=pronouns.Possessive= les tiges des doigts ont atteint une longueur de manœuvre, et =pronouns.subjective= =verb:se tendre:afterpronoun= =pronouns.possessive= l'adhérence des racines au sous-sol pour augmenter le couple de =pronouns.possessive= Le tour de la clé."/>
+    <part Name="Description" Short="=pronouns.Possessive= les tiges des doigts ont atteint une longueur de manœuvre, et =pronouns.subjective= =verb:se tendre:afterpronoun= =pronouns.possessive= l’adhérence des racines au sous-sol pour augmenter le couple de =pronouns.possessive= Le tour de la clé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Bey Lah" Load="Merge">
     <part Name="Render" DisplayName="scout de la ligne"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:renifler:afterpronoun= l'air et =verb:trépigner:afterpronoun= =pronouns.possessive= Les feuilles de poussière poussant et de couleur ocre =pronouns.possessive= couronne et prairie =pronouns.possessive= Des hautes quantités."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:renifler:afterpronoun= l’air et =verb:trépigner:afterpronoun= =pronouns.possessive= Les feuilles de poussière poussant et de couleur ocre =pronouns.possessive= couronne et prairie =pronouns.possessive= Des hautes quantités."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Kyakukya" Load="Merge">
     <part Name="Render" DisplayName="bouches de citron"/>
-    <part Name="Description" Short="Une troupe de champignons a pris racine symbiotique dans =pronouns.possessive= couronne de fleurs. =pronouns.Possessive= les tiges sont plantées et poivrées d'épices, et =pronouns.subjective= =verb:remuer:afterpronoun= Un coup de poing avec un ladel en bois."/>
+    <part Name="Description" Short="Une troupe de champignons a pris racine symbiotique dans =pronouns.possessive= couronne de fleurs. =pronouns.Possessive= les tiges sont plantées et poivrées d’épices, et =pronouns.subjective= =verb:remuer:afterpronoun= Un coup de poing avec un ladel en bois."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Slynth Ezra" Load="Merge">
@@ -1095,7 +1095,7 @@
   </object>
   <object Name="Chiliad Slynth Mechanimists" Load="Merge">
     <part Name="Render" DisplayName="cantor slynth"/>
-    <part Name="Description" Short="Le fleur-être met en place le capot diodique de l'église chromique et crépite les pétales secs ensemble à une mesure hymnale. =pronouns.possessive= - Des feuilles au cou."/>
+    <part Name="Description" Short="Le fleur-être met en place le capot diodique de l’église chromique et crépite les pétales secs ensemble à une mesure hymnale. =pronouns.possessive= - Des feuilles au cou."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Mopango" Load="Merge">
@@ -1105,12 +1105,12 @@
   </object>
   <object Name="Chiliad Slynth Chavvah" Load="Merge">
     <part Name="Render" DisplayName="slynth cristalline"/>
-    <part Name="Description" Short="Une éclaboussure de cristal est placée au cœur de =pronouns.possessive= La couronne fleurie et brille avec la visibilité au lieu des yeux. =pronouns.possessive= corps verdureux, l'air vibre avec un hurlement dégoûtant."/>
+    <part Name="Description" Short="Une éclaboussure de cristal est placée au cœur de =pronouns.possessive= La couronne fleurie et brille avec la visibilité au lieu des yeux. =pronouns.possessive= corps verdureux, l’air vibre avec un hurlement dégoûtant."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Slynth Village" Load="Merge">
     <part Name="Render" DisplayName="villageois slynth"/>
-    <part Name="Description" Short="=pronouns.Possessive= La végétation verdoyante s'est tissée à un avant-goût triangulaire, et =pronouns.subjective= =verb:se cambrer:afterpronoun= Un couple d'yeux chaleureux imprime la convivialité."/>
+    <part Name="Description" Short="=pronouns.Possessive= La végétation verdoyante s’est tissée à un avant-goût triangulaire, et =pronouns.subjective= =verb:se cambrer:afterpronoun= Un couple d’yeux chaleureux imprime la convivialité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nacham's Loom" Load="Merge">
@@ -1120,77 +1120,77 @@
   </object>
   <object Name="Kah's Conveyor" Load="Merge">
     <part Name="Render" DisplayName="transporteur de Kah"/>
-    <part Name="Description" Short="Le câble à ruban est enfilé dans une unité d'entraînement en forme de lemnicate et en boucles avec mouvement perpétuel."/>
+    <part Name="Description" Short="Le câble à ruban est enfilé dans une unité d’entraînement en forme de lemnicate et en boucles avec mouvement perpétuel."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Va'am's Blower" Load="Merge">
-    <part Name="Render" DisplayName="souffleur de Va'am"/>
-    <part Name="Description" Short="Un tambour océanique est monté contre une roue motrice pour forcer l'air et les électroparticules dans un entonnoir dépressurisé."/>
+    <part Name="Render" DisplayName="souffleur de Va’am"/>
+    <part Name="Description" Short="Un tambour océanique est monté contre une roue motrice pour forcer l’air et les électroparticules dans un entonnoir dépressurisé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dagasha's Crucifix" Load="Merge">
     <part Name="Render" DisplayName="crucifix de Dagasha"/>
-    <part Name="Description" Short="Un rebord de branches de poils cristallins a été déformé en forme de croix emblématique. L'entré est contraint à devenir concave."/>
+    <part Name="Description" Short="Un rebord de branches de poils cristallins a été déformé en forme de croix emblématique. L’entré est contraint à devenir concave."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TauNoLongerFigurine" Load="Merge">
     <part Name="Render" DisplayName="statue du malheur de cristal en {{B|saphir}}"/>
-    <part Name="Description" Short="C'est une ressemblance riche de facettes de la terreur nocturne qui détourne les mers fluides en grille morte, qui stalactite dans d'autres rêves pour vaporiser leurs rêveurs."/>
+    <part Name="Description" Short="C’est une ressemblance riche de facettes de la terreur nocturne qui détourne les mers fluides en grille morte, qui stalactite dans d’autres rêves pour vaporiser leurs rêveurs."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="WanderingTauFigurine" Load="Merge">
     <part Name="Render" DisplayName="statue du bijou errant en {{B|saphir}}"/>
-    <part Name="Description" Short="Dans chaque hameau de colline, sous l'horizon, on raconte la histoire de la Jewel qui est venue. Beaucoup est appris d'elle ou peu, mais la portraiture de ses facettes larges et brillantes reste constante."/>
+    <part Name="Description" Short="Dans chaque hameau de colline, sous l’horizon, on raconte la histoire de la Jewel qui est venue. Beaucoup est appris d’elle ou peu, mais la portraiture de ses facettes larges et brillantes reste constante."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="DeadTauFigurine" Load="Merge">
     <part Name="Render" DisplayName="statue du Chasseur de rêves en {{B|saphir}}"/>
-    <part Name="Description" Short="Une complexité cristalline est représentée au moment éternel de la fracture. La sculpture est immobile et en tant qu'être hyperkinétique, encodant toutes les possibilités dans ses ellipses, puis se résolvant en aucune."/>
+    <part Name="Description" Short="Une complexité cristalline est représentée au moment éternel de la fracture. La sculpture est immobile et en tant qu’être hyperkinétique, encodant toutes les possibilités dans ses ellipses, puis se résolvant en aucune."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Godling" Load="Merge">
     <part Name="Render" DisplayName="fille divine"/>
-    <part Name="Description" Short="Une créature d'aile, de patte et de colonne vertébrale s'incline jusqu'au poids des années, la langue tra'la' un écho riche et mélancolique, le visage brillant dans le spectre lumineux de l'affection. Une huile irisée tourbillonne sous =pronouns.possessive= peau translucide et projette des arcs-en-ciel qui s'écoulent en bandes tridimensionnelles. L'entité attend impromptue."/>
+    <part Name="Description" Short="Une créature d’aile, de patte et de colonne vertébrale s’incline jusqu’au poids des années, la langue tra’la’ un écho riche et mélancolique, le visage brillant dans le spectre lumineux de l’affection. Une huile irisée tourbillonne sous =pronouns.possessive= peau translucide et projette des arcs-en-ciel qui s’écoulent en bandes tridimensionnelles. L’entité attend impromptue."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="True Godling" Load="Merge">
     <part Name="Render" DisplayName="fille divine"/>
-    <part Name="Description" Short="Une créature d'aile, de patte et de colonne vertébrale s'incline jusqu'au poids des années, la langue tra'la' un écho riche et mélancolique, le visage brillant dans le spectre lumineux de l'affection. Une huile irisée tourbillonne sous =pronouns.possessive= peau mosaïque (fractalisée par =pronouns.possessive= lignée multi-threadée) et projette des arcs-en-ciel qui s'écoulent en bandes sept dimensionnelles. L'entité attend impromptue."/>
+    <part Name="Description" Short="Une créature d’aile, de patte et de colonne vertébrale s’incline jusqu’au poids des années, la langue tra’la’ un écho riche et mélancolique, le visage brillant dans le spectre lumineux de l’affection. Une huile irisée tourbillonne sous =pronouns.possessive= peau mosaïque (fractalisée par =pronouns.possessive= lignée multi-threadée) et projette des arcs-en-ciel qui s’écoulent en bandes sept dimensionnelles. L’entité attend impromptue."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fool of the Gyre" Load="Merge">
     <part Name="Render" DisplayName="fou de la Gyre"/>
-    <part Name="Description" Short="Une figure élancée dans des vêtements de mille ans prance, et les petites cloches de péage suspendues à =pronouns.possessive= archère résonnent et tintent. Attendre tous ou aucun, seul de =pronouns.possessive= ordre désert, =pronouns.subjective= =verb:parler:afterpronoun= avec le privilège d'un imbécile dans le sous-texte d'une réalité plus riche."/>
+    <part Name="Description" Short="Une figure élancée dans des vêtements de mille ans prance, et les petites cloches de péage suspendues à =pronouns.possessive= archère résonnent et tintent. Attendre tous ou aucun, seul de =pronouns.possessive= ordre désert, =pronouns.subjective= =verb:parler:afterpronoun= avec le privilège d’un imbécile dans le sous-texte d’une réalité plus riche."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Hologram Locket" Load="Merge">
-    <part Name="Render" DisplayName="médaillon d'ursin"/>
+    <part Name="Render" DisplayName="médaillon d’ursin"/>
     <part Name="Description" Short="Une camée de météorite sardonyx porte un sceau de clan inconnu en écriture floride, sérifié avec de minuscules engrenages et voiles."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Starshiib Hologram" Load="Merge">
-    <part Name="Render" DisplayName="hologramme de l'extérieur du monde"/>
-    <part Name="Description" Short="Les plumes se rétractent en vis calcite, marquant la créature dans une grille hexagonale, et les oreilles de l'expression catholique se balancent comme des quarks. La veste gyroscopique du commodore reste immobile tandis que la sculpture lumineuse périphérique tique avec les mouvements subtils de la vie."/>
+    <part Name="Render" DisplayName="hologramme de l’extérieur du monde"/>
+    <part Name="Description" Short="Les plumes se rétractent en vis calcite, marquant la créature dans une grille hexagonale, et les oreilles de l’expression catholique se balancent comme des quarks. La veste gyroscopique du commodore reste immobile tandis que la sculpture lumineuse périphérique tique avec les mouvements subtils de la vie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Amaranthine Dust" Load="Merge">
-    <part Name="Render" DisplayName="{{r|poussière d'amaranthine}}"/>
+    <part Name="Render" DisplayName="{{r|poussière d’amaranthine}}"/>
     <part Name="Description" Short="Le cristal sombre a été brisé et réduit en poussière. Un million de mondes de soi ont été effondrés."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="LoveAndFearCompleted" Load="Merge">
     <part Name="Render" DisplayName="{{W|Récit d’amour à Bey Lah}}"/>
-    <part Name="Description" Short="Plusieurs feuilles de parchemin déchirées et tachées par l'âge sont liées les unes aux autres par une sorte de colle."/>
+    <part Name="Description" Short="Plusieurs feuilles de parchemin déchirées et tachées par l’âge sont liées les unes aux autres par une sorte de colle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="LoveAndFearUncompleted" Load="Merge">
     <part Name="Render" DisplayName="{{W|Récit de peur à Bey Lah}}"/>
-    <part Name="Description" Short="Plusieurs feuilles de parchemin déchirées et tachées par l'âge sont liées les unes aux autres par une sorte de colle."/>
+    <part Name="Description" Short="Plusieurs feuilles de parchemin déchirées et tachées par l’âge sont liées les unes aux autres par une sorte de colle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Antelopes" Load="Merge">
     <part Name="Render" DisplayName="kudu =creatureRegionAdjective="/>
-    <part Name="Description" Short="De grandes cornes en spirale émergent d'une tête fièrement tenue."/>
+    <part Name="Description" Short="De grandes cornes en spirale émergent d’une tête fièrement tenue."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Apes" Load="Merge">
@@ -1210,18 +1210,18 @@
   </object>
   <object Name="Chiliad Creature Baetyls" Load="Merge">
     <part Name="Render" DisplayName="baétyl =creatureRegionAdjective="/>
-    <part Name="Description" Short="Une sphère cristalline recouverte de mousse s'accroupit dans une observation bien pratiquée."/>
+    <part Name="Description" Short="Une sphère cristalline recouverte de mousse s’accroupit dans une observation bien pratiquée."/>
     <part Name="PartsGas" NameForStatus="Répulsion particulaire"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Barathrumites" Load="Merge">
     <part Name="Render" DisplayName="moteur =creatureRegionNoun="/>
-    <part Name="Description" Short="=pronouns.Possessive= les épaules et les extrémités de =pronouns.possessive= plumes ont commencé à s'obscurcir."/>
+    <part Name="Description" Short="=pronouns.Possessive= les épaules et les extrémités de =pronouns.possessive= plumes ont commencé à s’obscurcir."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Bears" Load="Merge">
     <part Name="Render" DisplayName="ours =creatureRegionAdjective="/>
-    <part Name="Description" Short="Les grandes ailes poilues battent les insectes sur =pronouns.possessive= l'oreille, puis s'étendent sur un large dos oursin."/>
+    <part Name="Description" Short="Les grandes ailes poilues battent les insectes sur =pronouns.possessive= l’oreille, puis s’étendent sur un large dos oursin."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Birds" Load="Merge">
@@ -1231,7 +1231,7 @@
   </object>
   <object Name="Chiliad Creature Cannibals" Load="Merge">
     <part Name="Render" DisplayName="cannibale =creatureRegionAdjective="/>
-    <part Name="Description" Short="Le poids de l'air épais pousse =pronouns.objective= vers le bas sur =pronouns.possessive= décharges surchargées."/>
+    <part Name="Description" Short="Le poids de l’air épais pousse =pronouns.objective= vers le bas sur =pronouns.possessive= décharges surchargées."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Cats" Load="Merge">
@@ -1241,18 +1241,18 @@
   </object>
   <object Name="Chiliad Creature Chavvah" Load="Merge">
     <part Name="Render" DisplayName="tintinnabule =creatureRegionAdjective="/>
-    <part Name="Description" Short="Un cristal qui s'agite déchire les rayons lumineux environnants avec =pronouns.possessive= tourner et faire des cranes."/>
+    <part Name="Description" Short="Un cristal qui s’agite déchire les rayons lumineux environnants avec =pronouns.possessive= tourner et faire des cranes."/>
     <xtagTextFragments PoeticFeatures="peau réfractive, doigts prismatiques, luminosité lucide"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Consortium" Load="Merge">
     <part Name="Render" DisplayName="consortium =creatureRegionNoun="/>
-    <part Name="Description" Short="La plante gonfle en présence d'un autre et se baigne dans la lumière douce."/>
+    <part Name="Description" Short="La plante gonfle en présence d’un autre et se baigne dans la lumière douce."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Crabs" Load="Merge">
     <part Name="Render" DisplayName="crabe =creatureRegionAdjective="/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:planer:afterpronoun= bas au sol et coupe l'herbe en paires."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:planer:afterpronoun= bas au sol et coupe l’herbe en paires."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Cragmensch" Load="Merge">
@@ -1272,12 +1272,12 @@
   </object>
   <object Name="Chiliad Creature Dromads" Load="Merge">
     <part Name="Render" DisplayName="dromade =creatureRegionNoun="/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:remuer:afterpronoun= =pronouns.possessive= cou au rythme saccadé du vent et pousse =pronouns.possessive= bosse vers l'avant."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:remuer:afterpronoun= =pronouns.possessive= cou au rythme saccadé du vent et pousse =pronouns.possessive= bosse vers l’avant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Equines" Load="Merge">
     <part Name="Render" DisplayName="zèbre =creatureRegionAdjective="/>
-    <part Name="Description" Short="=pronouns.Possessive= les flancs rayés tirent et puis vertigineux l'œil."/>
+    <part Name="Description" Short="=pronouns.Possessive= les flancs rayés tirent et puis vertigineux l’œil."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Farmers" Load="Merge">
@@ -1287,7 +1287,7 @@
   </object>
   <object Name="Chiliad Creature Wardens" Load="Merge">
     <part Name="Render" DisplayName="gardien =creatureRegionAdjective="/>
-    <part Name="Description" Short="Tense arms brace =pronouns.possessive= l'arme et =pronouns.subjective= =verb:tenir:afterpronoun= et que ton regard soit attentif à la mesure du doute."/>
+    <part Name="Description" Short="Tense arms brace =pronouns.possessive= l’arme et =pronouns.subjective= =verb:tenir:afterpronoun= et que ton regard soit attentif à la mesure du doute."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Fish" Load="Merge">
@@ -1297,7 +1297,7 @@
   </object>
   <object Name="Chiliad Creature Flowers" Load="Merge">
     <part Name="Render" DisplayName="floraison =creatureRegionNoun="/>
-    <part Name="Description" Short="La stigmatisation et le style étouffants sont à la portée d'une fleur galante."/>
+    <part Name="Description" Short="La stigmatisation et le style étouffants sont à la portée d’une fleur galante."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Frogs" Load="Merge">
@@ -1312,7 +1312,7 @@
   </object>
   <object Name="Chiliad Creature Girsh" Load="Merge">
     <part Name="Render" DisplayName="girshlin =creatureRegionAdjective="/>
-    <part Name="Description" Short="Pools de salive d'orchidées étoilées aux extrémités de =pronouns.possessive= Des dents et des gouttes au sol."/>
+    <part Name="Description" Short="Pools de salive d’orchidées étoilées aux extrémités de =pronouns.possessive= Des dents et des gouttes au sol."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Goatfolk" Load="Merge">
@@ -1328,12 +1328,12 @@
   </object>
   <object Name="Chiliad Creature Gyre Wights" Load="Merge">
     <part Name="Render" DisplayName="=creatureRegionNoun= du Gyre"/>
-    <part Name="Description" Short="Une neige arrière-longue tombe en caprice métamorphique alors que l'acolyte de la mort/vie saute vers les trois corps de l'étoile et de la maison."/>
+    <part Name="Description" Short="Une neige arrière-longue tombe en caprice métamorphique alors que l’acolyte de la mort/vie saute vers les trois corps de l’étoile et de la maison."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Hermits" Load="Merge">
     <part Name="Render" DisplayName="émir =creatureRegionAdjective="/>
-    <part Name="Description" Short="Une bulle d'aquarium recouverte de verre en kelp garde l'ermité à distance du monde éveillé."/>
+    <part Name="Description" Short="Une bulle d’aquarium recouverte de verre en kelp garde l’ermité à distance du monde éveillé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Entropic" Load="Merge">
@@ -1348,17 +1348,17 @@
   </object>
   <object Name="Chiliad Creature Insects" Load="Merge">
     <part Name="Render" DisplayName="mouche =creatureRegionAdjective="/>
-    <part Name="Description" Short="Une paire de mosaïques de chitine en papier frappe l'air épais, et un segment de bulbe vitré chatouille derrière."/>
+    <part Name="Description" Short="Une paire de mosaïques de chitine en papier frappe l’air épais, et un segment de bulbe vitré chatouille derrière."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Issachari" Load="Merge">
-    <part Name="Render" DisplayName="issahari =creatureRegionNoun="/>
+    <part Name="Render" DisplayName="issachari =creatureRegionNoun="/>
     <part Name="Description" Short="Le vent presse un décolleté en bordure et un collier sur une forme humaine."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Mechanimists" Load="Merge">
     <part Name="Render" DisplayName="mécanimiste =creatureRegionNoun="/>
-    <part Name="Description" Short="La créature porte le capot diodique de l'église chromique, mais =pronouns.possessive= Les robes de campagne ne portent aucune rigidité cérémonielle."/>
+    <part Name="Description" Short="La créature porte le capot diodique de l’église chromique, mais =pronouns.possessive= Les robes de campagne ne portent aucune rigidité cérémonielle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Merchants" Load="Merge">
@@ -1368,17 +1368,17 @@
   </object>
   <object Name="Chiliad Creature Mollusks" Load="Merge">
     <part Name="Render" DisplayName="moustiquaire =creatureRegionAdjective="/>
-    <part Name="Description" Short="Un hache de tissu gras sort d'une coquille à bivalve rayée par une machine."/>
+    <part Name="Description" Short="Un hache de tissu gras sort d’une coquille à bivalve rayée par une machine."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Mopango" Load="Merge">
     <part Name="Render" DisplayName="mopango =creatureRegionNoun="/>
-    <part Name="Description" Short="Une lumière douce qui rayonne à l'intérieur =pronouns.possessive= des écailles et des enhalos, la pélérine enrouée sur le dessus =pronouns.possessive= Le cou."/>
+    <part Name="Description" Short="Une lumière douce qui rayonne à l’intérieur =pronouns.possessive= des écailles et des enhalos, la pélérine enrouée sur le dessus =pronouns.possessive= Le cou."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Strangers" Load="Merge">
     <part Name="Render" DisplayName="être mystérieux =creatureRegionNoun="/>
-    <part Name="Description" Short="=pronouns.Possessive= Le manteau à la taille de la tête (tressé sur les rives d'une rivière oubliée) accorde un accent à une posture mince de calme attentif."/>
+    <part Name="Description" Short="=pronouns.Possessive= Le manteau à la taille de la tête (tressé sur les rives d’une rivière oubliée) accorde un accent à une posture mince de calme attentif."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Naphtaali" Load="Merge">
@@ -1398,22 +1398,22 @@
   </object>
   <object Name="Chiliad Creature Roots" Load="Merge">
     <part Name="Render" DisplayName="racine =creatureRegionAdjective="/>
-    <part Name="Description" Short="Des spirales inversées de tissu épongeux dégustent l'air de surface d'une plante souterraine en fleurs."/>
+    <part Name="Description" Short="Des spirales inversées de tissu épongeux dégustent l’air de surface d’une plante souterraine en fleurs."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Snapjaws" Load="Merge">
     <part Name="Render" DisplayName="claquemâchoire =creatureRegionNoun="/>
-    <part Name="Description" Short="Les bâtons et les chaudières à pointes sont alignés sur l'angle de =pronouns.possessive= mousson fourrureux et =pronouns.possessive= Les oreilles se remuent d'une joie étrange et familière."/>
+    <part Name="Description" Short="Les bâtons et les chaudières à pointes sont alignés sur l’angle de =pronouns.possessive= mousson fourrureux et =pronouns.possessive= Les oreilles se remuent d’une joie étrange et familière."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Robots" Load="Merge">
     <part Name="Render" DisplayName="machine =creatureRegionNoun="/>
-    <part Name="Description" Short="Les radars d'épaule se tournent vers la lune comme des épaules animées, et =pronouns.possessive= Les bottes de bouteille font une marche mécanique."/>
+    <part Name="Description" Short="Les radars d’épaule se tournent vers la lune comme des épaules animées, et =pronouns.possessive= Les bottes de bouteille font une marche mécanique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Succulents" Load="Merge">
     <part Name="Render" DisplayName="cactus =creatureRegionAdjective="/>
-    <part Name="Description" Short="Les bras canalisés se balancent et aspirent l'humidité de l'air épais, tandis que les fissures de =pronouns.possessive= pot d'argile montrent une soif de croissance."/>
+    <part Name="Description" Short="Les bras canalisés se balancent et aspirent l’humidité de l’air épais, tandis que les fissures de =pronouns.possessive= pot d’argile montrent une soif de croissance."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Svardym" Load="Merge">
@@ -1423,12 +1423,12 @@
   </object>
   <object Name="Chiliad Creature Swine" Load="Merge">
     <part Name="Render" DisplayName="porc =creatureRegionAdjective="/>
-    <part Name="Description" Short="La vie du village a incliné le cochon et a usé les cheveux de =pronouns.possessive= ham. Les avant-bras de =pronouns.possessive= s'élargissent dans la signature de l'utilisation d'outils métalliques."/>
+    <part Name="Description" Short="La vie du village a incliné le cochon et a usé les cheveux de =pronouns.possessive= ham. Les avant-bras de =pronouns.possessive= s’élargissent dans la signature de l’utilisation d’outils métalliques."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Tortoises" Load="Merge">
     <part Name="Render" DisplayName="tortue =creatureRegionAdjective="/>
-    <part Name="Description" Short="Le tourbillon éolien des éons a râpé le plâtre jusqu'à une vieille pierre lisse, et a laissé l'ami coquillage avec un sourire amer."/>
+    <part Name="Description" Short="Le tourbillon éolien des éons a râpé le plâtre jusqu’à une vieille pierre lisse, et a laissé l’ami coquillage avec un sourire amer."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Trees" Load="Merge">
@@ -1438,12 +1438,12 @@
   </object>
   <object Name="Chiliad Creature Trolls" Load="Merge">
     <part Name="Render" DisplayName="trolls =creatureRegionNoun="/>
-    <part Name="Description" Short="Un être rocheux d'argile durcie a des poils et de l'herbe qui poussent entre les fissures de pression sur =pronouns.possessive= épaules et le dos."/>
+    <part Name="Description" Short="Un être rocheux d’argile durcie a des poils et de l’herbe qui poussent entre les fissures de pression sur =pronouns.possessive= épaules et le dos."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Unshelled Reptiles" Load="Merge">
     <part Name="Render" DisplayName="lézard =creatureRegionAdjective="/>
-    <part Name="Description" Short="Un glandon s'enfonce dans les basses terres pour naviguer dans les vallées et les lieux de la petite planète."/>
+    <part Name="Description" Short="Un glandon s’enfonce dans les basses terres pour naviguer dans les vallées et les lieux de la petite planète."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Urchins" Load="Merge">
@@ -1458,12 +1458,12 @@
   </object>
   <object Name="Chiliad Creature Water" Load="Merge">
     <part Name="Render" DisplayName="baron =creatureRegionAdjective="/>
-    <part Name="Description" Short="L'art de s'asseoir est pratiqué avec les nuances de la chromodynamique quantique, parmi les castes flottantes. =pronouns.subjective= =verb:se percher:afterpronoun= sur =pronouns.possessive= parallèle de marche et =verb:boire:afterpronoun= dans le royaume des nobles."/>
+    <part Name="Description" Short="L’art de s’asseoir est pratiqué avec les nuances de la chromodynamique quantique, parmi les castes flottantes. =pronouns.subjective= =verb:se percher:afterpronoun= sur =pronouns.possessive= parallèle de marche et =verb:boire:afterpronoun= dans le royaume des nobles."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Winged Mammals" Load="Merge">
     <part Name="Render" DisplayName="chauve-souris =creatureRegionAdjective="/>
-    <part Name="Description" Short="Le bâtonnet aux yeux larges fait une nuisance dans l'espace sombre de la carcasse."/>
+    <part Name="Description" Short="Le bâtonnet aux yeux larges fait une nuisance dans l’espace sombre de la carcasse."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Worms" Load="Merge">
@@ -1473,7 +1473,7 @@
   </object>
   <object Name="Chiliad Creature Seekers" Load="Merge">
     <part Name="Render" DisplayName="=creatureRegionNoun= de la Voie sans regard"/>
-    <part Name="Description" Short="Les rubans latéraux de la mode de la fin Seeker tournoient dans l'air humide, et avec un hmmph sans geste, =pronouns.subjective= =verb:effleurer:afterpronoun= la saleté de =pronouns.possessive= cowl."/>
+    <part Name="Description" Short="Les rubans latéraux de la mode de la fin Seeker tournoient dans l’air humide, et avec un hmmph sans geste, =pronouns.subjective= =verb:effleurer:afterpronoun= la saleté de =pronouns.possessive= cowl."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Pariahs" Load="Merge">
@@ -1529,7 +1529,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Strangle" Load="Merge">
-    <part Name="Render" DisplayName="main d'étranglement"/>
+    <part Name="Render" DisplayName="main d’étranglement"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Spines" Load="Merge">

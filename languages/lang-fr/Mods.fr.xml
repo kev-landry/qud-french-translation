@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <mods Lang="fr" Encoding="utf-8">
-  <mod Part="ModLacquered" TinkerCategory="utilisation" TinkerDisplayName="Laqué" Description="Laqué: cet article ne peut pas rouiller."/>
+  <mod Part="ModLacquered" TinkerCategory="utilisation" TinkerDisplayName="Laqué" Description="Laqué : cet article ne peut pas rouiller."/>
   <mod Part="ModSturdy" TinkerCategory="utilisation" TinkerDisplayName="solide" Description="Cet article ne peut pas se casser."/>
   <mod Part="ModSlender" TinkerCategory="utilisation" TinkerDisplayName="fin" Description="Ce produit pèse moins que la normale."/>
   <mod Part="ModWillowy" TinkerCategory="utilisation" TinkerDisplayName="élastique" Description="Cet article pèse beaucoup moins que la normale."/>
   <mod Part="ModSuspensor" TinkerCategory="utilisation" TinkerDisplayName="équipés de suspenseurs"/>
-  <mod Part="ModJewelEncrusted" TinkerCategory="utilisation" TinkerDisplayName="à l'encrustation de bijoux" Description="Jewel-Encrusted: Cet article est beaucoup plus précieux que d'habitude et donne au porteur une réputation de plus de 100 avec les barons de l'eau."/>
+  <mod Part="ModJewelEncrusted" TinkerCategory="utilisation" TinkerDisplayName="à l’encrustation de bijoux" Description="Jewel-Encrusted : Cet article est beaucoup plus précieux que d’habitude et donne au porteur une réputation de plus de 100 avec les barons de l’eau."/>
   <mod Part="ModDrumLoaded" TinkerCategory="fusils" TinkerDisplayName="à bobines" Description="Cette arme peut contenir 20% de munitions supplémentaires."/>
   <mod Part="ModScoped" TinkerCategory="fusils" TinkerDisplayName="à portée de main" Description="Cette arme a augmenté sa précision."/>
   <mod Part="ModLiquidCooled" TinkerCategory="fusils" TinkerDisplayName="à refroidissement liquide"/>
-  <mod Part="ModBeamsplitter" TinkerCategory="fusils" TinkerDisplayName="équipé d'un détachement de faisceaux"/>
+  <mod Part="ModBeamsplitter" TinkerCategory="fusils" TinkerDisplayName="équipé d’un détachement de faisceaux"/>
   <mod Part="ModNanon" TinkerCategory="fusils" TinkerDisplayName="le nanon"/>
   <mod Part="ModSharp" TinkerCategory="armes de combat" TinkerDisplayName="de la peau" Description="Aiguille : +1 à des lancers de pénétration"/>
-  <mod Part="ModMasterwork" TinkerCategory="armes de combat" TinkerDisplayName="chef-d'œuvre" Description="Arme d'élite : Cette arme marque deux fois plus souvent des coups critiques."/>
+  <mod Part="ModMasterwork" TinkerCategory="armes de combat" TinkerDisplayName="chef-d’œuvre" Description="Arme d’élite : Cette arme marque deux fois plus souvent des coups critiques."/>
   <mod Part="ModDisplacer" TinkerCategory="armes de combat" TinkerDisplayName="délocalisateur"/>
   <mod Part="ModMorphogenetic" TinkerCategory="armes de combat" TinkerDisplayName="morphogénique"/>
   <mod Part="ModSerrated" TinkerCategory="armes de combat" TinkerDisplayName="à serré" Description="Cette arme a 3% de chances de démembrer les adversaires."/>
@@ -21,13 +21,13 @@
   <mod Part="ModFreezing" TinkerCategory="armes de combat" TinkerDisplayName="congélation"/>
   <mod Part="ModFlaming" TinkerCategory="armes de combat" TinkerDisplayName="flamme"/>
   <mod Part="ModCounterweighted" TinkerCategory="armes de combat" TinkerDisplayName="contrepoids"/>
-  <mod Part="ModReinforced" TinkerCategory="armure" TinkerDisplayName="renforcé" Description="Renforcé: +1 AV"/>
+  <mod Part="ModReinforced" TinkerCategory="armure" TinkerDisplayName="renforcé" Description="Renforcé : +1 AV"/>
   <mod Part="ModFlexiweaved" TinkerCategory="armure" TinkerDisplayName="à tissu flexible"/>
-  <mod Part="ModRecycling" TinkerCategory="armure" TinkerDisplayName="recyclage" Description="Recyclage: Cet article collecte, purifie et stocke jusqu'à 8 drames d'eau usée par le porteur."/>
+  <mod Part="ModRecycling" TinkerCategory="armure" TinkerDisplayName="recyclage" Description="Recyclage : Cet article collecte, purifie et stocke jusqu’à 8 drames d’eau usée par le porteur."/>
   <mod Part="ModDisguise" TinkerCategory="armure" TinkerDisplayName="déguisement"/>
-  <mod Part="ModVisored" TinkerCategory="armure" TinkerDisplayName="visée" Description="Visée: +1 DV"/>
+  <mod Part="ModVisored" TinkerCategory="armure" TinkerDisplayName="visée" Description="Visée : +1 DV"/>
   <mod Part="ModPadded" TinkerCategory="armure" TinkerDisplayName="à rembourrage"/>
-  <mod Part="ModLanterned" TinkerCategory="armure" TinkerDisplayName="à lanternes" Description="Lanterne: Cet article fournit de la lumière."/>
+  <mod Part="ModLanterned" TinkerCategory="armure" TinkerDisplayName="à lanternes" Description="Lanterne : Cet article fournit de la lumière."/>
   <mod Part="ModFilters" TinkerCategory="armure" TinkerDisplayName="équipés de filtres"/>
   <mod Part="ModTwoFaced" TinkerCategory="armure" TinkerDisplayName="à deux visages" Description="Deux faces : cet article donne une façade supplémentaire."/>
   <mod Part="ModTerrifyingVisage" TinkerCategory="armure" TinkerDisplayName="de visage effrayant" Description="Face effrayante : cet article réduit les temps de recharge de Berate, Intimidate et Menacing Stare de 10 rounds. De plus, il occupe à la fois une slot de tête et une slot de visage."/>
@@ -35,28 +35,28 @@
   <mod Part="ModCoProcessor" TinkerCategory="armure" TinkerDisplayName="co-processeur"/>
   <mod Part="ModSpiked" TinkerCategory="armure" TinkerDisplayName="à pointes"/>
   <mod Part="ModRefractive" TinkerCategory="armure" TinkerDisplayName="réfractaire"/>
-  <mod Part="ModSixFingered" TinkerCategory="armure" TinkerDisplayName="à six doigts" Description="Six-Décits: +1 Agilité"/>
+  <mod Part="ModSixFingered" TinkerCategory="armure" TinkerDisplayName="à six doigts" Description="Six-Décits : +1 Agilité"/>
   <mod Part="ModGesticulating" TinkerCategory="armure" TinkerDisplayName="gesticulation"/>
-  <mod Part="ModFeathered" TinkerCategory="armure" TinkerDisplayName="à plumes" Description="Pimenté: Cet article donne au porteur une réputation de plus de 250 ans auprès des oiseaux."/>
-  <mod Part="ModScaled" TinkerCategory="armure" TinkerDisplayName="à l'échelle" Description="Étalé: Cet article donne au porteur une réputation de +250 avec des reptiles sans carapace."/>
+  <mod Part="ModFeathered" TinkerCategory="armure" TinkerDisplayName="à plumes" Description="Pimenté : Cet article donne au porteur une réputation de plus de 250 ans auprès des oiseaux."/>
+  <mod Part="ModScaled" TinkerCategory="armure" TinkerDisplayName="à l’échelle" Description="Étalé : Cet article donne au porteur une réputation de +250 avec des reptiles sans carapace."/>
   <mod Part="ModWooly" TinkerCategory="armure" TinkerDisplayName="laineuse" Description="Ce produit offre une résistance à la chaleur et au froid."/>
-  <mod Part="ModSnailEncrusted" TinkerCategory="armure" TinkerDisplayName="à l'encrassement par des Escargotins" Description="Encrusté avec lentilles: ce produit confère au porteur une réputation de +250 avec des mollusques."/>
-  <mod Part="ModSpringLoaded" TinkerCategory="armure" TinkerDisplayName="à ressort" Description="Chargement à ressort: +5 à 10 vitesses de mouvement"/>
+  <mod Part="ModSnailEncrusted" TinkerCategory="armure" TinkerDisplayName="à l’encrassement par des Escargotins" Description="Encrusté avec lentilles : ce produit confère au porteur une réputation de +250 avec des mollusques."/>
+  <mod Part="ModSpringLoaded" TinkerCategory="armure" TinkerDisplayName="à ressort" Description="Chargement à ressort : +5 à 10 vitesses de mouvement"/>
   <mod Part="ModCleated" TinkerCategory="armure" TinkerDisplayName="équipés de clous"/>
   <mod Part="ModPolarized" TinkerCategory="armure" TinkerDisplayName="Polarisés"/>
   <mod Part="ModNav" TinkerCategory="armure" TinkerDisplayName="nav"/>
   <mod Part="ModNulling" TinkerCategory="utilisation" TinkerDisplayName="Nulling"/>
-  <mod Part="ModHighCapacity" TinkerCategory="cellules de munitions et d'énergie" TinkerDisplayName="de haute capacité"/>
-  <mod Part="ModMetered" TinkerCategory="cellules de munitions et d'énergie" TinkerDisplayName="à mesure"/>
-  <mod Part="ModRadioPowered" TinkerCategory="cellules de munitions et d'énergie" TinkerDisplayName="à électricité radio"/>
-  <mod Part="ModIlluminated" TinkerCategory="utilisation" TinkerDisplayName="éclairés" Description="Il est décoré de marginales décoratifs et d'illustrations."/>
-  <mod Part="ModExtradimensional" TinkerCategory="utilisation" TinkerDisplayName="extradimensionnelle" Description="Extradimensionnel: Cet article s'est matérialisé récemment, héritant de certaines propriétés de sa dimension domestique."/>
-  <mod Part="ModAirfoil" TinkerCategory="grenades" TinkerDisplayName="feuille d'air"/>
+  <mod Part="ModHighCapacity" TinkerCategory="cellules de munitions et d’énergie" TinkerDisplayName="de haute capacité"/>
+  <mod Part="ModMetered" TinkerCategory="cellules de munitions et d’énergie" TinkerDisplayName="à mesure"/>
+  <mod Part="ModRadioPowered" TinkerCategory="cellules de munitions et d’énergie" TinkerDisplayName="à électricité radio"/>
+  <mod Part="ModIlluminated" TinkerCategory="utilisation" TinkerDisplayName="éclairés" Description="Il est décoré de marginales décoratifs et d’illustrations."/>
+  <mod Part="ModExtradimensional" TinkerCategory="utilisation" TinkerDisplayName="extradimensionnelle" Description="Extradimensionnel : Cet article s’est matérialisé récemment, héritant de certaines propriétés de sa dimension domestique."/>
+  <mod Part="ModAirfoil" TinkerCategory="grenades" TinkerDisplayName="feuille d’air"/>
   <mod Part="ModPhaseConjugate" TinkerCategory="grenades" TinkerDisplayName="phase conjugale"/>
   <mod Part="ModHardened" TinkerCategory="utilisation" TinkerDisplayName="à éclaboussure électromagnétique"/>
   <mod Part="ModJacked" TinkerCategory="utilisation" TinkerDisplayName="déchiré"/>
   <mod Part="ModOverloaded" TinkerCategory="utilisation" TinkerDisplayName="surchargée"/>
   <mod Part="ModPhaseHarmonic" TinkerCategory="utilisation" TinkerDisplayName="harmonieuse de phase"/>
-  <mod Part="ModEngraved" TinkerCategory="utilisation" TinkerDisplayName="gravés" Description="Gravé : Cet objet est gravé avec une représentation d'un événement historique."/>
-  <mod Part="ModPainted" TinkerCategory="utilisation" TinkerDisplayName="peinture" Description="Peinture : Cet objet est peint avec une représentation d'un événement historique."/>
+  <mod Part="ModEngraved" TinkerCategory="utilisation" TinkerDisplayName="gravés" Description="Gravé : Cet objet est gravé avec une représentation d’un événement historique."/>
+  <mod Part="ModPainted" TinkerCategory="utilisation" TinkerDisplayName="peinture" Description="Peinture : Cet objet est peint avec une représentation d’un événement historique."/>
 </mods>

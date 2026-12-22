@@ -41,17 +41,17 @@
     <key>c</key>
   </inventoryAction>
   <inventoryAction Name="CompanionAttackTarget">
-    <display>diriger l'attaque sur la cible</display>
+    <display>diriger l’attaque sur la cible</display>
     <preferToHighlight>attaque</preferToHighlight>
     <key>a</key>
   </inventoryAction>
   <inventoryAction Name="CompanionToggleEngagementAggressive">
-    <display>diriger l'attaque de manière agressive</display>
+    <display>diriger l’attaque de manière agressive</display>
     <preferToHighlight>engager</preferToHighlight>
     <key>e</key>
   </inventoryAction>
   <inventoryAction Name="CompanionToggleEngagementDefensive">
-    <display>diriger l'attaque de manière défensive</display>
+    <display>diriger l’attaque de manière défensive</display>
     <preferToHighlight>engager</preferToHighlight>
     <key>e</key>
   </inventoryAction>
@@ -101,7 +101,7 @@
     <key>a</key>
   </inventoryAction>
   <inventoryAction Name="ApplyTo">
-    <display>s'appliquer à</display>
+    <display>s’appliquer à</display>
     <key>A</key>
   </inventoryAction>
   <inventoryAction Name="ApplyEat">
@@ -193,7 +193,7 @@
     <key>l</key>
   </inventoryAction>
   <inventoryAction Name="ReadStory">
-    <display>Rappel de l'histoire</display>
+    <display>Rappel de l’histoire</display>
     <key>s</key>
   </inventoryAction>
   <inventoryAction Name="EnterInterior">
@@ -457,7 +457,7 @@
     <key>s</key>
   </inventoryAction>
   <inventoryAction Name="SmokeThurible">
-    <display>l'encens</display>
+    <display>l’encens</display>
     <key>i</key>
   </inventoryAction>
   <inventoryAction Name="ActivateTimeCube">
@@ -529,7 +529,7 @@
     <key>u</key>
   </inventoryAction>
   <inventoryAction Name="Psychometry">
-    <display>lire l'histoire avec la psychométrie</display>
+    <display>lire l’histoire avec la psychométrie</display>
     <key>i</key>
   </inventoryAction>
   <inventoryAction Name="DrinkCharge">
@@ -656,7 +656,7 @@
     <key>i</key>
   </inventoryAction>
   <inventoryAction Name="CookFromRecipe">
-    <display>Cuisiner à partir d'une recette.</display>
+    <display>Cuisiner à partir d’une recette.</display>
     <key>r</key>
   </inventoryAction>
   <inventoryAction Name="CookPreserve">
@@ -680,7 +680,7 @@
     <key>l</key>
   </inventoryAction>
   <inventoryAction Name="CookTreatDiseaseOnset">
-    <display>Traiter l'apparition de la maladie.</display>
+    <display>Traiter l’apparition de la maladie.</display>
     <key>d</key>
   </inventoryAction>
   <inventoryAction Name="ToggleScrapOff">
@@ -788,12 +788,12 @@
     <key>M</key>
   </inventoryAction>
   <inventoryAction Name="ToggleAllowAutogetStart">
-    <display>Début de l'auto-récupération</display>
+    <display>Début de l’auto-récupération</display>
     <preferToHighlight>commencer</preferToHighlight>
     <key>S</key>
   </inventoryAction>
   <inventoryAction Name="ToggleAllowAutogetStop">
-    <display>Arrêter l'auto-récupération</display>
+    <display>Arrêter l’auto-récupération</display>
     <preferToHighlight>Arrêtez</preferToHighlight>
     <key>S</key>
   </inventoryAction>

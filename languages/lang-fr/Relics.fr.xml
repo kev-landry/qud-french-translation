@@ -4,7 +4,7 @@
     <relictypemapping Name="la hache" Type="Axe"/>
     <relictypemapping Name="poignard" Type="ShortBlade"/>
     <relictypemapping Name="dégueulasse" Type="ShortBlade"/>
-    <relictypemapping Name="l'épée" Type="LongBlade"/>
+    <relictypemapping Name="l’épée" Type="LongBlade"/>
     <relictypemapping Name="marteau" Type="Cudgel"/>
     <relictypemapping Name="la mace" Type="Cudgel"/>
     <relictypemapping Name="marteaux" Type="Cudgel"/>
@@ -27,7 +27,7 @@
     <relictypemapping Name="des gants" Type="Hands"/>
     <relictypemapping Name="orbite flottante" Type="Floating"/>
     <relictypemapping Name="artéfact" Type="Artifact"/>
-    <relictypemapping Name="outil de l'étoile" Type="Artifact"/>
+    <relictypemapping Name="outil de l’étoile" Type="Artifact"/>
     <relictypemapping Name="fusil" Type="Rifle"/>
     <relictypemapping Name="bras long" Type="Rifle"/>
     <relictypemapping Name="pistolet" Type="Pistol"/>
@@ -38,7 +38,7 @@
     <relictypemapping Name="philosophie" Type="Book"/>
     <relictypemapping Name="hypothèse" Type="Book"/>
     <relictypemapping Name="compte" Type="Book"/>
-    <relictypemapping Name="Lire l'horoscope" Type="Book"/>
+    <relictypemapping Name="Lire l’horoscope" Type="Book"/>
     <relictypemapping Name="Alégorie" Type="Book"/>
     <relictypemapping Name="vérité hivernale" Type="Book"/>
     <relictypemapping Name="repas" Type="Food"/>

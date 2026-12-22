@@ -1,54 +1,28 @@
-# État de la traduction
+# Translation status
 
-> Couverture structurelle complète avec relecture contextuelle locale et corrections manuelles. Une validation en jeu reste recommandée.
+French tables follow the English export of Caves of Qud `lang-experimental`
+2.0.212.33 (`tools/export-revision`). The translation is not complete, and most of
+it has not been proofread in game.
 
-- Tables XML officielles : **40/40**
-- Valeurs XML couvertes : **25562**
-- Valeurs de chronique procédurale : **5770**
-- Erreurs structurelles : **0**
-- Complément grammatical : `Genders.fr.xml`
-- Articles, élisions et contractions : fournisseur de langue `Translator.fr.cs`, données dans `GRAMMAR/`
-- Messages construits à l’exécution : règles de `ROUTES/rules.tsv`, appliquées par `CODE/RoutePatches.fr.cs`
+Figures of 2026-12-22, from the tools named in each line:
 
-| Fichier | Valeurs | Taille |
-|---|---:|---:|
-| `ActivatedAbilities.fr.xml` | 738 | 71,305 octets |
-| `Biomes.fr.xml` | 21 | 1,675 octets |
-| `Books.fr.xml` | 263 | 144,599 octets |
-| `ChiliadFactions.fr.xml` | 77 | 7,574 octets |
-| `Creatures.fr.xml` | 2282 | 330,256 octets |
-| `Data.fr.xml` | 198 | 22,952 octets |
-| `EffectsDetails.fr.xml` | 68 | 7,076 octets |
-| `EmbarkModules.fr.xml` | 76 | 9,288 octets |
-| `Factions.fr.xml` | 73 | 5,525 octets |
-| `Foods.fr.xml` | 327 | 42,099 octets |
-| `Furniture.fr.xml` | 972 | 126,122 octets |
-| `Genotypes.fr.xml` | 14 | 2,879 octets |
-| `HiddenMutations.fr.xml` | 177 | 13,635 octets |
-| `HiddenObjects.fr.xml` | 657 | 102,696 octets |
-| `InventoryActions.fr.xml` | 209 | 24,380 octets |
-| `Items.fr.xml` | 2094 | 320,823 octets |
-| `Liquids.fr.xml` | 283 | 18,187 octets |
-| `Manual.fr.xml` | 24 | 28,260 octets |
-| `Mods.fr.xml` | 145 | 7,932 octets |
-| `Mutations.fr.xml` | 678 | 55,298 octets |
-| `Naming.fr.xml` | 3428 | 136,255 octets |
-| `Options.fr.xml` | 523 | 29,726 octets |
-| `PhysicalPhenomena.fr.xml` | 90 | 9,807 octets |
-| `PronounSets.fr.xml` | 25 | 994 octets |
-| `Quests.fr.xml` | 256 | 26,232 octets |
-| `Relics.fr.xml` | 57 | 3,364 octets |
-| `Skills.fr.xml` | 432 | 39,013 octets |
-| `SparkingBaetyls.fr.xml` | 8 | 673 octets |
-| `Statistics.fr.xml` | 184 | 12,788 octets |
-| `Strings.appendix.fr.xml` | 14 | 2,083 octets |
-| `Strings.Conversations.fr.xml` | 4569 | 1,209,715 octets |
-| `Strings.fr.xml` | 5304 | 999,882 octets |
-| `Subtypes.fr.xml` | 31 | 2,180 octets |
-| `Templates.fr.xml` | 2 | 189 octets |
-| `TutorialStaging.fr.xml` | 1 | 252 octets |
-| `Walls.fr.xml` | 333 | 48,152 octets |
-| `Widgets.fr.xml` | 18 | 1,919 octets |
-| `Worlds.fr.xml` | 503 | 32,160 octets |
-| `WorldTerrain.fr.xml` | 159 | 16,504 octets |
-| `ZoneTerrain.fr.xml` | 249 | 28,721 octets |
+| What | Figure | How to get it |
+|---|---:|---|
+| Exported tables with a French file | 40 of 42; `DamageTypes` and `PropertyDescriptions` have none | `translations/todo/missing-table.jsonl` |
+| Displayed values in the French tables | 22,833 | `tools/typography.py` (`displayed_values`) |
+| Values identical to their English source | 2,219, of which 2,131 hold at least one letter; names and values that need no translation are included | same, with `same_text` |
+| Exported strings without a French entry | 839 | `translations/todo/new-strings.jsonl` |
+| Exported table fields without a French value | 284 | `translations/todo/new-fields.jsonl` |
+| Translations whose English source changed | 190 to review, 130 with changed tokens | `review.jsonl`, `tokens.jsonl` |
+| Strings seen untranslated in game | 54 | `tools/dev.sh todo` |
+| Chronicle fragments (`HistorySpice.jsonc`) | 5,765 texts | `tools/typography.py` (`spice_values`) |
+| Sentences built by the game's code | 61 rules, 55 of them not yet captured in game | `tools/dev.sh check` |
+| Known defects kept for later | 99 (T2 12, M1 8, N1 79) | `tools/check-baseline.jsonl` |
+
+`tools/dev.sh todo` lists what to translate first: the strings that a player has
+seen in English. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to translate one.
+
+Not measured here: the quality of the French. About half of the characters who
+speak to the player mix « tu » and « vous » from one line to the next (82 of 170 on
+2026-12-21), and the possessives of 468 values still follow the English pronoun
+(`translations/todo/possessives.jsonl`).

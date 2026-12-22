@@ -23,6 +23,10 @@
       "gender" in lower case, or value that is neither "m" nor "f"
   R1  unknown runtime route
   S1  canonical example matched by an earlier rule
+  P1  straight apostrophe in displayed French text (tools/typography.py fixes it)
+  P2  no space before ? ! : ; in displayed French text (same)
+  L1  glossary term of the English source not translated as translations/glossary.json says
+  L2  protected name of the glossary missing from the translation
 
 Exit 1 for new findings. Without --baseline all findings count as new.
 """
@@ -36,13 +40,13 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from check_routes import check_routes
+from glossary import check_glossary
 from merge3 import MARK, TOKEN, roots_in, string_keys
 from review_names import ARTICLE, named_objects, visible_name
-from table_xml import structural_slots
+from table_xml import ENGINE_LOOKUPS, structural_slots
 from token_equivalence import canonical, is_french_only, load_rules
+from typography import check_typography, displayed_values
 
-# Part attributes read as dictionary keys / enum names by the engine (2.0.212.33).
-ENGINE_LOOKUPS = re.compile(r"part\[Name=ArmsOnEquip\]#\d+/@(BaseHands|BaseHand|BaseArm|Category)$")
 BOOLEAN = {"true", "false"}
 # Post-processors that only exist in French (VariableReplacers.fr.cs): a translation
 # may add one of them to a token, as in =object.the.name|de=. Two on the same token
@@ -62,6 +66,8 @@ LABELS = {
     "A4": "article in zone name", "A5": "obsolete name decision",
     "G1": "invalid grammatical gender", "G2": "missing or ambiguous gender declaration",
     "R1": "unknown route", "S1": "shadowed rule example",
+    "P1": "straight apostrophe in displayed text", "P2": "no space before ? ! : ;",
+    "L1": "glossary term not followed", "L2": "protected name changed",
 }
 
 
@@ -250,6 +256,8 @@ def main():
     check_structural(export, lang, findings)
     check_names(lang, findings, name_decisions())
     check_routes(args.lang / "ROUTES/rules.tsv", findings)
+    check_typography(export, lang, args.lang, findings)
+    check_glossary(displayed_values(export, lang), findings)
 
     for code, label in LABELS.items():
         print(f"{code} {label}: {len(findings.get(code, []))}")
@@ -271,6 +279,8 @@ def main():
         for line in sorted(records.elements()):
             print(f"{status}: {line}")
     print(f"Findings: {current.total()} total, {new.total()} new, {resolved.total()} resolved.")
+    if any(json.loads(line)["code"] in ("P1", "P2") for line in new):
+        print("P1 and P2 are corrected by: tools/dev.sh typography --fix")
     sys.exit(1 if new else 0)
 
 

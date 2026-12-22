@@ -394,6 +394,8 @@
     "goatfolk": "barbicorne",
     "snailfolk": "escargotin",
     "batfolk": "vesperon",
+    "waterskin": "outre",
+    "waterskins": "outres",
     "foxen": "vulpin",
     "Oozes": "Suintants",
     "Knight Liminal": "Chevalier du Seuil",
@@ -439,6 +441,8 @@
     "goatfolk": ["barbicorne", "barbicornes"],
     "snailfolk": ["escargotin", "escargotins"],
     "batfolk": ["vesperon", "vesperons"],
+    "waterskin": ["outre", "outres"],
+    "waterskins": ["outre", "outres"],
     "foxen": ["vulpin", "vulpins"],
     "Oozes": ["suintant", "suintants"],
     "Knight Liminal": ["Chevalier du Seuil", "Chevalière du Seuil"],
@@ -513,6 +517,12 @@
         "context_contains": "Manual | topic | text",
         "source_contains": "Carbide Chef",
         "reason": "Pseudonyme d’une contributrice dans les crédits ; ne pas traduire."
+      }
+    ],
+    "goatfolk": [
+      {
+        "source_contains": "Goatfolk,hate,",
+        "reason": "Étiquette staticFaction : le premier champ est l’identifiant de la faction, lu par le jeu, et reste en anglais."
       }
     ]
   },

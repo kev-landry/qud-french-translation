@@ -4,12 +4,15 @@
 #   tools/dev.sh status      show paths, install state and available tools
 #   tools/dev.sh export [SHA]  cache the pinned English export or a specific revision
 #   tools/dev.sh check       check syntax, grammar and route tests, tables and route rules against the baseline
+#   tools/dev.sh typography [--fix]  list, or correct, straight apostrophes and missing spaces before ? ! : ;
 #   tools/dev.sh install     check syntax, then copy the mod into the game's Mods folder
 #   tools/dev.sh package     run checks and stage a versioned folder under .translation-cache
 #   tools/dev.sh smoke       compile the mod's C# sources against the game assemblies
 #   tools/dev.sh run         start the game through Steam
 #   tools/dev.sh log [-f]    show what the game logged about the mod (-f: follow)
+#   tools/dev.sh find WORDS  find where a text seen in game is translated: file, line, English source
 #   tools/dev.sh misses      list unique French string table misses by context
+#   tools/dev.sh todo [--record [SESSION]]  list what to translate first; --record adds the misses of Player.log
 #   tools/dev.sh gender-misses  list the nouns whose grammatical gender was guessed in game
 #   tools/dev.sh verb-misses    list the verbs that the French verb tokens could not conjugate
 #   tools/dev.sh routes [--all]  list the code-built sentences seen in game, as test cases (needs debug on)
@@ -218,6 +221,19 @@ if not misses:
 PY
 }
 
+# translations/todo/seen-in-game.jsonl: the strings a player saw untranslated, which
+# come first. "--record start and combat" adds those of Player.log with that note.
+cmd_todo() {
+  if [ "${1:-}" = "--record" ]; then
+    shift
+    local player="$QUD_DATA_DIR/Player.log"
+    [ -f "$player" ] || fail "no $player yet: start the game once."
+    python3 -I "$ROOT/tools/todo.py" --record "$player" --session "$*"
+  else
+    python3 -I "$ROOT/tools/todo.py" "$@"
+  fi
+}
+
 # The French language provider logs each noun whose gender is neither set on the
 # blueprint (xtagGrammar gender) nor found in GRAMMAR/genders.tsv, once per blueprint
 # and game session. This groups those lines by noun: the count is the number of
@@ -370,7 +386,10 @@ case "${1:-status}" in
   install)   cmd_install ;;
   run)       cmd_run ;;
   log)       shift; cmd_log "$@" ;;
+  typography) shift; cmd_export >/dev/null; python3 -I "$ROOT/tools/typography.py" "$EXPORT_DIR" "$@" ;;
+  find)      shift; [ $# -gt 0 ] || fail "usage: tools/dev.sh find WORDS"; cmd_export >/dev/null; python3 -I "$ROOT/tools/find_text.py" "$EXPORT_DIR" "$@" ;;
   misses)    cmd_misses ;;
+  todo)      shift; cmd_todo "$@" ;;
   gender-misses) cmd_gender_misses ;;
   verb-misses) cmd_verb_misses ;;
   routes)    shift; cmd_routes "$@" ;;

@@ -11,6 +11,11 @@
 - Load scripts, tables and chronicle fragments only in French. Keep French
   selectable from the English menu. Restart and start a new game after switching.
 - Add local packaging and run the same checks on Linux and in CI.
+- Use the typographic apostrophe and a space before `? ! : ;` in all displayed
+  text. Fix the spelling of Issachari and Naphtaali, and a few glossary terms.
+- Rewrite the contributor guide, with token examples that the tests compute.
+  Add `tools/dev.sh find`, `typography` and `todo`, and typography and glossary
+  checks to `tools/dev.sh check`.
 
 ## 0.8.0
 

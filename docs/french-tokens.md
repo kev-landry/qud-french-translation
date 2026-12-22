@@ -14,6 +14,13 @@ In the examples, "the snapjaw" is *le claquemâchoire* (masculine), Iseppa is a
 woman, the fossilized remains are *les restes fossiles* (plural), and the player is
 addressed as *vous*.
 
+The contributor guide has a shorter table, by need. Its lines are in
+`tests/token-examples.tsv`, and `tests/FrenchGrammar.Tests/TokenExampleTests.cs`
+computes each of them with the mod's grammar code: add a line there to document a
+token, then run `python3 tools/token_examples.py --write`. The examples written next to the
+tokens in the code (`[VariableExample]`) need game objects; the game runs them with
+the `testlangreplacers` wish.
+
 ## Verbs
 
 A verb token takes a **French verb phrase in the infinitive**, and conjugates it in

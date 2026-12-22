@@ -14,23 +14,23 @@
   </object>
   <object Name="PoisonGas" Load="Merge">
     <part Name="Render" DisplayName="gaz toxique"/>
-    <part Name="Description" Short="Des plumes de gaz nocifs s'accrochent à l'air, qui entassent les poumons de créatures à sang humide qui ne peuvent pas extraire l'oxygène déplacé."/>
+    <part Name="Description" Short="Des plumes de gaz nocifs s’accrochent à l’air, qui entassent les poumons de créatures à sang humide qui ne peuvent pas extraire l’oxygène déplacé."/>
     <tag Name="GasGenerationName" Value="Génération de gaz toxiques"/>
     <tag Name="LevelEffectDescription" Value="épargne la difficulté et les dommages"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MiasmaticAsh" Load="Merge">
     <part Name="Render" DisplayName="cendres osseuses"/>
-    <part Name="Description" Short="Les morceaux d'os sont aérosolés dans un brouillard de charbon épais."/>
+    <part Name="Description" Short="Les morceaux d’os sont aérosolés dans un brouillard de charbon épais."/>
     <tag Name="GasGenerationName" Value="Génération de cendres osseuses"/>
-    <tag Name="LevelEffectDescription" Value="l'asphyxie impose des difficultés et des dommages"/>
+    <tag Name="LevelEffectDescription" Value="l’asphyxie impose des difficultés et des dommages"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Plasma" Load="Merge">
     <part Name="Render" DisplayName="plasma"/>
-    <part Name="Description" Short="Des rubans de dentelle émeraude et de néon se déploient dans l'air crépitant et fleurissent en violentes fleurs."/>
+    <part Name="Description" Short="Des rubans de dentelle émeraude et de néon se déploient dans l’air crépitant et fleurissent en violentes fleurs."/>
     <tag Name="GasGenerationName" Value="Émission de plasma"/>
-    <tag Name="LevelEffectDescription" Value="dommages et durée de l'adhésion plasmatique"/>
+    <tag Name="LevelEffectDescription" Value="dommages et durée de l’adhésion plasmatique"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steam" Load="Merge">
@@ -40,13 +40,13 @@
   </object>
   <object Name="SteamGas" Load="Merge">
     <part Name="Render" DisplayName="vapeur brûlante"/>
-    <part Name="Description" Short="L'aérosol chaud s'enfléchit alors qu'il commence à se dissiper dans l'air."/>
+    <part Name="Description" Short="L’aérosol chaud s’enfléchit alors qu’il commence à se dissiper dans l’air."/>
     <tag Name="GasGenerationName" Value="Génération de gaz à vapeur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CryoGas" Load="Merge">
     <part Name="Render" DisplayName="brume cryogénique"/>
-    <part Name="Description" Short="L'eau refroidie par machine a été dépressurisée à un brouillard gelant pour maintenir les processus de vie en suspension."/>
+    <part Name="Description" Short="L’eau refroidie par machine a été dépressurisée à un brouillard gelant pour maintenir les processus de vie en suspension."/>
     <tag Name="GasGenerationName" Value="Génération de brume cryogénique"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -57,14 +57,14 @@
   </object>
   <object Name="AcidGas" Load="Merge">
     <part Name="Render" DisplayName="gaz corrosif"/>
-    <part Name="Description" Short="Même maintenant, le nimbus de l'acide vaporisé se condense, commence à s'installer sur ses surfaces colonisées, commence à couler à travers leurs bords mous."/>
+    <part Name="Description" Short="Même maintenant, le nimbus de l’acide vaporisé se condense, commence à s’installer sur ses surfaces colonisées, commence à couler à travers leurs bords mous."/>
     <tag Name="GasGenerationName" Value="Génération de gaz corrosif"/>
     <tag Name="LevelEffectDescription" Value="les dégâts"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="StunGas" Load="Merge">
     <part Name="Render" DisplayName="gaz de choc"/>
-    <part Name="Description" Short="Le nickel-dew s'accroche à l'air et arrête les molécules transitoires de la matière migrante."/>
+    <part Name="Description" Short="Le nickel-dew s’accroche à l’air et arrête les molécules transitoires de la matière migrante."/>
     <tag Name="GasGenerationName" Value="Génération de gaz stupéfiant"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -93,12 +93,12 @@
     <part Name="Render" DisplayName="gaz de normalité"/>
     <part Name="Description" Short="Les molécules de gaz se disposent le long des lignes de ce plan pour former un filet aérien. Les objets sur des trajectoires orthogonales sont retenus et repoussés vers leurs foyers planaires."/>
     <tag Name="GasGenerationName" Value="Génération de gaz de normalité"/>
-    <tag Name="LevelEffectDescription" Value="L'asthère et les dégâts contre les êtres extradimensionnels"/>
+    <tag Name="LevelEffectDescription" Value="L’asthère et les dégâts contre les êtres extradimensionnels"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DefoliantGas" Load="Merge">
     <part Name="Render" DisplayName="défoliant"/>
-    <part Name="Description" Short="Le brouillard synthétique appelé Golden Dawn monte de son canister pour atomiser la végétation et laisser une vue claire de l'horizon à sa suite."/>
+    <part Name="Description" Short="Le brouillard synthétique appelé Golden Dawn monte de son canister pour atomiser la végétation et laisser une vue claire de l’horizon à sa suite."/>
     <tag Name="GasGenerationName" Value="Génération de défoliant"/>
     <tag Name="LevelEffectDescription" Value="les dégâts"/>
     <xtagGrammar gender="m"/>
@@ -118,42 +118,42 @@
   </object>
   <object Name="FungalSporeGasLuminous" Load="Merge">
     <part Name="Render" DisplayName="spores fongiques"/>
-    <part Name="Description" Short="Des brumes de points de moisissure tournants rendent l'air flou."/>
+    <part Name="Description" Short="Des brumes de points de moisissure tournants rendent l’air flou."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FungalSporeGasPuff" Load="Merge">
     <part Name="Render" DisplayName="spores fongiques"/>
-    <part Name="Description" Short="Des brumes de points de moisissure tournants rendent l'air flou."/>
+    <part Name="Description" Short="Des brumes de points de moisissure tournants rendent l’air flou."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FungalSporeGasWax" Load="Merge">
     <part Name="Render" DisplayName="spores fongiques"/>
-    <part Name="Description" Short="Des brumes de points de moisissure tournants rendent l'air flou."/>
+    <part Name="Description" Short="Des brumes de points de moisissure tournants rendent l’air flou."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FungalSporeGasMumbles" Load="Merge">
     <part Name="Render" DisplayName="spores fongiques"/>
-    <part Name="Description" Short="Des brumes de points de moisissure tournants rendent l'air flou."/>
+    <part Name="Description" Short="Des brumes de points de moisissure tournants rendent l’air flou."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Shimmering Heat" Load="Merge">
     <part Name="Render" DisplayName="chaleur brillante"/>
-    <part Name="Description" Short="L'air chaud se soulève sur un tourbillon et brille dans la lumière cuisante."/>
+    <part Name="Description" Short="L’air chaud se soulève sur un tourbillon et brille dans la lumière cuisante."/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Frigid Mist" Load="Merge">
     <part Name="Render" DisplayName="brume de gel"/>
-    <part Name="Description" Short="L'air se fissure sous un tourbillon et projette de l'humidité super-refroidie en poussière éclatante."/>
+    <part Name="Description" Short="L’air se fissure sous un tourbillon et projette de l’humidité super-refroidie en poussière éclatante."/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Space-Time Anomaly" Load="Merge">
-    <part Name="Render" DisplayName="vortex de l'espace-temps"/>
-    <part Name="Description" Short="Des images brillantes de lieux et de temps lointains se projettent sur les visages d'une chose prismique platonique, et les ondes sonores sont attirées vers l'asymptote. Les lignes de force sont nouées ici, et l'illusion de localité se désintègre."/>
+    <part Name="Render" DisplayName="vortex de l’espace-temps"/>
+    <part Name="Description" Short="Des images brillantes de lieux et de temps lointains se projettent sur les visages d’une chose prismique platonique, et les ondes sonores sont attirées vers l’asymptote. Les lignes de force sont nouées ici, et l’illusion de localité se désintègre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Wormhole" Load="Merge">
     <part Name="Render" DisplayName="sphère brillante"/>
-    <part Name="Description" Short="Des images brillantes de lieux et de temps lointains se projettent sur les visages d'une chose prismique platonique, et les ondes sonores sont attirées vers l'asymptote. Les lignes de force sont nouées ici, et l'illusion de localité se désintègre."/>
+    <part Name="Description" Short="Des images brillantes de lieux et de temps lointains se projettent sur les visages d’une chose prismique platonique, et les ondes sonores sont attirées vers l’asymptote. Les lignes de force sont nouées ici, et l’illusion de localité se désintègre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="InteriorVoid" Load="Merge">
@@ -162,12 +162,12 @@
   </object>
   <object Name="Kindleflame" Load="Merge">
     <part Name="Render" DisplayName="flamme allumée"/>
-    <part Name="Description" Short="Une flamme d'ambre flotte sous un bouclier psychique."/>
+    <part Name="Description" Short="Une flamme d’ambre flotte sous un bouclier psychique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="RealityStabilizationField" Load="Merge">
     <part Name="Render" DisplayName="{{normal|champ de normalité}}"/>
-    <part Name="Description" Short="Les segments d'ombre se disposent le long des lignes de force de ce plan pour former une maille géométrique. Les objets sur des trajectoires orthogonales sont capturés et renvoyés vers leurs foyers planaires."/>
+    <part Name="Description" Short="Les segments d’ombre se disposent le long des lignes de force de ce plan pour former une maille géométrique. Les objets sur des trajectoires orthogonales sont capturés et renvoyés vers leurs foyers planaires."/>
     <xtagGrammar gender="m"/>
   </object>
 </objects>

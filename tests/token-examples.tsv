@@ -1,0 +1,98 @@
+# Examples of the tokens a translator writes, run by tests/FrenchGrammar.Tests/TokenExampleTests.cs
+# against the mod's grammar code, and printed in CONTRIBUTING.md by tools/token_examples.py.
+#
+# Columns: need (French, shown in the guide), token, subject, argument, expected text.
+#
+# Subjects: fouilleur (masculine), hache ("hache à main", feminine, aspirated h),
+# automate (masculine, elides), fouilleurs (plural), Mehmet and Iseppa (proper names, he and
+# she), joueur (the player, "vous"). A subject in double quotes is a bare text.
+# Arguments: a number, or a possessed object: dague (feminine), épée (feminine, elides),
+# gants (plural).
+#
+# The test knows the token forms used below and refuses any other: a new form needs
+# its case in the test, written from the token's code in languages/lang-fr/CODE/.
+Nom avec « le, la, l’, les »	=subject.the.name=	fouilleur		le fouilleur
+Nom avec « le, la, l’, les »	=subject.the.name=	hache		la hache à main
+Nom avec « le, la, l’, les »	=subject.the.name=	automate		l’automate
+Nom avec « le, la, l’, les »	=subject.the.name=	fouilleurs		les fouilleurs
+Nom avec « le, la, l’, les »	=subject.the.name=	Mehmet		Mehmet
+Nom avec « le, la, l’, les »	=subject.The.name=	hache		La hache à main
+Nom avec « le, la, l’, les »	=subject.t=	automate		l’automate
+Nom avec « le, la, l’, les »	=subject.T=	fouilleur		Le fouilleur
+Nom avec « un, une, des »	=subject.a.name=	fouilleur		un fouilleur
+Nom avec « un, une, des »	=subject.a.name=	hache		une hache à main
+Nom avec « un, une, des »	=subject.a.name=	automate		un automate
+Nom avec « un, une, des »	=subject.a.name=	fouilleurs		des fouilleurs
+Nom après « de » : du, de la, de l’, des, d’	=subject.the.name|de=	fouilleur		du fouilleur
+Nom après « de » : du, de la, de l’, des, d’	=subject.the.name|de=	hache		de la hache à main
+Nom après « de » : du, de la, de l’, des, d’	=subject.the.name|de=	automate		de l’automate
+Nom après « de » : du, de la, de l’, des, d’	=subject.the.name|de=	fouilleurs		des fouilleurs
+Nom après « de » : du, de la, de l’, des, d’	=subject.the.name|de=	Mehmet		de Mehmet
+Nom après « de » : du, de la, de l’, des, d’	=subject.the.name|de=	Iseppa		d’Iseppa
+Nom après « à » : au, à la, à l’, aux	=subject.the.name|au=	fouilleur		au fouilleur
+Nom après « à » : au, à la, à l’, aux	=subject.the.name|au=	hache		à la hache à main
+Nom après « à » : au, à la, à l’, aux	=subject.the.name|au=	automate		à l’automate
+Nom après « à » : au, à la, à l’, aux	=subject.the.name|au=	fouilleurs		aux fouilleurs
+Nom après « à » : au, à la, à l’, aux	=subject.the.name|au=	Mehmet		à Mehmet
+Article d’un mot que le jeu donne seul (une direction)	=dir.direction.expanded|le=	"nord"		le nord
+Article d’un mot que le jeu donne seul (une direction)	=dir.direction.expanded|le=	"ouest"		l’ouest
+Article d’un mot que le jeu donne seul (une direction)	=dir.direction.expanded|le|au=	"nord"		au nord
+Article d’un mot que le jeu donne seul (une direction)	=dir.direction.expanded|le|au=	"ouest"		à l’ouest
+Article d’un mot que le jeu donne seul (une direction)	=dir.direction.expanded|le|de=	"nord"		du nord
+Article d’un mot que le jeu donne seul (une direction)	=dir.direction.expanded|le|de=	"ouest"		de l’ouest
+Sujet et verbe conjugué	=subject.Does:glisser=	fouilleur		Le fouilleur glisse
+Sujet et verbe conjugué	=subject.Does:glisser=	fouilleurs		Les fouilleurs glissent
+Sujet et verbe conjugué	=subject.Does:glisser=	joueur		Vous glissez
+Verbe pronominal	=subject.Does:se glisser=	hache		La hache à main se glisse
+Verbe pronominal	=subject.Does:se glisser=	joueur		Vous vous glissez
+Verbe avec un pronom complément	=subject.Does:vous manquer=	fouilleur		Le fouilleur vous manque
+Verbe avec un pronom complément	=subject.Does:vous manquer=	fouilleurs		Les fouilleurs vous manquent
+Verbe à la forme négative	=subject.Does:ne pas pouvoir=	automate		L’automate ne peut pas
+Verbe à la forme négative	=subject.Does:ne pas pouvoir=	joueur		Vous ne pouvez pas
+Verbe suivi d’un adverbe	=subject.Does:cliquer:adverb:simplement=	Mehmet		Mehmet clique simplement
+Verbe suivi d’un adverbe	=subject.Doesly:simplement:cliquer=	Mehmet		Mehmet clique simplement
+Verbe seul, sans le sujet	=subject.verb:frapper=	fouilleur		frappe
+Verbe seul, sans le sujet	=subject.verb:frapper=	fouilleurs		frappent
+Verbe seul, sans le sujet	=subject.verb:frapper=	joueur		frappez
+Pronom sujet et verbe	=subject.it.does:frémir=	Mehmet		il frémit
+Pronom sujet et verbe	=subject.it.does:frémir=	Iseppa		elle frémit
+Pronom sujet et verbe	=subject.it.does:frémir=	joueur		vous frémissez
+« Être » et « avoir »	=subject.is=	fouilleur		est
+« Être » et « avoir »	=subject.is=	fouilleurs		sont
+« Être » et « avoir »	=subject.is=	joueur		êtes
+« Être » et « avoir »	=subject.Itis=	Iseppa		Elle est
+« Être » et « avoir »	=subject.Ithas=	Mehmet		Il a
+« Être » et « avoir »	=subject.Ithas=	joueur		Vous avez
+Adjectif ou participe accordé avec le sujet	=subject.agree:étourdi=	fouilleur		étourdi
+Adjectif ou participe accordé avec le sujet	=subject.agree:étourdi=	hache		étourdie
+Adjectif ou participe accordé avec le sujet	=subject.agree:étourdi=	fouilleurs		étourdis
+Adjectif ou participe accordé avec le sujet	=subject.agree:couvert de sang=	Iseppa		couverte de sang
+Mot au pluriel selon un nombre	=n.pluralize:point=		0	point
+Mot au pluriel selon un nombre	=n.pluralize:point=		1	point
+Mot au pluriel selon un nombre	=n.pluralize:point=		3	points
+Mot au pluriel selon un nombre	=n.pluralize:œil:yeux=		2	yeux
+Nombre suivi du mot accordé	=n.things:tour=		0	0 tour
+Nombre suivi du mot accordé	=n.things:tour=		1	1 tour
+Nombre suivi du mot accordé	=n.things:tour=		3	3 tours
+Nombre en lettres suivi du mot accordé	=n.cardinal.things:portion=		1	une portion
+Nombre en lettres suivi du mot accordé	=n.cardinal.things:portion=		3	trois portions
+Texte choisi selon un nombre (pluriel d’abord)	=n.isplural:sont:est=		1	est
+Texte choisi selon un nombre (pluriel d’abord)	=n.isplural:sont:est=		3	sont
+Texte choisi selon le sujet (pluriel d’abord)	=subject.ifPlural:ils n’ont rien:il n’a rien=	fouilleur		il n’a rien
+Texte choisi selon le sujet (pluriel d’abord)	=subject.ifPlural:ils n’ont rien:il n’a rien=	fouilleurs		ils n’ont rien
+Nom ou groupe de mots mis au pluriel	=value|pluralize=	"hache à main en acier"		haches à main en acier
+Nom ou groupe de mots mis au pluriel	=value|pluralize=	"cristal hexagonal"		cristaux hexagonaux
+Nom ou groupe de mots mis au pluriel	=value|pluralize=	"lance-flammes"		lance-flammes
+Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleur	dague	sa dague
+Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleur	épée	son épée
+Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleur	gants	ses gants
+Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleurs	dague	leur dague
+Possessif accordé avec un objet du jeton	=subject.its.item#item=	joueur	gants	vos gants
+Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.its:m=	fouilleur		son
+Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.its:m=	fouilleurs		leur
+Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.its:m=	joueur		votre
+Possessif devant un nom féminin	=subject.its:f=	fouilleur		sa
+Possessif devant un nom féminin	=subject.its:f=	fouilleurs		leur
+Possessif devant un nom pluriel	=subject.its:pl=	fouilleur		ses
+Possessif devant un nom pluriel	=subject.its:pl=	fouilleurs		leurs
+Possessif devant un nom pluriel	=subject.its:pl=	joueur		vos

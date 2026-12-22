@@ -1,8 +1,7 @@
 {
   "description": [
     "Token differences that the French tables may have with the English source, read by",
-    "tools/check_tables.py (T1, T2) and tools/Validate-Mod.ps1. docs/french-tokens.md",
-    "explains them to translators.",
+    "tools/check_tables.py (T1, T2). docs/french-tokens.md explains them to translators.",
     "",
     "free_parameters: tokens whose parameters are words to translate: a verb phrase",
     "(=subject.Does:vous manquer= for =subject.Does:miss=), a noun to put in the plural",
