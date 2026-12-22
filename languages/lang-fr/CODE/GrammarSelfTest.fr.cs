@@ -5,6 +5,7 @@ using XRL.Language;
 using XRL.UI;
 using XRL.Wish;
 using XRL.World;
+using XRL.World.Anatomy;
 using XRL.World.Text;
 
 namespace LanguagesOfQudFrench
@@ -118,6 +119,24 @@ namespace LanguagesOfQudFrench
             Token("this, person", "=subject.this:personTerm= =subject.personTerm=", mehmet, "cet homme");
             Token("this, alone", "=subject.This=", axe, "Cet objet");
             Token("this, name", "=subject.the.name:withIndicativeProximal=", axe, "cette hache à main");
+
+            // Parts of the body: the name, and the words that agree with it.
+            BodyPart head = mehmet.Body == null ? null : mehmet.Body.GetFirstPart("Head");
+            Check("body part", "sa tête tranchée, une tête", () => "=subject.its#part= =part.name= =part.agree:tranché=, =part.a.name="
+                .StartReplace().SetSubject(mehmet).SetArgument("part", head).ToString());
+
+            // Names of factions: Factions.fr.xml gives them without an article.
+            Check("faction", "les antilopes, de la tribu des Issachari, Chavvah", () => "=a.formattedName=, =b.the.name|de=, =c.the.name="
+                .StartReplace().SetArgument("a", Factions.Get("Antelopes")).SetArgument("b", Factions.Get("Issachari"))
+                .SetArgument("c", Factions.Get("Chavvah")).ToString().Replace(", l\u2019Arbre de la Vie", ""));
+
+            // Capitals of titles, articles of names, and the participle of a verb given as a value.
+            Check("title", "Les Puits de rouille, à côté des Puits de rouille", () => "=x|title=, à côté =x|titleCaseWithArticle|de="
+                .StartReplace().SetArgument("x", "les puits de rouille").ToString());
+            Check("article of a name", "Tombe des sultans", () => "=x.stripArticle="
+                .StartReplace().SetArgument("x", "la Tombe des sultans").ToString());
+            Check("past participle", "prié devant", () => "=x.pastTense="
+                .StartReplace().SetArgument("x", "prier devant").ToString());
 
             // "A" before a word, and counted names.
             Token("a, name", "=subject.name|article=", axe, "une hache à main");

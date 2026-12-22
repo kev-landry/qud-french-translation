@@ -2643,7 +2643,7 @@
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
-    <part Name="TakenAccomplishment" Text="L’Ours céleste vole de nouveau ! Vous avez arraché =this.refname= aux griffes du passé gelé." Hagiograph="Le souffle chaud et humide de l’abîme défosilia l’ours et nous apprit cette vérité : =name= est Saad Amus, Saad Amus est =name=." Gospel="Dans toute la =month=, =name= =spice:commonPhrases.ravaged.!random= la province de Bethesda Susa sur =player.possessive= un jetpack, =spice:elements.entity@elements[random].ravaging.!random= de =mostHatedFaction.t= et =secondMostHatedFaction.t=. =player.Subjective= est devenu connu sous le nom de Bethesda =spice:commonPhrases.scourge.!random|capitalize=."/>
+    <part Name="TakenAccomplishment" Text="L’Ours céleste vole de nouveau ! Vous avez arraché =this.refname= aux griffes du passé gelé." Hagiograph="Le souffle chaud et humide de l’abîme défosilia l’ours et nous apprit cette vérité : =name= est Saad Amus, Saad Amus est =name=." Gospel="Dans toute la =month=, =name= =spice:commonPhrases.ravaged.!random= la province de Bethesda Susa sur =player.possessive= un jetpack, =spice:elements.entity@elements[random].ravaging.!random= =mostHatedFaction.t|de= et =secondMostHatedFaction.t|de=. =player.Subjective= est devenu connu sous le nom de Bethesda =spice:commonPhrases.scourge.!random|capitalize=."/>
   </object>
   <object Name="MurmurMask" Load="Merge">
     <part Name="Render" DisplayName="{{Y-y-y-Y sequence|masque}} du {{K-C-K sequence|murmure}}"/>

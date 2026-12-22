@@ -60,6 +60,16 @@ class PayloadTests(unittest.TestCase):
         check_strings({}, {'strings': [('Strings.fr.xml', table)]}, findings)
         self.assertEqual([row['id'] for row in findings['T1']], ['Language (=currentLanguage=)', '=obj.name='])
 
+    def test_french_chooses_the_capitals_of_a_title(self):
+        table = ET.fromstring('''<strings>
+            <string ID="Activate =object.basename|strip|title=">Activer =object.basename|strip|le=</string>
+            <string ID="next to =note.text=">à côté =note.text|initLowerIfArticle|de=</string>
+            <string ID="Find =item.name|strip|title=">Trouver =item.name|title=</string>
+        </strings>''')
+        findings = defaultdict(list)
+        check_strings({}, {'strings': [('Strings.fr.xml', table)]}, findings)
+        self.assertEqual([row['id'] for row in findings['T1']], ['Find =item.name|strip|title='])
+
     def test_tokens_of_a_message_table_are_compared_with_the_export(self):
         def table(text):
             return ET.fromstring(f'<damageTypes><damage Name="Burning"><message>{text}</message></damage></damageTypes>')

@@ -4,8 +4,8 @@
 
 - Rename the project to Qud en français. Use `QudFR` for manual installs,
   `QudFR-dev` for development and `QudFR-<version>` for local packages.
-- Resync French tables with `lang-experimental` 2.0.212.33. Some strings and
-  one table (`PropertyDescriptions`) are still missing.
+- Resync French tables with `lang-experimental` 2.0.212.33. Every table
+  has a French file; some strings are still missing.
 - Add a French language provider, grammar data and tested rules for messages
   and equipment slots. The game compiles the sources; no DLL is included.
 - Load scripts, tables and chronicle fragments only in French. Keep French

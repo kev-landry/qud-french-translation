@@ -183,20 +183,21 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
-        /// The definite article before a singular noun that has none, with elision:
-        ///   nord   -> le nord
-        ///   ouest  -> l’ouest
-        ///   hache  -> la hache
-        /// The gender is the one the lexicon gives for the first word; a word that is
-        /// not listed is masculine. An empty phrase is returned unchanged.
+        /// The definite article before a noun that has none, with elision:
+        ///   nord            -> le nord
+        ///   ouest           -> l’ouest
+        ///   petite caisse   -> la petite caisse
+        ///   collines        -> les collines
+        /// Gender and number are those the lexicon gives for the noun; a noun that is
+        /// not listed is masculine singular. An empty phrase is returned unchanged.
         /// </summary>
         public static string Le(string phrase, FrenchLexicon lexicon)
         {
             if (string.IsNullOrEmpty(phrase)) return "";
-            FrenchGender gender = FrenchGender.Masculine;
-            FrenchGender listed;
-            if (lexicon != null && lexicon.TryGetGender(FirstWord(phrase), out listed)) gender = listed;
-            return DefiniteArticle(gender, false, Elides(phrase, lexicon)) + phrase;
+            FrenchGender gender;
+            bool plural;
+            GenderAndNumber(phrase, lexicon, out gender, out plural);
+            return DefiniteArticle(gender, plural, Elides(phrase, lexicon)) + phrase;
         }
 
         /// <summary>"un ", "une " or "des ".</summary>
@@ -233,15 +234,23 @@ namespace LanguagesOfQudFrench
         public static FrenchGender GenderOfPhrase(string phrase, FrenchLexicon lexicon)
         {
             FrenchGender gender;
-            if (lexicon != null && !string.IsNullOrEmpty(phrase) && lexicon.TryGetGender(FrenchNames.HeadNoun(phrase, lexicon), out gender))
-                return gender;
-            return FrenchGender.Masculine;
+            bool plural;
+            GenderAndNumber(phrase, lexicon, out gender, out plural);
+            return gender;
+        }
+
+        private static void GenderAndNumber(string phrase, FrenchLexicon lexicon, out FrenchGender gender, out bool plural)
+        {
+            gender = FrenchGender.Masculine;
+            plural = false;
+            if (lexicon != null && !string.IsNullOrEmpty(phrase)) lexicon.TryGetNoun(FrenchNames.HeadNoun(phrase, lexicon), out gender, out plural);
         }
 
         /// <summary>
-        /// "un" or "une" before a singular phrase that has no article:
+        /// "un", "une" or "des" before a phrase that has no article:
         ///   fouilleur        -> un fouilleur
         ///   petite caisse    -> une petite caisse
+        ///   collines         -> des collines
         /// A phrase that starts with a number or already has an article is returned
         /// unchanged: "8", "une hache", "l’épée".
         /// </summary>
@@ -250,7 +259,10 @@ namespace LanguagesOfQudFrench
             if (string.IsNullOrEmpty(phrase)) return "";
             string first = FirstWord(phrase);
             if (first.Length == 0 || char.IsDigit(first[0]) || HasArticle(phrase)) return phrase;
-            return IndefiniteArticle(GenderOfPhrase(phrase, lexicon), false) + phrase;
+            FrenchGender gender;
+            bool plural;
+            GenderAndNumber(phrase, lexicon, out gender, out plural);
+            return IndefiniteArticle(gender, plural) + phrase;
         }
 
         private static readonly string[] Articles = { "un", "une", "des", "du", "de", "le", "la", "les" };

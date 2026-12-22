@@ -18,13 +18,14 @@ NOTICES = (Path('LICENSE'), Path('CREDITS.md'))
 TABLES = '''ActivatedAbilities Biomes Books ChiliadFactions Creatures DamageTypes Data EffectsDetails
 EmbarkModules Factions Foods Furniture Genders Genotypes HiddenMutations HiddenObjects
 InventoryActions Items Liquids Manual Mods Mutations Naming Options PhysicalPhenomena
-PronounSets Quests Relics Skills SparkingBaetyls Statistics Strings.Conversations Strings.Extend
-Strings.appendix Strings Subtypes Templates TutorialStaging Walls Widgets WorldTerrain
-Worlds ZoneTerrain'''.split()
-SOURCES = '''ArticleReplacers.fr DemonstrativeReplacers.fr FrenchBodyParts FrenchGrammar
-FrenchInflection FrenchLexicon FrenchNames FrenchNumbers FrenchRoutes FrenchVerbs
-GrammarSelfTest.fr NameBuilder.fr PersonTermReplacers.fr PluralReplacers.fr PossessiveReplacers.fr RoutePatches.fr
-Translator.fr VariableReplacers.fr VerbReplacers.fr'''.split()
+PronounSets PropertyDescriptions Quests Relics Skills SparkingBaetyls Statistics
+Strings.Conversations Strings.Extend Strings.appendix Strings Subtypes Templates
+TutorialStaging Walls Widgets WorldTerrain Worlds ZoneTerrain'''.split()
+SOURCES = '''ArticleReplacers.fr BodyPartReplacers.fr DemonstrativeReplacers.fr
+FactionReplacers.fr FrenchBodyParts FrenchGrammar FrenchInflection FrenchLexicon FrenchNames FrenchNumbers
+FrenchRoutes FrenchTitles FrenchVerbs GrammarSelfTest.fr NameBuilder.fr
+PersonTermReplacers.fr PlaceReplacers.fr PluralReplacers.fr PossessiveReplacers.fr
+RoutePatches.fr Translator.fr VariableReplacers.fr VerbReplacers.fr'''.split()
 LEXICONS = '''adjectives adjectives-before-noun body-part-modifiers body-parts elision
 english-adverbs english-name-parts english-verbs genders plurals verbs'''.split()
 FILES = {

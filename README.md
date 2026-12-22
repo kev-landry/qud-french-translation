@@ -46,7 +46,7 @@ procéduraux.
 
 | | |
 |---|---|
-| 📚 **Tables de langue** | 43 fichiers XML : objets, créatures, compétences, mutations, quêtes, interface, options, causes de mort… Une table manque encore : `PropertyDescriptions`. |
+| 📚 **Tables de langue** | 44 fichiers XML : objets, créatures, compétences, mutations, quêtes, interface, options, causes de mort… |
 | 💬 **Dialogues** | Plus de 4 500 répliques, retravaillées pour sonner naturel en français |
 | 📜 **Chroniques procédurales** | Les 5 765 fragments de l'histoire des sultans (`HistorySpice`) |
 | ⚔️ **Messages générés par le code** | 61 règles pour le combat, les menus, les repères… |

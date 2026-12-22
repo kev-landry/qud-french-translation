@@ -83,46 +83,6 @@ A3	TerrainTzimtzlum	Tzimtzlum	Named location or landmark.
 A2	Thermoelectric Cell	{{c|cellule}} {{R|thermoélectrique}}	Head noun cellule precedes the separately styled complement.
 A2	Vaam's Lens	{{C-c-K-K sequence|lentille}} de {{K-K-K-K-c-C-Y sequence|Vaam}}	Head noun lentille precedes the separately styled complement.
 # A1: the second column is the table key reported by the check, not a blueprint.
-A1	factions/faction[Name=Algae]#1/@DisplayName	les algues	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Apes]#1/@DisplayName	les singes	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Baboons]#1/@DisplayName	les babouins	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Bacilli]#1/@DisplayName	les bacilli	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Bears]#1/@DisplayName	les ours	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Cannibals]#1/@DisplayName	les cannibales	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Cats]#1/@DisplayName	les chats	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Chiliad Mamon]#1/@DisplayName	Les petits-enfants de Mammon	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Cocci]#1/@DisplayName	les cocci	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Crabs]#1/@DisplayName	les crabes	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Crystal]#1/@DisplayName	des choses de cristal qui brillent	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Daughters]#1/@DisplayName	Les filles de l’exil	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Dogs]#1/@DisplayName	les chiens	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Ezra]#1/@DisplayName	les villageois d’Ezra	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Farmers]#1/@DisplayName	La Guilde des agriculteurs	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Frogs]#1/@DisplayName	les grenouilles	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Gyre Wights]#1/@DisplayName	Les Wights de Gyre	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Halophiles]#1/@DisplayName	les halophiles	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Hermits]#1/@DisplayName	les ermites	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Insects]#1/@DisplayName	les insectes	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Jellies]#1/@DisplayName	les gelées	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Kyakukya]#1/@DisplayName	Les villageois de Kyakukya	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Mamon]#1/@DisplayName	Les enfants de Mammon	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Merchants]#1/@DisplayName	Le syndicat des marchands	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Methanogens]#1/@DisplayName	les méthanogènes	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Pariahs]#1/@DisplayName	les parias	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Resheph]#1/@DisplayName	Le culte de l’Agneau enroulé	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Rusts]#1/@DisplayName	les rouillons	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Slimes]#1/@DisplayName	les éclats	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Smuts]#1/@DisplayName	les éclats	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Spirochaetes]#1/@DisplayName	les spirochètes	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Strangers]#1/@DisplayName	Des étrangers mystérieux	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Succulents]#1/@DisplayName	Les succulents	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Thermoacidophiles]#1/@DisplayName	les thermoacidophiles	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Trolls]#1/@DisplayName	les trolls	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Urchins]#1/@DisplayName	Les épinards	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Vibrios]#1/@DisplayName	les vibrios	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Wardens]#1/@DisplayName	La communion des gardiens	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=Yanshufim]#1/@DisplayName	les yanshufim	Faction name: the article stays until the Faction FormattedName templates are translated.
-A1	factions/faction[Name=YdFreehold]#1/@DisplayName	les résidents de la propriété libre Yd	Faction name: the article stays until the Faction FormattedName templates are translated.
 A1	objects/object[Name=La Jeunesse]#1/part[Name=Render]#1/@DisplayName	{{r|La}} {{r-R-R-W-W-w-w sequence|Jeunesse}}	The article is part of the proper name, as in English.
 A1	skills/skill[Name=Self-discipline]#1/power[Name=Mind over Body]#1/@DisplayName	L’esprit domine le corps	Power title written as a sentence; the article belongs to it.
 A1	worlds/world[Name=NorthSheva]#1/@DisplayName	La Sheva du Nord	World name keeps its article, as in English (The North Sheva).

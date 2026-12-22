@@ -836,7 +836,7 @@
   <string Context="VillageHistory PopulationInflux Pet question" ID="Why =pet.is= there =pet.a.name= here?">Pourquoi =pet.is= il y a =pet.a.name= ici ?</string>
   <string Context="VillageHistory PopulationInflux Crowd Gospel" ID="As the gospel of =spice.entity:sacredThing= spread, =spice:commonPhrases.folks.!random= =spice:instancesOf.flockedTo.!random= the village of =spice.entity:name=.|=id=">Comme l’évangile de =spice.entity:sacredThing= se propageait, =spice:commonPhrases.folks.!random= =spice:instancesOf.flockedTo.!random= le village de =spice.entity:name=.|=id=</string>
   <string Context="VillageHistory PopulationInflux Faction reason" ID="=spice:villages.immigrants.immigrantPopReason.!random=">=spice:villages.immigrants.immigrantPopReason.!random=</string>
-  <string Context="VillageHistory PopulationInflux Faction question" ID="Why is this village populated with =faction.formattedName=?">Pourquoi ce village est-il peuplé de =faction.formattedName= ?</string>
+  <string Context="VillageHistory PopulationInflux Faction question" ID="Why is this village populated with =faction.formattedName=?">Pourquoi ce village est-il peuplé par =faction.formattedName= ?</string>
   <string Context="HistoricEntity SharedMutation snippet" ID="those afflicted with glotrot">ceux qui sont atteints de glotrot</string>
   <string Context="HistoricEntity SharedMutation snippet" ID="those afflicted with ironshank">ceux qui sont atteints d’ironshank</string>
   <string Context="HistoricEntity SharedMutation snippet" ID="automatons">les automates</string>
@@ -1547,33 +1547,33 @@
   <string Context="FindASiteDynamicQuestTemplate located choice" ID="I haven't located =targetLocation.text|colorSafe= yet.">Je n’ai pas encore localisé =targetLocation.text|colorSafe=.</string>
   <string Context="FindASiteDynamicQuestTemplate quest name" ID="=targetLocation.text|strip|title=">=targetLocation.text|strip|title=</string>
   <string Context="FindASiteDynamicQuestTemplate quest name" ID="Find =targetLocation.text|strip|titleCaseWithArticle=">Trouver =targetLocation.text|strip|titleCaseWithArticle=</string>
-  <string Context="FindASiteDynamicQuestTemplate locate step text" ID="Locate =targetLocation.text=, located within =max= parasangs of =landmarkLocation.text|initLowerIfArticle=.">Localisation =targetLocation.text=, situé à l’intérieur =max= des parasanges de =landmarkLocation.text|initLowerIfArticle=.</string>
-  <string Context="FindASiteDynamicQuestTemplate locate step text" ID="Locate =targetLocation.text=, located next to =landmarkLocation.text|initLowerIfArticle=.">Localisez =targetLocation.text=, situé à côté de =landmarkLocation.text|initLowerIfArticle=.</string>
-  <string Context="FindASiteDynamicQuestTemplate locate step text" ID="Locate =targetLocation.text=, located =min=-=max= parasangs =direction.expandedDirection= of =landmarkLocation.text|initLowerIfArticle=.">Localisez =targetLocation.text=, situé =min=-=max= parasangs =direction.expandedDirection= de =landmarkLocation.text|initLowerIfArticle=.</string>
-  <string Context="FindASiteDynamicQuestTemplate locate step text" ID="Locate =targetLocation.text=, located =direction.expandedDirection= along the =path= that runs through =landmarkLocation.text|initLowerIfArticle=.">Localisez =targetLocation.text=, situé =direction.expandedDirection= le long de la =path= qui passe par =landmarkLocation.text|initLowerIfArticle=.</string>
-  <string Context="FindASiteDynamicQuestTemplate return step name" ID="Return to =quest.originZone|titleCaseWithArticle=">Retour à =quest.originZone|titleCaseWithArticle=</string>
-  <string Context="FindASiteDynamicQuestTemplate return step text" ID="Return to =quest.originZone= and speak to =giver.displayNameOnlyDirect|strip=.">Retour à =quest.originZone= et parler à =giver.displayNameOnlyDirect|strip=.</string>
+  <string Context="FindASiteDynamicQuestTemplate locate step text" ID="Locate =targetLocation.text=, located within =max= parasangs of =landmarkLocation.text|initLowerIfArticle=.">Localisez =targetLocation.text=, à moins de =max= parasanges =landmarkLocation.text|initLowerIfArticle|de=.</string>
+  <string Context="FindASiteDynamicQuestTemplate locate step text" ID="Locate =targetLocation.text=, located next to =landmarkLocation.text|initLowerIfArticle=.">Localisez =targetLocation.text=, à côté =landmarkLocation.text|initLowerIfArticle|de=.</string>
+  <string Context="FindASiteDynamicQuestTemplate locate step text" ID="Locate =targetLocation.text=, located =min=-=max= parasangs =direction.expandedDirection= of =landmarkLocation.text|initLowerIfArticle=.">Localisez =targetLocation.text=, à =min=-=max= parasanges =direction.expandedDirection|le|au= =landmarkLocation.text|initLowerIfArticle|de=.</string>
+  <string Context="FindASiteDynamicQuestTemplate locate step text" ID="Locate =targetLocation.text=, located =direction.expandedDirection= along the =path= that runs through =landmarkLocation.text|initLowerIfArticle=.">Localisez =targetLocation.text=, =direction.expandedDirection|le|au=, le long =path|le|de= qui traverse =landmarkLocation.text|initLowerIfArticle=.</string>
+  <string Context="FindASiteDynamicQuestTemplate return step name" ID="Return to =quest.originZone|titleCaseWithArticle=">Retourner =quest.originZone|titleCaseWithArticle|au=</string>
+  <string Context="FindASiteDynamicQuestTemplate return step text" ID="Return to =quest.originZone= and speak to =giver.displayNameOnlyDirect|strip=.">Retournez =quest.originZone|initLowerIfArticle|au= et parlez à =giver.displayNameOnlyDirect|strip=.</string>
   <string Context="FindASpecificItemDynamicQuestTemplate Accomplishment" ID="You recovered =item.refname:withDefiniteArticle=.">Vous avez récupéré =item.refname:withDefiniteArticle=.</string>
   <string Context="FindASpecificItemDynamicQuestTemplate mural text" ID="While exploring =player.zone.name=, =player.name= recovered the fabled artifact called =item.refname:withDefiniteArticle=.">En explorant =player.zone.name=, =player.name= a retrouvé le légendaire artefact appelé =item.refname:withDefiniteArticle=.</string>
   <string Context="FindASpecificItemDynamicQuestTemplate gospel text" ID="While visiting an obscure =spice:professions.$profession.guildhall=, =player.name= met with a group of =spice:professions.$profession.plural= and commissioned what came to be known as =item.refname:withDefiniteArticle=.">En visitant un obscur =spice:professions.$profession.guildhall=, =player.name= a rencontré un groupe de =spice:professions.$profession.plural= et a commandé ce qui est devenu connu sous le nom de =item.refname:withDefiniteArticle=.</string>
   <string Context="FindASpecificItemDynamicQuestTemplate dialog text (sacred item)" ID="=spice:quests.FindaSpecificItem.sacred.intro.!random|capitalize=. =spice:quests.FindaSpecificItem.sacred.afterLearning.!random|capitalize=. =spice:instancesOf.unfortunately.!random|capitalize=, =spice:quests.FindaSpecificItem.sacred.lostOur.!random=. =spice:quests.FindaSpecificItem.sacred.willingToRecover.!random|capitalize= =spice:quests.FindaSpecificItem.sacred.takenTo.!random|capitalize=. =spice:quests.FindaSpecificItem.sacred.rewardYou.!random|capitalize=.">=spice:quests.FindaSpecificItem.sacred.intro.!random|capitalize=. =spice:quests.FindaSpecificItem.sacred.afterLearning.!random|capitalize=. =spice:instancesOf.unfortunately.!random|capitalize=, =spice:quests.FindaSpecificItem.sacred.lostOur.!random=. =spice:quests.FindaSpecificItem.sacred.willingToRecover.!random|capitalize= =spice:quests.FindaSpecificItem.sacred.takenTo.!random|capitalize=. =spice:quests.FindaSpecificItem.sacred.rewardYou.!random|capitalize=.</string>
   <string Context="FindASpecificItemDynamicQuestTemplate dialog text (personal favor)" ID="=spice:quests.FindaSpecificItem.personal.intro.!random|capitalize= =spice:quests.FindaSpecificItem.personal.iHaveATask.!random|capitalize|a.to.an=. =spice:quests.FindaSpecificItem.personal.rumor.!random|capitalize|a.to.an=. =spice:quests.FindaSpecificItem.personal.loveToHave.!random|capitalize=. =spice:quests.FindaSpecificItem.personal.ifYouRetrieveIt.!random|capitalize=. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize=">=spice:quests.FindaSpecificItem.personal.intro.!random|capitalize= =spice:quests.FindaSpecificItem.personal.iHaveATask.!random|capitalize|a.to.an=. =spice:quests.FindaSpecificItem.personal.rumor.!random|capitalize|a.to.an=. =spice:quests.FindaSpecificItem.personal.loveToHave.!random|capitalize=. =spice:quests.FindaSpecificItem.personal.ifYouRetrieveIt.!random|capitalize=. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize=</string>
-  <string Context="FindASpecificItemDynamicQuestTemplate accept choice" ID="Yes. I will find =item.the.name= as you ask.">Oui. Je trouverai =item.the.name= comme vous le demandez.</string>
+  <string Context="FindASpecificItemDynamicQuestTemplate accept choice" ID="Yes. I will find =item.the.name= as you ask.">Oui. Je trouverai =item.the.name=, comme vous le demandez.</string>
   <string Context="FindASpecificItemDynamicQuestTemplate reject choice" ID="No, I will not.">Non, je ne le ferai pas.</string>
   <string Context="FindASpecificItemDynamicQuestTemplate found choice" ID="I've found =item.the.name=.">J’ai trouvé =item.the.name=.</string>
-  <string Context="FindASpecificItemDynamicQuestTemplate found choice" ID="I don't have =item.the.name= yet.">Je n’ai pas =item.the.name= encore.</string>
-  <string Context="FindASpecificItemDynamicQuestTemplate sanctityOfSacredThing" ID="=spice:commonPhrases.sanctity.!random= of =quest.sacredThing=">=spice:commonPhrases.sanctity.!random= de =quest.sacredThing=</string>
+  <string Context="FindASpecificItemDynamicQuestTemplate found choice" ID="I don't have =item.the.name= yet.">Je n’ai pas encore =item.the.name=.</string>
+  <string Context="FindASpecificItemDynamicQuestTemplate sanctityOfSacredThing" ID="=spice:commonPhrases.sanctity.!random= of =quest.sacredThing=">=spice:commonPhrases.sanctity.!random= =quest.sacredThing|de=</string>
   <string Context="FindASpecificItemDynamicQuestTemplate quest name sacred item" ID="=item.the.name:includeAdjunctNoun|strip|title=">=item.the.name:includeAdjunctNoun|strip|title=</string>
-  <string Context="FindASpecificItemDynamicQuestTemplate quest name sacred item" ID="The =sanctityOfSacredThing|title=">Les =sanctityOfSacredThing|title=</string>
+  <string Context="FindASpecificItemDynamicQuestTemplate quest name sacred item" ID="The =sanctityOfSacredThing|title=">=sanctityOfSacredThing|title=</string>
   <string Context="FindASpecificItemDynamicQuestTemplate quest name personal favor" ID="=item.the.name:includeAdjunctNoun|strip|title=">=item.the.name:includeAdjunctNoun|strip|title=</string>
-  <string Context="FindASpecificItemDynamicQuestTemplate quest name personal favor" ID="=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle= to Find =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle=">=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle= Pour trouver =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle=</string>
-  <string Context="FindASpecificItemDynamicQuestTemplate quest name personal favor" ID="=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle=">=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle=</string>
+  <string Context="FindASpecificItemDynamicQuestTemplate quest name personal favor" ID="=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle= to Find =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle=">=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle|au= pour trouver =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle=</string>
+  <string Context="FindASpecificItemDynamicQuestTemplate quest name personal favor" ID="=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle=">=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle|au=</string>
   <string Context="FindASpecificItemDynamicQuestTemplate quest name default" ID="=item.the.name:includeAdjunctNoun|strip|title=">=item.the.name:includeAdjunctNoun|strip|title=</string>
   <string Context="FindASpecificItemDynamicQuestTemplate locate step name" ID="Find =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle=">Trouver =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle=</string>
-  <string Context="FindASpecificItemDynamicQuestTemplate locate step text" ID="Locate =item.the.name:includeAdjunctNoun|strip= at =deliveryTarget|initLowerIfArticle=.">Localiser =item.the.name:includeAdjunctNoun|strip= à =deliveryTarget|initLowerIfArticle=.</string>
-  <string Context="FindASpecificItemDynamicQuestTemplate return step name" ID="Return =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle= to =quest.originZone=">Retour =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle= à =quest.originZone=</string>
-  <string Context="FindASpecificItemDynamicQuestTemplate return step text" ID="Return =item.the.name:includeAdjunctNoun|strip= to =quest.originZone= and speak with =giver.the.name=.">Retournez =item.the.name:includeAdjunctNoun|strip= à =quest.originZone= et parlez avec =giver.the.name=.</string>
-  <string Context="InteractWithAnObjectDynamicQuestTemplate accomplishment" ID="You =verb.pastTense= =item.the.name:long=.">Vous =verb.pastTense= =item.the.name:long=.</string>
+  <string Context="FindASpecificItemDynamicQuestTemplate locate step text" ID="Locate =item.the.name:includeAdjunctNoun|strip= at =deliveryTarget|initLowerIfArticle=.">Localisez =item.the.name:includeAdjunctNoun|strip= =deliveryTarget|initLowerIfArticle|au=.</string>
+  <string Context="FindASpecificItemDynamicQuestTemplate return step name" ID="Return =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle= to =quest.originZone=">Rapporter =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle= =quest.originZone|au=</string>
+  <string Context="FindASpecificItemDynamicQuestTemplate return step text" ID="Return =item.the.name:includeAdjunctNoun|strip= to =quest.originZone= and speak with =giver.the.name=.">Rapportez =item.the.name:includeAdjunctNoun|strip= =quest.originZone|au= et parlez =giver.the.name|au=.</string>
+  <string Context="InteractWithAnObjectDynamicQuestTemplate accomplishment" ID="You =verb.pastTense= =item.the.name:long=.">Vous avez =verb.pastTense= =item.the.name:long=.</string>
   <string Context="InteractWithAnObjectDynamicQuestTemplate muralText" ID="While exploring =object.zone.name=, =name= =verb.pastTense= the fabled contraption called =item.the.basename=.">En explorant =object.zone.name=, =name= a =verb.pastTense= l’outil fabuleux appelé =item.the.basename=.</string>
   <string Context="InteractWithAnObjectDynamicQuestTemplate gospelText" ID="While visiting an obscure =spice:professions.$profession.guildhall=, =name= met with a group of =spice:professions.$profession.plural= and commissioned what came to be known as =item.the.basename=.">En visitant un obscur =spice:professions.$profession.guildhall=, =name= a rencontré un groupe de =spice:professions.$profession.plural= et a commandé ce qui est devenu connu sous le nom de =item.the.basename=.</string>
   <string Context="InteractWithAnObjectDynamicQuestTemplate quest intro" ID="=spice:quests.InteractWithAnObject.holyitem.intro.!random|capitalize=? =spice:quests.InteractWithAnObject.holyitem.itIsHoly.!random|capitalize=. =spice:quests.InteractWithAnObject.holyitem.willInteract.!random|capitalize=. =spice:quests.InteractWithAnObject.holyitem.honorUs.!random|capitalize=. =spice:quests.InteractWithAnObject.holyitem.willYou.!random|capitalize=? =spice:quests.InteractWithAnObject.holyitem.rewardYou.!random|capitalize=.">=spice:quests.InteractWithAnObject.holyitem.intro.!random|capitalize=? =spice:quests.InteractWithAnObject.holyitem.itIsHoly.!random|capitalize=. =spice:quests.InteractWithAnObject.holyitem.willInteract.!random|capitalize=. =spice:quests.InteractWithAnObject.holyitem.honorUs.!random|capitalize=. =spice:quests.InteractWithAnObject.holyitem.willYou.!random|capitalize=? =spice:quests.InteractWithAnObject.holyitem.rewardYou.!random|capitalize=.</string>
@@ -1581,15 +1581,15 @@
   <string Context="InteractWithAnObjectDynamicQuestTemplate quest name (50/50)" ID="=subject.basename's|strip= Strange =plan|title=">=subject.basename's|strip= Étrange =plan|title=</string>
   <string Context="InteractWithAnObjectDynamicQuestTemplate quest intro" ID="=spice:quests.InteractWithAnObject.strangeplan.intro.!random=&#10;&#10;=spice:quests.InteractWithAnObject.strangeplan.comeClose.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.myPlan.!random|capitalize=. =spice:quests.InteractWithAnObject.strangeplan.goTo.!random|capitalize=. No, I cannot tell you why. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.IRewardYou.!random|capitalize=.&#10;&#10;=spice:quests.InteractWithAnObject.strangeplan.byThe_TellNoOne.!random|capitalize=." Value="=spice:quests.InteractWithAnObject.strangeplan.intro.!random=&#10;&#10;=spice:quests.InteractWithAnObject.strangeplan.comeClose.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.myPlan.!random|capitalize=. =spice:quests.InteractWithAnObject.strangeplan.goTo.!random|capitalize=. Je ne peux pas vous dire pourquoi. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.IRewardYou.!random|capitalize=.&#10;&#10;=spice:quests.InteractWithAnObject.strangeplan.byThe_TellNoOne.!random|capitalize=."/>
   <string Context="InteractWithAnObjectDynamicQuestTemplate accept choice" ID="Yes. I will =verb= =item.the.basename|strip= as you ask.">Oui. J’irai =verb= =item.the.basename|strip=, comme vous le demandez.</string>
-  <string Context="InteractWithAnObjectDynamicQuestTemplate refuse choice" ID="No, I will not.">Je ne le ferai pas.</string>
-  <string Context="InteractWithAnObjectDynamicQuestTemplate complete option" ID="I =verb.pastTense= =item.the.basename|strip=.">Je l’ai fait. =verb.pastTense= =item.the.basename|strip=.</string>
-  <string Context="InteractWithAnObjectDynamicQuestTemplate incomplete option" ID="I haven't =verb.pastParticiple= =item.the.basename|strip= yet.">Je ne l’ai pas fait. =verb.pastParticiple= =item.the.basename|strip=.</string>
+  <string Context="InteractWithAnObjectDynamicQuestTemplate refuse choice" ID="No, I will not.">Non, je ne le ferai pas.</string>
+  <string Context="InteractWithAnObjectDynamicQuestTemplate complete option" ID="I =verb.pastTense= =item.the.basename|strip=.">J’ai =verb.pastTense= =item.the.basename|strip=.</string>
+  <string Context="InteractWithAnObjectDynamicQuestTemplate incomplete option" ID="I haven't =verb.pastParticiple= =item.the.basename|strip= yet.">Je n’ai pas encore =verb.pastParticiple= =item.the.basename|strip=.</string>
   <string Context="InteractWithAnObjectDynamicQuestTemplate quest name 50/50" ID="=verb|title= =item.the.name|titleCaseWithArticle=">=verb|title= =item.the.name|titleCaseWithArticle=</string>
   <string Context="InteractWithAnObjectDynamicQuestTemplate quest name 50/50" ID="=item.the.name|title=">=item.the.name|title=</string>
   <string Context="InteractWithAnObjectDynamicQuestTemplate locate step name" ID="=verb|title= =item.the.basename|strip|titleCaseWithArticle=">=verb|title= =item.the.basename|strip|titleCaseWithArticle=</string>
-  <string Context="InteractWithAnObjectDynamicQuestTemplate locate step text" ID="Travel to =deliveryTargetName= and =verb= =item.the.basename|strip=.">Rendez-vous à =deliveryTargetName= pour =verb= =item.the.basename|strip=.</string>
-  <string Context="InteractWithAnObjectDynamicQuestTemplate return step name" ID="Return to =originZoneName=">Retour à =originZoneName=</string>
-  <string Context="InteractWithAnObjectDynamicQuestTemplate return step text" ID="Return to =originZoneName= and speak to =giver.displayNameOnlyDirect|strip=.">Retour à =originZoneName= et parler à =giver.displayNameOnlyDirect|strip=.</string>
+  <string Context="InteractWithAnObjectDynamicQuestTemplate locate step text" ID="Travel to =deliveryTargetName= and =verb= =item.the.basename|strip=.">Rendez-vous =deliveryTargetName|initLowerIfArticle|au= pour =verb= =item.the.basename|strip=.</string>
+  <string Context="InteractWithAnObjectDynamicQuestTemplate return step name" ID="Return to =originZoneName=">Retourner =originZoneName|au=</string>
+  <string Context="InteractWithAnObjectDynamicQuestTemplate return step text" ID="Return to =originZoneName= and speak to =giver.displayNameOnlyDirect|strip=.">Retournez =originZoneName|au= et parlez à =giver.displayNameOnlyDirect|strip=.</string>
   <string Context="DynamicQuest you recive an item" ID="You receive =item.a.name=.">Vous recevez =item.a.name=.</string>
   <string Context="DynamicQuest village zero quest reward recoiler" ID="Accept Quest - reward: recoiler and disk">Accepter la quête - récompense : recoiler et disque</string>
   <string Context="DynamicQuest village zero quest reward random" ID="Accept Quest - reward: random">Accepter la quête - récompense : au hasard</string>
@@ -1682,118 +1682,118 @@
   <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:despise:despises= you. Even docile =faction.ifPlural:ones:members= will attack you.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:vous méprisent:vous méprise=. Même les =faction.ifPlural:individus:membres= dociles vous attaqueront.</string>
   <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:dislike:dislikes= you, but docile =faction.ifPlural:ones:members= won't attack you.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:ne vous aiment pas:ne vous aime pas=, mais les =faction.ifPlural:individus:membres= dociles ne vous attaqueront pas.</string>
   <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:favor:favors= you. Aggressive =faction.ifPlural:ones:members= won't attack you.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:vous apprécient:vous apprécie=. Les =faction.ifPlural:individus:membres= agressifs ne vous attaqueront pas.</string>
-  <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:revere:reveres= you and =faction.ifPlural:consider:considers= you one of their own.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:vous vénèrent:vous vénère= et =faction.ifPlural:vous considèrent:vous considère= comme l’un des leurs.</string>
+  <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:revere:reveres= you and =faction.ifPlural:consider:considers= you one of their own.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:vous vénèrent:vous vénère= et =faction.ifPlural:vous comptent:vous compte= parmi les leurs.</string>
   <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:don't:doesn't= care about you, but aggressive =faction.ifPlural:ones:members= will attack you.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:ne se soucient pas:ne se soucie pas= de vous, mais les =faction.ifPlural:individus:membres= agressifs vous attaqueront.</string>
-  <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} will usually let you pet them.">{{C|=faction.formattedName|capitalize=}} Ils vous laissent généralement les carresser.</string>
-  <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} won't usually let you pet them.">{{C|=faction.formattedName|capitalize=}} ne vous laisseront généralement pas les caresser.</string>
-  <string Context="Faction Rank Text" ID="You hold the =faction.rankTerm= of =faction.rank#rank= among them.">Vous tenez le =faction.rankTerm= de =faction.rank#rank= parmi eux.</string>
-  <string Context="Faction Holy Place Text" ID="You are welcome in their holy places.">Vous êtes les bienvenus dans leurs lieux saints.</string>
-  <string Context="Faction Holy Place Text" ID="You aren't welcome in their holy places.">Vous n’êtes pas les bienvenus dans leurs lieux saints.</string>
+  <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} will usually let you pet them.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:se laissent:se laisse= généralement caresser.</string>
+  <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} won't usually let you pet them.">{{C|=faction.formattedName|capitalize=}} ne =faction.ifPlural:se laissent:se laisse= généralement pas caresser.</string>
+  <string Context="Faction Rank Text" ID="You hold the =faction.rankTerm= of =faction.rank#rank= among them.">Vous y tenez =faction.rankTerm|le= =faction.rank#rank|de=.</string>
+  <string Context="Faction Holy Place Text" ID="You are welcome in their holy places.">Vous avez votre place dans leurs lieux saints.</string>
+  <string Context="Faction Holy Place Text" ID="You aren't welcome in their holy places.">Vous n’avez pas votre place dans leurs lieux saints.</string>
   <string Context="Faction Feeling Description" ID="=feelingText=&#10;&#10;=fragments.join: =" Value="=feelingText=&#10;&#10;=fragments.join: ="/>
-  <string Context="Faction Secret Description (fragment)" ID="the =sultanTerm= they worship">le =sultanTerm= Ils adorent</string>
-  <string Context="Faction Secret Description (fragment)" ID="=sultanTerm|plural= they admire or despise">=sultanTerm|plural= ils admirent ou méprisent</string>
-  <string Context="Faction Secret Description (fragment)" ID="gossip that's about them">des rumeurs qui les concernent</string>
+  <string Context="Faction Secret Description (fragment)" ID="the =sultanTerm= they worship">le =sultanTerm= de leur culte</string>
+  <string Context="Faction Secret Description (fragment)" ID="=sultanTerm|plural= they admire or despise">les =sultanTerm|plural= objets de leur admiration ou de leur mépris</string>
+  <string Context="Faction Secret Description (fragment)" ID="gossip that's about them">les rumeurs à leur sujet</string>
   <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =interestsBlurb=.">=faction.FormattedName|rules= =interestsBlurb=.</string>
-  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =both.andList=.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés par le commerce de secrets sur =both.andList=.</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =both.andList=.">=faction.FormattedName|rules= =faction.ifPlural:échangent volontiers:échange volontiers= des secrets sur =both.andList=.</string>
   <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= =bothDescription= =both.andList=.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= =bothDescription= =both.andList=.</string>
-  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sell.andList=.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés à partager des secrets sur =sell.andList=.</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sell.andList=.">=faction.FormattedName|rules= =faction.ifPlural:partagent volontiers:partage volontiers= des secrets sur =sell.andList=.</string>
   <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= =sellDescription= =sell.andList=.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= =sellDescription= =sell.andList=.</string>
-  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =buy.andList=.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés à apprendre =buy.andList=.</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =buy.andList=.">=faction.FormattedName|rules= =faction.ifPlural:cherchent:cherche= à en savoir plus sur =buy.andList=.</string>
   <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= =buyDescription= =buy.andList=.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= =buyDescription= =buy.andList=.</string>
   <string Context="Faction Secret Description (pre-extra)" ID="=fragments.join:&#10;&#10;=" Value="=fragments.join:&#10;&#10;="/>
-  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés par le commerce de secrets sur =sultanTerm|plural= ils admirent ou méprisent et entendent des rumeurs qui parlent d’eux.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Ils sont aussi intéressés par le commerce de secrets sur =sultanTerm|plural= ils admirent ou méprisent et entendent des rumeurs qui parlent d’eux.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés à apprendre =sultanTerm|plural= qu’ils admirent ou méprisent et entendent des rumeurs qui parlent d’eux.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Ils sont aussi intéressés à apprendre =sultanTerm|plural= qu’ils admirent ou méprisent et entendent des rumeurs qui parlent d’eux.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés à partager des secrets sur =sultanTerm|plural= qu’ils admirent ou méprisent et entendent des rumeurs qui parlent d’eux.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Ils sont aussi intéressés à partager des secrets sur =sultanTerm|plural= qu’ils admirent ou méprisent et entendent des rumeurs qui parlent d’eux.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés à entendre des rumeurs qui parlent d’eux.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in hearing gossip that's about them.">Ils sont aussi intéressés par les rumeurs qui les concernent.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés par le commerce de secrets sur =sultanTerm|plural= qu’ils admirent ou méprisent.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in trading secrets about =sultanTerm|plural= they admire or despise.">Ils sont aussi intéressés par le commerce de secrets sur =sultanTerm|plural= qu’ils admirent ou méprisent.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés à apprendre =sultanTerm|plural= qu’ils admirent ou méprisent.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in learning about =sultanTerm|plural= they admire or despise.">Ils sont aussi intéressés à apprendre =sultanTerm|plural= qu’ils admirent ou méprisent.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:sont:est= intéressés à partager des secrets sur =sultanTerm|plural= qu’ils admirent ou méprisent.</string>
-  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise.">Ils sont aussi intéressés à partager des secrets sur =sultanTerm|plural= qu’ils admirent ou méprisent.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:échangent volontiers:échange volontiers= des secrets sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris, et =faction.ifPlural:écoutent:écoute= les rumeurs à leur sujet.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Leurs échanges portent aussi sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris, et leur curiosité, sur les rumeurs à leur sujet.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:cherchent:cherche= à en savoir plus sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris, et =faction.ifPlural:écoutent:écoute= les rumeurs à leur sujet.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Leur curiosité porte aussi sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris et sur les rumeurs à leur sujet.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:partagent volontiers:partage volontiers= des secrets sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris, et =faction.ifPlural:écoutent:écoute= les rumeurs à leur sujet.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Leurs confidences portent aussi sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris, et leur curiosité, sur les rumeurs à leur sujet.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:écoutent volontiers:écoute volontiers= les rumeurs à leur sujet.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in hearing gossip that's about them.">Leur curiosité porte aussi sur les rumeurs à leur sujet.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:échangent volontiers:échange volontiers= des secrets sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in trading secrets about =sultanTerm|plural= they admire or despise.">Leurs échanges portent aussi sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:cherchent:cherche= à en savoir plus sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in learning about =sultanTerm|plural= they admire or despise.">Leur curiosité porte aussi sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:partagent volontiers:partage volontiers= des secrets sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise.">Leurs confidences portent aussi sur les =sultanTerm|plural= objets de leur admiration ou de leur mépris.</string>
   <string Context="Faction Secret Description (extras)" ID="=fragments.join: =">=fragments.join: =</string>
   <string Context="Faction Default Rank Term" ID="rank">rang</string>
   <string Context="Faction FormattedName" ID="=withArticle.if:the ==displayName=">=withArticle.if:the ==displayName=</string>
   <string Context="Faction Heirloom Name" ID="=spice:elements.$element.adjectives.!random= =spice:itemTypes.$type.!random= of =namedRuin=">=spice:elements.$element.adjectives.!random= =spice:itemTypes.$type.!random= de =namedRuin=</string>
-  <string Context="Faction Heirloom Article" ID="the">le</string>
+  <string Context="Faction Heirloom Article" ID="the">the</string>
   <string Context="Faction Heirloom Name" ID="=spice:history.relics.names.!random=">=spice:history.relics.names.!random=</string>
   <string Context="Faction Worshippable Name" ID="=subject.worshippedAs=">=subject.worshippedAs=</string>
   <string Context="Faction Memorial Name" ID="=subject.refname:Memorial:long|strip=">=subject.refname:Memorial:long|strip=</string>
-  <string Context="FactionInterest" ID="all sorts of gossip">toutes sortes de bavardages</string>
+  <string Context="FactionInterest" ID="all sorts of gossip">toutes sortes de rumeurs</string>
   <string Context="FactionInterest" ID="all sultans">tous les sultans</string>
-  <string Context="FactionInterest" ID="technology">technologie</string>
+  <string Context="FactionInterest" ID="technology">la technologie</string>
   <string Context="FactionInterest" ID="the locations of becoming nooks">les emplacements des coins de transformation</string>
-  <string Context="FactionInterest" ID="the locations of all settlements">les emplacements de tous les établissements</string>
+  <string Context="FactionInterest" ID="the locations of all settlements">les emplacements de toutes les colonies</string>
   <string Context="FactionInterest" ID="the locations of Consortium merchants">les emplacements des commerçants du Consortium</string>
   <string Context="FactionInterest" ID="all underground locations">tous les lieux souterrains</string>
-  <string Context="FactionInterest" ID="locations in the mountains">lieux dans les montagnes</string>
-  <string Context="FactionInterest" ID="locations in the jungle">lieux dans la jungle</string>
-  <string Context="FactionInterest" ID="locations in the banana grove">lieux dans le jardin de bananes</string>
-  <string Context="FactionInterest" ID="locations in the salt dunes">lieux dans les dunes salées</string>
-  <string Context="FactionInterest" ID="locations in the salt marsh">lieux dans le marais salé</string>
-  <string Context="FactionInterest" ID="locations in the desert canyons">lieux dans les canyons du désert</string>
-  <string Context="FactionInterest" ID="locations in the flower fields">lieux dans les champs de fleurs</string>
+  <string Context="FactionInterest" ID="locations in the mountains">les lieux des montagnes</string>
+  <string Context="FactionInterest" ID="locations in the jungle">les lieux de la jungle</string>
+  <string Context="FactionInterest" ID="locations in the banana grove">les lieux du bosquet de bananes</string>
+  <string Context="FactionInterest" ID="locations in the salt dunes">les lieux des dunes de sel</string>
+  <string Context="FactionInterest" ID="locations in the salt marsh">les lieux du marais salé</string>
+  <string Context="FactionInterest" ID="locations in the desert canyons">les lieux des canyons du désert</string>
+  <string Context="FactionInterest" ID="locations in the flower fields">les lieux des champs de fleurs</string>
   <string Context="FactionInterest" ID="the locations of fungus forests">les emplacements des forêts de champignons</string>
-  <string Context="FactionInterest" ID="locations around Lake Hinnom">lieux autour du lac Hinnom</string>
-  <string Context="FactionInterest" ID="locations in the Palladium Reef">lieux dans le récif de Palladium</string>
-  <string Context="FactionInterest" ID="locations in the Moon Stair">lieux de l’escalier lunaire</string>
-  <string Context="FactionInterest" ID="the locations of Girsh lairs">les emplacements des camps de Girsh</string>
-  <string Context="FactionInterest" ID="books">livres</string>
+  <string Context="FactionInterest" ID="locations around Lake Hinnom">les lieux des alentours du lac Hinnom</string>
+  <string Context="FactionInterest" ID="locations in the Palladium Reef">les lieux du récif de Palladium</string>
+  <string Context="FactionInterest" ID="locations in the Moon Stair">les lieux de l’Escalier de la Lune</string>
+  <string Context="FactionInterest" ID="the locations of Girsh lairs">les emplacements des repaires de Girsh</string>
+  <string Context="FactionInterest" ID="books">les livres</string>
   <string Context="FactionInterest" ID="the locations of ruins">les emplacements des ruines</string>
   <string Context="FactionInterest" ID="the locations of historic sites">les emplacements des sites historiques</string>
-  <string Context="FactionInterest" ID="the locations of other dromad merchants">les emplacements des autres marchands de dromades</string>
-  <string Context="FactionInterest" ID="the locations of dromad merchants">les lieux des marchands de dromades</string>
+  <string Context="FactionInterest" ID="the locations of other dromad merchants">les emplacements des autres marchands dromades</string>
+  <string Context="FactionInterest" ID="the locations of dromad merchants">les emplacements des marchands dromades</string>
   <string Context="FactionInterest" ID="the locations of other merchants">les emplacements des autres marchands</string>
   <string Context="FactionInterest" ID="the locations of merchants">les emplacements des marchands</string>
   <string Context="FactionInterest" ID="the locations of slime bogs">les emplacements des marécages de vase</string>
-  <string Context="FactionInterest" ID="the locations of rust bogs">les emplacements des marais rouillés</string>
-  <string Context="FactionInterest" ID="the locations of oddities">les emplacements des étranges</string>
-  <string Context="FactionInterest" ID="all weep locations">tous les lieux de larmes</string>
-  <string Context="FactionInterest" ID="cooking recipes">recettes de cuisine</string>
+  <string Context="FactionInterest" ID="the locations of rust bogs">les emplacements des marécages de rouille</string>
+  <string Context="FactionInterest" ID="the locations of oddities">les emplacements des curiosités</string>
+  <string Context="FactionInterest" ID="all weep locations">les emplacements de tous les suintements</string>
+  <string Context="FactionInterest" ID="cooking recipes">les recettes de cuisine</string>
   <string Context="FactionInterest" ID="the location of Stopsvalinn">l’emplacement de Stopsvaalinn</string>
   <string Context="FactionInterest" ID="the locations of storied items">les emplacements des objets légendaires</string>
-  <string Context="FactionInterest" ID="locations along mountain streams">lieux le long des ruisseaux de montagne</string>
+  <string Context="FactionInterest" ID="locations along mountain streams">les lieux qui bordent les ruisseaux de montagne</string>
   <string Context="FactionInterest" ID="the darkling star">l’étoile sombre</string>
-  <string Context="FactionInterest" ID="Resheph's healer Rebekah">la guérisseuse Rébecca de Resheph</string>
-  <string Context="FactionInterest" ID="sultan tomb inscriptions">inscriptions sur les tombes des sultans</string>
+  <string Context="FactionInterest" ID="Resheph's healer Rebekah">Rebekah, la guérisseuse de Resheph</string>
+  <string Context="FactionInterest" ID="sultan tomb inscriptions">les inscriptions des tombes des sultans</string>
   <string Context="FactionInterest" ID="the location of the ancestral bracelet Kindrish">l’emplacement du bracelet ancestral Kindrish</string>
   <string Context="FactionInterest" ID="the location of ichor merchants">l’emplacement des marchands d’ichor</string>
-  <string Context="FactionInterest" ID="the location of girsh nephilim">l’emplacement des néphilèmes girsh</string>
+  <string Context="FactionInterest" ID="the location of girsh nephilim">l’emplacement des Nephilim girsh</string>
   <string Context="FactionInterest" ID="everything">tout</string>
   <string Context="FactionInterest (should never be used except mods, and river is untranslated)" ID="locations along the River =@river|capitalize=">lieux le long de la rivière =@river|capitalize=</string>
   <string Context="FactionInterest (should never be used except mods, and river is untranslated)" ID="locations in the River =@river|capitalize='s duskwaters">lieux dans la rivière =@river|capitalize='s duskwaters</string>
   <string Context="FactionInterest" ID="the locations of =subject.name|plural|possessive= =subject.lair|plural=">les emplacements des =subject.name|plural|possessive= =subject.lair|plural=</string>
-  <string Context="FactionInterest" ID="gossip that's about them">des rumeurs qui les concernent</string>
-  <string Context="FactionInterest" ID="gossip that's about =faction.formattedName=">des rumeurs qui parlent de =faction.formattedName=</string>
-  <string Context="FactionInterest" ID="gossip that's about =faction=">des rumeurs qui parlent de =faction=</string>
-  <string Context="FactionInterest" ID="the locations of Putus Templar enclaves">les emplacements des enclaves templaires de Putus</string>
-  <string Context="FactionInterest" ID="Oboroqoru's lair">Le repaire d’Oboroqoru</string>
-  <string Context="FactionInterest" ID="the locations of cat lairs">les emplacements des camps de chats</string>
-  <string Context="FactionInterest" ID="the locations of insect lairs">les emplacements des enclos d’insectes</string>
-  <string Context="FactionInterest" ID="the locations of ape lairs">les lieux des camps de singes</string>
-  <string Context="FactionInterest" ID="the locations of baboon lairs">les lieux de campement des babouins</string>
-  <string Context="FactionInterest" ID="the locations of humanoid lairs">les emplacements des camps humanoïdes</string>
-  <string Context="FactionInterest" ID="the locations of robot lairs">les emplacements des camps de robots</string>
-  <string Context="FactionInterest" ID="the locations of flower lairs">les emplacements des lieux de floraison</string>
-  <string Context="FactionInterest" ID="the locations of bird lairs">les emplacements des enclos d’oiseaux</string>
-  <string Context="FactionInterest" ID="the locations of fish lairs">les emplacements des camps de pêche</string>
-  <string Context="FactionInterest" ID="the locations of frog lairs">les lieux de camping des grenouilles</string>
-  <string Context="FactionInterest" ID="the locations of winged mammal lairs">les lieux de camping des mammifères ailés</string>
-  <string Context="FactionInterest" ID="the locations of other ape lairs">les emplacements des autres camps de singes</string>
-  <string Context="FactionInterest" ID="the locations of other baboon lairs">les emplacements des autres camps de babouins</string>
+  <string Context="FactionInterest" ID="gossip that's about them">les rumeurs à leur sujet</string>
+  <string Context="FactionInterest" ID="gossip that's about =faction.formattedName=">les rumeurs sur =faction.formattedName=</string>
+  <string Context="FactionInterest" ID="gossip that's about =faction=">les rumeurs sur =faction=</string>
+  <string Context="FactionInterest" ID="the locations of Putus Templar enclaves">les emplacements des enclaves des Templiers Putus</string>
+  <string Context="FactionInterest" ID="Oboroqoru's lair">le repaire d’Oboroqoru</string>
+  <string Context="FactionInterest" ID="the locations of cat lairs">les emplacements des repaires de chats</string>
+  <string Context="FactionInterest" ID="the locations of insect lairs">les emplacements des repaires d’insectes</string>
+  <string Context="FactionInterest" ID="the locations of ape lairs">les emplacements des repaires de singes</string>
+  <string Context="FactionInterest" ID="the locations of baboon lairs">les emplacements des repaires de babouins</string>
+  <string Context="FactionInterest" ID="the locations of humanoid lairs">les emplacements des repaires d’humanoïdes</string>
+  <string Context="FactionInterest" ID="the locations of robot lairs">les emplacements des repaires de robots</string>
+  <string Context="FactionInterest" ID="the locations of flower lairs">les emplacements des repaires de fleurs</string>
+  <string Context="FactionInterest" ID="the locations of bird lairs">les emplacements des repaires d’oiseaux</string>
+  <string Context="FactionInterest" ID="the locations of fish lairs">les emplacements des repaires de poissons</string>
+  <string Context="FactionInterest" ID="the locations of frog lairs">les emplacements des repaires de grenouilles</string>
+  <string Context="FactionInterest" ID="the locations of winged mammal lairs">les emplacements des repaires de mammifères ailés</string>
+  <string Context="FactionInterest" ID="the locations of other ape lairs">les emplacements des autres repaires de singes</string>
+  <string Context="FactionInterest" ID="the locations of other baboon lairs">les emplacements des autres repaires de babouins</string>
   <string Context="FactionInterest (should never be used except mods, and tagList is untranslated)" ID="the locations of other =@tagList.join: |pluralize=">les emplacements des autres =@tagList.join: |pluralize=</string>
   <string Context="FactionInterest" ID="the locations of their forts">les emplacements de leurs forts</string>
   <string Context="FactionInterest" ID="the locations of snapjaw forts">les emplacements des forts de claquemâchoires</string>
-  <string Context="FactionInterest" ID="the locations of pig farms">les emplacements des élevages porcins</string>
-  <string Context="FactionInterest" ID="the locations of apple farms">les emplacements des exploitations de pommes</string>
-  <string Context="FactionInterest" ID="the locations of humanoid settlements">les emplacements des peuplements humanoïdes</string>
-  <string Context="FactionInterest" ID="the locations of goatfolk settlements">les emplacements des campements barbicornes</string>
+  <string Context="FactionInterest" ID="the locations of pig farms">les emplacements des élevages de porcs</string>
+  <string Context="FactionInterest" ID="the locations of apple farms">les emplacements des vergers de pommiers</string>
+  <string Context="FactionInterest" ID="the locations of humanoid settlements">les emplacements des colonies d’humanoïdes</string>
+  <string Context="FactionInterest" ID="the locations of goatfolk settlements">les emplacements des colonies de barbicornes</string>
   <string Context="FactionInterest" ID="the locations of =liquid.name|strip= weeps">les emplacements des suintements =liquid.name|strip|de=</string>
-  <string Context="FactionInterest" ID="the locations of humanoid merchants">les lieux des marchands humanoïdes</string>
+  <string Context="FactionInterest" ID="the locations of humanoid merchants">les emplacements des marchands humanoïdes</string>
   <string Context="FactionInterest (should never be used except mods, and tagList is untranslated)" ID="the locations of =@tagList.join: |pluralize=">les emplacements des =@tagList.join: |pluralize=</string>
   <string Context="Factions Loading Status Bar" ID="Loading Factions.xml">Chargement de Factions.xml</string>
   <string Context="Bodies Loading Status Bar" ID="Loading Bodies.xml">Chargement des corps.xml</string>
@@ -1802,10 +1802,10 @@
   <string Context="BodyPart Cybernetics Install Gospel" ID="While wandering around =player.terrain.t=, =name= stumbled upon a clan of machine folk. Because of =player.name's|strip= =spice:elements.$element.quality.!random=, they accepted =player.objective= into their fold and helped =player.objective= Become by installing =cybernetic.a.name|strip=.">En parcourant =player.terrain.t=, =name= a rencontré un clan de machines. À cause de =player.name's|strip= =spice:elements.$element.quality.!random=, ils ont accepté =player.objective= dans leur troupeau et ont aidé =player.objective= à devenir en installant =cybernetic.a.name|strip=.</string>
   <string Context="BodyPart Equip Fail Too Large" ID="This item is too large for you to equip.">Cet article est trop grand pour vous équiper.</string>
   <string Context="BodyPart Equip Fail Too Small" ID="This item is too small for you to equip.">Cet article est trop petit pour vous équiper.</string>
-  <string Context="BodyPart Equip Need Another Slot" ID="You need =hasAny.if:another:a= free =slotType= slot to equip that!">Il vous faut =hasAny.if:un autre:un= emplacement =slotType= libre pour l’équiper !</string>
-  <string Context="BodyPart Equip Need Slots" ID="You need another =shortBy.cardinal= free =slotType= slots to equip that!">Vous avez besoin de =shortBy.cardinal= autres emplacements =slotType= libres pour l’équiper !</string>
-  <string Context="BodyPart Equip Need Slot" ID="You need another free =bodyPartType.type= slot to equip that!">Vous avez besoin d’un autre emplacement =bodyPartType.type= libre pour l’équiper !</string>
-  <string Context="BodyPart Equip Need Slots" ID="You need another =shortBy.cardinal= free =bodyPartType.type= slots to equip that!">Vous avez besoin de =shortBy.cardinal= autres emplacements =bodyPartType.type= libres pour l’équiper !</string>
+  <string Context="BodyPart Equip Need Another Slot" ID="You need =hasAny.if:another:a= free =slotType= slot to equip that!">Il vous faut =hasAny.if:un autre:un= emplacement libre (=slotType|bodypart=) pour l’équiper !</string>
+  <string Context="BodyPart Equip Need Slots" ID="You need another =shortBy.cardinal= free =slotType= slots to equip that!">Il vous faut =shortBy.cardinal= autres emplacements libres (=slotType|bodypart=) pour l’équiper !</string>
+  <string Context="BodyPart Equip Need Slot" ID="You need another free =bodyPartType.type= slot to equip that!">Il vous faut un autre emplacement libre (=bodyPartType.type=) pour l’équiper !</string>
+  <string Context="BodyPart Equip Need Slots" ID="You need another =shortBy.cardinal= free =bodyPartType.type= slots to equip that!">Il vous faut =shortBy.cardinal= autres emplacements libres (=bodyPartType.type=) pour l’équiper !</string>
   <string Context="BodyPart Preferred Switch in Combat" ID="You can't switch primary limbs in combat.">On ne peut pas changer d’extrémité primaire au combat.</string>
   <string Context="BodyPart Preferred Switch Cannot be Primary" ID="This body part cannot be set as your primary.">Cette partie du corps ne peut pas être définie comme votre principale.</string>
   <string Context="BodyPart Drop Held Item" ID="=subject.The.name's= =object.name= =object.verb:fall= to the ground.">=subject.The.name's= =object.name= =object.verb:tomber= - À terre.</string>
@@ -1869,7 +1869,7 @@
   <string Context="Cybernetics Debug Wish 'implant'" ID="No blueprint by the name '=name=' could be found.">Aucun plan avec le nom "=name=" ne pourrait être trouvé.</string>
   <string Context="Cybernetics Debug Wish 'implant'" ID="The blueprint '=blueprint.name=' is not a cybernetic.">Le plan "=blueprint.name=" n’est pas un cybernétique.</string>
   <string Context="Cybernetics Debug Wish 'implant'" ID="No body part by the name '=slot=' could be found.">Aucune partie du corps nommée "=slot=" ne pourrait être trouvée.</string>
-  <string Context="Cybernetics Debug Wish 'implant'" ID="Your =part.ordinalName= =part.isPlural:are:is= implanted with =cybernetic.name=!">Votre =part.ordinalName= =part.isPlural:reçoivent:reçoit= =cybernetic.name= !</string>
+  <string Context="Cybernetics Debug Wish 'implant'" ID="Your =part.ordinalName= =part.isPlural:are:is= implanted with =cybernetic.name=!">=part.isPlural:Vos:Votre= =part.ordinalName= =part.isPlural:reçoivent:reçoit= =cybernetic.name= !</string>
   <string Context="DifficultyEvaluation Impossible" ID="Impossible">Impossible</string>
   <string Context="DifficultyEvaluation Very Tough" ID="Very Tough">Très coriace</string>
   <string Context="DifficultyEvaluation Tough" ID="Tough">Coriace</string>
@@ -1877,8 +1877,8 @@
   <string Context="DifficultyEvaluation Easy" ID="Easy">Facile</string>
   <string Context="DifficultyEvaluation Trivial" ID="Trivial">Trivial</string>
   <string Context="Disarm Message Log" ID="=subject.Does:disarm= =object.the.name= of =object.its.item#weapon=!">=subject.Does:désarmer= =object.the.name= de =object.its.item#weapon= !</string>
-  <string Context="Firefighting On Self" ID="=subject.Does:beat= at the flames with =subject.its= =hands.name=!">=subject.Does:battre= aux flammes avec =subject.its= =hands.name= !</string>
-  <string Context="Firefighting On Other" ID="=subject.Does:beat= at the flames on =object.the.name= with =subject.its= =hands.name=!">=subject.Does:battre= aux flammes de la =object.the.name= avec =subject.its= =hands.name= !</string>
+  <string Context="Firefighting On Self" ID="=subject.Does:beat= at the flames with =subject.its= =hands.name=!">=subject.Does:battre= les flammes avec =subject.its#hands= =hands.name= !</string>
+  <string Context="Firefighting On Other" ID="=subject.Does:beat= at the flames on =object.the.name= with =subject.its= =hands.name=!">=subject.Does:battre= les flammes sur =object.the.name= avec =subject.its#hands= =hands.name= !</string>
   <string Context="MatterPhase" ID="solid">à base solide</string>
   <string Context="MatterPhase" ID="liquid">liquide</string>
   <string Context="MatterPhase" ID="gas">gaz</string>
@@ -1950,7 +1950,7 @@
   <string Context="mutationbgone:mutation wish - not found" ID="Didn't find that one. Try again?">Introuvable. Réessayer ?</string>
   <string Context="mutationbgone - success message" ID="Om nom nom! =mutation.name:withAnnotations= is gone! {{w|*belch*}}">Om nom nom ! =mutation.name:withAnnotations= est parti ! {{w|*belch*}}</string>
   <string Context="ConversationDelegate gain XP message log popup" ID="=subject.Does:gain= =xp|rules= XP!">=subject.Does:gagner= =xp|rules= XP !</string>
-  <string Context="Journal Revealed from conversation" ID=" {{K|-learned from =faction.the.name=}}" Value=" {{K|- appris de =faction.the.name=}}"/>
+  <string Context="Journal Revealed from conversation" ID=" {{K|-learned from =faction.the.name=}}" Value=" {{K|- appris =faction.the.name|de=}}"/>
   <string ID="Loading Conversations.xml">Chargement de Conversations.xml</string>
   <string Context="Conversation Choice - End tag" ID="{{K|[End]}}">{{K|[Fin]}}</string>
   <string Context="Converstaion AddSlynthCandidate Tag" ID="{{W|[confirm =sanctuary= as a sanctuary option]}}">{{W|[confirme] =sanctuary= comme option de refuge]}}</string>
@@ -2328,10 +2328,10 @@
   <string Context="FungalSporeInfection Effect Display Name" ID="{{w|itchy skin}}">{{w|démangeaisons de la peau}}</string>
   <string Context="FungalSporeInfection Effect Choose Limb No Options Player Popup" ID="You have no infectable body parts.">Vous n’avez aucune partie du corps susceptible d’être infectée.</string>
   <string Context="FungalSporeInfection Effect Choose Limb Prompt" ID="Choose a limb to infect with =fungus=.">Choisissez un membre à infecter avec =fungus=.</string>
-  <string Context="FungalSporeInfection Effect Accomplishment" ID="You contracted =object.name= on your =part.ordinalName=, endearing =subject.reflexive= to fungi across Qud.">Vous avez contracté l’infection =object.name|de= sur votre =part.ordinalName=, gagnant ainsi pour =subject.reflexive= l’affection des champignons de tout Qud.</string>
-  <string Context="FungalSporeInfection Effect Mural" ID="Bless the =day= of =month=, when =name= cemented a historic alliance with fungi by contracting =object.name= on =player.their= =part.ordinalName=!">Béni soit le =day= de =month=, quand =name= scella une alliance historique avec les champignons en contractant l’infection =object.name|de= sur =player.their= =part.ordinalName= !</string>
-  <string Context="FungalSporeInfection Effect Gospel" ID="While traveling around =player.terrain.t=, =name= discovered =player.landmark.nearest=. There =player.subjective= befriended fungi and contracted =object.name= on =player.their= =part.ordinalName=.">En parcourant =player.terrain.t=, =name= découvrit =player.landmark.nearest=. Là, =player.subjective= se lia d’amitié avec les champignons et contracta l’infection =object.name|de= sur =player.their= =part.ordinalName=.</string>
-  <string Context="FungalSporeInfection Effect Player Popup" ID="You've contracted =object.name= on your =part.ordinalName=.">Vous avez contracté l’infection =object.name|de= sur votre =part.ordinalName=.</string>
+  <string Context="FungalSporeInfection Effect Accomplishment" ID="You contracted =object.name= on your =part.ordinalName=, endearing =subject.reflexive= to fungi across Qud.">Vous avez contracté l’infection =object.name|de= sur =part.isPlural:vos:votre= =part.ordinalName=, gagnant ainsi pour =subject.reflexive= l’affection des champignons de tout Qud.</string>
+  <string Context="FungalSporeInfection Effect Mural" ID="Bless the =day= of =month=, when =name= cemented a historic alliance with fungi by contracting =object.name= on =player.their= =part.ordinalName=!">Béni soit le =day= de =month=, quand =name= scella une alliance historique avec les champignons en contractant l’infection =object.name|de= sur =player.their#part= =part.ordinalName= !</string>
+  <string Context="FungalSporeInfection Effect Gospel" ID="While traveling around =player.terrain.t=, =name= discovered =player.landmark.nearest=. There =player.subjective= befriended fungi and contracted =object.name= on =player.their= =part.ordinalName=.">En parcourant =player.terrain.t=, =name= découvrit =player.landmark.nearest=. Là, =player.subjective= se lia d’amitié avec les champignons et contracta l’infection =object.name|de= sur =player.their#part= =part.ordinalName=.</string>
+  <string Context="FungalSporeInfection Effect Player Popup" ID="You've contracted =object.name= on your =part.ordinalName=.">Vous avez contracté l’infection =object.name|de= sur =part.isPlural:vos:votre= =part.ordinalName=.</string>
   <string Context="FungalSporeInfection Effect Worsen Player Message" ID="Your skin itches.">Votre peau démange.</string>
   <string Context="GlotrotOnset Effect Display Name" ID="{{r|sore throat}}">{{r|douleur de gorge}}</string>
   <string Context="GlotrotOnset Effect Description" ID="{{r|sore throat}}">{{r|douleur de gorge}}</string>
@@ -2531,20 +2531,20 @@
   <string Context="RandomAltarBaetyl Reward List" ID="=list.andList=">=list.andList=</string>
   <string Context="RandomAltarBaetyl Journal Entry" ID="A &quot;SATED&quot; baetyl">Un bétyle « REPU »</string>
   <string Context="RandomAltarBaetyl Journal Entry" ID="A baetyl demanding &quot;=demand=&quot; and promising &quot;=reward=&quot;.">Un bétyle qui exige « =demand= » et promet « =reward= ».</string>
-  <string Context="Body Lost Use Of Part" ID="You have lost the use of your =part.ordinalName=.">Vous avez perdu l’usage de votre =part.ordinalName=.</string>
-  <string Context="Body Recover Use Of Part" ID="You have recovered the use of your =part.ordinalName=.">Vous avez récupéré l’usage de votre =part.ordinalName=.</string>
-  <string Context="Body Severed Limb Description" ID="Dried =subject.bleedLiquid= crusts on the severed =limb.name= of =subject.a.name:single:withTitles|strip=.">Une croûte sèche =subject.bleedLiquid|de= recouvre ce membre tranché : =limb.name= =subject.a.name:single:withTitles|strip|de=.</string>
-  <string Context="Body Limb Dismember Message" ID="Your =limb.ordinalName= =limb.ifPlural:are:is= dismembered!">Votre =limb.ordinalName= =limb.ifPlural:ont été tranchés:a été tranché= !</string>
-  <string Context="Body Limb Dismember Mural" ID="While fighting a battle to protect the practice of =spice:elements.$element.practices.!random=, =name= valorously had =player.possessive= =limb.ordinalName= dismembered.">En livrant bataille pour protéger la pratique =spice:elements.$element.practices.!random|de=, =name= se fit vaillamment trancher =player.possessive= =limb.ordinalName=.</string>
-  <string Context="Body Limb Dismember Accomplishment" ID="Your =limb.ordinalName= =limb.ifPlural:were:was= dismembered.">Votre =limb.ordinalName= =limb.ifPlural:ont été tranchés:a été tranché=.</string>
-  <string Context="Body Regenerate Limb" ID="=subject.Does:regenerate= =subject.their= =limb.ordinalName=!">=subject.Does:se régénérer= =subject.their= =limb.ordinalName= !</string>
-  <string Context="Body MissingParts summary list item (single, unfound by name)" ID="=subject.their= =part.name=">=subject.their= =part.name=</string>
+  <string Context="Body Lost Use Of Part" ID="You have lost the use of your =part.ordinalName=.">Vous avez perdu l’usage de =part.isPlural:vos:votre= =part.ordinalName=.</string>
+  <string Context="Body Recover Use Of Part" ID="You have recovered the use of your =part.ordinalName=.">Vous avez récupéré l’usage de =part.isPlural:vos:votre= =part.ordinalName=.</string>
+  <string Context="Body Severed Limb Description" ID="Dried =subject.bleedLiquid= crusts on the severed =limb.name= of =subject.a.name:single:withTitles|strip=.">Une croûte sèche =subject.bleedLiquid|de= recouvre =limb.name|le= =limb.agree:tranché= =subject.a.name:single:withTitles|strip|de=.</string>
+  <string Context="Body Limb Dismember Message" ID="Your =limb.ordinalName= =limb.ifPlural:are:is= dismembered!">=limb.isPlural:Vos:Votre= =limb.ordinalName= =limb.ifPlural:ont:a= été =limb.agree:tranché= !</string>
+  <string Context="Body Limb Dismember Mural" ID="While fighting a battle to protect the practice of =spice:elements.$element.practices.!random=, =name= valorously had =player.possessive= =limb.ordinalName= dismembered.">En livrant bataille pour protéger la pratique =spice:elements.$element.practices.!random|de=, =name= se fit vaillamment trancher =player.possessive#limb= =limb.ordinalName=.</string>
+  <string Context="Body Limb Dismember Accomplishment" ID="Your =limb.ordinalName= =limb.ifPlural:were:was= dismembered.">=limb.isPlural:Vos:Votre= =limb.ordinalName= =limb.ifPlural:ont:a= été =limb.agree:tranché=.</string>
+  <string Context="Body Regenerate Limb" ID="=subject.Does:regenerate= =subject.their= =limb.ordinalName=!">=subject.Does:régénérer= =subject.their#limb= =limb.ordinalName= !</string>
+  <string Context="Body MissingParts summary list item (single, unfound by name)" ID="=subject.their= =part.name=">=subject.their#part= =part.name=</string>
   <string Context="Body MissingParts summary list item (single)" ID="=part.a.name=">=part.a.name=</string>
   <string Context="Body MissingParts summary list item (multiple)" ID="=num.cardinal= =part.countable.name#num=">=num.cardinal= =part.countable.name#num=</string>
   <string Context="Body MissingParts Description" ID="=subject.It.is= missing =mainSummary.andList=, and so =subject.it.does:do= not have the use of =abstractSummary.orList=.">=subject.It.is= désormais sans =mainSummary.andList=, et de ce fait =subject.it.does:ne pas avoir= l’usage =abstractSummary.orList|de=.</string>
   <string Context="Body MissingParts Description (simple)" ID="=subject.It.is= missing =mainSummary.andList=.">=subject.It.is= désormais sans =mainSummary.andList=.</string>
-  <string Context="Tattoos Description Line - Engraving" ID="=subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:an engraving:engravings= of =descriptions.andList|ensureEndMark=">=subject.Their= =part.name= =part.isPlural:portent:porte= =descriptions.pluralize:une gravure:des gravures= de =descriptions.andList|ensureEndMark=</string>
-  <string Context="Tattoos Description Line - Tattoo" ID="=subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:a tattoo:tattoos= of =descriptions.andList|ensureEndMark=">=subject.Their= =part.name= =part.isPlural:portent:porte= =descriptions.pluralize:un tatouage:des tatouages= de =descriptions.andList|ensureEndMark=</string>
+  <string Context="Tattoos Description Line - Engraving" ID="=subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:an engraving:engravings= of =descriptions.andList|ensureEndMark=">=subject.Their#part= =part.name= =part.isPlural:portent:porte= =descriptions.pluralize:une gravure:des gravures= représentant =descriptions.andList|ensureEndMark=</string>
+  <string Context="Tattoos Description Line - Tattoo" ID="=subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:a tattoo:tattoos= of =descriptions.andList|ensureEndMark=">=subject.Their#part= =part.name= =part.isPlural:portent:porte= =descriptions.pluralize:un tatouage:des tatouages= représentant =descriptions.andList|ensureEndMark=</string>
   <string Context="EskhindSonnetBook Title" ID="{{W|a crumpled sheet of paper}}">{{W|une feuille de papier cramponnée}}</string>
   <string Context="EskhindSonnetBook Scheme A/B Choice 1 Line 1" ID="all four limbs of mine do long to run">Mes quatre membres ont du mal à courir.</string>
   <string Context="EskhindSonnetBook Scheme A/B Choice 1 Line 2" ID="weary mind cannot conceive of fun">Un esprit fatigué ne peut pas concevoir de plaisir</string>
@@ -2686,7 +2686,7 @@
   <string Context="Joppa Zealot Yells" ID="Is it a dybbuk that possesses the robot? It should be sacred and still.">C’est un dybbuk qui possède le robot ? Il devrait être sacré et immobile.</string>
   <string Context="Joppa Zealot Yell" ID="=subject.Does:yell:withTitles=, {{W|'=message='}}">=subject.Does:yell:withTitles=, {{W|'=message='}}</string>
   <string Context="Slumberling sleepy" ID="=subject.Does:lapse= back into hibernation.">=subject.Does:retomber= en hibernation.</string>
-  <string Context="DelegateSpawner - Social Role (Display Name)" ID="delegate for =faction.the.name=">délégué à la =faction.the.name=</string>
+  <string Context="DelegateSpawner - Social Role (Display Name)" ID="delegate for =faction.the.name=">délégué =faction.the.name|de=</string>
   <string Context="XP Gain Message" ID="You gain =amount|color:C= XP!">Vous gagnez =amount|color:C= points d’expérience !</string>
   <string Context="FabricateFromSelf Default FabricateVerb" ID="fabricate">fabrication</string>
   <string Context="FabricateFromSelf Default FabricateSource" ID="the substance of =subject.their= body">la substance de =subject.their= corps</string>
@@ -2978,7 +2978,7 @@
   <string Context="Inventory Equip Fail Stuck" ID="You cannot equip items while stuck!">Vous ne pouvez pas équiper d’objets en étant coincé !</string>
   <string Context="Inventory Not Owned Confirm Popup" ID="That is not owned by you. Are you sure you want to take it?">Cela ne vous appartient pas. Voulez-vous vraiment le prendre ?</string>
   <string Context="Inventory Equip Fail" ID="You cannot equip =object.the.name=.">Vous ne pouvez pas équiper =object.the.name=.</string>
-  <string Context="Inventory Cannot Equip On Part" ID="You cannot equip =object.the.name= on your =part.ordinalName=.">Vous ne pouvez pas équiper =object.the.name= sur votre =part.ordinalName=.</string>
+  <string Context="Inventory Cannot Equip On Part" ID="You cannot equip =object.the.name= on your =part.ordinalName=.">Vous ne pouvez pas équiper =object.the.name= sur =part.isPlural:vos:votre= =part.ordinalName=.</string>
   <string Context="Inventory CommandEquipObject Error" ID="Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)">Échec de la chute de l’objet, déplacement vers la zone du cimetière ! (Inventory.cs:CommandEquipObject)</string>
   <string Context="Inventory CommandEquipObject Error" ID="=subject.long=] Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)">=subject.long=] Échec de la chute de l’objet, déplacement vers la zone du cimetière ! (Inventory.cs:CommandEquipObject)</string>
   <string Context="Inventory Remove Fail Stuck" ID="You cannot remove items while stuck!">Vous ne pouvez pas enlever d’objets en étant coincé !</string>
@@ -3024,7 +3024,7 @@
   <string Context="Attribute Multiplier Description" ID="=percent.signed=% =stat.statDisplayName=">=percent.signed=% =stat.statDisplayName=</string>
   <string Context="Banner Display Adjective Raised" ID="{{y|[{{g|raised}}]}}" OrderAdjust="-20">{{y|[{{g|hissé}}]}}</string>
   <string Context="Banner Display Adjective" ID="{{y|[{{K|furled}}]}}" OrderAdjust="-20">{{y|[{{K|replié}}]}}</string>
-  <string Context="Banner Description" ID="Bestows the {{|=effect.name=}} effect to =factionId.factionName= who can see this item.">Il donne la {{|=effect.name=}} effet à =factionId.factionName= qui peut voir cet objet.</string>
+  <string Context="Banner Description" ID="Bestows the {{|=effect.name=}} effect to =factionId.factionName= who can see this item.">Confère l’effet {{|=effect.name=}} =factionId.factionName|au= ayant cet objet sous les yeux.</string>
   <string Context="Banner Raise Message" ID="=subject.Does:raise= =object.the.name=.">=subject.Does:raise= =object.the.name=.</string>
   <string Context="BootSequence Default VerbOnBootInitialized" ID="beep">le bip</string>
   <string Context="BootSequence Default VerbOnBootDone" ID="click">cliquez sur</string>
@@ -3099,9 +3099,9 @@
   <string Context="DecoyHologramEmitter Unresponsive" ID="=subject.Does:are= unresponsive.">=subject.Does:être= sans réaction.</string>
   <string Context="DecoyHologram Emitter Disappear Message" ID="An image of =subject.property:HologramOf= disappears.">Une image de =subject.property:HologramOf= disparaît.</string>
   <string Context="DecoyHologramEmitter ActivatedAbilityName Deactivate" ID="Deactivate Holographic Decoy">Désactiver le leurre holographique</string>
-  <string Context="DecoyHologramEmitter ActivatedAbilityName Deactivate With BaseName" ID="Deactivate =subject.basename|strip|title=">Désactiver =subject.basename|strip|title=</string>
+  <string Context="DecoyHologramEmitter ActivatedAbilityName Deactivate With BaseName" ID="Deactivate =subject.basename|strip|title=">Désactiver =subject.basename|strip|le=</string>
   <string Context="DecoyHologramEmitter ActivatedAbilityName Activate" ID="Activate Holographic Decoy">Activer le leurre holographique</string>
-  <string Context="DecoyHologramEmitter ActivatedAbilityName Activate With BaseName" ID="Activate =subject.basename|strip|title=">Activer =subject.basename|strip|title=</string>
+  <string Context="DecoyHologramEmitter ActivatedAbilityName Activate With BaseName" ID="Activate =subject.basename|strip|title=">Activer =subject.basename|strip|le=</string>
   <string Context="DeployableInfrastructure Default Noun" ID="tech">technologie</string>
   <string Context="DeployableInfrastructure Default Verb" ID="deploy">déployer</string>
   <string Context="DeployableInfrastructure Rust Fail" ID="=subject.Itis= rusted...">=subject.Itis= rouillé...</string>
@@ -3136,12 +3136,12 @@
   <string Context="Engraver Part Picker Title" ID="Choose a body part to engrave.">Choisissez une partie du corps à graver.</string>
   <string Context="Engraver Too Many" ID="There are too many engravings on =object.the.name's= =part.ordinalName= to add more.">Il y a trop de gravures sur =object.the.name's= =part.ordinalName= pour en ajouter plus.</string>
   <string Context="Engraver Can't Apply" ID="You can't engrave =object.the.name's= =part.ordinalName=.">Vous ne pouvez pas graver sur =object.the.name's= =part.ordinalName=.</string>
-  <string Context="Engraver Can't Apply Inappropriate Part" ID="=object.The.name's= =part.ordinalName= can't be engraved because =part.ifPlural:they aren't:it isn't= a hard enough body part.">=object.The.name's= =part.ordinalName= ne peut pas être gravé parce que =part.ifPlural:ce ne sont pas des parties du corps assez dures:ce n’est pas une partie du corps assez dure=.</string>
+  <string Context="Engraver Can't Apply Inappropriate Part" ID="=object.The.name's= =part.ordinalName= can't be engraved because =part.ifPlural:they aren't:it isn't= a hard enough body part.">=object.The.name's= =part.ordinalName= ne =part.ifPlural:peuvent:peut= pas être =part.agree:gravé= parce que =part.ifPlural:ce ne sont pas des parties du corps assez dures:ce n’est pas une partie du corps assez dure=.</string>
   <string Context="Engraver Ask Description Popup" ID="Describe your engraving. For example: &quot;a tiny snail&quot;.">Décrivez votre gravure. Par exemple : "un petit escargot".</string>
   <string Context="Engraver Unsuccessful Message" ID="Something went wrong and you fail to complete the engraving.">Quelque chose a mal tourné et vous n’avez pas réussi à terminer la gravure.</string>
   <string Context="Engraver MarkOfDeath Popup" ID="You engrave the mark of death on =object.the.name's:withTitles= =part.ordinalName=.">Vous gravez la marque de la mort sur =object.the.name's:withTitles= =part.ordinalName=.</string>
   <string Context="Engraver Success Popup" ID="You engrave =description= on =object.the.name's:withTitles= =part.ordinalName=.">Vous gravez =description= sur =object.the.name's:withTitles= =part.ordinalName=.</string>
-  <string Context="FactionDeed Description Tag" ID="[=faction.name= chapter]" OrderAdjust="-60">[=faction.name= chapitre]</string>
+  <string Context="FactionDeed Description Tag" ID="[=faction.name= chapter]" OrderAdjust="-60">[chapitre =faction.the.name|de=]</string>
   <string Context="FactionDeed Description Tag" ID="[chapter unspecified]" OrderAdjust="-60">[chapitre non précisé]</string>
   <string Context="FactionDeed Owner Confirm" ID="=object.Does:are= not owned by you, and using =object.them= will consume =object.them=. Are you sure you want to do so?">=object.Does:ne pas vous appartenir=, et =object.them= mettre à contribution =object.them= consommera. Voulez-vous vraiment le faire ?</string>
   <string Context="FactionDeed Owner Confirm From Container" ID="=container.Does:are= not owned by you, and using =object.the.name= will consume =object.them=. Are you sure you want to do so?">=container.Does:ne pas vous appartenir=, et mettre =object.the.name= à contribution =object.them= consommera. Voulez-vous vraiment le faire ?</string>
@@ -3163,9 +3163,9 @@
   <string Context="ForceEmitter Activate NothingHappens" ID="Nothing happens.">Rien ne se passe.</string>
   <string Context="ForceEmitter Activate" ID="A {{B|force bubble}} pops into being around =object.the.name=.">A. Le {{B|bulle de force}} apparaît autour de =object.the.name=.</string>
   <string Context="ForceEmitter AbilityName Deactivate Fallback" ID="Deactivate Force Emitter">Désactiver l’émetteur de force</string>
-  <string Context="ForceEmitter AbilityName Deactivate" ID="Deactivate =object.basename|strip|title=">Désactiver =object.basename|strip|title=</string>
-  <string Context="ForceEmitter AbilityName Activate Fallback" ID="Activate Force Emitter">Activation de l’émetteur de force</string>
-  <string Context="ForceEmitter AbilityName Activate" ID="Activate =object.basename|strip|title=">Activation =object.basename|strip|title=</string>
+  <string Context="ForceEmitter AbilityName Deactivate" ID="Deactivate =object.basename|strip|title=">Désactiver =object.basename|strip|le=</string>
+  <string Context="ForceEmitter AbilityName Activate Fallback" ID="Activate Force Emitter">Activer l’émetteur de force</string>
+  <string Context="ForceEmitter AbilityName Activate" ID="Activate =object.basename|strip|title=">Activer =object.basename|strip|le=</string>
   <string Context="FungalFortitude AVBonus" ID="=bonus.signed= AV per fungal infection">=bonus.signed= AV par infection fongique</string>
   <string Context="FungalFortitude AVBonus" ID="=bonus.signed= to all resists per fungal infection">=bonus.signed= à toutes les résistances par infection fongique</string>
   <string Context="GasTumbler NameForStatus TechScanning" ID="GasDensifier">Densateur de gaz</string>
@@ -3447,7 +3447,7 @@
   <string Context="TattooGun Part Picker Title" ID="Choose a body part to tattoo.">Choisissez une partie du corps pour le tatouage.</string>
   <string Context="TattooGun Too Many" ID="There are too many tattoos on =object.the.name's= =part.ordinalName= to add more.">Il y a trop de tatouages sur =object.the.name's= =part.ordinalName= pour en ajouter plus.</string>
   <string Context="TattooGun Can't Apply" ID="You can't tattoo =object.the.name's= =part.ordinalName=.">Vous ne pouvez pas tatouer sur =object.the.name's= =part.ordinalName=.</string>
-  <string Context="TattooGun Can't Apply Inappropriate Part" ID="=object.The.name's= =part.ordinalName= can't be tattooed because =part.ifPlural:they don't:it doesn't= have flesh.">=object.The.name's= =part.ordinalName= ne peut pas être tatoué parce que =part.ifPlural:ils n’ont pas:il n’a pas= de chair.</string>
+  <string Context="TattooGun Can't Apply Inappropriate Part" ID="=object.The.name's= =part.ordinalName= can't be tattooed because =part.ifPlural:they don't:it doesn't= have flesh.">=object.The.name's= =part.ordinalName= ne =part.ifPlural:peuvent:peut= pas être =part.agree:tatoué= parce que =part.ifPlural:ce sont des parties du corps sans chair:c’est une partie du corps sans chair=.</string>
   <string Context="TattooGun Ask Description Popup" ID="Describe your tattoo. For example: &quot;a tiny snail&quot;.">Décrivez votre tatouage. Par exemple : "un petit escargot".</string>
   <string Context="TattooGun Not Working" ID="=subject.Does:aren't= working!">=subject.Does:ne pas être= en état de marche !</string>
   <string Context="TattooGun Choose Color" ID="Choose a primary color.">Choisissez une couleur primaire.</string>
@@ -3460,7 +3460,7 @@
   <string Context="Teleprojector PowerLoad Bonus Ability Description" ID="Attack roll increased by =bonus= due to high power load.">Le lancer d’attaque est augmenté de =bonus= en raison de la charge de puissance élevée.</string>
   <string Context="Teleprojector PowerLoad Penalty Ability Description" ID="Attack roll reduced by =bonus.abs= due to low power load.">Le lancer d’attaque est réduit de =bonus.abs= en raison de la faible charge de puissance.</string>
   <string Context="Teleprojector BootSequenceDonePlayer" ID="=subject.Does:attune= to =object.possessive= physiology.">=subject.Does:s’accorder= à =object.possessive= physiologie.</string>
-  <string Context="Teleprojector AbilityName" ID="Activate =object.basename|strip|title=">Activer =object.basename|strip|title=</string>
+  <string Context="Teleprojector AbilityName" ID="Activate =object.basename|strip|title=">Activer =object.basename|strip|le=</string>
   <string Context="Teleprojector Activate CoolingDown" ID="=subject.Does:are= still cooling down.">=subject.Does:être= encore en cours de refroidissement.</string>
   <string Context="Teleprojector Pick Direction Label" ID="Activate Teleprojector">Activer le téléprojecteur</string>
   <string Context="Teleprojector Activate NoBrain" ID="There seems to be no digital mind in =object.the.name= to dominate.">Il semble qu’il n’y ait pas d’esprit numérique dans =object.the.name= pour dominer.</string>
@@ -4277,20 +4277,20 @@
   <string ID="=squareSize=x=squareSize=">=squareSize=X=squareSize=</string>
   <string ID="=subject.Does:emit= an electromagnetic pulse." Context="ElectromagneticPulse Emit Message">=subject.Does:émettre= une impulsion électromagnétique.</string>
   <string Context="EMP Ability Name" ID="Emit Pulse">Émettez un pouls</string>
-  <string Context="Mutation Use Fail BodyPart Too Damaged" ID="Your =part.ordinalName= =part.is= too damaged to do that!">Votre =part.ordinalName= =part.is= trop endommagé pour faire ça !</string>
-  <string Context="Mutation Use Fail BodyPart Too Damaged (null)" ID="Your =bodyPartType|lower= is too damaged to do that!">Votre =bodyPartType|lower= est trop endommagé pour faire ça !</string>
-  <string Context="FlamingRay Chargen Variant" ID="=mutation.name= (=bodyPartType=)">=mutation.name= (=bodyPartType=)</string>
+  <string Context="Mutation Use Fail BodyPart Too Damaged" ID="Your =part.ordinalName= =part.is= too damaged to do that!">=part.isPlural:Vos:Votre= =part.ordinalName= =part.is= trop =part.agree:endommagé= pour faire ça !</string>
+  <string Context="Mutation Use Fail BodyPart Too Damaged (null)" ID="Your =bodyPartType|lower= is too damaged to do that!">Partie du corps trop endommagée pour faire ça : =bodyPartType|bodypart|lower= !</string>
+  <string Context="FlamingRay Chargen Variant" ID="=mutation.name= (=bodyPartType=)">=mutation.name= (=bodyPartType|bodypart=)</string>
   <string Context="Flaming Ray Targeting Screen Title" ID="Flaming Ray">Ray flamboyant</string>
-  <string Context="FlamingRay emit" ID="=subject.Does:emit= a flaming ray from =subject.its= =part.ordinalName=!">=subject.Does:émettre= un rayon de flammes de =subject.its= =part.ordinalName= !</string>
+  <string Context="FlamingRay emit" ID="=subject.Does:emit= a flaming ray from =subject.its= =part.ordinalName=!">=subject.Does:émettre= un rayon de flammes depuis =subject.its#part= =part.ordinalName= !</string>
   <string Context="FlamingRay emit no part" ID="=subject.Does:emit= a flaming ray!">=subject.Does:émettre= Un rayon de flammes !</string>
   <string Context="Flaming Ray Ability Name" ID="Flaming Ray">Ray flamboyant</string>
-  <string Context="Flaming Ray Missing Limb Message" ID="Missing =part.name=">Disparu =part.name=</string>
-  <string Context="FreezingRay Chargen Variant" ID="=mutation.name= (=bodyPartType=)">=mutation.name= (=bodyPartType=)</string>
+  <string Context="Flaming Ray Missing Limb Message" ID="Missing =part.name=">Partie du corps manquante : =part.name=</string>
+  <string Context="FreezingRay Chargen Variant" ID="=mutation.name= (=bodyPartType=)">=mutation.name= (=bodyPartType|bodypart=)</string>
   <string Context="FreezingRay TargetPicker Label" ID="Freezing Ray">Ray gelant</string>
-  <string Context="FreezingRay emit" ID="=subject.Does:emit= a freezing ray from =subject.its= =part.ordinalName=!">=subject.Does:émettre= un rayon de gel de =subject.its= =part.ordinalName= !</string>
+  <string Context="FreezingRay emit" ID="=subject.Does:emit= a freezing ray from =subject.its= =part.ordinalName=!">=subject.Does:émettre= un rayon de gel depuis =subject.its#part= =part.ordinalName= !</string>
   <string Context="FreezingRay emit no part" ID="=subject.Does:emit= a freezing ray!">=subject.Does:émettre= Un rayon de gel !</string>
   <string Context="Freezing Ray Ability Name" ID="Freezing Ray">Ray gelant</string>
-  <string Context="Freezing Ray Missing Limb Message" ID="Missing =part.name=">Disparu =part.name=</string>
+  <string Context="Freezing Ray Missing Limb Message" ID="Missing =part.name=">Partie du corps manquante : =part.name=</string>
   <string Context="mutation sleep gas ability name" ID="Release Sleep Gas">Libérer le gaz du sommeil</string>
   <string Context="mutation corrosive gas ability name" ID="Release Corrosive Gas">Libération de gaz corrosifs</string>
   <string Context="mutation plasma gas ability name" ID="Release Plasma">Libérer le plasma</string>
@@ -4300,7 +4300,7 @@
   <string Context="mutation confusion gas ability name" ID="Release Confusion Gas">Libération de gaz de confusion</string>
   <string Context="mutation normality gas ability name" ID="Release Normality Gas">Gase de libération de la normalité</string>
   <string Context="mutation glitter dust ability name" ID="Release Glitter Dust">Détachez la poussière</string>
-  <string Context="mutation gas generation display name" ID="=gas.name|title= Generation">=gas.name|title= Génération</string>
+  <string Context="mutation gas generation display name" ID="=gas.name|title= Generation">Génération =gas.name|de=</string>
   <string Context="mutation gas generation ability name" ID="Gas Generation">Génération de gaz</string>
   <string ID="=subject.Does:stop= releasing =gas.name=.">=subject.Does:cesser= toute émission =gas.name|de=.</string>
   <string ID="=subject.Does:start= releasing =gas.name=.">=subject.Does:commencer= une émission =gas.name|de=.</string>
@@ -4457,14 +4457,14 @@
   <string Context="Cleave with Charging Strike" ID="The momentum from your charge causes your =weapon.name:single:withTitles= to cleave deeper through =object.the.name's:withTitles= =cleaveTarget=.">L’élan de votre charge provoque votre =weapon.name:single:withTitles= à faire une brèche plus profonde dans =object.the.name's:withTitles= =cleaveTarget=.</string>
   <string Context="Cleave PerformCleave" ID="=subject.Does:cleave= through =object.the.name's:withTitles= =cleaveTarget=.">=subject.Does:fendre= à travers =object.the.name's:withTitles= =cleaveTarget=.</string>
   <string Context="Decapitate By Weapon" ID="=subject.The.name's.item#weapon= =weapon.verb:lop= off =object.the.name's= =limb.ordinalName=!">=subject.The.name's.item#weapon= =weapon.verb:trancher= déconnecté =object.the.name's= =limb.ordinalName= !</string>
-  <string Context="Decapitate By Self" ID="=subject.Does:lop= off =subject.their= own =limb.ordinalName=!">=subject.Does:trancher= =subject.their= propre =limb.ordinalName= !</string>
+  <string Context="Decapitate By Self" ID="=subject.Does:lop= off =subject.their= own =limb.ordinalName=!">=subject.Does:trancher= =subject.their#limb= =limb.agree:propre= =limb.ordinalName= !</string>
   <string Context="Decapitate By Attacker" ID="=subject.Does:lop= off =object.the.name's= =limb.ordinalName=!">=subject.Does:trancher= déconnecté =object.the.name's= =limb.ordinalName= !</string>
   <string Context="Decapitate - Decapitated ParticleText" ID="*decapitated!*">* décapité !</string>
   <string Context="Decapitate - Dismembered ParticleText" ID="*dismembered!*">*démembré*</string>
   <string Context="Decapitate ActivatedAbility Name" ID="Decapitate">Décapitation</string>
   <string Context="Dismember TargetPicker Label" ID="Dismember">Démembrement</string>
   <string Context="Dismember By Weapon" ID="=subject.The.name's.item#weapon= =weapon.verb:chop= off =object.the.name's= =limb.ordinalName=!">=subject.The.name's.item#weapon= =weapon.verb:trancher= déconnecté =object.the.name's= =limb.ordinalName= !</string>
-  <string Context="Dismember By Self" ID="=subject.Does:chop= off =subject.their= own =limb.ordinalName=!">=subject.Does:trancher= =subject.their= propre =limb.ordinalName= !</string>
+  <string Context="Dismember By Self" ID="=subject.Does:chop= off =subject.their= own =limb.ordinalName=!">=subject.Does:trancher= =subject.their#limb= =limb.agree:propre= =limb.ordinalName= !</string>
   <string Context="Dismember By Attacker" ID="=subject.Does:chop= off =object.the.name's= =limb.ordinalName=!">=subject.Does:trancher= déconnecté =object.the.name's= =limb.ordinalName= !</string>
   <string Context="Dismember ParticleText" ID="*dismembered!*">*démembré*</string>
   <string Context="Dismember Confirm Self" ID="Are you sure you want to dismember =subject.itself=?">Voulez-vous vraiment vous démembrer =subject.itself= ?</string>
@@ -4685,9 +4685,9 @@
   <string Context="AmputateLimb Fail No Limbs Amputatable" ID="=subject.Does:have= no limbs that can be amputated.">=subject.Does:ne pas avoir= de membre qui puisse être amputé.</string>
   <string Context="AmputateLimb Popup Limb Description" ID="=limb.ordinalName==limb.equipped.name|wrap: (:)=">=limb.ordinalName= =limb.equipped.name|wrap: (:)=</string>
   <string Context="AmputateLimb Popup Title" ID="Amputate which limb?">Amputer quel membre ?</string>
-  <string Context="AmputateLimb Fail Cannot Bring Self" ID="You cannot bring yourself to amputate your =limb.ordinalName=.">Vous ne pouvez pas vous résoudre à amputer votre =limb.ordinalName=.</string>
-  <string Context="AmputateLimb Fail Cannot Amputate Limb Holding Amputating Weapon" ID="=subject.Does:cannot= amputate the =limb.type.name= holding =subject.its.item#weapon=.">=subject.Does:ne pas pouvoir= amputer ce qui tient =subject.its.item#weapon= (=limb.type.name=).</string>
-  <string Context="AmputateLimb Fail Sees No Reason" ID="=subject.Does:see= no reason for you to amputate =subject.its= =limb.ordinalName=.">=subject.Does:ne pas voir= de raison de vous laisser amputer =subject.its= =limb.ordinalName=.</string>
+  <string Context="AmputateLimb Fail Cannot Bring Self" ID="You cannot bring yourself to amputate your =limb.ordinalName=.">Vous ne pouvez pas vous résoudre à amputer =limb.isPlural:vos:votre= =limb.ordinalName=.</string>
+  <string Context="AmputateLimb Fail Cannot Amputate Limb Holding Amputating Weapon" ID="=subject.Does:cannot= amputate the =limb.type.name= holding =subject.its.item#weapon=.">=subject.Does:ne pas pouvoir= amputer =limb.type.name|le= qui tient =subject.its.item#weapon=.</string>
+  <string Context="AmputateLimb Fail Sees No Reason" ID="=subject.Does:see= no reason for you to amputate =subject.its= =limb.ordinalName=.">=subject.Does:ne pas voir= de raison de vous laisser amputer =subject.its#limb= =limb.ordinalName=.</string>
   <string Context="AmputateLimb MessageLog OutofPhase" ID="=subject.Does:try= to amputate =object.the.name's= =limb.ordinalName= with =weapon.the.name=, but =weapon.it.does:pass= through =object.them=.">=subject.Does:essayer= d’amputer =object.the.name's= =limb.ordinalName= avec =weapon.the.name=, mais =weapon.it.does:passer= à travers =object.them=.</string>
   <string Context="AmputateLimb MessageLog InStasis" ID="=subject.Does:try= to amputate =object.the.name's= =limb.ordinalName= with =weapon.the.name=, but =weapon.it.does:have= no effect.">=subject.Does:essayer= d’amputer =object.the.name's= =limb.ordinalName= avec =weapon.the.name=, mais =weapon.it.does:ne pas avoir= d’effet.</string>
   <string Context="AmputateLimb Popup Standard" ID="=subject.Does:amputate= =object.the.name's= =limb.ordinalName= with =weapon.the.name=.">=subject.Does:amputer= =object.the.name's= =limb.ordinalName= avec =weapon.the.name=.</string>
@@ -4797,8 +4797,8 @@
   <string Context="RelicGenerator Name" ID="=spice:history.relics.names.!random=">=spice:history.relics.names.!random=</string>
   <string Context="RelicGenerator Name By Region" ID="The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =spice.entity:newName|title=">=spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= de =spice.entity:newName|title=</string>
   <string Context="RelicGenerator Element Bestowal" ID="=subject.It.is= =spice:instancesOf.stamped_VAR.!random=." Value="=subject.It.is= =spice:instancesOf.stamped_VAR.!random=."/>
-  <string Context="RelicGenerator Liked Factions" ID="There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=." Value="Il y a une gravure de =faction.factionName= être =spice:instancesOf.venerated.!random=."/>
-  <string Context="RelicGenerator Liked Factions" ID=" There's an engraving of =faction.factionName= being =spice:instancesOf.disparaged.!random=." Value=" Il y a une gravure de =faction.factionName= être =spice:instancesOf.disparaged.!random=."/>
+  <string Context="RelicGenerator Liked Factions" ID="There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=." Value="Une gravure représente =faction.factionName= =spice:instancesOf.venerated.!random=."/>
+  <string Context="RelicGenerator Liked Factions" ID=" There's an engraving of =faction.factionName= being =spice:instancesOf.disparaged.!random=." Value=" Une gravure représente =faction.factionName= =spice:instancesOf.disparaged.!random=."/>
   <string Context="Skill UI PowerEntry Skill Exclusion Popup" ID="You may not learn this skill if you already have =skill.name=.">Vous n’apprendrez peut-être pas cette compétence si vous avez déjà =skill.name=.</string>
   <string Context="Skill UI PowerEntry Mutation Exclusion Popup" ID="You may not learn this skill if you have =mutation.name=.">Vous ne pouvez pas apprendre cette compétence si vous avez =mutation.name=.</string>
   <string Context="Skill UI PowerEntry Skill Requirement Popup" ID="You may not learn this skill until you have =skill.name=.">Vous n’apprendrez pas cette compétence avant d’avoir =skill.name=.</string>
@@ -4846,7 +4846,7 @@
   <string Context="TinkerData MakesABatchOf" ID="Makes a batch of =nummade.cardinal=.">Ça fait un lot de =nummade.cardinal=.</string>
   <string Context="TinkerData Description none" ID="&lt;none&gt;">&lt;aucun&gt;</string>
   <string Context="TinkerData DataDisk PickBlueprint PopupTitle" ID="Pick a Blueprint:">Choisissez un plan :</string>
-  <string Context="Unit Add Body Part" ID="Extra =part.name= slot">Extrême =part.name= la fente</string>
+  <string Context="Unit Add Body Part" ID="Extra =part.name= slot">Emplacement supplémentaire : =part.name=</string>
   <string Context="Unit Cybernetic Install" ID="Cybernetic implant installed">Implantation cybernétique installée</string>
   <string Context="Unit Gain Level" ID="=amount.signed= =amount.pluralize:level=">=amount.signed= =amount.pluralize:level=</string>
   <string Context="Unit Gain Experience" ID="=amount.signed= experience">=amount.signed= expérience</string>
@@ -5141,7 +5141,7 @@
   <string Context="VillageBase getAVillageWall bone description animal proper name" ID="Crack-stuck =spice:instancesOf.tar.!random= binds together the stiff and =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= of =primaryAnimal.refname|strip=.">Les produits de la chaîne =spice:instancesOf.tar.!random= se lient les rigides et =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= de =primaryAnimal.refname|strip=.</string>
   <string Context="VillageBase getAVillageWall bone description animal not proper name" ID="Crack-stuck =spice:instancesOf.tar.!random= binds together the stiff and =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= of several slaughtered =primaryAnimal.refname|strip|pluralize=.">Les produits de la chaîne =spice:instancesOf.tar.!random= se lient les rigides et =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= de plusieurs abattus =primaryAnimal.refname|strip|pluralize=.</string>
   <string Context="VillageBase getAVillageWall description finalizer" ID="=description|strip|capitalize=">=description|strip|capitalize=</string>
-  <string Context="VillageBase CreateVillageFaction faction display name" ID="villagers of =spice.entity:name=">habitants de =spice.entity:name=</string>
+  <string Context="VillageBase CreateVillageFaction faction display name" ID="villagers of =spice.entity:name=">villageois =spice.entity:name|de=</string>
   <string Context="ThinWorld ZoneFactory DisplayName" ID="Garden at the Gate to Brightsheol">Jardin à la porte de Brightsheol</string>
   <string Context="Tzimtzlum WorldZoneFactory DisplayName" ID="Tzimtzlum">Tzimtzlum</string>
   <string Context="Tzimtzlum WorldZoneFactory SpecialUpMessage" ID="You're in a pocket dimension with no worldmap.">Vous êtes dans une dimension de poche sans carte du monde.</string>
@@ -5158,11 +5158,11 @@
   <string Context="JoppaWorldBulder Encounter Build Quests" ID="Seeding personalities...">Semer des personnalités...</string>
   <string Context="JoppaWorldBulder Encounter Build Clams" ID="Shucking clams...">Dépouiller des mollusques...</string>
   <string Context="JoppaWorldBulder Encounter Build Gossip" ID="Spreading gossip...">Répandre des rumeurs...</string>
-  <string ID=" {{K|-learned from =factionname=}}" Value=" {{K|- appris de =factionname=}}"/>
+  <string ID=" {{K|-learned from =factionname=}}" Value=" {{K|- appris =factionname|de=}}"/>
   <string ID="You discover an abandoned village. Would you like to investigate?">Vous découvrez un village abandonné. Voulez-vous investiguer ?</string>
   <string ID="You discover a village. Would you like to investigate?">Vous découvrez un village. Voulez-vous enquêter ?</string>
   <string Context="JoppaWorldBuilder ZoneName - Village Outskirts" ID="outskirts">périphérie</string>
-  <string Context="JoppaWorldBuilder ZoneName IndefiniteArticle - Village Outskirts" ID="some">certains</string>
+  <string Context="JoppaWorldBuilder ZoneName IndefiniteArticle - Village Outskirts" ID="some">la</string>
   <string Context="JoppaWorldBuilder ZoneName - Village Outskirts Sky" ID="sky">ciel</string>
   <string Context="JoppaWorldBuilder ZoneName Article - Village Outskirts Sky" ID="the">le</string>
   <string Context="JoppaWorldBuilder ZoneName - Village Sky" ID="sky">ciel</string>
@@ -5192,7 +5192,7 @@
   <string ID="the village lair of {{M|Mamon Souldrinker}}">la grotte du village de {{M|Mamon Souldrinker}}</string>
   <string ID="Bey Lah">Bey Lah</string>
   <string ID="outskirts">périphérie</string>
-  <string Context="JoppaWorldBuilder ZoneName Indefinite Article - Bey Lah outskirts" ID="some">certains</string>
+  <string Context="JoppaWorldBuilder ZoneName Indefinite Article - Bey Lah outskirts" ID="some">la</string>
   <string ID="Hydropon">Hydropon</string>
   <string ID="the Hydropon">l’Hydropon</string>
   <string ID="Hamilcrab's shop">La boutique de Hamilcrab</string>
@@ -5254,14 +5254,14 @@
   <string Context="ZoneManager MessageLog Entering Zone (Joppa)" ID="=zone.Name=, =time=">=zone.Name=, =time=</string>
   <string Context="ZoneManager MessageLog Entering Zone (not Joppa)" ID="=zone.Name=">=zone.Name=</string>
   <string Context="ZoneManager MessageLog Entering Zone - Zone has notes" ID="Notes: =notes.commaList=">Notes: =notes.commaList=</string>
-  <string Context="ZoneManager StrataText" ID="=level.things:stratum= =underground.if:deep:high=">=level.things:stratum= =underground.if:deep:high=</string>
+  <string Context="ZoneManager StrataText" ID="=level.things:stratum= =underground.if:deep:high=">=level.things:strate= =underground.if:sous terre:en hauteur=</string>
   <string Context="ZoneManager Zone Name, append context without articles" ID="=name=, =context.stripArticle=">=name=, =context.stripArticle=</string>
   <string Context="ZoneManager Zone Name, append context" ID="=name=, =context=">=name=, =context=</string>
   <string Context="ZoneManager Zone Name, context only without articles" ID="=context.stripArticle=">=context.stripArticle=</string>
   <string Context="ZoneManager Zone Name, context only" ID="=context=">=context=</string>
-  <string Context="ZoneManager Zone Name, append surface level" ID="=name=, surface=inside.if: level=">=name=, surface=inside.if: level=</string>
-  <string Context="ZoneManager Zone Name, append strata level" ID="=name=, =level.things:stratum= =underground.if:deep:high=">=name=, =level.things:stratum= =underground.if:deep:high=</string>
-  <string Context="ZoneManager default zone indefinite article" ID="a">à la</string>
+  <string Context="ZoneManager Zone Name, append surface level" ID="=name=, surface=inside.if: level=">=name=, =inside.if:niveau de la =surface</string>
+  <string Context="ZoneManager Zone Name, append strata level" ID="=name=, =level.things:stratum= =underground.if:deep:high=">=name=, =level.things:strate= =underground.if:sous terre:en hauteur=</string>
+  <string Context="ZoneManager default zone indefinite article" ID="a">un</string>
   <string Context="ZoneManager default zone definite article" ID="the">le</string>
   <string Context="ZoneManager Build Zone UI Status String" ID="Building zone...">La zone de construction...</string>
   <string Context="ZoneManager zone build error retry message" ID="This zone isn't building properly. Do you want to force it to stop and build immediately?">Cette zone ne se construit pas correctement. Voulez-vous la forcer à s’arrêter et à se construire immédiatement ?</string>
@@ -5287,7 +5287,7 @@
   <string Context="DrawABead Lost Sight" ID="You lose sight of your mark.">Vous perdez de vue votre cible.</string>
   <string Context="Shield Slam Success" ID="=subject.Does:slam= into =object.the.name= with =subject.its.item#shield=!">=subject.Does:abattre= =subject.its.item#shield= sur =object.the.name= !</string>
   <string Context="Shield Slam Attempt" ID="=subject.Does:try= to shield slam =object.the.name=, but =subject.its.item#shield= =shield.verb:pass= through =object.objective=!">=subject.Does:tenter= un coup de bouclier contre =object.the.name=, mais =subject.its.item#shield= =shield.verb:passer= à travers =object.objective= !</string>
-  <string Context="Firefighting Phase Difference" ID="=subject.Does:try= to beat at the flames on =object.the.name=, but =subject.their= =hands.name= pass through =object.them=!">=subject.Does:tenter= de battre les flammes sur =object.the.name=, mais =subject.their:pl= =hands.name= passent à travers =object.them= !</string>
+  <string Context="Firefighting Phase Difference" ID="=subject.Does:try= to beat at the flames on =object.the.name=, but =subject.their= =hands.name= pass through =object.them=!">=subject.Does:tenter= de battre les flammes sur =object.the.name=, mais =subject.their#hands= =hands.name= passent à travers =object.them= !</string>
   <string Context="Firefighting No Hands, Roll On Ground Confirmation" ID="You have no hands to beat at the flames with. Do you want to roll on the ground to try to put them out?">Vous n’avez pas de mains pour battre les flammes. Voulez-vous vous rouler par terre pour tenter de les éteindre ?</string>
   <string Context="Berate Successful" ID="=subject.Does:shame= =object.the.name= with =subject.possessive= words.">=subject.Does:jeter= la honte sur =object.the.name= par =subject.possessive:pl= paroles.</string>
   <string Context="InventoryAndEquipmentStatusScreen UpdateLoadoutsTooltip Main Description" ID="Equipment sets let you switch between multiple pieces of gear rapidly, for example swapping out multiple weapons or pieces of armor all at the same time.&#10;&#10;Shift+Click equipped slots to add/remove from a set.&#10;Alt+Click an equipped slot to start a new set.&#10;" Value="Les ensembles d’équipement vous permettent de changer rapidement plusieurs pièces d’équipement, par exemple de remplacer plusieurs armes ou pièces d’armure en une seule fois.&#10;&#10;Maj+clic sur des emplacements équipés pour les ajouter à un ensemble ou les en retirer.&#10;Alt+clic sur un emplacement équipé pour créer un nouvel ensemble.&#10;"/>
@@ -5687,11 +5687,11 @@
   <string Context="Dominating Effect Conversation Message" ID="=subject.Does:are= utterly unresponsive.">=subject.Does:ne pas réagir= du tout.</string>
   <string Context="Ecstatic Effect DisplayName" ID="{{G|ecstatic}}">{{G|extatique}}</string>
   <string Context="EelSpawn Can't Reach You" ID="A sewage eel tries to wrap itself around you, but cannot reach!">Une anguille d’égout tente de s’enrouler autour de vous, mais ne parvient pas à vous atteindre !</string>
-  <string Context="EelSpawn Can't Reach Your Part" ID="A sewage eel tries to wrap itself around your =part.ordinalName=, but cannot reach!">Une anguille d’égout tente de s’enrouler autour de vos =part.ordinalName=, mais ne parvient pas à vous atteindre !</string>
+  <string Context="EelSpawn Can't Reach Your Part" ID="A sewage eel tries to wrap itself around your =part.ordinalName=, but cannot reach!">Une anguille d’égout tente de s’enrouler autour de =part.isPlural:vos:votre= =part.ordinalName=, mais ne parvient pas à vous atteindre !</string>
   <string Context="EelSpawn Different Phase You" ID="A sewage eel tries to wrap itself around you, but passes through you!">Une anguille d’égout tente de s’enrouler autour de vous, mais vous traverse !</string>
-  <string Context="EelSpawn Different Phase Your Part" ID="A sewage eel tries to wrap itself around your =part.ordinalName=, but passes through you!">Une anguille d’égout tente de s’enrouler autour de vos =part.ordinalName=, mais vous traverse !</string>
+  <string Context="EelSpawn Different Phase Your Part" ID="A sewage eel tries to wrap itself around your =part.ordinalName=, but passes through you!">Une anguille d’égout tente de s’enrouler autour de =part.isPlural:vos:votre= =part.ordinalName=, mais vous traverse !</string>
   <string Context="EelSpawn Successful You" ID="A sewage eel wraps itself around you!">Une anguille d’égout s’enroule autour de vous !</string>
-  <string Context="EelSpawn Successful Your Part" ID="A sewage eel wraps itself around your =part.ordinalName=!">Une anguille d’égout s’enroule autour de vos =part.ordinalName= !</string>
+  <string Context="EelSpawn Successful Your Part" ID="A sewage eel wraps itself around your =part.ordinalName=!">Une anguille d’égout s’enroule autour de =part.isPlural:vos:votre= =part.ordinalName= !</string>
   <string Context="EelSpawn You Kick Eel" ID="You maintain your balance and kick the eel away.">Vous gardez l’équilibre et repoussez l’anguille d’un coup de pied.</string>
   <string Context="EelSpawn Shake Off Eel" ID="You maintain your balance and shake the eel off.">Vous gardez l’équilibre et vous débarrassez de l’anguille en la secouant.</string>
   <string Context="EelSpawn Spotted Eel" ID="=subject.Does:spot= a sewage eel =object.to.the.direction=!">=subject.Does:repérer= une anguille d’égout =object.to.the.direction= !</string>
@@ -5744,8 +5744,8 @@
   <string Context="FungalInfection AppliedLiquid Not FungalCureQueasy itches (fail)" ID="=subject.The.name's:withTitles= skin itches furiously.">=subject.The.name's:withTitles= peau démange furieusement.</string>
   <string Context="FungalInfection Cure" ID="The infected crust of skin on =subject.the.name's:withTitles= =part.ordinalName= loosens and breaks away.">La croûte de peau infectée sur =subject.the.name's:withTitles= =part.ordinalName= se décolle et se détache.</string>
   <string Context="FungalInfection Cure body" ID="The infected crust of skin on =subject.the.name's:withTitles= body loosens and breaks away.">La croûte de peau infectée sur =subject.the.name's:withTitles= corps se décolle et se détache.</string>
-  <string Context="FungalInfection Cure Accomplishment" ID="To the dismay of fungi everywhere, you cured the =object.name|strip= infection on your =part.ordinalName=.">Au grand dam des champignons du monde entier, vous avez guéri l’infection =object.name|strip|de= sur votre =part.ordinalName=.</string>
-  <string Context="FungalInfection Cure Accomplishment MuralText" ID="Bless the =day= of =month=, when =name= dissolved a sham alliance with the treacherous fungi by curing the =object.name|strip= infection on =player.their= =part.ordinalName=.">Béni soit le =day= de =month=, quand =name= a dissous une fausse alliance avec les champignons perfides en guérissant l’infection =object.name|strip|de= sur =player.their= =part.ordinalName=.</string>
+  <string Context="FungalInfection Cure Accomplishment" ID="To the dismay of fungi everywhere, you cured the =object.name|strip= infection on your =part.ordinalName=.">Au grand dam des champignons du monde entier, vous avez guéri l’infection =object.name|strip|de= sur =part.isPlural:vos:votre= =part.ordinalName=.</string>
+  <string Context="FungalInfection Cure Accomplishment MuralText" ID="Bless the =day= of =month=, when =name= dissolved a sham alliance with the treacherous fungi by curing the =object.name|strip= infection on =player.their= =part.ordinalName=.">Béni soit le =day= de =month=, quand =name= a dissous une fausse alliance avec les champignons perfides en guérissant l’infection =object.name|strip|de= sur =player.their#part= =part.ordinalName=.</string>
   <string Context="FungalInfection Cure Accomplishment Gospel" ID="While traveling around =player.terrain.t=, =name= stumbled upon a clan of fungi performing a secret ritual. Because of =name|'s= =spice:elements.$domain.quality.!random=, they furiously rebuked =player.objective= and dissolved the =object.name|strip= infection on =name|'s= =part.ordinalName=.">En parcourant =player.terrain.t=, =name= tomba sur un clan de champignons en plein rituel secret. À cause de =name|'s= =spice:elements.$domain.quality.!random=, c’est =player.objective= qu’ils réprimandèrent furieusement, avant de faire disparaître l’infection =object.name|strip|de= sur =name|'s= =part.ordinalName=.</string>
   <string Context="FungalVisionary Effect DisplayName" ID="{{O|shimmering}}">{{O|miroitant}}</string>
   <string Context="ModGigantic Description Replacer - Finalize No Other Properties" ID="=subject.isPlural:These:This= =subject.pluralize#what= =weaponProps.andList=.">=subject.isPlural:ces:cet= =subject.pluralize#what= =weaponProps.andList=.</string>

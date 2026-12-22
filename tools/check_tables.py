@@ -51,7 +51,11 @@ BOOLEAN = {"true", "false"}
 # Post-processors that only exist in French (VariableReplacers.fr.cs): a translation
 # may add one of them to a token, as in =object.the.name|de=. Two on the same token
 # would apply one after the other ("à du fouilleur") and are reported.
-FRENCH_POSTPROCESSORS = re.compile(r"\|(?:le|de|au)(?=[|=])")
+FRENCH_POSTPROCESSORS = re.compile(r"\|(?:le|de|au|bodypart)(?=[|=])")
+# Capitals of titles follow other rules in French ("Activate Force Bracelet", « Activer
+# le bracelet »), and an article must be in lower case to be contracted
+# ("=note.text|initLowerIfArticle|de="): left out of the comparison on both sides.
+TITLE_CAPITALS = re.compile(r"\|(?:title|titleCaseWithArticle|initLowerIfArticle)(?=[|=])", re.IGNORECASE)
 TOKEN_RULES = load_rules()
 # Read by the French language provider. The game looks the attribute up under this
 # exact name, so another spelling ("Gender") or another value is ignored in game.
@@ -163,12 +167,12 @@ def glue(text):
 
 def ident_tokens(ident):
     """Tokens of an English source, in the form they are compared in."""
-    return [canonical(token, TOKEN_RULES) for token in TOKEN.findall(ident)]
+    return [canonical(TITLE_CAPITALS.sub("", token), TOKEN_RULES) for token in TOKEN.findall(ident)]
 
 
 def source_tokens(value):
     """Tokens of a translated value as the English source writes them."""
-    tokens = (FRENCH_POSTPROCESSORS.sub("", token) for token in TOKEN.findall(value))
+    tokens = (FRENCH_POSTPROCESSORS.sub("", TITLE_CAPITALS.sub("", token)) for token in TOKEN.findall(value))
     return [canonical(token, TOKEN_RULES) for token in tokens if not is_french_only(token, TOKEN_RULES)]
 
 

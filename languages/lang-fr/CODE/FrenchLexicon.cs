@@ -39,7 +39,7 @@ namespace LanguagesOfQudFrench
         public static readonly string[] Files =
         {
             GendersFile, ElisionFile, PluralsFile, AdjectivesFile, BeforeNounFile, EnglishNamePartsFile,
-            VerbsFile, EnglishVerbsFile, EnglishAdverbsFile,
+            VerbsFile, EnglishVerbsFile, EnglishAdverbsFile, FrenchBodyParts.PartsFile,
         };
 
         /// <summary>The present tense of an irregular verb, or of a verb ending.</summary>
@@ -112,10 +112,25 @@ namespace LanguagesOfQudFrench
 
         public int EnglishAdverbCount { get { return englishAdverbs.Count; } }
 
-        /// <summary>Gender of a noun, when it is listed.</summary>
+        /// <summary>Gender of a noun, singular or plural, when it is listed.</summary>
         public bool TryGetGender(string noun, out FrenchGender gender)
         {
-            return genders.TryGetValue(noun, out gender);
+            bool plural;
+            return TryGetNoun(noun, out gender, out plural);
+        }
+
+        /// <summary>
+        /// Gender and number of a noun as a text writes it: "collines" is the plural of
+        /// "colline". A listed word is singular, or invariable ("bras").
+        /// </summary>
+        public bool TryGetNoun(string word, out FrenchGender gender, out bool plural)
+        {
+            plural = false;
+            if (genders.TryGetValue(word, out gender)) return true;
+            if (word.Length < 3 || word[word.Length - 1] != 's' && word[word.Length - 1] != 'x') return false;
+            plural = genders.TryGetValue(word.Substring(0, word.Length - 1), out gender)
+                || word.EndsWith("aux", StringComparison.Ordinal) && genders.TryGetValue(word.Substring(0, word.Length - 3) + "al", out gender);
+            return plural;
         }
 
         /// <summary>
@@ -202,6 +217,8 @@ namespace LanguagesOfQudFrench
             ReadFile(Path.Combine(directory, VerbsFile), errors, 4, 5, lexicon.AddVerb);
             ReadFile(Path.Combine(directory, EnglishVerbsFile), errors, 2, 2, lexicon.AddEnglishVerb);
             ReadFile(Path.Combine(directory, EnglishAdverbsFile), errors, 2, 2, lexicon.AddEnglishAdverb);
+            // Last: finds the noun of "petite fissure" with the adjectives read above.
+            ReadFile(Path.Combine(directory, FrenchBodyParts.PartsFile), errors, 4, 4, lexicon.AddBodyPartGender);
             return lexicon;
         }
 
@@ -224,6 +241,18 @@ namespace LanguagesOfQudFrench
             else if (fields[1] == "f") gender = FrenchGender.Feminine;
             else return "expected \"m\" or \"f\", found \"" + fields[1] + "\"";
             return Add(genders, fields[0], gender);
+        }
+
+        // body-parts.tsv gives the gender of its nouns: they need no line in genders.tsv.
+        // FrenchBodyParts reports the invalid lines of that file.
+        private string AddBodyPartGender(string[] fields)
+        {
+            string noun = FrenchNames.HeadNoun(fields[1], this);
+            if (fields[3] == "p" && (noun.EndsWith("s", StringComparison.Ordinal) || noun.EndsWith("x", StringComparison.Ordinal)))
+                noun = noun.Substring(0, noun.Length - 1);
+            FrenchGender known;
+            if ((fields[2] == "m" || fields[2] == "f") && !TryGetGender(noun, out known)) AddGender(noun, fields[2]);
+            return null;
         }
 
         private string AddElision(string[] fields)

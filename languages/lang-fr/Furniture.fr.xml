@@ -120,7 +120,7 @@
     <part Name="Description" Short="La feuille est marquée par des années d’empreintes de main et un anneau de flocons rouillés au-dessus des charnières. La porte persiste cependant, son obstination à affirmer « dedans » et « dehors »."/>
     <tag Name="HeroNameTitleDescriptor" Value="Ajar, fermé, verrouillé, une fois frappé, ouvert, trois fois frappé, deux fois frappé, incontournable, non frappé, non verrouillé"/>
     <xtagTextFragments Skin="panneau" PoeticFeatures="Des moules charmantes, des charnières huilées, des boutons invitants"/>
-    <tag Name="QuestableVerb" Value="Ouverte, fermée"/>
+    <tag Name="QuestableVerb" Value="ouvrir,fermer"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Windowed Door" Load="Merge">
@@ -433,7 +433,7 @@
     <part Name="Description" Short="Un piston hydraulique est poussé par un rayon de plaque de cisaillement en métal, dont le fond plat est rayé en rainures par des morceaux de déchets."/>
     <tag Name="HeroNameTitleDescriptor" Value="Compresseur, concasseur, éclaboussure, écrasement, éclaboussure"/>
     <tag Name="HeroNameTitleClientele" Value="Les bricoleurs, les fouilleurs, les démolisseurs"/>
-    <tag Name="QuestableVerb" Value="entrer"/>
+    <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Force Projector" Load="Merge">
@@ -521,14 +521,14 @@
     <part Name="TemperatureAdjuster" NameForStatus="Contrôle de température"/>
     <tag Name="HeroNameTitleDescriptor" Value="Thérapeutique, guérisseur, restaurateur, miraculeux"/>
     <tag Name="HeroNameTitleClientele" Value="Les fatigués, les épuisés, les blessés"/>
-    <tag Name="QuestableVerb" Value="entrer"/>
+    <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Psiamp Sarcophagus" Load="Merge">
     <part Name="Render" DisplayName="sarcophage psionique"/>
     <part Name="Description" Short="Il est fabriqué à partir de calcaire d’un autre monde, extrait d’un monde à dérive qui tourne autour d’une étoile obscurcie dont la faible luminescence n’a pas blanchi le vide du corail de la roche. Maintenant, il isole son sommeil des rayons de la matérilité et le conduit à l’éther psychique."/>
     <part Name="Enclosing" NameForStatus="Les écouteurs"/>
-    <tag Name="QuestableVerb" Value="entrer"/>
+    <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Base Ring Gate" Load="Merge">
@@ -772,7 +772,7 @@
   <object Name="BaseChair" Load="Merge">
     <tag Name="HeroNameTitleDescriptor" Value="Confortable, jambes courtes, dos droit, solide, trois jambes"/>
     <tag Name="HeroNameTitleClientele" Value="Les dos, la région lombaire, les fatigués"/>
-    <tag Name="QuestableVerb" Value="S’asseoir"/>
+    <tag Name="QuestableVerb" Value="prendre place sur"/>
   </object>
   <object Name="Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise"/>
@@ -788,7 +788,7 @@
   <object Name="Kline" Load="Merge">
     <part Name="Render" DisplayName="kline"/>
     <part Name="Description" Short="Convivia dans la limen, la frontière entre les cuits au soleil Moghra’yi et l’ombre du Spindle, implique la méditation du cidre, l’holographie, et l’arrangement des klinai à des angles droits."/>
-    <tag Name="QuestableVerb" Value="s’asseoir sur,dormir dans"/>
+    <tag Name="QuestableVerb" Value="prendre place sur,dormir dans"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bench" Load="Merge">
@@ -1033,7 +1033,7 @@
   <object Name="Woven Basket" Load="Merge">
     <part Name="Render" DisplayName="panier tissé"/>
     <part Name="Description" Short="La canne de marécage a été tissée par la déformation et la torsion dans un vaisseau pour la mousse et d’autres marchandises sèches."/>
-    <tag Name="QuestableVerb" Value="Mettez quelque chose dedans"/>
+    <tag Name="QuestableVerb" Value="mettre quelque chose dans"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Multicabinet" Load="Merge">
@@ -1102,7 +1102,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Vessel" Load="Merge">
-    <tag Name="QuestableVerb" Value="boire à partir de"/>
+    <tag Name="QuestableVerb" Value="boire dans"/>
   </object>
   <object Name="Vase" Load="Merge">
     <part Name="Render" DisplayName="vase"/>
@@ -1213,7 +1213,7 @@
   <object Name="Oven" Load="Merge">
     <part Name="Render" DisplayName="four en argile"/>
     <part Name="Description" Short="La chaleur émane du feu de l’épaisse fourneau en terre cuite, et elle accompagne l’odeur de nourriture délicieuse."/>
-    <tag Name="QuestableVerb" Value="cuire"/>
+    <tag Name="QuestableVerb" Value="cuisiner dans"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ChefOven" Load="Merge">
@@ -1281,7 +1281,7 @@
     <tag Name="HeroNameTitleDescriptor" Value="Planche, mou, niveau, en forme de L, épais, à trois pattes, vagabond"/>
     <tag Name="HeroNameTitleClientele" Value="Les décorateurs, les relaxés"/>
     <xtagTextFragments Skin="glaçage" PoeticFeatures="Des surfaces plates, de l’art, de la douceur et de la tranquillité."/>
-    <tag Name="QuestableVerb" Value="Mets quelque chose"/>
+    <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metal Table" Load="Merge">
@@ -1314,7 +1314,7 @@
     <part Name="Description" Short="Il est rayé en haut où un pilon a écrasé le bois."/>
     <part Name="Container" Preposition="activé"/>
     <tag Name="HeroNameTitleDescriptor" Value="Planche, mou, niveau, en forme de L, épais, à trois pattes, vagabond"/>
-    <tag Name="QuestableVerb" Value="Mets quelque chose"/>
+    <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Octagonal Table" Load="Merge">
@@ -1323,7 +1323,7 @@
     <part Name="Container" Preposition="activé"/>
     <tag Name="HeroNameTitleDescriptor" Value="Huit fois, plat, bosselé, niveau, en forme de L, solide, à trois pattes, instable"/>
     <tag Name="HeroNameTitleClientele" Value="Les décorateurs, les relaxés"/>
-    <tag Name="QuestableVerb" Value="Mets quelque chose"/>
+    <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Dresser" Load="Merge">
@@ -1331,7 +1331,7 @@
     <part Name="Description" Short="Le bois était coupé en tiroirs et placé sur des rails en cuivre pour loger des vêtements."/>
     <tag Name="HeroNameTitleDescriptor" Value="Planche, mou, niveau, en forme de L, épais, à trois pattes, vagabond"/>
     <tag Name="HeroNameTitleClientele" Value="Des vêtements, les dandys, la mode"/>
-    <tag Name="QuestableVerb" Value="Mettez quelque chose dedans"/>
+    <tag Name="QuestableVerb" Value="mettre quelque chose dans"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Book Table" Load="Merge">
@@ -1340,7 +1340,7 @@
     <part Name="Container" Preposition="activé"/>
     <tag Name="HeroNameTitleDescriptor" Value="Planche, mou, niveau, en forme de L, épais, à trois pattes, vagabond"/>
     <tag Name="HeroNameTitleClientele" Value="Des décorateurs, des lecteurs, des relaxés"/>
-    <tag Name="QuestableVerb" Value="Mets quelque chose"/>
+    <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ornate Table" Load="Merge">
@@ -1509,7 +1509,7 @@
     <tag Name="HeroNameTitleDescriptor" Value="Agonizateur, meurtrier, boucher, cruel, exsangueur, impal, persécuteur, tortureur"/>
     <tag Name="HeroNameTitleClientele" Value="Les inquisiteurs, les sadistes, les cruels, les pénitents, les tortureurs"/>
     <xtagTextFragments Skin="les pointes" PoeticFeatures="Une hauteur élevée, des pointes menaçantes, une enceinte étouffante."/>
-    <tag Name="QuestableVerb" Value="entrer"/>
+    <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Hookah" Load="Merge">
@@ -1521,7 +1521,7 @@
   <object Name="Cage" Load="Merge">
     <part Name="Render" DisplayName="cage"/>
     <part Name="Description" Short="La boîte est forgée à partir de fil mâché et de fer denté."/>
-    <tag Name="QuestableVerb" Value="entrer"/>
+    <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Forge" Load="Merge">
@@ -2172,7 +2172,7 @@
   <object Name="Sarcophagus" Load="Merge">
     <part Name="Render" DisplayName="sarcophage"/>
     <part Name="Description" Short="Le marbre noir était extrait des vastes étendues de la terre souterraine et sculpté en une couverture de pierre pour les morts."/>
-    <tag Name="QuestableVerb" Value="entrer"/>
+    <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SultanSarcophagusW" Load="Merge">

@@ -61,6 +61,19 @@ namespace LanguagesOfQudFrench
 
         private const string FrenchVowels = "aàâäeéèêëiîïoôöuùûüyœæ";
 
+        // Past participles that the ending of the infinitive does not give. An entry
+        // applies to every verb that ends with it: "prendre" gives "surpris".
+        private static readonly string[,] Participles =
+        {
+            { "asseoir", "assis" }, { "avoir", "eu" }, { "boire", "bu" }, { "conclure", "conclu" }, { "courir", "couru" },
+            { "crire", "crit" }, { "croire", "cru" }, { "devoir", "dû" }, { "dire", "dit" }, { "être", "été" },
+            { "faire", "fait" }, { "frir", "fert" }, { "indre", "int" }, { "lire", "lu" }, { "mettre", "mis" },
+            { "mourir", "mort" }, { "naître", "né" }, { "naitre", "né" }, { "connaître", "connu" }, { "pouvoir", "pu" },
+            { "prendre", "pris" }, { "cevoir", "çu" }, { "rire", "ri" }, { "savoir", "su" }, { "soudre", "solu" },
+            { "suivre", "suivi" }, { "uire", "uit" }, { "venir", "venu" }, { "tenir", "tenu" }, { "vêtir", "vêtu" },
+            { "vivre", "vécu" }, { "voir", "vu" }, { "vouloir", "voulu" }, { "vrir", "vert" },
+        };
+
         // ------------------------------------------------------------------
         // One verb
         // ------------------------------------------------------------------
@@ -306,6 +319,38 @@ namespace LanguagesOfQudFrench
         private static bool Same(string a, string b)
         {
             return string.Equals(a, b, StringComparison.OrdinalIgnoreCase);
+        }
+
+        // ------------------------------------------------------------------
+        // Past participle
+        // ------------------------------------------------------------------
+
+        /// <summary>
+        /// The verb phrase with its infinitive as a past participle: "prier devant"
+        /// gives "prié devant", "ouvrir" gives "ouvert", "prendre place sur" gives "pris
+        /// place sur". The auxiliary is left to the sentence.
+        /// </summary>
+        public static string PastParticiple(string phrase)
+        {
+            if (string.IsNullOrEmpty(phrase)) return phrase;
+            int end = phrase.IndexOf(' ');
+            if (end < 0) end = phrase.Length;
+            return ParticipleOfVerb(phrase.Substring(0, end)) + phrase.Substring(end);
+        }
+
+        private static string ParticipleOfVerb(string infinitive)
+        {
+            int best = -1;
+            for (int i = 0; i < Participles.GetLength(0); i++)
+            {
+                if (infinitive.EndsWith(Participles[i, 0], StringComparison.OrdinalIgnoreCase)
+                    && (best < 0 || Participles[i, 0].Length > Participles[best, 0].Length)) best = i;
+            }
+            if (best >= 0) return infinitive.Substring(0, infinitive.Length - Participles[best, 0].Length) + Participles[best, 1];
+            if (infinitive.EndsWith("er", StringComparison.OrdinalIgnoreCase)) return infinitive.Substring(0, infinitive.Length - 2) + "é";
+            if (infinitive.EndsWith("ir", StringComparison.OrdinalIgnoreCase)) return infinitive.Substring(0, infinitive.Length - 1);
+            if (infinitive.EndsWith("re", StringComparison.OrdinalIgnoreCase)) return infinitive.Substring(0, infinitive.Length - 2) + "u";
+            return infinitive;
         }
     }
 }

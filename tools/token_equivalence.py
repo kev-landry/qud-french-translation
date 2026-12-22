@@ -108,6 +108,9 @@ def canonical(token, rules):
     elif _matches(name, rules["possessive_keys"]) and len(own) == 1 \
             and segments[own[0]][1:] in rules["possessive_forms"]:
         del segments[own[0]]
+    elif _matches(name, rules["possessive_keys"]) and not own and len(segments) == 1 \
+            and segments[0][0] == "#":
+        del segments[0]
     elif _matches(name, rules["demonstratives"]):
         nouns = [index for index in own if segments[index][1:] not in rules["flags"]]
         if len(nouns) == 1:

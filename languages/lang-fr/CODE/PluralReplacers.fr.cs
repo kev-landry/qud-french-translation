@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using XRL.Language;
 using XRL.World;
-using XRL.World.Anatomy;
 using XRL.World.Text.Attributes;
 using XRL.World.Text.Delegates;
 
@@ -10,7 +9,7 @@ namespace LanguagesOfQudFrench
     /// <summary>
     /// The plural tokens in French. Each method takes the place of the game's token
     /// with the same key and argument types (GameObjectReplacers, PostProcessors,
-    /// NumberReplacers, ListReplacers, BodyPartReplacers).
+    /// NumberReplacers, ListReplacers).
     ///
     /// Two differences with English:
     ///   - French plural rules apply to the head noun and its adjectives, up to the
@@ -275,14 +274,6 @@ namespace LanguagesOfQudFrench
         public static string Pluralize(VariableContext Context, string Root, int N)
         {
             return IsPlural(N) ? Plural(Root ?? "") : Root;
-        }
-
-        /// <summary>=part.pluralize=: the body part's name in the plural.</summary>
-        [VariableReplacer(new string[] { "pluralize", "plural" }, Override = true, Capitalization = true)]
-        public static string ForcePlural(VariableContext Context, BodyPart Part)
-        {
-            string text = Part.Plural ? Part.Name : Plural(Part.Name);
-            return Context.Capitalize ? FrenchGrammar.Capitalize(text) : text;
         }
 
         /// <summary>

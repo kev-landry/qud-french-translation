@@ -91,6 +91,23 @@ namespace LanguagesOfQudFrench.Tests
         }
 
         [Theory]
+        [InlineData("prier devant", "prié devant")]
+        [InlineData("ouvrir", "ouvert")]
+        [InlineData("prendre place sur", "pris place sur")]
+        [InlineData("mettre quelque chose dans", "mis quelque chose dans")]
+        [InlineData("dormir dans", "dormi dans")]
+        [InlineData("boire dans", "bu dans")]
+        [InlineData("attendre", "attendu")]
+        [InlineData("souffrir", "souffert")]
+        [InlineData("éteindre", "éteint")]
+        [InlineData("read", "read")]
+        [InlineData("", "")]
+        public void The_past_participle_of_a_verb_phrase(string phrase, string expected)
+        {
+            Assert.Equal(expected, FrenchVerbs.PastParticiple(phrase));
+        }
+
+        [Theory]
         [InlineData("miss")]
         [InlineData("clore2")]
         [InlineData("")]

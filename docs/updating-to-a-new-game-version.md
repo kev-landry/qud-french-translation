@@ -121,8 +121,9 @@ ou le dialogue correspondant. Jeu fermé, lancez `tools/dev.sh debug on`,
 les avertissements de chargement avec `tools/dev.sh log` et les chaînes
 manquantes avec `tools/dev.sh misses`.
 
-In French, `tools/dev.sh log` must show four `[QudFR] Route patch summary` lines
-with no failures. Check `Route patch failed` for renamed or removed game methods.
+In French, `tools/dev.sh log` must show one `[QudFR] Route patch summary` line
+per patch class (`grep -c "\[HarmonyPatch\]" languages/lang-fr/CODE/*.cs`), with no
+failures. Check `Route patch failed` for renamed or removed game methods.
 Play a fight, then run `tools/dev.sh routes`. Remove rules and test cases for
 sentences now coming from tables (see [route rules](route-rules.md)). Check
 English too, using the [release checklist](releasing.md). Update the inventory

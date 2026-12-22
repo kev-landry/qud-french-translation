@@ -236,6 +236,72 @@ does: *son*, or *sa* for a female possessor, whatever the noun. The bare possess
 tables that have no form yet are listed in `translations/todo/possessives.jsonl`
 (`tools/list_possessives.py` rebuilds the list).
 
+## Parts of the body
+
+`=part.name=`, `=part.a.name=`, `=part.ordinalName=`, `=limb.type.name=` and the other
+tokens of a body part give its French name, from `GRAMMAR/body-parts.tsv`. The words
+around it agree with the part:
+
+| Table | main gauche | pieds |
+|---|---|---|
+| `=subject.its#part= =part.ordinalName=` | sa main gauche | ses pieds |
+| `=part.isPlural:vos:votre= =part.ordinalName=` | votre main gauche | vos pieds |
+| `=part.ifPlural:ont:a= été =part.agree:tranché=` | a été tranchée | ont été tranchés |
+| `=part.name\|le=` | la main gauche | |
+| `=part.countable.name#n=` (n = 2) | mains gauches | ensembles de pieds |
+
+`#part` is the name of the token's own body part (`#limb` for `=limb.ordinalName=`).
+`|bodypart` translates a part that the game gives as a plain word:
+`=slotType|bodypart=`.
+
+## Titles and names of places
+
+French capitalises the first noun of a title and the adjective before it, not every
+word. An article at the start is not part of the name.
+
+| Table | les puits de rouille | grande saline |
+|---|---|---|
+| `=x\|title=` | Les Puits de rouille | Grande Saline |
+| `=x\|titleCaseWithArticle=` | les Puits de rouille | Grande Saline |
+| `=x\|titleCaseWithArticle\|de=` | des Puits de rouille | de Grande Saline |
+
+- `|initLowerIfArticle` and `|lowerArticles` lower the French article of a name:
+  « Les Ruines » gives « les Ruines ». Put it before `|de` or `|au`, which contract
+  only an article in lower case: `=note.text|initLowerIfArticle|de=`.
+- `|title`, `|titleCaseWithArticle` and `|initLowerIfArticle` may be added or left out:
+  `Activate =object.basename|title=` is `Activer =object.basename|le=`.
+- The article of a zone comes from `Worlds.fr.xml` (`DefiniteArticle`,
+  `IndefiniteArticle`). A zone without one takes « le », « la », « l’ » or « les » after
+  the gender and number of its name (`GRAMMAR/genders.tsv`).
+- `=context.stripArticle=` and the names of regions, relics and recoilers lose the French
+  article as they lose *the* in English.
+- The adjective of a biome follows the name of the zone and agrees with it: « jungle
+  visqueuse ».
+
+`=verb.pastTense=` and `=verb.pastParticiple=` give the past participle of a French verb
+phrase that the game holds as a value (the task of a village quest, `QuestVerb`):
+« prier devant » gives « prié devant ». Write the auxiliary in the sentence (`Vous avez
+=verb.pastTense=`), and in the tables only verbs that take *avoir*: « pénétrer dans », not
+« entrer dans ».
+
+## Factions
+
+`Factions.fr.xml` gives the name of a faction without an article and, for a common noun,
+in lower case: « antilopes », « tribu des Naphtaali ». `FormatWithArticle="true"` goes on
+every faction except a proper name (Chavvah), and `Plural="false"` on a name in the
+singular. A sentence then adds the article, which English leaves out before most groups:
+
+| Table | antilopes | tribu des Naphtaali | Chavvah |
+|---|---|---|---|
+| `=faction.formattedName=`, `=faction.the.name=`, `=factionId.factionName=`, `=faction:Antelopes=` | les antilopes | la tribu des Naphtaali | Chavvah, l’Arbre de la Vie |
+| `=faction.the.name\|de=` | des antilopes | de la tribu des Naphtaali | de Chavvah, l’Arbre de la Vie |
+| `=faction.name=` | antilopes | tribu des Naphtaali | Chavvah, l’Arbre de la Vie |
+| `=faction.ifPlural:sont:est= =faction.agree:hostile=` | sont hostiles | est hostile | est hostile |
+
+Never write an article or a bare « de » before a token of the first row. The gender comes
+from the first word of the name (`GRAMMAR/genders.tsv`). A village that took the name of
+its cult (« Culte du Sel ») is in the singular, with an article.
+
 ## Words that name or address a person
 
 `=player.formalAddressTerm=`, `personTerm`, `immaturePersonTerm`, `offspringTerm`,
@@ -263,7 +329,9 @@ accept the differences listed in `tools/token-equivalences.json`:
 - the words of `threshold` may be translated, not its number;
 - `this` and `that` may take the noun that follows (see *This and that*);
 - the word of `|when.confused:...` may be translated;
-- a bare possessive may take `:m`, `:f` or `:pl`;
+- a bare possessive may take `:m`, `:f` or `:pl`, or the body part that follows it
+  (`=subject.its#part=`), and `|bodypart` may be added like `|le`;
+- `=faction.name=` may become `=faction.the.name=`, which has the French article;
 - `=...agree:...=` may be added, and `=...ifPlural:...=` where English has a verb
   that does not vary: `=player.They= =player.ifPlural:devinrent:devint=`;
 - a name or a pronoun followed by a hard-coded verb may become a verb token, which

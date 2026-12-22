@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<propertyDescriptions Lang="fr" Encoding="utf-8">
+  <defaultAdjustDescriptionBoolean>=adjust.sign:inhibe:confère= =prop.name|le=</defaultAdjustDescriptionBoolean>
+  <defaultAdjustDescriptionNumeric>=adjust.signed= en =prop.name=</defaultAdjustDescriptionNumeric>
+  <propertyDescription Name="Analgesia">
+    <displayName>analgésie</displayName>
+  </propertyDescription>
+  <propertyDescription Name="BioScannerEquipped">
+    <displayName>analyse biologique</displayName>
+  </propertyDescription>
+  <propertyDescription Name="ButcheryToolEquipped">
+    <displayName>boucherie</displayName>
+  </propertyDescription>
+  <propertyDescription Name="CarryBonus">
+    <displayName>capacité de charge</displayName>
+  </propertyDescription>
+  <propertyDescription Name="CyberneticsLicenses">
+    <displayName>niveau de licence cybernétique</displayName>
+  </propertyDescription>
+  <propertyDescription Name="DisassembleBonus">
+    <displayName>démontage d’artefacts</displayName>
+  </propertyDescription>
+  <propertyDescription Name="ForcefieldNullifier">
+    <displayName>neutralisation des champs de force</displayName>
+  </propertyDescription>
+  <propertyDescription Name="Horrifying">
+    <displayName>présence terrifiante</displayName>
+  </propertyDescription>
+  <propertyDescription Name="InspectorEquipped">
+    <displayName>examen d’artefacts</displayName>
+  </propertyDescription>
+  <propertyDescription Name="MentalMutationForceShift">
+    <displayName>mutations mentales, quel que soit leur niveau</displayName>
+  </propertyDescription>
+  <propertyDescription Name="MentalMutationShift">
+    <displayName>mutations mentales</displayName>
+  </propertyDescription>
+  <propertyDescription Name="PhysicalMutationForceShift">
+    <displayName>mutations physiques, quel que soit leur niveau</displayName>
+  </propertyDescription>
+  <propertyDescription Name="PhysicalMutationShift">
+    <displayName>mutations physiques</displayName>
+  </propertyDescription>
+  <propertyDescription Name="Serene">
+    <displayName>sérénité méditative</displayName>
+  </propertyDescription>
+  <propertyDescription Name="StructureScannerEquipped">
+    <displayName>analyse structurelle</displayName>
+  </propertyDescription>
+  <propertyDescription Name="TechScannerEquipped">
+    <displayName>analyse technologique</displayName>
+  </propertyDescription>
+</propertyDescriptions>

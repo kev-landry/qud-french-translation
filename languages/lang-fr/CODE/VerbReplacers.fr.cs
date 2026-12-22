@@ -370,5 +370,16 @@ namespace LanguagesOfQudFrench
             string article = FrenchGrammar.DefiniteArticle(gender, plural, FrenchGrammar.WordElides(first, FrenchGrammarData.Lexicon));
             return article + Noun.Name;
         }
+
+        /// <summary>
+        /// =verb.pastTense=, =verb.pastParticiple=: the past participle of a French verb
+        /// phrase that is itself a value ("prier devant", QuestVerb). The sentence gives
+        /// the auxiliary: "Vous avez =verb.pastTense= l’autel".
+        /// </summary>
+        [VariableReplacer(new string[] { "pastTense", "pastParticiple" }, Override = true)]
+        public static string PastParticiple(VariableContext Context, string Root)
+        {
+            return FrenchVerbs.PastParticiple(Root);
+        }
     }
 }

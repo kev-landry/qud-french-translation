@@ -16,7 +16,8 @@
     "(|when.confused:polype de corail).",
     "",
     "possessive_forms: bare possessive tokens may take one form parameter that the",
-    "source does not have (=subject.its:f= for =subject.its=).",
+    "source does not have (=subject.its:f= for =subject.its=), or the body part that",
+    "follows as an argument (=subject.its#part= =part.ordinalName=).",
     "",
     "demonstratives: this and that may take one parameter that the source does not have,",
     "the noun that follows and with which they agree (=object.this:arme=).",
@@ -30,7 +31,8 @@
     "translation, once. {x} is the same subject on both sides. A name followed by a",
     "hard-coded verb becomes a verb token, which also conjugates for the player:",
     "=subject.Does:ne pas pouvoir= for =subject.The.name= cannot. A bare number takes",
-    "its noun, which then agrees: =amount.things:dégât= for =amount= damage.",
+    "its noun, which then agrees: =amount.things:dégât= for =amount= damage. A name takes",
+    "the article that English leaves out: =faction.the.name|de= for =faction.name= chapter.",
     "",
     "A key matches the end of the token name, with or without a capital initial:",
     "\"does\" matches =subject.Does:...= and =does:...=, \"it.does\" matches",
@@ -73,6 +75,7 @@
     ["={x}.they=", "={x}.it.does:*="],
     ["={x}.It.does:*=", "={x}.Does:*="],
     ["={x}.a.number=", "={x}.things:*="],
-    ["={x}=", "={x}.things:*="]
+    ["={x}=", "={x}.things:*="],
+    ["={x}.name=", "={x}.the.name="]
   ]
 }

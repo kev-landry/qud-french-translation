@@ -188,17 +188,44 @@ namespace LanguagesOfQudFrench
             return FrenchArticle(kind, Params.Object, Params.Word, Params.AsIfKnown, Params.UsingAdjunctNoun, Params.Capital);
         }
 
-        // ZoneManager joins the explicit article and zone name without |spaceAfter.
+        // ------------------------------------------------------------------
+        // Names of places and of generated things
+        // ------------------------------------------------------------------
+
+        /// <summary>The article of a zone before its name: see <see cref="FrenchTitles.ArticleBefore"/>.</summary>
         public override void AddArticle(AddArticleParams Params)
         {
-            ReadOnlySpan<char> article = Params.Article.TrimEnd();
-            if (article.Length > 0 && FrenchGrammar.IsApostrophe(article[article.Length - 1]))
-            {
-                Params.SB.Insert(0, FrenchGrammar.Apostrophe);
-                Params.SB.Insert(0, article.Slice(0, article.Length - 1));
-                return;
-            }
-            base.AddArticle(Params);
+            Params.SB.Insert(0, FrenchTitles.ArticleBefore(Params.Article.ToString(), Params.SB.ToString(), FrenchGrammarData.Lexicon));
+        }
+
+        /// <summary>
+        /// Splits a name that starts with its article: zones, regions, relics and
+        /// heirlooms, whose French comes from the tables ("la Tombe des sultans").
+        /// </summary>
+        public override void ExtractArticle(ref string Name, out string Article)
+        {
+            string rest;
+            if (FrenchTitles.TryStripArticle(Name, out Article, out rest)) Name = rest;
+        }
+
+        /// <summary>A region revealed on the world map takes the article of its French name.</summary>
+        public override void ExtractAndSetDefiniteArticle(GameObject Object, string Name)
+        {
+            string article, rest;
+            FrenchTitles.TryStripArticle(Name, out article, out rest);
+            base.ExtractAndSetDefiniteArticle(Object, rest);
+            Object.SetStringProperty("IndefiniteArticle", article);
+            Object.SetStringProperty("DefiniteArticle", article);
+            Object.SetStringProperty("OverrideIArticle", article);
+        }
+
+        /// <summary>The adjective of a biome follows the name of the zone and agrees with it.</summary>
+        public override void MutateZoneName(MutateZoneNameParams Params)
+        {
+            if (Params.Adjective.IsNullOrEmpty() || Params.Buffer.Length == 0 || Params.Buffer.Equals(ZoneNameSurface))
+                base.MutateZoneName(Params);
+            else
+                Params.Buffer.Rebase(FrenchTitles.Describe(Params.Buffer.ToString(), Params.Adjective, FrenchGrammarData.Lexicon));
         }
 
         private static string FrenchArticle(ArticleKind kind, GameObject target, string name, bool asIfKnown, bool usingAdjunctNoun, bool capital)

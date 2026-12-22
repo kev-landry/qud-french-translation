@@ -70,6 +70,7 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.same("=subject.its=", "=subject.its:f=")
         self.same("=pronouns.possessive=", "=pronouns.possessive:pl=")
         self.different("=subject.its=", "=subject.its:feminine=")
+        self.same("=subject.its=", "=subject.its#part=")
         # The possessed object stays an argument.
         self.different("=subject.its.item#weapon=", "=subject.its.item#arme=")
 

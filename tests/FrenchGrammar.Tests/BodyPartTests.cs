@@ -6,6 +6,19 @@ namespace LanguagesOfQudFrench.Tests
     /// <summary>Names of body parts and equipment slots, with the mod's real data files.</summary>
     public class BodyPartTests
     {
+        [Theory]
+        // Nouns that only body-parts.tsv lists: the lexicon takes their gender from it.
+        [InlineData("oreille gauche", FrenchGender.Feminine)]
+        [InlineData("petite fissure", FrenchGender.Feminine)]
+        [InlineData("mains", FrenchGender.Feminine)]
+        [InlineData("visage", FrenchGender.Masculine)]
+        public void The_lexicon_knows_the_gender_of_body_parts(string name, FrenchGender expected)
+        {
+            FrenchGender gender;
+            Assert.True(TestData.Lexicon.TryGetGender(FrenchNames.HeadNoun(name, TestData.Lexicon), out gender));
+            Assert.Equal(expected, gender);
+        }
+
         private static readonly List<string> Errors = new List<string>();
 
         private static readonly FrenchBodyParts BodyParts = FrenchBodyParts.Load(TestData.Directory, TestData.Lexicon, Errors);
