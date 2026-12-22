@@ -19,37 +19,37 @@
   </object>
   <object Name="Club" Load="Merge">
     <part Name="Render" DisplayName="gourdin"/>
-    <part Name="Description" Short="Le bois a été taillé en forme de bulbe."/>
+    <part Name="Description" Short="Du bois fut raboté en un bulbe contondant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Wrench" Load="Merge">
     <part Name="Render" DisplayName="clé à molette"/>
-    <part Name="Description" Short="Un bras de métal torturé par le temps est percé d’une vis de fer permettant d’obtenir un couple supplémentaire."/>
+    <part Name="Description" Short="Long d’un bras, du métal torturé par le temps est transpercé de fer à visser, pour un surcroît de couple."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Pestle" Load="Merge">
     <part Name="Render" DisplayName="pilon"/>
-    <part Name="Description" Short="Un bulbe de pierre est poudré de poussières aux propriétés humorales."/>
+    <part Name="Description" Short="Un bulbe de pierre est empoussiéré de poudres humorales."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Staff" Load="Merge">
     <part Name="Render" DisplayName="bâton"/>
-    <part Name="Description" Short="Ce bois de sorcière à demi sauvage porte mille entailles le long de sa silhouette déformée."/>
+    <part Name="Description" Short="Du bois de sorcière débité sur quartier porte mille entailles le long de son corps gauchi."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Walking Stick" Load="Merge">
     <part Name="Render" DisplayName="canne"/>
-    <part Name="Description" Short="La tige saumâtre a été arrachée à son marais natal et séchée sous le soleil salin. Son sommet a été courbé en crochet."/>
+    <part Name="Description" Short="Du brinestalk fut fauché dans son marais natal et séché sous le haut soleil de sel. Son sommet s’enroule en crosse."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mace2" Load="Merge">
     <part Name="Render" DisplayName="masse d’armes en {{w|bronze}}"/>
-    <part Name="Description" Short="Une corne de bronze est vissée sur un manche de bois couvert de cicatrices."/>
+    <part Name="Description" Short="Un corme de bronze de cloche est vissé sur un manche de bois balafré."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Warhammer2" Load="Merge">
     <part Name="Render" DisplayName="marteau de guerre en fer"/>
-    <part Name="Description" Short="Des lignes de fer s’évasent pour former une tête à six ailettes."/>
+    <part Name="Description" Short="Des lignes de fer se déploient en une tête à six ailettes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steel War Hammer" Load="Merge">
@@ -64,12 +64,12 @@
   </object>
   <object Name="Steel Hammer" Load="Merge">
     <part Name="Render" DisplayName="masse d’armes en {{Y|acier}}"/>
-    <part Name="Description" Short="Une corne d’acier poli jaillit d’un manche éprouvé par les combats."/>
+    <part Name="Description" Short="Un corme d’acier poli est soufflé au bout d’une tige picorée par les combats."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Shillelagh" Load="Merge">
     <part Name="Render" DisplayName="shillelagh"/>
-    <part Name="Description" Short="À travers Moghra’yi, le bois est prélevé sur le tronc d’un titan boréal et façonné en gourdin par les adeptes d’un art venu d’ailleurs. Ils sculptent l’une de ses extrémités en un lourd nœud d’orme."/>
+    <part Name="Description" Short="Par-delà Moghra’yi, du bois fut taillé dans le tronc d’un titan boréal et raboté en bâton par les praticiens de l’art étranger. À un bout, ils façonnèrent l’écorce en un nœud de chêne."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Billowing Conch of the Aji" Load="Merge">
@@ -160,7 +160,7 @@
   </object>
   <object Name="Stun Rod" Load="Merge">
     <part Name="Render" DisplayName="barre {{c|étourdissante}}"/>
-    <part Name="Description" Short="Une longue barre de schiste s’élargit au col pour accueillir des condensateurs et une corne concussive."/>
+    <part Name="Description" Short="Une longue tige d’ardoise s’évase au collet pour loger des condensateurs et un corme de commotion."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Prayer Rod" Load="Merge">
@@ -175,42 +175,42 @@
   </object>
   <object Name="Dagger" Load="Merge">
     <part Name="Render" DisplayName="poignard en {{w|bronze}}"/>
-    <part Name="Description" Short="Le bronze de cloche est taillé en pointe et sa poignée est enveloppée de cuir."/>
+    <part Name="Description" Short="Du bronze de cloche est façonné en pointe, et sa poignée est gainée de cuir."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Desert Kris" Load="Merge">
     <part Name="Render" DisplayName="kris du désert"/>
-    <part Name="Description" Short="Des vers de fer sortent de son manche en halite."/>
+    <part Name="Description" Short="Le fer se tortille comme un ver hors du moignon d’halite qui lui sert de poignée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dagger2" Load="Merge">
     <part Name="Render" DisplayName="poignard de fer"/>
-    <part Name="Description" Short="Les fosses marquent la lame comme des cratères sur un monde de bord de fer."/>
+    <part Name="Description" Short="Des piqûres marquent la lame comme des cratères sur un monde-tranchant de fer."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steel Kukri" Load="Merge">
     <part Name="Render" DisplayName="kukri en {{Y|acier}}"/>
-    <part Name="Description" Short="Le métal brillant déverse la poignée de cuir sur le revers du tueur."/>
+    <part Name="Description" Short="Du métal brillant se déverse de la poignée au duvet de cuir, suivant la recourbure du tueur."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steel Dagger" Load="Merge">
     <part Name="Render" DisplayName="poignard en {{Y|acier}}"/>
-    <part Name="Description" Short="Le bord est brillant et poli."/>
+    <part Name="Description" Short="Le tranchant est brillant et poli."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steel Utility Knife" Load="Merge">
     <part Name="Render" DisplayName="couteau utilitaire en {{Y|acier}}"/>
-    <part Name="Description" Short="Un couteau à l’usage usé et à la pointe des doigts se replie sur lui-même."/>
+    <part Name="Description" Short="Un couteau émoussé par l’usage et maculé de traces de doigts se replie sur lui-même."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steel Potter's Knife" Load="Merge">
     <part Name="Render" DisplayName="couteau de potier en {{Y|acier}}"/>
-    <part Name="Description" Short="L’argile mouillée revêt le bord et la saleté la poignée."/>
+    <part Name="Description" Short="De l’argile humide habille le tranchant, et la terre encroûte la poignée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steel Butcher Knife" Load="Merge">
     <part Name="Render" DisplayName="couteau de boucher en {{Y|acier}}"/>
-    <part Name="Description" Short="Une lame large et brillante a été peinte avec des entrailles."/>
+    <part Name="Description" Short="Une lame large et brillante a été peinte d’entrailles."/>
     <part Name="IntPropertyChanger" NameForStatus="Effet"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -280,47 +280,47 @@
   </object>
   <object Name="Battle Axe" Load="Merge">
     <part Name="Render" DisplayName="hache de bataille en {{w|bronze}}"/>
-    <part Name="Description" Short="Le cuir humide enveloppe le manche en bois jusqu’à un morceau de bronze affûté."/>
+    <part Name="Description" Short="Du cuir humide gaine le manche de bois jusqu’à un taillant affûté de bronze de cloche."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Hand Axe" Load="Merge">
     <part Name="Render" DisplayName="hache à main"/>
-    <part Name="Description" Short="Un bord d’axe est habillé de poils de brins."/>
+    <part Name="Description" Short="Un tranchant de hache est habillé d’un poil d’échardes de brinestalk."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Iron Vinereaper" Load="Merge">
     <part Name="Render" DisplayName="serpe à vigne en fer"/>
-    <part Name="Description" Short="Le fer forgé a été façonné en croissant pour faucher les peaux rêches de la vigne d’eau."/>
+    <part Name="Description" Short="Du fer forgé fut moulé en croissant pour faucher les rudes peaux de la vigne d’eau."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Battle Axe2" Load="Merge">
     <part Name="Render" DisplayName="hache de bataille de fer"/>
-    <part Name="Description" Short="La rouille des cheveux se répand de bout en bout sur la hache fatiguée."/>
+    <part Name="Description" Short="De la rouille fine comme un cheveu enrubanne le taillant, d’un crochet à l’autre, sur la hache lasse des ans."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Steel Battle Axe" Load="Merge">
     <part Name="Render" DisplayName="hache de bataille en {{Y|acier}}"/>
-    <part Name="Description" Short="Son acier poli brille sur un plan plat et l’huile de peau tache les bandes de son hachette en cuir."/>
+    <part Name="Description" Short="Son acier poli luit sur une face plane, et l’huile de la peau tache les lanières de son manche de cuir."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Steel Battle Axeth" Load="Merge">
     <part Name="Render" DisplayName="hache de bataille à deux mains en {{Y|acier}}"/>
-    <part Name="Description" Short="Son acier poli brille sur un plan jumeau plat, et l’huile de peau tache les bandes de son long hachette en cuir."/>
+    <part Name="Description" Short="Son acier poli luit sur une double face plane, et l’huile de la peau tache les lanières de son long manche de cuir."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Steel Hand Axe" Load="Merge">
     <part Name="Render" DisplayName="hache à main en {{Y|acier}}"/>
-    <part Name="Description" Short="Un bloc d’acier brillant était affiné jusqu’à un bord."/>
+    <part Name="Description" Short="Un bloc d’acier brillant fut aiguisé en tranchant."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Opal-Pommeled Steel Axe" Load="Merge">
     <part Name="Render" DisplayName="hache de bataille en {{Y|acier}} à pommeau d’opale"/>
-    <part Name="Description" Short="Son acier poli brille sur un plan plat, et l’huile de peau tache les bandes de son manche en cuir. Le pommeau est recouvert d’une opale scintillante."/>
+    <part Name="Description" Short="Son acier poli luit sur une face plane, et l’huile de la peau tache les lanières de son manche de cuir. Le pommeau est coiffé d’une opale scintillante."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Steel Vinereaper" Load="Merge">
     <part Name="Render" DisplayName="serpe à vigne en {{Y|acier}}"/>
-    <part Name="Description" Short="L’acier brillant a été moulé en croissant pour faucher les peaux rêches de la vigne d’eau."/>
+    <part Name="Description" Short="De l’acier brillant fut moulé en croissant pour faucher les rudes peaux de la vigne d’eau."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Battle Axe3" Load="Merge">
@@ -385,42 +385,42 @@
   </object>
   <object Name="Stun Whip" Load="Merge">
     <part Name="Render" DisplayName="{{c|fouet de stupéfaction}}"/>
-    <part Name="Description" Short="Une bande de métal qui agit avec un potentiel de convulsion. La poignée plastifiée est insérée dans le nœud de la semelle avec une boîte de batterie."/>
+    <part Name="Description" Short="Une lanière de métal en bandes tressaute d’un potentiel de commotion. La poignée de plastifer s’ouvre, au nœud du talon, sur un logement de batterie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Leather Whip" Load="Merge">
     <part Name="Render" DisplayName="fouet en {{w|cuir}}"/>
-    <part Name="Description" Short="Le cuir était tressé par un nœud à l’anneau à un coussin. Il y a des taches de sang à la pointe du cracker."/>
+    <part Name="Description" Short="Du cuir fut tressé, à travers un nœud à anneau, en une lanière qui s’enroule. Il y a des taches de sang au bout de la mèche."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Long Sword" Load="Merge">
     <part Name="Render" DisplayName="épée longue en {{w|bronze}}"/>
-    <part Name="Description" Short="Les rayures vérifient la longueur du bronze de cloche bordé, et l’huile de peau atténue l’adhérence du cuir."/>
+    <part Name="Description" Short="Des rayures quadrillent la longueur de bronze de cloche affilé, et l’huile de la peau humecte la poignée de cuir."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Two-Handed Sword" Load="Merge">
     <part Name="Render" DisplayName="épée à deux mains en {{w|bronze}}"/>
-    <part Name="Description" Short="Les rayures contrôlent la largeur du bronze à cloche bordée, et l’huile de peau atténue l’adhérence en cuir à deux mains."/>
+    <part Name="Description" Short="Des rayures quadrillent la large étendue de bronze de cloche affilé, et l’huile de la peau humecte la poignée de cuir à deux mains."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Long Sword2" Load="Merge">
     <part Name="Render" DisplayName="épée de fer"/>
-    <part Name="Description" Short="Les fosses marquent la longueur de la lame comme des cratères sur un monde de bord de fer."/>
+    <part Name="Description" Short="Des piqûres marquent la longueur de la lame comme des cratères sur un monde-tranchant de fer."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Long Sword2th" Load="Merge">
     <part Name="Render" DisplayName="épée de fer à deux mains"/>
-    <part Name="Description" Short="Les fosses marquent la largeur de la lame comme des cratères sur un monde de bord de fer."/>
+    <part Name="Description" Short="Des piqûres marquent la large étendue de la lame comme des cratères sur un monde-tranchant de fer."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Steel Long Sword" Load="Merge">
     <part Name="Render" DisplayName="épée longue en {{Y|acier}}"/>
-    <part Name="Description" Short="Le bord long est lumineux et poli."/>
+    <part Name="Description" Short="Le long tranchant est brillant et poli."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Steel Long Swordth" Load="Merge">
     <part Name="Render" DisplayName="épée longue à deux mains en {{Y|acier}}"/>
-    <part Name="Description" Short="Le bord long est lumineux et poli, une large poignée est tachetée de douzaines d’empreintes digitales grasses."/>
+    <part Name="Description" Short="Le long tranchant est brillant et poli. Une large poignée est tachée de dizaines d’empreintes de doigts huileuses."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Long Sword3" Load="Merge">
@@ -551,7 +551,7 @@
   </object>
   <object Name="Desert Rifle" Load="Merge">
     <part Name="Render" DisplayName="fusil Issachar"/>
-    <part Name="Description" Short="Les taches pulvérisent l’acier du baril de cent tempêtes de sel. Le manche est sculpté à la cuillère à partir de brinestalk fibreuse, dans le style du tribu des dunes issacharites."/>
+    <part Name="Description" Short="Les grêlures de cent tempêtes de sel parsèment l’acier du canon. La crosse est sculptée à la cuillère dans du brinestalk fibreux, à la manière de la tribu issachari des dunes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Carbine" Load="Merge">
@@ -572,7 +572,7 @@
   </object>
   <object Name="Musket" Load="Merge">
     <part Name="Render" DisplayName="mousquet"/>
-    <part Name="Description" Short="Un canon lisse en acier fondu est noirci par des taches de poudre à canon."/>
+    <part Name="Description" Short="Un canon à âme lisse, en acier de trouvaille, est noirci par des grêlures de poudre encrassée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Laser Rifle" Load="Merge">
@@ -666,7 +666,7 @@
   </object>
   <object Name="Dart Gun" Load="Merge">
     <part Name="Render" DisplayName="arme à flèche"/>
-    <part Name="Description" Short="Une corde d’arc à la tige de porc est enfoncée derrière un rail de brinestalk étroit pour que la fléchette puisse s’adapter."/>
+    <part Name="Description" Short="Une corde d’arc en tendon de porc est encochée derrière un rail de brinestalk, rétréci pour qu’une fléchette s’y loge."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Electrobow" Load="Merge">
@@ -892,7 +892,7 @@
   </object>
   <object Name="Borderlands Revolver" Load="Merge">
     <part Name="Render" DisplayName="revolver des Marches"/>
-    <part Name="Description" Short="Un barillet chromé, sale et tacheté, égrène les heures lunaires à chaque déclic. Juste au-dessus d’une poignée en brinestalk, le médaillon de la crosse scintille dans la lignée delphienne."/>
+    <part Name="Description" Short="Un barillet de chrome, maculé et salé, cliquette à l’heure lunaire. Juste au-dessus d’une plaquette de brinestalk, le médaillon de la crosse brille d’un lignage delphien."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Semi-Automatic Pistol" Load="Merge">
@@ -1056,7 +1056,7 @@
   </object>
   <object Name="Ruin of House Isner" Load="Merge">
     <part Name="Render" DisplayName="Ruine de la maison Isner"/>
-    <part Name="Description" Short="Le savoir-faire de ce pistolet travaillé en laiton et en chrome est à couper le souffle : des poignées de bois de roi enveloppent la paume sans air, le marteau est contourné au pouce par le micro-pouce, et la visée attire l’œil vers le bas du baril comme le glissement de la soie. Il est gravé autour de lierre sèche, et la mire est embrassée dans le sang."/>
+    <part Name="Description" Short="L’ouvrage de ce pistolet, travaillé en laiton et en chrome, coupe le souffle : des plaquettes de bois de roi appellent la paume à une étreinte sans air, le chien épouse le pouce au micropouce près, et la mire entraîne l’œil le long du canon comme glisse la soie. Il est gravé tout autour de lierre flétri, et la bouche porte un baiser de sang."/>
     <part Name="RulesDescription" Text="+1 Ego&#10;Les coups critiques réussis avec cette arme obtiennent un bonus supplémentaire de +4 pour les jets de pénétration.&#10;Quand cette arme tire une balle avec son dernier chargeur, la balle a une précision parfaite et est assurée de réussir un coup critique."/>
     <part Name="TakenAccomplishment" Text="Vous avez récupéré le pistolet de maîtrise et la légendaire ode à la vengeance, =this.refname=." Hagiograph="Le sultan-pistole =name= a tué chacun des sept seigneurs de la maison Isner avec un revolver de maîtrise et a dévoré leurs cadavres." Gospel="Au fond des sauvages =landmark.nearest=, =name= a rencontré un clan de barons de l’eau qui pratiquaient un rituel secret. =name= a tué chacun des sept seigneurs avec un revolver de maîtrise et a dévoré leurs cadavres."/>
     <xtagGrammar Proper="true" gender="f"/>
@@ -1119,7 +1119,7 @@
   </object>
   <object Name="SleepGasGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à gaz {{w|soporifique}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tirage. Son levier est humide de rosée des rêves."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Son ergot est humide de rosée de rêve."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SleepGasGrenade2" Load="Merge">
@@ -1134,7 +1134,7 @@
   </object>
   <object Name="PoisonGasGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à gaz {{g|toxique}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir. Elle est gravée des croix des dangers."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est gravé des os croisés du danger."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PoisonGasGrenade2" Load="Merge">
@@ -1149,7 +1149,7 @@
   </object>
   <object Name="StunGasGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à gaz étourdissant mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir. Son cap est garni de bords tranchants."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Son capuchon est bordé d’arêtes tranchantes."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="StunGasGrenade2" Load="Merge">
@@ -1164,7 +1164,7 @@
   </object>
   <object Name="AcidGasGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à gaz {{G|acide}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir. Elle crépite à l’intérieur."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il grésille au-dedans."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="AcidGasGrenade2" Load="Merge">
@@ -1179,7 +1179,7 @@
   </object>
   <object Name="FlashbangGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à flash mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tirage. Elle est gravée d’une image d’un œil."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est gravé de l’image d’un œil."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FlashbangGrenade2" Load="Merge">
@@ -1194,7 +1194,7 @@
   </object>
   <object Name="HeatGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade {{R|thermique}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir. Elle est chaude au toucher."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est chaud au toucher."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="HeatGrenade2" Load="Merge">
@@ -1209,7 +1209,7 @@
   </object>
   <object Name="ColdGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade {{C|cryogénique}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir. Elle est froide au toucher."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est froid au toucher."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ColdGrenade2" Load="Merge">
@@ -1224,7 +1224,7 @@
   </object>
   <object Name="HEGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade {{W|hautement explosive}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir. Elle est gravée d’un bouquet d’flèches orientées vers l’extérieur."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est gravé d’un bouquet de flèches tournées vers l’extérieur."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="HEGrenade2" Load="Merge">
@@ -1239,7 +1239,7 @@
   </object>
   <object Name="EMPGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade {{B|EMP}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est gravé d’un zigzag."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="EMPGrenade2" Load="Merge">
@@ -1254,7 +1254,7 @@
   </object>
   <object Name="NormalityGasGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à {{normal|gaz de normalité}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tirage."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. La coque est gravée d’un treillis."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="NormalityGasGrenade2" Load="Merge">
@@ -1270,7 +1270,7 @@
   <object Name="StasisGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade de {{m|stase}} mk I"/>
     <part Name="DeploymentGrenade" ActivationVerb="détonner"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir. Elle est gravée de symboles d’arrêt."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est gravé d’une symbolique de l’arrêt."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="StasisGrenade2" Load="Merge">
@@ -1287,7 +1287,7 @@
   </object>
   <object Name="SunderGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à {{resonance|résonance}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir.&#10;&#10;          {{C|2d100+20 dommages aux objets structurels.}}&#10;          {{C|2d10+4 dommages aux objets non structurels.}}"/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il ronronne avec un crépitement caractéristique.&#10;&#10;          {{C|2d100+20 dégâts aux objets structurels.}}&#10;          {{C|2d10+4 dégâts aux objets non structurels.}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SunderGrenade2" Load="Merge">
@@ -1317,7 +1317,7 @@
   </object>
   <object Name="DefoliantGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à {{defoliant|défoliant}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tirage. Elle est gravée de pictogrammes de plantes dépérissantes."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est gravé de pictogrammes de plantes qui se flétrissent."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="DefoliantGrenade2" Load="Merge">
@@ -1332,7 +1332,7 @@
   </object>
   <object Name="FungicideGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à {{fungicide|fongicide}} mk I"/>
-    <part Name="Description" Short="Un bulbe en fonte est serré par un levier avec un anneau de tir. Il est gravé de pictogrammes représentant des champignons dépérissants."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est gravé de pictogrammes de champignons qui se flétrissent."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FungicideGrenade2" Load="Merge">
@@ -1348,7 +1348,7 @@
   <object Name="FireSupportGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à {{spring-turret|tourelle à ressort}} mk I"/>
     <part Name="DeploymentGrenade" ActivationVerb="déployer"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tir. Le levier est maintenu par un mécanisme à ressort multidirectionnel."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Le levier est porté par un mécanisme à ressort multidirectionnel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FireSupportGrenade2" Load="Merge">
@@ -1380,7 +1380,7 @@
   </object>
   <object Name="TimeDilationGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à {{b|décalage temporel}} mk I"/>
-    <part Name="Description" Short="Une ampoule en fonte est serrée par un levier avec un anneau de tirage. Son manchon est orné de graduations."/>
+    <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Son ergot est cerclé de graduations de cadran."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TimeDilationGrenade2" Load="Merge">
@@ -1545,102 +1545,102 @@
   </object>
   <object Name="Black Robes" Load="Merge">
     <part Name="Render" DisplayName="robes noires"/>
-    <part Name="Description" Short="La laine était teinte dans un bain de dreadroot et de sel de fer, puis tissée pour chauffer les épaules larges."/>
+    <part Name="Description" Short="De la laine fut teinte dans un bain de dreadroot et de sel de fer, puis tissée pour réchauffer de larges épaules."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ash-Stained Robes" Load="Merge">
     <part Name="Render" DisplayName="vêtements en {{K|peau de cendres}}"/>
-    <part Name="Description" Short="La terre douloureuse a fait éclater une bande de verre fondu sur l’escalier noir et a oint un filet de porteurs de lin qui mangent du gaz."/>
+    <part Name="Description" Short="La terre endolorie éructa un ruban de verre en fusion sur l’Escalier noir et oignit un nonet de porteurs de lin, mangeurs de gaz."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Furs" Load="Merge">
     <part Name="Render" DisplayName="fourrure"/>
-    <part Name="Description" Short="C’est une longueur de peau sucée de sel coupée d’une chèvre, ou de la fourmi tombe, et elle est en poudre avec la poussière blanche des morts."/>
+    <part Name="Description" Short="C’est une longueur de peau sucée par le sel, taillée dans une chèvre ou un furet des tombes, et poudrée de la poussière blanche des morts."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Woven Tunic" Load="Merge">
     <part Name="Render" DisplayName="tunique tissée"/>
-    <part Name="Description" Short="Une tunique grossière en lin est cintrée par une corde en chanvre de vigne d’eau."/>
+    <part Name="Description" Short="Une taille de lin grossier est sanglée d’une corde en chanvre de vigne d’eau."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Cloth Robe" Load="Merge">
     <part Name="Render" DisplayName="robe de tissu"/>
-    <part Name="Description" Short="Des particules de la fibre de la laine de chèvre, tirées des bâtonnets de schiste coupés par des eons, font des rayures rouges sur le vêtement."/>
+    <part Name="Description" Short="Les particules du schiste cisaillé par les éons se prennent dans les fibres de la laine de chèvre. Elles mettent des rousseurs rouges au vêtement."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wool Kilt" Load="Merge">
     <part Name="Render" DisplayName="kilt en {{tartan|laine}}"/>
-    <part Name="Description" Short="Les cordes de laine sont tissées dans les bandes angulaires du tartan. Elles brillent en rouge, en vert, en gris de fer et en sable."/>
+    <part Name="Description" Short="Des cordes de laine sont tissées dans les bandes obliques du tartan. Elles se lustrent de riches rouges, de verts, de gris de fer et de noir de zibeline."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Crude Toga" Load="Merge">
     <part Name="Render" DisplayName="toge brute"/>
-    <part Name="Description" Short="La laine de sanglier est coupée en demi-cercle imprécis pour être jetée sur une épaule blanchie par le soleil."/>
+    <part Name="Description" Short="De la rude laine de sanglier est coupée en un demi-cercle imprécis, à jeter au besoin sur une épaule blanchie par le soleil."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Filthy Toga" Load="Merge">
     <part Name="Render" DisplayName="toge sale"/>
-    <part Name="Description" Short="Ses plis de laine blanche sont souillés par la déshonneur de la terre à épaules larges."/>
+    <part Name="Description" Short="Ses plis de fine laine blanche de mouton sont souillés par le lœss collant du monde aux larges épaules."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Leather Apron" Load="Merge">
     <part Name="Render" DisplayName="couvercle en cuir"/>
-    <part Name="Description" Short="La peau de cochon était salée, calcinée, placée dans un tambour de bronzage, coupée et placée dans un avant-matrice, et maintenant elle est une toile brune pour les cicatrices de couteau et les brûlures de langue."/>
+    <part Name="Description" Short="De la peau de sanglier fut saumurée, chaulée et mise au foulon. Elle fut coupée et ajustée en tablier, et c’est à présent une toile brune pour les balafres de couteau et les brûlures de pinces."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cloth Overalls" Load="Merge">
     <part Name="Render" DisplayName="couvertures en tissu"/>
-    <part Name="Description" Short="Les ballons de jardin à la jambe sont grossiers, mais les jambes sont tendues."/>
+    <part Name="Description" Short="Du fil rude, filé serré, ballonne au mollet mais se resserre à la cheville. Le poids du textile alourdit les larges bretelles."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Bark Armor" Load="Merge">
     <part Name="Render" DisplayName="armure à écorce"/>
-    <part Name="Description" Short="Des billets de bois rasé à la taille, à la poitrine et à la cuisse."/>
+    <part Name="Description" Short="Des billettes de cornouiller raboté épousent la poitrine, la taille et la cuisse. L’écorce est rongée par les scarabées."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Leather Armor" Load="Merge">
     <part Name="Render" DisplayName="armure en cuir"/>
-    <part Name="Description" Short="Le cuir de chèvre bouilli était coupé en cuirasse et monté avec des cordeaux et des boucles de fer. Il sent le cire d’abeille."/>
+    <part Name="Description" Short="Du cuir de chèvre bouilli fut taillé en cuirasse et garni de sangles et de boucles de fer. Il sent la cire d’abeille."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Vine-Weave Tunic" Load="Merge">
     <part Name="Render" DisplayName="tunique en {{y-g-g-y-y sequence|vigne tressée}}"/>
-    <part Name="Description" Short="Les intestins de la lierre de l’ivre étaient arrachés, liés et dorés par une ceinture brodée."/>
+    <part Name="Description" Short="Les boyaux de roseau d’un enchevêtrement de lierre furent arrachés, lacés et dorés d’une ceinture brodée."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Studded Leather Armor" Load="Merge">
     <part Name="Render" DisplayName="armure en cuir à éclats"/>
-    <part Name="Description" Short="Des piquets antiques et inscrutables de chrome pêchés dans la mer de détritus ont été fixés sur des lanières épaisses de cuir de chèvre bouilli."/>
+    <part Name="Description" Short="D’antiques et impénétrables chevilles de chrome, pêchées dans la mer de déchets, cloutent d’épais coins de cuir de chèvre bouilli."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Pocketed Vest" Load="Merge">
     <part Name="Render" DisplayName="gilet à poche"/>
-    <part Name="Description" Short="Une corde grattante a été emmenée à une couturière de poche et utilisée pour la plongée dans les grottes et la pêche à la broche."/>
+    <part Name="Description" Short="Une cotte qui gratte fut portée chez une couturière de poches et accoutrée pour la fouille des cavernes et la pêche aux babioles."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sooty Smock" Load="Merge">
     <part Name="Render" DisplayName="chemise de suie"/>
-    <part Name="Description" Short="Un avant-poste est rempli de cratères de carbone de la couleur du vide qui absorbe la lumière, chose rêvée par les sophistes qui regardaient les étoiles courir vers leur centre exclu."/>
+    <part Name="Description" Short="Un tablier est grêlé de cratères de carbone, de la couleur du vide suceur de lumière, chose rêvée par des sophistes qui regardaient les étoiles courir vers leur tiers exclu."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Slate Frock" Load="Merge">
     <part Name="Render" DisplayName="robe de laine"/>
-    <part Name="Description" Short="Le lin était coupé en forme de corps et mis dans un bain de colorant de feuilles de dicalyptus et de paillettes de fer pour obtenir un brillant chromis."/>
+    <part Name="Description" Short="De la toile de lin fut coupée à la forme du corps et mise dans un bain de teinture de feuilles de dicalyptus et de limaille de fer, pour atteindre un lustre tirant sur le chrome."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Umber Frock" Load="Merge">
     <part Name="Render" DisplayName="robe de bois"/>
-    <part Name="Description" Short="Le lin rugueux et démangeant était grossièrement filé, coupé en forme et serré par une corde de chanvre."/>
+    <part Name="Description" Short="Du lin rude et urticant fut grossièrement filé, coupé à la forme et sanglé d’une corde de chanvre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ring Mail" Load="Merge">
     <part Name="Render" DisplayName="cotte de mailles en fer"/>
-    <part Name="Description" Short="Une chemise en cuir est revêtue de boucles en acier cousues."/>
+    <part Name="Description" Short="Une chemise de cuir est mantelée d’anneaux d’acier cousus à même."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Chain Mail" Load="Merge">
     <part Name="Render" DisplayName="cotte de mailles"/>
-    <part Name="Description" Short="Un réseau de boucles reliées qui provient du cœur d’acier de la mer des déchets."/>
+    <part Name="Description" Short="Un maillage luisant d’anneaux enchaînés, tirés du cœur d’acier de la mer de déchets."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Steel Plate Mail" Load="Merge">
@@ -1757,42 +1757,42 @@
   </object>
   <object Name="Quilted Shawl" Load="Merge">
     <part Name="Render" DisplayName="{{C-c sequence|châle}} {{W-w sequence|matelassé}}"/>
-    <part Name="Description" Short="La laine de plusieurs couleurs était achetée par les chevaux des dromades et obtenue au-delà de la mer pâle et de sa grande chaudière de sel."/>
+    <part Name="Description" Short="De la laine de maintes couleurs, venue de par-delà la Mer Pâle et sa grande saline, fut achetée en maquignon aux dromades. Quand l’Issachar l’eut filée au rouet, un habitant des marais noua les tsitsit à la main."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Worn Burnoose" Load="Merge">
     <part Name="Render" DisplayName="burnoose usé"/>
-    <part Name="Description" Short="La laine de chèvre grossière se détrèche de là où les pinceaux ont peigné le sel et le silicium."/>
+    <part Name="Description" Short="De la grossière laine de chèvre s’effiloche là où des brosses en ont chassé le sel et le silicium."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Albino Monkey Braid" Load="Merge">
     <part Name="Render" DisplayName="tresse de singe {{Y|albinos}}"/>
-    <part Name="Description" Short="Coupe à l’arrière d’un lémuri sacré, les cheveux sont liés dans une tresse de prophète."/>
+    <part Name="Description" Short="Tondu sur le dos d’un lémur sacré, le poil est lacé en tresse de prophète."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Scarlet Shawl" Load="Merge">
     <part Name="Render" DisplayName="châle {{R|écarlate}}"/>
-    <part Name="Description" Short="Une drape d’épaule en soie a été coupée et teinte avec des insectes écrasés rasés à partir d’un chêne de la Tasse d’Iris."/>
+    <part Name="Description" Short="Un drapé d’épaules en soie a été coupé et teint d’insectes écrasés, raclés sur un chêne du Bol d’Iris."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Leather Cloak" Load="Merge">
     <part Name="Render" DisplayName="couverture en cuir"/>
-    <part Name="Description" Short="Une couverture de cuir de chèvre est tachée en cercle par les acides du temps."/>
+    <part Name="Description" Short="Un linceul de cuir de chèvre est taché de cercles par les acides du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Panther's Cloak" Load="Merge">
     <part Name="Render" DisplayName="couverture de la panthère"/>
-    <part Name="Description" Short="Il y a un éblouissement sur la peau coupée qui amène son piéton délimité à l’identité panthère."/>
+    <part Name="Description" Short="Il y a, sur la peau coupée, un éblouissement tacheté qui porte son marcheur borné à l’ipséité panthérine."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Issachari Banner" Load="Merge">
     <part Name="Render" DisplayName="bannière {{issachari|issachari}}"/>
-    <part Name="Description" Short="La couture en platine sur un champ de blanc salé ne fait reconnaître que les yeux des Issachari, qui sont formés par des mirages. La bannière a été cousue dans un col écarlate."/>
+    <part Name="Description" Short="Un point de platine sur champ blanc de sel ne se laisse reconnaître que des yeux des Issachari, exercés aux mirages. La bannière a été cousue à un col écarlate."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mechanical Wings" Load="Merge">
     <part Name="Render" DisplayName="ailes mécaniques"/>
-    <part Name="Description" Short="La force est poussée à travers des épines de bronze par une série improbable de mouvements de battements, après quoi les parasols s’ouvrent pour attraper le vent mercuriel."/>
+    <part Name="Description" Short="La force est poussée à travers des échines de bronze par une improbable série de battements, sur quoi des parasols s’ouvrent d’un coup pour attraper le vent mercuriel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Nylon Bodypack" Load="Merge">
@@ -1897,13 +1897,13 @@
   </object>
   <object Name="Witchwood Wreath" Load="Merge">
     <part Name="Render" DisplayName="couronne en {{W|bois de sorcière}}"/>
-    <part Name="Description" Short="Les branches de l’arbre de sorcellerie sont taillées et tordues en guirlande pour le hindsun."/>
+    <part Name="Description" Short="Des brindilles de l’arbre de sorcière sont pelées et tordues en guirlande pour le soleil du couchant."/>
     <part Name="Harvestable" HarvestVerb="décomposition"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wide-brimmed Hat" Load="Merge">
     <part Name="Render" DisplayName="chapeau à bord large"/>
-    <part Name="Description" Short="La couronne est écrasée par l’usure en cent plis en papier, et le bord est teinté par les signatures fractales de sueur et de sel."/>
+    <part Name="Description" Short="La calotte est écrasée par l’usure en cent plis de papier, et le bord est taché des signatures fractales de la sueur et du sel."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gentling Collar" Load="Merge">
@@ -1913,17 +1913,17 @@
   </object>
   <object Name="Leather Cap" Load="Merge">
     <part Name="Render" DisplayName="couvercle en cuir"/>
-    <part Name="Description" Short="Une enveloppe en cuir pour le crâne est cousue dans un style sans bordure pour ceux qui préfèrent s’intégrer dans des fissures plutôt que d’ombrer l’œil bijouté."/>
+    <part Name="Description" Short="Une enveloppe de cuir pour le crâne est cousue à la mode sans bord, pour qui aime mieux se glisser dans les fissures qu’ombrager l’œil de joyau."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Crimson Hood" Load="Merge">
     <part Name="Render" DisplayName="capuche {{r|rouge}}"/>
-    <part Name="Description" Short="Une dentelle rouge couronne le visage pour accentuer les joues éclairées par le soleil de la femme d’un vigneron."/>
+    <part Name="Description" Short="De la dentelle rouge enguirlande le visage, pour rehausser les joues égayées de soleil d’une femme de vigneron."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Knollworm Skull" Load="Merge">
     <part Name="Render" DisplayName="crâne de ver des tertres"/>
-    <part Name="Description" Short="Un bec horrible se penche sur la cavité cérébrale et ombrage le visage sous la lumière effrayante d’un soleil pâle et douloureux."/>
+    <part Name="Description" Short="Un bec hideux s’incline par-dessus la cavité du cerveau et ombrage le visage dans la lumière effrayante d’un soleil terne et endolori."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steel Helmet" Load="Merge">
@@ -2041,22 +2041,22 @@
   </object>
   <object Name="Issachari Sun Veil" Load="Merge">
     <part Name="Render" DisplayName="voile du {{r-R-W sequence|soleil}} {{issachari|issachari}}"/>
-    <part Name="Description" Short="Le tissu, teinté de la lumière du soleil, est plié pour s’ajuster parfaitement à la forme de la tête et du cou.&#10;"/>
+    <part Name="Description" Short="De l’étoffe à la teinte de la vision de sel, qui bannit le soleil, est pliée au plus juste sur la tête et le cou.&#10;"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Smiling Sun Mask" Load="Merge">
     <part Name="Render" DisplayName="masque du {{sun|soleil souriant}}"/>
-    <part Name="Description" Short="Le soleil brille sur la pierre de savon avec des joues élevées et fières d’ocre et de dents. L’ombre d’un toit de midi évoque une ligne d’arbres plus dense en vie folle que nulle part sur le plateau ou au nord de Moghra’yi."/>
+    <part Name="Description" Short="Le soleil rayonne sur la stéatite, les joues faites hautes et fières d’ocre et de dents. L’ombre d’une canopée de midi trahit une lisière plus drue de vie feuillue qu’aucune du plateau, ni nulle part au nord de Moghra’yi."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Frowning Moon Mask" Load="Merge">
     <part Name="Render" DisplayName="masque de la {{moon|lune}}"/>
-    <part Name="Description" Short="La lune grogne sur une jungle invisible, les cratères du front ombragés de cendres animales et dévorés à une crête naturelle par le souffle venimeux des dieux."/>
+    <part Name="Description" Short="La lune se renfrogne au-dessus d’une jungle invisible ; les cratères de son front, ombrés de cendre animale, sont rongés jusqu’à une ligne de crête naturelle par le souffle venimeux des dieux."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sun and Moon Mask" Load="Merge">
     <part Name="Render" DisplayName="masque du {{sun|soleil}} et de la {{moon|lune}}"/>
-    <part Name="Description" Short="Le feu chaud sur la pierre de savon se transforme en nuit humide à une fin de creux dessinée dans le sang. Le porteur du masque assume cela et toutes les dualités."/>
+    <part Name="Description" Short="Sur la stéatite, un feu ardent saigne dans la nuit humide, à la borne d’un crépuscule tracée dans le sang. Qui porte le masque endosse cette dualité, et toutes les dualités."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gentling Mask" Load="Merge">
@@ -2066,7 +2066,7 @@
   </object>
   <object Name="Goggles" Load="Merge">
     <part Name="Render" DisplayName="lunettes de soleil"/>
-    <part Name="Description" Short="Les anneaux en cuivre cromé et les couvertures en cuir sont coupés avec précision à partir d’un stencil de bricolage, mais la véritable signature est sur le verre : une dispersion de fractures de la taille d’une tache de la galette de sel élevée."/>
+    <part Name="Description" Short="Des anneaux de laiton chromé et des bandes de cuir sont découpés avec précision d’après le gabarit d’un bricoleur, mais la vraie signature est sur le verre : un semis de fractures menues comme des grains, laissées par les hautes bourrasques de sel."/>
     <xtagGrammar adjunctNoun="paire" gender="f"/>
   </object>
   <object Name="Mirrorshades" Load="Merge">
@@ -2160,12 +2160,12 @@
   </object>
   <object Name="Blood-stained neck-ring" Load="Merge">
     <part Name="Render" DisplayName="collier-anneau"/>
-    <part Name="Description" Short="Un tube de cuivre est une gorge improvisée, couverte de sang de vers et de rouille de mer."/>
+    <part Name="Description" Short="Un large tube de cuivre de canalisation fait office de gorgerin. Il est éclaboussé de motifs de sang de ver et de rouille de mer."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Compass Bracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelet de boussole"/>
-    <part Name="Description" Short="Une lentille en verre enchaîne une aiguille magnétisée et se trouve à l’intérieur d’une bracelette en cuir."/>
+    <part Name="Description" Short="Une lentille de verre encage une aiguille aimantée et loge dans un bracelet de cuir."/>
     <part Name="NavigationBonus" NameForStatus="Boussole"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2258,12 +2258,12 @@
   </object>
   <object Name="Boar-skin gloves" Load="Merge">
     <part Name="Render" DisplayName="gants de peau de sanglier"/>
-    <part Name="Description" Short="Des vêtements de main taillés dans les peaux des cochons du canyon et portés par les brasseurs pour protéger les briers de la tige."/>
+    <part Name="Description" Short="Une vêture de mains, taillée dans la peau des sangliers du bas canyon et portée par les coupeurs de brinestalk pour se garder des ronces de la tige."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Leather Gloves" Load="Merge">
     <part Name="Render" DisplayName="gants en cuir"/>
-    <part Name="Description" Short="Un canyonneur de la centenaire génération a coupé la peau de chèvre en forme de main osseuse qui a protégé leur mur d’atelier de chaux antique."/>
+    <part Name="Description" Short="Un natif des canyons, de la centième génération, tailla de la peau de chèvre d’après la forme d’une main d’os qui saillait du mur de son atelier, en chaux antique."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steel Gauntlets" Load="Merge">
@@ -2357,33 +2357,33 @@
   </object>
   <object Name="Leather Moccasins" Load="Merge">
     <part Name="Render" DisplayName="moccasins en cuir"/>
-    <part Name="Description" Short="Les vampires de cuir de sang de sanglier sont enchaînés par des petites fissures qui s’étincellent dans le quartz rayé par le vent."/>
+    <part Name="Description" Short="Les empeignes en cuir de sanglier sont éraflées de petites fissures où étincelle du quartz râpé par le vent."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sandals" Load="Merge">
     <part Name="Render" DisplayName="sandales"/>
-    <part Name="Description" Short="Une paire de chaussures à ceinture est fissurée sur les semelles en forme de sinus."/>
+    <part Name="Description" Short="Les semelles d’une paire de souliers à lanières sont craquelées selon les motifs sinusoïdaux de la marche sur gravier."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Croccasins" Load="Merge">
     <part Name="Render" DisplayName="{{crochide|crocassins}}"/>
-    <part Name="Description" Short="Les crochets sont disposés comme des piquets de pierre autour du tablier de la chaussure."/>
+    <part Name="Description" Short="Des scutelles sont rangées comme des piques de pierre autour du plateau de la chaussure. La lumière se réfléchit sur l’éclat de l’émail."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Leather Boots" Load="Merge">
     <part Name="Render" DisplayName="chaussures en cuir"/>
-    <part Name="Description" Short="Un fil d’or tiré des entrailles de calcul du sous-sol, laissait la peau de chaussures d’un sanglier mort."/>
+    <part Name="Description" Short="Un cordon de fil d’or, pêché dans les entrailles calculantes de la sous-terre, lace le cuir, taillé en chaussure, d’un sanglier mort."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Magnetized Boots" Load="Merge">
     <part Name="Render" DisplayName="bottes magnétisées"/>
-    <part Name="Description" Short="De la bouteille à la canne sous la chaussure enduite d’encre, une fine plaque de nickel magnétisé soude le porteur sur le plateau de fer."/>
+    <part Name="Description" Short="De la trépointe à la cambrure, sous la botte maculée d’encre, une mince plaque de nickel magnétisé soude de force son porteur au terreau de fer."/>
     <part Name="SaveModifier" NameForStatus="MagSoles"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Sandals of the River-Wives" Load="Merge">
     <part Name="Render" DisplayName="sandales des femmes de rivière"/>
-    <part Name="Description" Short="Une perle de canyon attache des bandes de sandales brodées dans les images syncrétiques des nymphes d’eau vive. Comme le flux du glacier lui-même, la vénération de Calypso s’est déplacée avec les mystaï vers le bas du nid de miel déchiré et à travers les fissures de schiste sous le mont des Oliviers. Là, il se fractura dans les mystères des épouses bien nommées, où le souvenir de l’eau douce devint plus facétique que sa surface lisse d’origine."/>
+    <part Name="Description" Short="Une perle de canyon attache des lanières de sandale brodées de l’imagerie syncrétique des nymphes d’eau vive. Comme le flux même du glacier, la vénération de Calypso descendit avec les mystes le rayon de miel disloqué, et s’insinua par les fissures du schiste sous le mont des oliviers. Là, elle se fractura dans les mystères des épouses aux maints noms, où la mémoire de l’eau douce se fit plus facettée que la surface lisse de son origine."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chain Boots" Load="Merge">
@@ -2497,7 +2497,7 @@
   </object>
   <object Name="Symbiotic Firefly" Load="Merge">
     <part Name="Render" DisplayName="{{W-y-y-y sequence|luciole symbiotique}}"/>
-    <part Name="Description" Short="Une boucle de lumière douce se déplace dans les modes de vie."/>
+    <part Name="Description" Short="Un grain de douce lumière fuse çà et là selon les motifs de la vie."/>
     <part Name="RulesDescription" Text="Émet de la lumière dans le rayon 4. Éteint définitivement lorsqu’il n’est pas équipé."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -2579,22 +2579,22 @@
   </object>
   <object Name="Wooden Buckler" Load="Merge">
     <part Name="Render" DisplayName="rondache en bois"/>
-    <part Name="Description" Short="Une roue de canne à épine coupée avec des scellings de clans de colline est fixée au bras par une corde en cuir."/>
+    <part Name="Description" Short="Une roue d’épine-de-chien, entaillée de sceaux des clans des collines, tient au bras par une sangle de cuir."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Iron Buckler" Load="Merge">
     <part Name="Render" DisplayName="bouclier en fer"/>
-    <part Name="Description" Short="Une joue rouge de fer extrait était martelée à une roue pour la défense des bras."/>
+    <part Name="Description" Short="Une joue rougissante de fer de mine fut martelée en roue pour la défense du bras."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Steel Buckler" Load="Merge">
     <part Name="Render" DisplayName="rondache en {{Y|acier}}"/>
-    <part Name="Description" Short="Une boucle en acier poli était coupée à partir d’une presse métallique renversée et montée avec une barre de retenue."/>
+    <part Name="Description" Short="Un anneau d’acier poli fut estampé dans une presse à métaux renversée et muni d’une barre de prise."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Steel Shield" Load="Merge">
     <part Name="Render" DisplayName="bouclier en {{Y|acier}}"/>
-    <part Name="Description" Short="Un cerf-volant en acier fait allusion aux hiéroglyphes de dents et d’éclat."/>
+    <part Name="Description" Short="Une amande d’acier arbore les hiéroglyphes de la dent et de la griffe."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Carbide Shield" Load="Merge">
@@ -2619,7 +2619,7 @@
   </object>
   <object Name="Clay Pot" Load="Merge">
     <part Name="Render" DisplayName="pot d’argile"/>
-    <part Name="Description" Short="Un pot de boue suédois, brûlé dans un four de marais, capture quelques poignées de la mer et les contient dans un monde de bulles."/>
+    <part Name="Description" Short="Un pot de terre, fait de la boue de la Svy et cuit dans un four des marais, capture quelques poignées de la mer de terre et les contient dans un monde-bulle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Tread Guard" Load="Merge">
@@ -2629,7 +2629,7 @@
   </object>
   <object Name="Stopsvaalinn" Load="Merge">
     <part Name="Render" DisplayName="{{R-r-K-y-Y sequence|Stopsvaalinn}}"/>
-    <part Name="Description" Short="Un gâteau en couche de rouille de grande envergure donne une dimension à l’ancien astagone à face plate. Son avant est peint avec l’étendard d’une maison archaïque - script runic blanc sur un champ de carême."/>
+    <part Name="Description" Short="Un mille-feuille de rouille de tous âges donne de l’épaisseur à l’antique astagone à face plate. L’avant est peint aux armoiries d’une maison archaïque -- écriture runique blanche sur champ cramoisi."/>
     <part Name="RulesDescription" Text="+1 Égo&#10;Vous pouvez activer cet objet pour faire apparaître un champ de force devant vous. Tant qu’il reste actif, les robots sont souvent incapables d’avancer dans votre direction."/>
     <part Name="TakenAccomplishment" Text="Vous avez récupéré l’égide perdue de la maison Yish, =this.refname=." Hagiograph="Rappelez-vous comment =name= a déchiré la légendaire égide =this.refname= des pattes d’un petit claquemâchoire et de la descendance des Saad de Yish." Gospel="À la bataille de =landmark.nearest|title=, =name= a combattu pour soumettre les claquemâchoires. =player.Subjective= a porté une boucle avec une telle =spice:commonPhrases.finesse.!random= qu’il est devenu connu pour toujours comme =this.refname=."/>
     <xtagGrammar Proper="true" gender="m"/>
@@ -2806,49 +2806,49 @@
     <part Name="Description" Short="La lumière se dégage de quatre pièces de coin opaline et d’un médaillon élevé situé au centre de l’ouflakse tessellaté."/>
   </object>
   <object Name="BaseRelicAxe1" Load="Merge">
-    <part Name="Description" Short="Le fer de cloche cérémonial est en forme de tranchant d’axe."/>
+    <part Name="Description" Short="Du fer de cloche cérémoniel est façonné en tranchant de hache."/>
   </object>
   <object Name="BaseRelicAxe2" Load="Merge">
-    <part Name="Description" Short="L’acier de la scie cérémonielle est en forme de tranchant d’axe."/>
+    <part Name="Description" Short="De l’acier de scorie cérémoniel est façonné en tranchant de hache."/>
   </object>
   <object Name="BaseRelicAxe2th" Load="Merge">
-    <part Name="Description" Short="L’acier de la scie cérémonielle est en forme de large tranchant d’axe."/>
+    <part Name="Description" Short="De l’acier de scorie cérémoniel est façonné en large tranchant de hache."/>
   </object>
   <object Name="BaseRelicDagger1" Load="Merge">
-    <part Name="Description" Short="Le fer de cloche cérémonial est en forme de point court."/>
+    <part Name="Description" Short="Du fer de cloche cérémoniel est façonné en pointe courte."/>
   </object>
   <object Name="BaseRelicDagger2" Load="Merge">
-    <part Name="Description" Short="L’acier de la scie cérémonielle est formé à un point court."/>
+    <part Name="Description" Short="De l’acier de scorie cérémoniel est façonné en pointe courte."/>
   </object>
   <object Name="BaseRelicLongsword1" Load="Merge">
-    <part Name="Description" Short="Le fer de cloche cérémonial est formé au bord d’une lame."/>
+    <part Name="Description" Short="Du fer de cloche cérémoniel est façonné en tranchant de lame."/>
   </object>
   <object Name="BaseRelicLongsword1th" Load="Merge">
-    <part Name="Description" Short="Le fer de cloche cérémonial est en forme de large tranchant."/>
+    <part Name="Description" Short="Du fer de cloche cérémoniel est façonné en large tranchant de lame."/>
   </object>
   <object Name="BaseRelicLongsword2" Load="Merge">
-    <part Name="Description" Short="L’acier de la scie cérémonielle est formé au bord d’une lame."/>
+    <part Name="Description" Short="De l’acier de scorie cérémoniel est façonné en tranchant de lame."/>
   </object>
   <object Name="BaseRelicLongsword2th" Load="Merge">
-    <part Name="Description" Short="L’acier de la scie cérémonielle est en forme de large tranchant."/>
+    <part Name="Description" Short="De l’acier de scorie cérémoniel est façonné en large tranchant de lame."/>
   </object>
   <object Name="BaseRelicCudgel1" Load="Merge">
-    <part Name="Description" Short="Le fer de cloche cérémonial est en forme de prisme hexagonal."/>
+    <part Name="Description" Short="Du fer de cloche cérémoniel est façonné en prisme hexagonal."/>
   </object>
   <object Name="BaseRelicCudgel1th" Load="Merge">
-    <part Name="Description" Short="Le fer de cloche cérémonial est en forme de prisme hexagonal large."/>
+    <part Name="Description" Short="Du fer de cloche cérémoniel est façonné en large prisme hexagonal."/>
   </object>
   <object Name="BaseRelicCudgel2" Load="Merge">
-    <part Name="Description" Short="L’acier cérémonial est en forme de prisme hexagonal."/>
+    <part Name="Description" Short="De l’acier de scorie cérémoniel est façonné en prisme hexagonal."/>
   </object>
   <object Name="BaseRelicCudgel2th" Load="Merge">
-    <part Name="Description" Short="L’acier cérémonial est en forme de prisme hexagonal large."/>
+    <part Name="Description" Short="De l’acier de scorie cérémoniel est façonné en large prisme hexagonal."/>
   </object>
   <object Name="BaseRelicRifle1" Load="Merge">
-    <part Name="Description" Short="L’acier cérémonial est en forme de baril à conduit lisse."/>
+    <part Name="Description" Short="De l’acier de scorie cérémoniel est façonné en canon à âme lisse."/>
   </object>
   <object Name="BaseRelicRifle2" Load="Merge">
-    <part Name="Description" Short="L’acier cérémonial est en forme de baril en spirale."/>
+    <part Name="Description" Short="De l’acier de scorie cérémoniel est façonné en canon spiralé."/>
   </object>
   <object Name="BaseRelicRifle3A" Load="Merge">
     <part Name="Description" Short="L’acier cérémonial est en forme de baril scié."/>
@@ -2857,7 +2857,7 @@
     <part Name="Description" Short="L’acier cérémonial est en forme de baril et sur le bord avec une précision hélicoïdale."/>
   </object>
   <object Name="BaseRelicPistol1" Load="Merge">
-    <part Name="Description" Short="Une roue chromée cérémonielle clique sur l’heure lunaire, et le médaillon de poignée brille dans la lignée des Delphins."/>
+    <part Name="Description" Short="Un barillet de chrome cérémoniel cliquette à l’heure lunaire, et le médaillon de la crosse brille d’un lignage delphien."/>
   </object>
   <object Name="BaseRelicPistol2" Load="Merge">
     <part Name="Description" Short="Des poignées acryliques noires sont bien coupées sur les côtés du logement de charge chrome cérémonial."/>
@@ -2869,72 +2869,72 @@
     <part Name="Description" Short="Des petits glyphes sont inscrits sur chaque face extérieure de la boîte à main."/>
   </object>
   <object Name="BaseTierBody1_AV" Load="Merge">
-    <part Name="Description" Short="Les poissons de perch nourris dans les silos d’un aquarium de secteur abandonné étaient capturés et dépouillés en bandes."/>
+    <part Name="Description" Short="Des perches, élevées dans les silos-aquariums d’un secteur déserté, furent prises au filet et écorchées en lanières. Ces lanières furent tannées au chrome, et l’on en cousit ce gilet."/>
   </object>
   <object Name="BaseTierBody1_DV" Load="Merge">
-    <part Name="Description" Short="Cette robe est tissée à partir d’une uuflax impérissable volée dans un jardin d’arc lors d’un conflit syndical entre la guilde des tisserands et les fabricants de fenêtres de haute stratée."/>
+    <part Name="Description" Short="Cette robe est tricotée d’un uuflax impérissable, volé dans un jardin d’arche lors d’un conflit syndical entre la guilde des tisserands et les fenêtriers des hautes strates."/>
   </object>
   <object Name="BaseTierHead1_AV" Load="Merge">
-    <part Name="Description" Short="Le crâne de cet animal, qui avait été arraché aux niveaux liminaux d’une tour de schiste, a été remis à un gravureur pour la décoration."/>
+    <part Name="Description" Short="Arraché aux étages liminaux d’une flèche renversée par le schiste, ce crâne d’animal fut confié à un graveur pour être orné."/>
   </object>
   <object Name="BaseTierHead1_DV" Load="Merge">
-    <part Name="Description" Short="Une feuille de uuflax impérissable a été arrachée des bobines d’éléphant du marché et cousue dans une casquette."/>
+    <part Name="Description" Short="Un drap d’uuflax impérissable fut arraché aux bobines éléphantesques du marché et cousu en coiffe."/>
   </object>
   <object Name="BaseTierFace1" Load="Merge">
     <part Name="Description" Short="Les masques ont conservé leur statut sacré dans la vie des Dévoreurs, même s’ils ont perdu la capacité de les coudre dans leur propre visage."/>
   </object>
   <object Name="BaseTierBack1" Load="Merge">
-    <part Name="Description" Short="Une feuille de uuflax impérissable a été arrachée des bobines d’éléphant du marché et cousue en talme."/>
+    <part Name="Description" Short="Un drap d’uuflax impérissable fut arraché aux bobines éléphantesques du marché et piqué en talma."/>
   </object>
   <object Name="BaseTierHands1_AV" Load="Merge">
-    <part Name="Description" Short="Le cuir de poisson perch était porté par les pêcheurs du sultanat antérieur, mais à l’époque de =spice.entity:name=, il était recherché par les gentilshommes. Cette paire est extrêmement bien faite."/>
+    <part Name="Description" Short="Aux premiers temps du sultanat, le cuir de perche était porté par les ouvriers du poisson ; mais au temps =spice.entity:name|de=, il était prisé des gens de qualité. Cette paire est d’une facture exquise."/>
   </object>
   <object Name="BaseTierArm1" Load="Merge">
     <part Name="Description" Short="Alors que les torches s’enflammaient en dessous, des arconautes courageux coulaient dans les profondeurs lumineuses pour récupérer des objets de valeur. Lorsque leurs cadavres furent découverts, le sable dans leurs poches avait été transformé en perles de verre. Plus tard, ces perles furent tissées en un bracelet."/>
   </object>
   <object Name="BaseTierFeet1" Load="Merge">
-    <part Name="Description" Short="Des bottes en cuir de poisson de Perch, de la meilleure qualité, volées dans la crypte d’un Dévoreur plus âgé ou faites par un cordwainer pour ressembler à elles."/>
+    <part Name="Description" Short="Des bottes en cuir de perche, de la meilleure facture. Elles furent soit volées dans la crypte d’un Dévoreur plus ancien, soit faites par un cordouanier pour en avoir l’air."/>
   </object>
   <object Name="BaseTierFloating1" Load="Merge">
     <part Name="Description" Short="Une pièce de Spindle, magnétisée par la chute sur terre, orbite autour de son gardien choisi."/>
   </object>
   <object Name="BaseTierShield1" Load="Merge">
     <part Name="Render" DisplayName="bouclier en fer"/>
-    <part Name="Description" Short="Loin des épidées des périodes plus anciennes, cette garde concave était simplement pliée et polie sur un tour municipal."/>
+    <part Name="Description" Short="Loin des égides altières des époques antérieures, cette garde concave fut simplement cintrée et polie sur un tour municipal."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseTierBody2_AV" Load="Merge">
-    <part Name="Description" Short="Les flocons de chrome tombaient comme de la peau de la brebis cassée dans la mer des déchets. Ils étaient recueillis par des pêcheurs et échangés avec la chaîne de soie."/>
+    <part Name="Description" Short="Des écailles de chrome tombèrent, comme des squames, de beffrois brisés dans la mer de déchets. Des pêcheurs de minerai les ramassèrent à l’écope et les troquèrent en remontant la chaîne de soie. Cette chemise est faite de ces écailles, tordues en anneaux."/>
   </object>
   <object Name="BaseTierBody2_DV" Load="Merge">
-    <part Name="Description" Short="Les Dévoreurs ont modifié leurs gènes pour faire pousser des poils en filament urinaire. Plus tard, une fois que cette technologie avait disparu, des voleurs de tombes les ont coupés des crânes cadavéreux. À l’époque de =spice.entity:name=, on les appelait de la finerie. Ce gilet était tissé de cette matière."/>
+    <part Name="Description" Short="Les Dévoreurs de la première période modifièrent leurs gènes pour se faire pousser des cheveux d’ur-filament. Plus tard, une fois cette technologie perdue, des pilleurs de tombes les tondirent sur leurs crânes cadavéreux. Au temps =spice.entity:name|de=, on nommait cela parure. Ce gilet fut tricoté de cette matière."/>
   </object>
   <object Name="BaseTierHead2_AV" Load="Merge">
-    <part Name="Description" Short="Les premiers Dévoreurs avaient agrandi leurs crânes pour des raisons cosmétiques. À l’époque de =spice.entity:name=, les habitants du minaret les portaient comme casques. Ce dernier est extrêmement décoré."/>
+    <part Name="Description" Short="Les premiers Dévoreurs s’étaient fait agrandir le crâne pour des raisons cosmétiques. Au temps =spice.entity:name|de=, les habitants des hauts minarets se mirent à porter ces crânes en guise de heaumes. Celui-ci est orné de façon exquise."/>
   </object>
   <object Name="BaseTierHead2_DV" Load="Merge">
-    <part Name="Description" Short="Les Dévoreurs ont modifié leurs gènes pour faire pousser des poils en filament urinaire. Plus tard, une fois que cette technologie avait disparu, des voleurs de tombes les ont coupés des crânes cadavéreux. À l’époque de =spice.entity:name=, on les appelait de la finerie. Ce chapeau était tissé de cette matière."/>
+    <part Name="Description" Short="Les Dévoreurs de la première période modifièrent leurs gènes pour se faire pousser des cheveux d’ur-filament. Plus tard, une fois cette technologie perdue, des pilleurs de tombes les tondirent sur leurs crânes cadavéreux. Au temps =spice.entity:name|de=, on nommait cela parure. Ce chapeau fut tricoté de cette matière."/>
   </object>
   <object Name="BaseTierFace2" Load="Merge">
     <part Name="Description" Short="Les masques ont conservé leur statut sacré dans la vie des Dévoreurs, même s’ils ont perdu la capacité de les coudre dans leur propre visage."/>
   </object>
   <object Name="BaseTierBack2" Load="Merge">
-    <part Name="Description" Short="Ce manteau était tissé de fils de poils en filament d’ur volés des tombes des premiers Dévoreurs."/>
+    <part Name="Description" Short="Cette cape fut tricotée de mèches de cheveux d’ur-filament, volées dans les tombes des premiers Dévoreurs."/>
   </object>
   <object Name="BaseTierHands2_AV" Load="Merge">
-    <part Name="Description" Short="Le cuir de poisson perch était porté par les pêcheurs du sultanat antérieur, mais à l’époque de =spice.entity:name=, il était recherché par les gentilshommes. Cette paire est extrêmement bien faite."/>
+    <part Name="Description" Short="Aux premiers temps du sultanat, le cuir de perche était porté par les ouvriers du poisson ; mais au temps =spice.entity:name|de=, il était prisé des gens de qualité. Cette paire est d’une facture exquise."/>
   </object>
   <object Name="BaseTierArm2" Load="Merge">
-    <part Name="Description" Short="Alors que les torches s’enflammaient en dessous, des arconautes courageux coulaient dans les profondeurs lumineuses pour récupérer des objets de valeur. Lorsque leurs cadavres furent découverts, le sable dans leurs poches avait été transformé en perles de verre. Plus tard, ces perles furent tissées en un bracelet."/>
+    <part Name="Description" Short="Tandis que les incendies des clochers faisaient rage en contrebas, de braves arconautes s’enfoncèrent dans les profondeurs rougeoyantes pour en rapporter des objets de valeur. Quand on trouva leurs cadavres, le sable de leurs poches s’était soufflé en perles de verre. Quelque temps après, ces perles furent enfilées en bracelet."/>
   </object>
   <object Name="BaseTierFeet2" Load="Merge">
-    <part Name="Description" Short="Des bottes en cuir de poisson de Perch, de la meilleure qualité, volées dans la crypte d’un Dévoreur plus âgé ou faites par un cordwainer pour ressembler à elles."/>
+    <part Name="Description" Short="Des bottes en cuir de perche, de la meilleure facture. Elles furent soit volées dans la crypte d’un Dévoreur plus ancien, soit faites par un cordouanier pour en avoir l’air."/>
   </object>
   <object Name="BaseTierFloating2" Load="Merge">
-    <part Name="Description" Short="Une pièce de Spindle, magnétisée par la chute sur terre, orbite autour de son gardien choisi."/>
+    <part Name="Description" Short="Un éclat de Spindle, magnétisé par sa chute sur terre, orbite autour du gardien qu’il s’est choisi."/>
   </object>
   <object Name="BaseTierShield2" Load="Merge">
-    <part Name="Description" Short="Loin des épidées des périodes plus anciennes, cette garde concave était simplement pliée et polie sur un tour municipal."/>
+    <part Name="Description" Short="Loin des égides altières des époques antérieures, cette garde concave fut simplement cintrée et polie sur un tour municipal."/>
   </object>
   <object Name="BaseTierBody3_AV" Load="Merge">
     <part Name="Description" Short="Quand ils étaient actifs, les fours de cristacier projetaient de la boue dans une ceinture de collines qui enserrait l’ancienne arcologie. À l’époque de =spice.entity:name=, la boue fut extraite et moulée en une réplique en verre d’un hauberk en cristacier."/>
@@ -3085,7 +3085,7 @@
   </object>
   <object Name="Albino Ape Pelt" Load="Merge">
     <part Name="Render" DisplayName="{{Y|peau de singe albinos}}"/>
-    <part Name="Description" Short="Un trapézoïde blanc de fourrure de singe fine, apprécié pour sa beauté et sa chaleur."/>
+    <part Name="Description" Short="Un trapèze de fine fourrure de singe, blanc comme neige, prisé pour sa beauté et sa chaleur."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ogre Ape Pelt" Load="Merge">
@@ -3095,7 +3095,7 @@
   </object>
   <object Name="EyelessCrabShell" Load="Merge">
     <part Name="Render" DisplayName="{{Y|coquille de crabe sans yeux}}"/>
-    <part Name="Description" Short="La carapace perlière tourne autour d’un épingle et peut être utilisée pour détourner les coups de main."/>
+    <part Name="Description" Short="La carapace nacrée s’arrondit autour d’un éperon de main et peut servir à dévier les coups au corps à corps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SalthopperMandible" Load="Merge">
@@ -3107,45 +3107,45 @@
     <part Name="Description" Short="Un cadavre."/>
   </object>
   <object Name="Animal Corpse" Load="Merge">
-    <part Name="Description" Short="Une masse de poils mouillés et de chair pourrie met un peu d’altitude au sol."/>
+    <part Name="Description" Short="Un monticule de poils mouillés et de chair en putréfaction donne un peu de relief au sol."/>
     <part Name="Food" Message="La viande est dure."/>
   </object>
   <object Name="Small Animal Corpse" Load="Merge">
-    <part Name="Description" Short="Une petite masse de poils mouillés et de chair pourrie met un bosseau dans le sol."/>
+    <part Name="Description" Short="Un petit monticule de poils mouillés et de chair en putréfaction fait une bosse dans le sol."/>
     <part Name="Food" Message="La viande est dure."/>
   </object>
   <object Name="Humanoid Corpse" Load="Merge">
-    <part Name="Description" Short="Une masse de poils mouillés et de chair pourrie met un peu d’altitude au sol."/>
+    <part Name="Description" Short="Un monticule de poils mouillés et de chair en putréfaction donne un peu de relief au sol."/>
     <part Name="Food" Message="La viande est dure."/>
   </object>
   <object Name="Arthropod Corpse" Load="Merge">
-    <part Name="Description" Short="Son torse est en bas et fait germer un bouquet de jambes cramponnées."/>
+    <part Name="Description" Short="Son torse est sens dessus dessous et fait germer un bouquet de pattes chiffonnées."/>
     <part Name="Food" Message="En se croisant dans l’exosquelette, on trouve une viande douce qui se dissout sur la langue."/>
   </object>
   <object Name="Crab Corpse" Load="Merge">
-    <part Name="Description" Short="Son torse est en bas et fait germer un bouquet de jambes cramponnées."/>
+    <part Name="Description" Short="Son torse à carapace est sens dessus dessous et fait germer un bouquet de pattes chiffonnées."/>
   </object>
   <object Name="Winged Arthropod Corpse" Load="Merge">
-    <part Name="Description" Short="Son torse est retourné et sprout une bouquet de jambes froissées. L’ensemble est enveloppé d’une fine couverture d’ailes."/>
+    <part Name="Description" Short="Son torse est sens dessus dessous et fait germer un bouquet de pattes chiffonnées. Le tout est enveloppé d’un linceul d’ailes vaporeuses."/>
   </object>
   <object Name="Scaled Reptile Corpse" Load="Merge">
-    <part Name="Description" Short="Les écailles cassées sont disposées en tesselation plate."/>
+    <part Name="Description" Short="Des écailles brisées gisent en tessellation plate."/>
     <part Name="Food" Message="Mâcher à travers ses écailles est comme mordre une pierre. La viande est maigre mais nourrissante."/>
   </object>
   <object Name="Fish Corpse" Load="Merge">
-    <part Name="Description" Short="Les écailles humides sont disposées en tesselation plate."/>
+    <part Name="Description" Short="Des écailles mouillées gisent en tessellation plate."/>
     <part Name="Food" Message="La viande douce glisse des os de pin."/>
   </object>
   <object Name="Frog Corpse" Load="Merge">
-    <part Name="Description" Short="Les pieds écartés et les jambes fissurées sont cachés sous un corps aplati."/>
+    <part Name="Description" Short="Des pieds écartés et des pattes brisées sont repliés sous un corps aplati."/>
     <part Name="Food" Message="La viande est tendre."/>
   </object>
   <object Name="Worm Corpse" Load="Merge">
-    <part Name="Description" Short="Des bagues de corps de ver sont dégonflées et immobiles. Des petites poils frottent la terre."/>
+    <part Name="Description" Short="Des anneaux spongieux de corps de ver gisent, dégonflés et immobiles. De petites soies raclent la terre."/>
     <part Name="Food" Message="Il mâche et mâche."/>
   </object>
   <object Name="Snail Corpse" Load="Merge">
-    <part Name="Description" Short="Une coquille vide est brisée à travers sa spirale et teintée de mucus séché."/>
+    <part Name="Description" Short="Une coquille vide gît, fendue en travers de sa spirale et teintée de mucus séché."/>
     <part Name="Food" Message="Vous écrasez la coquille en morceaux et votre bouche se remplira de mucus chaud."/>
   </object>
   <object Name="Robot Corpse" Load="Merge">
@@ -3218,12 +3218,12 @@
   <object Name="ExileCorpse" Load="Merge">
     <part Name="Render" DisplayName="{{Y|restes humains}}"/>
     <part Name="Food" Message="Il a un goût mouillé et morose."/>
-    <part Name="Description" Short="Des ossements humains adultes sont sortis d’une piscine de résine de corail, dont les restes ont semé un jardin de champignons d’autres mondes."/>
+    <part Name="Description" Short="D’une mare de résine de corail dépassent les os non blanchis d’un humain adulte. Ses restes ont ensemencé un bosquet de champignons d’un autre monde."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="JoppaCorpse" Load="Merge">
     <part Name="Render" DisplayName="{{Y|restes humains}}"/>
-    <part Name="Description" Short="Les os non blanchis d’un adulte humain sortent d’une poche de brinestalk."/>
+    <part Name="Description" Short="D’un taillis de brinestalk dépassent les os non blanchis d’un humain adulte."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CaverCorpse" Load="Merge">
@@ -3234,7 +3234,7 @@
   <object Name="SkrefCorpse" Load="Merge">
     <part Name="Render" DisplayName="restes épais"/>
     <part Name="Food" Message="Le pancake de viande est tendre."/>
-    <part Name="Description" Short="Ce sont les restes d’un vaillant humanoïde."/>
+    <part Name="Description" Short="Ce sont là, semble-t-il, les restes aplatis de quelque humanoïde plein de vaine gloire."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseCyberneticsEquipment" Load="Merge">
@@ -3906,7 +3906,7 @@
   </object>
   <object Name="Chem Cell" Load="Merge">
     <part Name="Render" DisplayName="{{c|cellule chimique}}"/>
-    <part Name="Description" Short="À l’intérieur du petit fût, le sel liquide transfère des ions à la cathode et produit une étincelle."/>
+    <part Name="Description" Short="Dans le petit fût, du sel liquide transfère des ions à la cathode et produit de l’étincelle."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fidget Cell" Load="Merge">
@@ -3917,7 +3917,7 @@
   </object>
   <object Name="Solar Cell" Load="Merge">
     <part Name="Render" DisplayName="{{c|cellule}} {{W|solaire}}"/>
-    <part Name="Description" Short="Le cube photovoltaïque cuit avec la chaleur du Soleil de la Salée et le stocke sous forme de jus accéléré."/>
+    <part Name="Description" Short="Le cube photovoltaïque cuit à la chaleur du Soleil de sel au zénith et l’emmagasine en jus avivé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Nuclear Cell" Load="Merge">
@@ -4160,7 +4160,7 @@
   </object>
   <object Name="Nanopneumatic Jackhammer" Load="Merge">
     <part Name="Render" DisplayName="marteau à jet de canon"/>
-    <part Name="Description" Short="Un tube pneumatique est conduit sous une pince à cliquet et à travers une tête de forage géante. Des poches d’air crenélées permettent l’absorption vibratoire pour créer une cascade de pression, tandis que des ceintures stabilisatrices protègent les points de contact du porteur contre un mouvement inadapté."/>
+    <part Name="Description" Short="Un tube pneumatique passe sous un cliquet et traverse une tête de forage géante. Des poches d’air crénulées permettent une absorption vibratoire qui crée une cascade de pression, tandis que des sangles dorsales stabilisatrices protègent d’un ballottement périlleux les points de contact de qui le manie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Hoversled" Load="Merge">
@@ -4195,7 +4195,7 @@
   </object>
   <object Name="Droid Scrambler" Load="Merge">
     <part Name="Render" DisplayName="{{Y|brouilleur de droïdes}}"/>
-    <part Name="Description" Short="Un discoïde émetteur émet des sons staccato pour créer des interférences sur les bandes de fréquences à courte portée."/>
+    <part Name="Description" Short="Un discoïde émetteur égrène en bips un bruit staccato qui crée des interférences sur les bandes de fréquences à courte portée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseRecoiler" Load="Merge">
@@ -4249,17 +4249,17 @@
   </object>
   <object Name="Spraybottle" Load="Merge">
     <part Name="Render" DisplayName="bouteille à pulvérisation"/>
-    <part Name="Description" Short="Un bricoleur a fabriqué un tube de siphon et pressurisé la buse pour pulvériser le liquide qu’ils ne voulaient pas verser."/>
+    <part Name="Description" Short="Quelque bricoleur a concocté un tube à siphon et une buse sous pression, pour pulvériser du liquide qu’il ne voulait pas verser."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fixit Spray" Load="Merge">
     <part Name="Render" DisplayName="mousse à pulvériser"/>
-    <part Name="Description" Short="Un aérosol peut être soufflé plein de mousse de caulk."/>
+    <part Name="Description" Short="Une bombe aérosol, soufflée pleine de mastic moussifiant."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Desalination Pellet" Load="Merge">
     <part Name="Render" DisplayName="pellet de dessalination"/>
-    <part Name="Description" Short="Une tige blanche de grille de riz absorbe le sel des volumes liquides. L’initiale « H » est gravée sur sa face."/>
+    <part Name="Description" Short="Un cachet d’un blanc crayeux, en treillis de riz, suce le sel des volumes liquides. La lettre « H » est gravée sur sa face."/>
     <part Name="DesalinationPellet" Message="=subject.T= =verb:grésiller= pendant plusieurs secondes." DestroyMessage="=subject.T= =verb:grésiller= pendant plusieurs secondes, puis =verb:s’évaporer=." ConvertMessage="=object.T= =object.verb:réagir= étrangement avec =subject.t= et =object.verb:convertir= =pronouns.objective= à =volume.drams.of.liquid|strip=."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -4284,7 +4284,7 @@
   </object>
   <object Name="Bronze Ingot" Load="Merge">
     <part Name="Render" DisplayName="{{w|lingot de bronze}}"/>
-    <part Name="Description" Short="Un bloc lourd et taperé a été façonné à partir de la soupe à deux couleurs de cuivre liquide et d’étain."/>
+    <part Name="Description" Short="Un bloc pesant et effilé fut moulé dans la soupe bicolore du cuivre et de l’étain liquides."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Grave Goods" Load="Merge">
@@ -4294,7 +4294,7 @@
   </object>
   <object Name="Copper Nugget" Load="Merge">
     <part Name="Render" DisplayName="{{w|pépite de cuivre}}"/>
-    <part Name="Description" Short="Un tas de métal brassé s’est effondré de sa roche hôte."/>
+    <part Name="Description" Short="Un amas de métal aux tons de laiton fut roulé hors de sa roche mère."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Silver Nugget" Load="Merge">
@@ -4318,7 +4318,7 @@
   </object>
   <object Name="Rough Topaz" Load="Merge">
     <part Name="Render" DisplayName="pierre précieuse brute en {{W|topaze}}"/>
-    <part Name="Description" Short="Des milliers de rayons du soleil sont refractés par le prisme d’une petite pierre."/>
+    <part Name="Description" Short="Mille rayons de soleil se réfractent à travers le prisme d’une petite pierre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Rough Jasper" Load="Merge">
@@ -4352,12 +4352,12 @@
   </object>
   <object Name="Polished Agate" Load="Merge">
     <part Name="Render" DisplayName="pierre précieuse lisse en {{K|agate}}"/>
-    <part Name="Description" Short="Les ombres de minuscules nébuleuses sont écrasées dans les contours d’une petite pierre. Tous ses bords rugueux ont été polis pour briller."/>
+    <part Name="Description" Short="Les ombres de minuscules nébuleuses sont écrasées dans les contours d’une petite pierre. Toutes ses arêtes brutes ont été polies jusqu’à briller."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Polished Topaz" Load="Merge">
     <part Name="Render" DisplayName="pierre précieuse lisse en {{W|topaze}}"/>
-    <part Name="Description" Short="Des milliers de rayons du soleil sont réfractés par le prisme d’une petite pierre. Tous ses bords rugueux ont été polis pour briller."/>
+    <part Name="Description" Short="Mille rayons de soleil se réfractent à travers le prisme d’une petite pierre. Toutes ses arêtes brutes ont été polies jusqu’à briller."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Polished Jasper" Load="Merge">
@@ -4386,7 +4386,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Random Figurine" Load="Merge">
-    <part Name="Description" Short="Cette figurine a été réalisée à partir de =material= dépeint de manière complexe =creature.a.name:withTitles|strip= :&#10;&#10;=creature.description.very.short="/>
+    <part Name="Description" Short="Cette figurine, ouvragée dans =material=, dépeint avec minutie =creature.a.name:withTitles|strip= :&#10;&#10;=creature.description.very.short="/>
   </object>
   <object Name="Random Copper Figurine" Load="Merge">
     <part Name="Render" DisplayName="figurine en {{w|cuivre}} de {{|=creature.name|strip=}}"/>
@@ -4438,31 +4438,31 @@
   </object>
   <object Name="BoxOfCrayons" Load="Merge">
     <part Name="Render" DisplayName="{{w|boîte de {{R-W-G-B-M-C-Y sequence|crayons}}}}"/>
-    <part Name="Description" Short="La cire des ruches d’Odrum est mélangée à du colorant et moulée en forme de styli. Ensemble dans la boîte, ils goûtent l’iridescence du monde et offrent les outils pour l’élargir."/>
+    <part Name="Description" Short="De la cire des ruches d’Odrum est mêlée de teinture et moulée en forme de stylets. Ensemble dans la boîte, ils échantillonnent l’iridescence du monde et offrent les outils pour l’étendre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Salt Mill" Load="Merge">
     <part Name="Render" DisplayName="moulin à sel"/>
-    <part Name="Description" Short="Le bois d’olivier taillé et taché contient les dents d’acier qui broient les irrégularités du sel de cuisson."/>
+    <part Name="Description" Short="Du bois d’olivier sculpté et teint abrite les dents d’acier qui broient les irrégularités du sel de cuisine."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Spiral Iron" Load="Merge">
     <part Name="Render" DisplayName="fer à ciseaux"/>
-    <part Name="Description" Short="Une pince de métal chaude oblige les poils brûlés à se déplacer sur les courbes de la tour."/>
+    <part Name="Description" Short="Une pince de métal chaud contraint les cheveux brûlants aux courbes tournoyantes du gyre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bubble Level" Load="Merge">
     <part Name="Render" DisplayName="niveau de la bulle"/>
-    <part Name="Description" Short="Une vitre de cristal coupe le bord droit et met une bulle grasse au centre de la vue."/>
+    <part Name="Description" Short="Une vitre torique de cristal coupe la règle en deux et place une bulle grasse au centre du regard."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FoldingChair" Load="Merge">
     <part Name="Render" DisplayName="{{c|chaise pliante en métal}}"/>
-    <part Name="Description" Short="Les tubes d’usage connu sont appliqués aux joints soudés et soutiennent une planche pour s’asseoir."/>
+    <part Name="Description" Short="Des tubes à l’usage connu s’écartent à des joints soudés et portent une planche où s’asseoir."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PlasticTree" Load="Merge">
-    <part Name="Description" Short="Les feuilles sont déployées dans une imitation de vie. Elle semble dure et grasse de près, mais quand on s’éloigne, ses bords brûlent en douceur et remplissent la fonction d’arbre."/>
+    <part Name="Description" Short="Des frondes s’étalent en une imitation cireuse de la vie. De près, il paraît dur et gras, mais à mesure que vous reculez, ses bords se consument en douceur et il remplit la fonction d’arbre."/>
     <part Name="Render" DisplayName="arbre en plastique"/>
     <xtagGrammar gender="m"/>
   </object>
