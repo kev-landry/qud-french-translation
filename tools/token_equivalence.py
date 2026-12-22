@@ -7,6 +7,7 @@ are equivalent when their canonical forms are equal:
   =subject.Does:miss=          =subject.Does:*=
   =subject.Does:vous manquer=  =subject.Does:*=
   =subject.its:f=              =subject.its=
+  =subject.the.name's:tête=    =subject.the.name's=
 
 token_difference() compares whole texts and also accepts the additions and
 substitutions of that file, which need both sides.
@@ -32,6 +33,12 @@ def load_rules(path=RULES_FILE):
         "possessive_keys": [key.split(".") for key in data["possessive_forms"]["keys"]],
         "possessive_forms": set(data["possessive_forms"]["forms"]),
         "demonstratives": [key.split(".") for key in data["demonstratives"]],
+        "genitives": [key.split(".") for key in data["genitives"]],
+        # |of#object, |Of#subject:withTitles: the post-processor, its parameters and its possessor.
+        "possessor": re.compile(r"\|[%s%s]%s(?::[^:#|=]*)*#([^:#|=]+)(?::[^:#|=]*)*(?=[|=])"
+                                % (data["possessor_postprocessor"][0].lower(), data["possessor_postprocessor"][0].upper(),
+                                   re.escape(data["possessor_postprocessor"][1:]))),
+        "possessive_postprocessors": {"|" + key for key in data["possessive_postprocessors"]},
         "french_only": [key.split(".") for key in data["french_only"]],
         "optional_second": [key.split(".") for key in data["optional_second"]],
         "free_postprocessors": {"|" + key for key in data["free_postprocessors"]},
@@ -117,21 +124,50 @@ def canonical(token, rules):
         nouns = [index for index in own if segments[index][1:] not in rules["flags"]]
         if len(nouns) == 1:
             del segments[nouns[0]]
+    elif _matches(name, rules["genitives"]):
+        # The thing possessed, then its colour.
+        things = [index for index in own if segments[index][1:] not in rules["flags"]]
+        if len(things) <= 2:
+            for index in reversed(things):
+                del segments[index]
     for index in range(1, len(segments)):
         if segments[index][0] == ":" and segments[index - 1] in rules["free_postprocessors"]:
             segments[index] = ":*"
     return "=" + name + "".join(segments) + "="
 
 
-def token_difference(source, target, rules, gestures=()):
+def without_possessors(token, rules):
+    """A token of a translation without |of#possessor, and the possessors it named."""
+    possessors = [match.group(1) for match in rules["possessor"].finditer(token)]
+    return (rules["possessor"].sub("", token), possessors) if possessors else (token, [])
+
+
+def token_difference(source, target, rules, gestures=(), possessors=()):
     """Tokens missing from a translation and tokens it adds, as two sorted lists.
 
     Both arguments are lists of canonical tokens. The additions, omissions and
     substitutions that token-equivalences.json allows are not reported. gestures lists
     the tokens of the source that are written in a gesture (*shakes his head*).
+    possessors lists the possessors that the translation names with |of: each stands
+    for one possessive token of the source.
     """
     missing = Counter(source) - Counter(target)
     extra = Counter(target) - Counter(source)
+    # |of#object stands for the possessive of "object", whatever its form. What
+    # followed that possessive (|colorSafe) may follow the token that takes its place.
+    for possessor in possessors:
+        named = next((token for token in missing.elements() if _is_possessive_of(token, possessor, rules)), None)
+        if named is None:
+            continue
+        missing[named] -= 1
+        tail = "".join(segment for segment in _split(named)[1] if segment[0] == "|"
+                       and segment not in rules["possessive_postprocessors"])
+        if tail:
+            carried = next((token for token in extra.elements()
+                            if token.endswith(tail + "=") and missing[token[:-len(tail) - 1] + "="] > 0), None)
+            if carried is not None:
+                extra[carried] -= 1
+                missing[carried[:-len(tail) - 1] + "="] -= 1
     for token in list(missing.elements()):
         for pattern, french in rules["substitutions"]:
             match = pattern.fullmatch(token)
@@ -143,6 +179,20 @@ def token_difference(source, target, rules, gestures=()):
     lost = [token for token in missing.elements() if not _is_listed(token, rules["droppable"])]
     kept = [token for token in extra.elements() if not _is_listed(token, rules["addable"])]
     return sorted(lost), sorted(kept)
+
+
+def _subject(token):
+    """What a token speaks of: "part" for =part.ordinalName=, "quillsName" for =quillsName=."""
+    parts = _split(token)
+    return parts[0].split(".")[0] if parts else None
+
+
+def _is_possessive_of(token, possessor, rules):
+    """True for =object.the.name's:withTitles= and for =name|'s=, when the possessor is "object" or "name"."""
+    if _subject(token) != possessor:
+        return False
+    return _is_listed(token, rules["genitives"]) \
+        or any(segment in rules["possessive_postprocessors"] for segment in _split(token)[1])
 
 
 def _is_listed(token, keys):

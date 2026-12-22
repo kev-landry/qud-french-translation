@@ -6,7 +6,7 @@
 # Subjects: fouilleur (masculine), hache ("hache à main", feminine, aspirated h),
 # automate (masculine, elides), fouilleurs (plural), Mehmet and Iseppa (proper names, he and
 # she), joueur (the player, "vous"). A subject in double quotes is a bare text.
-# Arguments: a number, or a possessed object: dague (feminine), épée (feminine, elides),
+# Arguments: a number, the possessor of |of#possessor, or a possessed object: dague (feminine), épée (feminine, elides),
 # gants (plural).
 #
 # The test knows the token forms used below and refuses any other: a new form needs
@@ -83,6 +83,24 @@ Texte choisi selon le sujet (pluriel d’abord)	=subject.ifPlural:ils n’ont ri
 Nom ou groupe de mots mis au pluriel	=value|pluralize=	"hache à main en acier"		haches à main en acier
 Nom ou groupe de mots mis au pluriel	=value|pluralize=	"cristal hexagonal"		cristaux hexagonaux
 Nom ou groupe de mots mis au pluriel	=value|pluralize=	"lance-flammes"		lance-flammes
+Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.the.name's:tête=	fouilleur		la tête du fouilleur
+Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.the.name's:tête=	joueur		votre tête
+Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.The.name's:esprit=	Mehmet		L’esprit de Mehmet
+Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.the.name's:esprit=	automate		l’esprit de l’automate
+Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.the.name's:blessures=	fouilleurs		les blessures des fouilleurs
+Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.The.name's:blessures=	joueur		Vos blessures
+Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.the.name's:withTitles:défense mentale=	Iseppa		la défense mentale d’Iseppa
+Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.the.name's:cendre étouffante:W=	hache		la {{W|cendre étouffante}} de la hache à main
+Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=part.ordinalName|of#possessor=	"bras gauche"	fouilleur	le bras gauche du fouilleur
+Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=part.ordinalName|of#possessor=	"bras gauche"	joueur	votre bras gauche
+Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=part.ordinalName|Of#possessor=	"mains"	Iseppa	Les mains d’Iseppa
+Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=part.ordinalName|Of#possessor=	"mains"	joueur	Vos mains
+Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"la hache à main"	fouilleurs	la hache à main des fouilleurs
+Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"la hache à main"	joueur	votre hache à main
+Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"l’épée"	joueur	votre épée
+Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"les gants"	Mehmet	les gants de Mehmet
+Possesseur après un nom, dans un texte toujours à la troisième personne	=subject.t's|de=	Mehmet		de Mehmet
+Possesseur après un nom, dans un texte toujours à la troisième personne	=subject.t's|de=	fouilleur		du fouilleur
 Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleur	dague	sa dague
 Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleur	épée	son épée
 Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleur	gants	ses gants

@@ -22,6 +22,15 @@
     "demonstratives: this and that may take one parameter that the source does not have,",
     "the noun that follows and with which they agree (=object.this:arme=).",
     "",
+    "genitives: the possessive of a name (=subject.the.name's=) may take the thing",
+    "possessed, which French writes before the possessor, with its colour or not",
+    "(=subject.the.name's:tête=, =origin.the.name's:cendre étouffante:W=). When another",
+    "token writes that thing, it takes the possessor with the French post-processor of",
+    "possessor_postprocessor (=part.ordinalName|of#object=, =limb.ordinalName|Of#subject:withTitles=),",
+    "and the possessive of that possessor is left out of the translation: a token of",
+    "genitives, or a text followed by one of possessive_postprocessors (=name|'s=). The",
+    "post-processors of the possessive that is left out go to the token that takes its place.",
+    "",
     "french_only: tokens that only exist in French and may be added to a translation.",
     "",
     "addable: tokens of the game that a translation may add where the English has none",
@@ -66,7 +75,7 @@
     "afterpronoun", "adverb", "avoidPronoun",
     "withTitles", "long", "single", "asIfKnown", "notAsPossessed",
     "includeAdjunctNoun", "withIndefiniteArticle", "direct",
-    "pluralStack"
+    "pluralStack", "asPossessed", "noConfusion"
   ],
   "possessive_forms": {
     "keys": ["its", "their", "possessive", "possessiveAdjective"],
@@ -76,6 +85,9 @@
     "this", "that", "indicativeProximal", "indicativeDistal",
     "this.them", "this.they", "that.them", "that.they"
   ],
+  "genitives": ["name's", "t's", "basename's", "refname's", "an's"],
+  "possessor_postprocessor": "of",
+  "possessive_postprocessors": ["'s", "possessive", "makePossessive"],
   "french_only": ["agree"],
   "addable": ["ifPlural", "isPlural", "ifplural", "isplural", "ifplayerplural", "formalAddressTerm"],
   "droppable": ["reflexive"],

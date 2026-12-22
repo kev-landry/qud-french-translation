@@ -55,8 +55,13 @@ namespace LanguagesOfQudFrench.Tests
         private static readonly HashSet<string> Capitalized = new HashSet<string>
         {
             "the.name", "t", "a.name", "does", "doesly", "it.does", "itis", "ithas", "agree", "cardinal.things", "its", "its.item",
-            "this",
+            "this", "the.name's", "t's", "name's",
         };
+
+        // The possessive of a name: CODE/PossessiveReplacers.fr.cs (GenitiveReplacers). It
+        // takes the thing possessed as a parameter, then its colour; without a thing it
+        // gives the possessor alone.
+        private static readonly HashSet<string> Genitives = new HashSet<string> { "the.name's", "t's", "name's" };
 
         // The number of parameters of each form that Render knows.
         private static readonly Dictionary<string, int> ParameterCounts = new Dictionary<string, int>
@@ -135,12 +140,13 @@ namespace LanguagesOfQudFrench.Tests
             {
                 // Only the tokens declared with "Capitalization = true" take a capital.
                 if (capitalize && !Capitalized.Contains(key)) throw new NotSupportedException("no capital form: " + token);
+                bool genitive = Genitives.Contains(key);
                 if (pipeline[0].Contains('#') && key != "its.item") throw new NotSupportedException("argument not modelled: " + token);
-                int expected;
-                if (!ParameterCounts.TryGetValue(key, out expected)) throw new NotSupportedException("token key " + key);
+                int expected = 0;
+                if (!genitive && !ParameterCounts.TryGetValue(key, out expected)) throw new NotSupportedException("token key " + key);
                 bool adverb = key == "does" && parameters.Length == 3 && parameters[1] == "adverb";
                 bool irregular = (key == "pluralize" || key == "things") && parameters.Length == 2;
-                if (parameters.Length != expected && !adverb && !irregular)
+                if (genitive ? parameters.Length > 3 : parameters.Length != expected && !adverb && !irregular)
                     throw new NotSupportedException("parameters not modelled: " + token);
             }
 
@@ -172,6 +178,9 @@ namespace LanguagesOfQudFrench.Tests
                     // CODE/PluralReplacers.fr.cs
                     case "pluralize": value = FrenchInflection.PluralOfPhrase(value, TestData.Lexicon); break;
                     case "capitalize": value = FrenchGrammar.Capitalize(value); break;
+                    // The possessor is the argument of the example.
+                    case "of#possessor": value = Belonging(value, Things[argument]); break;
+                    case "Of#possessor": value = FrenchGrammar.Capitalize(Belonging(value, Things[argument])); break;
                     default: throw new NotSupportedException("post-processor |" + processor);
                 }
             }
@@ -242,8 +251,31 @@ namespace LanguagesOfQudFrench.Tests
                         FrenchGrammar.Elides(item.Name, TestData.Lexicon)) + item.Name;
                 // CODE/DemonstrativeReplacers.fr.cs
                 case "this": return FrenchGrammar.Demonstrative(parameters[0], thing.Plural, TestData.Lexicon);
+                // CODE/PossessiveReplacers.fr.cs (GenitiveReplacers)
+                case "the.name's":
+                case "t's":
+                case "name's":
+                    return Possessive(parameters, thing);
                 default: throw new NotSupportedException("token key " + key);
             }
+        }
+
+        private static string Possessive(string[] parameters, Thing possessor)
+        {
+            string noun, colour;
+            FrenchGenitive.Read(parameters, out noun, out colour);
+            if (noun == null) return possessor.Player ? "votre" : Named(possessor, true);
+            return possessor.Player
+                ? FrenchGenitive.OfPerson(noun, colour, possessor.Person, TestData.Lexicon)
+                : FrenchGenitive.OfNamed(noun, colour, Named(possessor, true), TestData.Lexicon);
+        }
+
+        // |of#possessor: CODE/PossessiveReplacers.fr.cs (GenitiveReplacers.Of).
+        private static string Belonging(string thing, Thing possessor)
+        {
+            return possessor.Player
+                ? FrenchGenitive.Belonging(thing, possessor.Person, TestData.Lexicon)
+                : FrenchGenitive.Belonging(thing, Named(possessor, true), TestData.Lexicon);
         }
 
         private static string Named(Thing thing, bool definite)

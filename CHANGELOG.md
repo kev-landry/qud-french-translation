@@ -19,6 +19,9 @@
 - Write displayed names in French order, with agreement (« poisson-lueur mouillé »),
   and compute articles, demonstratives, counted nouns, titles, places, factions,
   liquids and body parts in French.
+- Write the possessive of a name in French order: « la tête du fouilleur », « votre
+  tête » for the player. The thing possessed is given to the token
+  (`=subject.the.name's:tête=`), or takes its possessor (`=part.ordinalName|of#object=`).
 - Translate damage messages, causes of death, the properties given by items and
   meals, and 200 kinds of sentences written in the game's code, among them trade,
   the water ritual, interrupted actions, abilities, the player's chronicle, what killed

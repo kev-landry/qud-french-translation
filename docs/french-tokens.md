@@ -242,6 +242,76 @@ does: *son*, or *sa* for a female possessor, whatever the noun. The bare possess
 tables that have no form yet are listed in `translations/todo/possessives.jsonl`
 (`tools/list_possessives.py` rebuilds the list).
 
+## The possessive of a name
+
+English writes the possessor first, as a name or as *your*: *the snapjaw's head*, *your
+head*. French writes the thing first when the possessor is named (*la tête du
+claquemâchoire*) and a determiner before it for the player (*votre tête*). No text put
+in the place of `=subject.the.name's=` fits both, so one token writes the possessor
+and the thing together. There are three ways, by where the thing comes from.
+
+**The translation writes the thing**: give it to the possessive token, as its
+parameter. The lexicon gives the gender and the number of the noun: add it to
+`GRAMMAR/genders.tsv` when it is missing (a test names the token).
+
+| Table | Snapjaw | Mehmet | Remains | Player |
+|---|---|---|---|---|
+| `=subject.The.name's:tête= explose` | La tête du fouilleur explose | La tête de Mehmet explose | La tête des restes explose | Votre tête explose |
+| `=subject.the.name's:esprit=` | l’esprit du fouilleur | l’esprit de Mehmet | l’esprit des restes | votre esprit |
+| `=subject.the.name's:blessures=` | les blessures du fouilleur | les blessures de Mehmet | les blessures des restes | vos blessures |
+| `=subject.the.name's:withTitles:panneau d’activation=` | le panneau d’activation du fouilleur | le panneau d’activation de Mehmet | … | votre panneau d’activation |
+
+The parameters of the game's token stay (`withTitles`, `long`, `single`,
+`asIfKnown`…); the first parameter that is not one of them is the thing. A second one
+is its colour, since colour markup cannot be written inside a token:
+`=origin.the.name's:cendre étouffante:W=` gives *la {{W|cendre étouffante}} du
+fouilleur*. The same holds for `=object.t's=`, `=object.name's=`,
+`=object.basename's=` and `=noun.a.name's=`.
+
+The group is a noun group like any other: `|de` and `|au` contract its article.
+`à cause =origin.the.name's:poison:g|de=` gives *à cause du {{g|poison}} du fouilleur*
+and *à cause de votre {{g|poison}}*; `résister =subject.the.name's:coup de bouclier|au=`
+gives *au coup de bouclier du fouilleur* and *à votre coup de bouclier*.
+
+**Another token writes the thing** (a part of the body, a weapon, a word that the
+code gives): that token takes its possessor with `|of#`, and the possessive token of
+the English is left out. The possessor is named as the sentence names it (`subject`,
+`object`, or any other argument), and takes the parameters of the possessive that it
+replaces. `|Of` capitalises the group.
+
+| English | Table | Snapjaw | Player |
+|---|---|---|---|
+| `on =object.the.name's= =part.ordinalName=` | `sur =part.ordinalName\|of#object=` | sur le bras gauche du fouilleur | sur votre bras gauche |
+| `=subject.The.name's:withTitles= =limb.ordinalName=` | `=limb.ordinalName\|Of#subject:withTitles=` | Les mains du fouilleur | Vos mains |
+| `=subject.The.name's= =object.name= fall` | `=object.name\|Of#subject= …` | La hache du fouilleur | Votre hache |
+| `from =object.the.name's= =weapon.name=` | `hors de portée =weapon.name\|of#object\|de=` | hors de portée de la hache du fouilleur | hors de portée de votre hache |
+
+The thing may come with its article or without: `|of` adds *le, la, l’, les* from the
+lexicon when there is none, and puts the determiner in the place of the article for
+the player (*la hache*, *votre hache*). When the thing is a coloured name, the colour
+stays on the name.
+
+**The text always names the possessor** (a chronicle, the name of a quest, a text
+that the game writes in the third person): write the thing, then the possessive token
+alone with `|de`.
+
+| Table | Result |
+|---|---|
+| `au nom =player.t's\|de=` | au nom de Mehmet |
+| `les conseillers =spice.entity:name\|'s\|de=` | les conseillers de Resheph |
+| `=displayName= =chefName\|'s\|de=` | Ragoût de Mehmet |
+
+Without a thing, the possessive token gives the name of the possessor with its
+article, and `|'s`, `|possessive` and `|makePossessive` add nothing in French. Do not
+use this form where the sentence addresses the player: it would name the character
+(*les blessures de Mehmet*) where French says *vos blessures*. A test refuses a
+possessive token that has neither its thing nor `|de`.
+
+The game's own tokens that take the thing as an argument need nothing:
+`=subject.poss#thing=` and `=subject.the.name's.item#thing=` give the same groups
+(*le dos du fouilleur*, *votre dos*), whether the thing is an object, a part of the
+body or a word.
+
 ## Parts of the body
 
 `=part.name=`, `=part.a.name=`, `=part.ordinalName=`, `=limb.type.name=` and the other
@@ -371,6 +441,11 @@ accept the differences listed in `tools/token-equivalences.json`:
 - the word of `|when.confused:...` may be translated;
 - a bare possessive may take `:m`, `:f` or `:pl`, or the body part that follows it
   (`=subject.its#part=`), and `|bodypart` and `|category` may be added like `|le`;
+- the possessive of a name may take the thing possessed, and its colour
+  (`=subject.the.name's:tête=`, `=origin.the.name's:poison:g=`); a token may take its
+  possessor with `|of#` (`=part.ordinalName|of#object=`), and the possessive of that
+  possessor is then left out, its own post-processors going to the token that takes
+  its place (see *The possessive of a name*);
 - `=faction.name=` may become `=faction.the.name=`, which has the French article;
 - `=object.them=` may become `=object.the.name=`: a thing is named again after *dans* or
   *sur*, which take no pronoun (*entrer dans la mare*, not *dans elle*);
@@ -415,9 +490,19 @@ write around them:
   ensanglantée*). See *What the game adds to a name* in [object names](object-names.md).
 - When the game gives a word without its gender (`=coinflip.if:the =`,
   `=useArticle.if:the=`), no French article fits every case.
-- The possessive of a name (`=object.the.name's=`, `|'s`) keeps the English form (*le
-  fouilleur's charge*). The check refuses `|de` in its place, because the player would
-  read *la charge de vous*.
+- The possessive of a name has only been computed outside the game, with the tests
+  of `GenitiveTests.cs` and of the token examples: no group has been read in game yet.
+- A thing that the code gives as a word (`=quillsName=`, `=cleaveTarget=`,
+  `=stat.narration=`, `=effect.description=`) takes the article and the determiner of
+  its noun in the lexicon, masculine singular when the noun is missing, and stays in
+  English when the code writes it in English.
+- With `|of#`, a colour written around the token covers the possessor too
+  (`{{W|=quillsName|of#origin=}}`).
+- Sentences that the game's code builds with its own possessive (*the snapjaw's armor*,
+  the name of a severed limb) are not tokens: they need a route rule
+  (see [route rules](route-rules.md)).
+- Names made of a possessive and a word drawn by the code (the name of a farm, of a
+  village founder) still follow the English order.
 - An adjective drawn at random from a list of `HistorySpice.jsonc` does not agree with
   its noun: those lists only hold adjectives with one form for both genders.
 - `=n.cardinal.no=` before a hard-coded noun is masculine (*aucun pénalité*): write

@@ -33,7 +33,8 @@ def examples(path=EXAMPLES):
 
 def _given(subject, argument):
     if subject.startswith('"'):
-        return "«\u00a0" + subject.strip('"') + "\u00a0»"
+        text = "«\u00a0" + subject.strip('"') + "\u00a0»"
+        return f"{text} + {argument}" if argument else text
     if not subject:
         return argument
     return f"{subject} + {argument}" if argument else subject

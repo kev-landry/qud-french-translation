@@ -5,7 +5,7 @@
       including adjacent tokens such as =article|spaceAfter==name=; one French
       post-processor, |de or |au, may be added to a token, and the differences
       listed in tools/token-equivalences.json are allowed (translated verb and
-      plural parameters, possessive form, French-only tokens)
+      plural parameters, possessive form, thing possessed, French-only tokens)
   T2  literal text changed between two adjacent tokens (e.g. an added space)
   B1  boolean exported as U+25B6 true/false but translated (vrai, faux, ...)
   K1  attribute that the export does not mark as translatable but whose value
@@ -46,7 +46,7 @@ from glossary import check_glossary
 from merge3 import MARK, TOKEN, roots_in, string_keys
 from review_names import ARTICLE, named_objects, visible_name
 from table_xml import ENGINE_LOOKUPS, structural_slots
-from token_equivalence import canonical, is_french_only, load_rules, token_difference
+from token_equivalence import canonical, is_french_only, load_rules, token_difference, without_possessors
 from typography import check_typography, displayed_values
 
 BOOLEAN = {"true", "false"}
@@ -180,10 +180,20 @@ def ident_tokens(ident):
     return [canonical(TITLE_CAPITALS.sub("", token), TOKEN_RULES) for token in TOKEN.findall(ident)]
 
 
-def source_tokens(value):
-    """Tokens of a translated value as the English source writes them."""
-    tokens = (FRENCH_POSTPROCESSORS.sub("", TITLE_CAPITALS.sub("", token)) for token in TOKEN.findall(value))
-    return [canonical(token, TOKEN_RULES) for token in tokens if not is_french_only(token, TOKEN_RULES)]
+def source_tokens(value, possessors=None):
+    """Tokens of a translated value as the English source writes them.
+
+    The possessors that the value names with |of are added to possessors.
+    """
+    tokens = []
+    for token in TOKEN.findall(value):
+        token, named = without_possessors(token, TOKEN_RULES)
+        if possessors is not None:
+            possessors.extend(named)
+        token = FRENCH_POSTPROCESSORS.sub("", TITLE_CAPITALS.sub("", token))
+        if not is_french_only(token, TOKEN_RULES):
+            tokens.append(canonical(token, TOKEN_RULES))
+    return tokens
 
 
 def stray_delimiter(text):
@@ -193,9 +203,10 @@ def stray_delimiter(text):
 
 
 def check_tokens(source, value, location, findings):
-    tokens = source_tokens(value)
+    possessors = []
+    tokens = source_tokens(value, possessors)
     gestures = [token for gesture in GESTURE.findall(source) for token in ident_tokens(gesture)]
-    missing, extra = token_difference(ident_tokens(source), tokens, TOKEN_RULES, gestures)
+    missing, extra = token_difference(ident_tokens(source), tokens, TOKEN_RULES, gestures, possessors)
     if missing or extra:
         findings["T1"].append({**location, "missing": missing, "extra": extra})
     elif tokens and stray_delimiter(value) and not stray_delimiter(source):

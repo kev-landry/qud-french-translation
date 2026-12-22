@@ -191,6 +191,17 @@ lui-même ne s’exécute qu’en jeu.
 | Texte choisi selon un nombre (pluriel d’abord) | `=n.isplural:sont:est=` | 1 → est ; 3 → sont |
 | Texte choisi selon le sujet (pluriel d’abord) | `=subject.ifPlural:ils n’ont rien:il n’a rien=` | fouilleur → il n’a rien ; fouilleurs → ils n’ont rien |
 | Nom ou groupe de mots mis au pluriel | `=value\|pluralize=` | « hache à main en acier » → haches à main en acier ; « cristal hexagonal » → cristaux hexagonaux ; « lance-flammes » → lance-flammes |
+| Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head ») | `=subject.the.name's:tête=` | fouilleur → la tête du fouilleur ; joueur → votre tête |
+|  | `=subject.The.name's:esprit=` | Mehmet → L’esprit de Mehmet |
+|  | `=subject.the.name's:esprit=` | automate → l’esprit de l’automate |
+|  | `=subject.the.name's:blessures=` | fouilleurs → les blessures des fouilleurs |
+|  | `=subject.The.name's:blessures=` | joueur → Vos blessures |
+|  | `=subject.the.name's:withTitles:défense mentale=` | Iseppa → la défense mentale d’Iseppa |
+|  | `=subject.the.name's:cendre étouffante:W=` | hache → la {{W|cendre étouffante}} de la hache à main |
+| Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur | `=part.ordinalName\|of#possessor=` | « bras gauche » + fouilleur → le bras gauche du fouilleur ; « bras gauche » + joueur → votre bras gauche |
+|  | `=part.ordinalName\|Of#possessor=` | « mains » + Iseppa → Les mains d’Iseppa ; « mains » + joueur → Vos mains |
+|  | `=weapon.the.name\|of#possessor=` | « la hache à main » + fouilleurs → la hache à main des fouilleurs ; « la hache à main » + joueur → votre hache à main ; « l’épée » + joueur → votre épée ; « les gants » + Mehmet → les gants de Mehmet |
+| Possesseur après un nom, dans un texte toujours à la troisième personne | `=subject.t's\|de=` | Mehmet → de Mehmet ; fouilleur → du fouilleur |
 | Possessif accordé avec un objet du jeton | `=subject.its.item#item=` | fouilleur + dague → sa dague ; fouilleur + épée → son épée ; fouilleur + gants → ses gants ; fouilleurs + dague → leur dague ; joueur + gants → vos gants |
 | Possessif devant un nom masculin, ou féminin commençant par une voyelle | `=subject.its:m=` | fouilleur → son ; fouilleurs → leur ; joueur → votre |
 | Possessif devant un nom féminin | `=subject.its:f=` | fouilleur → sa ; fouilleurs → leur |
@@ -223,6 +234,13 @@ lui-même ne s’exécute qu’en jeu.
   a déjà son article.
 - Un possessif seul ne connaît pas le nom qui le suit : dites-le-lui avec `:m`,
   `:f` ou `:pl`, comme dans `=subject.its:f=` suivi de « main ».
+- « The snapjaw's head » se dit « la tête du claquemâchoire », et « votre tête »
+  pour le joueur : donnez la chose possédée au jeton du possesseur
+  (`=subject.the.name's:tête=`). Quand un autre jeton écrit la chose (une partie du
+  corps, une arme), c’est lui qui prend le possesseur, et le jeton possessif de
+  l’anglais disparaît : `=part.ordinalName|of#possessor=`, où « possessor » est le nom
+  du possesseur dans la phrase (subject, object…). N’écrivez jamais un jeton en `'s`
+  suivi d’un nom.
 
 La [référence des jetons français](docs/french-tokens.md) décrit les cas plus rares.
 

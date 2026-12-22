@@ -184,15 +184,17 @@ class GuideTests(unittest.TestCase):
             names = re.findall(r'"([^"]+)"', attribute.group(1) or '')
             declared.update(name.lower() for name in names or [method])
         # Tokens of the game itself, whose French article comes from CODE/Translator.fr.cs:
-        # XRL.World.Text.Delegates/GenderedNounReplacers.cs:191,239 (2.0.212.33).
-        game = {'the.name', 't', 'a.name', 'its.item', 'direction.expanded'}
+        # XRL.World.Text.Delegates/GenderedNounReplacers.cs:191,239 (2.0.212.33), and the
+        # ordinal name of a body part, BodyPartReplacers.cs:10.
+        game = {'the.name', 't', 'a.name', 'its.item', 'direction.expanded', 'ordinalname'}
         for token in sorted({row[1] for row in self.ROWS}):
             head, *processors = token.strip('=').split('|')
             key = head.split('#')[0].split(':')[0].partition('.')[2].lower()
             if key:
                 self.assertIn(key, declared | game, token)
             for processor in processors:
-                self.assertIn(processor, declared, token)
+                # |Of#possessor is the post-processor "of", capitalised, with its argument.
+                self.assertIn(re.split('[:#]', processor)[0].lower(), declared, token)
 
     def test_examples_name_a_need_and_a_result(self):
         for need, token, subject, argument, expected in self.ROWS:

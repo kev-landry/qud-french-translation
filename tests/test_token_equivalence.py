@@ -3,7 +3,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
-from token_equivalence import canonical, is_french_only, load_rules, token_difference  # noqa: E402
+from token_equivalence import canonical, is_french_only, load_rules, token_difference, without_possessors  # noqa: E402
 
 RULES = load_rules()
 
@@ -50,6 +50,56 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.same("=n.cardinal.things:turn=", "=n.cardinal.things:tour restant:tours restants=")
         # An object has one name: =object.pluralize.word:compagnon= takes one word.
         self.different("=object.pluralize.word:ally=", "=object.pluralize.word:allié:alliés=")
+
+    def test_possessive_of_a_name_may_take_the_thing_possessed(self):
+        self.same("=subject.The.name's=", "=subject.The.name's:tête=")
+        self.same("=object.the.name's:withTitles=", "=object.the.name's:withTitles:défense mentale=")
+        self.same("=origin.the.name's=", "=origin.the.name's:cendre étouffante:W=")
+        self.same("=player.t's=", "=player.t's:honneur=")
+        self.same("=object.name's=", "=object.name's:maladie=")
+        self.same("=subject.basename's|strip=", "=subject.basename's:plan|strip=")
+        # Its own parameters stay, and the possessor does not change.
+        self.different("=object.the.name's:withTitles=", "=object.the.name's:tête=")
+        self.different("=subject.the.name's=", "=object.the.name's:tête=")
+        self.different("=subject.the.name's=", "=subject.the.name's:tête:W:trop=")
+        # Another token does not take a noun this way.
+        self.different("=subject.the.name=", "=subject.the.name:tête=")
+
+    def test_a_token_may_take_its_possessor_in_place_of_the_possessive(self):
+        def difference(english, french):
+            possessors, target = [], []
+            for token in french:
+                token, named = without_possessors(token, RULES)
+                possessors += named
+                target.append(canonical(token, RULES))
+            return token_difference([canonical(token, RULES) for token in english], target, RULES, (), possessors)
+
+        self.assertEqual(difference(["=object.the.name's=", "=part.ordinalName="], ["=part.ordinalName|of#object="]), ([], []))
+        self.assertEqual(difference(["=object.The.name's:withTitles=", "=limb.ordinalName="],
+                                    ["=limb.ordinalName|Of#object:withTitles="]), ([], []))
+        self.assertEqual(difference(["=subject.the.name's=", "=bodypart:Face="], ["=bodypart:Face|bodypart|of#subject="]),
+                         (["=bodypart:Face="], ["=bodypart:Face|bodypart="]))
+        self.assertEqual(difference(["=subject.the.name's:withTitles=", "=weapon.the.name="],
+                                    ["=weapon.the.name|of:withTitles#subject|strip="]), (["=weapon.the.name="], ["=weapon.the.name|strip="]))
+        # The possessor must be the one of the source, and its possessive is left out once.
+        self.assertEqual(difference(["=object.the.name's=", "=part.ordinalName="], ["=part.ordinalName|of#subject="]),
+                         (["=object.the.name's="], []))
+        self.assertEqual(difference(["=object.the.name's=", "=object.the.name's=", "=part.ordinalName="],
+                                    ["=part.ordinalName|of#object="]), (["=object.the.name's="], []))
+        # The token that takes the possessor is still compared with the source.
+        self.assertEqual(difference(["=object.the.name's=", "=part.ordinalName="], ["=part.name|of#object="]),
+                         (["=part.ordinalName="], ["=part.name="]))
+        # A text followed by |'s is a possessive too.
+        self.assertEqual(difference(["=name|'s=", "=part.ordinalName="], ["=part.ordinalName|of#name="]), ([], []))
+        # What followed the possessive may follow the token that takes its place.
+        self.assertEqual(difference(["=subject.The.name's:withTitles|colorSafe=", "=limb.ordinalName="],
+                                    ["=limb.ordinalName|colorSafe|Of#subject:withTitles="]), ([], []))
+        self.assertEqual(difference(["=subject.The.name's:withTitles=", "=limb.ordinalName="],
+                                    ["=limb.ordinalName|colorSafe|Of#subject:withTitles="]),
+                         (["=limb.ordinalName="], ["=limb.ordinalName|colorSafe="]))
+        # |of does not stand for a token that is not a possessive.
+        self.assertEqual(difference(["=object.the.name=", "=part.ordinalName="], ["=part.ordinalName|of#object="]),
+                         (["=object.the.name="], []))
 
     def test_postprocessor_word_may_be_translated(self):
         self.same("=object.name|when.confused:coral polyp|article=",

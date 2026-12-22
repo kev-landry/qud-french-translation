@@ -490,6 +490,62 @@ namespace LanguagesOfQudFrench
             return phrase;
         }
 
+        // ------------------------------------------------------------------
+        // The possessive of a name
+        // ------------------------------------------------------------------
+
+        /// <summary>
+        /// What English writes "the snapjaw's head": the thing possessed with its
+        /// article, then "de" and the possessor.
+        ///   tête, le fouilleur        -> la tête du fouilleur
+        ///   esprit, Mehmet            -> l’esprit de Mehmet
+        ///   blessures, les fouilleurs -> les blessures des fouilleurs
+        /// Gender and number of the thing possessed are those the lexicon gives for
+        /// its noun. Without a thing possessed, the possessor alone; without a
+        /// possessor, the thing with its article.
+        /// </summary>
+        public static string Genitive(string possessed, string possessor, FrenchLexicon lexicon)
+        {
+            FrenchGender gender;
+            bool plural;
+            GenderAndNumber(possessed, lexicon, out gender, out plural);
+            return Genitive(possessed, gender, plural, possessor, lexicon);
+        }
+
+        /// <summary>The same, for a thing whose gender and number are known: a body part, an object.</summary>
+        public static string Genitive(string possessed, FrenchGender gender, bool plural, string possessor, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(possessed)) return possessor ?? "";
+            return GenitiveOfNamed(DefiniteArticle(gender, plural, Elides(possessed, lexicon)) + possessed, possessor, lexicon);
+        }
+
+        /// <summary>The same, for a thing that already has its article: "la hache", "du fouilleur".</summary>
+        public static string GenitiveOfNamed(string possessed, string possessor, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(possessed)) return possessor ?? "";
+            if (string.IsNullOrEmpty(possessor)) return possessed;
+            return possessed + " " + De(possessor, lexicon);
+        }
+
+        /// <summary>
+        /// The thing possessed after the determiner of a possessor that has no name in
+        /// the sentence, the player above all: "votre tête", "vos blessures", "son épée".
+        /// </summary>
+        public static string Possessed(string possessed, FrenchPerson possessor, FrenchLexicon lexicon)
+        {
+            FrenchGender gender;
+            bool plural;
+            GenderAndNumber(possessed, lexicon, out gender, out plural);
+            return Possessed(possessed, gender, plural, possessor, lexicon);
+        }
+
+        /// <summary>The same, for a thing whose gender and number are known.</summary>
+        public static string Possessed(string possessed, FrenchGender gender, bool plural, FrenchPerson possessor, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(possessed)) return "";
+            return PossessiveDeterminer(possessor, gender, plural, Elides(possessed, lexicon)) + possessed;
+        }
+
         /// <summary>
         /// Reads back the possessor from the English possessive the game builds with
         /// Grammar.MakePossessive: "Mehmet's" gives "Mehmet", "les fouilleurs'" gives
@@ -654,6 +710,133 @@ namespace LanguagesOfQudFrench
         private static string ReplaceWord(string phrase, int start, int length, string replacement)
         {
             return phrase.Substring(0, start) + replacement + phrase.Substring(start + length);
+        }
+    }
+
+    /// <summary>
+    /// The possessive of a name, which English writes before the thing possessed
+    /// ("the snapjaw's head", "your head"). French writes the thing first when the
+    /// possessor is named ("la tête du claquemâchoire") and a determiner before it
+    /// when the possessor is the player ("votre tête"): no text put in the place of
+    /// "the snapjaw's" fits both. The thing possessed and its possessor are therefore
+    /// written by one token, in one of two ways.
+    ///
+    /// A thing that the translation writes is given to the possessive token:
+    ///
+    ///   =subject.the.name's:tête=            la tête du fouilleur, votre tête
+    ///   =subject.The.name's:esprit=          L’esprit de Mehmet, Votre esprit
+    ///   =subject.the.name's:blessures=       les blessures du fouilleur, vos blessures
+    ///   =origin.the.name's:cendre étouffante:W=
+    ///                                        la {{W|cendre étouffante}} du fouilleur
+    ///
+    /// The first parameter that is not one of the game's own (withTitles, long…) is
+    /// the thing possessed; the lexicon gives its gender and number. The next one is
+    /// its colour.
+    ///
+    /// A thing that another token writes takes its possessor with |of, and the
+    /// possessive token of the English is left out:
+    ///
+    ///   =part.ordinalName|of#object=         le bras gauche du fouilleur, votre bras gauche
+    ///   =weapon.the.name|of#object=          la hache du fouilleur, votre hache
+    ///   =limb.ordinalName|Of#subject:withTitles=
+    ///
+    /// Without a thing possessed the possessive token gives the possessor alone, which
+    /// |de turns into the complement of a noun written before it ("au nom
+    /// =player.t's|de=", "au nom de Mehmet"). That form suits a text where the
+    /// possessor is always named: a chronicle, the name of a quest. Where the
+    /// sentence addresses the player it would name them ("de Mehmet" for "votre"):
+    /// name the thing instead.
+    ///
+    /// The tokens are in PossessiveReplacers.fr.cs (GenitiveReplacers).
+    /// </summary>
+    public static class FrenchGenitive
+    {
+        // Parameters of the game's possessive tokens: none of them is a thing possessed.
+        private static readonly HashSet<string> Flags = new HashSet<string>
+        {
+            "withTitles", "long", "single", "asPossessed", "asIfKnown", "noConfusion", "includeAdjunctNoun", "direct",
+        };
+
+        /// <summary>Whether a parameter belongs to the game's token rather than to the thing possessed.</summary>
+        public static bool IsFlag(string parameter)
+        {
+            return Flags.Contains(parameter);
+        }
+
+        /// <summary>
+        /// The thing possessed and its colour among the parameters of a token: the
+        /// first two that are not parameters of the game. Null when there is none.
+        /// </summary>
+        public static void Read(IEnumerable<string> parameters, out string thing, out string colour)
+        {
+            thing = null;
+            colour = null;
+            if (parameters == null) return;
+            foreach (string parameter in parameters)
+            {
+                if (string.IsNullOrEmpty(parameter) || IsFlag(parameter)) continue;
+                if (thing == null) thing = parameter;
+                else if (colour == null) colour = parameter;
+            }
+        }
+
+        /// <summary>The thing in its colour: "{{W|cendre étouffante}}".</summary>
+        public static string Coloured(string thing, string colour)
+        {
+            if (string.IsNullOrEmpty(thing) || string.IsNullOrEmpty(colour)) return thing;
+            return "{{" + colour + "|" + thing + "}}";
+        }
+
+        /// <summary>
+        /// The group for a possessor that the sentence names: "la tête du fouilleur".
+        /// <paramref name="possessor"/> comes with its article ("le fouilleur", "Mehmet").
+        /// </summary>
+        public static string OfNamed(string thing, string colour, string possessor, FrenchLexicon lexicon)
+        {
+            FrenchGender gender;
+            bool plural;
+            FrenchGrammar.GenderAndNumber(thing, lexicon, out gender, out plural);
+            return FrenchGrammar.Genitive(Coloured(thing, colour), gender, plural, possessor, lexicon);
+        }
+
+        /// <summary>
+        /// |of for a possessor that the sentence names. The thing is what a token wrote,
+        /// with its article or without: "bras gauche" and "la hache" give "le bras gauche
+        /// du fouilleur" and "la hache du fouilleur"; "une dague" keeps its article.
+        /// </summary>
+        public static string Belonging(string thing, string possessor, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(thing)) return possessor ?? "";
+            string article, rest;
+            string named = FrenchTitles.TryStripArticle(thing, out article, out rest) ? thing : FrenchGrammar.Le(thing, lexicon);
+            return FrenchGrammar.GenitiveOfNamed(named, possessor, lexicon);
+        }
+
+        /// <summary>
+        /// |of for the player, or another possessor that has no name in the sentence:
+        /// the determiner takes the place of the article. "bras gauche" and "la hache"
+        /// give "votre bras gauche" and "votre hache", "les gants" gives "vos gants".
+        /// </summary>
+        public static string Belonging(string thing, FrenchPerson possessor, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(thing)) return "";
+            string article, rest;
+            if (!FrenchTitles.TryStripArticle(thing, out article, out rest)) return FrenchGrammar.Possessed(thing, possessor, lexicon);
+            // The article says the number, and the gender when it is not elided.
+            bool plural = article == "les" || article == "des" || article == "some";
+            FrenchGender gender = article == "la" || article == "une" ? FrenchGender.Feminine
+                : article == "le" || article == "un" ? FrenchGender.Masculine
+                : FrenchGrammar.GenderOfPhrase(rest, lexicon);
+            return FrenchGrammar.Possessed(rest, gender, plural, possessor, lexicon);
+        }
+
+        /// <summary>The group for a possessor that the sentence addresses or has just named: "votre tête".</summary>
+        public static string OfPerson(string thing, string colour, FrenchPerson possessor, FrenchLexicon lexicon)
+        {
+            FrenchGender gender;
+            bool plural;
+            FrenchGrammar.GenderAndNumber(thing, lexicon, out gender, out plural);
+            return FrenchGrammar.Possessed(Coloured(thing, colour), gender, plural, possessor, lexicon);
         }
     }
 }

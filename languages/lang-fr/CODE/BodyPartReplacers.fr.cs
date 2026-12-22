@@ -110,7 +110,7 @@ namespace LanguagesOfQudFrench
         // Agreement
         // ------------------------------------------------------------------
 
-        private static FrenchGender GenderOf(BodyPart part)
+        internal static FrenchGender GenderOf(BodyPart part)
         {
             return FrenchGrammar.GenderOfPhrase(French(part.Name), FrenchGrammarData.Lexicon);
         }
