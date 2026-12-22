@@ -52,12 +52,12 @@ automatique. Peu de ces textes ont été relus en jeu.
 |---|---|---|
 | 💬 **Dialogues** | 208 conversations, plus de 4 500 répliques | ✅ Réécrits, une voix par personnage |
 | 🐾 **Créatures** | Noms et descriptions, chérubins compris | ✅ Descriptions réécrites, noms corrigés |
-| 📜 **Chroniques** | 5 765 fragments : sultans, villages, quêtes, cuisine (`HistorySpice`) | 🟡 Sultans et villages réécrits ; quêtes de village et noms de plats à reprendre |
-| ⚔️ **Phrases écrites dans le code** | 199 règles : combat, morts, commerce, rituel de l’eau, capacités, journal… | 🟡 Une partie ; plusieurs centaines d’autres mêlent encore français et anglais |
+| 📜 **Chroniques** | 5 773 fragments : sultans, villages, quêtes, cuisine (`HistorySpice`) | 🟡 Sultans, villages, quêtes de village et noms de plats réécrits ; un millier de fragments à relire |
+| ⚔️ **Phrases écrites dans le code** | 200 règles : combat, morts, commerce, rituel de l’eau, capacités, journal… | 🟡 Une partie ; plusieurs centaines d’autres mêlent encore français et anglais |
 | 🩸 **Dégâts et propriétés** | Dégâts et causes de mort, propriétés des objets et des repas | ✅ Traduits, avec les accords |
 | 🖥️ **Interface, compétences, mutations, manuel** | Menus, options, messages, effets, descriptions | 🟡 Traduits, corrigés par endroits |
 | 📖 **Livres et quêtes** | Livres du jeu, journal de quêtes | 🟠 Quelques textes réécrits, le reste à reprendre |
-| 🎒 **Objets, meubles, murs, plats** | Noms et descriptions, avec quelques créatures cachées | 🟠 Noms revus ; environ 1 500 descriptions encore automatiques |
+| 🎒 **Objets, meubles, murs, plats** | Noms et descriptions, avec quelques créatures cachées | 🟡 Objets réécrits ; environ 800 descriptions de meubles, murs, plats et objets cachés encore automatiques |
 
 Deux choses servent à tous ces textes :
 

@@ -331,7 +331,7 @@ Au premier lancement, il télécharge les textes anglais de référence dans
 jour. On n’y ajoute jamais une ligne pour faire passer une vérification.
 
 Tout va bien quand la dernière ligne annonce `0 new`, par exemple
-`Findings: 82 total, 0 new, 0 resolved.` : les 82 sont les défauts déjà connus, que
+`Findings: 81 total, 0 new, 0 resolved.` : les 81 sont les défauts déjà connus, que
 la liste par code détaille juste au-dessus.
 
 | Code | Ce que le contrôle a trouvé | Que faire |

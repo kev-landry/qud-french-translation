@@ -20,7 +20,7 @@
   and compute articles, demonstratives, counted nouns, titles, places, factions,
   liquids and body parts in French.
 - Translate damage messages, causes of death, the properties given by items and
-  meals, and 199 kinds of sentences written in the game's code, among them trade,
+  meals, and 200 kinds of sentences written in the game's code, among them trade,
   the water ritual, interrupted actions, abilities, the player's chronicle, what killed
   the player and the blows that armor stops.
 - Rewrite the 208 conversations, one voice per character, and the frames and word lists
@@ -30,6 +30,16 @@
   powers and descriptions of the cherubim in French.
 - Rewrite the founding stories, welcomes, books and proverbs of the generated villages.
 - Name the tabs of the journal and the species of a creature in French.
+- Rewrite the names, titles, nicknames and quests of the generated villages, and the
+  names and powers of legendary creatures.
+- Rewrite the item descriptions and correct about 200 item names (« bidon »,
+  « gantelets en acier », « marteau de guerre en cristacier »).
+- Rebuild the names of cooked dishes in French order (« ragoût miel-boue », « goémon au
+  séchoir »), and give a recipe the picture of its dish.
+- Name in French: Sunder Mind, the journal tab cited by a message, the features of a
+  golem, the governor of a village in anarchy, the road or river of a location, the
+  Barathrumites in the epilogue. Draw the word of a generated name among the French
+  words that carry meaning. Keep a noun used as a colour unchanged (« robes ardoise »).
 
 ## 0.8.0
 
