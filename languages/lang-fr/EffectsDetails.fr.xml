@@ -83,14 +83,129 @@
   <template ID="Effect.Burrowed.Details">
         <p>Il voyage sous terre.</p>
     </template>
+  <template ID="Effect.CoatedInPlasma.Details">
+        <p>-100 Résistance à la chaleur</p>
+        <p>-100 Résistance au froid</p>
+        <p>-100 Résistance électrique</p>
+        <p>La température ne revient pas d’elle-même à la température ambiante</p>
+        <p>Étouffer les flammes à la main ou par une roulade n’a que 25% d’efficacité</p>
+        <p>Retire les enduits liquides</p>
+    </template>
+  <template ID="Effect.Confused.Details">
+        <p>Agit à moitié au hasard.</p>
+        <p><stat Name="DVChange" Filters="signed"/> VE</p>
+        <p><stat Name="MAChange" Filters="signed"/> AM</p>
+        <switch Name="MentalChange">
+            <case Value="0"/>
+            <default><p><stat Name="MentalChange" Filters="signed"/> à tous les attributs mentaux</p></default>
+        </switch>
+    </template>
+  <template ID="Effect.ContainedAcidEating.Details">
+        <switch Name="HasValidVolume">
+            <case Value="true">
+                <p>Se dissout sous l’effet de l’acide.</p>
+                <p>Subit <stat Name="MinDamage"/>-<stat Name="MaxDamage"/> points de dégâts par tour.</p>
+            </case>
+            <default><p>Aucun dégât.</p></default>
+        </switch>
+    </template>
+  <template ID="Effect.CorpseTethered.Details">
+        <p>Occupe actuellement une case à l’abri de la téléportation que sonne la cloche de repos.</p>
+    </template>
+  <template ID="Effect.Crackling.Details">
+        <p>Instabilité électromagnétique.</p>
+    </template>
+  <template ID="Effect.Cudgel_SmashingUp.Details">
+        <p>Percussion n’a pas de temps de recharge.</p>
+        <p>100% de chances d’hébéter avec les gourdins.</p>
+    </template>
+  <template ID="Effect.Dashing.Details">
+        <p>Se rue jusqu’au prochain obstacle à chaque déplacement dans une direction.</p>
+    </template>
+  <template ID="Effect.Dazed.Details">
+        <p>-4 Agilité</p>
+        <p>-4 Intelligence</p>
+        <p>-10 Vitesse de déplacement</p>
+    </template>
   <template ID="Effect.Disguised.Details">
         <switch Name="Appearance">
             <case Value=""><p>Il a l’apparence d’une autre créature.</p></case>
             <default><p>A l’apparence de <stat Name="Appearance"/>.</p></default>
         </switch>
     </template>
+  <template ID="Effect.Disoriented.Details">
+        <p><stat Name="DVChange" Filters="signed"/> VE</p>
+        <p><stat Name="MAChange" Filters="signed"/> AM</p>
+    </template>
+  <template ID="Effect.Distracted.Details">
+        <p>Prend un leurre pour <gametext>=subject.its:f=</gametext> cible.</p>
+    </template>
+  <template ID="Effect.Dominated.Details">
+        <p>Sous le contrôle d’autrui.</p>
+    </template>
+  <template ID="Effect.Dominating.Details">
+        <p>Cette créature ne réagit pas.</p>
+        <p>VE fixée à 0.</p>
+    </template>
+  <template ID="Effect.Ecstatic.Details">
+        <p>+10 Rapidité</p>
+    </template>
+  <template ID="Effect.ElectromagneticPulsed.Details">
+        <p>Désactivation (pour un robot).</p>
+        <p>Activation impossible (pour un artefact).</p>
+    </template>
+  <template ID="Effect.Emboldened.Details">
+        <p><stat Name="Bonus" Filters="signed"/> <gametext>=stat.title=</gametext></p>
+    </template>
+  <template ID="Effect.EmptyTheClips.Details">
+        <p>Tire au pistolet deux fois plus vite.</p>
+    </template>
+  <template ID="Effect.Exhausted.Details">
+        <p>Ne peut pas agir.</p>
+    </template>
+  <template ID="Effect.Famished.Details">
+        <switch Name="IsWilted">
+            <case Value="true">
+                <p>-5 Rapidité</p>
+                <p>-10% à la vitesse de guérison naturelle</p>
+            </case>
+            <default><p>-10 Rapidité</p></default>
+        </switch>
+    </template>
+  <template ID="Effect.Flagging.Details">
+        <p>Va bientôt s’endormir.</p>
+    </template>
+  <template ID="Effect.Flying.Details">
+        <p>Hors d’atteinte au corps à corps pour les créatures qui ne volent pas.</p>
+        <p>Ne subit pas les effets du terrain.</p>
+    </template>
+  <template ID="Effect.Frenzied.Details">
+        <switch Name="QuicknessBonus">
+            <case Value="0"/>
+            <default><p><stat Name="QuicknessBonus" Filters="signed"/> Rapidité</p></default>
+        </switch>
+        <p>A davantage tendance à attaquer.</p>
+        <switch Name="PreferBleedingTarget">
+            <case Value="true"><p>Attaquera de préférence les créatures qui saignent.</p></case>
+            <default/>
+        </switch>
+        <switch Name="BerserkOnDealDamage">
+            <case Value="true"><p>Entrera dans une rage de berserker la prochaine fois où <gametext>=subject.they= =subject.verb:infliger=</gametext> des dégâts au combat.</p></case>
+            <default/>
+        </switch>
+    </template>
+  <template ID="Effect.Frozen.Details">
+        <p>Ne peut accomplir aucune action physique.</p>
+    </template>
   <template ID="Effect.FungalSporeInfection.Details">
         <p>Des éclats de peau et des démangeaisons.</p>
+    </template>
+  <template ID="Effect.FungalVisionary.Details">
+        <p>-60 Rapidité</p>
+        <p>Voit dans des dimensions décalées d’un demi-pas.</p>
+    </template>
+  <template ID="Effect.GeometricHeal.Details">
+        <p>Récupère <stat Name="TotalHeal"/> points de vie en <stat Name="Duration" Unit="tour"/>.</p>
     </template>
   <template ID="Effect.Glotrot.Details">
         <switch Name="TongueRotting">
@@ -107,8 +222,72 @@
   <template ID="Effect.GlotrotOnset.Details">
         <p>La gorge est douloureuse et la langue gonflée.</p>
     </template>
+  <template ID="Effect.Greased.Details">
+        <p>Peut marcher sur les toiles sans s’y coller.</p>
+    </template>
+  <template ID="Effect.Hampered.Details">
+        <p><stat Name="MoveSpeedChange" Filters="signed"/> Vitesse de déplacement pour le maniement d’une arme lourde.</p>
+    </template>
+  <template ID="Effect.Healing.Details">
+        <p>Récupère 5% des PV par tour.</p>
+        <p>La guérison s’arrête en cas d’autre action ou de dégâts subis.</p>
+    </template>
+  <template ID="Effect.Hobbled.Details">
+        <p>-50% Vitesse de déplacement</p>
+    </template>
+  <template ID="Effect.Hooked.Details">
+        <p>Se fait traîner.</p>
+        <p>Ne peut pas se déplacer sans d’abord se libérer.</p>
+    </template>
+  <template ID="Effect.Ill.Details">
+        <p>Ne récupère pas naturellement de points de vie.</p>
+        <p>Les soins externes ne sont qu’à moitié efficaces.</p>
+    </template>
+  <template ID="Effect.Immobilized.Details">
+        <p>Ne peut ni se déplacer ni se relever.</p>
+    </template>
+  <template ID="Effect.Incommunicado.Details">
+        <p>Ne sait pas comment rejoindre son chef.</p>
+    </template>
   <template ID="Effect.Inspired.Details">
         <p>La prochaine fois que vous cuisinez un repas en choisissant des ingrédients, vous avez le choix entre trois effets générés dynamiquement à appliquer. Vous créez une recette pour l’effet choisi.</p>
+    </template>
+  <template ID="Effect.Interdicted.Details">
+        <p>-10 Vitesse de déplacement</p>
+    </template>
+  <template ID="Effect.IrisdualCallow.Details">
+        <switch Name="AVShift">
+            <case Value="0"/>
+            <default><p><stat Name="AVShift" Filters="signed"/> <gametext>=statistics[AV].title=</gametext></p></default>
+        </switch>
+        <switch Name="DVShift">
+            <case Value="0"/>
+            <default><p><stat Name="DVShift" Filters="signed"/> <gametext>=statistics[DV].title=</gametext></p></default>
+        </switch>
+        <switch Name="MAShift">
+            <case Value="0"/>
+            <default><p><stat Name="MAShift" Filters="signed"/> <gametext>=statistics[MA].title=</gametext></p></default>
+        </switch>
+        <switch Name="SpeedShift">
+            <case Value="0"/>
+            <default><p><stat Name="SpeedShift" Filters="signed"/> <gametext>=statistics[Speed].title=</gametext></p></default>
+        </switch>
+        <switch Name="HeatResistanceShift">
+            <case Value="0"/>
+            <default><p><stat Name="HeatResistanceShift" Filters="signed"/> <gametext>=statistics[HeatResistance].title=</gametext></p></default>
+        </switch>
+        <switch Name="ColdResistanceShift">
+            <case Value="0"/>
+            <default><p><stat Name="ColdResistanceShift" Filters="signed"/> <gametext>=statistics[ColdResistance].title=</gametext></p></default>
+        </switch>
+        <switch Name="ElectricResistanceShift">
+            <case Value="0"/>
+            <default><p><stat Name="ElectricResistanceShift" Filters="signed"/> <gametext>=statistics[ElectricResistance].title=</gametext></p></default>
+        </switch>
+        <switch Name="AcidResistanceShift">
+            <case Value="0"/>
+            <default><p><stat Name="AcidResistanceShift" Filters="signed"/> <gametext>=statistics[AcidResistance].title=</gametext></p></default>
+        </switch>
     </template>
   <template ID="Effect.Ironshank.Details">
         <p>Les os de la jambe se soudent aux articulations.</p>

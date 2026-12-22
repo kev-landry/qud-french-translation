@@ -766,7 +766,7 @@
       <br/>
       <statline Name="Range" DisplayName="Portée"/>
       <statline Name="Area" DisplayName="Surface de la région"/>
-      <statline Name="KnockdownChance" DisplayName="Chance de faire tomber l’adversaire"/>
+      <p>Chance de faire tomber les adversaires : Force / Agilité contre le niveau du personnage</p>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
   </ability>
@@ -1544,5 +1544,14 @@
   </ability>
   <ability Command="CommandSeatEject">
     <description>Vous et vos compagnons assis êtes expulsés de force du véhicule dans lequel vous êtes.</description>
+  </ability>
+  <ability Command="CommandPickLoadout">
+    <description>
+      <p>Choisissez votre ensemble d’équipement actif et/ou gérez vos ensembles d’équipement.</p>
+      <br/>
+      <p>Les ensembles d’équipement permettent de revêtir rapidement plusieurs pièces d’équipement d’un seul coup, et de passer vite d’un ensemble à l’autre.</p>
+      <br/>
+      <p>Vous pouvez créer des ensembles d’équipement et leur ajouter de l’équipement depuis l’écran Équipement.</p>
+    </description>
   </ability>
 </activatedabilities>

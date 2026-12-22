@@ -43,6 +43,7 @@
   <option ID="OptionDisableAllIdleTileAnimations" DisplayText="Désactiver toutes les animations basées sur des tuiles en mode inactif" Category="Accessibilité"/>
   <option ID="OptionDisableTextWarpEffects" DisplayText="Désactiver les effets de distorsion d’écran basés sur des tuiles" Category="Accessibilité"/>
   <option ID="OptionDisableFullscreenWarpEffects" DisplayText="Désactiver les effets de distorsion d’écran complet" Category="Accessibilité"/>
+  <option ID="OptionBrighterGreyWeights" DisplayText="Afficher les poids dans un gris plus clair" Category="Accessibilité"/>
   <option ID="OptionModernUI" DisplayText="Activer l’interface moderne" Category="Interface"/>
   <option ID="OptionPrereleaseStageScale" DisplayText="Échelle de l’interface" Category="Interface" Values="auto|automatique,auto x1.25|automatique ×1.25,auto x1.5|automatique ×1.5,.5|.5,.75|.75,1.0|1.0,1.25|1.25,1.5|1.5,2|2"/>
   <option ID="OptionModernCharacterSheet" DisplayText="Activer la fiche de personnage moderne" Category="Interface"/>
@@ -78,6 +79,7 @@
   <option ID="Option@MutationColor" DisplayText="Permettre aux mutations de recolorer le glyphe de votre personnage" Category="Interface"/>
   <option ID="OptionDisplayMousableZoneTransitionBorder" DisplayText="Afficher les flèches de transition de zone cliquables avec la souris" Category="Interface"/>
   <option ID="OptionShiftHidesSidebar" DisplayText="Appuyez sur Shift pour cacher la barre latérale" Category="Interface"/>
+  <option ID="OptionShiftShowsMoreAbilities" DisplayText="Maintenir Maj affiche le second groupe de capacités" Category="Interface"/>
   <option ID="OptionAllowFramelessZoomOut" DisplayText="Lorsque vous êtes zoomé au maximum, supprimez le cadre de l’interface utilisateur de l’écran principal de jeu" Category="Interface"/>
   <option ID="OptionHighlightStairs" DisplayText="Mettre toujours en évidence les escaliers" Category="Interface"/>
   <option ID="OptionLogTurnSeparator" DisplayText="Ajouter un séparateur de ligne à la fin de chaque tour pendant le combat" Category="Interface"/>
@@ -91,6 +93,12 @@
   <option ID="OptionStatusScreenSize" DisplayText="Taille de la fiche de personnage" Category="Interface" Values="Standard|Norme,Full Height|Hauteur totale,Full|Complet"/>
   <option ID="OptionTutorialComplete" DisplayText="Déplacer le tutoriel vers la fin de la liste des modes de jeu" Category="Interface"/>
   <option ID="OptionShowCollectionBadges" DisplayText="Afficher les sceaux de collection sur le menu principal" Category="Interface"/>
+  <option ID="OptionEnableEquipmentSets" DisplayText="Activer les ensembles d’équipement (expérimental)" Category="Interface" SearchKeywords="equip équiper equipment équipement loadout loadouts gear matériel set sets ensemble ensembles experimental expérimental">
+    <helptext>
+      Fonctions d’interface qui permettent de créer des ensembles d’équipement nommés et de passer rapidement de l’un à l’autre.
+      {{C|Cette fonctionnalité est expérimentale.}}
+      </helptext>
+  </option>
   <option ID="OptionShowSidebarAbilities" DisplayText="Afficher les icônes des capacités dans la barre latérale" Category="Interface classique"/>
   <option ID="OptionShowCurrentCellPopup" DisplayText="Afficher le contenu de la case actuelle dans une fenêtre contextuelle" Category="Interface classique"/>
   <option ID="OptionShowMonsterHPHearts" DisplayText="Colorer les cœurs selon les PV restants de la cible" Category="Interface classique"/>
@@ -99,6 +107,7 @@
   <option ID="OptionMapDirectionsToKeypad" DisplayText="Toujours associer les directions au pavé numérique" Category="Interface classique"/>
   <option ID="OptionMapShiftDirectionToPage" DisplayText="Associer Maj + direction à la navigation entre les pages des menus (hors pavé numérique)" Category="Interface classique"/>
   <option ID="OptionPushAZHotkeys" DisplayText="Toujours transmettre les touches A-Z à l’interface classique" Category="Interface classique"/>
+  <option ID="OptionAutoexploreMode" DisplayText="Mode d’exploration automatique" Category="Automatisation" Values="Standard|Standard,Performance|Performance"/>
   <option ID="OptionAutoSip" DisplayText="Boire automatiquement de l’eau fraîche quand vous avez soif" Category="Automatisation"/>
   <option ID="OptionAutoSipLevel" DisplayText="Seuil de soif pour boire automatiquement" Category="Automatisation" Values="Dehydrated|Déshydraté,Parched|Desséché,Thirsty|Assoiffé,Quenched|Désaltéré,Tumescent|Turgescent"/>
   <option ID="OptionAutoTorch" DisplayText="Allumer et éteindre automatiquement les torches" Category="Automatisation"/>
@@ -160,6 +169,18 @@
   </option>
   <option ID="OptionAnalytics" DisplayText="Envoyer des statistiques de jeu anonymes" Category="Paramètres de l’application"/>
   <option ID="OptionDisableSteamInputWarning" DisplayText="Désactiver l’avertissement d’entrée" Category="Paramètres de l’application"/>
+  <option ID="OptionTraceScopeTextBuilder" DisplayText="Activer le traçage de portée des Text Builders" Category="Débogage">
+    <helptext>
+      La plupart des formes de Text Builder doivent être libérées (dispose) pour rendre correctement leurs ressources mutualisées, en général avec une instruction ou une déclaration using.
+      Si vous oubliez de libérer un Text Builder, une erreur est affichée ; quand cette option est activée, l’erreur contient la trace de pile jusqu’à l’endroit où la libération a été oubliée.
+      </helptext>
+  </option>
+  <option ID="OptionTraceScopeGameObject" DisplayText="Activer le traçage de portée des Game Objects" Category="Débogage"/>
+  <option ID="OptionTraceScopeLevel" DisplayText="Niveau de traçage de portée" Category="Débogage">
+    <helptext>
+      Les niveaux de traçage élevés capturent davantage d’événements au cours de la vie d’un objet, mais pèsent aussi davantage sur la mémoire et les performances.
+      </helptext>
+  </option>
   <option ID="OptionDisablePermadeath" DisplayText="Ne pas supprimer les jeux sauvegardés en mode classique à la mort" Category="Débogage"/>
   <option ID="OptionAllowSaveLoad" DisplayText="Activer le sauvegarder et le charger" Category="Débogage"/>
   <option ID="OptionAllowReallydie" DisplayText="Demander confirmation en cas de mort" Category="Débogage"/>
@@ -171,6 +192,12 @@
   <option ID="OptionShowQuickstart" DisplayText="Afficher l’option de démarrage rapide lors de la création de personnage" Category="Débogage"/>
   <option ID="OptionDisablePlayerbrain" DisplayText="Désactiver le détournement de cerveau sur les personnages contrôlés par le joueur" Category="Débogage"/>
   <option ID="OptionDisableZoneCaching2" DisplayText="Désactiver la mise en cache des zones" Category="Débogage"/>
+  <option ID="OptionDisableZoneThawRestrict" DisplayText="Désactiver les restrictions de dégel des zones" Category="Débogage">
+    <helptext>
+      Tente de dégeler une zone depuis la base de données, quel que soit son état dans la partie en cours.
+      Vous pouvez par exemple dégeler des zones de votre vision précognitive après un retour au présent.
+      </helptext>
+  </option>
   <option ID="OptionDisableTryLimit" DisplayText="Désactiver la limite sur les tentatives de création de zone" Category="Débogage"/>
   <option ID="OptionEnableWishRegionNames" DisplayText="Pré-générer les noms de zone pour le soutien des souhaits" Category="Débogage"/>
   <option ID="OptionGivesRepShowsCurrentRep" DisplayText="Affichez la réputation avec les factions d’une créature en les regardant" Category="Débogage"/>
@@ -197,6 +224,7 @@
   <option ID="OptionDrawFloodVis" DisplayText="Afficher le remplissage de visibilité" Category="Débogage"/>
   <option ID="OptionDrawFloodAud" DisplayText="Afficher le remplissage d’audibilité" Category="Débogage"/>
   <option ID="OptionDrawFloodOlf" DisplayText="Afficher le remplissage olfactif" Category="Débogage"/>
+  <option ID="OptionDrawFloodExplore" DisplayText="Afficher le remplissage de l’exploration automatique" Category="Débogage"/>
   <option ID="OptionDrawArcs" DisplayText="Tracer l’historique des arcs électriques pour les derniers tours" Category="Débogage"/>
   <option ID="OptionWriteSoundsToLog" DisplayText="Enregistrer les noms des fichiers sonores joués dans le journal des messages" Category="Débogage"/>
   <option ID="OptionDisableSoundPreload" DisplayText="Désactiver le préchargement des sons" Category="Débogage"/>

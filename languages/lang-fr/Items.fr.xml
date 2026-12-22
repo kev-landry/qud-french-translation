@@ -263,16 +263,19 @@
   <object Name="Gaslight Dagger" Load="Merge">
     <part Name="Render" DisplayName="kriss à {{gaslight|lampe à gaz}}"/>
     <part Name="Description" Short="Par un trou dans la prise de bois, un faisceau de lumière pâle se dessine, chauffe à la température de fusion de l’acier et tourne à l’écart."/>
+    <part Name="Gaslight" ChargedName="kriss à {{gaslight|lampe à gaz}}" UnchargedName="kriss à lampe à gaz"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gaslight Sword" Load="Merge">
     <part Name="Render" DisplayName="épée à {{gaslight|lampe à gaz}}"/>
     <part Name="Description" Short="Par un trou dans la prise de bois, il tire un faisceau de lumière pâle, long et étroit, qui se réchauffe à la température de fusion de l’acier et se déplace."/>
+    <part Name="Gaslight" ChargedName="épée à {{gaslight|lampe à gaz}}" UnchargedName="épée à lampe à gaz"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gaslight Chisel" Load="Merge">
     <part Name="Render" DisplayName="ciseau à {{gaslight|lampe à gaz}}"/>
     <part Name="Description" Short="Par un trou dans la prise de bois, un faisceau de lumière pâle se dessine, chauffe à la température de fusion de l’acier et tourne à l’écart."/>
+    <part Name="Gaslight" ChargedName="ciseau à {{gaslight|lampe à gaz}}" UnchargedName="ciseau à lampe à gaz"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Battle Axe" Load="Merge">
@@ -1437,6 +1440,15 @@
     <part Name="Description" Short="Une chose de barbe caudale est plantée dans un joyau de rosée empoisonnée."/>
     <xtagGrammar gender="m"/>
   </object>
+  <object Name="Stinger Poison" Load="Merge">
+    <tag Name="VariantName" Value="Stinger (Venin empoisonnant)"/>
+  </object>
+  <object Name="Stinger Paralysis" Load="Merge">
+    <tag Name="VariantName" Value="Piquet paralysant"/>
+  </object>
+  <object Name="Stinger Confusion" Load="Merge">
+    <tag Name="VariantName" Value="Dard (Venin Confus)"/>
+  </object>
   <object Name="Horns" Load="Merge">
     <part Name="Render" DisplayName="cornes"/>
     <part Name="Description" Short="Une paire d’extrusions osseuses gravées de rainures s’étendent vers un point symétrique au-dessus de la tête."/>
@@ -1827,7 +1839,7 @@
     <part Name="Render" DisplayName="sac à dos {{b-B-Y-Y-Y-Y-Y-Y-B-b alternation|Gyroptera}}"/>
     <part Name="Description" Short="Les lames articulées se déploient pour former une vis aérienne qui est soufflée vers le haut par un propulseur aérien monté en dessous. Sur activation, l’équippeur prend le vol."/>
     <part Name="BootSequence" VerbOnBootInitialized="une toux" VerbOnBootDone="un bruit de moteur" VerbOnBootAborted="éclaboussure"/>
-    <part Name="MechanicalWings" NameForStatus="Le train de conduite"/>
+    <part Name="MechanicalWings" NameForStatus="Le train de conduite" FlightSourceDescription="sac à dos Gyroptera"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Helping Hands" Load="Merge">
@@ -1848,6 +1860,7 @@
   <object Name="Quartzfur Cloak" Load="Merge">
     <part Name="Render" DisplayName="cape en {{Y|fourrure de quartz}}"/>
     <part Name="Description" Short="La peau imprégnée de prismes était arrachée à un singe mort et sciée en un manteau."/>
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:subir= des dégâts (=amount=) à cause de l’armure de quartz." MessageWithOriginTemplate="=target.Does:subir= des dégâts (=amount=) à cause de =origin.its:m= armure de quartz."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Strength Exo" Load="Merge">
@@ -1981,6 +1994,7 @@
   <object Name="Quartzfur Hat" Load="Merge">
     <part Name="Render" DisplayName="chapeau en {{Y|quartz}}"/>
     <part Name="Description" Short="La peau couverte de prismes était arrachée à un singe mort et sciée dans un chapeau."/>
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:subir= des dégâts (=amount=) à cause de l’armure de quartz." MessageWithOriginTemplate="=target.Does:subir= des dégâts (=amount=) à cause de =origin.its:m= armure de quartz."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Crysteel Coronet" Load="Merge">
@@ -2295,6 +2309,7 @@
   <object Name="Quartzfur Gloves" Load="Merge">
     <part Name="Render" DisplayName="gants en {{Y|quartzfur}}"/>
     <part Name="Description" Short="La peau couverte de prismes était arrachée à un singe mort et sciée en deux gants."/>
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:subir= des dégâts (=amount=) à cause de l’armure de quartz." MessageWithOriginTemplate="=target.Does:subir= des dégâts (=amount=) à cause de =origin.its:m= armure de quartz."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Crysteel Gauntlets" Load="Merge">
@@ -2453,7 +2468,7 @@
   <object Name="Anti-Gravity Boots" Load="Merge">
     <part Name="Render" DisplayName="{{K|chaussures anti-gravité}}"/>
     <part Name="Description" Short="Les bandes ur-métales sur les semelles sont magnétisées par des bobines bosoniques, ce qui produit une bande continue de bulles de masse négative qui repoussent le porteur vers le haut."/>
-    <part Name="MechanicalWings" NameForStatus="Système anti-gravité"/>
+    <part Name="MechanicalWings" NameForStatus="Système anti-gravité" FlightSourceDescription="chaussures anti-gravité"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Kaleidocera Krakows" Load="Merge">
@@ -2773,6 +2788,7 @@
   <object Name="Gear from the Great Machine" Load="Merge">
     <part Name="Render" DisplayName="équipement de la {{great machine|Grande Machine}}"/>
     <part Name="Description" Short="Détachée de son temple de la machine illuminé qui orbite autour d’une étoile située à plusieurs centaines de milliers d’années-lumière, la grande machine s’arrête en stase. La poussière provenant de centaines de maisons planétaires voisines effleure ses dents en spirale, tandis que son alésage est huilé d’amarante et d’huile d’encens cultivée sur la durée d’une civilisation cultivée."/>
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:subir= des dégâts (=amount=) à cause de l’armure dentée." MessageWithOriginTemplate="=target.Does:subir= des dégâts (=amount=) à cause de =origin.its:m= armure dentée."/>
     <part Name="RulesDescription" Text="Les armes brandies bloquées par ce bouclier ont 10% de chances de se désarmer."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>

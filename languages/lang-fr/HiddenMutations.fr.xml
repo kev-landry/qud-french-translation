@@ -2,10 +2,10 @@
 <mutations Lang="fr" Encoding="utf-8" Hidden="true" ExcludeFromPool="true">
   <category Name="Physical">
     <mutation Name="Dark Vision" DisplayName="Vision sombre" BearerDescription="les voyants de l’obscurité">
-      <description/>
-      <leveltext>
+      <description>
                     <p>Vous voyez dans le noir.</p>
-                </leveltext>
+                </description>
+      <leveltext/>
     </mutation>
     <mutation Name="Heightened Smell" DisplayName="Odorat accru" BearerDescription="ceux qui ont un odorat accru,">
       <description>
@@ -41,37 +41,322 @@
                     </switch>
                 </leveltext>
     </mutation>
-    <mutation Name="Wall Climber" DisplayName="Monteur de mur" BearerDescription="les grimpeurs muraux"/>
-    <mutation Name="Spider Webs" DisplayName="Toiles d’araignée" BearerDescription="tisseurs de toiles"/>
-    <mutation Name="Frost Webs" DisplayName="Toiles de gel" BearerDescription="tisseurs de toiles de glace"/>
-    <mutation Name="Acid Slime Glands" DisplayName="Glandes de la souche acide" BearerDescription="des éclats acides"/>
-    <mutation Name="Sticky Tongue" DisplayName="Langue collante" BearerDescription="ceux qui ont la langue collante,"/>
-    <mutation Name="Spore Puff" DisplayName="Puff de spores" BearerDescription="ceux qui soufflent des spores"/>
-    <mutation Name="Magnetic Pulse" DisplayName="Pulsation magnétique" BearerDescription="ceux qui émettent des pulsations magnétiques"/>
-    <mutation Name="Urchin Belching" DisplayName="Éructation d’urchins" BearerDescription="ceux qui éructent des urchins"/>
-    <mutation Name="Waveform" DisplayName="Forme d’onde" BearerDescription="ceux qui bondissent le long d’une onde"/>
-    <mutation Name="Multiple Horns" DisplayName="Plusieurs cornes" BearerDescription="ceux qui possèdent plusieurs cornes"/>
-    <mutation Name="Astral" DisplayName="Astral" BearerDescription="l’Astral"/>
-    <mutation Name="Decarbonizer" DisplayName="Décarboniseur" BearerDescription="ceux qui extraient du carbone"/>
-    <mutation Name="Lithifying Gaze" DisplayName="Regard pétrifiant" BearerDescription="ceux qui pétrifient avec leur regard,"/>
-    <mutation Name="Crungling Gaze" DisplayName="Regard répugnant" BearerDescription="ceux qui provoquent des rêves avec leur regard"/>
-    <mutation Name="Liquid Font" DisplayName="Fonte liquide" BearerDescription="ceux qui jaillissent des fluides,"/>
-    <mutation Name="Irisdual Beam" DisplayName="Faisceau irisduel" BearerDescription="ceux qui projettent des faisceaux"/>
-    <mutation Name="Bilge Sphincter" DisplayName="Sphincter de cale" BearerDescription="la flèche scintillée"/>
-    <mutation Name="Crystallinity" DisplayName="Cristallinité" BearerDescription="le cristallin"/>
-    <mutation Name="Fear Aura" DisplayName="Aura de peur" BearerDescription="ceux qui ont des airs effrayants,"/>
-    <mutation Name="Burrowing" DisplayName="Creux" BearerDescription="ceux qui creusent sous terre"/>
-    <mutation Name="Liquid Spitter" DisplayName="Spitter liquide" BearerDescription="des spitters liquides"/>
-    <mutation Name="Freezing Ultraray" DisplayName="Ultrarayon de gel" BearerDescription="les mains gelées"/>
-    <mutation Name="Defensive Chromatophores" DisplayName="Chromatophores défensifs" BearerDescription="ceux qui scintillent"/>
-    <mutation Name="Fire Breath" DisplayName="Souffle de feu" BearerDescription="ceux qui soufflent le feu"/>
-    <mutation Name="Ice Breath" DisplayName="Souffle de glace" BearerDescription="ceux qui soufflent la glace"/>
-    <mutation Name="Normality Breath" DisplayName="Souffle de normalité" BearerDescription="ceux qui soufflent la normalité"/>
-    <mutation Name="Corrosive Breath" DisplayName="Souffle corrosif" BearerDescription="ceux au souffle corrosif"/>
-    <mutation Name="Confusing Breath" DisplayName="Souffle de confusion" BearerDescription="ceux au souffle déroutant"/>
-    <mutation Name="Stun Breath" DisplayName="Souffle étourdissant" BearerDescription="ceux au souffle étourdissant"/>
-    <mutation Name="Poison Breath" DisplayName="Souffle toxique" BearerDescription="ceux au souffle toxique"/>
-    <mutation Name="Sleep Breath" DisplayName="Souffle soporifique" BearerDescription="ceux au souffle soporifique"/>
+    <mutation Name="Wall Climber" DisplayName="Monteur de mur" BearerDescription="les grimpeurs muraux">
+      <description>
+                    <p>Vous pouvez vous déplacer sur les murs, et seulement sur les murs.</p>
+                </description>
+    </mutation>
+    <mutation Name="Spider Webs" DisplayName="Toiles d’araignée" BearerDescription="tisseurs de toiles">
+      <leveltext>
+                    <p>Vous portez deux filières avec lesquelles vous filez une soie collante.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Frost Webs" DisplayName="Toiles de gel" BearerDescription="tisseurs de toiles de glace">
+      <description>
+                    <p>Vous emplissez une zone proche de toiles givrées.</p>
+                    <br/>
+                    <statline Name="Range" DisplayName="Portée"/>
+                    <statline Name="Area" DisplayName="Surface de la région"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </description>
+    </mutation>
+    <mutation Name="Acid Slime Glands" DisplayName="Glandes de la souche acide" BearerDescription="des éclats acides">
+      <description>
+                    <p>Vous crachez une flaque d’acide corrosif.</p>
+                    <br/>
+                    <p>Couvre la zone avec de la vase acide.</p>
+                    <statline Name="Area" DisplayName="Surface de la région"/>
+                    <statline Name="Range" DisplayName="Portée"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </description>
+    </mutation>
+    <mutation Name="Sticky Tongue" DisplayName="Langue collante" BearerDescription="ceux qui ont la langue collante,">
+      <description>
+                    <p>Vous capturez des proies avec votre langue collante.</p>
+                </description>
+      <leveltext>
+                    <p>Vous attirez vers vous la créature la plus proche.</p>
+                    <statline Name="Range" DisplayName="Portée"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Spore Puff" DisplayName="Puff de spores" BearerDescription="ceux qui soufflent des spores">
+      <description>
+                    <p>Pour ce qui est de lâcher des bouffées, vous ne le cédez à personne.</p>
+                </description>
+    </mutation>
+    <mutation Name="Magnetic Pulse" DisplayName="Pulsation magnétique" BearerDescription="ceux qui émettent des pulsations magnétiques">
+      <description>
+                    <p>Vous émettez de puissantes pulsations magnétiques.</p>
+                </description>
+      <leveltext>
+                    <p>Après un tour d’échauffement, vous émettez une pulsation d’un rayon de <stat Name="Range"/> qui tente d’attirer vers vous les objets métalliques, y compris l’équipement en métal porté par les créatures.</p>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Urchin Belching" DisplayName="Éructation d’urchins" BearerDescription="ceux qui éructent des urchins">
+      <description>
+                    <p>Vous éructez divers oursins.</p>
+                </description>
+      <leveltext>
+                    <p>Vous éructez des oursins dans une zone proche.</p>
+                    <statline Name="Amount" DisplayName="Nombre d’oursins"/>
+                    <statline Name="Range" DisplayName="Portée"/>
+                    <statline Name="Radius" DisplayName="Rayon"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Waveform" DisplayName="Forme d’onde" BearerDescription="ceux qui bondissent le long d’une onde">
+      <description>
+                    <p>Vous vous précipitez le long d’une forme d’onde.</p>
+                </description>
+      <leveltext>
+                    <p>Vous vous précipitez dans une direction, causant des dégâts aux créatures que vous traversez.</p>
+                    <statline Name="Range" DisplayName="Portée"/>
+                    <statline Name="Damage" DisplayName="Dégâts"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Multiple Horns" DisplayName="Plusieurs cornes" BearerDescription="ceux qui possèdent plusieurs cornes">
+      <description>
+                    <p>Plusieurs cornes sortent de votre tête.</p>
+                </description>
+      <leveltext>
+                    <p>20% de chances d’éperonner votre adversaire lors d’une attaque de mêlée</p>
+                    <statline Name="Damage" DisplayName="Augmentation des dégâts"/>
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p>Les attaques qui éperonnent peuvent provoquer des saignements</p></case>
+                        <default><p>{{rules|Difficulté des jets de sauvegarde contre le saignement et intensité de celui-ci accrues}}</p></default>
+                    </switch>
+                    <p>+<stat Name="AV"/> VA</p>
+                    <p>Ne peut porter de casque</p>
+                    <p>Peut se lancer dans une charge destructrice après un tour d’échauffement.</p>
+                    <statline Name="Distance" DisplayName="Distance de charge"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Astral" DisplayName="Astral" BearerDescription="l’Astral">
+      <description>
+                    <p>Vous vivez dans un autre plan de réalité.</p>
+                </description>
+    </mutation>
+    <mutation Name="Decarbonizer" DisplayName="Décarboniseur" BearerDescription="ceux qui extraient du carbone">
+      <description>
+                    <p>Vous extraisez du carbone de la matière vivante.</p>
+                </description>
+      <leveltext>
+                    <p>Tire, après 3 tours d’échauffement, un faisceau qui tranche les membres de ses cibles.</p>
+                    <statline Name="BeamDistance" DisplayName="Distance du faisceau" Unit="case"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Lithifying Gaze" DisplayName="Regard pétrifiant" BearerDescription="ceux qui pétrifient avec leur regard,">
+      <description>
+                    <p>Vous transformez les choses en pierre avec votre regard.</p>
+                </description>
+      <leveltext>
+                    <p>Après <stat Name="Delay"/> tours d’échauffement, vous pouvez porter votre regard à <stat Name="Range" Unit="case"/> et pétrifier vos cibles.</p>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Crungling Gaze" DisplayName="Regard répugnant" BearerDescription="ceux qui provoquent des rêves avec leur regard">
+      <description>
+                    <p>Vous provoquez des rêves éveillés avec votre regard.</p>
+                </description>
+      <leveltext>
+                    <p>Après <stat Name="Delay"/> tours d’échauffement, vous pouvez porter votre regard à <stat Name="Range" Unit="case"/> et plonger votre cible dans un rêve éveillé.</p>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Liquid Font" DisplayName="Fonte liquide" BearerDescription="ceux qui jaillissent des fluides,">
+      <description>
+                    <p>Pour ce qui est de suinter des fluides, vous ne le cédez à personne.</p>
+                </description>
+    </mutation>
+    <mutation Name="Irisdual Beam" DisplayName="Faisceau irisduel" BearerDescription="ceux qui projettent des faisceaux">
+      <description>
+                    <p>Vous laissez choir, telle une mue, de puissants faisceaux à travers tout le spectre de la lumière et de la matière.</p>
+                </description>
+      <leveltext>
+                    <p>Tire <stat Name="Beams" Unit="faisceau"/> sur des ennemis au hasard à chaque tour pendant <stat Name="Duration"/></p>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Bilge Sphincter" DisplayName="Sphincter de cale" BearerDescription="la flèche scintillée">
+      <description>
+                    <p>Vous portez un tuyau de cale étranglé par un sphincter, avec lequel vous aspirez les liquides proches et les crachez sur vos ennemis, les faisant parfois tomber.</p>
+                </description>
+      <leveltext>
+                    <p>+6 Force</p>
+                    <p>+1 VA</p>
+                    <p>+100 Résistance à l’acide</p>
+                    <p>+300 réputation auprès des mollusques</p>
+                    <p>Le sphincter de cale agit comme une arme de mêlée.</p>
+                    <p>+50 en vitesse de déplacement quand vous traversez des cases contenant au moins 200 drams de liquide</p>
+                    <p>Vous pouvez cracher le liquide de votre case sur une zone proche.</p>
+                    <statline Name="Range" DisplayName="Portée du crachat"/>
+                    <statline Name="Area" DisplayName="Surface du crachat"/>
+                    <p>Chance de faire tomber les cibles en crachant : jet de Force ou d’Agilité contre le niveau du personnage</p>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge du crachat"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Crystallinity" DisplayName="Cristallinité" BearerDescription="le cristallin">
+      <description>
+                    <p>Vous êtes un être cristallin.</p>
+                </description>
+      <leveltext>
+                    <p>+4 VA</p>
+                    <p>-50 Résistance électrique</p>
+                    <p>25% de chances de réfracter les attaques à base de lumière</p>
+                    <p>Les effets qui créent des clones non biologiques de vous en produisent deux fois plus.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Fear Aura" DisplayName="Aura de peur" BearerDescription="ceux qui ont des airs effrayants,">
+      <description>
+                    <p>Vous faites peur aux créatures autour de vous.</p>
+                    <br/>
+                    <p>Vous faites fuir de terreur les créatures adjacentes.</p>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                    <p>De plus, il vous arrive d’effrayer des créatures passivement.</p>
+                </description>
+    </mutation>
+    <mutation Name="Burrowing" DisplayName="Creux" BearerDescription="ceux qui creusent sous terre">
+      <description>
+                    <p>Vous pouvez voyager sous terre en creusant.</p>
+                </description>
+      <leveltext>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Liquid Spitter" DisplayName="Spitter liquide" BearerDescription="des spitters liquides">
+      <description>
+                    <p>Vous crachez une flaque de liquide (<stat Name="Liquid"/>).</p>
+                    <br/>
+                    <statline Name="Area" DisplayName="Surface de la région"/>
+                    <statline Name="Range" DisplayName="Portée"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </description>
+    </mutation>
+    <mutation Name="Freezing Ultraray" DisplayName="Ultrarayon de gel" BearerDescription="les mains gelées">
+      <description>
+                    <p>Vous émettez des jets de givre par la bouche.</p>
+                </description>
+      <leveltext>
+                    <p>Émet un rayon de givre de <stat Name="Range"/> cases dans la direction de votre choix.</p>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                    <statline Name="Damage" DisplayName="Dégâts"/>
+                    <p>Ne peut porter d’accessoire de visage</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Defensive Chromatophores" DisplayName="Chromatophores défensifs" BearerDescription="ceux qui scintillent">
+      <description>
+                    <p>Dans les situations de stress, vous scintillez.</p>
+                </description>
+      <leveltext>
+                    <p>Vous ne pouvez pas agir pendant que vous scintillez.</p>
+                    <p>Plonge dans la confusion les créatures hostiles proches, selon le rang de confusion <stat Name="ConfusionRank"/>.</p>
+                    <statline Name="Duration" DisplayName="Durée"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Fire Breath" DisplayName="Souffle de feu" BearerDescription="ceux qui soufflent le feu">
+      <description>
+                    <p>Vous soufflez du feu.</p>
+                </description>
+      <leveltext>
+                    <p>Souffle du feu en cône.</p>
+                    <statline Name="Damage" DisplayName="Dégâts"/>
+                    <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="case"/>
+                    <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                    <switch Name="LevelMatch">
+                        <case Value="true"></case>
+                        <default><p>{{rules|Température augmentée}}</p></default>
+                    </switch>
+                </leveltext>
+    </mutation>
+    <mutation Name="Ice Breath" DisplayName="Souffle de glace" BearerDescription="ceux qui soufflent la glace">
+      <description>
+                    <p>Vous soufflez de la glace.</p>
+                </description>
+      <leveltext>
+                    <p>Souffle de la glace en cône.</p>
+                    <statline Name="Damage" DisplayName="Dégâts"/>
+                    <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="case"/>
+                    <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                    <switch Name="LevelMatch">
+                        <case Value="true"></case>
+                        <default><p>{{rules|Température diminuée}}</p></default>
+                    </switch>
+                </leveltext>
+    </mutation>
+    <mutation Name="Normality Breath" DisplayName="Souffle de normalité" BearerDescription="ceux qui soufflent la normalité">
+      <description>
+                    <p>Vous soufflez du gaz de normalité.</p>
+                </description>
+      <leveltext>
+                    <p>Souffle du gaz de normalité en cône.</p>
+                    <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="case"/>
+                    <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Corrosive Breath" DisplayName="Souffle corrosif" BearerDescription="ceux au souffle corrosif">
+      <description>
+                    <p>Vous soufflez du gaz corrosif.</p>
+                </description>
+      <leveltext>
+                    <p>Souffle du gaz corrosif en cône.</p>
+                    <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="case"/>
+                    <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Confusing Breath" DisplayName="Souffle de confusion" BearerDescription="ceux au souffle déroutant">
+      <description>
+                    <p>Vous soufflez du gaz de confusion.</p>
+                </description>
+      <leveltext>
+                    <p>Souffle du gaz de confusion en cône.</p>
+                    <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="case"/>
+                    <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Stun Breath" DisplayName="Souffle étourdissant" BearerDescription="ceux au souffle étourdissant">
+      <description>
+                    <p>Vous soufflez du gaz étourdissant.</p>
+                </description>
+      <leveltext>
+                    <p>Souffle du gaz étourdissant en cône.</p>
+                    <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="case"/>
+                    <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Poison Breath" DisplayName="Souffle toxique" BearerDescription="ceux au souffle toxique">
+      <description>
+                    <p>Vous soufflez du gaz toxique.</p>
+                </description>
+      <leveltext>
+                    <p>Souffle du gaz toxique en cône.</p>
+                    <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="case"/>
+                    <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
+    <mutation Name="Sleep Breath" DisplayName="Souffle soporifique" BearerDescription="ceux au souffle soporifique">
+      <description>
+                    <p>Vous soufflez du gaz du sommeil.</p>
+                </description>
+      <leveltext>
+                    <p>Souffle du gaz du sommeil en cône.</p>
+                    <statline Name="ConeLength" DisplayName="Longueur du cône" Unit="case"/>
+                    <statline Name="ConeAngle" DisplayName="Angle du cône" Unit="degré"/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </leveltext>
+    </mutation>
     <mutation Name="Plasma Emission" DisplayName="Émission de plasma," BearerDescription="ceux qui émettent du plasma,">
       <description>
                     <p>Vous libérez une explosion de <stat Name="GasName"/> autour de vous.</p>
@@ -165,9 +450,19 @@
     </mutation>
   </category>
   <category Name="Mental">
-    <mutation Name="Invisibility" DisplayName="Invisibilité" BearerDescription="l’invisible"/>
+    <mutation Name="Invisibility" DisplayName="Invisibilité" BearerDescription="l’invisible">
+      <description>
+                    <p>On ne peut pas vous voir.</p>
+                </description>
+    </mutation>
     <mutation Name="Interdiction" DisplayName="Interdiction" BearerDescription="ceux qui interdisent"/>
-    <mutation Name="Ley Shifting" DisplayName="Déplacement de ley" BearerDescription="ceux qui déplacent l’espace-temps"/>
+    <mutation Name="Ley Shifting" DisplayName="Déplacement de ley" BearerDescription="ceux qui déplacent l’espace-temps">
+      <description>
+                    <p>Vous déplacez l’espace-temps dans la région locale.</p>
+                    <br/>
+                    <statline Name="Cooldown" DisplayName="Temps de recharge"/>
+                </description>
+    </mutation>
     <mutation Name="Quantum Fugue" DisplayName="Fugue quantique" BearerDescription="fugitifs quantiques"/>
     <mutation Name="Reflect Shame" DisplayName="Réfléchissez à la honte" BearerDescription="ceux qui reflètent la honte">
       <description>

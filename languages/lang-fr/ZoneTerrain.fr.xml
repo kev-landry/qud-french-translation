@@ -77,6 +77,7 @@
   <object Name="Yuckwheat" Load="Merge">
     <part Name="Render" DisplayName="yuckwheat"/>
     <part Name="Description" Short="Les pétales de corail poussent du haut d’une tige fragile. Une houe en métal ou en os a écrasé ses frères et sœurs et répandu leurs fibres acides sur le sol."/>
+    <stag Name="Fiber" Value="cordon"/>
     <stag Name="FiberMaterial" Value="la paille"/>
     <xtagGrammar gender="m"/>
   </object>

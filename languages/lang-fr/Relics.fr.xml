@@ -1,62 +1,63 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <relics Lang="fr" Encoding="utf-8">
   <relictypemappings>
-    <relictypemapping Name="la hache" Type="Axe"/>
+    <relictypemapping Name="hache" Type="Axe"/>
     <relictypemapping Name="poignard" Type="ShortBlade"/>
-    <relictypemapping Name="dégueulasse" Type="ShortBlade"/>
+    <relictypemapping Name="dague" Type="ShortBlade"/>
+    <relictypemapping Name="épée" Type="LongBlade"/>
     <relictypemapping Name="l’épée" Type="LongBlade"/>
     <relictypemapping Name="marteau" Type="Cudgel"/>
-    <relictypemapping Name="la mace" Type="Cudgel"/>
+    <relictypemapping Name="masse" Type="Cudgel"/>
     <relictypemapping Name="marteaux" Type="Cudgel"/>
-    <relictypemapping Name="le pommel" Type="Cudgel"/>
-    <relictypemapping Name="roue" Type="Head"/>
+    <relictypemapping Name="pommeau" Type="Cudgel"/>
+    <relictypemapping Name="heaume" Type="Head"/>
     <relictypemapping Name="casque" Type="Head"/>
     <relictypemapping Name="armure" Type="Body"/>
-    <relictypemapping Name="Vêtements" Type="Body"/>
-    <relictypemapping Name="couverture de poitrine" Type="Body"/>
+    <relictypemapping Name="gilet" Type="Body"/>
+    <relictypemapping Name="cuirasse" Type="Body"/>
     <relictypemapping Name="masque" Type="Face"/>
-    <relictypemapping Name="brasserie" Type="Arm"/>
-    <relictypemapping Name="une paire de bottes" Type="Feet"/>
-    <relictypemapping Name="démarrage" Type="Feet"/>
-    <relictypemapping Name="des bottes" Type="Feet"/>
-    <relictypemapping Name="gants en fer" Type="Hands"/>
-    <relictypemapping Name="une paire de gants" Type="Hands"/>
-    <relictypemapping Name="une gante" Type="Hands"/>
-    <relictypemapping Name="des gants" Type="Hands"/>
-    <relictypemapping Name="gante" Type="Hands"/>
-    <relictypemapping Name="des gants" Type="Hands"/>
-    <relictypemapping Name="orbite flottante" Type="Floating"/>
-    <relictypemapping Name="artéfact" Type="Artifact"/>
+    <relictypemapping Name="bracelet" Type="Arm"/>
+    <relictypemapping Name="paire de bottes" Type="Feet"/>
+    <relictypemapping Name="botte" Type="Feet"/>
+    <relictypemapping Name="bottes" Type="Feet"/>
+    <relictypemapping Name="gantelet de fer" Type="Hands"/>
+    <relictypemapping Name="paire de gants" Type="Hands"/>
+    <relictypemapping Name="gant" Type="Hands"/>
+    <relictypemapping Name="gants" Type="Hands"/>
+    <relictypemapping Name="gantelet" Type="Hands"/>
+    <relictypemapping Name="gantelets" Type="Hands"/>
+    <relictypemapping Name="orbe flottant" Type="Floating"/>
+    <relictypemapping Name="artefact" Type="Artifact"/>
     <relictypemapping Name="outil de l’étoile" Type="Artifact"/>
     <relictypemapping Name="fusil" Type="Rifle"/>
-    <relictypemapping Name="bras long" Type="Rifle"/>
+    <relictypemapping Name="arme longue" Type="Rifle"/>
     <relictypemapping Name="pistolet" Type="Pistol"/>
-    <relictypemapping Name="arme" Type="Pistol"/>
-    <relictypemapping Name="bras court" Type="Pistol"/>
-    <relictypemapping Name="Traité" Type="Book"/>
+    <relictypemapping Name="arme à feu" Type="Pistol"/>
+    <relictypemapping Name="arme de poing" Type="Pistol"/>
+    <relictypemapping Name="traité" Type="Book"/>
     <relictypemapping Name="chronologie" Type="Book"/>
     <relictypemapping Name="philosophie" Type="Book"/>
     <relictypemapping Name="hypothèse" Type="Book"/>
-    <relictypemapping Name="compte" Type="Book"/>
+    <relictypemapping Name="récit" Type="Book"/>
     <relictypemapping Name="Lire l’horoscope" Type="Book"/>
-    <relictypemapping Name="Alégorie" Type="Book"/>
+    <relictypemapping Name="allégorie" Type="Book"/>
     <relictypemapping Name="vérité hivernale" Type="Book"/>
     <relictypemapping Name="repas" Type="Food"/>
-    <relictypemapping Name="fête" Type="Food"/>
+    <relictypemapping Name="festin" Type="Food"/>
     <relictypemapping Name="crâne" Type="Curio"/>
-    <relictypemapping Name="un dé à une face" Type="Curio"/>
-    <relictypemapping Name="un dé à deux faces" Type="Curio"/>
-    <relictypemapping Name="un dé à trois faces" Type="Curio"/>
-    <relictypemapping Name="un dé à quatre faces" Type="Curio"/>
-    <relictypemapping Name="un dé à cinq faces" Type="Curio"/>
-    <relictypemapping Name="un dé à six faces" Type="Curio"/>
-    <relictypemapping Name="un dé à sept faces" Type="Curio"/>
-    <relictypemapping Name="un dé à huit faces" Type="Curio"/>
-    <relictypemapping Name="un dé à neuf faces" Type="Curio"/>
+    <relictypemapping Name="dé à une face" Type="Curio"/>
+    <relictypemapping Name="dé à deux faces" Type="Curio"/>
+    <relictypemapping Name="dé à trois faces" Type="Curio"/>
+    <relictypemapping Name="dé à quatre faces" Type="Curio"/>
+    <relictypemapping Name="dé à cinq faces" Type="Curio"/>
+    <relictypemapping Name="dé à six faces" Type="Curio"/>
+    <relictypemapping Name="dé à sept faces" Type="Curio"/>
+    <relictypemapping Name="dé à huit faces" Type="Curio"/>
+    <relictypemapping Name="dé à neuf faces" Type="Curio"/>
     <relictypemapping Name="dé à dix faces" Type="Curio"/>
     <relictypemapping Name="dé à douze faces" Type="Curio"/>
     <relictypemapping Name="dé à vingt faces" Type="Curio"/>
-    <relictypemapping Name="monnaie" Type="Curio"/>
+    <relictypemapping Name="pièce de monnaie" Type="Curio"/>
     <relictypemapping Name="bouclier" Type="Shield"/>
   </relictypemappings>
 </relics>
