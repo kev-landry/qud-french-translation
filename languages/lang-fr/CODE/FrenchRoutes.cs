@@ -31,6 +31,8 @@ namespace LanguagesOfQudFrench
     ///   {name:map}             the captured text translated by a map of maps.tsv;
     ///   {name:de}, {name:a}    the captured text after "de" or "à", contracted
     ///                          ("du fouilleur", "aux ruines"); also {name:map:de};
+    ///   {name:map:player}      the translation of the map agreed with the player
+    ///                          ("tué", "tuée");
     ///   {name:dégât|dégâts}    the captured number followed by the singular or plural;
     ///   {? et {name}}          a part written only when the groups it uses matched.
     ///
@@ -59,7 +61,8 @@ namespace LanguagesOfQudFrench
 
         private enum PieceKind { Literal, Capture, Count, Optional }
 
-        private enum Contraction { None, De, A }
+        // What is done to a capture once translated: contracted, or agreed with the player.
+        private enum Contraction { None, De, A, Player }
 
         private sealed class Piece
         {
@@ -89,6 +92,12 @@ namespace LanguagesOfQudFrench
             this.lexicon = lexicon;
         }
 
+        /// <summary>
+        /// Agrees a French participle with the player, whom the sentence addresses as "vous".
+        /// The game side sets it; without it the participle stays masculine.
+        /// </summary>
+        public Func<string, string> AgreeWithPlayer { get; set; }
+
         public int Count { get { return ruleIds.Count; } }
 
         /// <summary>The identifiers of the rules, in file order.</summary>
@@ -112,7 +121,7 @@ namespace LanguagesOfQudFrench
         {
             string name = fields[0];
             if (!IsIdentifier(name)) return "invalid map name \"" + name + "\"";
-            if (name == "de" || name == "a") return "\"" + name + "\" is a built-in transformation, not a map";
+            if (name == "de" || name == "a" || name == "player") return "\"" + name + "\" is a built-in transformation, not a map";
             Dictionary<string, string> map;
             if (!maps.TryGetValue(name, out map))
             {
@@ -335,8 +344,12 @@ namespace LanguagesOfQudFrench
                     if (!long.TryParse(group.Value, NumberStyles.None, CultureInfo.InvariantCulture, out count)) return false;
                     text += " " + (FrenchInflection.IsPluralCount(count) ? piece.Plural : piece.Singular);
                 }
-                else if (piece.Contraction == Contraction.De) text = FrenchGrammar.De(text, lexicon);
+                // A name that opened the English sentence loses its capital inside the French one.
+                if (start == 0 && (piece.Contraction == Contraction.De || piece.Contraction == Contraction.A)) text = FrenchGrammar.LowerArticle(text);
+
+                if (piece.Contraction == Contraction.De) text = FrenchGrammar.De(text, lexicon);
                 else if (piece.Contraction == Contraction.A) text = FrenchGrammar.A(text);
+                else if (piece.Contraction == Contraction.Player && AgreeWithPlayer != null) text = AgreeWithPlayer(text);
                 builder.Append(text);
             }
             return true;
@@ -422,7 +435,7 @@ namespace LanguagesOfQudFrench
             literal.Length = 0;
         }
 
-        // "name", "name:map", "name:de", "name:map:de", "name:singular|plural".
+        // "name", "name:map", "name:de", "name:map:de", "name:map:player", "name:singular|plural".
         private static bool TryParseToken(string token, out Piece piece)
         {
             piece = new Piece { Kind = PieceKind.Capture };
@@ -446,6 +459,7 @@ namespace LanguagesOfQudFrench
             string last = steps[steps.Length - 1];
             if (last == "de") piece.Contraction = Contraction.De;
             else if (last == "a") piece.Contraction = Contraction.A;
+            else if (last == "player") piece.Contraction = Contraction.Player;
             int mapSteps = piece.Contraction == Contraction.None ? steps.Length : steps.Length - 1;
             if (mapSteps > 1) return false;
             if (mapSteps == 1)

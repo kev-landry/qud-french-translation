@@ -322,3 +322,41 @@ Quest	Spread Klanq onto Une Hache\nPuff Klanq spores onto une hache	Répandre Kl
 Quest	Spread Klanq at the Rust Wells\nPuff Klanq spores in the vicinity of the Rust Wells.	Répandre Klanq aux puits de rouille\nSoufflez des spores de Klanq aux environs des puits de rouille.	klanq-place	code:SpreadPax.cs:207
 Quest	Spread Klanq in Omonporch\nPuff Klanq spores in the vicinity of Omonporch.	Répandre Klanq à Omonporch\nSoufflez des spores de Klanq aux environs d’Omonporch.	klanq-place	code:SpreadPax.cs:207
 Quest	Bless the 5 of Iyur Ut, when =name= cemented a historic alliance with the godhead Klanq and the two became one! Together the being known as Klanq-=name= puffed the Royal Vapor into every nook and crevice of Qud.	Béni soit le 5 d’Iyur Ut, quand =name= scella une alliance historique avec la déité Klanq et que les deux ne firent plus qu’un ! Ensemble, l’être connu sous le nom de Klanq-=name= souffla la Vapeur royale dans les moindres recoins de Qud.	klanq-gospel	code:SpreadPax.cs:246
+
+# --- Seen in game on 2026-12-22: blows, deaths, journal
+MessageLog	You don't penetrate le croco's armor with votre canne {{engraved|gravée}}. {{y|[8]}}	Vous ne percez pas l’armure du croco avec votre canne {{engraved|gravée}}. {{y|[8]}}	melee-player-no-pierce	log:2026-12-22
+MessageLog	You don't penetrate les fouilleurs' armor.	Vous ne percez pas l’armure des fouilleurs.	melee-player-no-pierce	code:Combat.cs:1582
+MessageLog	Le croco doesn't penetrate your armor with sa morsure! [15]	Le croco ne perce pas votre armure avec sa morsure ! [15]	melee-attacker-no-pierce	log:2026-12-22
+MessageLog	Les fouilleurs don't penetrate your armor.	Les fouilleurs ne percent pas votre armure.	melee-attacker-no-pierce	code:Combat.cs:1597
+MessageLog	Your laser beam doesn't penetrate l’automate's armor.	Votre faisceau laser ne perce pas l’armure de l’automate.	laser-no-pierce-player	code:LightManipulation.cs:385
+MessageLog	Le fouilleur's laser beam doesn't penetrate your armor.	Le faisceau laser du fouilleur ne perce pas votre armure.	laser-no-pierce	code:LightManipulation.cs:389
+MessageLog	Votre flèche fails to penetrate la tortue's armor!	Votre flèche ne perce pas l’armure de la tortue !	missile-no-pierce	code:MissileWeapon.cs:1814
+MessageLog	La flèche du fouilleur fails to penetrate your armor!	La flèche du fouilleur ne perce pas votre armure !	missile-no-pierce-you	code:MissileWeapon.cs:1825
+MessageLog	La seringue fails to penetrate le croco's armor and est destroyed.	La seringue ne perce pas l’armure du croco et se brise.	tonic-no-pierce	code:Tonic.cs:337
+MessageLog	La petite roche du babouin massif hits you!	La petite roche du babouin massif vous touche !	thrown-reaches-player	log:2026-12-22
+MessageLog	La petite roche du babouin massif hits la chèvre!	La petite roche du babouin massif touche la chèvre !	thrown-reaches	code:GameObject.cs:16248
+Popup	You note this piece of information in the {{W|Sultan Histories > Mehrad}} section of your journal.	Vous notez cette information dans la section {{W|Histoires des sultans}}{{W| > Mehrad}} de votre journal.	journal-note	log:2026-12-22
+Popup	{{W|Un secret}}\n\nYou note this piece of information in the {{W|Gossip and Lore}} section of your journal.	{{W|Un secret}}\n\nVous notez cette information dans la section {{W|Rumeurs et savoirs}} de votre journal.	journal-note	code:JournalObservation.cs:130
+MessageLog	Your glow dims until it's extinguished.	Votre lueur faiblit, puis s’éteint.	glow-end-player	log:2026-12-22
+MessageLog	Le fouilleur's glow dims until it's extinguished.	La lueur du fouilleur faiblit, puis s’éteint.	glow-end	code:Luminous.cs:50
+Description	Base demeanor: {{g|docile}}	Comportement naturel : {{g|docile}}	behaviour	log:2026-12-22
+Description	Engagement style: {{g|defensive}}	Style de combat : {{g|défensif}}	fighting-style	code:Brain.cs:2402
+Description	Fighting {{r|un croco}}	Adversaire : {{r|un croco}}	fighting	code:Brain.cs:2410
+Ability	+1/2 to penetration rolls, -2/-3 to hit while wielding a long blade in your primary hand	+1/2 aux jets de pénétration, -2/-3 pour toucher avec une lame longue dans la main principale	ability-stance-aggressive	log:2026-12-22
+Ability	+2/3 DV while wielding a long blade in your primary hand	+2/3 de DV avec une lame longue dans la main principale	ability-stance	log:2026-12-22
+Ability	+2/3 to hit while wielding a long blade in your primary hand	+2/3 pour toucher avec une lame longue dans la main principale	ability-stance	log:2026-12-22
+Journal	You were killed by un chérubin arbre véloce.	Vous avez été tué par un chérubin arbre véloce.	death-blow	log:2026-12-22
+Journal	You were bitten to death by un babouin massif.	Vous avez été mordu à mort par un babouin massif.	death-blow	log:2026-12-22
+Journal	You were accidentally immolated via reflected damage by Mehmet.	Vous avez été accidentellement brûlé vif à la suite de dégâts renvoyés par Mehmet.	death-blow	code:Physics.cs:1026
+Journal	You were vaporized.	Vous avez été vaporisé.	death-blow	code:Physics.cs:4440
+Journal	You were crushed by falling rocks.	Vous avez été écrasé par une chute de pierres.	death-rocks	code:TrembleEarthquakes.cs:80
+Journal	You were turned to stone by the gaze of un fouilleur.	Vous avez été changé en pierre par le regard d’un fouilleur.	death-gaze	code:StoneGaze.cs:92
+Journal	You were accidentally killed by colliding with un arbre.	Vous êtes accidentellement mort en percutant un arbre.	death-collision	code:Physics.cs:959
+Journal	You died of poison from le fouilleur.	Vous êtes mort empoisonné à cause du fouilleur.	death-ailment	code:Physics.cs:896
+Journal	You bled to death.	Vous êtes mort vidé de votre sang.	death-ailment	code:Physics.cs:903
+Journal	Your vital essence was drained to extinction by une sangsue.	Votre essence vitale a été drainée jusqu’à extinction par une sangsue.	death-drained	code:Physics.cs:938
+Journal	Your metabolism failed from un tonique.	Votre métabolisme a lâché à cause d’un tonique.	death-metabolism	code:Physics.cs:931
+Journal	You convinced yourself you were killed by un fouilleur.	Vous vous êtes convaincu d’avoir été tué par un fouilleur.	death-illusion	code:Physics.cs:999
+Journal	Your hearts stopped.	Vos cœurs se sont arrêtés.	death-fixed	code:CardiacArrest.cs:212
+Journal	On the 2e of Simmun Ut, vous avez été tué par un chérubin arbre véloce.	Le 2e de Simmun Ut, vous avez été tué par un chérubin arbre véloce.	journal-death	code:GameObject.cs:15762
+Popup	Vous êtes mort.\n\nVous avez été tué par un chérubin arbre véloce.	Vous êtes mort.\n\nVous avez été tué par un chérubin arbre véloce.	-	code:CheckpointingSystem.cs:105

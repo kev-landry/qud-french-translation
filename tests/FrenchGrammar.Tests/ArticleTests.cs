@@ -321,6 +321,20 @@ namespace LanguagesOfQudFrench.Tests
         }
 
         [Theory]
+        [InlineData("Le babouin massif", "le babouin massif")]
+        [InlineData("L’automate", "l’automate")]
+        [InlineData("{{r|Une hache}}", "{{r|une hache}}")]
+        [InlineData("Les fouilleurs", "les fouilleurs")]
+        [InlineData("Lebah", "Lebah")]
+        [InlineData("Mehmet", "Mehmet")]
+        [InlineData("", "")]
+        [InlineData(null, null)]
+        public void A_phrase_that_opened_a_sentence_loses_the_capital_of_its_article(string phrase, string expected)
+        {
+            Assert.Equal(expected, FrenchGrammar.LowerArticle(phrase));
+        }
+
+        [Theory]
         [InlineData("Mehmet's", "Mehmet")]
         [InlineData("le fouilleur's", "le fouilleur")]
         [InlineData("les fouilleurs'", "les fouilleurs")]

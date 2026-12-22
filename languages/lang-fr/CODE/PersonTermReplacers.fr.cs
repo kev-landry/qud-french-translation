@@ -84,5 +84,28 @@ namespace LanguagesOfQudFrench
             IPronounProvider pronouns = PronounsOf(Object);
             return Context.Capitalize ? pronouns.CapitalizedParentTerm : pronouns.ParentTerm;
         }
+
+        // The species of a creature is an English word that the game also compares ("human",
+        // "dromad"): only what is displayed is translated (map "species" of ROUTES/maps.tsv).
+        private static string FrenchSpecies(VariableContext context, GameObject creature, string species)
+        {
+            string french = FrenchRoutes.TranslateWord("species", species ?? "creature");
+            // Said of a person, "humain" agrees with them; the other species are nouns.
+            if (species == "human")
+                french = FrenchInflection.AgreeWord(french, FrenchGrammarData.GenderOfPronouns(PronounsOf(creature)), false, FrenchGrammarData.Lexicon);
+            return context.Capitalize ? FrenchGrammar.Capitalize(french) : french;
+        }
+
+        [VariableReplacer(Override = true, Capitalization = true)]
+        public static string Species(VariableContext Context, GameObject Object)
+        {
+            return Object == null ? null : FrenchSpecies(Context, Object, Object.GetSpecies());
+        }
+
+        [VariableReplacer(Override = true, Capitalization = true)]
+        public static string ApparentSpecies(VariableContext Context, GameObject Object)
+        {
+            return Object == null ? null : FrenchSpecies(Context, Object, Object.GetApparentSpecies());
+        }
     }
 }

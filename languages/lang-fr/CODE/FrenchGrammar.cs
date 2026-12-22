@@ -471,6 +471,24 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
+        /// A noun phrase that opened a sentence, for use inside one: "Le babouin" gives
+        /// "le babouin", "L’automate" gives "l’automate". A phrase that does not start with
+        /// an article is a proper name and stays as it is.
+        /// </summary>
+        public static string LowerArticle(string phrase)
+        {
+            if (string.IsNullOrEmpty(phrase)) return phrase;
+            int start = SkipMarkup(phrase, 0);
+            if (start >= phrase.Length || !char.IsUpper(phrase[start])) return phrase;
+            string lowered = phrase.Substring(0, start) + char.ToLowerInvariant(phrase[start]) + phrase.Substring(start + 1);
+            if (StartsWithElidedArticle(lowered, start)) return lowered;
+            int next;
+            foreach (string article in new[] { "le", "la", "les", "un", "une", "des" })
+                if (StartsWithWord(lowered, start, article, out next)) return lowered;
+            return phrase;
+        }
+
+        /// <summary>
         /// Reads back the possessor from the English possessive the game builds with
         /// Grammar.MakePossessive: "Mehmet's" gives "Mehmet", "les fouilleurs'" gives
         /// "les fouilleurs". Closing colour markup stays in place:

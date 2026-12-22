@@ -2840,7 +2840,7 @@ Irez-vous, alors ? Offrirez-vous mon colifichet au Puits ?
 Il n’y a nulle bonté dans le Grand Désert. Je ne peux pas y aller et vivre.
   </string>
   <string Context="Conversation Irudad.Start.Text.Text" ID="-mm. Mmm? =player.FormalAddressTerm=.">
--mm. Mmm ? =player.FormalAddressTerm=.
+Humm. Mmm ? =player.FormalAddressTerm=.
   </string>
   <string Context="Conversation Irudad.Start.Text.Text2" ID="{{emote|*Elder Irudad smiles.*}}">
 {{emote|*Irudad l’Ancien sourit.*}}
@@ -2856,7 +2856,7 @@ Entrez donc... venez vous asseoir à l’ombre fraîche, là, sur un coussin.
 Que l’eau vous garde, =name=. Venez vous asseoir avec moi.
   </string>
   <string Context="Conversation Irudad.Welcome.Text" ID="-mm. Mmm? =player.FormalAddressTerm=?&#10;&#10;{{emote|*Elder Irudad smiles.*}}&#10;&#10;Live and drink. Come in- come sit 'neath the cool shade, 'cross a pillow there. And welcome to Joppa.&#10;&#10;You may drink of our freshwater, too, and quench your thirst.">
--mm. Mmm ? =player.FormalAddressTerm= ?
+Humm. Mmm ? =player.FormalAddressTerm= ?
 
 {{emote|*Irudad l’Ancien sourit.*}}
 
@@ -2889,7 +2889,7 @@ Que pouvez-vous me dire du Six Day Stilt ?
 Argyve veut que je rencontre les Barathrumites.
   </string>
   <string Context="Conversation Irudad.Joppa.Text" ID="-this? The oasis-hamlet. 'Neath the shelf of the world. A million breaths of salt the wind heaves over the Great Salt Desert Moghra'yi. And to the east, the rotting jungles of Qud.&#10;&#10;Here in the crack between the two, watervine can grow, and we grow it. mmm, =player.formalAddressTerm=.">
--ici ? Le hameau-oasis. Sous le rebord du monde. Le vent soulève un million de souffles de sel par-dessus Moghra’yi, le Grand Désert de Sel. Et à l’est, les jungles pourrissantes de Qud.
+Ici ? Le hameau-oasis. Sous le rebord du monde. Le vent soulève un million de souffles de sel par-dessus Moghra’yi, le Grand Désert de Sel. Et à l’est, les jungles pourrissantes de Qud.
 
 Ici, dans la fente entre les deux, la vigne d’eau peut pousser, et nous la faisons pousser. mmm, =player.formalAddressTerm=.
   </string>
@@ -2897,31 +2897,31 @@ Ici, dans la fente entre les deux, la vigne d’eau peut pousser, et nous la fai
 Que pouvez-vous me dire de Qud ?
   </string>
   <string Context="Conversation Irudad.Qud.Text" ID="-mm, there? Land slopes up and is toothed in chrome steeples, ageless things. Looming over the old-earth tunnels, pillowed in rotting jungle and fungus groves. And broken against the mounts of the north, they are, in the shadow of the Spindle...&#10;&#10;There are people, friends, communities. And friends-to-noone, too. History is thick as the high salt sun, =player.formalAddressTerm=, and where the past is ground up like matz meal, a mix of life sets in.&#10;&#10;-mm, adventurous ones set off for their own splinter of artifact. To both Fates, life and death...">
--mm, là-bas ? La terre s’élève, hérissée de clochers de chrome, choses sans âge. Ils dominent les tunnels de l’ancienne terre, au creux de la jungle pourrissante et des bosquets fongiques. Et ils se brisent contre les monts du nord, dans l’ombre du Spindle...
+Humm, là-bas ? La terre s’élève, hérissée de clochers de chrome, choses sans âge. Ils dominent les tunnels de l’ancienne terre, au creux de la jungle pourrissante et des bosquets fongiques. Et ils se brisent contre les monts du nord, dans l’ombre du Spindle...
 
 Il y a des gens, des amis, des communautés. Et des amis-de-personne, aussi. L’histoire y est épaisse comme le haut soleil de sel, =player.formalAddressTerm=, et là où le passé est moulu comme farine de matza, un mélange de vies prend.
 
--mm, les plus aventureux s’en vont chercher leur éclat d’artefact. Vers les deux Destins, la vie et la mort...
+Humm, les plus aventureux s’en vont chercher leur éclat d’artefact. Vers les deux Destins, la vie et la mort...
   </string>
   <string Context="Conversation Irudad.Wares.Text" ID="-here? Speak to my daughter through the east door, for herbs. And sitting Tam in the southeast has all manner of trinket, against his chests o' drawers.">
--ici ? Parlez à ma fille, par la porte de l’est, pour les herbes. Et Tam, assis au sud-est contre ses commodes, a toutes sortes de babioles.
+Ici ? Parlez à ma fille, par la porte de l’est, pour les herbes. Et Tam, assis au sud-est contre ses commodes, a toutes sortes de babioles.
   </string>
   <string Context="Conversation Irudad.Work.Text" ID="-mm, work? The farmers are plagued by cave vermin. You might speak to Mehmet o' there, by the southern watervine patch.&#10;&#10;And Argyve, too, =player.formalAddressTerm=. The tinker. Always looking for trinkets to wire between, heh. Go through his hut of sheet metal, to the southwest.">
--mm, du travail ? La vermine des grottes tourmente les cultivateurs. Vous pourriez parler à Mehmet, là-bas, près du carré de vigne d’eau du sud.
+Humm, du travail ? La vermine des grottes tourmente les cultivateurs. Vous pourriez parler à Mehmet, là-bas, près du carré de vigne d’eau du sud.
 
 Et à Argyve, aussi, =player.formalAddressTerm=. Le bricoleur. Toujours en quête de babioles à relier par des fils, héh. Allez voir dans sa hutte de tôle, au sud-ouest.
   </string>
   <string Context="Conversation Irudad.WorkAfter.Text" ID="-mm, work? Try Argyve, =player.formalAddressTerm=. The tinker. Always looking for trinkets to wire between, heh. Go through his hut of sheet metal, to the southwest.">
--mm, du travail ? Voyez Argyve, =player.formalAddressTerm=. Le bricoleur. Toujours en quête de babioles à relier par des fils, héh. Allez voir dans sa hutte de tôle, au sud-ouest.
+Humm, du travail ? Voyez Argyve, =player.formalAddressTerm=. Le bricoleur. Toujours en quête de babioles à relier par des fils, héh. Allez voir dans sa hutte de tôle, au sud-ouest.
   </string>
   <string Context="Conversation Irudad.Stiltbound.Text" ID="-ahh, mm, such spectacle. The statues within, a revelation to the eyes. Chandlers enough to drain your skins dry 'twixt Shallows and Beetle Moon.">
--ahh, mm, quel spectacle. Les statues, à l’intérieur, une révélation pour les yeux. Et assez de marchands pour mettre vos outres à sec entre les Hauts-fonds et la lune des scarabées.
+Ahh, mm, quel spectacle. Les statues, à l’intérieur, une révélation pour les yeux. Et assez de marchands pour mettre vos outres à sec entre les Hauts-fonds et la lune des scarabées.
   </string>
   <string Context="Conversation Irudad.Barathrumites.Text" ID="-mm, Barathrumites. Strange draft o'those bearfolk. They, mm, hah. They care not overly for outsiders. I hope Argyve sold you not a better welcome than you'll have.">
--mm, les Barathrumites. Étrange engeance que ces gens-ours. Ils, mm, hah. Ils ne raffolent pas des étrangers. J’espère qu’Argyve ne vous a pas promis meilleur accueil que celui que vous aurez.
+Humm, les Barathrumites. Étrange engeance que ces gens-ours. Ils, mm, hah. Ils ne raffolent pas des étrangers. J’espère qu’Argyve ne vous a pas promis meilleur accueil que celui que vous aurez.
   </string>
   <string Context="Conversation Irudad.FinishedRedrock.Text" ID="-this? Oh? Oh...&#10;&#10;{{emote|*Elder Irudad pauses for several minutes.*}}&#10;&#10;Warted leg? mm. Foul smell of sour gum? mmm. Moon and sun....&#10;&#10;A girshling? This is a girshling.">
--ceci ? Oh ? Oh...
+Ceci ? Oh ? Oh...
 
 {{emote|*Irudad l’Ancien se tait pendant plusieurs minutes.*}}
 
@@ -2939,7 +2939,7 @@ Créature de fléau, =player.formalAddressTerm=. mmm. Celui-ci...
 
 Celui-ci, tout couvert de glaire, s’est extirpé du boyau de cale d’Agolgot qui dort, dans la grotte sous le Cloaque...
 
--mm, mais ici ? Un girshlin, si loin à l’ouest ? Il doit y en avoir des centaines pour qu’un seul parvienne... mm, le Gyre s’élargit-il de nouveau ??
+Humm, mais ici ? Un girshlin, si loin à l’ouest ? Il doit y en avoir des centaines pour qu’un seul parvienne... mm, le Gyre s’élargit-il de nouveau ??
   </string>
   <string Context="Conversation Irudad.Girshling.GyreChoice.Text" ID="Gyre?">
 Le Gyre ?
@@ -2956,12 +2956,12 @@ J’ai remarqué qu’on avait arraché les crocs de la créature.
   <string Context="Conversation Irudad.Gyre.Text" ID="{{emote|*Elder Irudad pauses.*}}&#10;&#10;-mm, plagues. Of our great grandsires many-times-over. Salt, darkness, svardym-frog... Girshling.">
 {{emote|*Irudad l’Ancien marque une pause.*}}
 
--mm, les fléaux. Du temps de nos arrière-arrière-aïeux, et bien des fois avant eux. Le sel, les ténèbres, la grenouille-svardym... Le girshlin.
+Humm, les fléaux. Du temps de nos arrière-arrière-aïeux, et bien des fois avant eux. Le sel, les ténèbres, la grenouille-svardym... Le girshlin.
   </string>
   <string Context="Conversation Irudad.Agolgot2.Text" ID="{{emote|*Elder Irudad pauses.*}}&#10;&#10;-mm, =player.formalAddressTerm=. Do not like to sour the air with a harsh word! But this tiding bites my liver like acid. mm, must ask Nima for an elixir of yuckwheat...">
 {{emote|*Irudad l’Ancien marque une pause.*}}
 
--mm, =player.formalAddressTerm=. Je n’aime pas aigrir l’air d’un mot rude ! Mais cette nouvelle me mord le foie comme de l’acide. mm, il faut que je demande à Nima un élixir de yuckwheat...
+Humm, =player.formalAddressTerm=. Je n’aime pas aigrir l’air d’un mot rude ! Mais cette nouvelle me mord le foie comme de l’acide. mm, il faut que je demande à Nima un élixir de yuckwheat...
   </string>
   <string Context="Conversation Irudad.Agolgot2.GyreWightChoice.Text" ID="I talked to a strange figure next to the girshling.">
 J’ai parlé à une étrange silhouette, près du girshlin.
@@ -2976,7 +2976,7 @@ J’ai remarqué qu’on avait arraché les crocs de la créature.
 Pardon de vous causer de la peine, Ancien.
   </string>
   <string Context="Conversation Irudad.GyreWight.Text" ID="-mm, oh? In dyed robes, flashing gestures of hand? And ranting about pipe milk? A gyre wight, must be. They about worship the Girsh nephilim as gods.">
--mm, oh ? En robe teinte, avec de grands gestes des mains ? Et délirant sur le lait de tuyau ? Un revenant du Gyre, à coup sûr. C’est tout juste s’ils ne vénèrent pas les Nephilim de Girsh comme des dieux.
+Humm, oh ? En robe teinte, avec de grands gestes des mains ? Et délirant sur le lait de tuyau ? Un revenant du Gyre, à coup sûr. C’est tout juste s’ils ne vénèrent pas les Nephilim de Girsh comme des dieux.
   </string>
   <string Context="Conversation Irudad.GyreWight.NephilimChoice.Text" ID="Girsh nephilim?">
 Les Nephilim de Girsh ?
@@ -2984,41 +2984,41 @@ Les Nephilim de Girsh ?
   <string Context="Conversation Irudad.Nephilim.Text" ID="{{emote|*Elder Irudad pauses.*}}&#10;&#10;-mm, nephilim. Seventh plague. Girsh titans born on the Moon Stair, and quickened to life to eat our young. Sultan Resheph drove them back a chiliad ago, away to slumber. mm, do they rouse?">
 {{emote|*Irudad l’Ancien marque une pause.*}}
 
--mm, les Nephilim. Septième fléau. Des titans de Girsh, nés sur l’Escalier de la Lune et éveillés à la vie pour dévorer nos petits. Le sultan Resheph les a repoussés il y a une chiliade, jusqu’au sommeil. mm, se réveillent-ils ?
+Humm, les Nephilim. Septième fléau. Des titans de Girsh, nés sur l’Escalier de la Lune et éveillés à la vie pour dévorer nos petits. Le sultan Resheph les a repoussés il y a une chiliade, jusqu’au sommeil. mm, se réveillent-ils ?
   </string>
   <string Context="Conversation Irudad.Defanged.Text" ID="-mm, oh? A gyre wight, must be. They bind the teeth right up to their own gums, to make a show for the Girsh nephilim.">
--mm, oh ? Un revenant du Gyre, à coup sûr. Ils se fixent les crocs à même les gencives, pour se donner en spectacle aux Nephilim de Girsh.
+Humm, oh ? Un revenant du Gyre, à coup sûr. Ils se fixent les crocs à même les gencives, pour se donner en spectacle aux Nephilim de Girsh.
   </string>
   <string Context="Conversation Irudad.Defanged.NephilimChoice.Text" ID="Girsh nephilim?">
 Les Nephilim de Girsh ?
   </string>
   <string Context="Conversation Irudad.Apology.Text" ID="-mm? No, =player.formalAddressTerm=! Your finding is rich in value to us. We are poor farmers, and sharpen our vinereapers is all we can do. But others? Perhaps more.&#10;&#10;Take these prickly-boons as thanks. mm, I will not soon forget this, =name=. Leave me now to muse, kindly...">
--mm ? Non, =player.formalAddressTerm= ! Votre découverte nous est précieuse. Nous sommes de pauvres cultivateurs, et tout ce que nous pouvons faire, c’est aiguiser nos serpes à vigne. Mais d’autres ? Peut-être plus.
+Humm ? Non, =player.formalAddressTerm= ! Votre découverte nous est précieuse. Nous sommes de pauvres cultivateurs, et tout ce que nous pouvons faire, c’est aiguiser nos serpes à vigne. Mais d’autres ? Peut-être plus.
 
 Prenez ces dons-épineux en remerciement. mm, je n’oublierai pas cela de sitôt, =name=. Laissez-moi maintenant à mes pensées, je vous prie...
   </string>
   <string Context="Conversation Irudad.GyreReminder.Text" ID="-mm, yes? Plagues, a chiliad old. Seven such: girshlings, darkness. mm, svardym-frog...&#10;&#10;Ah, nephilim, too, =player.formalAddressTerm=. Girsh titans who eat the young of kith and kin. Sultan Resheph drove them under the earth, but do they stir??">
--mm, oui ? Des fléaux, vieux d’une chiliade. Il y en eut sept : les girshlins, les ténèbres. mm, la grenouille-svardym...
+Humm, oui ? Des fléaux, vieux d’une chiliade. Il y en eut sept : les girshlins, les ténèbres. mm, la grenouille-svardym...
 
 Ah, les Nephilim, aussi, =player.formalAddressTerm=. Des titans de Girsh qui dévorent les petits de nos parents et de nos proches. Le sultan Resheph les a chassés sous terre, mais remuent-ils ??
   </string>
   <string Context="Conversation Irudad.SlynthRequest.Text" ID="-mm, oh? You're wondering if they might come to Joppa, then?">
--mm, oh ? Vous vous demandez s’ils pourraient venir à Joppa, alors ?
+Humm, oh ? Vous vous demandez s’ils pourraient venir à Joppa, alors ?
   </string>
   <string Context="Conversation Irudad.SlynthRequestAccept.Text" ID="mm, I am for you, =name=. Any friend of yours is too a friend of Joppa, and if those friends desire shelter I wouldn't dare turn them away. I only hope these lilypad-folk have the patience for a farmer's life. -mm, not as exciting here as it was in the Palladium Reef.">
-mm, je suis de votre côté, =name=. Vos amis sont aussi les amis de Joppa, et si ces amis cherchent un abri, je n’oserais pas les renvoyer. J’espère seulement que ce peuple des nénuphars a la patience qu’il faut pour la vie de cultivateur. -mm, c’est moins palpitant ici qu’au Récif de Palladium.
+mm, je suis de votre côté, =name=. Vos amis sont aussi les amis de Joppa, et si ces amis cherchent un abri, je n’oserais pas les renvoyer. J’espère seulement que ce peuple des nénuphars a la patience qu’il faut pour la vie de cultivateur. Humm, c’est moins palpitant ici qu’au Récif de Palladium.
   </string>
   <string Context="Conversation Irudad.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, Elder.">
 Tous mes remerciements, Ancien.
   </string>
   <string Context="Conversation Irudad.SlynthRequestReject.Text" ID="-mm, blessings upon your generous heart, =name=. I mean no slight to these slynth, but it is too great a favor you ask of the people of Joppa.">
--mm, béni soit votre cœur généreux, =name=. Je ne veux pas offenser ces slynth, mais c’est une trop grande faveur que vous demandez aux gens de Joppa.
+Humm, béni soit votre cœur généreux, =name=. Je ne veux pas offenser ces slynth, mais c’est une trop grande faveur que vous demandez aux gens de Joppa.
   </string>
   <string Context="Conversation Irudad.SlynthAbout.Text" ID="Have you spoken to the slynth, =name=? I am curious to hear what destination they choose.">
 Avez-vous parlé aux slynth, =name= ? Je suis curieux de savoir quelle destination ils ont choisie.
   </string>
   <string Context="Conversation Irudad.SlynthArrived.Text" ID="-mm, your luminous friends are settling in quite well.&#10;&#10;There is yet a pall of ennui among some, but such is the case for any party of brave migrants. Ah, they will find their ground or their path, all in time. Some farmers show some small discomfort but that will pass in time.">
--mm, vos lumineux amis prennent bien leurs marques.
+Humm, vos lumineux amis prennent bien leurs marques.
 
 Un voile d’ennui pèse encore sur certains, mais il en va ainsi de toute troupe de braves migrants. Ah, ils trouveront leur sol ou leur chemin, chaque chose en son temps. Quelques cultivateurs montrent un peu de gêne, mais cela passera avec le temps.
   </string>
@@ -3026,7 +3026,7 @@ Un voile d’ennui pèse encore sur certains, mais il en va ainsi de toute troup
 Merci, Ancien.
   </string>
   <string Context="Conversation Irudad.SlynthSettled.Text" ID="-mm, ah, =name=. Come see how the slynth have become a part of Joppa!&#10;&#10;Some cared not for the slow pace of our lives and struck out on their own, and with their thews and wits I have no doubt they will live to find purpose. mm, others are welcome to grow and flourish here in our marshes.">
--mm, ah, =name=. Venez voir comme les slynth font désormais partie de Joppa !
+Humm, ah, =name=. Venez voir comme les slynth font désormais partie de Joppa !
 
 Certains n’ont pas goûté la lenteur de nos vies et sont partis de leur côté ; avec leurs muscles et leur esprit, je ne doute pas qu’ils vivront assez pour trouver leur voie. mm, les autres peuvent croître et fleurir ici, dans nos marais, et c’est de bon cœur.
   </string>
@@ -3070,7 +3070,7 @@ Pouvez-vous me parler de votre village, Joppa ?
 Je suis en quête de travail.
   </string>
   <string Context="Conversation Mehmet.Name" ID="Mehmet, the tongue says. Live and drink, =name=.">
-Mehmet, à ce que dit la langue. Que l’eau vous garde, =name=.
+Ma langue dit Mehmet. Que l’eau vous garde, =name=.
   </string>
   <string Context="Conversation Mehmet.Village.Text" ID="Watervine farm in the lap of the marsh. You've sucked the moisture out a vinewafer, yea? We tend the plant here.">
 Une ferme de vigne d’eau au creux du marais. Vous avez déjà aspiré l’eau d’un vinewafer, pas vrai ? La plante, c’est ici qu’on la soigne.
@@ -3145,7 +3145,7 @@ Oui.
 Non.
   </string>
   <string Context="Conversation Tam.AboutTheDromad2.Text" ID="My people have walked the salt for thousands of years, meeting every creature that lives and thinks. From Pale Sea to the marsh of Joppa, and under the Hanging Hills, our chests are drawn.">
-Mon peuple arpente le sel depuis des milliers d’années, à la rencontre de toutes les créatures qui vivent et qui pensent. De la Mer Pâle au marais de Joppa, et jusque sous les Collines Suspendues, nos coffres sont tirés.
+Mon peuple arpente le sel depuis des milliers d’années, à la rencontre de toutes les créatures qui vivent et qui pensent. De la Mer Pâle au marais de Joppa, et jusque sous les Collines Suspendues, nous ouvrons nos coffres.
   </string>
   <string Context="Conversation DromadTrader.Start.Text" ID="=player.apparentSpecies=? We are greeted! What do you desire?">
 =player.apparentSpecies= ? Nous voilà salués ! Que désirez-vous ?

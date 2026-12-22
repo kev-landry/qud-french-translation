@@ -200,9 +200,9 @@
   <string Context="GameSummary NonUltimate Launch ArkNotOpen WithBarathrum" ID="You launched yourself into the dusted cosmos to ply the stars with Barathrum.">Vous avez pris votre essor dans le cosmos poudreux pour parcourir les étoiles avec Barathrum.</string>
   <string Context="GameSummary Ultimate Launch ArkNotOpen WithoutBarathrum" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you launched yourself into the dusted cosmos to ply the stars." Value="Vous avez mis fin aux fléaux du Gyre.&#10;&#10;Puis vous avez pris votre essor dans le cosmos poudreux pour parcourir les étoiles."/>
   <string Context="GameSummary NonUltimate Launch ArkNotOpen WithoutBarathrum" ID="You launched yourself into the dusted cosmos to ply the stars.">Vous avez pris votre essor dans le cosmos poudreux pour parcourir les étoiles.</string>
-  <string Context="GameSummary Tombstone Save" ID="Save Tombstone File">Enregistrer le fichier Tombstone</string>
+  <string Context="GameSummary Tombstone Save" ID="Save Tombstone File">Enregistrer l’épitaphe</string>
   <string Context="GameSummary Exit" ID="Exit">Quitter</string>
-  <string Context="Tombstone Save Popup" ID="Your tombstone file was saved:&#10;&#10;=filename=" Value="Votre fichier Tombstone a été enregistré :&#10;&#10;=filename="/>
+  <string Context="Tombstone Save Popup" ID="Your tombstone file was saved:&#10;&#10;=filename=" Value="Votre épitaphe a été enregistrée :&#10;&#10;=filename="/>
   <string Context="Tombstone Error Popup" ID="There was an error saving: =filename=">Une erreur s’est produite lors de l’enregistrement : =filename=</string>
   <string Context="HighScoresRow - Top Line" ID="=score.name= :: Level =score.level= :: =score.gameMode=">=score.name= :: Niveau =score.level= :: =score.gameMode=</string>
   <string Context="HighScoresScreen MenuOption Achievements" ID="Achievements">Succès</string>
@@ -3385,8 +3385,8 @@
   <string Context="ProjectileReflectionShield DisplayName" ID="{{Y|reflectively shielded}}">{{Y|protégé par un reflet}}</string>
   <string Context="ProjectileReflectionShield Details" ID="Reflects incoming projectiles and thrown objects at a =chance=% chance.">Réfléchit les projectiles entrants et les objets jetés sur un =chance=Le pourcentage de chance.</string>
   <string Context="ReflectProjectiles Details FailureDescription" ID="Deactivated">Désactivé</string>
-  <string Context="ReflectProjectiles Check activates" ID="=subject.Does:activate= =subject.its= reflective shield.">=subject.Does:activer= =subject.its= le bouclier réfléchissant.</string>
-  <string Context="ReflectProjectiles Check deactivated" ID="=subject.Does:have= =subject.its= reflective shield deactivated.">=subject.Does:avoir= =subject.its= le bouclier réfléchissant est désactivé.</string>
+  <string Context="ReflectProjectiles Check activates" ID="=subject.Does:activate= =subject.its= reflective shield.">=subject.Does:activer= =subject.its:m= bouclier réfléchissant.</string>
+  <string Context="ReflectProjectiles Check deactivated" ID="=subject.Does:have= =subject.its= reflective shield deactivated.">=subject.Does:voir= =subject.its:m= bouclier réfléchissant se désactiver.</string>
   <string Context="Repair TooConfused" ID="You're too confused to do that.">Vous êtes trop confus pour faire ça.</string>
   <string Context="Repair IncompatibleFlyingState" ID="You cannot reach =object.the.name= to repair =object.them=.">Vous ne pouvez pas atteindre =object.the.name= à réparer =object.them=.</string>
   <string Context="Repair OutofPhase" ID="You are out of phase with =object.the.name= and cannot repair =object.them=.">Vous êtes hors de phase avec =object.the.name= et ne pouvez pas réparer =object.them=.</string>
@@ -4073,7 +4073,7 @@
   <string Context="Amnesia Forgot Secret Message" ID="You feel like you forgot something important.">Vous avez l’impression d’avoir oublié quelque chose d’important.</string>
   <string Context="Amnesia Forgot Layout Message" ID="This place feels vaguely familiar.">Cet endroit vous semble vaguement familier.</string>
   <string Context="BlinkingTic Blink Message" ID="You lurch suddenly!">Vous tenez soudainement !</string>
-  <string Context="Brittle Bones trigger message log" ID="You feel your bones fracture.">Vous sentez vos os fracturer.</string>
+  <string Context="Brittle Bones trigger message log" ID="You feel your bones fracture.">Vous sentez vos os se fracturer.</string>
   <string Context="Dystechnia Thing Explodes" ID="=subject.Does:explode=!">=subject.Does:explode=!</string>
   <string Context="ElectromagneticImpulse triggered message log" ID="You surge with energy!">Vous surgez d’énergie !</string>
   <string Context="EvilTwin Name Modifier" ID="Evil">Maléfique</string>

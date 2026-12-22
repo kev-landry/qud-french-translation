@@ -334,7 +334,10 @@ namespace LanguagesOfQudFrench
             }
 
             if (request.Possessor == null) return name;
-            return name + " " + FrenchGrammar.De(request.Possessor, FrenchGrammarData.Lexicon);
+            // At the start of a sentence the game capitalises the possessor, which comes
+            // first in English ("The baboon's rock hits you!").
+            string possessor = Params.Capitalize ? FrenchGrammar.LowerArticle(request.Possessor) : request.Possessor;
+            return name + " " + FrenchGrammar.De(possessor, FrenchGrammarData.Lexicon);
         }
 
         // ------------------------------------------------------------------

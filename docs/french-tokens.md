@@ -374,6 +374,8 @@ write around them:
 - About 380 values of the tables hold a bare possessive without a form, which gives the
   possessor's own word (*sa* for a female possessor, whatever the noun);
   `translations/todo/possessives.jsonl` lists them.
+- `=x.species=` and `=x.apparentSpecies=` read the map `species` of `ROUTES/maps.tsv`:
+  the game gives an English word (*human*), which its code also compares.
 - A creature's name does not agree with its sex: a female hunter is still
   *chasseur*.
 - An English verb missing from `GRAMMAR/english-verbs.tsv` that ends like a French

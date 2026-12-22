@@ -460,3 +460,152 @@ cherub-power	• +5 Quickness	• +5 Rapidité
 cherub-power	• Teleportation 10	• Téléportation 10
 cherub-text	Gallium veins press against the underside of =pronouns.possessive= crystalline *skin* and gleam warmly. =pronouns.Possessive= body is perfect, and the whole of it is wet with amniotic slick; could =pronouns.subjective= have just now peeled =pronouns.reflexive= off an oil canvas? =verb:Were:afterpronoun= =pronouns.subjective= cast into the material realm by a dreaming, dripping brain? Whatever the embryo, =pronouns.subjective= =verb:are:afterpronoun= now the archetypal *creatureType*; it's all there in impeccable simulacrum: *features*. Perfection is realized.	Des veines de gallium pressent, par en dessous, *skin* de cristal et luisent avec chaleur. =pronouns.Possessive:m= corps est parfait, et tout entier mouillé de glaire amniotique ; vient-on à peine de le décoller d’une toile à l’huile ? Un cerveau rêveur et dégoulinant l’a-t-il jeté dans le règne matériel ? Quel que fût l’embryon, voici désormais l’archétype *creatureType* ; tout y est, en un simulacre impeccable : *features*. La perfection est réalisée.
 cherub-text	Dials tick and vacuum tubes mantle under synthetic *skin* and inside plastic joints. *features* are wrought from a vast and furcate machinery into the ideal form of the *creatureType*. By the artistry of =pronouns.possessive= construction, =pronouns.subjective= closely =verb:resemble:afterpronoun= =pronouns.possessive= referent, but an exposed cog here and an exhaust valve there betray the truth of =pronouns.possessive= nature. =pronouns.Possessive= movements are short and mimetic; =pronouns.subjective= =verb:inhabit:afterpronoun= the valley between the mountains of life and imagination.	Des cadrans tictaquent et des tubes à vide s’empourprent sous *skin* de synthèse et dans des articulations de plastique. *features* : une machinerie vaste et fourchue a tout ouvré dans la forme idéale *creatureType*. Par l’art de =pronouns.possessive:f= construction, =pronouns.subjective= =verb:ressembler:afterpronoun= de près à =pronouns.possessive:m= modèle, mais un rouage à nu par-ci, une soupape d’échappement par-là trahissent la vérité de =pronouns.possessive:f= nature. =pronouns.Possessive:pl= mouvements sont brefs et mimétiques ; =pronouns.subjective= =verb:habiter:afterpronoun= la vallée entre les montagnes de la vie et de l’imagination.
+
+# --- Armor that stops a blow or a shot
+no-pierce	doesn't	ne perce pas
+no-pierce	don't	ne percent pas
+no-pierce	fails	ne perce pas
+no-pierce	fail	ne percent pas
+
+# --- The stances of the long blade
+ability-stance	DV	de DV
+ability-stance	to hit	pour toucher
+
+# --- How a creature behaves: Brain
+behaviour	aggressive	agressif
+behaviour	docile	docile
+behaviour	defensive	défensif
+
+# --- The tabs of the journal: JournalScreen.GetTabDisplayName
+journal-tab	Locations	Lieux
+journal-tab	Gossip and Lore	Rumeurs et savoirs
+journal-tab	Sultan Histories	Histoires des sultans
+journal-tab	Village Histories	Histoires des villages
+journal-tab	Chronology	Chronologie
+journal-tab	General Notes	Notes générales
+journal-tab	Recipes	Recettes
+
+# --- What killed the player
+death-word	accidentally	accidentellement
+death-word	via reflected damage	à la suite de dégâts renvoyés
+death-collision	killed	mort
+death	killed	tué
+death	cooked	cuit
+death	immolated	brûlé vif
+death	vaporized	vaporisé
+death	frozen to death	gelé à mort
+death	electrocuted	électrocuté
+death	dissolved	dissous
+death	disintegrated	désintégré
+death	plasma-burned to death	brûlé à mort au plasma
+death	lased to death	tué au laser
+death	illuminated to death	illuminé à mort
+death	psychically extinguished	anéanti par voie psychique
+death	mentally obliterated	anéanti en esprit
+death	pricked to death	piqué à mort
+death	bitten to death	mordu à mort
+death	crushed under the weight of a thousand suns	écrasé sous le poids de mille soleils
+death	crushed by falling rocks	écrasé par une chute de pierres
+death	turned to stone	changé en pierre
+death	stepped on	piétiné
+death	reduced to dust	réduit en poussière
+death	consumed whole	dévoré en entier
+death	cancelled from existence	effacé de l’existence
+death	resorbed into the Mass Mind	résorbé dans l’esprit de masse
+death	decapitated	décapité
+death	relieved of your vital anatomy	délesté de vos organes vitaux
+death	died of poison	mort empoisonné
+death	died of asphyxiation	mort asphyxié
+death	bled to death	mort vidé de votre sang
+death	convinced	convaincu
+death	Your heart stopped.	Votre cœur s’est arrêté.
+death	Your hearts stopped.	Vos cœurs se sont arrêtés.
+death	You exploded.	Vous avez explosé.
+death	You fell apart.	Vous avez fini en morceaux.
+death	You froze.	Vous avez gelé sur place.
+death	You dissipated.	Vous avez disparu en fumée.
+death	You cooled into a block of shale.	Vous avez refroidi en un bloc de schiste.
+death	You experienced a lack of existential support.	Vous avez manqué de soutien existentiel.
+death	You had a dream, which was not all a dream. The bright sun was extinguish'd, and the stars did wander darkling in the eternal space.	Vous avez fait un rêve, qui n’était pas tout à fait un rêve. L’éclatant soleil s’était éteint, et les étoiles erraient, obscurcies, dans l’espace éternel.
+
+# --- The species of a creature: =x.species= (PersonTermReplacers.fr.cs). Same French as in the objects tables.
+species	human	humain
+species	hover robot	robot flottant
+species	wheeled robot	robot à roues
+species	bipedal robot	robot bipède
+species	tripedal robot	robot tripode
+species	quadrupedal robot	robot quadrupède
+species	hexapedal robot	robot hexapode
+species	humanoid robot	robot humanoïde
+species	mecha	mécha
+species	turret	tourelle
+species	root	racine
+species	pig	cochon
+species	swine	porc
+species	oddity	bizarrerie
+species	fly	mouche
+species	baetyl	bétyle
+species	ant	fourmi
+species	humor	humeur
+species	crystal	cristal
+species	vantaflower	vantafleur
+species	urchin	oursin
+species	snail	escargot
+species	moth	phalène
+species	leech	sangsue
+species	lagroot	lagracine
+species	knollworm	ver des tertres
+species	goat	chèvre
+species	frog	grenouille
+species	flower	fleur
+species	fish	poisson
+species	centipede	mille-pattes
+species	catfish	poisson-chat
+species	bush	buisson
+species	beetle	scarabée
+species	bear	ours
+species	bat	chauve-souris
+species	worm	ver
+species	vine	vigne
+species	tree	arbre
+species	tortoise	tortue
+species	tick	tique
+species	succulent	plante grasse
+species	star	étoile
+species	spider	araignée
+species	snapjaw	claquemâchoire
+species	slug	limace
+species	shark	requin
+species	salthopper	sauterelle des sels
+species	salamander	salamandre
+species	rosepuff	vesse de rose
+species	jadepuff	vesse de jade
+species	goldpuff	vesse d’or
+species	azurepuff	vesse d’azur
+species	prickler	épineux
+species	perch	perche
+species	ooze	vase
+species	living flesh	chair vivante
+species	lilypad	nénuphar
+species	lamprey	lamproie
+species	jelly	gelée
+species	horse	cheval
+species	goatfolk	barbicorne
+species	flamingo	flamant rose
+species	eel	anguille
+species	dromad	dromade
+species	dragonfly	libellule
+species	dog	chien
+species	dawnglider	aubevoile
+species	crow	corbeau
+species	croc	croco
+species	crab	crabe
+species	clam	palourde
+species	chameleon	caméléon
+species	cat	chat
+species	badger	blaireau
+species	baboon	babouin
+species	ape	singe
+species	amoeba	amibe
+species	aloe	aloès
+species	creature	créature

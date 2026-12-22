@@ -327,7 +327,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Baboon_Bite" Load="Merge">
-    <part Name="Render" DisplayName="morsure vicieuse"/>
+    <part Name="Render" DisplayName="morsure féroce"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Baboon Corpse" Load="Merge">
@@ -2165,7 +2165,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Vicious_Baboon_Bite" Load="Merge">
-    <part Name="Render" DisplayName="morsure vicieuse"/>
+    <part Name="Render" DisplayName="morsure féroce"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Quartz Baboon Corpse" Load="Merge">
@@ -2403,7 +2403,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CryptFerret_Bite" Load="Merge">
-    <part Name="Render" DisplayName="morsure vicieuse"/>
+    <part Name="Render" DisplayName="morsure féroce"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Deep Slumberling" Load="Merge">

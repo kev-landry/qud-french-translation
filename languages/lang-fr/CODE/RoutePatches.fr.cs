@@ -278,6 +278,7 @@ namespace LanguagesOfQudFrench
             string routes = FrenchGrammarData.FindDataDirectory("ROUTES");
             if (routes == null) errors.Add("ROUTES folder not found");
             loaded.Rules = routes == null ? new FrenchRouteRules(lexicon) : FrenchRouteRules.Load(routes, lexicon, errors);
+            loaded.Rules.AgreeWithPlayer = AgreeWithPlayer;
 
             string grammar = FrenchGrammarData.FindDataDirectory("GRAMMAR");
             if (grammar == null) errors.Add("GRAMMAR folder not found");
@@ -288,6 +289,13 @@ namespace LanguagesOfQudFrench
             UnityEngine.Debug.Log(FrenchGrammarData.LogPrefix + "Route data loaded: " + loaded.Rules.Count + " rules, "
                 + loaded.BodyParts.PartCount + " body parts, " + errors.Count + " error(s).");
             return loaded;
+        }
+
+        private static string AgreeWithPlayer(string participle)
+        {
+            GameObject player = The.Player;
+            return player == null ? participle : FrenchInflection.AgreePhrase(participle,
+                FrenchGrammarData.GenderForAgreement(player), false, FrenchGrammarData.Lexicon);
         }
 
         private static void LogOnce(string line)
@@ -462,8 +470,8 @@ namespace LanguagesOfQudFrench
 
     /// <summary>
     /// Descriptions: Chat.HandleEvent(GetShortDescriptionEvent) adds the text of a sign
-    /// to its description, "\nIt reads, 'Herbs and Tonics'.\n", and the Note… parts say
-    /// what is unusual in an improved item. Only the lines that the method added go
+    /// to its description, "\nIt reads, 'Herbs and Tonics'.\n", the Note… parts say what is
+    /// unusual in an improved item, and Brain how a creature behaves. Only the lines that the method added go
     /// through the route.
     /// </summary>
     [HarmonyPatch]
@@ -472,7 +480,7 @@ namespace LanguagesOfQudFrench
         private static readonly Type[] Parts =
         {
             typeof(Chat), typeof(NoteExpandedSlots), typeof(NoteReducedLicensePoints), typeof(NoteReducedWeight),
-            typeof(NoteImprovedDodgeValue), typeof(NoteImprovedArmorValue), typeof(NoteImprovedSpeedPenalty)
+            typeof(NoteImprovedDodgeValue), typeof(NoteImprovedArmorValue), typeof(NoteImprovedSpeedPenalty), typeof(Brain)
         };
 
         public static IEnumerable<MethodBase> TargetMethods()
@@ -847,6 +855,60 @@ namespace LanguagesOfQudFrench
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("Journal", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// What killed the player ("You were bitten to death by un babouin."). GameObject.Die
+    /// sends it to KilledPlayerEvent, which may change it, then shows it in a popup, writes
+    /// it in the chronicle and keeps it for the summary of the game: it goes through the
+    /// rules once, before all three.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchDeathReasonPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (MethodInfo method in AccessTools.GetDeclaredMethods(typeof(KilledPlayerEvent)))
+            {
+                ParameterInfo reason = Array.Find(method.GetParameters(), p => p.Name == "Reason");
+                if (method.Name == "Send" && reason != null && reason.ParameterType.IsByRef) yield return method;
+            }
+        }
+
+        public static void Postfix(ref string Reason)
+        {
+            Reason = FrenchRoutes.Translate("Journal", Reason);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("DeathReason", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The names of the tabs of the journal. The game uses the English ones as identifiers,
+    /// and asks JournalScreen.GetTabDisplayName for the one that it displays.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchJournalTabPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            Type type = AccessTools.TypeByName("XRL.UI.JournalScreen");
+            MethodInfo method = type == null ? null : AccessTools.Method(type, "GetTabDisplayName", new[] { typeof(string) });
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            __result = FrenchRoutes.TranslateWord("journal-tab", __result);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("JournalTab", original, exception);
         }
     }
 

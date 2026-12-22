@@ -25,7 +25,7 @@ mod: the mod ships no binary.
 | `Popup` | message, title or introduction of a popup | the public methods of `XRL.UI.Popup` that have a `Message`, `Title` or `Intro` parameter, except the `Render…` methods, which draw a popup that is already on screen |
 | `PopupOption` | a choice of a popup menu | the `Options` parameter of the same methods (`PickOption`, `ShowOptionList`, `PickSeveral`…). Conversation choices (`ShowConversation`) come from the conversation tables and are left alone |
 | `Landmark` | directions to a place, in the journal | `LoreGenerator.GenerateLandmarkDirectionsTo(string, bool)` |
-| `Description` | a line that the game adds to the description of a sign or of an improved relic | `HandleEvent(GetShortDescriptionEvent)` of `Chat` and of six `Note…` parts |
+| `Description` | a line that the game adds to the description of a sign, of an improved relic or of a creature (« Base demeanor: docile ») | `HandleEvent(GetShortDescriptionEvent)` of `Chat`, of `Brain` and of six `Note…` parts |
 | `Interruption` | what stops an automatic action, « Vous cessez d’explorer : … » | `AutoAct.Interrupt(string, …)` |
 | `ChoiceTag` | the tag after a choice of a conversation, `[Accept Quest]` | `GetChoiceTagEvent.For` |
 | `Dialogue` | the reputation that the water ritual adds under a line of dialogue | `WaterRitual.HandleEvent(DisplayTextEvent)` |
@@ -33,7 +33,7 @@ mod: the mod ships no binary.
 | `ParticleText` | a text that floats above a creature | the `ParticleText` methods of `GameObject` |
 | `ScreenTitle` | a title fixed in the scene of the game | `TradeScreen.UpdateTitleBars` (`InventoryCategories.fr.cs`) |
 | `Ability` | the name of an activated ability written in the code, « Prowl », and its description | `ActivatedAbilities.AddAbility`, `GameObject.SetActivatedAbilityDisplayName`, `ActivatedAbilityEntry.Read` (saved games) |
-| `Journal` | an entry of the chronicle of the player, « You journeyed to Red Rock. »; it is saved with the game | `JournalAPI.AddAccomplishment` |
+| `Journal` | an entry of the chronicle of the player, « You journeyed to Red Rock. », and what killed the player, which ends it; both are saved with the game | `JournalAPI.AddAccomplishment`, `KilledPlayerEvent.Send` |
 | `Quest` | the quest of Pax Klanq: its name, the texts of its end, and each step as two lines (its name, its text) | `XRLGame.StartQuest`, `SpreadPax.Init` |
 | `NameTag` | a tag after a name, `[swimming]` or `(capacitor: Full)`; the result agrees with the name | none: `FrenchDescriptionBuilder` (`NameBuilder.fr.cs`) hands it over |
 | (body parts) | name of a body part or equipment slot | `BodyPart.GetCardinalName`, `GetOrdinalName`, `GetCardinalDescription`, `GetOrdinalDescription` |
@@ -54,7 +54,7 @@ place. Other patches write the same line without being routes: `Faction`, `Title
 `LiquidName` and `FilterBar` (the filters of the trade screen) give a French name,
 `EndgameTombstone` gives the credits the sentence that the summary screen reads in
 `Strings.fr.xml`, `Cherub` and `CherubDescription` rebuild the name, the powers and the description of a
-cherub (maps `cherub-…`), `Inquiry` and `InquiryOutcome` give the English words of the inquiry of
+cherub (maps `cherub-…`), `JournalTab` names the tabs of the journal (map `journal-tab`), `Inquiry` and `InquiryOutcome` give the English words of the inquiry of
 Bey Lah in French (*trade*, *Hindriarch Esk*; map `inquiry`), `ZoneSearch` and `ZoneName` are described below.
 
 ### Names that the game searches
@@ -95,6 +95,7 @@ missile-player	MessageLog	^You (?<hit>hit|critically hit) (?<target>.+) (?<mult>
 | `{hit:you-hit}` | the captured text translated by the map `you-hit` of `ROUTES/maps.tsv` |
 | `{place:de}`, `{place:a}` | the captured text after « de » or « à », contracted: « du fouilleur », « aux ruines » |
 | `{place:landmark:de}` | the same, applied to the translation given by a map |
+| `{how:death:player}` | the translation given by a map, agreed with the player: « tué », « tuée » |
 | `{n:dégât\|dégâts}` | the captured number, then the singular or the plural: « 1 dégât », « 3 dégâts » |
 | `{? et infligez {n:dégât\|dégâts}}` | a part that is written only when the groups it uses matched |
 

@@ -140,6 +140,22 @@ namespace LanguagesOfQudFrench.Tests
             Assert.Equal(expected, Rules.Apply("MessageLog", text));
         }
 
+        // Only the game knows the player: a rule hands it the participle to agree.
+        [Theory]
+        [InlineData("You were bitten to death by un babouin.", "Vous avez été mordue à mort par un babouin.")]
+        [InlineData("You were immolated.", "Vous avez été brûlée vive.")]
+        [InlineData("You bled to death.", "Vous êtes morte vidée de votre sang.")]
+        [InlineData("You were dissolved by une limace.", "Vous avez été dissoute par une limace.")]
+        [InlineData("You were lased to death by une tourelle.", "Vous avez été tuée au laser par une tourelle.")]
+        [InlineData("You were psychically extinguished by Mehmet.", "Vous avez été anéantie par voie psychique par Mehmet.")]
+        [InlineData("You were cooked.", "Vous avez été cuite.")]
+        public void WhatKilledThePlayerAgreesWithThem(string text, string expected)
+        {
+            FrenchRouteRules rules = FrenchRouteRules.Load(Path.Combine(AppContext.BaseDirectory, "ROUTES"), TestData.Lexicon, new List<string>());
+            rules.AgreeWithPlayer = word => FrenchInflection.AgreePhrase(word, FrenchGender.Feminine, false, TestData.Lexicon);
+            Assert.Equal(expected, rules.Apply("Journal", text));
+        }
+
         [Theory]
         // "$" matches before a final line break, which the rule would drop.
         [InlineData("You die!\n")]
