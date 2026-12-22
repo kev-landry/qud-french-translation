@@ -110,7 +110,9 @@ the masculine singular and makes it agree with the subject. Words after a
 preposition stay: `=subject.agree:couvert de sang=` gives *couverte de sang*.
 It agrees with the gender of the name (*la créature*, *le fouilleur*); for the
 player and for a proper name, with the pronouns. Feminines that the rules miss
-are listed in `GRAMMAR/adjectives.tsv`.
+are listed in `GRAMMAR/adjectives.tsv`. A noun used as a colour is listed there as
+`invariable` and never changes after the noun it colours: « des robes ardoise », « une
+robe marron ».
 
 ## Plurals
 
@@ -258,8 +260,10 @@ around it agree with the part:
 `|bodypart` translates a part that the game gives as a plain word:
 `=slotType|bodypart=`.
 
-`|category` does the same for a category of objects that the game gives by its English key
-(`=category|category=` gives « Récipients d’eau » for `Water Containers`).
+`|category` does the same for a category that the game gives by its English key: a
+category of objects (`=category|category=` gives « Récipients d’eau » for
+`Water Containers`) or a tab of the journal (`=locationPath|category=` gives « Lieux » for
+`Locations`). The name is the one that the screen shows.
 
 ## Titles and names of places
 
@@ -290,6 +294,30 @@ phrase that the game holds as a value (the task of a village quest, `QuestVerb`)
 « prier devant » gives « prié devant ». Write the auxiliary in the sentence (`Vous avez
 =verb.pastTense=`), and in the tables only verbs that take *avoir*: « pénétrer dans », not
 « entrer dans ».
+
+### « a » before a vowel
+
+`=x|scanForAn=` and `=x|a.to.an=` turn « a » into « an » before a vowel, and the game
+applies the same rule to the chronicles and to the quests of a village. In French they
+change nothing: « Iseppa a appris » stays as it is.
+
+### A word drawn from a name
+
+`=x|randomMeaningfulWord=` draws one word of a phrase to make up a name (« Goulash façon
+=…= »), and `=x|wordRoot=` the root of such a word. In French the word is drawn among
+those that carry meaning: articles, prepositions, conjunctions, possessives and pronouns
+are left out, and an elided one is taken off its word.
+
+| Phrase | Words that can be drawn |
+|---|---|
+| la sieste | sieste |
+| l’acte de bonté | acte, bonté |
+| les Fellahs de Joppa | Fellahs, Joppa |
+| Oth II | Oth |
+
+The word comes without its article and its gender is not known in advance: follow it
+with `|le` (`=x|randomMeaningfulWord|le|de=`), which reads the gender in
+`GRAMMAR/genders.tsv`, or write a frame that needs none (« façon =…= »).
 
 ## Factions
 

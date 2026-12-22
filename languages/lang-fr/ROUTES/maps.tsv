@@ -609,3 +609,65 @@ species	ape	singe
 species	amoeba	amibe
 species	aloe	aloès
 species	creature	créature
+
+# --- The features of a golem whose body has none: GolemQuestSelection.ProcessDescription
+golem-feature	artfulness	habileté
+golem-feature	gentle stillness	douce immobilité
+golem-feature	childlike wonder	émerveillement d’enfant
+
+# --- What a village quest follows to its place: WorldInfo.FindLocationAlongPathFromLandmark
+path-type	road	route
+path-type	river	rivière
+
+# --- What the Barathrumites become in the epilogue: EndGame.EvaluateSpecific
+epilogue-faction	Synagogue at Grit Gate	Synagogue de Grit Gate
+epilogue-faction	Tabernacle at Grit Gate	Tabernacle de Grit Gate
+epilogue-faction	monastery at Grit Gate	monastère de Grit Gate
+epilogue-faction	Tinkers' Guild	Guilde des Bricoleurs
+epilogue-faction	denizens of the Grit Gate Freehold	habitants du Domaine libre de Grit Gate
+
+# --- What made a copy of the player, « l’un de vos clones d’inverseur d’espace »: SwapOnHit.
+# The name of the item Space Inverter in Items.fr.xml.
+fugue-context	space inverter	inverseur d’espace
+
+# --- The dish that gives a recipe its picture: CookingRecipe.RecipeNameIsLike looks for the
+# English word in the name. Same French as cooking.recipeNames.foods in HistorySpice.jsonc
+# (tests/test_recipe_tiles.py).
+recipe-tile	bread	pain
+recipe-tile	loaf	miche
+recipe-tile	slaw	salade de chou
+recipe-tile	stew	ragoût
+recipe-tile	soup	soupe
+recipe-tile	brisket	poitrine
+recipe-tile	borscht	bortsch
+recipe-tile	dip	trempette
+recipe-tile	baklava	baklava
+recipe-tile	compote	compote
+recipe-tile	hash	hachis
+recipe-tile	porridge	gruau
+recipe-tile	matz	matsa
+recipe-tile	cookies	biscuits
+recipe-tile	yogurt	yaourt
+recipe-tile	goulash	goulash
+recipe-tile	rice	riz
+recipe-tile	hummus	houmous
+recipe-tile	knish	knish
+recipe-tile	broth	bouillon
+recipe-tile	kugel	kugel
+recipe-tile	latkes	latkes
+recipe-tile	schnitzel	escalope
+recipe-tile	pancake	crêpe
+recipe-tile	roast	rôti
+recipe-tile	shawarma	shawarma
+recipe-tile	flatbread	galette
+recipe-tile	meatballs	boulettes
+recipe-tile	pastry	pâtisserie
+recipe-tile	casserole	gratin
+recipe-tile	cake	gâteau
+recipe-tile	dumpling	raviole
+recipe-tile	doughnut	beignet
+recipe-tile	tajine	tajine
+recipe-tile	couscous	couscous
+recipe-tile	dolma	dolma
+recipe-tile	kebab	kebab
+recipe-tile	fillet	filet

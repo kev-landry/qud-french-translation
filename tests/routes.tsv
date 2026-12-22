@@ -359,4 +359,5 @@ Journal	Your metabolism failed from un tonique.	Votre métabolisme a lâché à 
 Journal	You convinced yourself you were killed by un fouilleur.	Vous vous êtes convaincu d’avoir été tué par un fouilleur.	death-illusion	code:Physics.cs:999
 Journal	Your hearts stopped.	Vos cœurs se sont arrêtés.	death-fixed	code:CardiacArrest.cs:212
 Journal	On the 2e of Simmun Ut, vous avez été tué par un chérubin arbre véloce.	Le 2e de Simmun Ut, vous avez été tué par un chérubin arbre véloce.	journal-death	code:GameObject.cs:15762
+Journal	=name= hiked the salted marshes and came upon the ancient gathering place called Red Rock, where a bevy of snapjaws cooked the sultan a satisfying meal.	=name= traversa les marais salés et parvint à l’antique lieu de rassemblement nommé Red Rock, où une bande de claquemâchoires prépara au sultan un repas réconfortant.	journal-mural-red-rock	code:ZoneManager.cs:1847
 Popup	Vous êtes mort.\n\nVous avez été tué par un chérubin arbre véloce.	Vous êtes mort.\n\nVous avez été tué par un chérubin arbre véloce.	-	code:CheckpointingSystem.cs:105

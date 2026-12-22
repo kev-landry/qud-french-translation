@@ -206,6 +206,21 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
+        /// A French name that the game's code wrote after an English adjective
+        /// ("animated porte", "mechanical babouin"): the adjective, from
+        /// GRAMMAR/english-name-parts.tsv, goes after the name and agrees with it:
+        /// "porte animée", "babouin mécanique". Any other name is returned unchanged.
+        /// </summary>
+        public static string WithEnglishPrefix(string name, string english, FrenchLexicon lexicon)
+        {
+            string french;
+            if (string.IsNullOrEmpty(name) || name.Length <= english.Length + 1 || name[english.Length] != ' '
+                || !name.StartsWith(english, StringComparison.OrdinalIgnoreCase)
+                || !lexicon.TryGetEnglishNamePart(english, out french)) return name;
+            return FrenchTitles.Describe(name.Substring(english.Length + 1), french, lexicon);
+        }
+
+        /// <summary>
         /// French of an adjective or title that the game writes in English, from
         /// GRAMMAR/english-name-parts.tsv, with the colours it had; any other text
         /// unchanged. "the" after the name of an intelligent item ("Excalibur the" +
@@ -310,6 +325,29 @@ namespace LanguagesOfQudFrench
             string last = items[items.Count - 1];
             items.RemoveAt(items.Count - 1);
             return string.Join(", ", items) + " et " + last;
+        }
+    }
+
+    /// <summary>
+    /// The description of a golem. The game fills it by searching its text for a few
+    /// fixed words (GolemQuestSelection.ProcessDescription), and writes "a" or "an" before
+    /// the creature and the object that it draws at random.
+    ///
+    /// No reference to the game: compiled by the out-of-game tests.
+    /// </summary>
+    public static class FrenchGolems
+    {
+        /// <summary>
+        /// Writes a drawn name where the text asks for it: "=hamsa=" becomes the name,
+        /// "=hamsa.an=" the name with its French article ("une dague", "des gants"), or
+        /// the name alone when it is a proper one.
+        /// </summary>
+        public static string Fill(string text, string token, string name, bool proper, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(text) || string.IsNullOrEmpty(name)) return text;
+            return text
+                .Replace("=" + token + ".an=", proper ? name : FrenchGrammar.Un(name, lexicon))
+                .Replace("=" + token + "=", name);
         }
     }
 }

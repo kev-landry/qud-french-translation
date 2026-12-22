@@ -103,7 +103,19 @@ namespace LanguagesOfQudFrench
         /// </summary>
         public static string PluralOfPhrase(string phrase, FrenchLexicon lexicon)
         {
-            return RewriteHead(phrase, word => PluralOfWord(word, lexicon));
+            return RewriteHead(phrase, (words, index) => IsColourAfterNoun(words, index, lexicon) ? words[index] : PluralOfWord(words[index], lexicon));
+        }
+
+        // "robes ardoise": a noun used as a colour does not change after the noun it
+        // colours. It is the noun itself after adjectives only: "grandes ardoises".
+        private static bool IsColourAfterNoun(IReadOnlyList<string> words, int index, FrenchLexicon lexicon)
+        {
+            if (lexicon == null || !lexicon.IsInvariableAdjective(words[index])) return false;
+            for (int i = 0; i < index; i++)
+            {
+                if (!lexicon.IsFormBeforeNoun(words[i])) return true;
+            }
+            return false;
         }
 
         // ------------------------------------------------------------------
@@ -149,9 +161,11 @@ namespace LanguagesOfQudFrench
         /// <summary>
         /// An adjective or participle agreed in gender and number:
         /// "étourdi" gives "étourdie", "étourdis", "étourdies"; "brutal" gives "brutaux".
+        /// A noun used as a colour never changes: "ardoise", "orange".
         /// </summary>
         public static string AgreeWord(string word, FrenchGender gender, bool plural, FrenchLexicon lexicon)
         {
+            if (lexicon != null && lexicon.IsInvariableAdjective(word)) return word;
             if (gender == FrenchGender.Feminine)
             {
                 string feminine = FeminineOfWord(word, lexicon);
@@ -183,6 +197,12 @@ namespace LanguagesOfQudFrench
         // digit, a punctuation mark or a capitalised word after the first one (a
         // proper name: "rivières Opal").
         private static string RewriteHead(string phrase, Func<string, string> change)
+        {
+            return RewriteHead(phrase, (words, index) => change(words[index]));
+        }
+
+        // The same, for a change that depends on the other words of the head.
+        private static string RewriteHead(string phrase, Func<IReadOnlyList<string>, int, string> change)
         {
             if (string.IsNullOrEmpty(phrase)) return phrase;
 
@@ -223,12 +243,15 @@ namespace LanguagesOfQudFrench
                 index = end;
             }
 
+            string[] words = new string[head.Count];
+            for (int i = 0; i < head.Count; i++) words[i] = visible.Substring(head[i].Start, head[i].Length);
+
             StringBuilder result = new StringBuilder(phrase);
             for (int i = head.Count - 1; i >= 0; i--)
             {
                 Word w = head[i];
-                string word = visible.Substring(w.Start, w.Length);
-                string changed = change(word);
+                string word = words[i];
+                string changed = change(words, i);
                 if (changed == word) continue;
 
                 // The parts of a compound word are replaced one by one, so that markup

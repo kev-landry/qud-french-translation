@@ -7,6 +7,11 @@
 # -et -ette, -er -ère, -gu -guë, -x -se, and any other word takes -e ("étourdi"
 # gives "étourdie").
 # Upper and lower case are equivalent. One entry per word.
+#
+# A noun used as a colour never changes, in gender or in number ("des robes ardoise"):
+# word <TAB> invariable. After a noun the word is the colour; alone, or after an
+# adjective placed before the noun, it is the noun and takes its plural ("grandes
+# ardoises"). "rose", "mauve", "pourpre", "écarlate" and "fauve" agree: no entry.
 
 blanc	blanche
 franc	franche
@@ -65,3 +70,21 @@ paysan	paysanne
 nanon	nanon
 nav	nav
 urshiib	urshiib
+
+# Nouns used as a colour. "terre" for "terre d’ombre" and "terre de Sienne".
+ardoise	invariable
+terre	invariable
+orange	invariable
+marron	invariable
+olive	invariable
+turquoise	invariable
+émeraude	invariable
+ocre	invariable
+crème	invariable
+ivoire	invariable
+indigo	invariable
+kaki	invariable
+corail	invariable
+saumon	invariable
+sépia	invariable
+bordeaux	invariable

@@ -79,6 +79,12 @@ namespace LanguagesOfQudFrench.Tests
         [InlineData("{{r|phalène}}-lueur", "{{r|phalènes}}-lueurs")]
         [InlineData("{{K|griffe}} {{Y|tachetée}}", "{{K|griffes}} {{Y|tachetées}}")]
         [InlineData("poignard x3", "poignards x3")]
+        [InlineData("robe ardoise", "robes ardoise")]
+        [InlineData("robe terre d’ombre", "robes terre d’ombre")]
+        [InlineData("petite robe {{o|orange}}", "petites robes {{o|orange}}")]
+        [InlineData("ardoise", "ardoises")]
+        [InlineData("grande ardoise", "grandes ardoises")]
+        [InlineData("orange amère", "oranges amères")]
         [InlineData("", "")]
         public void Plural_of_a_noun_phrase(string singular, string plural)
         {
@@ -128,6 +134,8 @@ namespace LanguagesOfQudFrench.Tests
         [InlineData("bref", "brève", "brefs", "brèves")]
         [InlineData("sot", "sotte", "sots", "sottes")]
         [InlineData("paysan", "paysanne", "paysans", "paysannes")]
+        [InlineData("marron", "marron", "marron", "marron")]
+        [InlineData("ardoise", "ardoise", "ardoise", "ardoise")]
         public void Agreement_of_an_adjective(string m, string f, string mp, string fp)
         {
             Assert.Equal(m, FrenchInflection.AgreeWord(m, FrenchGender.Masculine, false, TestData.Lexicon));

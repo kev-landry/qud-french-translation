@@ -1,3 +1,5 @@
+using System;
+using System.Collections.Generic;
 using System.Text;
 
 namespace LanguagesOfQudFrench
@@ -519,6 +521,112 @@ namespace LanguagesOfQudFrench
         // whose article may contract ("Le Havre") or not ("Le Gall"): telling them
         // apart needs data that does not exist yet. Templates are expected to
         // capitalise after contracting, not before.
+        // ------------------------------------------------------------------
+        // Lists
+        // ------------------------------------------------------------------
+
+        /// <summary>
+        /// The list that English writes "the a, the b, the c": French enumerates
+        /// without an article and, like the English, without a conjunction: "dents
+        /// luisantes, poil rêche, yeux enfoncés". The items are separated by semicolons
+        /// when one of them holds a comma.
+        /// </summary>
+        public static string BareList(IReadOnlyList<string> items, bool capitalize)
+        {
+            if (items == null || items.Count == 0) return "";
+            string separator = ", ";
+            foreach (string item in items)
+            {
+                if (item != null && item.IndexOf(',') >= 0) separator = " ; ";
+            }
+            string list = string.Join(separator, items);
+            return capitalize ? Capitalize(list) : list;
+        }
+
+        // ------------------------------------------------------------------
+        // The word that stands for a phrase
+        // ------------------------------------------------------------------
+
+        // Words that carry no meaning of their own. French first: articles, prepositions,
+        // conjunctions, demonstratives and relatives, possessives, personal pronouns.
+        // "or", "as", "but" and "an" are left out of the English ones: they are French nouns.
+        private static readonly HashSet<string> FunctionWords = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "le", "la", "les", "un", "une", "des", "du", "de", "au", "aux",
+            "\u00e0", "a", "en", "dans", "sur", "sous", "par", "pour", "avec", "sans", "chez", "vers", "entre",
+            "contre", "depuis", "pendant", "selon", "d\u00e8s", "hors", "parmi", "pr\u00e8s", "jusque",
+            "et", "ou", "mais", "ni", "car", "donc", "que", "comme", "si", "quand", "puisque", "lorsque", "ne",
+            "ce", "cet", "cette", "ces", "celui", "celle", "ceux", "celles", "qui", "quoi", "dont", "o\u00f9",
+            "tel", "telle", "tels", "telles", "aucun", "aucune", "nul", "nulle",
+            "mon", "ma", "mes", "ton", "ta", "tes", "son", "sa", "ses", "notre", "nos", "votre", "vos", "leur", "leurs",
+            "je", "tu", "il", "elle", "on", "nous", "vous", "ils", "elles", "se", "me", "te", "lui", "y",
+            "the", "at", "by", "in", "of", "to", "up", "from", "with", "into", "out",
+            "this", "that", "those", "these", "such", "none", "neither", "who", "whom", "whose",
+            "and", "nor", "for",
+        };
+
+        // What an apostrophe ties to the next word: "l’acte", "d’Ur", "qu’elle".
+        private static readonly string[] ElidedWords =
+        {
+            "l", "d", "j", "m", "n", "s", "t", "c", "qu", "jusqu", "lorsqu", "puisqu", "quoiqu",
+        };
+
+        private static readonly char[] WordSeparators = { ' ', '\u00a0', '\u202f' };
+        private static readonly char[] WordPunctuation = { ',', ';', ':', '.', '!', '?', '\u00ab', '\u00bb', '"', '(', ')' };
+
+        /// <summary>
+        /// The words of a phrase that can stand for it in a made-up name: "la sieste"
+        /// gives "sieste", "l’acte de bonté" gives "acte" and "bonté", "les Fellahs de
+        /// Joppa" gives "Fellahs" and "Joppa", "Oth II" gives "Oth". Articles,
+        /// prepositions and other function words are left out, an elided one is taken
+        /// off its word, and a Roman numeral is not a word.
+        /// </summary>
+        public static List<string> MeaningfulWords(string phrase)
+        {
+            List<string> words = new List<string>();
+            if (string.IsNullOrEmpty(phrase)) return words;
+            foreach (string part in phrase.Split(WordSeparators, StringSplitOptions.RemoveEmptyEntries))
+            {
+                string word = WithoutElision(part.Trim(WordPunctuation));
+                if (word.Length == 0 || FunctionWords.Contains(word) || IsRomanNumeral(word)) continue;
+                words.Add(word);
+            }
+            return words;
+        }
+
+        /// <summary>
+        /// One of the <see cref="MeaningfulWords"/> of a phrase: <paramref name="pick"/>
+        /// receives their count and returns an index. A phrase that has none is
+        /// returned whole: the caller is never left without a word.
+        /// </summary>
+        public static string MeaningfulWord(string phrase, Func<int, int> pick)
+        {
+            List<string> words = MeaningfulWords(phrase);
+            if (words.Count == 0) return phrase ?? "";
+            return words.Count == 1 ? words[0] : words[pick(words.Count)];
+        }
+
+        private static string WithoutElision(string word)
+        {
+            for (int i = 1; i < word.Length - 1 && i <= 7; i++)
+            {
+                if (!IsApostrophe(word[i]) && word[i] != '\'') continue;
+                string before = word.Substring(0, i).ToLowerInvariant();
+                return Array.IndexOf(ElidedWords, before) >= 0 ? word.Substring(i + 1) : word;
+            }
+            return word;
+        }
+
+        // The game numbers its sultans up to ten.
+        private static bool IsRomanNumeral(string word)
+        {
+            foreach (char c in word)
+            {
+                if (c != 'I' && c != 'V' && c != 'X') return false;
+            }
+            return true;
+        }
+
         private static bool StartsWithWord(string phrase, int start, string word, out int next)
         {
             next = -1;

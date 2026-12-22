@@ -33,7 +33,7 @@ mod: the mod ships no binary.
 | `ParticleText` | a text that floats above a creature | the `ParticleText` methods of `GameObject` |
 | `ScreenTitle` | a title fixed in the scene of the game | `TradeScreen.UpdateTitleBars` (`InventoryCategories.fr.cs`) |
 | `Ability` | the name of an activated ability written in the code, « Prowl », and its description | `ActivatedAbilities.AddAbility`, `GameObject.SetActivatedAbilityDisplayName`, `ActivatedAbilityEntry.Read` (saved games) |
-| `Journal` | an entry of the chronicle of the player, « You journeyed to Red Rock. », and what killed the player, which ends it; both are saved with the game | `JournalAPI.AddAccomplishment`, `KilledPlayerEvent.Send` |
+| `Journal` | an entry of the chronicle of the player, « You journeyed to Red Rock. », what a mural and a gospel say of the same deed (« =name= hiked the salted marshes… »), and what killed the player, which ends it; all are saved with the game | `JournalAPI.AddAccomplishment`, `KilledPlayerEvent.Send` |
 | `Quest` | the quest of Pax Klanq: its name, the texts of its end, and each step as two lines (its name, its text) | `XRLGame.StartQuest`, `SpreadPax.Init` |
 | `NameTag` | a tag after a name, `[swimming]` or `(capacitor: Full)`; the result agrees with the name | none: `FrenchDescriptionBuilder` (`NameBuilder.fr.cs`) hands it over |
 | (body parts) | name of a body part or equipment slot | `BodyPart.GetCardinalName`, `GetOrdinalName`, `GetCardinalDescription`, `GetOrdinalDescription` |
@@ -51,13 +51,13 @@ When the game loads the mod in French, each patch class writes one line to `Play
 
 A failure is logged as `[QudFR] Route patch failed` and leaves the other patches in
 place. A route with several patches writes a line for each: `AbilityName` and `SavedAbility`
-for `Ability`, `PlayerMural` for `Statue`, `DeathReason` for `Journal`. Other patches write
+for `Ability`, `PlayerMural` for `Statue`, `JournalMural` and `DeathReason` for `Journal`. Other patches write
 the same line without being routes: `Faction`, `Title`,
 `LiquidName` and `FilterBar` (the filters of the trade screen) give a French name,
 `EndgameTombstone` gives the credits the sentence that the summary screen reads in
 `Strings.fr.xml`, `Cherub` and `CherubDescription` rebuild the name, the powers and the description of a
-cherub (maps `cherub-…`), `JournalTab` names the tabs of the journal (map `journal-tab`), `Inquiry` and `InquiryOutcome` give the English words of the inquiry of
-Bey Lah in French (*trade*, *Hindriarch Esk*; map `inquiry`), `ZoneSearch` and `ZoneName` are described below.
+cherub (maps `cherub-…`), `JournalTab` names the tabs of the journal (map `journal-tab`; a table string that receives the English name of a tab writes `=locationPath|category=`), `Inquiry` and `InquiryOutcome` give the English words of the inquiry of
+Bey Lah in French (*trade*, *Hindriarch Esk*; map `inquiry`), `TheList` and `GolemDescription` write the description of a golem (its features without « the », the creature and the object drawn at random with a French article; map `golem-feature`), `NewGovernment` gives the village that turns to anarchy the governor of the string table (« le peuple »), `AToAn` leaves « a » alone in French where the game would write « an » before a vowel, `CreatureType` and `MechanicalGolem` put after the name the adjective that the code writes before it (« porte animée » for « animated porte »), `PathType` names the road or the river of a village quest (map `path-type`), `EpilogueFaction` names what the Barathrumites become at the end of the game (map `epilogue-faction`), `FugueContext` names what made a copy of the player (map `fugue-context`), `RecipeTile` gives a recipe the picture of its dish (map `recipe-tile`), `MeaningfulWord` draws the word of a made-up name among the French words that carry meaning (see `docs/french-tokens.md`), `ZoneSearch` and `ZoneName` are described below.
 
 ### Names that the game searches
 
@@ -177,8 +177,15 @@ part types of the installed game that the data does not cover.
   agreement have a rule.
 - A sentence that the game takes from a table (`DamageTypes`: damage and cause of
   death) is not a matter for a rule.
+- The village of the end of the game (`VillageCoda`, `VillageCodaBase`) writes in its code
+  the sentences that an ordinary village reads in the string tables: the greetings of its
+  villagers, « Tell me about… », the reason of the reputation that its warden gives. They
+  stay in English.
+- The murals and the gospels of the player (`muralText`, `gospelText`) go through the
+  route `Journal`, but only « journal-mural-red-rock » has a rule: about sixty others are
+  written in the game's code and stay in English. The game expands their tokens after the
+  rule (`=name=`, `<spice…>`): copy them as they are, and write the deed in the *passé
+  simple*, which needs no agreement with the player.
 - Texts that never pass through a route cannot be reached: each needs its own patch, as
   the tabs of the journal have. A text that the game's code compares must stay in
   English where it is compared, and be translated only where it is displayed.
-- `=locationPath=`, in the messages of the journal, gives the English name of the tab:
-  « Locations > Les repaires », while the tab reads « Lieux ».

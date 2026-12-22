@@ -4,6 +4,7 @@ using System.Reflection;
 using HarmonyLib;
 using XRL;
 using XRL.Language;
+using XRL.Rules;
 using XRL.World;
 using XRL.World.Text.Attributes;
 using XRL.World.Text.Delegates;
@@ -83,6 +84,62 @@ namespace LanguagesOfQudFrench
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("Title", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Grammar.ConvertAtoAn, behind =x|scanForAn= and =x|a.to.an=, which the chronicles
+    /// and the quests of a village also call without a token: it turns "a" into "an"
+    /// before a vowel. In a French text "a" is a verb: « Iseppa a appris » must not become
+    /// « Iseppa an appris ».
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchAToAnPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(Grammar), "ConvertAtoAn", new[] { typeof(string) });
+            if (method != null) yield return method;
+        }
+
+        public static bool Prefix(string __0, ref string __result)
+        {
+            if (!FrenchRoutes.Active) return true;
+            __result = __0;
+            return false;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("AToAn", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The word that the game draws from a phrase to make up a name, behind
+    /// =x|randomMeaningfulWord= and =x|wordRoot=. The game only sets English function
+    /// words aside, so that "la sieste" could give "la"; and it draws again for as long
+    /// as it gets one, without end for a phrase that has nothing else ("or", gold).
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchMeaningfulWordPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(Grammar), "GetRandomMeaningfulWord", new[] { typeof(string) });
+            if (method != null) yield return method;
+        }
+
+        public static bool Prefix(string __0, ref string __result)
+        {
+            if (!FrenchRoutes.Active) return true;
+            __result = FrenchGrammar.MeaningfulWord(__0, count => Stat.Random(0, count - 1));
+            return false;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("MeaningfulWord", original, exception);
         }
     }
 }

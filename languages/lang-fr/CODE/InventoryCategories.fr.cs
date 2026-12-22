@@ -21,11 +21,20 @@ namespace LanguagesOfQudFrench
     {
         public const string All = "*All";
 
-        /// <summary>=category|category=: a category that the game gives by its English key.</summary>
+        /// <summary>
+        /// =category|category=: a category that the game gives by its English key, as the
+        /// screen that lists it names it. A category of objects ("Water Containers") is
+        /// named by the inventory; a tab of the journal ("Locations"), which the game also
+        /// keeps as a category, is named by JournalScreen.GetTabDisplayName.
+        /// </summary>
         [VariablePostProcessor(new string[] { "category" })]
         public static void Category(VariableContext Context)
         {
-            if (Context.Value.Length > 0) Context.Value.Rebase(Physics.Categories.GetDisplayName(Context.Value.ToString()));
+            if (Context.Value.Length == 0) return;
+            string key = Context.Value.ToString();
+            string name = Physics.Categories.GetDisplayName(key);
+            if (name == key) name = JournalScreen.GetTabDisplayName(key);
+            Context.Value.Rebase(name);
         }
     }
 

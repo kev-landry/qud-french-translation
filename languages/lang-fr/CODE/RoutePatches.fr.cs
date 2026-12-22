@@ -6,12 +6,14 @@ using Genkit;
 using HarmonyLib;
 using Qud.API;
 using XRL;
+using XRL.Annals;
 using XRL.Language;
 using XRL.World;
 using XRL.World.Conversations;
 using XRL.World.Conversations.Parts;
 using XRL.World.Parts;
 using XRL.World.QuestManagers;
+using XRL.World.Quests.GolemQuest;
 using XRL.World.Text;
 using XRL.World.ZoneParts;
 
@@ -859,6 +861,38 @@ namespace LanguagesOfQudFrench
     }
 
     /// <summary>
+    /// What a mural and a gospel say of a deed of the player, which JournalAPI.AddAccomplishment
+    /// receives with the entry of the chronicle ("=name= trekked to the frozen sauna at Bethesda
+    /// Susa…"). They go through the rules of the same route. The game expands their tokens
+    /// afterwards (=name=, &lt;spice…&gt;): a rule keeps them as they are.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchJournalMuralPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (MethodInfo method in typeof(JournalAPI).GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.DeclaredOnly))
+            {
+                if (method.Name != "AddAccomplishment") continue;
+                ParameterInfo[] parameters = method.GetParameters();
+                if (Array.Exists(parameters, p => p.Name == "muralText" && p.ParameterType == typeof(string))
+                    && Array.Exists(parameters, p => p.Name == "gospelText" && p.ParameterType == typeof(string))) yield return method;
+            }
+        }
+
+        public static void Prefix(ref string muralText, ref string gospelText)
+        {
+            muralText = FrenchRoutes.Translate("Journal", muralText);
+            gospelText = FrenchRoutes.Translate("Journal", gospelText);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("JournalMural", original, exception);
+        }
+    }
+
+    /// <summary>
     /// What killed the player ("You were bitten to death by un babouin."). GameObject.Die
     /// sends it to KilledPlayerEvent, which may change it, then shows it in a popup, writes
     /// it in the chronicle and keeps it for the summary of the game: it goes through the
@@ -1118,6 +1152,274 @@ namespace LanguagesOfQudFrench
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("CherubDescription", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The kind of a creature that is an animated object. GameObject.GetCreatureType writes
+    /// "animated" before its name, out of reach of the name builder, and the title of a
+    /// hero quotes the result: "animated porte" becomes "porte animée"
+    /// (FrenchNames.WithEnglishPrefix).
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchCreatureTypePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo kind = AccessTools.Method(typeof(GameObject), "GetCreatureType", new[] { typeof(bool), typeof(bool) });
+            if (kind != null) yield return kind;
+        }
+
+        public static void Postfix(ref string __result, bool __0)
+        {
+            if (!FrenchRoutes.Active) return;
+            string french = FrenchNames.WithEnglishPrefix(__result, "animated", FrenchGrammarData.Lexicon);
+            if (french != __result) __result = __0 ? FrenchTitles.TitleCase(french, FrenchGrammarData.Lexicon) : french;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("CreatureType", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The golem that the village of the end of the game keeps: VillageCoda names it
+    /// "mechanical" and the name of a creature, "mechanical babouin".
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchMechanicalGolemPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            Type coda = AccessTools.TypeByName("XRL.World.ZoneBuilders.VillageCoda");
+            MethodInfo golem = coda == null ? null : AccessTools.Method(coda, "GenerateMechanicalGolem", Type.EmptyTypes);
+            if (golem != null) yield return golem;
+        }
+
+        public static void Postfix(GameObject __result)
+        {
+            if (!FrenchRoutes.Active || __result == null || __result.Render == null) return;
+            __result.Render.DisplayName = FrenchNames.WithEnglishPrefix(__result.Render.DisplayName, "mechanical", FrenchGrammarData.Lexicon);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("MechanicalGolem", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// What the place of a village quest lies along: WorldInfo names it "road" or "river"
+    /// in the code, and the step of the quest quotes it (=path=). Map "path-type".
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchPathTypePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            Type world = AccessTools.TypeByName("XRL.World.WorldBuilders.WorldInfo");
+            if (world == null) yield break;
+            foreach (MethodInfo method in AccessTools.GetDeclaredMethods(world))
+            {
+                if (method.Name == "FindLocationAlongPathFromLandmark") yield return method;
+            }
+        }
+
+        public static void Postfix(ref string pathType)
+        {
+            if (FrenchRoutes.Active) pathType = FrenchRoutes.TranslateWord("path-type", pathType);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("PathType", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// What the Barathrumites are called in the epilogue. EndGame.EvaluateSpecific writes
+    /// the name in the code, after the ending that the player reached. Map
+    /// "epilogue-faction"; the article comes from the name, as for any faction.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchEpilogueFactionPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo evaluate = AccessTools.Method(typeof(EndGame), "EvaluateSpecific", Type.EmptyTypes);
+            if (evaluate != null) yield return evaluate;
+        }
+
+        public static void Postfix()
+        {
+            if (!FrenchRoutes.Active) return;
+            Faction faction = Factions.Get("Barathrumites");
+            if (faction != null) faction.DisplayName = FrenchRoutes.TranslateWord("epilogue-faction", faction.DisplayName);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("EpilogueFaction", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// What made a temporary copy of a creature. TemporalFugue.CreateFugueCopyOf quotes it
+    /// in the description of a copy of the player ("one of your space inverter clones"); the
+    /// mutation reads its own name in the string table, SwapOnHit writes "space inverter"
+    /// in the code. Map "fugue-context". No code compares the texts of that map.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchFugueContextPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            Type fugue = AccessTools.TypeByName("XRL.World.Parts.Mutation.TemporalFugue");
+            if (fugue == null) yield break;
+            foreach (MethodInfo method in AccessTools.GetDeclaredMethods(fugue))
+            {
+                if (method.Name == "CreateFugueCopyOf" && Array.Exists(method.GetParameters(), p => p.Name == "Context" && p.ParameterType == typeof(string)))
+                    yield return method;
+            }
+        }
+
+        public static void Prefix(ref string Context)
+        {
+            if (FrenchRoutes.Active) Context = FrenchRoutes.TranslateWord("fugue-context", Context);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("FugueContext", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The picture of a recipe. CookingRecipe.GenerateRecipeTile looks in the name of the
+    /// recipe for the English word of a dish ("bread", "stew"…) and draws a picture at
+    /// random when it finds none, which is every time for a French name. The French word of
+    /// the same dish counts as well: map "recipe-tile", kept equal to the dishes of
+    /// cooking.recipeNames.foods by tests/test_recipe_tiles.py.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchRecipeTilePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo like = AccessTools.Method(typeof(XRL.World.Skills.Cooking.CookingRecipe), "RecipeNameIsLike", new[] { typeof(string), typeof(string) });
+            if (like != null) yield return like;
+        }
+
+        public static void Postfix(ref bool __result, string __0, string __1)
+        {
+            if (__result || __0 == null || __1 == null || !FrenchRoutes.Active) return;
+            string french = FrenchRoutes.TranslateWord("recipe-tile", __1);
+            if (french != __1) __result = __0.ToLowerInvariant().Contains(french);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("RecipeTile", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The village that turns to anarchy. NewGovernment.Generate names its governor "the
+    /// people" in the code, where the other governments read the string table; a later
+    /// chronicle of the village may quote it. The table has the same text for direct
+    /// democracy ("HistoricEvent NewGovernment governor").
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchNewGovernmentPatch
+    {
+        private const string Governor = "governor";
+        private const string English = "the people";
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo generate = AccessTools.Method(typeof(NewGovernment), "Generate", Type.EmptyTypes);
+            if (generate != null) yield return generate;
+        }
+
+        public static void Postfix(NewGovernment __instance)
+        {
+            if (!FrenchRoutes.Active || __instance.GetEntityProperty(Governor) != English) return;
+            __instance.SetEntityProperty(Governor, Strings._S("HistoricEvent NewGovernment governor", English));
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("NewGovernment", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Grammar.MakeTheList, "the a, the b, the c": the features of a golem. French lists
+    /// them without an article, as the description of a cherub does. The features that the
+    /// game's code holds for a body that has none are in the map "golem-feature".
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchTheListPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo list = AccessTools.Method(typeof(Grammar), "MakeTheList", new[] { typeof(IReadOnlyList<string>), typeof(bool) });
+            if (list != null) yield return list;
+        }
+
+        public static bool Prefix(IReadOnlyList<string> __0, bool __1, ref string __result)
+        {
+            if (!FrenchRoutes.Active || __0 == null) return true;
+            string[] items = new string[__0.Count];
+            for (int i = 0; i < items.Length; i++) items[i] = FrenchRoutes.TranslateWord("golem-feature", __0[i]);
+            __result = FrenchGrammar.BareList(items, __1);
+            return false;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("TheList", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The creature and the object that the description of a golem names. Those that the
+    /// player chose are kept with their French article. For the others the game draws a
+    /// blueprint and writes "a" or "an" before its name: they are drawn here first, and
+    /// written with the article that the name takes (<see cref="FrenchGolems"/>).
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchGolemDescriptionPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo process = AccessTools.Method(typeof(GolemQuestSelection), "ProcessDescription", new[] { typeof(GameObject), typeof(GameObject) });
+            if (process != null) yield return process;
+        }
+
+        public static void Prefix(GameObject __0, GameObject __1)
+        {
+            if (!FrenchRoutes.Active || __0 == null) return;
+            Description description = __0.GetPart<Description>();
+            if (description == null || string.IsNullOrEmpty(description._Short)) return;
+            GameObject source = __1 ?? __0;
+            string text = description._Short;
+            if (source.GetStringProperty("AtzmusSourceDisplayName").IsNullOrEmpty())
+                text = Fill(text, "atzmus.creature", EncountersAPI.GetACreatureBlueprintModel());
+            if (source.GetStringProperty("HamsaDisplayName").IsNullOrEmpty())
+                text = Fill(text, "hamsa", EncountersAPI.GetAnItemBlueprintModel());
+            description._Short = text;
+        }
+
+        private static string Fill(string text, string token, GameObjectBlueprint model)
+        {
+            return model == null ? text : FrenchGolems.Fill(text, token, model.DisplayName(), model.HasProperName(), FrenchGrammarData.Lexicon);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("GolemDescription", original, exception);
         }
     }
 

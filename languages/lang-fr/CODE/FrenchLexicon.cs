@@ -11,7 +11,7 @@ namespace LanguagesOfQudFrench
     ///   genders.tsv          noun, then "m" or "f"
     ///   elision.tsv          word, then "yes" or "no"
     ///   plurals.tsv          singular, then plural
-    ///   adjectives.tsv       masculine, then feminine
+    ///   adjectives.tsv       masculine, then feminine, or "invariable"
     ///   verbs.tsv            infinitive, then the present tense for "il", "ils" and
     ///                        "vous", optionally followed by "exact"
     ///   english-verbs.tsv    English verb, then French verb phrase
@@ -29,6 +29,8 @@ namespace LanguagesOfQudFrench
         public const string ElisionFile = "elision.tsv";
         public const string PluralsFile = "plurals.tsv";
         public const string AdjectivesFile = "adjectives.tsv";
+        /// <summary>Second column of adjectives.tsv for an adjective that never changes.</summary>
+        public const string InvariableMark = "invariable";
         public const string BeforeNounFile = "adjectives-before-noun.tsv";
         public const string EnglishNamePartsFile = "english-name-parts.tsv";
         public const string VerbsFile = "verbs.tsv";
@@ -81,6 +83,7 @@ namespace LanguagesOfQudFrench
             new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
         private readonly HashSet<string> beforeNounForms = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        private readonly HashSet<string> invariableAdjectives = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
         private readonly Dictionary<string, string> englishNameParts =
             new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
@@ -156,6 +159,15 @@ namespace LanguagesOfQudFrench
         public bool TryGetFeminine(string masculine, out string feminine)
         {
             return feminines.TryGetValue(masculine, out feminine);
+        }
+
+        /// <summary>
+        /// Whether an adjective never changes, in gender or in number: a noun used as a
+        /// colour ("des robes ardoise"). adjectives.tsv, "invariable" in the second column.
+        /// </summary>
+        public bool IsInvariableAdjective(string word)
+        {
+            return invariableAdjectives.Contains(word);
         }
 
         /// <summary>French of an adjective or title that the game writes in English in a name.</summary>
@@ -272,9 +284,16 @@ namespace LanguagesOfQudFrench
             return Add(plurals, fields[0], fields[1]);
         }
 
-        /// <summary>Adds one "masculine, feminine" entry. Returns null, or the reason it is invalid.</summary>
+        /// <summary>
+        /// Adds one "masculine, feminine" entry, or one "word, invariable" entry.
+        /// Returns null, or the reason it is invalid.
+        /// </summary>
         public string AddFeminine(string[] fields)
         {
+            if (fields[1] == InvariableMark)
+            {
+                return invariableAdjectives.Add(fields[0]) ? null : "\"" + fields[0] + "\" is listed twice";
+            }
             return Add(feminines, fields[0], fields[1]);
         }
 

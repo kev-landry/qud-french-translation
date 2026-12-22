@@ -291,6 +291,7 @@ journal-read	Journal	^You read (?<what>.+)\.$	Vous avez lu {what}.
 journal-relic	Journal	^You recovered the historic relic, (?<what>.+)\.$	Vous avez retrouvé une relique historique : {what}.
 journal-death	Journal	^On the (?<day>.+?) of (?<month>.+?), (?<reason>vous .+)$	Le {day} {month:de}, {reason}
 journal-fixed	Journal	^(?<text>You had the feeling of being watched, .+|You learned a cosmic truth, .+|You found a new home for a young people\.|While dimensionally lost, .+|You crossed into (?:Brightsheol|the Thin World).+|You crossed into Brightsheol\.|You died and were entombed .+|You were reconstituted .+)$	{text:journal}
+journal-mural-red-rock	Journal	^=name= hiked the salted marshes and came upon the ancient gathering place called Red Rock, where a bevy of snapjaws cooked the sultan a satisfying meal\.$	=name= traversa les marais salés et parvint à l’antique lieu de rassemblement nommé Red Rock, où une bande de claquemâchoires prépara au sultan un repas réconfortant.
 
 # What killed the player: Physics.ProcessTakeDamage and the calls of GameObject.Die. The game
 # puts the sentence in a popup, in the chronicle and in the summary of the game.

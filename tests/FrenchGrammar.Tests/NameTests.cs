@@ -146,5 +146,46 @@ namespace LanguagesOfQudFrench.Tests
         {
             Assert.Equal(feminine, FrenchInflection.AgreePhrase(tag, FrenchGender.Feminine, false, TestData.Lexicon));
         }
+
+        [Theory]
+        [InlineData("animated porte", "animated", "porte anim\u00e9e")]
+        [InlineData("Animated Porte", "animated", "Porte anim\u00e9e")]
+        [InlineData("animated automate", "animated", "automate anim\u00e9")]
+        [InlineData("mechanical babouin", "mechanical", "babouin m\u00e9canique")]
+        [InlineData("mechanical hache \u00e0 main", "mechanical", "hache \u00e0 main m\u00e9canique")]
+        // Not the prefix, or nothing after it.
+        [InlineData("animatedporte", "animated", "animatedporte")]
+        [InlineData("animated", "animated", "animated")]
+        [InlineData("porte", "animated", "porte")]
+        [InlineData("", "animated", "")]
+        public void An_English_adjective_before_a_French_name_goes_after_it(string name, string english, string expected)
+        {
+            Assert.Equal(expected, FrenchNames.WithEnglishPrefix(name, english, TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("=hamsa.an=", "dague", false, "une dague")]
+        [InlineData("=hamsa.an=", "automate", false, "un automate")]
+        [InlineData("=hamsa.an=", "gants", false, "des gants")]
+        [InlineData("=hamsa.an=", "{{w|dague en bronze}}", false, "une {{w|dague en bronze}}")]
+        [InlineData("=hamsa.an=", "Stopsvaalinn", true, "Stopsvaalinn")]
+        [InlineData("=hamsa=, =hamsa.an=.", "dague", false, "dague, une dague.")]
+        [InlineData("=atzmus.creature.an=", "dague", false, "=atzmus.creature.an=")]
+        [InlineData("=hamsa.an=", "", false, "=hamsa.an=")]
+        public void A_golem_names_what_was_drawn_with_its_French_article(string text, string name, bool proper, string expected)
+        {
+            Assert.Equal(expected, FrenchGolems.Fill(text, "hamsa", name, proper, TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("dents luisantes|poil r\u00eache|yeux enfonc\u00e9s", false, "dents luisantes, poil r\u00eache, yeux enfonc\u00e9s")]
+        [InlineData("dents luisantes|poil r\u00eache", true, "Dents luisantes, poil r\u00eache")]
+        [InlineData("yeux, sans \u00e2ge|port fier", false, "yeux, sans \u00e2ge ; port fier")]
+        [InlineData("port fier", false, "port fier")]
+        public void The_list_of_features_has_no_article(string items, bool capitalize, string expected)
+        {
+            Assert.Equal(expected, FrenchGrammar.BareList(items.Split('|'), capitalize));
+            Assert.Equal("", FrenchGrammar.BareList(new string[0], capitalize));
+        }
     }
 }
