@@ -18,7 +18,7 @@
   </damage>
   <damage Name="AshPoison">
     <message>=target.Does:subir= =amount.things:dégât= à cause de la {{W|cendre étouffante}} !</message>
-    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= {{W|cendre étouffante}} !</messageWithOrigin>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause =origin.the.name's:cendre étouffante:W|de= !</messageWithOrigin>
   </damage>
   <damage Name="Burning">
     <message>=target.Does:subir= =amount.things:dégât= à cause du feu !</message>
@@ -40,7 +40,7 @@
   </damage>
   <damage Name="Disintegration">
     <message>=target.Does:subir= =amount.things:dégât= à cause de la désintégration !</message>
-    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= désintégration !</messageWithOrigin>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause =origin.the.name's:désintégration|de= !</messageWithOrigin>
   </damage>
   <damage Name="ElectricWeapon">
     <message>=target.Does:subir= =amount.things:dégât électrique=.</message>
@@ -56,7 +56,7 @@
   </damage>
   <damage Name="FreezingRay">
     <message>=target.Does:subir= =amount.things:dégât= à cause de l’effet de gel !</message>
-    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= effet de gel !</messageWithOrigin>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause =origin.the.name's:effet de gel|de= !</messageWithOrigin>
   </damage>
   <damage Name="FungicideGas">
     <message>=target.Does:subir= =amount.things:dégât= à cause du {{y|fongicide}} !</message>
@@ -64,7 +64,7 @@
   </damage>
   <damage Name="GasAsh">
     <message>=target.Does:subir= =amount.things:dégât= à cause de la {{W|cendre étouffante}} !</message>
-    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= {{W|cendre étouffante}} !</messageWithOrigin>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause =origin.the.name's:cendre étouffante:W|de= !</messageWithOrigin>
   </damage>
   <damage Name="GasCryo">
     <message>=target.Does:subir= =amount.things:dégât= à cause de la {{icy|brume cryogénique}}.</message>
@@ -72,7 +72,7 @@
   </damage>
   <damage Name="GasPoison">
     <message>=target.Does:subir= =amount.things:dégât= à cause du {{g|poison}} !</message>
-    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= {{g|poison}} !</messageWithOrigin>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause =origin.the.name's:poison:g|de= !</messageWithOrigin>
   </damage>
   <damage Name="GeomagneticDisc">
     <message>=target.Does:subir= =amount.things:dégât=.</message>
@@ -85,11 +85,11 @@
   </damage>
   <damage Name="LifeDrain">
     <message>=target.Does:subir= =amount.things:dégât=.</message>
-    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= drainage de vie.</messageWithOrigin>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause =origin.the.name's:drainage de vie|de=.</messageWithOrigin>
   </damage>
   <damage Name="LightManipulation">
     <message>=target.Does:subir= =amount.things:dégât= à cause du faisceau laser ! =penetrations.penetrations=</message>
-    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= faisceau laser ! =penetrations.penetrations=</messageWithOrigin>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause =origin.the.name's:faisceau laser|de= ! =penetrations.penetrations=</messageWithOrigin>
   </damage>
   <damage Name="NormalityGas">
     <message>=target.Does:subir= =amount.things:dégât= à cause du {{y|gaz de normalité}} !</message>
@@ -105,7 +105,7 @@
   </damage>
   <damage Name="Quills">
     <message>=target.Does:subir= =amount.things:dégât= à cause des {{W|=quillsName=}} !</message>
-    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause de =origin.the.name's= {{W|=quillsName=}} !</messageWithOrigin>
+    <messageWithOrigin>=target.Does:subir= =amount.things:dégât= à cause {{W|=quillsName|of#origin|de=}} !</messageWithOrigin>
   </damage>
   <damage Name="ShieldSlam">
     <message>=target.Does:subir= =amount.things:dégât= à cause du coup de bouclier !</message>

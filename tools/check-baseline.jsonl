@@ -78,4 +78,3 @@
 {"code": "T2", "context": "", "file": "Strings.fr.xml", "id": "You cannot close =object.t==reason=.", "value": "Vous ne pouvez pas fermer =object.t= =reason=."}
 {"code": "T2", "context": "AmputateLimb Popup Limb Description", "file": "Strings.fr.xml", "id": "=limb.ordinalName==limb.equipped.name|wrap: (:)=", "value": "=limb.ordinalName= =limb.equipped.name|wrap: (:)="}
 {"code": "T2", "context": "Core Move To Edge Command DirectionPicker Label", "file": "Strings.fr.xml", "id": "Move to which edge? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)", "value": "Vers quel bord ? =glyph:Up= =glyph:Down= =glyph:Right= =glyph:Left="}
-{"code": "T2", "context": "Psychometry reverse engineer", "file": "Strings.fr.xml", "id": "You abide the memory of =object.a.or.the==object.shortsingle's= creation. You learn to build =sample.pluralize=.", "value": "Vous vous souvenez =object.a.or.the= =object.shortsingle's= création. Vous apprenez à construire =sample.pluralize=."}

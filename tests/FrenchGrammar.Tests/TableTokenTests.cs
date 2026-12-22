@@ -7,6 +7,9 @@ using Xunit;
 namespace LanguagesOfQudFrench.Tests
 {
     /// <summary>
+    /// The tokens of the translation tables that depend on the grammar data: the verbs
+    /// and the possessives of a name.
+    ///
     /// The verb tokens of the translation tables, as the game will conjugate them
     /// (FrenchGrammarData.Conjugate): every verb parameter, French or English, must be
     /// a phrase that conjugates. A failure names the file and the parameter: add the
@@ -67,6 +70,88 @@ namespace LanguagesOfQudFrench.Tests
                 if (position < parameters.Count && parameters[position].Length > 0 && !Flags.Contains(parameters[position]))
                     yield return parameters[position];
             }
+        }
+
+        // ------------------------------------------------------------------
+        // The possessive of a name
+        // ------------------------------------------------------------------
+
+        // =object.the.name's:tête=, =player.t's|de=: CODE/PossessiveReplacers.fr.cs (GenitiveReplacers).
+        private static readonly Regex GenitiveToken = new Regex(
+            @"=(?:[A-Za-z0-9_$@\[\]]+\.)*(?:[Nn]ame's|[Tt]'s|[Bb]asename's|[Rr]efname's|[Aa]n's)(?<rest>(?:[:#][^=:#|\n]*)*)(?<post>(?:\|[^=|\n]*)*)=");
+
+        // The English source of a string is its ID: the tokens of the translation only are read.
+        private static readonly Regex Identifier = new Regex("\\bID=\"[^\"]*\"");
+
+        private static IEnumerable<KeyValuePair<string, Match>> GenitiveTokens()
+        {
+            foreach (string path in Directory.GetFiles(TestData.TablesDirectory, "*.fr.xml"))
+            {
+                string text = WebUtility.HtmlDecode(Identifier.Replace(File.ReadAllText(path), ""));
+                foreach (Match token in GenitiveToken.Matches(text))
+                    yield return new KeyValuePair<string, Match>(Path.GetFileName(path), token);
+            }
+        }
+
+        private static void ReadGenitive(Match token, out string thing, out bool argument)
+        {
+            List<string> parameters = new List<string>();
+            argument = false;
+            foreach (Match segment in Regex.Matches(token.Groups["rest"].Value, "[:#][^:#]*"))
+            {
+                if (segment.Value[0] == ':') parameters.Add(segment.Value.Substring(1));
+                else argument = true;
+            }
+            string colour;
+            FrenchGenitive.Read(parameters, out thing, out colour);
+            // With an argument, the parameter is the colour of the thing.
+            if (argument) thing = null;
+        }
+
+        /// <summary>
+        /// "Le fouilleur's tête" is not French. A possessive takes the thing possessed
+        /// (=subject.The.name's:tête=, =object.the.name's#part=), or follows it with
+        /// |de in a text that always names the possessor (au nom =player.t's|de=).
+        /// </summary>
+        [Fact]
+        public void Every_possessive_of_a_name_has_the_thing_possessed()
+        {
+            List<string> failures = new List<string>();
+            int count = 0;
+            foreach (KeyValuePair<string, Match> found in GenitiveTokens())
+            {
+                count++;
+                string thing;
+                bool argument;
+                ReadGenitive(found.Value, out thing, out argument);
+                bool complement = Regex.IsMatch(found.Value.Groups["post"].Value, @"\|de(\||$)");
+                if (thing == null && !argument && !complement) failures.Add(found.Key + ": " + found.Value.Value);
+            }
+            Assert.True(count > 50, "only " + count + " possessives found");
+            Assert.Empty(failures);
+        }
+
+        /// <summary>
+        /// The article and the determiner of the thing possessed follow its gender and
+        /// number, which the lexicon gives. A failure names the token: add the noun to
+        /// GRAMMAR/genders.tsv.
+        /// </summary>
+        [Fact]
+        public void Every_thing_possessed_has_its_gender_in_the_lexicon()
+        {
+            List<string> failures = new List<string>();
+            foreach (KeyValuePair<string, Match> found in GenitiveTokens())
+            {
+                string thing;
+                bool argument;
+                ReadGenitive(found.Value, out thing, out argument);
+                if (thing == null) continue;
+                FrenchGender gender;
+                bool plural;
+                if (!TestData.Lexicon.TryGetNoun(FrenchNames.HeadNoun(thing, TestData.Lexicon), out gender, out plural))
+                    failures.Add(found.Key + ": " + found.Value.Value);
+            }
+            Assert.Empty(failures);
         }
     }
 }

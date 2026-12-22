@@ -3582,7 +3582,7 @@
     <part Name="Description" Short="Une plaque corporelle galbée, en plastacier, absorbe l’onde de choc des impacts et se désintègre dans la circulation sanguine."/>
     <part Name="Render" DisplayName="{{Y|plaque réactive antitraumatique}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Neutralise une source de dommages qui causerait un dommage mortel ou qui atteint au moins 50% de votre HP max. Cet implant est détruit dans le processus."/>
-    <part Name="LifeSaver" LethalMessage="=subject.Name's= =object.name= =object.verb:éclater= vers l’extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages potentiellement mortels." MaxHitpointsThresholdMessage="=subject.Name's= =object.name= =object.verb:éclater= vers l’extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages catastrophiques." NameForStatus="Système d’intervention par traumatisme"/>
+    <part Name="LifeSaver" LethalMessage="=object.name|Of#subject= =object.verb:éclater= vers l’extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages potentiellement mortels." MaxHitpointsThresholdMessage="=object.name|Of#subject= =object.verb:éclater= vers l’extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages catastrophiques." NameForStatus="Système d’intervention par traumatisme"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="GunRack" Load="Merge">
