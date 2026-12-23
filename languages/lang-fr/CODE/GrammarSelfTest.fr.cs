@@ -173,6 +173,8 @@ namespace LanguagesOfQudFrench
             Check("list", "a, b et c", () => Translator.MakeAndList(new List<string> { "a", "b", "c" }, true));
             Check("cardinal", "vingt et un", () => Translator.Cardinal(21));
             Check("ordinal", "premier", () => Translator.Ordinal(1));
+            Check("day of a date", "19", () => "=n.displayDate=".StartReplace().SetArgument("n", 19).ToString());
+            Check("day of a date, first", "1er", () => "=n.displayDate=".StartReplace().SetArgument("n", 1).ToString());
 
             string summary = "French grammar self-test: " + passed + " passed, " + failed + " failed.";
             UnityEngine.Debug.Log(LogPrefix + summary);

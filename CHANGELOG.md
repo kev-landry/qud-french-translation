@@ -14,6 +14,8 @@
   emptied (« Cold resist is a measurement… » under the attributes).
 - Translate the windows that raise an attribute on the character sheet (« Votre Force
   est de 15. », « Votre Agilité passe à 21 ! »), first reported with that key.
+- Write the day of a date as French does: « le 19 de Shwut Ux », « le 1er de Shwut Ux »,
+  no longer « le 19e ».
 - Rename the project to Qud en français. Use `QudFR` for manual installs,
   `QudFR-dev` for development and `QudFR-<version>` for local packages.
 - Resync French tables with `lang-experimental` 2.0.212.33. Every table

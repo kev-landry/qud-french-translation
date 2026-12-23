@@ -7,7 +7,7 @@ translator writes in the tables and what the game shows.
 
 The code is in `languages/lang-fr/CODE/`: one `…Replacers.fr.cs` file per family of
 tokens (`Verb`, `Plural`, `Possessive`, `Article`, `Demonstrative`, `BodyPart`,
-`PersonTerm`, `Faction`, `Place`, `Liquid`), and `VariableReplacers.fr.cs` for `|de`,
+`PersonTerm`, `Faction`, `Place`, `Liquid`, `Date`), and `VariableReplacers.fr.cs` for `|de`,
 `|au` and `|le`. The word lists are in `languages/lang-fr/GRAMMAR/`. Names and articles are
 described in [object-names.md](object-names.md).
 
@@ -145,6 +145,11 @@ Tokens that only choose between their parameters (`ifPlural`, `isPlural`,
 `ifPluralOrStack`, `ifplayerplural`, `if`) take French text, plural first:
 `=faction.ifPlural:vous méprisent:vous méprise=`. `=n.sign:a diminué:a augmenté=`
 chooses by the sign of a number: zero or less first.
+
+The day of a date (`=day=`, `=time.day=`) is a plain number, and an ordinal only for
+the first: `Le =day= =month|de=` gives *Le 19 de Shwut Ux*, *Le 1er de Shwut Ux*. The
+fifteenth is *jour des Ides* (`Strings.fr.xml`, context `Calendar Day 15`).
+`=n.ordinal.digits=` stays an ordinal: *3e tirage*.
 
 `=n.a.or.cardinal.things:mur:murs=` gives *un mur*, *trois murs*, and
 `=n.a.or.x.things:mur=` *un mur*, *3 murs*. With an object as argument,

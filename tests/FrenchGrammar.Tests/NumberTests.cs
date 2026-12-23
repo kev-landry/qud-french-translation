@@ -116,6 +116,17 @@ namespace LanguagesOfQudFrench.Tests
         }
 
         [Theory]
+        [InlineData(1, "1er")]
+        [InlineData(2, "2")]
+        [InlineData(19, "19")]
+        [InlineData(21, "21")]
+        [InlineData(30, "30")]
+        public void DayOfMonth(int day, string expected)
+        {
+            Assert.Equal(expected, FrenchNumbers.DayOfMonth(day));
+        }
+
+        [Theory]
         [InlineData(0, "jamais")]
         [InlineData(1, "une fois")]
         [InlineData(2, "deux fois")]

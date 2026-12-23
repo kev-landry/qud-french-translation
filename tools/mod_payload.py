@@ -21,7 +21,7 @@ InventoryActions Items Liquids Manual Mods Mutations Naming Options PhysicalPhen
 PronounSets PropertyDescriptions Quests Relics Skills SparkingBaetyls Statistics
 Strings.Conversations Strings.Extend Strings.appendix Strings Subtypes Templates
 TutorialStaging Walls Widgets WorldTerrain Worlds ZoneTerrain'''.split()
-SOURCES = '''ArticleReplacers.fr BodyPartReplacers.fr DemonstrativeReplacers.fr
+SOURCES = '''ArticleReplacers.fr BodyPartReplacers.fr DateReplacers.fr DemonstrativeReplacers.fr
 FactionReplacers.fr FrenchBodyParts FrenchGrammar FrenchInflection FrenchLexicon FrenchNames FrenchNumbers
 FrenchRoutes FrenchSources FrenchTitles FrenchVerbs GrammarSelfTest.fr InventoryCategories.fr LiquidReplacers.fr NameBuilder.fr
 PersonTermReplacers.fr PlaceReplacers.fr PluralReplacers.fr PossessiveReplacers.fr

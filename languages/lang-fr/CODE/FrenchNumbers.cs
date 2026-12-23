@@ -102,6 +102,15 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
+        /// The day in a date: 1: "1er", 2: "2", 19: "19". Only the first day of a month
+        /// takes an ordinal ("le 1er", "le 19").
+        /// </summary>
+        public static string DayOfMonth(int day)
+        {
+            return day == 1 ? OrdinalWithDigits(day) : day.ToString();
+        }
+
+        /// <summary>
         /// 0: "jamais", 1: "une fois", 3: "trois fois", 21: "vingt et une fois",
         /// 2 000 000: "deux millions de fois".
         /// </summary>
