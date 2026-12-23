@@ -34,6 +34,13 @@ namespace LanguagesOfQudFrench
     ///   {name:map:player}      the translation of the map agreed with the player
     ///                          ("tué", "tuée");
     ///   {name:dégât|dégâts}    the captured number followed by the singular or plural;
+    ///   {name's:lueur}         the thing that the captured possessor owns: "votre lueur"
+    ///                          when the capture is the game's "Your", "la lueur du
+    ///                          fouilleur" when it is a name with its English "'s", "sa
+    ///                          lueur" for the determiner of a pronoun set, "la lueur"
+    ///                          for "the";
+    ///   {part:of:name}         the same, for a thing that another group captured; both
+    ///                          also take a map for the thing and ":de" or ":a" at the end;
     ///   {? et {name}}          a part written only when the groups it uses matched.
     ///
     /// A rule never loses information: it does not apply, and the text stays as the
@@ -57,9 +64,18 @@ namespace LanguagesOfQudFrench
         /// <summary>Longer texts (books, conversations) are never rule-built sentences.</summary>
         public const int MaxTextLength = 600;
 
+        /// <summary>Longest text that is tried line by line.</summary>
+        public const int MaxByLineLength = 8000;
+
+        /// <summary>
+        /// Routes whose text may be several sentences, one per line: the window of a
+        /// mutation gives its description, then one reason per line, then a question.
+        /// </summary>
+        public static readonly HashSet<string> ByLineRoutes = new HashSet<string> { "Popup" };
+
         private static readonly TimeSpan MatchTimeout = TimeSpan.FromMilliseconds(50);
 
-        private enum PieceKind { Literal, Capture, Count, Optional }
+        private enum PieceKind { Literal, Capture, Count, Optional, Genitive, Belonging }
 
         // What is done to a capture once translated: contracted, or agreed with the player.
         private enum Contraction { None, De, A, Player }
@@ -68,7 +84,10 @@ namespace LanguagesOfQudFrench
         {
             public PieceKind Kind;
             public string Text;              // literal text, or name of the capture
+            public string Owner;             // name of the capture that holds the possessor of a Belonging
+            public string Thing;             // French noun that a Genitive gives to its possessor
             public string Map;               // name of the map that translates the capture, if any
+            public bool Definite;            // the capture takes the definite article of its noun
             public Contraction Contraction;
             public string Singular;
             public string Plural;
@@ -121,7 +140,7 @@ namespace LanguagesOfQudFrench
         {
             string name = fields[0];
             if (!IsIdentifier(name)) return "invalid map name \"" + name + "\"";
-            if (name == "de" || name == "a" || name == "player") return "\"" + name + "\" is a built-in transformation, not a map";
+            if (name == "de" || name == "a" || name == "player" || name == "of") return "\"" + name + "\" is a built-in transformation, not a map";
             Dictionary<string, string> map;
             if (!maps.TryGetValue(name, out map))
             {
@@ -195,8 +214,29 @@ namespace LanguagesOfQudFrench
         /// <summary>
         /// Rewrites <paramref name="text"/> with the first rule of <paramref name="route"/>
         /// that applies. Returns false, and the text unchanged, when none does.
+        /// On a route of <see cref="ByLineRoutes"/>, a text of several lines that no rule
+        /// takes whole is rewritten line by line: <paramref name="ruleId"/> then joins the
+        /// rules that applied with "+".
         /// </summary>
         public bool TryApply(string route, string text, out string result, out string ruleId)
+        {
+            if (TryApplyWhole(route, text, out result, out ruleId)) return true;
+            if (string.IsNullOrEmpty(text) || text.Length > MaxByLineLength || text.IndexOf('\n') < 0 || !ByLineRoutes.Contains(route)) return false;
+
+            string[] lines = text.Split('\n');
+            for (int i = 0; i < lines.Length; i++)
+            {
+                string line, id;
+                if (!TryApplyWhole(route, lines[i], out line, out id)) continue;
+                lines[i] = line;
+                ruleId = ruleId == null ? id : ruleId + "+" + id;
+            }
+            if (ruleId == null) return false;
+            result = string.Join("\n", lines);
+            return true;
+        }
+
+        private bool TryApplyWhole(string route, string text, out string result, out string ruleId)
         {
             result = text;
             ruleId = null;
@@ -284,6 +324,19 @@ namespace LanguagesOfQudFrench
                 if (regex.GroupNumberFromName(piece.Text) < 0) return "the replacement uses {" + piece.Text + "}, which the pattern does not capture";
                 if (piece.Map != null && !maps.ContainsKey(piece.Map)) return "unknown map \"" + piece.Map + "\"";
                 used.Add(piece.Text);
+                if (piece.Kind == PieceKind.Belonging)
+                {
+                    if (regex.GroupNumberFromName(piece.Owner) < 0) return "the replacement uses {" + piece.Owner + "}, which the pattern does not capture";
+                    used.Add(piece.Owner);
+                }
+                if (piece.Kind == PieceKind.Genitive && lexicon != null)
+                {
+                    // Without its gender the thing would take "le" and "votre" whatever it is.
+                    FrenchGender gender;
+                    bool plural;
+                    if (!lexicon.TryGetNoun(FrenchNames.HeadNoun(piece.Thing, lexicon), out gender, out plural))
+                        return "the lexicon has no gender for \"" + piece.Thing + "\"";
+                }
             }
             return null;
         }
@@ -317,6 +370,14 @@ namespace LanguagesOfQudFrench
                     continue;
                 }
 
+                if (piece.Kind == PieceKind.Genitive || piece.Kind == PieceKind.Belonging)
+                {
+                    string owned;
+                    if (!TryRenderOwned(piece, match, marked, rewritten, out owned)) return false;
+                    builder.Append(OpensSentence(builder) ? FrenchGrammar.Capitalize(owned) : owned);
+                    continue;
+                }
+
                 // Outside an optional part, a group that matched nothing is a rule that
                 // does not fit the text.
                 Group group = match.Groups[piece.Text];
@@ -347,6 +408,8 @@ namespace LanguagesOfQudFrench
                 // A name that opened the English sentence loses its capital inside the French one.
                 if (start == 0 && (piece.Contraction == Contraction.De || piece.Contraction == Contraction.A)) text = FrenchGrammar.LowerArticle(text);
 
+                // A bare noun that the game wrote after a possessive ("your left arm").
+                if (piece.Definite) text = FrenchGrammar.Le(text, lexicon);
                 if (piece.Contraction == Contraction.De) text = FrenchGrammar.De(text, lexicon);
                 else if (piece.Contraction == Contraction.A) text = FrenchGrammar.A(text);
                 else if (piece.Contraction == Contraction.Player && AgreeWithPlayer != null) text = AgreeWithPlayer(text);
@@ -363,6 +426,100 @@ namespace LanguagesOfQudFrench
                 if (piece.Kind == PieceKind.Optional) continue;
                 Group group = match.Groups[piece.Text];
                 if (!group.Success || group.Length == 0) return false;
+                if (piece.Kind != PieceKind.Belonging) continue;
+                group = match.Groups[piece.Owner];
+                if (!group.Success || group.Length == 0) return false;
+            }
+            return true;
+        }
+
+        // ------------------------------------------------------------------
+        // The possessive that the game writes in code
+        // ------------------------------------------------------------------
+
+        // The game writes the possessor first: "Your glow", "le fouilleur's glow" (the
+        // name is already French, its possessive mark is English). French needs the
+        // thing possessed to choose between "votre lueur" and "la lueur du fouilleur",
+        // so one piece writes both. It also reads what the game writes there for a
+        // creature already named ("son") and for a thing that nobody owns ("the"). The thing is a French noun written in the rule
+        // (Genitive), or what another group captured (Belonging): a body part, the name
+        // of an object.
+        private bool TryRenderOwned(Piece piece, Match match, MarkedText marked, bool[] rewritten, out string owned)
+        {
+            owned = null;
+            Group owner = match.Groups[piece.Kind == PieceKind.Genitive ? piece.Text : piece.Owner];
+            if (!owner.Success || owner.Length == 0 || owner.Captures.Count > 1) return false;
+            // What the game puts in the place of the possessor: "your" for the player, the
+            // determiner of a pronoun set ("son", already French) for a creature that the
+            // sentence has just named, "the" when nobody owns the thing, else a name.
+            FrenchPerson person = FrenchPerson.SecondPlural;
+            bool nobody = string.Equals(owner.Value, "the", StringComparison.OrdinalIgnoreCase);
+            bool determiner = !nobody && (string.Equals(owner.Value, "your", StringComparison.OrdinalIgnoreCase)
+                || FrenchGrammar.TryGetPossessor(owner.Value, out person));
+
+            string thing = piece.Thing;
+            if (piece.Kind == PieceKind.Belonging)
+            {
+                Group group = match.Groups[piece.Text];
+                if (!group.Success || group.Length == 0 || group.Captures.Count > 1) return false;
+                int from = group.Index, to = group.Index + group.Length;
+                for (int i = from; i < to; i++) rewritten[i] = false;
+                if (piece.Map != null)
+                {
+                    string translated;
+                    if (!maps[piece.Map].TryGetValue(group.Value, out translated)) return false;
+                    if (!marked.HasSingleColour(from, to)) return false;
+                    thing = marked.Wrap(from, translated);
+                }
+                else thing = marked.Slice(from, to);
+            }
+
+            // "Your", "son" and "the" stay flagged as rewritten: a colour that covers one of
+            // them alone would be lost, and the rule then does not apply.
+            if (nobody)
+            {
+                owned = piece.Kind == PieceKind.Genitive
+                    ? FrenchGenitive.OfNamed(thing, null, null, lexicon)
+                    : FrenchGenitive.Belonging(thing, (string)null, lexicon);
+            }
+            else if (determiner)
+            {
+                owned = piece.Kind == PieceKind.Genitive
+                    ? FrenchGenitive.OfPerson(thing, null, person, lexicon)
+                    : FrenchGenitive.Belonging(thing, person, lexicon);
+            }
+            else
+            {
+                // The English mark is dropped on purpose, whatever its colour: "'s", or
+                // the apostrophe alone after a plural ("les fouilleurs'").
+                int start = owner.Index, end = owner.Index + owner.Length, nameEnd = end;
+                string value = owner.Value;
+                if (value.EndsWith("'s", StringComparison.Ordinal)) nameEnd = end - 2;
+                else if (value.EndsWith("s'", StringComparison.Ordinal)) nameEnd = end - 1;
+                if (nameEnd <= start) return false;
+                for (int i = start; i < end; i++) rewritten[i] = false;
+                string name = marked.Slice(start, nameEnd);
+                // A name that opened the English sentence loses its capital inside the French one.
+                if (start == 0) name = FrenchGrammar.LowerArticle(name);
+                owned = piece.Kind == PieceKind.Genitive
+                    ? FrenchGenitive.OfNamed(thing, null, name, lexicon)
+                    : FrenchGenitive.Belonging(thing, name, lexicon);
+            }
+
+            if (piece.Contraction == Contraction.De) owned = FrenchGrammar.De(owned, lexicon);
+            else if (piece.Contraction == Contraction.A) owned = FrenchGrammar.A(owned);
+            return true;
+        }
+
+        // Whether what is written next opens a sentence: nothing before it, or the end
+        // of another sentence.
+        private static bool OpensSentence(StringBuilder builder)
+        {
+            for (int i = builder.Length - 1; i >= 0; i--)
+            {
+                char c = builder[i];
+                if (c == ' ' || c == '\u00a0' || c == '\u202f') continue;
+                return c == '.' || c == '!' || c == '?' || c == '\n';
             }
             return true;
         }
@@ -435,16 +592,44 @@ namespace LanguagesOfQudFrench
             literal.Length = 0;
         }
 
-        // "name", "name:map", "name:de", "name:map:de", "name:map:player", "name:singular|plural".
+        // "name", "name:map", "name:de", "name:map:de", "name:map:player", "name:singular|plural",
+        // "name:le", "name:le:a", "name:map:le:de",
+        // "name's:chose", "name's:chose:de", "name:of:owner", "name:map:of:owner:de".
         private static bool TryParseToken(string token, out Piece piece)
         {
             piece = new Piece { Kind = PieceKind.Capture };
             int colon = token.IndexOf(':');
             piece.Text = colon < 0 ? token : token.Substring(0, colon);
+            if (piece.Text.EndsWith("'s", StringComparison.Ordinal))
+            {
+                piece.Kind = PieceKind.Genitive;
+                piece.Text = piece.Text.Substring(0, piece.Text.Length - 2);
+                if (!IsIdentifier(piece.Text) || colon < 0) return false;
+                string[] parts = token.Substring(colon + 1).Split(':');
+                if (parts.Length > 2 || parts[0].Trim().Length == 0 || parts[0].IndexOf('|') >= 0) return false;
+                piece.Thing = parts[0];
+                return parts.Length == 1 || TryParseContraction(parts[1], out piece.Contraction);
+            }
             if (!IsIdentifier(piece.Text)) return false;
             if (colon < 0) return true;
 
             string transformation = token.Substring(colon + 1);
+            string[] owned = transformation.Split(':');
+            int of = Array.IndexOf(owned, "of");
+            if (of >= 0)
+            {
+                // [map:]of:owner[:de|:a]
+                piece.Kind = PieceKind.Belonging;
+                if (of > 1 || owned.Length < of + 2 || owned.Length > of + 3) return false;
+                if (of == 1)
+                {
+                    if (!IsIdentifier(owned[0])) return false;
+                    piece.Map = owned[0];
+                }
+                piece.Owner = owned[of + 1];
+                if (!IsIdentifier(piece.Owner)) return false;
+                return owned.Length == of + 2 || TryParseContraction(owned[of + 2], out piece.Contraction);
+            }
             int bar = transformation.IndexOf('|');
             if (bar >= 0)
             {
@@ -454,13 +639,18 @@ namespace LanguagesOfQudFrench
                 return piece.Singular.Length > 0 && piece.Plural.Length > 0;
             }
 
+            // [map][:le][:de|:a|:player]
             string[] steps = transformation.Split(':');
-            if (steps.Length > 2) return false;
             string last = steps[steps.Length - 1];
             if (last == "de") piece.Contraction = Contraction.De;
             else if (last == "a") piece.Contraction = Contraction.A;
             else if (last == "player") piece.Contraction = Contraction.Player;
             int mapSteps = piece.Contraction == Contraction.None ? steps.Length : steps.Length - 1;
+            if (mapSteps > 0 && steps[mapSteps - 1] == "le")
+            {
+                piece.Definite = true;
+                mapSteps--;
+            }
             if (mapSteps > 1) return false;
             if (mapSteps == 1)
             {
@@ -468,6 +658,12 @@ namespace LanguagesOfQudFrench
                 piece.Map = steps[0];
             }
             return true;
+        }
+
+        private static bool TryParseContraction(string step, out Contraction contraction)
+        {
+            contraction = step == "de" ? Contraction.De : step == "a" ? Contraction.A : Contraction.None;
+            return contraction != Contraction.None;
         }
 
         private static bool IsIdentifier(string value)
@@ -516,20 +712,28 @@ namespace LanguagesOfQudFrench
                 MarkedText marked = new MarkedText { source = text };
                 int start = 0, end = text.Length;
 
-                // Peel the markup that wraps the whole text.
+                // Peel the markup that wraps the whole text. A line cut out of a colour that
+                // covers several lines keeps one end of it, "{{rules|first line" or
+                // "last line}}": that end wraps the line as well.
                 while (true)
                 {
-                    int afterTag;
+                    int afterTag, closing;
                     if (IsCode(text, start, end))
                     {
                         marked.Prefix += text.Substring(start, 2);
                         start += 2;
                     }
-                    else if (IsOpening(text, start, end, out afterTag) && ClosingOf(text, afterTag, end) == end - 2)
+                    else if (IsOpening(text, start, end, out afterTag) && ((closing = ClosingOf(text, afterTag, end)) == end - 2 || closing < 0))
                     {
                         marked.Prefix += text.Substring(start, afterTag - start);
-                        marked.Suffix = "}}" + marked.Suffix;
                         start = afterTag;
+                        if (closing < 0) continue;
+                        marked.Suffix = "}}" + marked.Suffix;
+                        end -= 2;
+                    }
+                    else if (ClosesNothing(text, start, end))
+                    {
+                        marked.Suffix = "}}" + marked.Suffix;
                         end -= 2;
                     }
                     else break;
@@ -694,6 +898,30 @@ namespace LanguagesOfQudFrench
                     if (c == '{' || c == '}' || c == '\n') return false;
                 }
                 return false;
+            }
+
+            // Whether the text ends with a "}}" that closes no span opened in it.
+            private static bool ClosesNothing(string text, int start, int end)
+            {
+                if (end - 2 < start || text[end - 2] != '}' || text[end - 1] != '}') return false;
+                int open = 0, index = start;
+                while (index < end - 2)
+                {
+                    int afterTag;
+                    if (IsOpening(text, index, end - 2, out afterTag))
+                    {
+                        open++;
+                        index = afterTag;
+                    }
+                    else if (text[index] == '}' && index + 1 < end && text[index + 1] == '}')
+                    {
+                        if (index + 1 == end - 2) return false;   // an odd run of braces: not ours to cut
+                        if (open > 0) open--;
+                        index += 2;
+                    }
+                    else index++;
+                }
+                return open == 0;
             }
 
             // Index of the "}}" that closes the span whose text starts at index, or -1.

@@ -37,11 +37,50 @@ namespace LanguagesOfQudFrench
         [VariableReplacer(new string[] { "zone.prosaic" }, Override = true)]
         public static string Prosaic(VariableContext Context)
         {
-            Zone zone = The.Player.CurrentZone;
-            if (!zone.HasProperName && zone.NameContext != null)
+            return ProsaicName(The.Player.CurrentZone);
+        }
+
+        /// <summary>
+        /// A zone as a sentence names it: its own name, the surroundings of the place it
+        /// belongs to, or the terrain under it. Grammar.GetProsaicZoneName writes "the
+        /// outskirts of" and "an unnamed place" itself.
+        /// </summary>
+        public static string ProsaicName(Zone zone)
+        {
+            if (zone == null) return "un lieu sans nom";
+            if (zone.HasProperName) return zone.DisplayName;
+            if (zone.NameContext != null)
                 return "les environs " + FrenchGrammar.De(FrenchTitles.LowerArticle(zone.NameContext), FrenchGrammarData.Lexicon);
-            string name = Grammar.GetProsaicZoneName(zone);
-            return name == "an unnamed place" ? "un lieu sans nom" : name;
+            GameObject terrain = zone.GetTerrainObject();
+            string name = terrain == null ? null : terrain.an(int.MaxValue, null, null, AsIfKnown: false, Single: false, NoConfusion: false, NoColor: false, Stripped: true);
+            return string.IsNullOrEmpty(name) ? "un lieu sans nom" : name;
+        }
+    }
+
+    /// <summary>
+    /// Grammar.GetProsaicZoneName, for the sentences that the game's code builds with it (the
+    /// murals and gospels of a place that the player names, of a thing given life): the same
+    /// name as =zone.prosaic=.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchProsaicZonePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(Grammar), "GetProsaicZoneName", new[] { typeof(Zone) });
+            if (method != null) yield return method;
+        }
+
+        public static bool Prefix(Zone __0, ref string __result)
+        {
+            if (!FrenchRoutes.Active) return true;
+            __result = PlaceReplacers.ProsaicName(__0);
+            return false;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("ProsaicZone", original, exception);
         }
     }
 

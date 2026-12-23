@@ -170,8 +170,8 @@ namespace LanguagesOfQudFrench.Tests
                 switch (processor)
                 {
                     // CODE/VariableReplacers.fr.cs
-                    case "de": value = FrenchGrammar.De(value, TestData.Lexicon); break;
-                    case "au": value = FrenchGrammar.A(value); break;
+                    case "de": value = FrenchGrammar.De(FrenchGrammar.OwnerOf(value), TestData.Lexicon); break;
+                    case "au": value = FrenchGrammar.A(FrenchGrammar.OwnerOf(value)); break;
                     case "le": value = FrenchGrammar.Le(value, TestData.Lexicon); break;
                     // CODE/ArticleReplacers.fr.cs
                     case "article": value = FrenchGrammar.Un(value, TestData.Lexicon); break;
@@ -325,8 +325,8 @@ namespace LanguagesOfQudFrench.Tests
                         string value;
                         switch (key)
                         {
-                            case "de": value = FrenchGrammar.De(input, TestData.Lexicon); break;
-                            case "au": value = FrenchGrammar.A(input); break;
+                            case "de": value = FrenchGrammar.De(FrenchGrammar.OwnerOf(input), TestData.Lexicon); break;
+                            case "au": value = FrenchGrammar.A(FrenchGrammar.OwnerOf(input)); break;
                             case "le": value = FrenchGrammar.Le(input, TestData.Lexicon); break;
                             // This one has two outputs, without and with a capital.
                             case "article":

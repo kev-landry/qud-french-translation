@@ -22,14 +22,14 @@ mod: the mod ships no binary.
 | Route | Text | Patched method |
 |---|---|---|
 | `MessageLog` | a line of the message log | `MessageQueue.AddPlayerMessage(string, string, bool)` |
-| `Popup` | message, title or introduction of a popup | the public methods of `XRL.UI.Popup` that have a `Message`, `Title` or `Intro` parameter, except the `Render…` methods, which draw a popup that is already on screen |
+| `Popup` | message, title or introduction of a popup. A text of several lines that no rule takes whole is tried line by line: the window of a mutation gives a description from the tables, one reason per line, then a question, and each line has its rule | the public methods of `XRL.UI.Popup` that have a `Message`, `Title` or `Intro` parameter, except the `Render…` methods, which draw a popup that is already on screen |
 | `PopupOption` | a choice of a popup menu | the `Options` parameter of the same methods (`PickOption`, `ShowOptionList`, `PickSeveral`…). Conversation choices (`ShowConversation`) come from the conversation tables and are left alone |
 | `Landmark` | directions to a place, in the journal | `LoreGenerator.GenerateLandmarkDirectionsTo(string, bool)` |
-| `Description` | a line that the game adds to the description of a sign, of an improved relic or of a creature (« Base demeanor: docile ») | `HandleEvent(GetShortDescriptionEvent)` of `Chat`, of `Brain` and of six `Note…` parts |
+| `Description` | a line that a part or an effect adds to the description of its object: the text of a sign, what is unusual in an improved relic, how a creature behaves (« Base demeanor: docile »), what hides the satellites | `HandleEvent(GetShortDescriptionEvent)` of every class of the game that declares it: a new line needs a rule and no code. Each line goes through the route alone; a line cut out of a colour that covers several lines (`{{rules|first line`, `last line}}`) keeps that end of the colour |
 | `Interruption` | what stops an automatic action, « Vous cessez d’explorer : … » | `AutoAct.Interrupt(string, …)` |
 | `ChoiceTag` | the tag after a choice of a conversation, `[Accept Quest]` | `GetChoiceTagEvent.For` |
-| `Dialogue` | the reputation that the water ritual adds under a line of dialogue | `WaterRitual.HandleEvent(DisplayTextEvent)` |
-| `Statue` | the name of the statue of a creature and the first line of its description, and the name of a mural of the player; they are saved with the object | `RandomStatue.SetCreature`, `PlayerMuralController.updatePlayerMural` |
+| `Dialogue` | the reputation that the water ritual adds under a line of dialogue, and a choice that the code adds to a conversation (« I have more to ask. ») | `WaterRitual.HandleEvent(DisplayTextEvent)`, `ConversationsAPI.AddChoice` |
+| `Statue` | the name of the statue of a creature and the first line of its description, the name of a mural of the player, of the shrine and of the cult that the last village gives the player, and of a soup sludge that takes a liquid (« triboue »); they are saved with the object | `RandomStatue.SetCreature`, `PlayerMuralController.updatePlayerMural`, `VillageCoda.SetStatueVisuals`, `VillageCoda.GenerateSultanEntity`, `SoupSludge.CatalyzeName` |
 | `ParticleText` | a text that floats above a creature | the `ParticleText` methods of `GameObject` |
 | `ScreenTitle` | a title fixed in the scene of the game | `TradeScreen.UpdateTitleBars` (`InventoryCategories.fr.cs`) |
 | `Ability` | the name of an activated ability written in the code, « Prowl », and its description | `ActivatedAbilities.AddAbility`, `GameObject.SetActivatedAbilityDisplayName`, `ActivatedAbilityEntry.Read` (saved games) |
@@ -97,11 +97,54 @@ missile-player	MessageLog	^You (?<hit>hit|critically hit) (?<target>.+) (?<mult>
 | `{hit:you-hit}` | the captured text translated by the map `you-hit` of `ROUTES/maps.tsv` |
 | `{place:de}`, `{place:a}` | the captured text after « de » or « à », contracted: « du fouilleur », « aux ruines » |
 | `{place:landmark:de}` | the same, applied to the translation given by a map |
+| `{limb:le}`, `{limb:le:a}`, `{limb:le:de}` | the captured noun with its definite article, which the lexicon chooses: « le bras gauche », « aux pieds », « de la main droite ». For a bare noun that the game wrote after a possessive (*on your left arm*) in a sentence that French tells in the third person |
 | `{how:death:player}` | the translation given by a map, agreed with the player: « tué », « tuée » |
 | `{n:dégât\|dégâts}` | the captured number, then the singular or the plural: « 1 dégât », « 3 dégâts » |
+| `{who's:lueur}` | the thing that the captured possessor owns: « votre lueur », « la lueur du fouilleur » |
+| `{part:of:who}` | the same, for a thing that another group captured: « votre bras gauche », « le bras gauche du fouilleur » |
 | `{? et infligez {n:dégât\|dégâts}}` | a part that is written only when the groups it uses matched |
 
 `\n` is a line break, in a pattern and in a replacement.
+
+### The possessive that the game writes
+
+The game writes the possessor first: `"Your " + text` for the player, and for anyone else
+the name with the English mark, `Grammar.MakePossessive(name) + " " + text`. The name is
+already French: « Le fouilleur's glow dims until it's extinguished. » French puts the
+thing first when the possessor is named (« la lueur du fouilleur ») and a determiner
+before it for the player (« votre lueur »), so one token writes both. Capture the whole
+English possessor, `Your` or the name with its mark:
+
+```text
+glow-end	MessageLog,Popup	^(?<who>Your|.+?'s?) glow dims until it's extinguished\.$	{who's:lueur} faiblit, puis s’éteint.
+```
+
+- `{who's:lueur}`: the thing is a French noun written in the rule. Its gender and number
+  come from `GRAMMAR/genders.tsv`; a rule whose noun is not listed there is refused.
+- `{part:of:who}`: the thing is what the group `part` captured, a body part or the name of
+  an object, with or without its article. `{what:map:of:who}` translates it first with a
+  map.
+- Both take `:de` or `:a` at the end, contracted with the article of the thing:
+  `{who's:attaque:de}` gives « de l’attaque du fouilleur » and « de votre attaque ».
+- `'s?` in the pattern covers the mark of a plural name (« les fouilleurs' »). The mark is
+  dropped whatever its colour, and the name keeps its own.
+- The token takes a capital where it opens a sentence, and the name that opened the
+  English sentence loses its own (« La lueur du fouilleur »).
+- Write `your` or `Your` in the pattern as the game does. A sentence that the game only
+  writes for the player needs no such token: write « votre » in the replacement.
+- The capture may also hold what the game writes there in two other cases: the determiner
+  of a pronoun set, already French (`son`, `leur`), for a creature that the sentence has
+  just named, and `the` when nobody owns the thing. `{who's:flammes:de}` then gives « de
+  ses flammes » and « des flammes ».
+
+The damage that the code describes itself is the largest family (`"from %t flames!"`,
+thirty templates in the game's code): `Physics` puts « You take 3 damage » or « Le fouilleur
+takes 3 damage » before it. The rules `damage-from-player` and `damage-from` read the cause
+in the map `damage-cause`, which holds one French noun per template. A cause that the map
+does not list leaves the sentence as the game wrote it: add its line to the map.
+
+This is the route form of the table tokens `=subject.the.name's:lueur=` and
+`=part.ordinalName|of#object=` (see `docs/french-tokens.md`, « The possessive of a name »).
 
 The rules of a route are tried in file order and the first one that applies
 rewrites the whole text. Put a specific rule before a general one.
@@ -116,6 +159,11 @@ the text stays as the game wrote it, when:
   parts;
 - the text has colour codes (`&R`) and the replacement changes the order of the
   captured parts: such a code colours all that follows it.
+
+A label in its own colour is therefore captured whole and given to a map
+(`{{rules|Requires:}} Tinker I`: `^(?<label>Requires:) (?<skill>.+)$`, `{label:line-label}
+{skill}`), and a full stop that the game puts inside the colour of a name is captured with
+the name (`nephal-chord`).
 
 A sentence that the game builds with `DidX` goes to the message log or to a popup,
 depending on the call: give its rule both routes (`MessageLog,Popup`).
@@ -169,6 +217,27 @@ A name with a word that is not listed is displayed as the game built it, and is
 written once to `Player.log`. `tools/dev.sh body-parts` lists these names, and the
 part types of the installed game that the data does not cover.
 
+A severed limb is an object that the game names with the English possessive of its
+creature: `fouilleur's {{c|left arm}}` (`Body.Dismember`). `FrenchSeveredLimbPatch` renames
+it as soon as it is made, « {{c|bras gauche}} de fouilleur », « {{c|tête}} d’Iseppa »
+(`FrenchGenitive.SeveredLimb`). The limb then takes the article of its first noun, like
+any object: « un bras gauche de fouilleur », « la tête d’Iseppa ». The name is saved with
+the object: a limb cut before the patch keeps its English name.
+
+## Landmarks of a village
+
+A villager who sends the player to someone says where that person stands: « parlez à
+Argyve, dans son atelier ». The game writes a preposition, then `his`, an English
+possessive (`Argyve's`) or `the`, then the name of the place (`IZoneLandmark.Append`).
+`FrenchZoneLandmarkPatch` writes the whole in French (`FrenchGenitive.Landmark`): « dans
+l’atelier d’Argyve », « dans sa tente », « près du moulin de village ».
+
+- The preposition and the name of the place come from the objects tables (`Preposition`
+  and `DisplayName` of the `ZoneLandmark…` part). A preposition that ends with « de » or
+  « à » contracts with the article: write « près de », never « près du ».
+- The gender is the one that the blueprint declares (`xtagGrammar`), else that of the
+  first noun in the lexicon.
+
 ## Limits
 
 - The game assembles several hundred other sentences in code (`DidX`, `XDidY` and
@@ -178,14 +247,39 @@ part types of the installed game that the data does not cover.
 - A sentence that the game takes from a table (`DamageTypes`: damage and cause of
   death) is not a matter for a rule.
 - The village of the end of the game (`VillageCoda`, `VillageCodaBase`) writes in its code
-  the sentences that an ordinary village reads in the string tables: the greetings of its
-  villagers, « Tell me about… », the reason of the reputation that its warden gives. They
-  stay in English.
+  the sentences that an ordinary village reads in the string tables. The greetings of its
+  villagers take the French of their twin in the tables (`FrenchRoutes.Twin`,
+  `FrenchSimpleConversationPatch`: add the context to `TwinContexts` when the game gains
+  one); « Tell me about… » and « You discover the village of… » have a rule (`coda-tell-me`,
+  `coda-reveal`), and so have the name of the shrine and of the cult of the player and
+  « I have more to ask. » (`shrine-name`, `cult-name`, `coda-more-to-ask`). The five
+  sentences that tell how the game ended are templates that the code expands itself:
+  `FrenchLiteralPatch` sends the text literals of `VillageCoda.GenerateEndEvent` through the
+  route `Journal` (`coda-end-…`), and does the same for what the shrine of the player
+  shows, the reason of the reputation that the warden gives and what the mayor is asked to
+  teach (`coda-shrine-depicts`, `coda-warden-reason`, `coda-teach-dish`); another method is
+  one line in its list. `FrenchComparedLiteralPatch` is its counterpart for an English word
+  that the code compares with a text of the tables (a container is « opened » when its
+  preposition equals "in", which the tables give as « dans »): the literal is replaced by
+  the same table string, one line per comparison. A literal that ends with a space keeps it through a group
+  (`(?<gap> )?`, `{?{gap}}`). Still in English: the title and the first line of the history
+  books, the description of the walls and tents of the village.
+- A part adds its lines to a description through the route `Description`, whatever the
+  part (`FrenchDescriptionPatch` finds them all). Lines without a rule yet: `Pounder`,
+  `SlowDangerousMovement`, `SmartItem`, the
+  « adjusted by » forms of `NavigationBonus`, a `GenericPowerTransmission` whose kind
+  comes from the object data, and what `Gigantism` and `Tinkering_Mine` write in the base
+  of the description, which the route does not see.
 - The murals and the gospels of the player (`muralText`, `gospelText`) go through the
-  route `Journal`, but only « journal-mural-red-rock » has a rule: about sixty others are
-  written in the game's code and stay in English. The game expands their tokens after the
-  rule (`=name=`, `<spice…>`): copy them as they are, and write the deed in the *passé
-  simple*, which needs no agreement with the player.
+  route `Journal`: the 73 that the game's code writes have a rule (`journal-mural-…`,
+  `journal-gospel-…`). The game expands their tokens after the rule (`=name=`,
+  `<spice…>`): a rule copies them as they are, or writes the French form of the same
+  token (`=name|de=`, `=spice:elements.{domain}.practices.!random|de=`). Three murals come
+  already expanded, with the name of the player in place of `=name=`. The pronoun of the
+  player comes as « vous » or « votre »: a rule never copies it. The deed is told in the
+  *passé simple*, in a wording that needs no agreement with the player. A place comes
+  from `Grammar.GetProsaicZoneName`, which the mod writes in French (« les environs de
+  Joppa », « un lieu sans nom »).
 - Texts that never pass through a route cannot be reached: each needs its own patch, as
   the tabs of the journal have. A text that the game's code compares must stay in
   English where it is compared, and be translated only where it is displayed.

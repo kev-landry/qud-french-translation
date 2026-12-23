@@ -569,6 +569,16 @@ namespace LanguagesOfQudFrench
             return true;
         }
 
+        /// <summary>
+        /// The name inside a value that the game hands over already in the English
+        /// possessive ("fouilleur's" gives "fouilleur"), or the value unchanged.
+        /// </summary>
+        public static string OwnerOf(string value)
+        {
+            string owner;
+            return TryStripEnglishPossessive(value, out owner) ? owner : value;
+        }
+
         // Whether the word stands at this position, followed by a space: next is then
         // the index after that space. Markup may sit between the word and the space
         // ("{{r|le}} fouilleur").
@@ -761,6 +771,64 @@ namespace LanguagesOfQudFrench
         public static bool IsFlag(string parameter)
         {
             return Flags.Contains(parameter);
+        }
+
+        /// <summary>
+        /// The name that the game gives to a severed limb, "fouilleur's {{c|left arm}}"
+        /// (Body.Dismember: the possessive of the creature's bare name, then the name of the
+        /// body part in its colour), in French order: "{{c|bras gauche}} de fouilleur",
+        /// "{{c|tête}} d’Iseppa". The article of the limb comes later, as for any name.
+        /// Null when <paramref name="name"/> is not built that way.
+        /// </summary>
+        public static string SeveredLimb(string name, string part, Func<string, string> translatePart, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(name) || string.IsNullOrEmpty(part)) return null;
+            string closing = name.EndsWith("}}", StringComparison.Ordinal) ? "}}" : "";
+            int partStart = name.Length - closing.Length - part.Length;
+            if (partStart < 2 || string.CompareOrdinal(name, partStart, part, 0, part.Length) != 0) return null;
+
+            int ownerEnd = partStart;
+            string opening = "";
+            if (closing.Length > 0)
+            {
+                ownerEnd = name.LastIndexOf("{{", partStart, StringComparison.Ordinal);
+                if (ownerEnd < 0 || name[partStart - 1] != '|') return null;
+                opening = name.Substring(ownerEnd, partStart - ownerEnd);
+            }
+
+            string owner;
+            if (ownerEnd < 1 || name[ownerEnd - 1] != ' ') return null;
+            if (!FrenchGrammar.TryStripEnglishPossessive(name.Substring(0, ownerEnd - 1), out owner) || owner.Length == 0) return null;
+            string french = translatePart == null ? part : translatePart(part);
+            return opening + french + closing + " " + FrenchGrammar.De(owner, lexicon);
+        }
+
+        /// <summary>
+        /// A landmark after its preposition, as the game adds it to the directions toward
+        /// someone (IZoneLandmark.Append: "in Argyve's workshop", "by the village mill",
+        /// "in her tent"): "dans l’atelier d’Argyve", "près du moulin de village", "dans sa
+        /// tente". <paramref name="owner"/> is the name of who owns the place, with its
+        /// article if it has one, or null; <paramref name="own"/> says that the place belongs
+        /// to the one the sentence is about, whose person is <paramref name="person"/>.
+        /// A preposition that ends with "de" or "à" contracts with the article.
+        /// </summary>
+        public static string Landmark(string preposition, string place, FrenchGender gender, bool plural, string owner, bool own,
+            FrenchPerson person, bool indefinite, FrenchLexicon lexicon)
+        {
+            if (string.IsNullOrEmpty(place)) return preposition ?? "";
+            string phrase;
+            if (own) phrase = FrenchGrammar.Possessed(place, gender, plural, person, lexicon);
+            else if (!string.IsNullOrEmpty(owner)) phrase = FrenchGrammar.Genitive(place, gender, plural, owner, lexicon);
+            else if (indefinite) phrase = FrenchGrammar.IndefiniteArticle(gender, plural) + place;
+            else phrase = FrenchGrammar.DefiniteArticle(gender, plural, FrenchGrammar.Elides(place, lexicon)) + place;
+
+            string before = (preposition ?? "").Trim();
+            if (before.Length == 0) return phrase;
+            if (before == "de" || before.EndsWith(" de", StringComparison.Ordinal))
+                return before.Substring(0, before.Length - 2) + FrenchGrammar.De(phrase, lexicon);
+            if (before == "à" || before.EndsWith(" à", StringComparison.Ordinal))
+                return before.Substring(0, before.Length - 1) + FrenchGrammar.A(phrase);
+            return before + " " + phrase;
         }
 
         /// <summary>

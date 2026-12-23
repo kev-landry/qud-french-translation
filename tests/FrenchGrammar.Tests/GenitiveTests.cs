@@ -8,6 +8,60 @@ namespace LanguagesOfQudFrench.Tests
     /// </summary>
     public class GenitiveTests
     {
+        private static readonly FrenchBodyParts BodyParts = FrenchBodyParts.Load(TestData.Directory, TestData.Lexicon, TestData.Errors);
+
+        [Theory]
+        [InlineData("fouilleur's", "de fouilleur")]
+        [InlineData("fouilleurs'", "de fouilleurs")]
+        [InlineData("ours'", "d’ours")]
+        [InlineData("{{B|Iseppa's}}", "d’{{B|Iseppa}}")]
+        [InlineData("le fouilleur", "du fouilleur")]
+        public void De_reads_back_a_possessive_that_the_game_wrote(string value, string expected)
+        {
+            Assert.Equal(expected, FrenchGrammar.De(FrenchGrammar.OwnerOf(value), TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("dans", "atelier", false, "Argyve", false, false, "dans l’atelier d’Argyve")]
+        [InlineData("dans", "atelier", false, null, true, false, "dans son atelier")]
+        [InlineData("dans", "tente", true, null, true, false, "dans sa tente")]
+        [InlineData("dans", "cabane", true, "le fermier", false, false, "dans la cabane du fermier")]
+        [InlineData("près de", "moulin de village", false, null, false, false, "près du moulin de village")]
+        [InlineData("près de", "plaque de vigne d’eau", true, null, false, false, "près de la plaque de vigne d’eau")]
+        [InlineData("près de", "atelier", false, "Argyve", false, false, "près de l’atelier d’Argyve")]
+        [InlineData("près de", "tente", true, null, true, false, "près de sa tente")]
+        [InlineData("près de", "sanctuaire à Resheph", false, null, false, true, "près d’un sanctuaire à Resheph")]
+        [InlineData("face à", "moulin de village", false, null, false, false, "face au moulin de village")]
+        [InlineData("", "tente", true, null, false, true, "une tente")]
+        [InlineData("dans", "", false, null, false, false, "dans")]
+        public void A_landmark_follows_its_preposition(string preposition, string place, bool feminine, string owner, bool own, bool indefinite, string expected)
+        {
+            Assert.Equal(expected, FrenchGenitive.Landmark(preposition, place, feminine ? FrenchGender.Feminine : FrenchGender.Masculine, false,
+                owner, own, FrenchPerson.ThirdSingular, indefinite, TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("fouilleur's {{c|left arm}}", "left arm", "{{c|bras gauche}} de fouilleur")]
+        [InlineData("Iseppa's {{c|head}}", "head", "{{c|tête}} d’Iseppa")]
+        [InlineData("ours' tail", "tail", "queue d’ours")]
+        [InlineData("fouilleur légendaire's {{c|left arm}}", "left arm", "{{c|bras gauche}} de fouilleur légendaire")]
+        [InlineData("homme-chèvre's {{W|right hand}}", "right hand", "{{W|main droite}} d’homme-chèvre")]
+        public void A_severed_limb_is_named_before_its_owner(string name, string part, string expected)
+        {
+            Assert.Equal(expected, FrenchGenitive.SeveredLimb(name, part, BodyParts.Translate, TestData.Lexicon));
+        }
+
+        [Theory]
+        [InlineData("membre tranché", "left arm")]
+        [InlineData("fouilleur {{c|left arm}}", "left arm")]
+        [InlineData("{{c|left arm}}", "left arm")]
+        [InlineData("fouilleur's {{c|left arm}}", "")]
+        [InlineData("", "left arm")]
+        public void A_name_built_otherwise_is_left_alone(string name, string part)
+        {
+            Assert.Null(FrenchGenitive.SeveredLimb(name, part, BodyParts.Translate, TestData.Lexicon));
+        }
+
         [Theory]
         [InlineData("tête", "le fouilleur", "la tête du fouilleur")]
         [InlineData("tête", "la hache", "la tête de la hache")]

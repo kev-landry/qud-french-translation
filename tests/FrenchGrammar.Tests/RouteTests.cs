@@ -178,6 +178,89 @@ namespace LanguagesOfQudFrench.Tests
             Assert.Equal(expected, rules.Apply("MessageLog", text));
         }
 
+        // The game writes the possessor first, "Your" or a French name with the English
+        // mark; one piece writes the thing possessed and its possessor in French order.
+        private const string Glow = "^(?<who>Your|.+?'s?) glow dims\\.$";
+        private const string Drain = "^You resist (?<who>your|the|.+?'s?|\\S+) life drain!$";
+        private const string Wounds = "^One of (?<who>your|.+?'s?) wounds stops bleeding because of (?<by>your|.+?'s?) attack\\.$";
+        private const string Spikes = "^Spikes grow out of (?<who>your|the|son|.+?'s?) (?<part>.+)!$";
+        private const string Mount = "^(?<what>\\w+) of (?<who>your|.+?'s?) mount!$";
+
+        [Theory]
+        [InlineData(Glow, "{who's:lueur} faiblit.", "Your glow dims.", "Votre lueur faiblit.")]
+        [InlineData(Glow, "{who's:lueur} faiblit.", "Le fouilleur's glow dims.", "La lueur du fouilleur faiblit.")]
+        [InlineData(Glow, "{who's:lueur} faiblit.", "Mehmet's glow dims.", "La lueur de Mehmet faiblit.")]
+        [InlineData(Glow, "{who's:lueur} faiblit.", "Les fouilleurs' glow dims.", "La lueur des fouilleurs faiblit.")]
+        [InlineData(Glow, "{who's:lueur} faiblit.", "L’automate's glow dims.", "La lueur de l’automate faiblit.")]
+        [InlineData(Glow, "{who's:esprit} faiblit.", "Iseppa's glow dims.", "L’esprit d’Iseppa faiblit.")]
+        // The colour of the name is kept, wherever the game closed it.
+        [InlineData(Glow, "{who's:lueur} faiblit.", "{{B|Mehmet's}} glow dims.", "La lueur de {{B|Mehmet}} faiblit.")]
+        [InlineData(Glow, "{who's:lueur} faiblit.", "{{B|Mehmet}}'s glow dims.", "La lueur de {{B|Mehmet}} faiblit.")]
+        [InlineData(Glow, "{who's:lueur} faiblit.", "{{r|Le fouilleur's glow dims.}}", "{{r|La lueur du fouilleur faiblit.}}")]
+        // A coloured "Your" would lose its colour: the text is left alone.
+        [InlineData(Glow, "{who's:lueur} faiblit.", "{{G|Your}} glow dims.", "{{G|Your}} glow dims.")]
+        // A capital only where a sentence starts.
+        [InlineData(Glow, "Enfin. {who's:lueur} faiblit.", "Your glow dims.", "Enfin. Votre lueur faiblit.")]
+        [InlineData(Glow, "Enfin, {who's:lueur} faiblit.", "Le fouilleur's glow dims.", "Enfin, la lueur du fouilleur faiblit.")]
+        // After "de" and "à", contracted with the article of the thing.
+        [InlineData(Drain, "Vous résistez {who's:drain de vie:a} !", "You resist le fouilleur's life drain!", "Vous résistez au drain de vie du fouilleur !")]
+        [InlineData(Drain, "Vous résistez {who's:drain de vie:a} !", "You resist your life drain!", "Vous résistez à votre drain de vie !")]
+        [InlineData(Wounds, "L’une {who's:blessures:de} se referme grâce {by's:attaque:a}.", "One of your wounds stops bleeding because of le fouilleur's attack.", "L’une de vos blessures se referme grâce à l’attaque du fouilleur.")]
+        [InlineData(Wounds, "L’une {who's:blessures:de} se referme grâce {by's:attaque:a}.", "One of les fouilleurs' wounds stops bleeding because of your attack.", "L’une des blessures des fouilleurs se referme grâce à votre attaque.")]
+        // The determiner of a pronoun set, which the game writes for a creature already
+        // named, agrees with the thing; "the" means that nobody owns it.
+        [InlineData(Drain, "Vous résistez {who's:drain de vie:a} !", "You resist son life drain!", "Vous résistez à son drain de vie !")]
+        [InlineData(Drain, "Vous résistez {who's:attaque:a} !", "You resist son life drain!", "Vous résistez à son attaque !")]
+        [InlineData(Drain, "Vous résistez {who's:blessures:a} !", "You resist leur life drain!", "Vous résistez à leurs blessures !")]
+        [InlineData(Drain, "Vous résistez {who's:lueur:a} !", "You resist son life drain!", "Vous résistez à sa lueur !")]
+        [InlineData(Drain, "Vous résistez {who's:drain de vie:a} !", "You resist the life drain!", "Vous résistez au drain de vie !")]
+        [InlineData(Drain, "à cause {who's:attaque:de}", "You resist the life drain!", "à cause de l’attaque")]
+        [InlineData(Spikes, "Des pointes sortent {part:of:who:de} !", "Spikes grow out of the bras gauche!", "Des pointes sortent du bras gauche !")]
+        [InlineData(Spikes, "Des pointes sortent {part:of:who:de} !", "Spikes grow out of son bras gauche!", "Des pointes sortent de son bras gauche !")]
+        // A thing that another group captured: a body part, the name of an object.
+        [InlineData(Spikes, "Des pointes sortent {part:of:who:de} !", "Spikes grow out of your bras gauche!", "Des pointes sortent de votre bras gauche !")]
+        [InlineData(Spikes, "Des pointes sortent {part:of:who:de} !", "Spikes grow out of le fouilleur's bras gauche!", "Des pointes sortent du bras gauche du fouilleur !")]
+        [InlineData(Spikes, "Des pointes sortent {part:of:who:de} !", "Spikes grow out of le fouilleur's {{c|tête}}!", "Des pointes sortent de la {{c|tête}} du fouilleur !")]
+        [InlineData(Spikes, "{part:of:who} !", "Spikes grow out of Mehmet's mains!", "Les mains de Mehmet !")]
+        public void PossessorAndThingPossessedAreWrittenInFrenchOrder(string pattern, string replacement, string text, string expected)
+        {
+            FrenchRouteRules rules = new FrenchRouteRules(TestData.Lexicon);
+            Assert.Null(rules.AddRule(new[] { "probe", "MessageLog", pattern, replacement }));
+            Assert.Equal(expected, rules.Apply("MessageLog", text));
+        }
+
+        [Theory]
+        [InlineData("le bras gauche", "{limb:le}")]
+        [InlineData("au bras gauche", "{limb:le:a}")]
+        [InlineData("du bras gauche", "{limb:le:de}")]
+        public void ACapturedNounTakesItsDefiniteArticle(string expected, string piece)
+        {
+            FrenchRouteRules rules = new FrenchRouteRules(TestData.Lexicon);
+            Assert.Null(rules.AddRule(new[] { "probe", "Journal", "^on \\S+ (?<limb>.+)$", piece }));
+            Assert.Equal(expected, rules.Apply("Journal", "on votre bras gauche"));
+        }
+
+        [Fact]
+        public void ALiteralThatEndsWithASpaceKeepsIt()
+        {
+            // "…the favorite dish of " + villageName: the code glues a name to the literal.
+            FrenchRouteRules rules = new FrenchRouteRules(TestData.Lexicon);
+            Assert.Null(rules.AddRule(new[] { "probe", "Journal", "^the favorite dish of(?<gap> )?$", "le plat que préfère{?{gap}}" }));
+            Assert.Equal("le plat que préfère ", rules.Apply("Journal", "the favorite dish of "));
+            Assert.Equal("le plat que préfère", rules.Apply("Journal", "the favorite dish of"));
+        }
+
+        [Fact]
+        public void ThingPossessedCanBeTranslatedByAMap()
+        {
+            FrenchRouteRules rules = new FrenchRouteRules(TestData.Lexicon);
+            Assert.Null(rules.AddMapEntry(new[] { "machine", "Flywheel", "volant" }));
+            Assert.Null(rules.AddRule(new[] { "probe", "MessageLog", Mount, "{what:machine:of:who} !" }));
+            Assert.Equal("Le volant du fouilleur !", rules.Apply("MessageLog", "Flywheel of le fouilleur's mount!"));
+            Assert.Equal("Votre volant !", rules.Apply("MessageLog", "Flywheel of your mount!"));
+            Assert.Equal("Gear of your mount!", rules.Apply("MessageLog", "Gear of your mount!"));
+        }
+
         [Fact]
         public void LongTextsAreLeftAlone()
         {
@@ -193,6 +276,11 @@ namespace LanguagesOfQudFrench.Tests
         [InlineData("id\tMessageLog\t^(?<who>.+) dies!$\t{who:nom} meurt !", "unknown map")]
         [InlineData("id\tMessageLog\t^(?<who>.+) dies!$\t{who meurt !", "unclosed")]
         [InlineData("id\tMessageLog\t^(?<who>.+ dies!$\t{who} meurt !", "invalid pattern")]
+        [InlineData("id\tMessageLog\t^(?<who>.+?'s) glow dims$\t{who's:zorglub} faiblit", "no gender")]
+        [InlineData("id\tMessageLog\t^(?<who>.+?'s) glow dims$\t{who's} faiblit", "invalid token")]
+        [InlineData("id\tMessageLog\t^(?<who>.+?'s) (?<part>.+) dims$\t{part:of} faiblit", "invalid token")]
+        [InlineData("id\tMessageLog\t^(?<who>.+?'s) (?<part>.+) dims$\t{part:of:whom} faiblit", "does not capture")]
+        [InlineData("id\tMessageLog\t^(?<who>.+?'s) (?<part>.+) dims$\t{part:of:who:le} faiblit", "invalid token")]
         public void InvalidRuleIsRefused(string line, string reason)
         {
             FrenchRouteRules rules = new FrenchRouteRules(TestData.Lexicon);
@@ -231,6 +319,22 @@ namespace LanguagesOfQudFrench.Tests
             Assert.Contains(kindText, text);
             Assert.Contains(featureText, text);
             Assert.DoesNotContain("*", text);
+        }
+
+        [Fact]
+        public void A_popup_of_several_lines_is_rewritten_line_by_line()
+        {
+            string text = "Vous volez à une vitesse de 3.\n\n{{C|* This mutation's base rank is 3.}}\n{{G|+ This mutation's rank is increased by 2 due to your high Ego.}}\n\n"
+                + "It will cost {{C|1}} mutation point to increase Ailes's rank by 1.\nDo you wish to increase this mutation's rank?";
+            string result, rule;
+            Assert.True(Rules.TryApply("Popup", text, out result, out rule));
+            Assert.Equal("Vous volez à une vitesse de 3.\n\n{{C|* Le rang de base de cette mutation est 3.}}\n{{G|+ Le rang de cette mutation augmente de 2 grâce à votre Ego élevé.}}\n\n"
+                + "Faire monter Ailes d’un rang coûtera {{C|1}} point de mutation.\nVoulez-vous augmenter le rang de cette mutation ?", result);
+            Assert.Equal("mutation-base-rank+mutation-rank-high+mutation-cost+mutation-increase-ask", rule);
+
+            // A route that is not read by line, and a text of which no line is known, stay as they are.
+            Assert.False(Rules.TryApply("MessageLog", text, out result, out rule));
+            Assert.False(Rules.TryApply("Popup", "Première ligne.\nSeconde ligne.", out result, out rule));
         }
     }
 }

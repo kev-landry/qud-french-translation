@@ -1,7 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
+using ConsoleLib.Console;
 using HarmonyLib;
+using XRL;
 using XRL.World;
 using XRL.World.Parts;
 using XRL.World.Text.Attributes;
@@ -40,6 +42,40 @@ namespace LanguagesOfQudFrench
                 if (!string.IsNullOrEmpty(adjective)) adjectives.Add(adjective);
             }
             return FrenchNames.LiquidName(adjectives, LiquidVolume.Liquids[main].GetName(volume), FrenchGrammarData.Lexicon);
+        }
+    }
+
+    /// <summary>
+    /// =IS1=, =MC1= and =GR1= to =GR3=: the liquids of the cures that the physician's
+    /// treatise gives. The game keeps the identifier of each liquid ("honey") and writes
+    /// it as it is, which reads as English in the middle of the remedy. The name is the one
+    /// of the liquid, without its colour: "un dram =IS1|de=" gives "un dram de miel".
+    /// </summary>
+    [HasVariableReplacer(Lang = "fr")]
+    public static class CureLiquidReplacers
+    {
+        [VariableReplacer(new string[] { "GR1" }, Override = true, Default = "*GLOTROT CURE LIQUID 1 MISSING*")]
+        public static string GlotrotCure1(VariableContext Context) { return Named(Context, "GlotrotCure1"); }
+
+        [VariableReplacer(new string[] { "GR2" }, Override = true, Default = "*GLOTROT CURE LIQUID 2 MISSING*")]
+        public static string GlotrotCure2(VariableContext Context) { return Named(Context, "GlotrotCure2"); }
+
+        [VariableReplacer(new string[] { "GR3" }, Override = true, Default = "*GLOTROT CURE LIQUID 3 MISSING*")]
+        public static string GlotrotCure3(VariableContext Context) { return Named(Context, "GlotrotCure3"); }
+
+        [VariableReplacer(new string[] { "IS1" }, Override = true, Default = "*IRONSHANK CURE MISSING*")]
+        public static string IronshankCure(VariableContext Context) { return Named(Context, "IronshankCure"); }
+
+        [VariableReplacer(new string[] { "MC1" }, Override = true, Default = "*MONOCHROME CURE MISSING*")]
+        public static string MonochromeCure(VariableContext Context) { return Named(Context, "MonochromeCure"); }
+
+        /// <summary>The name of the liquid that a game state keeps by its identifier.</summary>
+        private static string Named(VariableContext Context, string state)
+        {
+            string id = The.Game?.GetStringGameState(state);
+            if (string.IsNullOrEmpty(id)) return Context.Default;
+            string name = LiquidVolume.isValidLiquid(id) ? LiquidVolume.GetLiquid(id).GetName() : null;
+            return string.IsNullOrEmpty(name) ? id : ColorUtility.StripFormatting(name);
         }
     }
 

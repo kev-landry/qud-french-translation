@@ -186,6 +186,9 @@ A number takes no article, whether it comes from `|article` or from
 
 The name of a liquid (`=item.liquid.name=`) has no article either: *eau salée*. After a
 quantity, write `un dram =item.liquid.name|de=`, which gives *un dram d’eau salée*.
+The liquids of the cures that a book gives (`=IS1=`, `=MC1=`, `=GR1=` to `=GR3=`) are
+written the same way: `un dram =IS1|de=` gives *un dram de miel*. The game keeps the
+identifier of the liquid; the mod writes its name.
 
 ## This and that
 
@@ -446,9 +449,20 @@ accept the differences listed in `tools/token-equivalences.json`:
   possessor with `|of#` (`=part.ordinalName|of#object=`), and the possessive of that
   possessor is then left out, its own post-processors going to the token that takes
   its place (see *The possessive of a name*);
+- the thing of `=subject.Poss:...=` may be translated (`=subject.Poss:protubérance
+  grotesque=`): add its noun to `GRAMMAR/genders.tsv`, which gives the article;
+- `|article` may move to the word that French writes first:
+  `=spice:items.weapons.!random|article= =itemAdjective=` (*une épée polaire*) for
+  `=itemAdjective|article= =spice:items.weapons.!random=`. It may not be dropped;
+- `=spice.commonPhrases.adventurer.!random=` may become
+  `=spice.commonPhrases.greetingFriend.!random=`, whose words agree with the player;
 - `=faction.name=` may become `=faction.the.name=`, which has the French article;
 - `=object.them=` may become `=object.the.name=`: a thing is named again after *dans* or
-  *sur*, which take no pronoun (*entrer dans la mare*, not *dans elle*);
+  *sur*, which take no pronoun (*entrer dans la mare*, not *dans elle*). Only a thing needs
+  it: after a preposition a creature without a declared gender gives *ellui*, a thing
+  gives *le* (*à travers le*). No creature of the game has the gender of a thing, and an
+  object brought to life leaves it (`FrenchAnimatedGenderPatch`: the game tests the
+  English pronoun "it", which the French table writes *il*);
 - `=...agree:...=` may be added, and `=...ifPlural:...=` where English has a verb
   that does not vary: `=player.They= =player.ifPlural:devinrent:devint=`;
 - `=...reflexive=` may be left out: English needs it after a verb (*make yourself useful*),
@@ -500,11 +514,15 @@ write around them:
   English when the code writes it in English.
 - With `|of#`, a colour written around the token covers the possessor too
   (`{{W|=quillsName|of#origin=}}`).
-- Sentences that the game's code builds with its own possessive (*the snapjaw's armor*,
-  the name of a severed limb) are not tokens: they need a route rule
-  (see [route rules](route-rules.md)).
-- Names made of a possessive and a word drawn by the code (the name of a farm, of a
-  village founder) still follow the English order.
+- Sentences that the game's code builds with its own possessive (*the snapjaw's nose
+  begins bleeding*) are not tokens: they need a route rule
+  (see [route rules](route-rules.md), « The possessive that the game writes »).
+- The name of a severed limb is rebuilt where the game makes it: see « Body parts » in
+  [route rules](route-rules.md).
+- A value that the game's code hands over already in the English possessive is read back
+  by `|de` and `|au`: the ingredients of a campfire meal get `=creaturePossessive=`
+  (« fouilleur's »), and `=creatureBodyPart= =creaturePossessive|de=` gives « main gauche de
+  fouilleur ».
 - An adjective drawn at random from a list of `HistorySpice.jsonc` does not agree with
   its noun: those lists only hold adjectives with one form for both genders.
 - `=n.cardinal.no=` before a hard-coded noun is masculine (*aucun pénalité*): write

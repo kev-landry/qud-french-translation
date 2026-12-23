@@ -24,6 +24,8 @@ namespace LanguagesOfQudFrench
         /// "du sable" gives "de sable".
         /// Apply it to a token that produces the whole phrase, not to a bare article
         /// (=object.the=), and capitalise afterwards if needed (|de|capitalize).
+        /// A value that the game wrote in the English possessive before handing it over
+        /// (=creaturePossessive=, "fouilleur's") gives the name back: "de fouilleur".
         /// </summary>
         [VariablePostProcessor(new string[] { "de" })]
         [VariablePostProcessorExample("le fouilleur", "du fouilleur", new object[] { })]
@@ -37,10 +39,11 @@ namespace LanguagesOfQudFrench
         [VariablePostProcessorExample("des fouilleurs", "de fouilleurs", new object[] { })]
         [VariablePostProcessorExample("du sable", "de sable", new object[] { })]
         [VariablePostProcessorExample("de l\u2019armure en cuir", "d\u2019armure en cuir", new object[] { })]
+        [VariablePostProcessorExample("fouilleur's", "de fouilleur", new object[] { })]
         public static void De(VariableContext Context)
         {
             if (Context.Value.Length == 0) return;
-            Context.Value.Rebase(FrenchGrammar.De(Context.Value.ToString(), FrenchGrammarData.Lexicon));
+            Context.Value.Rebase(FrenchGrammar.De(FrenchGrammar.OwnerOf(Context.Value.ToString()), FrenchGrammarData.Lexicon));
         }
 
         /// <summary>
@@ -57,7 +60,7 @@ namespace LanguagesOfQudFrench
         public static void Au(VariableContext Context)
         {
             if (Context.Value.Length == 0) return;
-            Context.Value.Rebase(FrenchGrammar.A(Context.Value.ToString()));
+            Context.Value.Rebase(FrenchGrammar.A(FrenchGrammar.OwnerOf(Context.Value.ToString())));
         }
 
         /// <summary>

@@ -293,7 +293,7 @@ ability	Clone	Cloner
 ability	Anchor Spikes	Pointes d’ancrage
 ability	Wormhole	Trou de ver
 ability	Pyrokinesis Field	Champ de pyrokinésie
-ability	Stunning Force	Force stupéfiante
+ability	Stunning Force	Force étourdissante
 ability	Glitter Bomb	Bombe scintillante
 ability	Fire Suppression	Extinction d’incendie
 ability	Recomposite	Recomposition
@@ -511,7 +511,7 @@ death	stepped on	piétiné
 death	reduced to dust	réduit en poussière
 death	consumed whole	dévoré en entier
 death	cancelled from existence	effacé de l’existence
-death	resorbed into the Mass Mind	résorbé dans l’esprit de masse
+death	resorbed into the Mass Mind	résorbé dans l’Esprit collectif
 death	decapitated	décapité
 death	relieved of your vital anatomy	délesté de vos organes vitaux
 death	died of poison	mort empoisonné
@@ -671,3 +671,208 @@ recipe-tile	couscous	couscous
 recipe-tile	dolma	dolma
 recipe-tile	kebab	kebab
 recipe-tile	fillet	filet
+
+# --- Damage that the code describes itself (TakeDamage, "from %t flames!"): the cause as a
+# noun, which the rule gives to its owner. The frame is Physics.cs:1205-1236.
+damage-cause	attack	attaque
+damage-cause	impalement	empalement
+damage-cause	shrapnel	éclats
+damage-cause	explosion	explosion
+damage-cause	poison	poison
+damage-cause	flames	flammes
+damage-cause	tiny spines	épines minuscules
+damage-cause	pummeling	volée de coups
+damage-cause	freezing weapon	arme glaçante
+damage-cause	flaming weapon	arme enflammée
+damage-cause	electrical discharge	décharge électrique
+damage-cause	thorns	épines
+damage-cause	stunning force	force étourdissante
+damage-cause	spores	spores
+damage-cause	scalding steam	vapeur brûlante
+damage-cause	pyrokinesis	pyrokinésie
+damage-cause	cryokinesis	cryokinésie
+damage-cause	projectile	projectile
+damage-cause	passage	passage
+damage-cause	freezing effect	souffle glacial
+damage-cause	freeze	gel
+damage-cause	digestive enzymes	enzymes digestives
+damage-cause	damage reflection	renvoi de dégâts
+damage-cause	adrenal stress	stress surrénal
+damage-cause	charge	charge
+no-damage	no	ne subissez aucun dégât
+takes	takes	subit
+takes	take	subissent
+takes	takes no	ne subit aucun dégât
+takes	take no	ne subissent aucun dégât
+wall	a wall	un mur
+
+# --- Sentences that the code writes with a possessive ("Your nose begins bleeding.")
+nose	nose	nez
+nose	noses	les nez
+bleed-verb	begins	commence à
+bleed-verb	begin	commencent à
+bleed-verb	stops	cesse de
+bleed-verb	stop	cessent de
+heavily	more heavily	plus fort
+heavily	quite so heavily	aussi fort
+held	is	reste immobile
+held	are	restent immobiles
+resists	resists	résiste
+resists	resist	résistent
+snags	snags	agrippe
+snags	snag	agrippent
+fill	is full	est à pleine capacité
+fill	are full	sont à pleine capacité
+fill	is empty	est vide
+fill	are empty	sont vides
+stop-operating	stops	cesse de fonctionner
+stop-operating	stop	cessent de fonctionner
+unequip-it	stops	vous l’enlevez
+unequip-it	stop	vous les enlevez
+machine-part	clockwork	mécanisme d’horlogerie
+machine-part	flywheel	volant d’inertie
+absorbs	absorbs	absorbe
+absorbs	absorb	absorbent
+shimmers	shimmers	apparaît en scintillant
+shimmers	shimmer	apparaissent en scintillant
+toggled	on	activée
+toggled	off	désactivée
+allowed	forbidden	interdite
+allowed	allowed	autorisée
+
+# --- Lines that a part writes in the description of its object (route Description)
+receiver-source	either from satellites if not too far underground or	soit auprès des satellites, tant qu’il n’est pas trop profond sous terre, soit
+ai-off	without power	pas d’alimentation
+ai-off	switched off	interrupteur coupé
+ai-off	non-functional	en panne
+enclosing-act	Entering	Y entrer
+enclosing-act	Exiting	En sortir
+enclosing-try	enter	d’y entrer
+enclosing-try	exit	d’en sortir
+enclosing-fail	and failing	sans y parvenir
+inflicts	inflicts	inflige
+inflicts	may inflict	peut infliger
+inflicts	Inflicts	Inflige
+inflicts	May inflict	Peut infliger
+stat-of	Strength	de Force
+stat-of	Agility	d’Agilité
+stat-of	Toughness	d’Endurance
+stat-of	Intelligence	d’Intelligence
+stat-of	Willpower	de Volonté
+stat-of	Ego	d’Ego
+av-dv	AV	VA
+av-dv	DV	VE
+av-dv	AV and DV	VA et de VE
+averaged-what	bonus	Le bonus
+averaged-what	penalty	La pénalité
+averaged-what	bonuses	Les bonus
+averaged-what	penalties	Les pénalités
+averaged-what	modifiers	Les modificateurs
+averaged-is	bonus	est calculé en moyenne
+averaged-is	penalty	est calculée en moyenne
+averaged-is	bonuses	sont calculés en moyenne
+averaged-is	penalties	sont calculées en moyenne
+averaged-is	modifiers	sont calculés en moyenne
+
+# --- What an armor, a weapon or a book adds to its description
+armor-bonus	Heat Resistance	Résistance à la chaleur
+armor-bonus	Cold Resistance	Résistance au froid
+armor-bonus	Electrical Resistance	Résistance électrique
+armor-bonus	Acid Resistance	Résistance à l’acide
+armor-bonus	MA	AM
+armor-bonus	Strength	Force
+armor-bonus	Agility	Agilité
+armor-bonus	Toughness	Endurance
+armor-bonus	Intelligence	Intelligence
+armor-bonus	Willpower	Volonté
+armor-bonus	Ego	Ego
+armor-bonus	Quickness	Rapidité
+armor-bonus	to hit in melee	au toucher au corps à corps
+more-less	more	en plus
+more-less	less	en moins
+stat-the	Strength	la Force
+stat-the	Agility	l’Agilité
+stat-the	Toughness	l’Endurance
+stat-the	Intelligence	l’Intelligence
+stat-the	Willpower	la Volonté
+stat-the	Ego	l’Ego
+
+# --- The window of a mutation (StatusScreen.ShowMutationPopup): one reason per line
+this-term	mutation	cette mutation
+this-term	module	ce module
+all-your	mutations	toutes vos mutations
+all-your	modules	tous vos modules
+of-a-term	Mutation	d’une mutation
+of-a-term	Module	d’un module
+ranks-way	increased	augmentent
+ranks-way	decreased	diminuent
+stat-high	Strength	votre Force élevée
+stat-high	Agility	votre Agilité élevée
+stat-high	Toughness	votre Endurance élevée
+stat-high	Intelligence	votre Intelligence élevée
+stat-high	Willpower	votre Volonté élevée
+stat-high	Ego	votre Ego élevé
+stat-high	adrenaline	votre adrénaline élevée
+stat-low	Strength	votre Force faible
+stat-low	Agility	votre Agilité faible
+stat-low	Toughness	votre Endurance faible
+stat-low	Intelligence	votre Intelligence faible
+stat-low	Willpower	votre Volonté faible
+stat-low	Ego	votre Ego faible
+
+# --- The village of the end of the game
+village-state	village	village
+village-state	abandoned village	village abandonné
+# --- Machines, disks and instruments
+power-assembly	power grid	réseau électrique
+power-assembly	mechanical transmission system	système de transmission mécanique
+power-assembly	hydraulic transmission system	système de transmission hydraulique
+power-assembly	biomechanical transmission system	système de transmission biomécanique
+power-part	wiring	un câblage
+power-part	machinery	une machinerie
+power-part	plumbing	une tuyauterie
+power-part	biomachinery	une biomachinerie
+power-what	electrical charge	charge électrique
+power-what	mechanical power	puissance mécanique
+power-what	hydraulic power	puissance hydraulique
+power-what	biomechanical power	puissance biomécanique
+power-does	conducting	conduit
+power-does	carrying	transmet
+power-doing	producing	en produisant
+power-doing	consuming	en consommant
+power-doing	conducting	en conduisant
+power-doing	carrying	en transmettant
+power-between	between locations	d’un lieu à l’autre
+power-unit	amp	ampère
+power-unit	amps	ampères
+power-unit	joule	joule
+power-unit	joules	joules
+power-total	production	Production totale
+power-total	availability	Disponibilité totale
+power-total	draw	Consommation totale
+damage-attr	electric	électriques
+damage-attr	heat	de chaleur
+damage-attr	fire	de feu
+damage-attr	cold	de froid
+damage-attr	acid	d’acide
+nav-risk	reduced	réduit
+nav-risk	increased	accru
+nav-chances	reduced	réduites
+nav-chances	increased	augmentées
+nav-encounter	ruins	des ruines
+nav-other	through other terrain	autres terrains
+line-label	Requires:	Requiert :
+charge-when	worn	au port
+charge-when	held in hand	à la prise en main
+charge-when	carried	au transport
+charge-when	implanted	à l’implantation
+charge-when	objects are nearby	au voisinage d’objets
+charge-when	enclosing something	quand quelque chose y est enfermé
+charge-when	containing inventory	quand un inventaire s’y trouve
+charge-when	existing	en permanence
+charge-rate	much more quickly	bien plus vite
+charge-rate	more quickly	plus vite
+charge-rate	much less quickly	bien moins vite
+charge-rate	less quickly	moins vite
+charge-only	in combat	en combat
+charge-only	not in combat	hors combat

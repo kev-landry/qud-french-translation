@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
+using System.Reflection.Emit;
 using Genkit;
 using HarmonyLib;
 using Qud.API;
@@ -15,6 +16,7 @@ using XRL.World.Parts;
 using XRL.World.QuestManagers;
 using XRL.World.Quests.GolemQuest;
 using XRL.World.Text;
+using XRL.World.ZoneBuilders;
 using XRL.World.ZoneParts;
 
 namespace LanguagesOfQudFrench
@@ -197,6 +199,120 @@ namespace LanguagesOfQudFrench
                 LogOnce(FrenchGrammarData.LogPrefix + "Map " + map + " failed: " + error);
                 return text;
             }
+        }
+
+        /// <summary>
+        /// Writes a landmark after its preposition, in French (see
+        /// <see cref="FrenchGenitive.Landmark"/>). False when nothing was written: the game
+        /// then writes it itself. Never throws.
+        /// </summary>
+        public static bool AppendLandmark(IZoneLandmark landmark, TextBuilder builder, GameObject about)
+        {
+            try
+            {
+                if (landmark == null || builder == null || !Active) return false;
+                FrenchLexicon lexicon = FrenchGrammarData.Lexicon;
+                GameObject holder = landmark.ParentObject;
+                string place = landmark.GetDisplayName();
+                if (holder == null || string.IsNullOrEmpty(place)) return false;
+
+                // Same owner as the game looks for: the one the sentence is about, else who is in the zone.
+                bool own = about != null && (landmark.OwnerBlueprint == about.Blueprint || (about.HasID && landmark.OwnerID == about.BaseID));
+                string owner = null;
+                if (!own)
+                {
+                    Zone zone = holder.CurrentZone;
+                    GameObject found = null;
+                    if (zone != null && landmark.OwnerID != 0) found = zone.FindObjectByID(landmark.OwnerID);
+                    if (zone != null && found == null && !string.IsNullOrEmpty(landmark.OwnerBlueprint)) found = zone.FindObject(landmark.OwnerBlueprint);
+                    if (found != null)
+                    {
+                        owner = found.GetReferenceDisplayName(int.MaxValue, null, null, NoColor: false, Stripped: true, ColorOnly: false, WithoutTitles: true, Short: true);
+                        if (!found.HasProperName) owner = FrenchGrammar.Le(owner, lexicon);
+                    }
+                }
+
+                FrenchGender gender;
+                if (!FrenchGrammarData.TryGetDeclaredGender(holder, false, out gender)) gender = FrenchGrammar.GenderOfPhrase(place, lexicon);
+                builder.Compound(FrenchGenitive.Landmark(landmark.Preposition, place, gender, holder.IsPlural, owner, own,
+                    own ? FrenchGrammarData.PersonOf(about) : FrenchPerson.ThirdSingular, landmark.Indefinite, lexicon));
+                return true;
+            }
+            catch (Exception error)
+            {
+                LogOnce(FrenchGrammarData.LogPrefix + "Landmark failed: " + error);
+                return false;
+            }
+        }
+
+        /// <summary>
+        /// Contexts of the string tables whose sentences the village of the end of the game
+        /// (VillageCoda, VillageCodaBase) writes again in its code, in English.
+        /// </summary>
+        private static readonly string[] TwinContexts =
+        {
+            "Village Warden Conversation response", "Village Mayor conversation prompt", "Village merchant conversation intro",
+            "Village merchant conversation prompt", "Village apothecary conversation intro low tier", "Village apothecary conversation prompt",
+            "Village apothecary conversation intro", "Village tinker conversation intro", "Village tinker conversation prompt",
+            "Village immigrant conversation intro", "Village pet conversation intro", "Village pet conversation prompt",
+            "Village colonist conversation intro texts", "Village villager conversation intro", "VillageBase AddVillagerConversation default response",
+            "VillageBase generateVillager default SimpleConversation Prompts", "VillageBase placeStories crier conversation default",
+            "VillageBase placeStories robot default conversation",
+        };
+
+        /// <summary>
+        /// The French of a text that the code hands over in English when it is, letter for
+        /// letter, the English of a table string of <see cref="TwinContexts"/>; else the
+        /// text unchanged. Never throws, and never logs a miss: most texts have no twin.
+        /// </summary>
+        public static string Twin(string text)
+        {
+            if (string.IsNullOrEmpty(text)) return text;
+            bool debug = XRL.Language.Strings.DebugMisses;
+            try
+            {
+                if (!Active) return text;
+                XRL.Language.Strings.DebugMisses = false;
+                foreach (string context in TwinContexts)
+                {
+                    string french;
+                    if (XRL.Language.Strings.TryGetString(context, text, out french) && !string.IsNullOrEmpty(french)) return french;
+                }
+            }
+            catch (Exception error)
+            {
+                LogOnce(FrenchGrammarData.LogPrefix + "Twin failed: " + error);
+            }
+            finally
+            {
+                XRL.Language.Strings.DebugMisses = debug;
+            }
+            return text;
+        }
+
+        /// <summary>
+        /// What the tables give for one string, or <paramref name="fallback"/> when the mod is
+        /// off or the tables have nothing. Never throws, and never logs a miss.
+        /// </summary>
+        public static string TableText(string context, string id, string fallback)
+        {
+            bool debug = XRL.Language.Strings.DebugMisses;
+            try
+            {
+                if (!Active) return fallback;
+                XRL.Language.Strings.DebugMisses = false;
+                string french;
+                if (XRL.Language.Strings.TryGetString(context, id, out french) && !string.IsNullOrEmpty(french)) return french;
+            }
+            catch (Exception error)
+            {
+                LogOnce(FrenchGrammarData.LogPrefix + "TableText failed: " + error);
+            }
+            finally
+            {
+                XRL.Language.Strings.DebugMisses = debug;
+            }
+            return fallback;
         }
 
         /// <summary>The French name of a body part or equipment slot, or the name unchanged.</summary>
@@ -471,26 +587,29 @@ namespace LanguagesOfQudFrench
     }
 
     /// <summary>
-    /// Descriptions: Chat.HandleEvent(GetShortDescriptionEvent) adds the text of a sign
-    /// to its description, "\nIt reads, 'Herbs and Tonics'.\n", the Note… parts say what is
-    /// unusual in an improved item, and Brain how a creature behaves. Only the lines that the method added go
-    /// through the route.
+    /// Descriptions: a part or an effect adds its own lines to the description of its
+    /// object in HandleEvent(GetShortDescriptionEvent). Chat adds the text of a sign, "\nIt
+    /// reads, 'Herbs and Tonics'.\n", the Note… parts say what is unusual in an improved
+    /// item, Brain how a creature behaves, BroadcastPowerReceiver what hides the satellites.
+    /// Every class of the game that declares the method is patched, so that a new rule of
+    /// the route needs no code. Only the lines that the method added go through the route.
     /// </summary>
     [HarmonyPatch]
     public static class FrenchDescriptionPatch
     {
-        private static readonly Type[] Parts =
-        {
-            typeof(Chat), typeof(NoteExpandedSlots), typeof(NoteReducedLicensePoints), typeof(NoteReducedWeight),
-            typeof(NoteImprovedDodgeValue), typeof(NoteImprovedArmorValue), typeof(NoteImprovedSpeedPenalty), typeof(Brain)
-        };
-
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            foreach (Type part in Parts)
+            Type[] types;
+            try { types = typeof(GetShortDescriptionEvent).Assembly.GetTypes(); }
+            catch (ReflectionTypeLoadException partial) { types = partial.Types; }
+            Type[] signature = { typeof(GetShortDescriptionEvent) };
+            foreach (Type type in types)
             {
-                MethodInfo method = AccessTools.DeclaredMethod(part, "HandleEvent", new[] { typeof(GetShortDescriptionEvent) });
-                if (method != null) yield return method;
+                if (type == null || !type.IsClass || type.ContainsGenericParameters) continue;
+                MethodInfo method;
+                try { method = AccessTools.DeclaredMethod(type, "HandleEvent", signature); }
+                catch (Exception) { continue; }
+                if (method != null && !method.IsAbstract && !method.IsStatic) yield return method;
             }
         }
 
@@ -829,6 +948,355 @@ namespace LanguagesOfQudFrench
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("BodyPart", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Severed limbs: Body.Dismember names the limb with the English possessive of the
+    /// creature, "fouilleur's {{c|left arm}}". The name is saved with the object, so that a
+    /// limb cut before this patch keeps its name. In French the limb is a common noun
+    /// followed by its owner ("le bras gauche de Mehmet"): it takes an article even when
+    /// the owner has a proper name.
+    /// </summary>
+    [HarmonyPatch(typeof(Body), nameof(Body.Dismember))]
+    public static class FrenchSeveredLimbPatch
+    {
+        public static void Postfix(XRL.World.Anatomy.BodyPart __0, GameObject __result)
+        {
+            if (__0 == null || __result == null || __result.Render == null || !FrenchRoutes.Active) return;
+            string french = FrenchGenitive.SeveredLimb(__result.Render.DisplayName, __0.Name, FrenchRoutes.TranslateBodyPart, FrenchGrammarData.Lexicon);
+            if (french == null) return;
+            __result.Render.DisplayName = french;
+            __result.HasProperName = false;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("SeveredLimb", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Landmarks: IZoneLandmark.Append adds where someone stands to the directions that a
+    /// villager gives ("speak to Argyve, in his workshop"). It writes a preposition from
+    /// the table, then "his", an English possessive ("Argyve's") or "the", then the name of
+    /// the place. The French is written here in one piece, so that the article contracts
+    /// and the possessor follows the place.
+    /// </summary>
+    [HarmonyPatch(typeof(IZoneLandmark), nameof(IZoneLandmark.Append))]
+    public static class FrenchZoneLandmarkPatch
+    {
+        public static bool Prefix(IZoneLandmark __instance, TextBuilder __0, GameObject __1)
+        {
+            return !FrenchRoutes.AppendLandmark(__instance, __0, __1);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("ZoneLandmark", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Simple conversations: the village of the end of the game (VillageCoda,
+    /// VillageCodaBase) hands over in English the greetings that an ordinary village reads
+    /// in the string tables ("Live and drink.", "Welcome, =player.species=. What do you
+    /// desire?"). Such a text takes the French of its twin (<see cref="FrenchRoutes.Twin"/>).
+    /// What the town crier offers to tell, "Tell me about {{C|…}}...", goes through the
+    /// Dialogue route.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchSimpleConversationPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (MethodInfo method in typeof(ConversationsAPI).GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.DeclaredOnly))
+            {
+                if (method.Name != "addSimpleConversationToObject" && method.Name != "appendSimpleConversationToObject" && method.Name != "addSimpleRootInformationOption") continue;
+                ParameterInfo[] parameters = method.GetParameters();
+                if (parameters.Length > 2 && parameters[1].ParameterType == typeof(string) && parameters[2].ParameterType == typeof(string)) yield return method;
+            }
+        }
+
+        public static void Prefix(MethodBase __originalMethod, ref string __1, ref string __2)
+        {
+            if (__originalMethod.Name == "addSimpleRootInformationOption")
+            {
+                __1 = FrenchRoutes.Translate("Dialogue", __1);
+                return;
+            }
+            __1 = FrenchRoutes.Twin(__1);
+            __2 = FrenchRoutes.Twin(__2);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("SimpleConversation", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// A choice that the code adds to a conversation with its text in English ("I have more
+    /// to ask.", under what the town crier of the last village tells): ConversationsAPI.AddChoice
+    /// receives it, and a text that comes from the tables finds no rule and stays as it is.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchAddedChoicePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (MethodInfo method in typeof(ConversationsAPI).GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.DeclaredOnly))
+            {
+                if (method.Name != "AddChoice") continue;
+                if (Array.Exists(method.GetParameters(), p => p.Name == "Text" && p.ParameterType == typeof(string))) yield return method;
+            }
+        }
+
+        public static void Prefix(ref string Text)
+        {
+            Text = FrenchRoutes.Translate("Dialogue", Text);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("AddedChoice", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The shrine of the player in the village of the end of the game: VillageCoda writes
+    /// "shrine to " before the name, where the shrines of the sultans take theirs from the
+    /// tables.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchCodaShrinePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(VillageCoda), "SetStatueVisuals", new[] { typeof(GameObject) });
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(GameObject __0)
+        {
+            if (!FrenchRoutes.Active || __0 == null || __0.Render == null) return;
+            __0.Render.DisplayName = FrenchRoutes.Translate("Statue", __0.Render.DisplayName);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("CodaShrine", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// A soup sludge that takes a liquid: SoupSludge.CatalyzeName names it after the number
+    /// of its liquids, "trisludge", or replaces that word inside the name of a named sludge.
+    /// The French word comes from the rule of the same route, and replaces the English word
+    /// or the French one of the step before, which the game no longer finds.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchSludgeNamePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(SoupSludge), "CatalyzeName", Type.EmptyTypes);
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(SoupSludge __instance)
+        {
+            GameObject sludge = __instance == null ? null : __instance.ParentObject;
+            if (!FrenchRoutes.Active || sludge == null || sludge.Render == null) return;
+            int count = __instance.ComponentLiquids.Count;
+            if (count == 0) return;
+            string english = SoupSludge.GetPrefix(count) + "sludge";
+            string french = FrenchRoutes.Translate("Statue", english);
+            string before = FrenchRoutes.Translate("Statue", SoupSludge.GetPrefix(count - 1) + "sludge");
+            string name = sludge.Render.DisplayName;
+            if (string.IsNullOrEmpty(name)) return;
+            name = name.Replace(english, french, StringComparison.OrdinalIgnoreCase, RespectTitleCase: true);
+            if (count > 1 && before != french) name = name.Replace(before, french, StringComparison.OrdinalIgnoreCase, RespectTitleCase: true);
+            sludge.Render.DisplayName = name;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("SludgeName", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Sentences that a method of the game writes as a text literal with tokens and expands
+    /// itself, out of reach of the tables and of every route ("In =event.year=, =subject.name=
+    /// cleansed…", how the game ended in the history of the last village), or glues to a name
+    /// ("…the favorite dish of " + villageName). Each literal of the
+    /// methods listed here that holds a sentence goes through the rules of the Journal route
+    /// before the method uses it; a literal without a rule stays as it is. To cover another
+    /// method, add it to <see cref="Methods"/> and write its rules.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchLiteralPatch
+    {
+        private static readonly KeyValuePair<Type, string>[] Methods =
+        {
+            new KeyValuePair<Type, string>(typeof(VillageCoda), "GenerateEndEvent"),
+            new KeyValuePair<Type, string>(typeof(VillageCoda), "SetStatueDescription"),
+            new KeyValuePair<Type, string>(typeof(VillageCoda), "generateWarden"),
+            new KeyValuePair<Type, string>(typeof(VillageCoda), "generateMayor"),
+        };
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (KeyValuePair<Type, string> entry in Methods)
+            {
+                MethodInfo method = AccessTools.DeclaredMethod(entry.Key, entry.Value);
+                if (method != null) yield return method;
+            }
+        }
+
+        public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
+        {
+            MethodInfo translate = AccessTools.Method(typeof(FrenchLiteralPatch), "Literal");
+            foreach (CodeInstruction instruction in instructions)
+            {
+                yield return instruction;
+                string text = instruction.opcode == OpCodes.Ldstr ? instruction.operand as string : null;
+                // A key, a blueprint or the name of an argument has no space.
+                if (text != null && text.IndexOf(' ') >= 0) yield return new CodeInstruction(OpCodes.Call, translate);
+            }
+        }
+
+        public static string Literal(string text)
+        {
+            return FrenchRoutes.Translate("Journal", text);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Literal", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// English words that a method of the game compares with a text it took from the tables:
+    /// a container is opened, not examined, when its preposition equals "in", and that
+    /// preposition is the table string "dans". Each literal listed here is replaced, where the
+    /// method loads it, by what the tables give for the string named beside it, so that both
+    /// sides of the comparison come from the same entry, whatever its French. To cover
+    /// another comparison, add a line to <see cref="Compared"/>.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchComparedLiteralPatch
+    {
+        private sealed class Entry
+        {
+            public Type Type;
+            public string Method, Literal, Context, Id;
+        }
+
+        private static readonly Entry[] Compared =
+        {
+            new Entry { Type = typeof(Container), Method = "AttemptOpen", Literal = "in", Context = "Container part - default =preposition=", Id = "in" },
+        };
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            HashSet<MethodBase> seen = new HashSet<MethodBase>();
+            foreach (Entry entry in Compared)
+            {
+                MethodInfo method = AccessTools.DeclaredMethod(entry.Type, entry.Method);
+                if (method != null && seen.Add(method)) yield return method;
+            }
+        }
+
+        public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions, MethodBase original)
+        {
+            MethodInfo tableText = AccessTools.Method(typeof(FrenchRoutes), "TableText");
+            foreach (CodeInstruction instruction in instructions)
+            {
+                Entry found = null;
+                string text = instruction.opcode == OpCodes.Ldstr ? instruction.operand as string : null;
+                if (text != null)
+                {
+                    foreach (Entry entry in Compared)
+                    {
+                        if (entry.Literal == text && entry.Type == original.DeclaringType && entry.Method == original.Name) found = entry;
+                    }
+                }
+                if (found == null)
+                {
+                    yield return instruction;
+                    continue;
+                }
+                // TableText(context, id, fallback): the literal itself is the fallback.
+                CodeInstruction context = new CodeInstruction(OpCodes.Ldstr, found.Context);
+                context.labels.AddRange(instruction.labels);
+                context.blocks.AddRange(instruction.blocks);
+                yield return context;
+                yield return new CodeInstruction(OpCodes.Ldstr, found.Id);
+                yield return new CodeInstruction(OpCodes.Ldstr, text);
+                yield return new CodeInstruction(OpCodes.Call, tableText);
+            }
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("ComparedLiteral", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// An object brought to life stops being a thing: the game gives it the gender
+    /// "nonspecific" when its pronoun is "it". In French the pronoun of a thing is « il », like
+    /// that of a man, so the game's test fails and the creature would keep the pronouns of a
+    /// thing (« le » after a preposition). The gender is recognised here by its name: the
+    /// two genders that say "it" in English.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchAnimatedGenderPatch
+    {
+        private static readonly string[] GendersOfThings = { "neuter", "neuterperson" };
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(AnimateObject), "Animate", new[] { typeof(GameObject), typeof(GameObject), typeof(GameObject) });
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(GameObject __0)
+        {
+            if (!FrenchRoutes.Active || __0 == null) return;
+            Gender gender = __0.GetGender();
+            if (gender != null && Array.IndexOf(GendersOfThings, gender.Name) >= 0) __0.SetGender("nonspecific");
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("AnimatedGender", original, exception);
+        }
+    }
+
+    /// <summary>The cult of the player, which the same village names "Cult of " and the name.</summary>
+    [HarmonyPatch]
+    public static class FrenchCodaCultPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = AccessTools.Method(typeof(VillageCoda), "GenerateSultanEntity", new[] { typeof(GameObject) });
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix()
+        {
+            if (!FrenchRoutes.Active) return;
+            Faction cult = Factions.GetIfExists("PlayerCult");
+            if (cult != null) cult.DisplayName = FrenchRoutes.Translate("Statue", cult.DisplayName);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("CodaCult", original, exception);
         }
     }
 
