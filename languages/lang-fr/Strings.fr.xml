@@ -2890,7 +2890,7 @@
   <string Context="RecomingPlaque Inscribed" ID="=text|recomingPlaque=">=text|recomingPlaque=</string>
   <string Context="Shrine prayer message log" ID="=subject.Does:voice= a short prayer beneath =object.the.name=.">=subject.Does:exprimer= une courte prière en dessous de =object.the.name=.</string>
   <string Context="Shrine desecrate message log" ID="=subject.Does:desecrate= =object.the.name=.">=subject.Does:desecrate= =object.the.name=.</string>
-  <string Context="Shrine Desecrate needs liquids" ID="You need a dram of =liquids.either.or= to desecrate a shrine.">Vous avez besoin d’un verre de =liquids.either.or= pour profaner un sanctuaire.</string>
+  <string Context="Shrine Desecrate needs liquids" ID="You need a dram of =liquids.either.or= to desecrate a shrine.">Vous avez besoin d’un dram de =liquids.either.or= pour profaner un sanctuaire.</string>
   <string Context="Shrine choose liquid popup title" ID="Choose a desecration liquid">Choisissez un liquide de profanation</string>
   <string Context="Shrine choose liquid choice" ID="=liquid.name=">=liquid.name=</string>
   <string Context="SultanShrine Description" ID="The shrine depicts a significant event from the life of the ancient sultan =sultanName=:&#10;&#10;=gospel=" Value="Le sanctuaire représente un événement important de la vie de l’ancien sultan =sultanName= :&#10;&#10;=gospel="/>
@@ -5204,7 +5204,7 @@
   <string ID="Gyl">Gyl</string>
   <string ID="Recoming nook at Gyl">Retour sur le coin de Gyl</string>
   <string ID="a {{w|dromad}} caravan">à la {{w|dromad}} Caravane</string>
-  <string ID="Kindrish, the ancestral bracelet of the hindren">Kindrish, le bracelet ancestral des hindres</string>
+  <string ID="Kindrish, the ancestral bracelet of the hindren">Kindrish, le bracelet ancestral des hindren</string>
   <string Context="JoppaWorldBuilder Weep Secret" ID="=subject.a.name:long=">=subject.a.name:long=</string>
   <string Context="lair noun" ID="lair">la grotte</string>
   <string ID="the =lairname= of =subject.refname:long:withTitles:LairName=">le =lairname= de =subject.refname:long:withTitles:LairName=</string>

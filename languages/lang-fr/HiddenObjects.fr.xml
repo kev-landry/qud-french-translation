@@ -1342,7 +1342,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Hindren" Load="Merge">
-    <part Name="Render" DisplayName="obstacles =creatureRegionNoun="/>
+    <part Name="Render" DisplayName="hindren =creatureRegionNoun="/>
     <part Name="Description" Short="Un corsage de boucles se déverse sur les cornes naines, et il y a moins de tension sur =pronouns.possessive= les hanches arrières de la plupart des animaux."/>
     <xtagGrammar gender="m"/>
   </object>

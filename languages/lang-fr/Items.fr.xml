@@ -2347,7 +2347,7 @@
   <object Name="Leyline Puppeteers" Load="Merge">
     <part Name="Render" DisplayName="{{psymeridian|marionnettistes de lignes telluriques}}"/>
     <part Name="Description" Short="Des rainures sont creusées dans les paumes des gants, séchées à l’électricité statique, selon les motifs impossibles de la géométrie des lignes telluriques. Les doigts s’articulent où les rayons se croisent et filent le latent jusqu’à l’être."/>
-    <part Name="RulesDescription" Text="Il faut 1 dr de flux de neutrons pour fonctionner.&#10;Très petite chance chaque tour que le flux de neutrons est consommé.&#10;+10 éclat psychique"/>
+    <part Name="RulesDescription" Text="Il faut 1 dram de flux de neutrons pour fonctionner.&#10;Très petite chance chaque tour que le flux de neutrons est consommé.&#10;+10 éclat psychique"/>
     <part Name="ChargeSink" NameForStatus="Le système de circuits"/>
     <part Name="EquipStatBoost" NameForStatus="La couche temporelle"/>
     <xtagGrammar gender="m"/>
