@@ -44,7 +44,7 @@
     <tag Name="HeroNameTitleMayorSyn" Value="dieu-palourde,maire-palourde,palourde ancienne"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dieu-palourde,Maire-palourde,Palourde ancienne"/>
     <xtagTextFragments Skin="coquille" PoeticFeatures="perles éblouissantes,beauté géométrique,port sans âge" YounglingNoise="*shloop*" Activity="bâiller d’un air engageant" VillageActivity="bâiller d’un air engageant" SacredThing="les dimensions de poche,la sûreté d’un lieu clos"/>
-    <stag Name="HardMaterial" Value="la coquille"/>
+    <stag Name="HardMaterial" Value="coquille"/>
     <tag Name="SimpleConversation" Value="{{emote|*sitting open invitingly*}}"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:shloop=."/>
   </object>
@@ -53,7 +53,7 @@
     <tag Name="HeroNameTitleMayorSyn" Value="roi,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Roi,Maire,Ancien"/>
     <xtagTextFragments Skin="chitine" PoeticFeatures="corniche de carapace sans âge,pinces titanesques,yeux sur échasses" YounglingNoise="*clic*,*croa*" Activity="trottiner sans but" VillageActivity="renforcer les murs de nos maisons" SacredThing="l’art de pincer"/>
-    <stag Name="HardMaterial" Value="la chitine"/>
+    <stag Name="HardMaterial" Value="chitine"/>
     <tag Name="SimpleConversation" Value="{{emote|*raucous croaking*}}"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:croak=."/>
   </object>
@@ -65,7 +65,7 @@
     <tag Name="HeroNameTitleMayorSyn" Value="dieu-poisson,maire-poisson,poisson ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dieu-poisson,Maire-poisson,Poisson ancien"/>
     <xtagTextFragments Skin="écailles" PoeticFeatures="nageoires galbées,iridescence,mince dimensionnalité" YounglingNoise="*blub*" Activity="nager en rond,grignoter des algues,pondre des œufs,nicher dans l’herbe de saumure" VillageActivity="nicher dans notre herbe de saumure,pondre des œufs" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour cacher cela dans l’eau" SacredThing="la nécessité de l’eau,l’eau,l’enfouissement,la nageoire" ArableLand="les mares d’eau,les rivières,les lacs" ValuedOre="trésors engloutis"/>
-    <stag Name="HardMaterial" Value="l’échelle"/>
+    <stag Name="HardMaterial" Value="écaille"/>
     <tag Name="SimpleConversation" Value="{{emote|*vous regarde sans ciller*}}"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:gurgle=."/>
   </object>
@@ -74,7 +74,7 @@
     <tag Name="HeroNameTitleMayorSyn" Value="reine,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Reine,Maire,Ancien"/>
     <xtagTextFragments Skin="chitine" PoeticFeatures="ailes diaphanes,stigmates aériens,yeux photofractals" YounglingNoise="*bzzz*" Activity="bourdonner pour la ruche,fouir la terre,fouiller le fumier" VillageActivity="nicher méticuleusement,proliférer en nuées,pondre des œufs et cliqueter" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour nicher plus efficacement,pour ma ruche" SacredThing="la stridulation au clair de la lune des scarabées,la xénophagie,les hexapodes,les larves,la chitine,la protection d’un exosquelette" ArableLand="les aires de nidification,les aires d’essaimage" ValuedOre="pollen"/>
-    <stag Name="HardMaterial" Value="la chitine"/>
+    <stag Name="HardMaterial" Value="chitine"/>
     <tag Name="SimpleConversation" Value="{{emote|*Clickant fort*}}~{{emote|♪ Un bourdonnement doux ♪}}"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:buzz=."/>
   </object>
@@ -92,7 +92,7 @@
     <tag Name="HeroNameTitleMayorSyn" Value="démon,wyrm,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Démon,Wyrm,Maire,Ancien"/>
     <xtagTextFragments Skin="écailles" PoeticFeatures="immobilité de pierre,iridescence,yeux mi-clos" YounglingNoise="*ssss*" Activity="lézarder au soleil,paresser sur les rochers chauds,siffler sous la lune des scarabées,gober des insectes" VillageActivity="lézarder au soleil,paresser sur les rochers chauds,siffler sous la lune des scarabées" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour m’asseoir dessus et me tenir au chaud,pour siffler devant" SacredThing="les rochers chauds,le soleil de sel,les larves d’insectes,la chaleur,les terriers" ArableLand="les rochers chauds" ValuedOre="larves d’insectes,rochers chauds"/>
-    <stag Name="HardMaterial" Value="l’échelle"/>
+    <stag Name="HardMaterial" Value="écaille"/>
     <tag Name="SimpleConversation" Value="{{w|*léger sifflement*}}"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:hiss=."/>
   </object>
@@ -110,7 +110,7 @@
     <tag Name="HeroNameTitleMayorSyn" Value="tisserand,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Tisserand,Maire,Ancien"/>
     <xtagTextFragments Skin="chitine" PoeticFeatures="octuor de gambettes,cent lentilles,port sans âge" YounglingNoise="*clic*" Activity="attendre les insectes errants" VillageActivity="tisser des toiles dans nos maisons" SacredThing="la théorie des graphes"/>
-    <stag Name="HardMaterial" Value="la chitine"/>
+    <stag Name="HardMaterial" Value="chitine"/>
     <tag Name="SimpleConversation" Value="{{emote|*idly weaving*}}"/>
   </object>
   <object Name="BaseStar" Load="Merge">
@@ -127,7 +127,7 @@
     <tag Name="HeroNameTitleMayorSyn" Value="sage,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sage,Maire,Ancien"/>
     <xtagTextFragments Skin="kératine" PoeticFeatures="immobilité de pierre,port sans âge,yeux mi-clos" YounglingNoise="*croa*" Activity="cheminer pesamment,vivre dans une coquille,faire la sieste à l’ombre" VillageActivity="dormir au fond d’une coquille" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour cacher cela dans ma coquille" SacredThing="le sanctuaire d’un lieu creux,la carapace,les légumes,la tranquillité,le foyer" ArableLand="les prés tranquilles,les recoins ombreux" ValuedOre="paix et tranquillité"/>
-    <stag Name="HardMaterial" Value="la coquille"/>
+    <stag Name="HardMaterial" Value="carapace"/>
     <tag Name="SimpleConversation" Value="{{emote|*éternue et renifle*}}"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:croak=."/>
   </object>
@@ -151,14 +151,14 @@
   </object>
   <object Name="Robot" Load="Merge">
     <tag Name="PetResponse" Value="=subject.T= =verb:biper= et =verb:tapoter=."/>
-    <stag Name="HardMaterial" Value="couches"/>
+    <stag Name="HardMaterial" Value="carter"/>
   </object>
   <object Name="BaseRobot" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Infaillible, mis à jour, Infaillible, oracle, homme-comme, femme-comme, sans perte, invariable, certain"/>
     <tag Name="HeroNameTitleMayorSyn" Value="voyant,administrateur,oracle,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Voyant,Administrateur,Oracle,Maire,Ancien"/>
     <xtagTextFragments Skin="châssis" PoeticFeatures="éclat de chrome,diodes clignotantes,bouches d’aération" YounglingNoise="*bip*,*boop*" Activity="recomposer du sens à partir de siècles de bits inversés" VillageActivity="émettre une impulsion monotone" SacredThing="la vie des machines"/>
-    <stag Name="HardMaterial" Value="couches"/>
+    <stag Name="HardMaterial" Value="carter"/>
     <tag Name="SimpleConversation" Value="{{emote|♪ Boop de la musique ♪}}~{{emote|* Boop bip *}}~{{emote|♪ Boop boop boop ♪}}~{{emote|♪ Boop, boop, boop ♪}}"/>
   </object>
   <object Name="BaseMiner" Load="Merge">
@@ -168,7 +168,7 @@
   </object>
   <object Name="Turret Tinker" Load="Merge">
     <part Name="Render" DisplayName="bricoleur de tourelles"/>
-    <part Name="Description" Short="=pronouns.Possessive:f= tête cylindrique est ornée d’une crête à volants dont le symbolisme demeure inconnu. =pronouns.Subjective= =verb:marcher:afterpronoun= avec zèle, sur une paire de pistons chromés, vers =pronouns.possessive:f= fin dernière."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= tête cylindrique est ornée d’une crête à volants dont le symbolisme demeure inconnu. =pronouns.Subjective= =verb:marcher:afterpronoun= avec zèle, sur une paire de pistons de chrome, vers =pronouns.possessive:f= fin dernière."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseHumanoid" Load="Merge">
@@ -222,8 +222,8 @@
     <tag Name="HeroNameTitleMayorSyn" Value="sultan,monarque,maire-plante,plante ancienne"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sultan,Monarque,Maire-plante,Plante ancienne"/>
     <xtagTextFragments Skin="cuticule" PoeticFeatures="pieds tressés,douce immobilité,port verdoyant" YounglingNoise="*frou-frou*" Activity="baigner dans le soleil,ondoyer au vent,enfoncer des racines dans le sol,servir de chemin aux insectes rampants" VillageActivity="baigner dans le soleil,enfoncer des racines dans le sol,ondoyer au vent" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour enterrer cela dans le sol,pour impressionner les autres plantes" SacredThing="le dioxyde de carbone,le soleil,l’eau,l’enracinement,l’eau bue à même le sol,chaque nuance de vert" ArableLand="la pleine lumière du soleil" ValuedOre="eau,dioxyde de carbone,lumière du soleil"/>
-    <stag Name="Plank" Value="Planche"/>
-    <stag Name="HardMaterial" Value="Bois"/>
+    <stag Name="Plank" Value="planche"/>
+    <stag Name="HardMaterial" Value="bois"/>
     <tag Name="SimpleConversation" Value="{{emote|*La plante ne montre aucun signe de compréhension*.}}"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:osciller= doucement."/>
   </object>
@@ -232,8 +232,8 @@
     <tag Name="HeroNameTitleMayorSynCap" Value="Maire-plante,Plante ancienne"/>
     <xtagTextFragments Skin="cuticule" PoeticFeatures="pieds tressés,douce immobilité,port verdoyant" YounglingNoise="*frou-frou*" Activity="baigner dans le soleil,ondoyer au vent,enfoncer des racines dans le sol,servir de chemin aux insectes rampants" VillageActivity="baigner dans le soleil,enfoncer des racines dans le sol,ondoyer au vent" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour enterrer cela dans le sol,pour impressionner les autres plantes" SacredThing="le dioxyde de carbone,le soleil,l’eau,l’enracinement,l’eau bue à même le sol,chaque nuance de vert" ArableLand="la pleine lumière du soleil" ValuedOre="eau,dioxyde de carbone,lumière du soleil"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:osciller= doucement."/>
-    <stag Name="Plank" Value="bande"/>
-    <stag Name="HardMaterial" Value="tronc"/>
+    <stag Name="Plank" Value="lanière"/>
+    <stag Name="HardMaterial" Value="tige"/>
   </object>
   <object Name="MutatedBush" Load="Merge">
     <xtagTextFragments Skin="cuticule" PoeticFeatures="pieds tressés,douce immobilité,convoitise de l’eau"/>
@@ -255,7 +255,7 @@
     <tag Name="HeroNameTitleMayorSyn" Value="sultan,monarque,maire-champignon,champignon ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sultan,Monarque,Maire-champignon,Champignon ancien"/>
     <xtagTextFragments Skin="stipe" PoeticFeatures="lamelles sifflantes,turgescence,faim de choses mortes" YounglingNoise="*flotch*" Activity="paresser à l’ombre" VillageActivity="paresser à l’ombre" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc" SacredThing="la biomasse nécrotique" ArableLand="les cadavres mûrs" ValuedOre="matière organique"/>
-    <stag Name="HardMaterial" Value="la viande"/>
+    <stag Name="HardMaterial" Value="chair"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:squish=."/>
   </object>
   <object Name="MutatedFungus" Load="Merge">
@@ -263,7 +263,7 @@
     <tag Name="HeroNameTitleMayorSyn" Value="sultan,monarque,maire-champignon,champignon ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sultan,Monarque,Maire-champignon,Champignon ancien"/>
     <xtagTextFragments PoeticFeatures="lamelles sifflantes,turgescence,faim de choses mortes" YounglingNoise="*flotch*" Activity="paresser à l’ombre" VillageActivity="paresser à l’ombre" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc" SacredThing="la biomasse nécrotique" ArableLand="les cadavres mûrs" ValuedOre="matière organique"/>
-    <stag Name="HardMaterial" Value="la viande"/>
+    <stag Name="HardMaterial" Value="chair"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:squish=."/>
   </object>
   <object Name="BaseNest" Load="Merge">
@@ -628,7 +628,7 @@
   <object Name="Young Ivory" Load="Merge">
     <part Name="Render" DisplayName="{{Y|ivoire juvénile}}"/>
     <part Name="Description" Short="Tassées dans les déchirures du schiste, des pousses spinescentes d’ivoire en fleur."/>
-    <stag Name="Plank" Value="la récolte"/>
+    <stag Name="Plank" Value="latte"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Snapjaw" Load="Merge">
@@ -925,7 +925,7 @@
   <object Name="Sprouting Orb" Load="Merge">
     <part Name="Render" DisplayName="orbe germinant"/>
     <part Name="Description" Short="Les bouclettes en fleur de la vie ont été délivrées de leur orbe-matrice de carbone."/>
-    <stag Name="Plank" Value="la paille"/>
+    <stag Name="Plank" Value="chaume"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TemplarSquireBase" Load="Merge">
@@ -1241,7 +1241,7 @@
   <object Name="Chitinous Puma" Load="Merge">
     <part Name="Render" DisplayName="puma chitineux"/>
     <part Name="Description" Short="Des plaques hexagonales d’un remblai de champignon, ferme et mêlé, soulèvent le plan de la fourrure sur le dos du chat, comme des mesas couvertes de prairie. Frottées l’une contre l’autre, elles font un bruit de brins d’herbe."/>
-    <stag Name="HardMaterial" Value="la chitine"/>
+    <stag Name="HardMaterial" Value="chitine"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chitinous Puma Claw" Load="Merge">
@@ -1477,7 +1477,7 @@
   <object Name="Yonderbrush" Load="Merge">
     <part Name="Render" DisplayName="{{B|broussaille d’ailleurs}}"/>
     <part Name="Description" Short="Des panicules décalées vers le bleu, sur de longues tiges, dansent par saccades et blocages au gré d’invisibles remous quantiques."/>
-    <stag Name="Plank" Value="la paille"/>
+    <stag Name="Plank" Value="chaume"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Goatfolk" Load="Merge">
@@ -1707,7 +1707,7 @@
   <object Name="Holographic Ivory" Load="Merge">
     <part Name="Render" DisplayName="{{Y|ivoire holographique}}"/>
     <part Name="Description" Short="Dans les déchirures du schiste se tassent des pousses spinescentes d’ivoire en fleur."/>
-    <stag Name="Plank" Value="la récolte"/>
+    <stag Name="Plank" Value="latte"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Humor" Load="Merge">
@@ -1759,7 +1759,7 @@
   <object Name="Lurking Beth" Load="Merge">
     <part Name="Render" DisplayName="Beth embusquée"/>
     <part Name="Description" Short="Des nodules minéraux épineux alternent de forme, tantôt roche brute taillée par l’eau, tantôt chrome poli, afin de se camoufler dans les milieux aux matières mêlées."/>
-    <stag Name="Plank" Value="la récolte"/>
+    <stag Name="Plank" Value="latte"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mercurial" Load="Merge">
@@ -2106,7 +2106,7 @@
   <object Name="Lagroot" Load="Merge">
     <part Name="Render" DisplayName="lagracine"/>
     <part Name="Description" Short="Des racines épineuses se divisent en fourches, à la semblance de neurones. Leurs tubercules dendritiques attendent la liaison."/>
-    <stag Name="Plank" Value="la récolte"/>
+    <stag Name="Plank" Value="latte"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mimic" Load="Merge">
@@ -2303,7 +2303,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Stilt Warden" Load="Merge">
-    <part Name="Render" DisplayName="protecteur des Stilts"/>
+    <part Name="Render" DisplayName="protecteur du Stilt"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Banner-Knight Templar" Load="Merge">
@@ -2399,7 +2399,7 @@
   </object>
   <object Name="Crypt Ferret" Load="Merge">
     <part Name="Render" DisplayName="furet des cryptes"/>
-    <part Name="Description" Short="La belette au museau en pelle se coule dans les fissures des cryptes et fouille leurs antiques caveaux. Une lignée cousine de mousse tombale symbiotique piquette la fourrure de =pronouns.possessive:m= long dos, en concordance contrefaite avec la Marque de la Mort."/>
+    <part Name="Description" Short="La belette au museau en pelle se coule dans les fissures des cryptes et fouille leurs antiques caveaux. Une lignée cousine de mousse des tombes symbiotique piquette la fourrure de =pronouns.possessive:m= long dos, en concordance contrefaite avec la Marque de la Mort."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CryptFerret_Bite" Load="Merge">
@@ -2467,7 +2467,7 @@
   <object Name="Holographic Beth" Load="Merge">
     <part Name="Render" DisplayName="Beth holographique"/>
     <part Name="Description" Short="Des nodules minéraux épineux se camouflent sur la pierre et le chrome."/>
-    <stag Name="Plank" Value="la récolte"/>
+    <stag Name="Plank" Value="latte"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Junk Dollar" Load="Merge">
@@ -2681,7 +2681,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chrome Stilt" Load="Merge">
-    <part Name="Render" DisplayName="{{c|échasse chromée}}"/>
+    <part Name="Render" DisplayName="{{c|échasse en chrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Dream Wren" Load="Merge">
@@ -2975,7 +2975,7 @@
   <object Name="Dawning Ape" Load="Merge">
     <part Name="Render" DisplayName="singe de l’aube"/>
     <part Name="Description" Short="Des bras de métal qui broient et une démarche de pendule ont mis en mouvement l’idée que la marche sur les phalanges s’itérait entre la vie et la machine. Des bajoues artificielles enflent à une taille terrifiante autour de =pronouns.possessive:f= tête de chrome martelé, et =pronouns.possessive:m= écran facial s’émeut dans la tonalité de la puissance."/>
-    <stag Name="HardMaterial" Value="couches"/>
+    <stag Name="HardMaterial" Value="carter"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dawning ape fist" Load="Merge">
@@ -2998,7 +2998,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileCrungleGaze" Load="Merge">
-    <part Name="Render" DisplayName="{{B|regard éclairé}}"/>
+    <part Name="Render" DisplayName="{{B|regard fripant}}"/>
     <part Name="Projectile" PassByVerb="flutter"/>
     <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
     <xtagGrammar gender="m"/>
@@ -4335,7 +4335,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Urshiib Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de l’urshib"/>
+    <part Name="Render" DisplayName="golem d’urshiib"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Vine Golem" Load="Merge">
@@ -4515,9 +4515,9 @@
   </object>
   <object Name="BaseMerchant" Load="Merge">
     <tag Name="LairName" Value="atelier"/>
-    <tag Name="LairNameContext" Value="l’atelier de =subject.refname:long:withTitles:LairName|strip="/>
+    <tag Name="LairNameContext" Value="l’atelier =subject.refname:long:withTitles:LairName|strip|de="/>
     <tag Name="LairPulldownMessage" Value="Vous découvrez un atelier isolé. Voulez-vous l’explorer ?"/>
-    <tag Name="LairDiscoveredMessage" Value="Vous découvrez l’atelier de =subject.refname:long:withTitles:LairName|strip=."/>
+    <tag Name="LairDiscoveredMessage" Value="Vous découvrez l’atelier =subject.refname:long:withTitles:LairName|strip|de=."/>
   </object>
   <object Name="AppleMerchant" Load="Merge">
     <part Name="Render" DisplayName="cultivateur de pommes"/>
@@ -4535,9 +4535,9 @@
     <tag Name="StaticLikeReason" Value="avoir enluminé leurs manuscrits"/>
     <tag Name="StaticHateReason" Value="avoir refusé d’enluminer leurs manuscrits"/>
     <tag Name="LairName" Value="scriptorium"/>
-    <tag Name="LairNameContext" Value="le scriptorium de =subject.refname:long:withTitles:LairName|strip="/>
+    <tag Name="LairNameContext" Value="le scriptorium =subject.refname:long:withTitles:LairName|strip|de="/>
     <tag Name="LairPulldownMessage" Value="Vous découvrez un scriptorium isolé. Voulez-vous investiguer ?"/>
-    <tag Name="LairDiscoveredMessage" Value="Vous découvrez le scriptorium de =subject.refname:long:withTitles:LairName|strip="/>
+    <tag Name="LairDiscoveredMessage" Value="Vous découvrez le scriptorium =subject.refname:long:withTitles:LairName|strip|de=."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Beekeeper" Load="Merge">
@@ -4587,9 +4587,9 @@
     <tag Name="StaticLikeReason" Value="leur avoir cuisiné un repas splendide"/>
     <tag Name="StaticHateReason" Value="avoir refusé de leur faire la cuisine"/>
     <tag Name="LairName" Value="cuisine"/>
-    <tag Name="LairNameContext" Value="la cuisine de =subject.refname:long:withTitles:LairName|strip="/>
+    <tag Name="LairNameContext" Value="la cuisine =subject.refname:long:withTitles:LairName|strip|de="/>
     <tag Name="LairPulldownMessage" Value="Vous découvrez un domicile isolé. Des odeurs douces et savoureuses s’échappent de l’intérieur. Voulez-vous investiguer ?"/>
-    <tag Name="LairDiscoveredMessage" Value="Vous découvrez la cuisine de =subject.refname:long:withTitles:LairName|strip=."/>
+    <tag Name="LairDiscoveredMessage" Value="Vous découvrez la cuisine =subject.refname:long:withTitles:LairName|strip|de=."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Haberdasher" Load="Merge">
@@ -4622,9 +4622,9 @@
     <part Name="Render" DisplayName="marchand d’ichor"/>
     <part Name="Description" Short="=pronouns.Possessive:m= tablier est humide de la sève de mille arbres. =pronouns.Possessive:pl= lèvres sont peintes à l’aquarelle. =pronouns.Subjective= =verb:tordre:afterpronoun= =pronouns.possessive:pl= cheveux pour en exprimer l’ichor."/>
     <tag Name="LairName" Value="distillerie"/>
-    <tag Name="LairNameContext" Value="la distillerie de =subject.refname:long:withTitles:LairName|strip="/>
+    <tag Name="LairNameContext" Value="la distillerie =subject.refname:long:withTitles:LairName|strip|de="/>
     <tag Name="LairPulldownMessage" Value="Vous découvrez une distillerie isolée. Voulez-vous investiguer ?"/>
-    <tag Name="LairDiscoveredMessage" Value="Vous découvrez la distillerie de =subject.refname:long:withTitles:LairName|strip=."/>
+    <tag Name="LairDiscoveredMessage" Value="Vous découvrez la distillerie =subject.refname:long:withTitles:LairName|strip|de=."/>
     <tag Name="StaticLikeReason" Value="avoir distillé un liquide rare"/>
     <tag Name="StaticHateReason" Value="avoir refusé de distiller un liquide rare"/>
     <xtagGrammar gender="m"/>
@@ -4650,9 +4650,9 @@
     <part Name="Render" DisplayName="marchand de viscères"/>
     <part Name="Description" Short="De grosses lunettes en orbe, barbouillées de sang, donnent un aspect insectoïde à =pronouns.possessive:m= visage. =pronouns.Possessive:m= tablier est taché d’un arc-en-ciel de roses, de fauves et de nickel -- la palette des entrailles de machine et de gens -- et du fil de fer en trop jaillit de =pronouns.possessive:pl= manches comme des manchettes."/>
     <tag Name="LairName" Value="marché des organes"/>
-    <tag Name="LairNameContext" Value="le marché des organes de =subject.refname:long:withTitles:LairName|strip="/>
+    <tag Name="LairNameContext" Value="le marché des organes =subject.refname:long:withTitles:LairName|strip|de="/>
     <tag Name="LairPulldownMessage" Value="Vous découvrez un marché d’organes isolé. Voulez-vous l’explorer ?"/>
-    <tag Name="LairDiscoveredMessage" Value="Vous découvrez le marché des organes =subject.refname:long:withTitles:LairName|strip=."/>
+    <tag Name="LairDiscoveredMessage" Value="Vous découvrez le marché des organes =subject.refname:long:withTitles:LairName|strip|de=."/>
     <tag Name="StaticLikeReason" Value="avoir eu en stock un implant rare"/>
     <tag Name="StaticHateReason" Value="avoir refusé de vendre un implant rare"/>
     <xtagGrammar gender="m"/>
@@ -4710,7 +4710,7 @@
   </object>
   <object Name="Ctesiphus" Load="Merge">
     <part Name="Render" DisplayName="Ctesiphus"/>
-    <part Name="Description" Short="Par une nuit zébrée d’étoiles, un chat rayonnant traversa le terreau marécageux et s’aventura dans Joppa. Réveillés par les cris de joie d’une fillette, les cultivateurs de vigne d’eau se rassemblèrent pour célébrer cet heureux présage et louer la générosité de la Lune du Scarabée. Depuis, Ctesiphus passe ses journées blotti à l’ombre des huttes de brinestalk ou flânant sur les chemins de terre. Pourvu qu’on l’approche avec douceur, il accueille volontiers les caresses de ses amis comme celles des inconnus.&#10;&#10;{{m|phosphorescent}}"/>
+    <part Name="Description" Short="Par une nuit zébrée d’étoiles, un chat rayonnant traversa le terreau marécageux et s’aventura dans Joppa. Réveillés par les cris de joie d’une fillette, les cultivateurs de vigne d’eau se rassemblèrent pour célébrer cet heureux présage et louer la générosité de la Lune du Scarabée. Depuis, Ctesiphus passe ses journées blotti à l’ombre des huttes de tige de saumure ou flânant sur les chemins de terre. Pourvu qu’on l’approche avec douceur, il accueille volontiers les caresses de ses amis comme celles des inconnus.&#10;&#10;{{m|phosphorescent}}"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Tam" Load="Merge">
@@ -4762,7 +4762,7 @@
     <part Name="Render" DisplayName="Eschelstadt II"/>
     <part Name="Titles" Primary="Grand Prêtre du Stilt"/>
     <part Name="Description" Short="L’Onias est vêtu d’ornements machiniques aux plis flottants. Il est la voix de Shekhinah ; aussi manie-t-il le charme des mots pour donner des indices de profondeur sur la forme de la Kasaphescence, et répète-t-il l’histoire des Pères qui La firent passer de l’idéal au matériel. Tête couronnée du siège de la dune blanche, il guide les grands prêtres dans le tracé des schémas de circuits des seconds Cantiques, et arbitre leurs divisions herméneutiques."/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Eschelstadt II, le grand prêtre des Stilt murmure inaudiblement, enfermé dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Eschelstadt II, grand prêtre du Stilt, marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Warden Esthers" Load="Merge">
@@ -5087,7 +5087,7 @@
   <object Name="Hamilcrab" Load="Merge">
     <part Name="Render" DisplayName="Hamilcrab"/>
     <part Name="Titles" Ordinary="marchand cyclopéen"/>
-    <part Name="SecretObjectTalk" text="La boutique de Hamilcrab" message="Vous connaissez maintenant l’emplacement de {{M|La boutique de Hamilcrab}}."/>
+    <part Name="SecretObjectTalk" text="la boutique de Hamilcrab" message="Vous connaissez maintenant l’emplacement de {{M|la boutique de Hamilcrab}}."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="k-Goninon" Load="Merge">
@@ -5211,7 +5211,7 @@
   <object Name="Une" Load="Merge">
     <part Name="Render" DisplayName="Une"/>
     <part Name="Honorifics" Primary="Gardienne"/>
-    <part Name="Description" Short="Sous un lourd manteau de ferraille, un masque de bête au visage et une vielle à manivelle entre les mains, =pronouns.subjective= =verb:tenir:afterpronoun= davantage du baladin de parade que du défenseur de village. De près, toutefois, vous entrevoyez la garde de =pronouns.possessive:f= lame, la crosse de =pronouns.possessive:m= arme à feu, et l’égide noire et polie, en fullerite sans marque, qu’=pronouns.subjective= =verb:employer:afterpronoun=. Des yeux d’azzurum poli guettent par les orbites de =pronouns.possessive:m= masque à bec, et laissent deviner la menace même que =pronouns.possessive:m= costume devait annuler."/>
+    <part Name="Description" Short="Sous un lourd manteau de ferraille, un masque de bête au visage et une vielle à manivelle entre les mains, =pronouns.subjective= =verb:tenir:afterpronoun= davantage du baladin de parade que du défenseur de village. De près, toutefois, vous entrevoyez la garde de =pronouns.possessive:f= lame, la crosse de =pronouns.possessive:m= arme à feu, et l’égide noire et polie, en fullerite sans marque, qu’=pronouns.subjective= =verb:employer:afterpronoun=. Des yeux d’azzurum bruni guettent par les orbites de =pronouns.possessive:m= masque à bec, et laissent deviner la menace même que =pronouns.possessive:m= costume devait annuler."/>
     <tag Name="staticFaction2" Value="Templar,hate,meurtre des siens et trahison"/>
     <tag Name="staticFaction1" Value="YdFreehold,friend,avoir défendu le Domaine libre"/>
     <xtagGrammar Proper="true" gender="f"/>

@@ -39,7 +39,7 @@
   </object>
   <object Name="Walking Stick" Load="Merge">
     <part Name="Render" DisplayName="canne"/>
-    <part Name="Description" Short="Du brinestalk fut fauché dans son marais natal et séché sous le haut soleil de sel. Son sommet s’enroule en crosse."/>
+    <part Name="Description" Short="De la tige de saumure fut fauchée dans son marais natal et séchée sous le haut soleil de sel. Son sommet s’enroule en crosse."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mace2" Load="Merge">
@@ -221,7 +221,7 @@
   </object>
   <object Name="Obsidian Kris" Load="Merge">
     <part Name="Render" DisplayName="kris en {{K|obsidienne}}"/>
-    <part Name="Description" Short="Du verre volcanique fut pêché dans la Mer du Dieu Fumant et taillé par éclats le long des Icepyres."/>
+    <part Name="Description" Short="Du verre volcanique fut pêché dans la Mer du Dieu Fumant et taillé par éclats le long des Bûchers de Glace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dagger4" Load="Merge">
@@ -285,7 +285,7 @@
   </object>
   <object Name="Hand Axe" Load="Merge">
     <part Name="Render" DisplayName="hache à main"/>
-    <part Name="Description" Short="Un tranchant de hache est habillé d’échardes de brinestalk fines comme des cheveux."/>
+    <part Name="Description" Short="Un tranchant de hache est habillé d’échardes de tige de saumure fines comme des cheveux."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Iron Vinereaper" Load="Merge">
@@ -551,7 +551,7 @@
   </object>
   <object Name="Desert Rifle" Load="Merge">
     <part Name="Render" DisplayName="fusil Issachar"/>
-    <part Name="Description" Short="Les grêlures de cent tempêtes de sel parsèment l’acier du canon. La crosse est sculptée à la cuillère dans du brinestalk fibreux, à la manière de la tribu issachari des dunes."/>
+    <part Name="Description" Short="Les grêlures de cent tempêtes de sel parsèment l’acier du canon. La crosse est sculptée à la cuillère dans de la tige de saumure fibreuse, à la manière de la tribu issachari des dunes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Carbine" Load="Merge">
@@ -666,7 +666,7 @@
   </object>
   <object Name="Dart Gun" Load="Merge">
     <part Name="Render" DisplayName="lance-fléchettes"/>
-    <part Name="Description" Short="Une corde d’arc en tendon de porc est encochée derrière un rail de brinestalk, rétréci pour qu’une fléchette s’y loge."/>
+    <part Name="Description" Short="Une corde d’arc en tendon de porc est encochée derrière un rail en tige de saumure, rétréci pour qu’une fléchette s’y loge."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Electrobow" Load="Merge">
@@ -892,7 +892,7 @@
   </object>
   <object Name="Borderlands Revolver" Load="Merge">
     <part Name="Render" DisplayName="revolver en chrome"/>
-    <part Name="Description" Short="Un barillet de chrome, maculé et salé, cliquette à l’heure lunaire. Juste au-dessus d’une plaquette de brinestalk, le médaillon de la crosse brille d’un lignage delphien."/>
+    <part Name="Description" Short="Un barillet de chrome, maculé et salé, cliquette à l’heure lunaire. Juste au-dessus d’une plaquette en tige de saumure, le médaillon de la crosse brille d’un lignage delphien."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Semi-Automatic Pistol" Load="Merge">
@@ -1441,7 +1441,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Stinger Poison" Load="Merge">
-    <tag Name="VariantName" Value="Dard (venin empoisonné)"/>
+    <tag Name="VariantName" Value="Dard (venin toxique)"/>
   </object>
   <object Name="Stinger Paralysis" Load="Merge">
     <tag Name="VariantName" Value="Dard (venin paralysant)"/>
@@ -1660,7 +1660,7 @@
   </object>
   <object Name="Patchwork Coat" Load="Merge">
     <part Name="Render" DisplayName="{{patchwork|manteau patchwork}}"/>
-    <part Name="Description" Short="Des étoffes de tout le plateau -- édredon matelassé, tissage-de-brinestalk, élastyne poisseuse -- ont été teintes et cousues en une veste de chaos coloré."/>
+    <part Name="Description" Short="Des étoffes de tout le plateau -- édredon matelassé, tissage de tige de saumure, élastyne poisseuse -- ont été teintes et cousues en une veste de chaos coloré."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Carbide Plate Armor" Load="Merge">
@@ -1691,7 +1691,7 @@
   <object Name="Plastifer Chem Vest" Load="Merge">
     <part Name="Render" DisplayName="gilet {{G|chimique}} en {{plastifer|plastifer}}"/>
     <part Name="Description" Short="Une cuirasse de mousse à gaz captif se raidit à l’instant où une pression s’exerce. Sa surface de karst est garnie de fourreaux à tubes et poudrée des abrasions bariolées des chiliades et des réactions chimiques qu’elles produisent ; la matière a fusé par-delà les derniers anneaux de sa durée de vie prévue, jusque dans le vide de l’inconnaissance."/>
-    <part Name="ReduceEnergyCosts" ScopeDescription="dans le coût énergétique de l’application d’un injecteur" NameForStatus="Système de stent"/>
+    <part Name="ReduceEnergyCosts" ScopeDescription="le coût en énergie de l’application d’un injecteur" NameForStatus="Système de stent"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Recycling Suit" Load="Merge">
@@ -1907,7 +1907,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gentling Collar" Load="Merge">
-    <part Name="Render" DisplayName="collier d’apaisement"/>
+    <part Name="Render" DisplayName="cône d’apaisement"/>
     <part Name="Description" Short="Dans le papier de laine et l’acrylique, la douleur de l’expérience est lissée jusqu’à disparaître dans l’uniforme cône de l’enfant. Des pinces artérielles pointent hors de la surface intérieure. Le cône est retenu par une chaînette de laiton, orné de perles de verre et marqué au sommet, au fer, du saint losange, signe du prix de l’innocence."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2258,7 +2258,7 @@
   </object>
   <object Name="Boar-skin gloves" Load="Merge">
     <part Name="Render" DisplayName="gants de peau de sanglier"/>
-    <part Name="Description" Short="Une vêture de mains, taillée dans la peau des sangliers du bas canyon et portée par les coupeurs de brinestalk pour se garder des ronces de la tige."/>
+    <part Name="Description" Short="Une vêture de mains, taillée dans la peau des sangliers du bas canyon et portée par les coupeurs de tiges de saumure pour se garder des ronces de la tige."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Leather Gloves" Load="Merge">
@@ -2472,7 +2472,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Kaleidocera Krakows" Load="Merge">
-    <part Name="Render" DisplayName="chaussures en {{kaleidoslug|kaleidocera}}"/>
+    <part Name="Render" DisplayName="poulaines en {{kaleidoslug|kaleidocera}}"/>
     <part Name="Description" Short="Des cérates se balancent à la pointe des chaussures comme la lune des scarabées lovée dans le brouillard. Ils reflètent de riches teintes de céruléen, de rubis, d’orchidée stellaire et de vide ; ensemble, ils brillent d’un éclat resplendissant."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -2630,7 +2630,7 @@
   <object Name="Stopsvaalinn" Load="Merge">
     <part Name="Render" DisplayName="{{R-r-K-y-Y sequence|Stopsvaalinn}}"/>
     <part Name="Description" Short="Un mille-feuille de rouille de tous âges donne de l’épaisseur à l’antique astagone à face plate. L’avant est peint aux armoiries d’une maison archaïque -- écriture runique blanche sur champ cramoisi."/>
-    <part Name="RulesDescription" Text="+1 Égo&#10;Vous pouvez activer cet objet pour faire apparaître un champ de force devant vous. Tant qu’il reste actif, les robots sont souvent incapables d’avancer dans votre direction."/>
+    <part Name="RulesDescription" Text="+1 Ego&#10;Vous pouvez activer cet objet pour faire apparaître un champ de force devant vous. Tant qu’il reste actif, les robots sont souvent incapables d’avancer dans votre direction."/>
     <part Name="TakenAccomplishment" Text="Vous avez récupéré l’égide perdue de la maison Yish, =this.refname=." Hagiograph="Rappelez-vous comment =name= a déchiré la légendaire égide =this.refname= des pattes d’un petit claquemâchoire et de la descendance des Saad de Yish." Gospel="À la bataille de =landmark.nearest|title=, =name= a combattu pour soumettre les claquemâchoires. =player.Subjective= a porté une boucle avec une telle =spice:commonPhrases.finesse.!random= qu’il est devenu connu pour toujours comme =this.refname=."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
@@ -2676,10 +2676,10 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="n-Pointed Asterisk" Load="Merge">
-    <part Name="Render" DisplayName="étoile à n points"/>
+    <part Name="Render" DisplayName="astérisque à n pointes"/>
     <part Name="Description" Short="Une coupe de récif de déchets a été taillée au couteau en forme d’étoile. Des chiliades de choses vivantes, de roches et de matière d’ersatz enrubannent ses branches : une mosaïque de polypes, un bouquet de kelp, du verre brûlé, du chrome frappé en monnaie, de la coquille de nébuleuse, du lait d’iris et un duvet photonique égaré, pelé d’un hologramme qui se décompose."/>
     <part Name="RulesDescription" Text="Cet article n’a pas besoin d’être équipé pour que ses effets soient actifs.&#10;"/>
-    <xtagGrammar iArticle="l’" gender="f"/>
+    <xtagGrammar iArticle="l’" gender="m"/>
   </object>
   <object Name="Cyclopean Prism" Load="Merge">
     <part Name="Render" DisplayName="prisme {{K|amarante}}"/>
@@ -3223,7 +3223,7 @@
   </object>
   <object Name="JoppaCorpse" Load="Merge">
     <part Name="Render" DisplayName="{{Y|restes humains}}"/>
-    <part Name="Description" Short="D’un taillis de brinestalk dépassent les os non blanchis d’un humain adulte."/>
+    <part Name="Description" Short="D’un taillis de tiges de saumure dépassent les os non blanchis d’un humain adulte."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CaverCorpse" Load="Merge">
@@ -3293,7 +3293,7 @@
   <object Name="SingleSkillsoft1" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas neuronaux d’une compétence particulière."/>
     <part Name="Render" DisplayName="{{Y|skillsoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez une compétence dont le coût est compris entre 0 et 50 SP."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez une compétence dont le coût est compris entre 0 et 50 PC."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DermalInsulation" Load="Merge">
@@ -3418,7 +3418,7 @@
   <object Name="SingleSkillsoft2" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas neuronaux d’une compétence particulière."/>
     <part Name="Render" DisplayName="{{Y|skillsoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez une compétence dont le coût est compris entre 51 et 150 SP."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez une compétence dont le coût est compris entre 51 et 150 PC."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Schemasoft2" Load="Merge">
@@ -3491,7 +3491,7 @@
     <part Name="Description" Short="Des stents et des applicateurs pneumatiques sont câblés à une unité de commande intelligente, qui dicte l’injection de teintures protéiformes dans les veines."/>
     <part Name="Render" DisplayName="{{Y|module d’assistance médicale}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Réduit le coût d’action de l’application d’injecteurs de 80%. Peut être chargé avec jusqu’à 8 injecteurs, que l’IA du module vous administrera d’elle-même quand elle le jugera utile, sans coût d’action."/>
-    <part Name="ReduceEnergyCosts" NameForStatus="Système manuelStent"/>
+    <part Name="ReduceEnergyCosts" NameForStatus="Système de stent manuel"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PalladiumElectrodeposits" Load="Merge">
@@ -3551,7 +3551,7 @@
   <object Name="SingleSkillsoft3" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas neuronaux d’une compétence particulière."/>
     <part Name="Render" DisplayName="{{Y|skillsoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez une compétence dont le coût est supérieur à 151 SP."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez une compétence dont le coût est supérieur à 151 PC."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Schemasoft3" Load="Merge">
@@ -3574,7 +3574,7 @@
   <object Name="MotorizedTreads" Load="Merge">
     <part Name="Description" Short="Des chenilles triangulaires emmaillotent les dents de rouages géants, dont la rotation fait la marche. Leur humain s’est évadé des limites du mouvement bipède."/>
     <part Name="Render" DisplayName="{{Y|chenilles motorisées}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+150 mouvements&#10;+4 pour les sauvegardes contre le mouvement forcé, le renversement et la retenue&#10;Vous ne pouvez pas porter de chaussures.&#10;Cet implant ne peut pas être désinstallé."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+150 mouvements&#10;+4 aux jets de sauvegarde contre le mouvement forcé, le renversement et l’immobilisation&#10;Vous ne pouvez pas porter de chaussures.&#10;Cet implant ne peut pas être désinstallé."/>
     <part Name="SaveModifier" NameForStatus="Le train de conduite"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -3725,7 +3725,7 @@
   <object Name="CathedraWhiteOpal" Load="Merge">
     <part Name="Render" DisplayName="{{Y|cathèdre à remplage d’opale blanche}}"/>
     <part Name="Description" Short="Des chiliades de clinquant sont collées au peuple nu sculpté en relief sur le siège doré. Il habite cette colline d’or, les corps conjugués les uns aux autres de toutes les façons que permet la géométrie, et déborde de la crête jusqu’au bas des accoudoirs à volutes qui soutinrent jadis les membres frémissants d’un grand prêtre de la luxure."/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 vitesse de déplacement&#10;+50 points de vie&#10;+100 capacité de transport&#10;+3 Ego&#10;Vous acquierez la capacité de voler.&#10;&#10;Activé. Temps de recharge 100.&#10;Vous libérez une explosion de poussière brillante autour de vous.&#10;&#10;Vous ne pouvez pas porter de matériel sur le dos.&#10;Cet implant ne peut pas être démonté."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 vitesse de déplacement&#10;+50 points de vie&#10;+100 capacité de transport&#10;+3 Ego&#10;Vous acquierez la capacité de voler.&#10;&#10;Activé. Temps de recharge 100.&#10;Vous libérez une explosion de poussière scintillante autour de vous.&#10;&#10;Vous ne pouvez pas porter de matériel sur le dos.&#10;Cet implant ne peut pas être démonté."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CathedraBlackOpal" Load="Merge">
@@ -3757,7 +3757,7 @@
     <xtagGrammar Proper="false" adjunctNoun="" gender="f"/>
   </object>
   <object Name="Corpus" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Corps des chou-chous}}"/>
+    <part Name="Render" DisplayName="{{W|Corpus Choliys}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TornGraphPaper" Load="Merge">
@@ -3767,11 +3767,11 @@
   </object>
   <object Name="Sonnet" Load="Merge">
     <part Name="Render" DisplayName="{{Y|feuille de papier froissée}}"/>
-    <part Name="Description" Short="Du papier en pâte de brinestalk, couvert d’un griffonnage à l’encre, tremblant. On dirait qu’il a été froissé et défroissé bien des fois."/>
+    <part Name="Description" Short="Du papier en pâte de tige de saumure, couvert d’un griffonnage à l’encre, tremblant. On dirait qu’il a été froissé et défroissé bien des fois."/>
     <xtagGrammar Proper="false" adjunctNoun="" gender="f"/>
   </object>
   <object Name="HeirloomsCatalog" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Héritiers de Qud}}"/>
+    <part Name="Render" DisplayName="{{W|Trésors ancestraux de Qud}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sheaf1" Load="Merge">
@@ -3785,7 +3785,7 @@
     <xtagGrammar Proper="false" adjunctNoun="" gender="m"/>
   </object>
   <object Name="Lives1" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Frivolous Lives, Vol. I}}"/>
+    <part Name="Render" DisplayName="{{W|Vies frivoles, Vol. I}}"/>
     <part Name="Description" Short="Un tome volumineux dont les pages sont reliées entre deux plaques de bois ciré."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -3810,7 +3810,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Canticles3" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Cantiques chromiques, versets XVII-XXIV}}"/>
+    <part Name="Render" DisplayName="{{W|Cantiques chromaïques, versets XVII-XXIV}}"/>
     <part Name="Description" Short="Une machine aux trains d’engrenages en spirale et aux canaux de cuivre a été minutieusement repoussée sur le plat de couverture de la torah mécanimiste."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3819,15 +3819,15 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="OnHumanMimicry" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Sur les imitations humaines des animaux et des plantes}}"/>
+    <part Name="Render" DisplayName="{{W|Sur l’imitation des animaux et des plantes par les humanoïdes}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FromEntropytoHierarchy" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Entropie et hiérarchie}}"/>
+    <part Name="Render" DisplayName="{{W|De l’entropie à la hiérarchie}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FromEntropytoHierarchy2" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Entropie et hiérarchie, 2e édition}}"/>
+    <part Name="Render" DisplayName="{{W|De l’entropie à la hiérarchie, 2e édition}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="DisquisitionOnTheMaladyOfTheMimic" Load="Merge">
@@ -3852,22 +3852,22 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FaunsoftheMeadow" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Faons de la prairie}}"/>
-    <part Name="Description" Short="Ce volume en gros caractères est fait de papier de brinestalk, réduit en pâte et pressé à la main. Sa couverture est protégée par de la résine."/>
+    <part Name="Render" DisplayName="{{W|Faunes de la prairie}}"/>
+    <part Name="Description" Short="Ce volume en gros caractères est fait de papier de tige de saumure, réduit en pâte et pressé à la main. Sa couverture est protégée par de la résine."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MurmursPrayer" Load="Merge">
     <part Name="Render" DisplayName="{{W|Prière des Murmures}}"/>
-    <part Name="Description" Short="Ce volume en gros caractères est fait de papier de brinestalk, réduit en pâte et pressé à la main. Sa couverture est protégée par de la résine."/>
+    <part Name="Description" Short="Ce volume en gros caractères est fait de papier de tige de saumure, réduit en pâte et pressé à la main. Sa couverture est protégée par de la résine."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="InMaqqomYd" Load="Merge">
     <part Name="Render" DisplayName="{{W|À Maqqom Yd}}"/>
-    <part Name="Description" Short="Ce volume en gros caractères est fait de papier de brinestalk, réduit en pâte et pressé à la main. Sa couverture est protégée par de la résine."/>
+    <part Name="Description" Short="Ce volume en gros caractères est fait de papier de tige de saumure, réduit en pâte et pressé à la main. Sa couverture est protégée par de la résine."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="EtaandtheEarthling1" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Eta et le Terrestre, Canto I}}"/>
+    <part Name="Render" DisplayName="{{W|Eta et le Terrien, Canto I}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CouncilAtGammaRock" Load="Merge">
@@ -3876,7 +3876,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ModuloMoonStair" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Modulo Escalier de la Lune et l’arbre de vie}}"/>
+    <part Name="Render" DisplayName="{{W|Modulo l’Escalier de la Lune et l’Arbre de la Vie}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GolemOperatingManual" Load="Merge">
@@ -3891,12 +3891,12 @@
   </object>
   <object Name="HistoryofJoppaVol1" Load="Merge">
     <part Name="Render" DisplayName="{{W|Histoire de Joppa, Vol. 1}}"/>
-    <part Name="Description" Short="Un registre en feuilles volantes de pulpe de brinestalk a été fixé à des baguettes de bois ciré et enroulé."/>
+    <part Name="Description" Short="Un registre en feuilles volantes de pulpe de tige de saumure a été fixé à des baguettes de bois ciré et enroulé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="HistoryofJoppaVol2" Load="Merge">
     <part Name="Render" DisplayName="{{W|Histoire de Joppa, Vol. 2}}"/>
-    <part Name="Description" Short="Un registre en feuilles volantes de pulpe de brinestalk a été fixé à des baguettes de bois ciré et enroulé."/>
+    <part Name="Description" Short="Un registre en feuilles volantes de pulpe de tige de saumure a été fixé à des baguettes de bois ciré et enroulé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="DataDisk" Load="Merge">
@@ -3952,7 +3952,7 @@
   </object>
   <object Name="Torch" Load="Merge">
     <part Name="Render" DisplayName="torche"/>
-    <part Name="Description" Short="Une longueur de brinestalk est enveloppée d’un linge gorgé d’huile."/>
+    <part Name="Description" Short="Une longueur de tige de saumure est enveloppée d’un linge gorgé d’huile."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Glowsphere" Load="Merge">
@@ -4169,9 +4169,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Portable Wall" Load="Merge">
-    <part Name="Render" DisplayName="paroi portable"/>
+    <part Name="Render" DisplayName="mur portable"/>
     <part Name="Description" Short="De minuscules glyphes sont inscrits sur chaque face extérieure de la boîte à main. Si les esprits contrariants s’interrogent encore sur leur sens, la plupart des cultes de linguistes en vue de Qud ont convergé vers une seule interprétation : « Pour le jour où la nature et les architectes vous auront tous deux fait défaut ». Un anneau de tirage en laiton vous sépare de la promesse de ces mots."/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Spiral Borer" Load="Merge">
     <part Name="Render" DisplayName="foreuse à spirale"/>

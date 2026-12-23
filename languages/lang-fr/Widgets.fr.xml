@@ -13,15 +13,15 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="LandmarkJoppaWatervine" Load="Merge">
-    <part Name="ZoneLandmarkGroup" DisplayName="plaque de vigne d’eau" Preposition="par"/>
-    <xtagGrammar gender="f"/>
+    <part Name="ZoneLandmarkGroup" DisplayName="carré de vigne d’eau" Preposition="près de"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="LandmarkJoppaMill" Load="Merge">
-    <part Name="ZoneLandmarkBox" DisplayName="moulin de village" Preposition="par"/>
+    <part Name="ZoneLandmarkBox" DisplayName="moulin de village" Preposition="près de"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CoralPolypSpawner" Load="Merge">
-    <part Name="Render" DisplayName="polypes de corail"/>
+    <part Name="Render" DisplayName="polype de corail"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CoralAndPalladiumSpawner" Load="Merge">
@@ -42,7 +42,7 @@
   </object>
   <object Name="PistonPressElement" Load="Merge">
     <part Name="Render" DisplayName="presse mécanique"/>
-    <part Name="Description" Short="La lumière scintille sur les petites égratignures déchirées dans la surface chromée du tube, d’où le métal a brisé l’os en une soumission râpée."/>
+    <part Name="Description" Short="La lumière luit sur les rayures minuscules arrachées à la surface de chrome du vaste tube, là où le métal fracassa l’os et le râpa jusqu’à la soumission."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="DummyTinkerScreenObject" Load="Merge">

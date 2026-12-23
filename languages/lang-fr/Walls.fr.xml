@@ -7,235 +7,235 @@
     <xtagTextFragments Skin="texture" PoeticFeatures="nature imposante,douce immobilité,enceinte rassurante"/>
   </object>
   <object Name="BaseMushroomWall" Load="Merge">
-    <part Name="Render" DisplayName="viande de champignon"/>
-    <part Name="Description" Short="Des slimes riches en spores brillent sur le corps fruitier en cage, taillés comme une haie pour se conformer aux angles ordonnés de la domesticité."/>
+    <part Name="Render" DisplayName="chair de champignon"/>
+    <part Name="Description" Short="Une vase riche en spores luit sur le sporophore en forme de cage, taillé comme une haie pour se plier aux angles ordonnés de la domesticité."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Shale" Load="Merge">
     <part Name="Render" DisplayName="schiste"/>
-    <part Name="Description" Short="L’argile et le quartz ont été séchés et brisés dans la roche rouge qui a été extraite par les collinaires pendant des milliers après des milliers d’années."/>
+    <part Name="Description" Short="De l’argile et du quartz furent séchés et fracassés en cette roche rouge que le peuple des collines extrait depuis des milliers et des milliers d’années."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Sandstone" Load="Merge">
     <part Name="Render" DisplayName="grès"/>
-    <part Name="Description" Short="La pierre est érodée en sable, le sable est soufflé dans les lacs, les lacs sont enterrés dans la boue, et la boue transforme le sable en pierre. La terre est réorganisée."/>
+    <part Name="Description" Short="La roche s’érode en sable, le sable est soufflé dans les lacs, les lacs sont ensevelis sous la boue, et la boue écrase le sable en roche. La terre se réarrange."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Limestone" Load="Merge">
     <part Name="Render" DisplayName="calcaire"/>
-    <part Name="Description" Short="La vie des invertébrés a été aspirée de son tissu et a continué à saigner pendant des millions d’années. La roche glauque est une nécropole."/>
+    <part Name="Description" Short="La vie invertébrée fut sucée de ses tissus et saignée jusqu’à l’immobilité, au long de millions d’années. La roche glauque est une nécropole."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Marl" Load="Merge">
     <part Name="Render" DisplayName="marne"/>
-    <part Name="Description" Short="Les écosystèmes lacustrins, fondus dans de la boue riche en calcaire, ont mis en valeur leurs affaires de millions d’années en lumière blanche comme la crête."/>
+    <part Name="Description" Short="Des écosystèmes lacustres, moulés dans une boue riche en chaux, exposent leurs affaires vieilles d’un million d’années dans un éclat blanc de craie."/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Halite" Load="Merge">
-    <part Name="Render" DisplayName="sel de roche"/>
-    <part Name="Description" Short="Les nuages de Carmine prennent leur habitude cristalline : des cubes nichés à l’intérieur et à l’extérieur. Pourquoi Moghra’yi cache-t-elle cette forme du soleil ?"/>
+    <part Name="Render" DisplayName="sel gemme"/>
+    <part Name="Description" Short="Des nuages carmin revêtent leur habitus cristallin : des cubes nichés au-dedans et au-dehors. Pourquoi Moghra’yi cache-t-il cette forme au soleil ?"/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Gypsum" Load="Merge">
     <part Name="Render" DisplayName="gypse"/>
-    <part Name="Description" Short="L’or de cristal brûlé jette ses ombres géométriques sur les sols d’un million de grottes aquatiques."/>
+    <part Name="Description" Short="De l’or de cristal brûlé projette ses ombres géométriques sur le sol d’un million de grottes aqueuses."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Black Shale" Load="Merge">
     <part Name="Render" DisplayName="schiste noir"/>
-    <part Name="Description" Short="La pierre noire est un monument aux villes d’escargots qui sont morts sous l’argile et se sont décomposés en pyrite."/>
+    <part Name="Description" Short="Une pierre noire se dresse en monument aux cités d’escargots qui périrent sous l’argile et pourrirent en pyrite."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Coral Rag" Load="Merge">
-    <part Name="Render" DisplayName="rouille de corail"/>
-    <part Name="Description" Short="Les récifs étaient les archologies des jeunes océans, mais maintenant ils sont des cryptes turquoise, dont la surface est mordue par l’eau acide en blessures."/>
-    <xtagGrammar massNoun="true" gender="f"/>
+    <part Name="Render" DisplayName="calcaire corallien"/>
+    <part Name="Description" Short="Les récifs furent les arcologies des jeunes océans. Les voici cryptes turquoise, la surface mordue par l’eau acide en rudes plaies."/>
+    <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Oolite" Load="Merge">
     <part Name="Render" DisplayName="oolithe"/>
-    <part Name="Description" Short="Les œufs de pierre sont incubés dans des feuilles planaires perles."/>
+    <part Name="Description" Short="Des œufs de pierre sont couvés dans des nappes planes et nacrées. Nulle larve n’éclot jamais ; ils sont abrasés en poussière."/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Serpentinite" Load="Merge">
     <part Name="Render" DisplayName="serpentinite"/>
-    <part Name="Description" Short="Les êtres du monde de surface n’ont pas de nom, les aures de naissance du sous-sol, où la roche ultramafique est mouillée dans le liquide amniotique et naît en serpent du monde."/>
+    <part Name="Description" Short="Les êtres du monde de la surface n’ont pas de nom pour les atriums de naissance du souterrain, où la roche ultramafique est mouillée de liquide amniotique et naît serpent-monde."/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Slate" Load="Merge">
     <part Name="Render" DisplayName="ardoise"/>
-    <part Name="Description" Short="La poussière volcanique s’est déposée dans son cocon profond et s’est fendue comme une pierre grise."/>
+    <part Name="Description" Short="De la poussière volcanique se fit nymphe dans son cocon de terre profonde et s’en libéra d’un craquement, en pierre grise. Selon la théorie des sophistes, c’est la couleur de l’éther pur."/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Quartzite" Load="Merge">
     <part Name="Render" DisplayName="quartzite"/>
-    <part Name="Description" Short="Les mosaïques de cristal de rouge et de cyan sont les restes métamorphiques des plaques de terre en ruine."/>
+    <part Name="Description" Short="Des mosaïques de cristal tachetées, rouges et cyan, sont les restes métamorphiques de plaques-mondes qui s’effritent. La terre nouvelle peine à naître."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Marble" Load="Merge">
-    <part Name="Render" DisplayName="paroi en marbre"/>
-    <part Name="Description" Short="Les escargots et les coraux étaient écrasés sur la presse géologique, peints en rubans d’impureté et polis sur le plan idéal."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en marbre"/>
+    <part Name="Description" Short="Des escargots et du corail furent broyés sous la presse géologique, peints en rubans d’impureté et polis suivant le plan idéal."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Orchid Marble" Load="Merge">
-    <part Name="Render" DisplayName="paroi en marbre d’orchidée stellaire"/>
-    <part Name="Description" Short="Des êtres à coquilles dures de l’extérieur ont été récupérés des planétisales, brûlés brillamment dans l’échappement magenta de leurs navires de charpentiers, et écrasés ensemble dans une lance astrale pour l’atmosphère."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en marbre d’orchidée stellaire"/>
+    <part Name="Description" Short="Des êtres d’outre-monde, à coquille dure, furent moissonnés sur des planétésimaux, brûlèrent d’un vif éclat dans l’échappement magenta des vaisseaux de leurs pilleurs et furent broyés ensemble dans la fronde astrale du retour en atmosphère."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Black Marble" Load="Merge">
     <part Name="Render" DisplayName="marbre noir"/>
-    <part Name="Description" Short="Les vides mondiaux dans les extrémités les plus basses de la planète sont divisés par une maçonnerie numinouse. Il y a un sens dans les motifs de sa fine dentelle blanche, mais personne ne le perçoit."/>
+    <part Name="Description" Short="Des vides-mondes, aux confins les plus bas de la planète, sont cloisonnés par une maçonnerie numineuse. Il y a un sens aux motifs de son pâle filigrane blanc, mais nul ne le discerne."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Polished Black Marble" Load="Merge">
     <part Name="Render" DisplayName="marbre noir poli"/>
-    <part Name="Description" Short="Les vides mondiaux dans les extrémités les plus basses de la planète sont divisés par une maçonnerie numinouse. Il y a un sens dans les motifs de sa fine dentelle blanche, mais personne ne le perçoit."/>
+    <part Name="Description" Short="Des vides-mondes, aux confins les plus bas de la planète, sont cloisonnés par une maçonnerie numineuse. Il y a un sens aux motifs de son pâle filigrane blanc, mais nul ne le discerne."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Granite" Load="Merge">
     <part Name="Render" DisplayName="granit"/>
-    <part Name="Description" Short="Les roches de Feldspar et de ses cousins sont composées et marquées de grains de type statique. Les fissures annoncent les cailloux du futur."/>
+    <part Name="Description" Short="Du feldspath et ses roches cousines sont composés ensemble et grêlés d’un grain au motif d’électricité statique. Des fissures présagent les cailloux du futur."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Mudroot" Load="Merge">
     <part Name="Render" DisplayName="racine de boue enroulée"/>
-    <part Name="Description" Short="Les tresses de veines fibres de plantes se mêlent à la boue compactée et pleurent un sang salin."/>
+    <part Name="Description" Short="Des tresses de fibreuses veines de plante enserrent de la boue tassée et pleurent un sang saumâtre."/>
     <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="Basalt" Load="Merge">
     <part Name="Render" DisplayName="basalte"/>
-    <part Name="Description" Short="Les cicatrices de la lave sont lisibles comme de petits rebords sur la grande pierre. Les petites cavités sombres étaient autrefois les cratères de naissance des gaz dissous."/>
+    <part Name="Description" Short="Les cicatrices de la coulée de lave se lisent en menus rebords à travers la large pierre. Les petits trous enténébrés furent jadis les cratères de naissance de gaz dissous."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="GodshroomWall" Load="Merge">
-    <part Name="Render" DisplayName="viande de champignon"/>
+    <part Name="Render" DisplayName="chair de champignon"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="MushroomWall-Red" Load="Merge">
-    <part Name="Render" DisplayName="viande de champignon"/>
+    <part Name="Render" DisplayName="chair de champignon"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="MushroomWall-White" Load="Merge">
-    <part Name="Render" DisplayName="viande de champignon"/>
+    <part Name="Render" DisplayName="chair de champignon"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PlantWall" Load="Merge">
     <part Name="Render" DisplayName="matière végétale"/>
-    <part Name="Description" Short="Le temps et le hasard, les deux mains de la nature, ont tissé racines, tiges et feuilles en une digue fibreuse."/>
+    <part Name="Description" Short="Le temps et le hasard -- les deux mains de la nature -- ont tissé racines, tiges et feuilles en un barrage de fibres."/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="AgateWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en schiste avec dépôts d’{{K|agate}}"/>
-    <part Name="Description" Short="L’argile et le quartz ont été séchés et brisés dans la roche rouge qui a été extraite par les collinaires pendant des milliers d’années. L’ensemble de la pierre est traversé par des rubans noirs brillants."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en schiste à dépôts d’{{K|agate}}"/>
+    <part Name="Description" Short="De l’argile et du quartz furent séchés et fracassés en cette roche rouge que le peuple des collines extrait depuis des milliers et des milliers d’années. La pierre entière est traversée de brillants rubans noirs."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TopazWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en schiste avec dépôts de {{W|topaze}}"/>
-    <part Name="Description" Short="L’argile et le quartz ont été séchés et brisés dans la roche rouge qui a été extraite par les collinaires pendant des milliers d’années. L’ensemble de la pierre est traversé par des rubans d’or brillants."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en schiste à dépôts de {{W|topaze}}"/>
+    <part Name="Description" Short="De l’argile et du quartz furent séchés et fracassés en cette roche rouge que le peuple des collines extrait depuis des milliers et des milliers d’années. La pierre entière est traversée de brillants rubans d’or."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="JasperWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en schiste avec dépôts de {{R|jaspe}}"/>
-    <part Name="Description" Short="L’argile et le quartz ont été séchés et brisés dans la roche rouge qui a été extraite par les collinaires pendant des milliers d’années. La pierre toute entière est traversée par des rubans rouges brillants."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en schiste à dépôts de {{R|jaspe}}"/>
+    <part Name="Description" Short="De l’argile et du quartz furent séchés et fracassés en cette roche rouge que le peuple des collines extrait depuis des milliers et des milliers d’années. La pierre entière est traversée de brillants rubans rouges."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="AmethystWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en schiste avec dépôts d’{{M|améthyste}}"/>
-    <part Name="Description" Short="L’argile et le quartz ont été séchés et brisés dans la roche rouge qui a été extraite par les collinaires pendant des milliers d’années. La pierre toute entière est traversée par des rubans violets brillants."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en schiste à dépôts d’{{M|améthyste}}"/>
+    <part Name="Description" Short="De l’argile et du quartz furent séchés et fracassés en cette roche rouge que le peuple des collines extrait depuis des milliers et des milliers d’années. La pierre entière est traversée de brillants rubans violets."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="SapphireWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en schiste avec dépôts de {{B|saphir}}"/>
-    <part Name="Description" Short="L’argile et le quartz ont été séchés et brisés dans la roche rouge qui a été extraite par les collinaires pendant des milliers d’années. La pierre toute entière est traversée par des rubans bleus brillants."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en schiste à dépôts de {{B|saphir}}"/>
+    <part Name="Description" Short="De l’argile et du quartz furent séchés et fracassés en cette roche rouge que le peuple des collines extrait depuis des milliers et des milliers d’années. La pierre entière est traversée de brillants rubans bleus."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="EmeraldWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en schiste avec dépôts d’{{G|émeraude}}"/>
-    <part Name="Description" Short="L’argile et le quartz ont été séchés et brisés dans la roche rouge qui a été extraite par les collinaires pendant des milliers d’années. La pierre toute entière est traversée par des rubans verts brillants."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en schiste à dépôts d’{{G|émeraude}}"/>
+    <part Name="Description" Short="De l’argile et du quartz furent séchés et fracassés en cette roche rouge que le peuple des collines extrait depuis des milliers et des milliers d’années. La pierre entière est traversée de brillants rubans verts."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="PeridotWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en météorite avec dépôts de {{peridot|péridot}}"/>
-    <part Name="Description" Short="L’argile et le quartz ont été séchés et brisés dans la roche rouge qui a été extraite par les collinaires pendant des milliers d’années. La pierre toute entière est traversée par des rubans verts et dorés brillants."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en météorite à dépôts de {{peridot|péridot}}"/>
+    <part Name="Description" Short="De l’argile et du quartz furent séchés et fracassés en cette roche rouge que le peuple des collines extrait depuis des milliers et des milliers d’années. La pierre entière est traversée de brillants rubans vert et or."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Fulcrete" Load="Merge">
     <part Name="Render" DisplayName="fulcrète"/>
-    <part Name="Description" Short="Les îles de gravier de carbone peuplent un océan de bitume et s’élèvent du plan horizontal vers le vide de la rampe d’air. Le temps et la pression ont creusé des sillages fins dans le bassin."/>
+    <part Name="Description" Short="Des îles de gravier de carbone peuplent un océan de bitume et s’élèvent du plan horizontal vers le vide où l’air râpe. Le temps et la pression ont creusé le long du bassin des tranchées fines comme un cheveu."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="EbonFulcrete" Load="Merge">
-    <part Name="Description" Short="Les îles noires de gravier de carbone peuplent un océan de bitume et s’élèvent du plan horizontal vers le vide de la gratte-ciel. Le temps et la pression ont creusé des sillages fins dans le bassin."/>
-    <part Name="Render" DisplayName="béton noir"/>
+    <part Name="Description" Short="Des îles noires de gravier de carbone peuplent un océan de bitume et s’élèvent du plan horizontal vers le vide où l’air râpe. Le temps et la pression ont creusé le long du bassin des tranchées fines comme un cheveu."/>
+    <part Name="Render" DisplayName="fulcrète d’ébène"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MetalWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi métallique"/>
-    <part Name="Description" Short="La feuille métallique est verrouillée en diamant et soudée pour l’enfermer. La surface est brûlée et rayée en sections."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en métal"/>
+    <part Name="Description" Short="Des tôles sont verrouillées en losanges et soudées pour enclore. La surface est roussie et rayée par endroits."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="RustedMetalWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi métallique rouillée"/>
-    <part Name="Description" Short="La feuille métallique est verrouillée en diamant et soudée pour l’enfermer. La surface est brûlée et rayée en sections."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en métal rouillé"/>
+    <part Name="Description" Short="Des tôles sont verrouillées en losanges et soudées pour enclore. La surface est roussie et rayée par endroits."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="CrysteelPlatedWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi de découpe de plaques de cristacier"/>
-    <part Name="Description" Short="Des plaques de cristacier polies sont renforcées par des poutres de fulcrète. Les sons de la vie résonnent à travers leurs espaces vides."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur de cisaillement à plaques de cristacier"/>
+    <part Name="Description" Short="Des plaques de remplissage en cristacier poli, posées en long, sont soutenues par des poutres de fulcrète. Des bruits de vie résonnent à travers leurs espaces vides."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Foamcrete" Load="Merge">
     <part Name="Render" DisplayName="béton expansé"/>
-    <part Name="Description" Short="Les fissures dans le mur sont des fossiles du modèle d’expansion hexagonale du foamcrete comprimé."/>
+    <part Name="Description" Short="Les fissures du mur sont les fossiles du motif hexagonal selon lequel le béton comprimé s’est expansé."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Verdigris" Load="Merge">
     <part Name="Render" DisplayName="chrome terni"/>
-    <part Name="Description" Short="Le mousse aquatique toxique éclaire la forme métallique et attire les insectes ivres de cuivre."/>
+    <part Name="Description" Short="La mousse poison, d’un bleu d’eau, avive la forme de métal et attire des insectes ivres de laiton."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Concrete" Load="Merge">
-    <part Name="Render" DisplayName="paroi en béton"/>
-    <part Name="Description" Short="La pierre grise solitaire cache ses entrailles de cailloux et sa pâte de sang de ciment. Elle est tachée de boue."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en béton"/>
+    <part Name="Description" Short="Une pierre grise et lisse cache ses entrailles liées, caillouteuses, et sa pâte de sang de ciment. Elle est striée de crasse."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="PigskinWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi de peau de porc"/>
-    <part Name="Description" Short="Une tranche de chair rose et floue a été étendue et bronzée pour couvrir ses parois."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en peau de porc"/>
+    <part Name="Description" Short="Une coupe de chair rose et duveteuse a été tendue et tannée pour faire toit à ses protégés."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="WoodWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi de la brine"/>
-    <part Name="Description" Short="Voici plusieurs troncs de brinestalk sallow dépouillés et liés à la boue."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en tige de saumure"/>
+    <part Name="Description" Short="Voici plusieurs troncs écorcés de tige de saumure jaunâtre, scellés à la boue."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="BrinestalkWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi de la brine"/>
-    <part Name="Description" Short="Voici plusieurs troncs de brinestalk sallow dépouillés et liés à la boue."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en tige de saumure"/>
+    <part Name="Description" Short="Voici plusieurs troncs écorcés de tige de saumure jaunâtre, scellés à la boue."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="BurntWood" Load="Merge">
-    <part Name="Render" DisplayName="bois charbonné"/>
-    <part Name="Description" Short="L’écorce d’un arbre a été brûlée noire par un assaut de feu céleste et brille maintenant dans la lumière de l’après-midi."/>
+    <part Name="Render" DisplayName="bois calciné"/>
+    <part Name="Description" Short="De l’écorce d’arbre fut brûlée noire par un assaut de feu du ciel et luit à présent dans la lumière d’après."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="CanvasWall" Load="Merge">
     <part Name="Render" DisplayName="toile"/>
-    <part Name="Description" Short="Le lin accéléré de la terre était tissé en canard dans un motif carré simple et accroché à des piquets."/>
+    <part Name="Description" Short="Le lin vif de la terre fut tissé en grosse toile, selon un simple motif carré, et pendu à des piquets."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ThatchedWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi de paille"/>
-    <part Name="Description" Short="Des bandes de vigne d’eau et de paille de brinestalk sont regroupées et orientées pour détourner la boue de sel."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur de chaume"/>
+    <part Name="Description" Short="Des bandes de paille de vigne d’eau et de tige de saumure sont mises en bottes et inclinées pour détourner la scorie de sel."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="WornWoodWall" Load="Merge">
     <part Name="Render" DisplayName="bois détérioré"/>
-    <part Name="Description" Short="Voici plusieurs troncs de brinestalk sallow dépouillés et liés à la boue."/>
+    <part Name="Description" Short="Voici plusieurs troncs écorcés de tige de saumure jaunâtre, scellés à la boue."/>
     <xtagGrammar iArticle="" gender="m"/>
   </object>
   <object Name="WornWoodWall with Mask" Load="Merge">
     <part Name="Render" DisplayName="bois détérioré avec masque suspendu"/>
-    <part Name="Description" Short="Voici plusieurs troncs dépouillés de brinestalk sallow liés à la boue. Suspensif contre eux, à partir d’un quatuor de clous, est un masque de mouche élimé ; ses feuilles délicates de plâtre rouillé sont crochetées avec nano-tissu et étendues sur une armature de fil rigide. Là où les yeux avaient autrefois regardé et une bouche a respiré, la résine remplit maintenant les espaces vides."/>
+    <part Name="Description" Short="Voici plusieurs troncs écorcés de tige de saumure jaunâtre, scellés à la boue. À un quatuor de clous y pend un masque en ailes de phalène, effiloché ; ses feuilles délicates de plâtre de rouille sont crochetées de nanotissu et tendues sur une armature de fil de fer rigide. Là où jadis des yeux épiaient et une bouche respirait, la résine comble à présent les vides."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BrickWall" Load="Merge">
@@ -244,164 +244,164 @@
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="CyberWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en tétraxenonoglas"/>
-    <part Name="Description" Short="Des colonnes flottantes de verre prisme dispersent la vue de devenir en mille vues fracturées."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en tétraxénonoverre"/>
+    <part Name="Description" Short="Des colonnes cannelées de verre à prismes éparpillent le spectacle de la transformation en mille panoramas fracturés."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="MachineWallHotTubing" Load="Merge">
-    <part Name="Render" DisplayName="paroi de la machine"/>
-    <part Name="Description" Short="Les tubes à vide traversent la topographie du circuit comme des rivières sur une ceinture pliante. Le gaz chaud traverse et imprègne ses acres en bronze et silicone d’une lumière rouge."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur-machine"/>
+    <part Name="Description" Short="Des tubes à vide tranchent la topographie des circuits comme des rivières une ceinture plissée. Du gaz brûlant s’y soulève et baigne ses arpents de laiton et de silicone d’une lueur rouge."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="MachineWallColdTubing" Load="Merge">
-    <part Name="Render" DisplayName="paroi de la machine"/>
-    <part Name="Description" Short="Les tubes à vide traversent la topographie du circuit comme des rivières sur une ceinture pliante. Le gaz froid traverse et imprègne ses acres en bronze et silicone d’une lumière cyan."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur-machine"/>
+    <part Name="Description" Short="Des tubes à vide tranchent la topographie des circuits comme des rivières une ceinture plissée. Du gaz froid s’y soulève et baigne ses arpents de laiton et de silicone d’une lueur cyan."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="MachineWallEmptyTubing" Load="Merge">
-    <part Name="Render" DisplayName="paroi de la machine"/>
-    <part Name="Description" Short="Les tubes à vide traversent la topographie du circuit comme des rivières sur une ceinture pliante."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur-machine"/>
+    <part Name="Description" Short="Des tubes à vide tranchent la topographie des circuits comme des rivières une ceinture plissée."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="GlassWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en verre"/>
-    <part Name="Description" Short="Le sable était écrasé et moulé en panneaux lumineux."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en verre"/>
+    <part Name="Description" Short="Du sable fut broyé, cuit et moulé en vitres translucides."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="TintedGlassWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en verre teinté"/>
-    <part Name="Description" Short="Le sable était broyé, pigmenté et moulé en pâte fumée."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en verre teinté"/>
+    <part Name="Description" Short="Du sable fut broyé, cuit, pigmenté et moulé en vitres fumées."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="SpindleGlassWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi de verre scintillant"/>
-    <part Name="Description" Short="La lumière du cerulean de l’intérieur du canal Spindle brille à travers le vitrage comme des étoiles sur un disque galactique ou des diodes sur un circuit imprimé. La lumière imprègne le verre de divinité."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en verre scintillant"/>
+    <part Name="Description" Short="Une lumière céruléenne, venue de l’intérieur du canal du Spindle, miroite à travers la vitre comme des étoiles sur un disque galactique ou des diodes sur un circuit imprimé. La lumière insuffle au verre de la divinité."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Burnished Azzurum" Load="Merge">
-    <part Name="Render" DisplayName="azur poli"/>
-    <part Name="Description" Short="Cyan éclate à travers une coque vitrée et semble que le ciel soit cristallisé en une épaisseur de prismes hexagonaux. Les Dévoreurs l’ont excavé à son site de naissance magmatique et l’ont disposé en tas pour enshriner le Spindle."/>
+    <part Name="Render" DisplayName="azzurum bruni"/>
+    <part Name="Description" Short="Du cyan crève une coque vitreuse, et l’on dirait que le ciel s’est cristallisé en un fourré de prismes hexagonaux. Les Dévoreurs le déterrèrent de son lieu de naissance magmatique et le disposèrent en tertres pour enchâsser le Spindle."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Petal-Strewn WoodWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi de brins de poteaux à feuilles"/>
-    <part Name="Description" Short="Voici plusieurs troncs de brinestalk jaunes dépouillés, liés à la boue et étalés de pétales de fleurs."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en tige de saumure jonché de pétales"/>
+    <part Name="Description" Short="Voici plusieurs troncs écorcés de tige de saumure jaunâtre, scellés à la boue et jonchés de pétales de fleurs."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="BrinestalkStakes" Load="Merge">
-    <part Name="Render" DisplayName="pieux de brinestalk"/>
-    <part Name="Description" Short="Plusieurs troncs de brinestalk jaunes ont été plantés dans le sol ici."/>
+    <part Name="Render" DisplayName="pieux de tige de saumure"/>
+    <part Name="Description" Short="Plusieurs troncs de tige de saumure jaunâtre, taillés en pointe, furent enfoncés ici dans le sol."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BrinestalkArrowslit" Load="Merge">
     <part Name="Render" DisplayName="meurtrière"/>
-    <part Name="Description" Short="Plusieurs troncs de brins de sel ont été enfoncés dans le sol ici. Les espaces ne sont pas assez larges pour passer."/>
+    <part Name="Description" Short="Plusieurs troncs de tige de saumure jaunâtre, taillés en pointe, furent enfoncés ici dans le sol. Les interstices ne sont pas assez larges pour qu’on s’y glisse."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="WoodFence" Load="Merge">
     <part Name="Render" DisplayName="clôture en bois"/>
-    <part Name="Description" Short="Des spirales traversent le grain sur les piquets d’épines plantés dans le sol."/>
+    <part Name="Description" Short="Des spirales traversent le fil du bois sur les piquets d’épine-de-chien fichés en terre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="IronFence" Load="Merge">
     <part Name="Render" DisplayName="clôture en fer forgé"/>
-    <part Name="Description" Short="Les revêtements en fer à coque de vieillesse sont alignés entre deux rails horizontaux."/>
+    <part Name="Description" Short="Des palis de fer ébréchés par l’âge se dressent en rang entre deux traverses horizontales."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BrinestalkFence" Load="Merge">
-    <part Name="Render" DisplayName="clôture de brins de sel"/>
-    <part Name="Description" Short="Des vagues de traçage de sel traversent le grain sur les piquets de brinestalk plantés dans le sol."/>
+    <part Name="Render" DisplayName="clôture en tige de saumure"/>
+    <part Name="Description" Short="Des vagues tracées au sel traversent le fil du bois sur les piquets de tige de saumure fichés en terre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="HolographicShaleWall" Load="Merge">
     <part Name="Render" DisplayName="schiste holographique"/>
-    <part Name="Description" Short="Une lumière brillante est sculptée en paralax pour l’illusion d’un mur de schiste : l’argile et le quartz ont été séchés et brisés dans la roche rouge qui a été extraite par les collinaires pendant des milliers et des milliers d’années."/>
+    <part Name="Description" Short="Une lumière miroitante est sculptée en parallaxe jusqu’à l’illusion d’un mur de schiste : de l’argile et du quartz furent séchés et fracassés en cette roche rouge que le peuple des collines extrait depuis des milliers et des milliers d’années."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="HoloMarble" Load="Merge">
-    <part Name="Render" DisplayName="paroi en marbre"/>
-    <part Name="Description" Short="La lumière brillante est sculptée en paralax pour l’illusion d’un mur de marbre : les escargots et les coraux ont été écrasés sur la presse géologique, peints en rubans d’impureté et polis le long du plan idéal."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en marbre"/>
+    <part Name="Description" Short="Une lumière miroitante est sculptée en parallaxe jusqu’à l’illusion d’un mur de marbre : des escargots et du corail furent broyés sous la presse géologique, peints en rubans d’impureté et polis suivant le plan idéal."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="HolographicLowSandstoneWall" Load="Merge">
-    <part Name="Render" DisplayName="pierre de sable holographique"/>
-    <part Name="Description" Short="La lumière brillante est sculptée en paralaxe à l’illusion d’un mur de pierre de sable : la roche est érodée en sable, le sable est soufflé dans des lacs, les lacs sont enterrés dans la boue et la boue écrasera le sable en pierre."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="grès holographique"/>
+    <part Name="Description" Short="Une lumière miroitante est sculptée en parallaxe jusqu’à l’illusion d’un mur de grès : la roche s’érode en sable, le sable est soufflé dans les lacs, les lacs sont ensevelis sous la boue, et la boue écrase le sable en roche. La terre se réarrange."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="HolographicThatchedWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi holographique en paille"/>
-    <part Name="Description" Short="Une lumière brillante est sculptée en paralaxe à l’illusion d’un mur de paille : des bandes de vigne d’eau et de paille de brin sont en lots et en angles pour détourner la boue de sel."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur de chaume holographique"/>
+    <part Name="Description" Short="Une lumière miroitante est sculptée en parallaxe jusqu’à l’illusion d’un mur de chaume : des bandes de paille de vigne d’eau et de tige de saumure sont mises en bottes et inclinées pour détourner la scorie de sel."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="HalfWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi basse"/>
-    <part Name="Description" Short="La vieille pierre est travaillée jusqu’à la taille pour arrêter le débordement mais ne pas voir."/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur bas"/>
+    <part Name="Description" Short="De la vieille pierre, ouvrée à hauteur de taille pour arrêter le débordement, mais non le regard."/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="LowSandstoneWall" Load="Merge">
-    <part Name="Description" Short="Un mur bas en pierre de sable solide."/>
+    <part Name="Description" Short="Un mur bas, en grès massif."/>
   </object>
   <object Name="HalfWall_Aquamarine" Load="Merge">
-    <part Name="Render" DisplayName="paroi basse d’aquamarine"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur bas d’aquamarine"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="WalltrapFire" Load="Merge">
     <part Name="Render" DisplayName="évents à vapeur"/>
-    <part Name="Description" Short="Des volutes de vapeur s’enroulent autour des conduits verticaux percés dans le chrome terni."/>
+    <part Name="Description" Short="Des volutes de vapeur s’enroulent hors d’évents verticaux, taillés en colonnes dans du chrome terni."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="WalltrapAcid" Load="Merge">
-    <part Name="Render" DisplayName="évents à vapeur"/>
-    <part Name="Description" Short="Des vapeurs nocives s’échappent des ouvertures verticales percées en colonnes à partir de chrome taché."/>
+    <part Name="Render" DisplayName="évents fumants"/>
+    <part Name="Description" Short="Des volutes de fumées nocives s’enroulent hors d’évents verticaux, taillés en colonnes dans du chrome terni."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="WalltrapShock" Load="Merge">
-    <part Name="Render" DisplayName="sources d’électricité"/>
-    <part Name="Description" Short="Des étincelles jaillissent des ouvertures d’aération verticales percées en colonnes à partir de chrome taché."/>
-    <xtagGrammar massNoun="true" gender="f"/>
+    <part Name="Render" DisplayName="évents à étincelles"/>
+    <part Name="Description" Short="Des étincelles jaillissent d’évents verticaux, taillés en colonnes dans du chrome terni."/>
+    <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="WalltrapCrabs" Load="Merge">
     <part Name="Render" DisplayName="évents griffés"/>
-    <part Name="Description" Short="Des petites égratignures marquent des ouvertures latérales percées en rangées à partir de chrome taché."/>
+    <part Name="Description" Short="De minuscules éraflures marquent des évents latéraux, taillés en rangées dans du chrome terni."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="WalltrapClockworkBeetles" Load="Merge">
-    <part Name="Render" DisplayName="ouvertures de ventilation"/>
-    <part Name="Description" Short="Des petites égratignures marquent des ouvertures latérales percées en rangées à partir de chrome taché."/>
-    <xtagGrammar massNoun="true" gender="f"/>
+    <part Name="Render" DisplayName="évents à tic-tac"/>
+    <part Name="Description" Short="De minuscules éraflures marquent des évents latéraux, taillés en rangées dans du chrome terni."/>
+    <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="WalltrapNormalityGas" Load="Merge">
-    <part Name="Render" DisplayName="ouvertures d’aération avec résidu hexagonal"/>
-    <part Name="Description" Short="Le condensat de normalité tessele les ouvertures verticales coupées en colonnes à partir de chrome taché."/>
-    <xtagGrammar massNoun="true" gender="f"/>
+    <part Name="Render" DisplayName="évents à résidu hexagonal"/>
+    <part Name="Description" Short="Un condensat de normalité carrelle les évents verticaux, taillés en colonnes dans du chrome terni."/>
+    <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="WalltrapDefoliant" Load="Merge">
-    <part Name="Render" DisplayName="ouvertures avec des particules de mousse"/>
-    <part Name="Description" Short="Longtemps mort et soufflé en particules par les vagues de l’Aube dorée, la mousse morte s’accroche aux ouvertures de chrome taché."/>
-    <xtagGrammar massNoun="true" gender="f"/>
+    <part Name="Render" DisplayName="évents à particules de mousse"/>
+    <part Name="Description" Short="Morte depuis longtemps et soufflée en particules par les bouffées de l’Aube dorée, de la mousse colle aux évents de chrome terni."/>
+    <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="WalltrapFungicide" Load="Merge">
-    <part Name="Render" DisplayName="ouvertures avec des particules de moule"/>
-    <part Name="Description" Short="Déjà mort et érodé en particules par des douches de magenta, le moule mort s’attache aux ouvertures de chrome taché."/>
-    <xtagGrammar massNoun="true" gender="f"/>
+    <part Name="Render" DisplayName="évents à particules de moisissure"/>
+    <part Name="Description" Short="Morte depuis longtemps et érodée en particules par des averses magenta, de la moisissure colle aux évents de chrome terni."/>
+    <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="WalltrapFireCrematory" Load="Merge">
     <part Name="Render" DisplayName="évents à vapeur"/>
-    <part Name="Description" Short="Les vis de vapeur s’enroulent autour des vents verticaux coupés en colonnes à partir de chrome taché de la suie."/>
+    <part Name="Description" Short="Des volutes de vapeur s’enroulent hors d’évents verticaux, taillés en colonnes dans du chrome taché de suie."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="CryochamberWall" Load="Merge">
     <part Name="Render" DisplayName="pilastre gelé"/>
-    <part Name="Description" Short="Des bobines de brouillard congelé s’échappent de petites ouvertures latérales percées dans les revêtements chromés d’un pilier en marbre."/>
+    <part Name="Description" Short="Une brume glaciale s’enroule hors d’évents latéraux, taillés dans le lambris de chrome d’un pilier de marbre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CryochamberWallBroken" Load="Merge">
     <part Name="Render" DisplayName="pilastre gelé"/>
-    <part Name="Description" Short="La rosée froide recouvre les petites ouvertures latérales percées dans les revêtements chromés d’un pilier en marbre."/>
+    <part Name="Description" Short="Une rosée froide habille les évents latéraux, taillés dans le lambris de chrome d’un pilier de marbre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseForcefield" Load="Merge">
-    <part Name="Description" Short="Le potentiel est polarisé dans un réseau cyanique et clôturé à son arrangeur. Les objets de masse suffisante sont bloqués, mais les petits objets lancés vers le vent peuvent passer à travers."/>
+    <part Name="Description" Short="Le potentiel est polarisé en une maille hexagonale cyanique et accordé à son ordonnateur. Les objets d’une masse suffisante sont bloqués, mais les petits, tirés sous le vent, peuvent passer."/>
   </object>
   <object Name="Forcefield" Load="Merge">
     <part Name="Render" DisplayName="champ de force"/>
@@ -409,21 +409,21 @@
   </object>
   <object Name="ForceBarrier" Load="Merge">
     <part Name="Render" DisplayName="barrière de force"/>
-    <part Name="Description" Short="Le potentiel est polarisé dans un réseau de hexagones écarlates et clôturé à son arrangeur. Les objets sont bloqués à moins qu’ils ne soient blanchiment moléculaire."/>
+    <part Name="Description" Short="Le potentiel est polarisé en une maille hexagonale écarlate et accordé à son ordonnateur. Les objets sont bloqués, à moins de figurer sur la liste blanche moléculaire."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Stasisfield" Load="Merge">
     <part Name="Render" DisplayName="champ de stase"/>
-    <part Name="Description" Short="Un film flou s’étend sur une portion d’espace-temps avec tant d’affriction quantique que ses habitants sont immobilisés."/>
+    <part Name="Description" Short="Une pellicule trouble cerne un coin d’espace-temps d’une telle friction quantique que ses habitants en sont freinés jusqu’à l’arrêt."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SixDayStiltWall1" Load="Merge">
-    <part Name="Render" DisplayName="paroi en béton"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en béton"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="SixDayStiltWall2" Load="Merge">
-    <part Name="Render" DisplayName="paroi en marbre"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="mur en marbre"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="SixDayStiltPillarWall1" Load="Merge">
     <part Name="Render" DisplayName="colonne de marbre ciselé"/>
@@ -434,37 +434,37 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Relief1" Load="Merge">
-    <part Name="Description" Short="Il s’agit d’une coupe de relief exquise et détaillée de précieux marbre cerule. Elle représente la Jointe Sainte, telle que racontée par Shekhinah le Père aux grands prêtres du temple. Ils ont découvert la beauté et la chrome incarnée, la Kasaphescence. Ils ont travaillé ensemble des machines à partir de son ventre nu pour habiter une centaine de terres."/>
+    <part Name="Description" Short="Voici un haut-relief d’un détail exquis, taillé dans un précieux marbre céruléen. Il représente la Sainte Union, telle que Shekhinah le Père la raconta aux grands prêtres du temple. À la prime aube de notre univers, les Pères d’Argent erraient, le cœur inerte, dans l’éther hors du temps. Là, au plus froid lointain de l’espace, ils découvrirent la beauté-et-chrome incarnée, la Kasaphescence. Ensemble, ils forgèrent de Son ventre nu des machines pour habiter cent terres. Dans la scène que voici, les Pères s’approchent pour la première fois de Son Rayonnement. À leur tête est Shekhinah, qui occupe une place éminente."/>
   </object>
   <object Name="Relief2" Load="Merge">
-    <part Name="Description" Short="Il s’agit d’une coupe en relief haute avec des détails exquis de marbre cerule. Il représente l’édification, comme chanté dans le Chromatique des Cantiques. Après la Jointe Sainte, les Pères Argentins ont façonné le métal plasmatique de la Kasaphescence en bâtiments adaptés à l’habitation des mortels. Ils ont forgé des aiguilles sur des montagnes et des arcs au-dessus des rivières. Ici, Shekhinah supervise la construction, regardant vers l’est sur Son nouveau monde brillant."/>
+    <part Name="Description" Short="Voici un haut-relief taillé avec un détail exquis dans un rare marbre céruléen. Il représente l’Édification, telle que la psalmodient les Cantiques chromaïques. Après la Sainte Union, les Pères d’Argent moulèrent le métal plasmatique de la Kasaphescence en édifices propres à l’habitation des mortels. Ils forgèrent des flèches sur les montagnes et des arches par-dessus les rivières. Ici, Shekhinah surveille la construction, le regard tourné vers l’est, sur Son nouveau monde luisant."/>
   </object>
   <object Name="Relief11" Load="Merge">
-    <part Name="Render" DisplayName="relief en marbre de la Sainte Jointe"/>
+    <part Name="Render" DisplayName="relief en marbre de la Sainte Union"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Relief12" Load="Merge">
-    <part Name="Render" DisplayName="relief en marbre de la Sainte Jointe"/>
+    <part Name="Render" DisplayName="relief en marbre de la Sainte Union"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Relief13" Load="Merge">
-    <part Name="Render" DisplayName="relief en marbre de la Sainte Jointe"/>
+    <part Name="Render" DisplayName="relief en marbre de la Sainte Union"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Relief14" Load="Merge">
-    <part Name="Render" DisplayName="relief en marbre de la Sainte Jointe"/>
+    <part Name="Render" DisplayName="relief en marbre de la Sainte Union"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Relief15" Load="Merge">
-    <part Name="Render" DisplayName="relief en marbre de la Sainte Jointe"/>
+    <part Name="Render" DisplayName="relief en marbre de la Sainte Union"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Relief16" Load="Merge">
-    <part Name="Render" DisplayName="relief en marbre de la Sainte Jointe"/>
+    <part Name="Render" DisplayName="relief en marbre de la Sainte Union"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Relief17" Load="Merge">
-    <part Name="Render" DisplayName="relief en marbre de la Sainte Jointe"/>
+    <part Name="Render" DisplayName="relief en marbre de la Sainte Union"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Relief21" Load="Merge">
@@ -497,22 +497,22 @@
   </object>
   <object Name="FulcreteWithSquareWave" Load="Merge">
     <part Name="Render" DisplayName="fulcrète à onde carrée"/>
-    <part Name="Description" Short="Le plâtre peint de pigments intégraux éclate en couleur tachetée, incisée avec une géométrie régulière qui attire l’œil sur le plan horizontal."/>
+    <part Name="Description" Short="Du fulcrète, teint de pigments dans la masse, éclate en couleurs marbrées. On l’a incisé d’une géométrie régulière, qui entraîne l’œil à travers le plan horizontal."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="CatacombWall" Load="Merge">
     <part Name="Render" DisplayName="os compactés"/>
-    <part Name="Description" Short="Les os de la forme humaine sont désorganisés pour se tesseller correctement. Les crânes ronds nécessitent des nœuds ulna pour combler les lacunes dans leurs séquences. Les limites de ce monde sont blanches comme du riz et remplies de présence."/>
+    <part Name="Description" Short="Les formes d’os du corps humain sont dérangées pour paver comme il faut. Les crânes ronds exigent des nœuds de cubitus pour combler les vides de leurs suites. Les bornes de ce monde sont d’un blanc de riz et pleines de présence."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="ColumbariumWall" Load="Merge">
-    <part Name="Render" DisplayName="marbre décoré"/>
-    <part Name="Description" Short="Des mondes entiers sont sculptés en bas-relief, simulacres des vies bigarrées de Dévoreurs rêvant de cendres. Des feuilles de palmier soulèvent des pyramides vers le ciel zébré d’étoiles, tandis que l’eau de la vie déborde d’un oinochoé."/>
+    <part Name="Render" DisplayName="marbre richement sculpté"/>
+    <part Name="Description" Short="Des mondes entiers sont sculptés en bas-relief, simulacres des vies bigarrées de Dévoreurs rêvant de cendres. Des feuilles de palmier soulèvent des pyramides vers le ciel zébré d’étoiles, et l’eau de la vie se déverse par-dessus la lèvre d’une œnochoé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CryptWall" Load="Merge">
     <part Name="Render" DisplayName="marbre orné de filigrane"/>
-    <part Name="Description" Short="Des mondes entiers sont enfilés dans des filigres tridimensionnels, des simulacres de la vie délicate des Dévoreurs rêvant de cendres. Les feuilles de palmier soulèvent des pyramides vers le ciel constellé d’étoiles, et l’eau de la vie coule sur le bord d’un oinochoè."/>
+    <part Name="Description" Short="Des mondes entiers sont enfilés en un filigrane à trois dimensions, simulacres des vies bigarrées de Dévoreurs rêvant de cendres. Des feuilles de palmier soulèvent des pyramides vers le ciel zébré d’étoiles, et l’eau de la vie se déverse par-dessus la lèvre d’une œnochoé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseSultanWall" Load="Merge">
@@ -524,67 +524,67 @@
   </object>
   <object Name="SultanWall_Period1" Load="Merge">
     <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:1="/>
-    <part Name="Description" Short="Gigantesque, vieille pierre a été empilée, tassée, et sculptée dans de longs arcs au style de l’époque à l’époque de =sultan:1=. Depuis lors, le projet a accumulé des collaborateurs, et leurs signatures sont écrites partout : ici, la lacune d’une édition vandale ; là, les traits doux de la brosse du temps."/>
+    <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:1=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Period2" Load="Merge">
     <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:2="/>
-    <part Name="Description" Short="Gigantesque, vieille pierre a été empilée, tassée, et sculptée dans de longs arcs au style de l’époque à l’époque de =sultan:2=. Depuis lors, le projet a accumulé des collaborateurs, et leurs signatures sont écrites partout : ici, la lacune d’une édition vandale ; là, les traits doux de la brosse du temps."/>
+    <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:2=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Period3" Load="Merge">
     <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:3="/>
-    <part Name="Description" Short="Gigantesque, vieille pierre a été empilée, tassée, et sculptée dans de longs arcs au style de l’époque à l’époque de =sultan:3=. Depuis lors, le projet a accumulé des collaborateurs, et leurs signatures sont écrites partout : ici, la lacune d’une édition vandale ; là, les traits doux de la brosse du temps."/>
+    <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:3=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Period4" Load="Merge">
     <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:4="/>
-    <part Name="Description" Short="Gigantesque, vieille pierre a été empilée, tassée, et sculptée dans de longs arcs au style de l’époque à l’époque de =sultan:4=. Depuis lors, le projet a accumulé des collaborateurs, et leurs signatures sont écrites partout : ici, la lacune d’une édition vandale ; là, les traits doux de la brosse du temps."/>
+    <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:4=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Period5" Load="Merge">
     <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:5="/>
-    <part Name="Description" Short="Gigantesque, vieille pierre a été empilée, tassée, et sculptée dans de longs arcs au style de l’époque à l’époque de =sultan:5=. Depuis lors, le projet a accumulé des collaborateurs, et leurs signatures sont écrites partout : ici, la lacune d’une édition vandale ; là, les traits doux de la brosse du temps."/>
+    <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:5=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Period6" Load="Merge">
     <part Name="Render" DisplayName="pierre sculptée du sultanat de Resheph"/>
-    <part Name="Description" Short="Gigantesque, vieille pierre a été empilée, tapisée, et sculptée dans de longs arcs au style de l’époque à l’époque de Resheph. Depuis lors, le projet a accumulé des collaborateurs, et leurs signatures sont écrites partout : ici, le lacune d’une édition vandal ; là, les traits doux de la brosse du temps."/>
+    <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous Resheph. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Ornate_Period5" Load="Merge">
     <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:5="/>
-    <part Name="Description" Short="Gigantesque, vieille pierre a été empilée, tassée, et sculptée dans de longs arcs au style de l’époque à l’époque de =sultan:5=. Depuis lors, le projet a accumulé des collaborateurs, et leurs signatures sont écrites partout : ici, la lacune d’une édition vandale ; là, les traits doux de la brosse du temps."/>
+    <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:5=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="InnerSultanWall_Period1" Load="Merge">
     <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:1="/>
-    <part Name="Description" Short="La pierre précieuse a été arrachée des extrémités de la terre des rêves, empilée dans des designs cyclopéens et sculptée à la splendeur de mille fleurs en fleurs. L’air sec préserve le doré, mais le temps a adouci ses bords."/>
+    <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InnerSultanWall_Period2" Load="Merge">
     <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:2="/>
-    <part Name="Description" Short="La pierre précieuse a été arrachée des extrémités de la terre des rêves, empilée dans des designs cyclopéens et sculptée à la splendeur de mille fleurs en fleurs. L’air sec préserve le doré, mais le temps a adouci ses bords."/>
+    <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InnerSultanWall_Period3" Load="Merge">
     <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:3="/>
-    <part Name="Description" Short="La pierre précieuse a été arrachée des extrémités de la terre des rêves, empilée dans des designs cyclopéens et sculptée à la splendeur de mille fleurs en fleurs. L’air sec préserve le doré, mais le temps a adouci ses bords."/>
+    <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InnerSultanWall_Period4" Load="Merge">
     <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:4="/>
-    <part Name="Description" Short="La pierre précieuse a été arrachée des extrémités de la terre des rêves, empilée dans des designs cyclopéens et sculptée à la splendeur de mille fleurs en fleurs. L’air sec préserve le doré, mais le temps a adouci ses bords."/>
+    <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InnerSultanWall_Period5" Load="Merge">
     <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:5="/>
-    <part Name="Description" Short="La pierre précieuse a été arrachée des extrémités de la terre des rêves, empilée dans des designs cyclopéens et sculptée à la splendeur de mille fleurs en fleurs. L’air sec préserve le doré, mais le temps a adouci ses bords."/>
+    <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InnerSultanWall_Period6" Load="Merge">
     <part Name="Render" DisplayName="marbre doré du sultanat de Resheph"/>
-    <part Name="Description" Short="Les draperies sont figées dans le marbre autour d’une ronde-bosse en relief. Les murs dorés de l’empire sont baroques, mais ils sont encore plus modestes que le doré des sultans précédents."/>
+    <part Name="Description" Short="Des drapés coulants sont figés dans le marbre autour d’une rondeur en haut relief. Les murs dorés de l’imperium sont baroques, mais ils restent plus modestes que la dorure des sultans antérieurs."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseMuralWall" Load="Merge">
@@ -593,88 +593,88 @@
   </object>
   <object Name="BaseMuralLeftend" Load="Merge">
     <part Name="Render" DisplayName="extrémité de fresque"/>
-    <part Name="Description" Short="La pierre extraite de la terre primitive lie l’art de la vie."/>
+    <part Name="Description" Short="De la pierre extraite de la terre première relie l’art d’une vie."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseMuralCenter" Load="Merge">
     <part Name="Render" DisplayName="centre de fresque"/>
-    <part Name="Description" Short="La pierre extraite de la terre primitive divise l’art de la vie."/>
+    <part Name="Description" Short="De la pierre extraite de la terre première divise l’art d’une vie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseMuralRightend" Load="Merge">
     <part Name="Render" DisplayName="extrémité de fresque"/>
-    <part Name="Description" Short="La pierre extraite de la terre primitive lie l’art de la vie."/>
+    <part Name="Description" Short="De la pierre extraite de la terre première relie l’art d’une vie."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mural Leftend Period 6" Load="Merge">
-    <part Name="Description" Short="Le marbre noir extrait de la terre primitive lie l’art de la vie."/>
+    <part Name="Description" Short="Du marbre noir extrait de la terre première relie l’art d’une vie."/>
   </object>
   <object Name="Mural Center Period 6" Load="Merge">
-    <part Name="Description" Short="Le marbre noir extrait de la terre primitive divise l’art de la vie."/>
+    <part Name="Description" Short="Du marbre noir extrait de la terre première divise l’art d’une vie."/>
   </object>
   <object Name="Mural Rightend Period 6" Load="Merge">
-    <part Name="Description" Short="Le marbre noir extrait de la terre primitive lie l’art de la vie."/>
+    <part Name="Description" Short="Du marbre noir extrait de la terre première relie l’art d’une vie."/>
   </object>
   <object Name="SultanMuralWall" Load="Merge">
-    <part Name="Description" Short="Le marbre noir a été rasé dans une toile voûtée de vide, puis laissé, inspirant l’impression de ce qui aurait pu être."/>
+    <part Name="Description" Short="Du marbre noir fut râpé en une toile voûtée de vide, puis laissé là, et l’on s’émerveille de ce qui aurait pu être."/>
   </object>
   <object Name="GolemInteriorWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi en argile électrifiée, métal et tissu"/>
-    <part Name="Description" Short="Une membrane de tissu humide s’étend sur l’argile électrofiée et les plaques métalliques soudées."/>
+    <part Name="Render" DisplayName="argile électrocuite, métal plaqué et tissu"/>
+    <part Name="Description" Short="Une muqueuse moite s’étend sur de l’argile cuite à l’électricité et des plaques de métal soudées. Sous une pellicule translucide, des grilles de sous-circuits clignotent de leur lumière d’or."/>
     <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="GolemInteriorWall Endcap" Load="Merge">
-    <part Name="Render" DisplayName="extrémité de paroi intérieure"/>
+    <part Name="Render" DisplayName="extrémité de mur intérieur"/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="InteriorContainer" Load="Merge">
-    <part Name="Description" Short="Une grande armoire de stockage est intégrée dans la cage thoracique géologique. Des étagères flottantes magnétiques divisent l’espace."/>
+    <part Name="Description" Short="Un volumineux meuble de rangement est ouvré dans la cage thoracique géologique. Des étagères suspendues par des aimants en divisent l’espace."/>
     <part Name="Render" DisplayName="écoutille d’inventaire"/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="MechInteriorContainer" Load="Merge">
-    <part Name="Description" Short="Une grande armoire de stockage est intégrée dans la cage torsale métallique. Des étagères flottantes magnétiques divisent l’espace."/>
+    <part Name="Description" Short="Un volumineux meuble de rangement est ouvré dans la cage thoracique de métal. Des étagères suspendues par des aimants en divisent l’espace."/>
     <part Name="Render" DisplayName="écoutille d’inventaire"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall" Load="Merge">
-    <part Name="Render" DisplayName="paroi néphilim"/>
+    <part Name="Render" DisplayName="mur néphilim"/>
     <part Name="Description" Short=""/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseNephilimWall_Agolgot" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Agolgot"/>
-    <part Name="Description" Short="Des ruisseaux de schélaque gras sont modelés selon les contours du sol et tracent un chemin d’orchidée stellaire. L’ensemble de la section est recouvert d’une couche de boue de mort séchée."/>
+    <part Name="Description" Short="Des banderoles montagneuses de gomme-laque huileuse sont moulées aux contours du sol et tracent un chemin d’orchidée stellaire. Toute la section est glacée de boue de mort séchée."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_Bethsaida" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Bethsaida"/>
-    <part Name="Description" Short="Des ruisseaux de schélaque gras sont modelés selon les contours du sol et tracent un chemin d’orchidée stellaire. L’ensemble de la section est recouvert de nerfs bifurqués."/>
+    <part Name="Description" Short="Des banderoles montagneuses de gomme-laque huileuse sont moulées aux contours du sol et tracent un chemin d’orchidée stellaire. Toute la section est glacée de nerfs fourchus."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_Rermadon" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Rermadon"/>
-    <part Name="Description" Short="Des ruisseaux de schélaque gras sont modelés selon les contours du sol et tracent un chemin d’orchidée stellaire. L’ensemble de la section est recouvert de gaz d’étoile solidifié."/>
+    <part Name="Description" Short="Des banderoles montagneuses de gomme-laque huileuse sont moulées aux contours du sol et tracent un chemin d’orchidée stellaire. Toute la section est glacée de gaz d’étoile solidifié."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_QasQon" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Qas et Qon"/>
-    <part Name="Description" Short="Des ruisseaux de schélaque huileux sont formés en contours de sol et tracent un chemin d’orchidée stellaire. La section entière est recouverte d’un revêtement de gaz de rêve solidifié à angle droit."/>
+    <part Name="Description" Short="Des banderoles montagneuses de gomme-laque huileuse sont moulées aux contours du sol et tracent un chemin d’orchidée stellaire. Toute la section est glacée à angle droit de gaz de rêve solidifié."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_Shug'rith" Load="Merge">
     <part Name="Render" DisplayName="couche de résine extrudée par Shug’ruith"/>
-    <part Name="Description" Short="Des ruisseaux de schélacs gras sont formés en contours de sol et tracent un chemin d’orchidée stellaire. La section entière est recouverte de gravier et de poussière de schiste."/>
+    <part Name="Description" Short="Des banderoles montagneuses de gomme-laque huileuse sont moulées aux contours du sol et tracent un chemin d’orchidée stellaire. Toute la section est glacée d’éclats et de poussière de schiste."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_Shug'rithSpawn" Load="Merge">
-    <part Name="Render" DisplayName="couche de résine extrudée par Shug’ruith spawn"/>
-    <part Name="Description" Short="Des courants en forme de schélaque huileux sont moulés en contours de sol et tracent un chemin d’orchidée stellaire. La section entière est recouverte de gravier et de poussière de schiste."/>
+    <part Name="Render" DisplayName="couche de résine extrudée par l’engeance de Shug’ruith"/>
+    <part Name="Description" Short="Des banderoles pentues de gomme-laque huileuse sont moulées aux contours du sol et tracent un chemin d’orchidée stellaire. Toute la section est glacée d’éclats et de poussière de schiste."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Rubble" Load="Merge">
     <part Name="Render" DisplayName="débris"/>
-    <part Name="Description" Short="Des volumes irréguliers de pierre sont accumulés ensemble. Sur sa surface, des points d’ordre se dressent sporadiquement à travers l’amas d’entropie : le doigt d’une statue, le gnomon d’un cadran solaire, une parcelle de circuit imprimé."/>
+    <part Name="Description" Short="Des volumes irréguliers de pierre s’entassent. À leur surface, des points d’ordre percent çà et là le tas d’entropie : le doigt d’une statue, le gnomon d’un cadran solaire, un lopin de circuit imprimé."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Rubble Grey" Load="Merge">
@@ -683,33 +683,33 @@
   </object>
   <object Name="Wax Block" Load="Merge">
     <part Name="Render" DisplayName="bloc de cire"/>
-    <part Name="Description" Short="C’est une sécrétion de jus de palme collant qui s’est refroidi en un grand bloc."/>
+    <part Name="Description" Short="C’est une sécrétion de jus de palme poisseux, refroidie en un gros bloc."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CrystalWall" Load="Merge">
-    <part Name="Render" DisplayName="cristaux hexagonaux massifs"/>
-    <part Name="Description" Short="Un désordre quantique se refroidit et se dispose comme un hexagone imposant. Des bulles de gaz terrestre et d’autres curiosités du temps sont figées dans l’ambre quartz, et l’existence est taillée à la lathe du néant par la lumière de la lune."/>
+    <part Name="Render" DisplayName="grand cristal hexagonal"/>
+    <part Name="Description" Short="Un désordre quantique refroidit et s’arrangea en un hexagone qui vous surplombe. Des bulles de gaz de la terre et d’autres bizarreries du temps sont figées dans l’ambre de quartz, et le clair de lune fait sauter l’existence, par éclats, du tour du néant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SmallHexCrystal" Load="Merge">
     <part Name="Render" DisplayName="cristal hexagonal"/>
-    <part Name="Description" Short="La mousse bordait les petites faces lune-éclairées des quartz croissants à vitesse. Quand l’entropie efface l’ordre, elle se réassemble à plus petite échelle."/>
+    <part Name="Description" Short="La mousse ourle les petites faces, éclairées de lune, d’un quartz poussé à la hâte. Quand l’entropie oblitère l’ordre, il se reconstitue à plus petite échelle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ChavvahTrunk" Load="Merge">
     <part Name="Render" DisplayName="tronc cristallin"/>
-    <part Name="Description" Short="Le quartz dans la croûte radiale s’écroule sur une couche de pierre douce, et en dessous de cela, une couche de cristal mort goutte à goutte dans la résine statique et chante avec une promesse psychique."/>
+    <part Name="Description" Short="De la matière de quartz, à l’habitus radial, fait croûte sur une couche de pierre tendre et, dessous, sur une couche de cristal mort qui dégoutte de résine statique et chante une promesse psychique."/>
     <xtagGrammar massNoun="false" gender="m"/>
   </object>
   <object Name="Chavvah Taproot" Load="Merge">
-    <part Name="Render" DisplayName="racine cristalline"/>
-    <part Name="Description" Short="Les petits pousses de cristal ont été écrasées par le poids pur de l’ego en un transducteur de pensée transitoire douce, robuste et équitable. Les émotions désaccordées et les souvenirs cristallisent alors qu’ils montent le long de la racine."/>
+    <part Name="Render" DisplayName="racine pivotante cristalline"/>
+    <part Name="Description" Short="De petites pousses de cristal furent écrasées, par pur poids d’ego, en un transducteur large, trapu et équant de pensée-molle transitoire. L’émotion et la mémoire décohérées cristallisent en filant vers le haut de la racine."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="CryochamberPlaque" Load="Merge">
     <part Name="Render" DisplayName="plaque de chrome"/>
     <part Name="Chat" Says="Chambre non occupée : attendant des spécimens"/>
-    <part Name="Description" Short="La surface brillante du quickchrome nage dans des modèles de réfraction changeants. À mesure que sa lumière est focalisée, des glyphes commencent à apparaître."/>
+    <part Name="Description" Short="La surface luisante du vif-chrome nage en motifs de réfraction mouvants. À mesure que sa lumière se concentre, des glyphes commencent à paraître."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CryochamberPlaqueSpider" Load="Merge">
@@ -725,38 +725,38 @@
     <part Name="Chat" Says="SPÉCIMEN : YEMPURIS PHI"/>
   </object>
   <object Name="GritGate Mainframe Tape Drive" Load="Merge">
-    <part Name="Render" DisplayName="lecteur de bande à colonne vide"/>
-    <part Name="Description" Short="La bande magnétique est enroulée autour d’une roue et alimentée par un capteur qui écrit et scripte, en extraisant les données de la troisième dimension puis en les accélérant."/>
+    <part Name="Render" DisplayName="lecteur de bande à colonne de vide"/>
+    <part Name="Description" Short="Une bande magnétique s’enroule autour d’une roue et nourrit une tête de lecture qui scribe et qui scrute, estampant les données hors de la troisième dimension, puis les y ravivant."/>
     <part Name="ChargeSink" NameForStatus="Système de stockage"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GritGate Mainframe Status Panel" Load="Merge">
     <part Name="Render" DisplayName="panneau d’état de l’ordinateur principal"/>
-    <part Name="Description" Short="Dans un champ de cuivre et de chrome, les diodes clignotent en spirales."/>
+    <part Name="Description" Short="En travers d’un champ de laiton et de chrome, des diodes clignotent en gyres."/>
     <part Name="ChargeSink" NameForStatus="Affichage"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GritGate Mainframe Monitor 1" Load="Merge">
-    <part Name="Render" DisplayName="moniteur de mainframe"/>
-    <part Name="Description" Short="Les lignes de scan peignent la lune en amber cathodique."/>
+    <part Name="Render" DisplayName="moniteur de l’ordinateur principal"/>
+    <part Name="Description" Short="Des lignes de balayage peignent la lunule d’un ambre cathodique."/>
     <part Name="ChargeSink" NameForStatus="Affichage"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GritGate Mainframe Monitor 2" Load="Merge">
     <part Name="Render" DisplayName="panneau de commande de l’ordinateur principal"/>
-    <part Name="Description" Short="Les clés de mousse de ressort poussent contre les doigts dans le cours de l’accouplement flirtant entre machine et peuple."/>
+    <part Name="Description" Short="Des touches en mousse à ressort repoussent les doigts, au fil d’un couplage enjôleur entre la machine et les gens."/>
     <part Name="ChargeSink" NameForStatus="Affichage"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Crematory Mainframe Monitor 1" Load="Merge">
-    <part Name="Render" DisplayName="moniteur de mainframe"/>
-    <part Name="Description" Short="Les lignes de scan peignent la lune en amber cathodique."/>
+    <part Name="Render" DisplayName="moniteur de l’ordinateur principal"/>
+    <part Name="Description" Short="Des lignes de balayage peignent la lunule d’un ambre cathodique."/>
     <part Name="ChargeSink" NameForStatus="Affichage"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Crematory Mainframe Status Panel" Load="Merge">
     <part Name="Render" DisplayName="panneau d’état de l’ordinateur principal"/>
-    <part Name="Description" Short="Dans un champ de cuivre et de chrome, les diodes clignotent en spirales."/>
+    <part Name="Description" Short="En travers d’un champ de laiton et de chrome, des diodes clignotent en gyres."/>
     <part Name="ChargeSink" NameForStatus="Affichage"/>
     <xtagGrammar gender="m"/>
   </object>

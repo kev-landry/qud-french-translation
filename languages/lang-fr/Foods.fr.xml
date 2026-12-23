@@ -17,13 +17,13 @@
   </object>
   <object Name="Raw Pig Meat" Load="Merge">
     <part Name="Render" DisplayName="{{r|viande de porc crue}}"/>
-    <part Name="Description" Short="La viande de porc crue est teintée de son propre sang versé."/>
+    <part Name="Description" Short="La chair de porc crue est teintée de son propre sang versé."/>
     <part Name="Food" Message="Ça sentirait mieux salé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Raw Boar Meat" Load="Merge">
     <part Name="Render" DisplayName="{{r|viande de sanglier crue}}"/>
-    <part Name="Description" Short="La viande de sanglier crue est teintée de son propre sang versé."/>
+    <part Name="Description" Short="La chair de sanglier crue est teintée de son propre sang versé."/>
     <part Name="Food" Message="Ça sentirait mieux salé."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -35,25 +35,25 @@
   </object>
   <object Name="Raw Beetle Meat" Load="Merge">
     <part Name="Render" DisplayName="{{y|viande crue de scarabée}}"/>
-    <part Name="Description" Short="Le muscle des insectes est accumulé et plaqué sur une coquille cassée."/>
+    <part Name="Description" Short="Du muscle d’insecte est amassé et dressé sur de la carapace brisée."/>
     <part Name="Food" Message="Le goût est amer et salé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Raw Goat Meat" Load="Merge">
     <part Name="Render" DisplayName="{{r|viande de chèvre crue}}"/>
-    <part Name="Description" Short="La chair crue de chèvre est teintée de son propre sang versé."/>
+    <part Name="Description" Short="La chair de chèvre crue est teintée de son propre sang versé."/>
     <part Name="Food" Message="Les bandes de viande se dissolvent en sel et en graisse."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Raw Scorpiock Meat" Load="Merge">
     <part Name="Render" DisplayName="{{r|viande crue de scorpiock}}"/>
-    <part Name="Description" Short="Le muscle des insectes est accumulé et plaqué sur des exobones cassées."/>
+    <part Name="Description" Short="Du muscle d’insecte est amassé et dressé sur de l’exo-os brisé."/>
     <part Name="Food" Message="C’est acidulé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Raw Frog Meat" Load="Merge">
     <part Name="Render" DisplayName="{{r|viande crue de grenouille}}"/>
-    <part Name="Description" Short="La jambe de grenouille est teintée de son propre sang versé."/>
+    <part Name="Description" Short="La cuisse de grenouille est teintée de son propre sang versé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Raw Fish Meat" Load="Merge">
@@ -69,25 +69,25 @@
   </object>
   <object Name="Dawnglider Tail" Load="Merge">
     <part Name="Render" DisplayName="{{G|queue d’aubevoile}}"/>
-    <part Name="Description" Short="Une mosaïque d’écailles carénées s’enroule comme une corde tordue. Elle est croûtée de braise et sent la fumée."/>
+    <part Name="Description" Short="Une mosaïque d’écailles carénées s’enroule comme une corde lovée. Elle est encroûtée de charbon et sent la fumée."/>
     <part Name="Food" Message="Ça a un goût de braise épicée, avec une chaleur qui monte."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Albino Ape Heart" Load="Merge">
     <part Name="Render" DisplayName="{{r|cœur de singe albinos}}"/>
-    <part Name="Description" Short="Une dalle à quatre chambres de tissu cru et humide s’affaisse sous son propre poids détrempé."/>
+    <part Name="Description" Short="Une dalle de tissu cru et humide, à quatre chambres, s’affaisse sous son propre poids détrempé."/>
     <part Name="Food" Message="C’est moelleux, avec un goût de rouille tiède."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="Ogre Ape Heart" Load="Merge">
     <part Name="Render" DisplayName="{{r|cœur de singe ogre}}"/>
-    <part Name="Description" Short="Une dalle à quatre chambres de tissu cru et humide s’affaisse sous son propre poids détrempé."/>
+    <part Name="Description" Short="Une dalle de tissu cru et humide, à quatre chambres, s’affaisse sous son propre poids détrempé."/>
     <part Name="Food" Message="C’est moelleux, avec un goût de rouille tiède."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="Black Puma Haunch" Load="Merge">
     <part Name="Render" DisplayName="cuissot de {{K|puma noir}}"/>
-    <part Name="Description" Short="Des pincées de fourrure noire opaline s’accrochent à la viande humide de la cuisse."/>
+    <part Name="Description" Short="Des pincées de fourrure d’un noir d’opale collent à la viande humide de la cuisse."/>
     <part Name="Food" Message="C’est fumé et délicieux."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
@@ -122,7 +122,7 @@
   <object Name="Voider Gland" Load="Merge">
     <part Name="Render" DisplayName="{{B|glande d’anéantisseur}}"/>
     <part Name="Food" Message="Ça fond dans ta bouche."/>
-    <part Name="Description" Short="L’espace est réparti entre trois chambres de déplacement pour créer une pression négative autour de l’organe de délocalisation."/>
+    <part Name="Description" Short="L’espace est cloisonné en trois chambres de déplacement, pour créer une pression négative autour de l’organe de dérivation."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Psychal Gland" Load="Merge">
@@ -133,7 +133,7 @@
   </object>
   <object Name="Compacted Bone Matter" Load="Merge">
     <part Name="Render" DisplayName="{{Y|matière osseuse compactée}}"/>
-    <part Name="Description" Short="L’os sans âge a été pulvérisé et compacté dans l’intestin cicatrisé d’un ver osseux."/>
+    <part Name="Description" Short="De l’os sans âge fut pulvérisé et compacté dans l’intestin couturé d’un ver osseux."/>
     <part Name="Food" Message="Il y a un craquement satisfaisant."/>
     <xtagGrammar iArticle="" adjunctNoun="morceau" massNoun="true" gender="f"/>
   </object>
@@ -238,7 +238,7 @@
   </object>
   <object Name="Starapple" Load="Merge">
     <part Name="Render" DisplayName="pomme-étoile"/>
-    <part Name="Description" Short="Le jus coule de la peau brillante qui enveloppe le noyau en quinconce. Aux yeux humides de faim, elle brille comme un grenat dans le sel volcanique."/>
+    <part Name="Description" Short="Le jus goutte de la peau brillante qui gaine le cœur en quinconce. Aux yeux humides de faim, elle brille comme un grenat dans le sel volcanique."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Spine Fruit" Load="Merge">
@@ -248,12 +248,12 @@
   </object>
   <object Name="Plump Mushroom" Load="Merge">
     <part Name="Render" DisplayName="champignon dodu"/>
-    <part Name="Description" Short="Sous un chapeau aux lamelles déployées, le pied se galbe jusqu’à une taille éclatante. Le champignon s’engraisse de la mort contenue dans son lambeau de terreau."/>
+    <part Name="Description" Short="Sous un chapeau aux lamelles déployées, le pied se galbe jusqu’à une taille prête à éclater. Le champignon s’engraisse des morts de son lambeau de terreau."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="Smoldered Mushroom" Load="Merge">
     <part Name="Render" DisplayName="champignon consumé"/>
-    <part Name="Description" Short="La truffe est incrustée d’un résidu de braise couleur lie-de-vin, né de gaz inconnus à la surface du monde. Loin, très loin sous terre et par-delà la mer pâle, il fut consumé à petit feu jusqu’à devenir succulent."/>
+    <part Name="Description" Short="La truffe est encroûtée d’un résidu de charbon couleur lie-de-vin, né de gaz inconnus à la surface du monde. Loin, très loin sous terre et par-delà la Mer Pâle, elle fut consumée à petit feu jusqu’à la succulence."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="Hoarshroom" Load="Merge">
@@ -269,7 +269,7 @@
   </object>
   <object Name="Lah Petals" Load="Merge">
     <part Name="Render" DisplayName="{{lah|pétales de lah}}"/>
-    <part Name="Description" Short="Des pétales piquants aux teintes ocre évoquent une herbe aromatique, mais leur saveur salée rappelle davantage un bouillon qu’une tisane."/>
+    <part Name="Description" Short="Des pétales âcres, aux teintes d’ocre, évoquent une herbe aromatique, mais leur saveur salée tient davantage du bouillon que de la tisane."/>
     <part Name="Food" Message="Savoureux, mais pas particulièrement satisfaisant."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
@@ -281,7 +281,7 @@
   </object>
   <object Name="Banana" Load="Merge">
     <part Name="Render" DisplayName="{{W|banane}}"/>
-    <part Name="Description" Short="Sa courbe se pare des teintes riches de la maturité, et des paillettes de Spindle constellent la peau."/>
+    <part Name="Description" Short="Sa courbe se pare des teintes riches de la maturité, et des paillettes du Spindle constellent la peau."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Yuckwheat Stem" Load="Merge">
@@ -292,24 +292,24 @@
   </object>
   <object Name="Lagroot Tuber" Load="Merge">
     <part Name="Render" DisplayName="tubercule de lagracine"/>
-    <part Name="Description" Short="Des dendrites féculentes ont été arrachées à la terre et rasées."/>
+    <part Name="Description" Short="Des dendrites féculentes furent tranchées à même la terre et rabotées."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="Vanta Petals" Load="Merge">
     <part Name="Render" DisplayName="{{K|pétales de vanta}}"/>
-    <part Name="Description" Short="La lumière goutte à goutte hors des franges d’influence des lunes et s’infiltre dans le vide."/>
+    <part Name="Description" Short="De la lumière dégoutte des bornes d’influence des lunules et s’infiltre dans le vide."/>
     <part Name="Food" Message="Ils gèlent, faute de chaleur et de lumière."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Urberry" Load="Merge">
     <part Name="Render" DisplayName="{{m|urberry}}"/>
     <part Name="Food" Message="Le goût même de la perfection."/>
-    <part Name="Description" Short="Le jus, dense comme la terre, presse la peau de la baie en une sphère parfaite et légèrement galbée. À l’intérieur, un pépin code un jeu d’instructions millionnaire pour la forme des formes."/>
+    <part Name="Description" Short="Un jus dense comme la terre presse la peau de la baie en une sphère parfaite, qui courbe la lumière. Dedans, un pépin encode un jeu d’un million d’instructions pour la forme des formes."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Arsplice Seed" Load="Merge">
     <part Name="Render" DisplayName="graine d’{{C-C-c-m-m-c-C-C sequence|arsplice}}"/>
-    <part Name="Description" Short="Des chiliades de métropole chymifiée nourrissant l’hybride champignon-corail-herbe qui bifurque dans l’ombre de ses entrailles sont résorbées dans le tégument séminal d’un amas-éco."/>
+    <part Name="Description" Short="Des millénaires de métropole chymifiée, qui ont nourri l’hybride d’herbe, de corail et de champignon dont l’ombre bifurque dans ses entrailles, sont résorbés sous le tégument d’une boulette d’écosystème."/>
     <part Name="Food" Message="Des rayons de chaleur douillette germent comme des fractales dans ton corps."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
@@ -327,7 +327,7 @@
   </object>
   <object Name="Bundle of Noisegrass" Load="Merge">
     <part Name="Render" DisplayName="botte de noisegrass"/>
-    <part Name="Description" Short="L’herbe starbright atteignit son maximum local de signification, puis fut coupée et mise en botte."/>
+    <part Name="Description" Short="De l’herbe au vif éclat d’étoile atteignit un maximum local de signification, puis fut coupée et mise en botte."/>
     <part Name="Food" Message="Ça a un goût de friture."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
@@ -343,14 +343,14 @@
   </object>
   <object Name="Humble Pie" Load="Merge">
     <part Name="Render" DisplayName="tarte d’humilité"/>
-    <part Name="Description" Short="Ce qui assaisonne la viande hachée piégée sous la croûte, c’est une pincée de poussière de yyffur, rasée sur la tige du champignon éponyme et finement moulue. Le champignon entier est bien trop puissant pour un psychisme de mammifère — en manger un seul anéantirait l’ego en quelques instants — mais une pincée de sa poussière sur une tarte savoureuse suffit à rappeler à chacun sa place dans le cosmos."/>
+    <part Name="Description" Short="Ce qui assaisonne la viande hachée, prise au piège sous la croûte, c’est une pincée de poussière de yyffur, rasée sur le pied du champignon éponyme et finement moulue. Le champignon entier est bien trop puissant pour un psychisme de mammifère (en manger un seul anéantirait l’ego en quelques instants), mais une pincée de sa poussière sur une tarte savoureuse peut rappeler à chacun sa place dans le cosmos."/>
     <part Name="RulesDescription" Text="-1 Ego en permanence"/>
     <xtagGrammar massNoun="false" gender="f"/>
     <part Name="Food" Message="Ça a un goût amer.&#xA;Ton {{Y|Ego}} diminue de {{C|1}}"/>
   </object>
   <object Name="Ripe Cucumber" Load="Merge">
     <part Name="Render" DisplayName="{{G|concombre mûr}}"/>
-    <part Name="Description" Short="Un long cou verruqueux vert menthe a fructifié sur une vigne féconde et fut cueilli croquant."/>
+    <part Name="Description" Short="Un long cou verruqueux, vert menthe, fructifia sur une liane féconde et fut cueilli croquant."/>
     <part Name="Food" Message="La bouchée est croquante, puis elle explose en eau."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
@@ -368,7 +368,7 @@
   </object>
   <object Name="Hunk of Cheese" Load="Merge">
     <part Name="Render" DisplayName="morceau de {{W|fromage}}"/>
-    <part Name="Description" Short="Une étamine adhère aux faces grasses d’un bloc façonné dans le lait de truie. Pendant deux ans, des microbes ont colonisé ses faces et l’ont affiné jusqu’à lui donner un goût puissant."/>
+    <part Name="Description" Short="Une étamine colle aux faces grasses d’un cuboïde, œuvre de cochon. Depuis deux ans, des microbes en colonisent les faces et l’affinent jusqu’au haut goût."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="Rubber Tree Seed" Load="Merge">
@@ -378,17 +378,17 @@
   </object>
   <object Name="Starapple Preserves" Load="Merge">
     <part Name="Render" DisplayName="{{R|confiture de pommes-étoiles}}"/>
-    <part Name="Description" Short="Les douces pommes-étoiles étaient écrasées, mises sur une flamme nue, laissées à refroidir, puis mises en pot pour plus tard. Des fragments de pulpe filandreuse flottaient, suspendus dans l’éther fruité."/>
+    <part Name="Description" Short="De douces pommes-étoiles furent écrasées, mises sur une flamme nue, laissées à refroidir, puis mises en pot pour plus tard. Des bouts de pulpe filandreuse restent suspendus dans l’éther fruité."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Spine Fruit Jam" Load="Merge">
     <part Name="Render" DisplayName="{{M|confiture de fruits épineux}}"/>
-    <part Name="Description" Short="Les fruits épineux du fractus étaient écrasés, mis sur une flamme nue, laissés à refroidir, puis mis en pot pour plus tard. Des fragments de pulpe épineuse flottaient, suspendus dans l’éther fruité."/>
+    <part Name="Description" Short="Les fruits épineux des fractus furent écrasés, mis sur une flamme nue, laissés à refroidir, puis mis en pot pour plus tard. Des bouts de pulpe épineuse restent suspendus dans l’éther fruité."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Vinewafer Sheaf" Load="Merge">
     <part Name="Render" DisplayName="{{g|gerbe de vinewafer}}"/>
-    <part Name="Description" Short="Des gaufrettes en bottes, récoltées sur la vigne d’eau assoiffante et liées avec de la ficelle."/>
+    <part Name="Description" Short="Des galettes en bottes, moissonnées sur la vigne d’eau suceuse d’humidité et liées de ficelle."/>
     <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Pickled Mushrooms" Load="Merge">
@@ -398,7 +398,7 @@
   </object>
   <object Name="Freeze-Dried Hoarshrooms" Load="Merge">
     <part Name="Render" DisplayName="{{C|champigivres lyophilisés}}"/>
-    <part Name="Description" Short="Des champigivres ridés ont été refroidis et déshydratés dans leur propre givre."/>
+    <part Name="Description" Short="Des champignons ridés furent refroidis et déshydratés dans leur propre givre."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Pickles" Load="Merge">
@@ -408,7 +408,7 @@
   </object>
   <object Name="Fire Ant Gaster Paste" Load="Merge">
     <part Name="Render" DisplayName="{{R|pâte de gastre de fourmi de feu}}"/>
-    <part Name="Description" Short="La calefaction fut broyée dans un mortier, mijotée dans la saumure et figée."/>
+    <part Name="Description" Short="De la caléfaction fut broyée dans un mortier, mijotée dans la saumure et figée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Cured Dawnglider Tail" Load="Merge">
@@ -418,12 +418,12 @@
   </object>
   <object Name="Salthopper Chip" Load="Merge">
     <part Name="Render" DisplayName="copeau de sauterelle des sels"/>
-    <part Name="Description" Short="La chitine a été rasée sur le flanc exosquelettique d’une sauterelle des sels capturée, puis battue à sec jusqu’à un craquant croustillant."/>
+    <part Name="Description" Short="De la chitine fut rabotée au flanc exosquelettique d’une sauterelle des sels capturée, puis battue à sec jusqu’au croustillant qui claque."/>
     <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" gender="m"/>
   </object>
   <object Name="Phase Silk" Load="Merge">
     <part Name="Render" DisplayName="{{Y|soie phasique}}"/>
-    <part Name="Description" Short="Un fil bobiné, découpé dans la toile-foyer bidimensionnelle d’une araignée de phase."/>
+    <part Name="Description" Short="Du fil en bobine, coupé dans la maille-foyer, à cheval sur deux dimensions, d’une araignée de phase."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Fermented Yondercane" Load="Merge">
@@ -438,32 +438,32 @@
   </object>
   <object Name="Voider Gland Paste" Load="Merge">
     <part Name="Render" DisplayName="{{B|pâte de glande d’anéantisseur}}"/>
-    <part Name="Description" Short="Des arciformes de dérivation d’air ont été broyées dans un mortier, mijotées dans la saumure et figées."/>
+    <part Name="Description" Short="Des arciformes dérivateurs d’air furent broyés dans un mortier, mijotés dans la saumure et figés."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Spark Tick Plasma" Load="Merge">
     <part Name="Render" DisplayName="{{W|plasma de tique-étincelle}}"/>
-    <part Name="Description" Short="Le scutum a été gratté à sec, brisé et broyé, et des morceaux de la tique ont été pressés pour en tirer son sang magnétique, puis mis en flacon."/>
+    <part Name="Description" Short="Le scutum fut raclé à sec, fracassé et moulu. Des bouts de la tique furent pressés de leur sang magnétique, que l’on mit en fiole."/>
     <xtagGrammar gender="m" massNoun="true"/>
   </object>
   <object Name="Dried Lah Petals" Load="Merge">
     <part Name="Render" DisplayName="{{lah|pétales de lah séchés}}"/>
-    <part Name="Description" Short="Une fois séchés, ces pétales épais jaune-brun rappellent davantage un bâton de viande séchée que ne le font la plupart des autres fleurs."/>
+    <part Name="Description" Short="Séchés, ces épais pétales jaune-brun ressemblent plus à de la viande séchée que la plupart des autres fleurs."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Dried Vanta Petals" Load="Merge">
     <part Name="Render" DisplayName="{{K|pétales de vanta séchés}}"/>
-    <part Name="Description" Short="La lumière goutte des franges d’influence des lunes desséchées et s’infiltre dans le vide."/>
+    <part Name="Description" Short="De la lumière dégoutte des bornes d’influence des lunules séchées et s’infiltre dans le vide."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Compacted Bone Meal" Load="Merge">
     <part Name="Render" DisplayName="{{Y|farine d’os}}"/>
-    <part Name="Description" Short="L’os sans âge fut pulvérisé et compacté dans l’intestin cicatrisé d’un ver osseux, puis broyé en farine."/>
+    <part Name="Description" Short="De l’os sans âge fut pulvérisé et compacté dans l’intestin couturé d’un ver osseux. Puis il fut moulu en farine."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Crushed Grave Moss" Load="Merge">
     <part Name="Render" DisplayName="{{C|mousse des tombes écrasée}}"/>
-    <part Name="Description" Short="La mousse des tombes a poussé en une touffe rare et souple, qui fut ensuite écrasée et déposée sur un plateau d’épices."/>
+    <part Name="Description" Short="De la mousse des tombes poussa en une touffe rare et souple, qui fut ensuite écrasée et déposée sur un plateau d’épices."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Mashed Lag" Load="Merge">
@@ -473,32 +473,32 @@
   </object>
   <object Name="Sun-Dried Banana" Load="Merge">
     <part Name="Render" DisplayName="{{W|banane séchée au soleil}}"/>
-    <part Name="Description" Short="Le soleil salé a cuit toute l’humidité hors du fruit, mais des paillettes de Spindle scintillent encore sur la puce en disque."/>
+    <part Name="Description" Short="Le soleil de sel a cuit le fruit jusqu’à en chasser l’humidité, mais les paillettes du Spindle allument encore la rondelle."/>
     <xtagGrammar gender="f" adjunctNoun="" massNoun="false"/>
   </object>
   <object Name="Psychal Gland Paste" Load="Merge">
     <part Name="Render" DisplayName="{{m|pâte de glande psychique}}"/>
-    <part Name="Description" Short="Des nerfs saturés de mémoire ont été broyés dans un mortier, mijotés dans la saumure et figés."/>
+    <part Name="Description" Short="Des nerfs imbibés de mémoire furent broyés dans un mortier, mijotés dans la saumure et figés."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Mirror Dust" Load="Merge">
     <part Name="Render" DisplayName="{{Y|poussière de miroir}}"/>
-    <part Name="Description" Short="Un artefact du monde-miroir a été brisé et réduit en poussière fine."/>
+    <part Name="Description" Short="Un artefact du monde-miroir fut brisé et moulu en poussière fine."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Canned Have-It-All" Load="Merge">
-    <part Name="Render" DisplayName="{{w|conserve de Have-It-All}}"/>
-    <part Name="Description" Short="Le pochoir sur la boîte représente un animal aux griffes — ou sont-ce des sabots ? Des fanons (ou des cornes ? des bois ?) plissent son nez et son front. Une fourrure hirsute et emmêlée, ou peut-être des plumes ébouriffées, le protègent de la chaleur (ou du froid)."/>
+    <part Name="Render" DisplayName="{{w|conserve de Tout-Y-Est}}"/>
+    <part Name="Description" Short="Le pochoir sur la boîte représente un animal à griffes, ou sont-ce des sabots ? Des caroncules (ou des cornes ? des bois ?) lui plissent le nez et le front. Une fourrure hirsute et nouée, ou des plumes ébouriffées, le gainent contre la chaleur (ou le froid)."/>
     <xtagGrammar gender="f" massNoun="false" adjunctNoun=""/>
   </object>
   <object Name="Crusty Loaf" Load="Merge">
     <part Name="Render" DisplayName="pain croûté"/>
-    <part Name="Description" Short="Chaque automne, de nombreux habitants des ravins se rendent à pied jusqu’au Six Day Stilt pour acheter le vin d’automne. De retour chez eux, ils font tremper du son de blé dans le vin, puis font lever la pâte dans leurs fours d’argile. Quelques-uns ont plus de chance : les habitants des bosquets fongiques n’ont qu’à sortir récolter de la levure, et les amis des champignons n’ont qu’à secouer leurs appendices couverts de levure."/>
+    <part Name="Description" Short="Chaque automne, de nombreux habitants des ravins se rendent à pied jusqu’aux terres du Stilt pour acheter le vin d’automne. De retour chez eux, ils font tremper du son de blé dans le vin, puis font lever la pâte dans leurs fours d’argile. Quelques-uns ont plus de chance : les habitants des bosquets fongiques n’ont qu’à sortir récolter de la levure, et les amis des champignons n’ont qu’à secouer leurs appendices couverts de levure."/>
     <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" gender="m"/>
   </object>
   <object Name="Ekuemekiyyen Greens" Load="Merge">
     <part Name="Render" DisplayName="{{g|légumes verts d’Ekuemekiyyen}}"/>
-    <part Name="Description" Short="Des feuilles de malachite et des pistaches sont liées par un fil étoilé. Les légumes gonflent fièrement, libérés de toute toxine dans l’air."/>
+    <part Name="Description" Short="Des feuilles de malachite et des pistaches sont liées d’une ficelle d’étoiles. Les légumes verts se gonflent, galants, de l’absence de toxines dans l’air."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Food Cube" Load="Merge">
@@ -528,140 +528,140 @@
   </object>
   <object Name="Barkbiter Jerky" Load="Merge">
     <part Name="Render" DisplayName="{{W|viande de mordécorce séchée}}"/>
-    <part Name="Description" Short="La chair d’ours était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la chair d’ours fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Bear Jerky" Load="Merge">
     <part Name="Render" DisplayName="{{w|viande d’ours séchée}}"/>
-    <part Name="Description" Short="La chair d’ours était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la chair d’ours fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Boar Jerky" Load="Merge">
     <part Name="Render" DisplayName="viande de sanglier séchée"/>
-    <part Name="Description" Short="La chair de sanglier était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la chair de sanglier fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Beetle Jerky" Load="Merge">
     <part Name="Render" DisplayName="{{K|viande de scarabée séchée}}"/>
-    <part Name="Description" Short="La viande de scarabée écrasée était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la viande de scarabée écrasée fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Croc Jerky" Load="Merge">
     <part Name="Render" DisplayName="{{g|viande de croco séchée}}"/>
-    <part Name="Description" Short="La viande de croco était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la chair de croco fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Crab Jerky" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|pattes de crabe séchées}}"/>
-    <part Name="Description" Short="Les pattes de crabe étaient coupées en bandes nettes, salées et fumées."/>
+    <part Name="Render" DisplayName="{{Y|viande de crabe séchée}}"/>
+    <part Name="Description" Short="Des pattes de crabe furent coupées en lanières nettes, salées et fumées."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Frog Jerky" Load="Merge">
     <part Name="Render" DisplayName="{{w|viande de grenouille séchée}}"/>
-    <part Name="Description" Short="La viande de grenouille était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la viande de grenouille fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Goat Jerky" Load="Merge">
     <part Name="Render" DisplayName="{{w|viande de chèvre séchée}}"/>
-    <part Name="Description" Short="La viande de chèvre était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la chair de chèvre fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Worm Jerky" Load="Merge">
     <part Name="Render" DisplayName="viande de ver séchée"/>
-    <part Name="Description" Short="La viande de ver était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la viande de ver fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Scorpiock Jerky" Load="Merge">
     <part Name="Render" DisplayName="{{W|viande de scorpiock séchée}}"/>
-    <part Name="Description" Short="La viande de scorpiock écrasée était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la viande de scorpiock écrasée fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Fish Jerky" Load="Merge">
     <part Name="Render" DisplayName="{{Y|viande de poisson séchée}}"/>
-    <part Name="Description" Short="La viande de poisson était coupée en bandes nettes, salée et fumée."/>
+    <part Name="Description" Short="De la viande de poisson fut coupée en lanières nettes, salée et fumée."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="BaseBreatherGlandPaste" Load="Merge">
-    <part Name="Description" Short="Des tissus humides de brume ont été broyés dans un mortier, mijotés dans la saumure et figés."/>
+    <part Name="Description" Short="Des tissus humides de brume furent broyés dans un mortier, mijotés dans la saumure et figés."/>
   </object>
   <object Name="FireBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{r|pâte de glande de barbe-flamme}}"/>
-    <part Name="Description" Short="Le tissu brûlé a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu roussi fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderFireBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{R|pâte de glande de barbe-flamme concentrée}}"/>
-    <part Name="Description" Short="Le tissu brûlé a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu roussi fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="IceBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{c|pâte de glande de barbe-grésil}}"/>
-    <part Name="Description" Short="Le tissu givré a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu givré fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderIceBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{c|pâte de glande de barbe-grésil concentrée}}"/>
-    <part Name="Description" Short="Le tissu givré a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu givré fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="CorrosiveBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{g|pâte de glande de barbe-aigre}}"/>
-    <part Name="Description" Short="Le tissu acide a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu aigre fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderCorrosiveBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{G|pâte de glande de barbe-aigre concentrée}}"/>
-    <part Name="Description" Short="Le tissu acide a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu aigre fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="NormalityBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{y|pâte de glande de barbe-néant}}"/>
-    <part Name="Description" Short="Le tissu hexagonal a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu hexagonal fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderNormalityBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{Y|pâte de glande de barbe-néant concentrée}}"/>
-    <part Name="Description" Short="Le tissu hexagonal a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu hexagonal fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="PoisonBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{g|pâte de glande de barbe-fiel}}"/>
-    <part Name="Description" Short="Le tissu toxique a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu toxique fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderPoisonBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{G|pâte de glande de barbe-fiel concentrée}}"/>
-    <part Name="Description" Short="Le tissu toxique a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu toxique fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="SleepBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{w|pâte de glande de barbe-rêve}}"/>
-    <part Name="Description" Short="Le tissu dégonflé a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu dégonflé fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderSleepBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{W|pâte de glande de barbe-rêve concentrée}}"/>
-    <part Name="Description" Short="Le tissu dégonflé a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu dégonflé fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="StunBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{c|pâte de glande de barbe-figée}}"/>
-    <part Name="Description" Short="Le tissu immobile a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu immobile fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderStunBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{C|pâte de glande de barbe-figée concentrée}}"/>
-    <part Name="Description" Short="Le tissu immobile a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu immobile fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ConfusionBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{b|pâte de glande de barbe-dédale}}"/>
-    <part Name="Description" Short="Le tissu étrange a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu étrange fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="ElderConfusionBreatherGlandPaste" Load="Merge">
     <part Name="Render" DisplayName="{{B|pâte de glande de barbe-dédale concentrée}}"/>
-    <part Name="Description" Short="Le tissu étrange a été broyé dans un mortier, mijoté dans la saumure et figé."/>
+    <part Name="Description" Short="Du tissu étrange fut broyé dans un mortier, mijoté dans la saumure et figé."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Starch" Load="Merge">
@@ -676,49 +676,49 @@
   </object>
   <object Name="Congealed Shade Oil" Load="Merge">
     <part Name="Render" DisplayName="{{shade|huile d’ombre}} figée"/>
-    <part Name="Description" Short="L’huile d’ombre a été extraite de son injecteur, épaissie dans l’air âcre et mise en bouteille pour un usage culinaire."/>
+    <part Name="Description" Short="De l’huile d’ombre fut extraite de son injecteur, épaissie dans l’air âcre et mise en bouteille pour un usage culinaire."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>
   <object Name="Congealed Blaze" Load="Merge">
     <part Name="Render" DisplayName="{{blaze|feu}} figé"/>
-    <part Name="Description" Short="Le feu a été extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
+    <part Name="Description" Short="Du feu fut extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
     <xtagGrammar gender="m" massNoun="true"/>
   </object>
   <object Name="Congealed Salve" Load="Merge">
     <part Name="Render" DisplayName="{{Y|onguent}} figé"/>
-    <part Name="Description" Short="L’onguent a été extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
+    <part Name="Description" Short="De l’onguent fut extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
     <xtagGrammar gender="m" massNoun="true"/>
   </object>
   <object Name="Soul Curd" Load="Merge">
     <part Name="Render" DisplayName="{{soul|caillé d’âme}}"/>
-    <part Name="Description" Short="L’Ubernostrum a été extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
+    <part Name="Description" Short="De l’ubernostrum fut extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
     <xtagGrammar gender="m" massNoun="true"/>
   </object>
   <object Name="Drop of Nectar" Load="Merge">
     <part Name="Render" DisplayName="goutte de {{nectar|nectar}}"/>
-    <part Name="Description" Short="Le nectar des Dévoreurs a été extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
+    <part Name="Description" Short="Du nectar des Dévoreurs fut extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
     <tag Name="ServingType" Value="goutte"/>
     <tag Name="ServingName" Value="{{nectar|nectar}}"/>
     <xtagGrammar gender="f" adjunctNoun="" massNoun="false"/>
   </object>
   <object Name="Congealed Hulk Honey" Load="Merge">
     <part Name="Render" DisplayName="{{w|miel}} de {{G|colosse}} figé"/>
-    <part Name="Description" Short="Le miel de colosse a été extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
+    <part Name="Description" Short="Du miel de colosse fut extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
     <xtagGrammar gender="m" massNoun="true"/>
   </object>
   <object Name="Congealed Skulk" Load="Merge">
     <part Name="Render" DisplayName="{{skulk|skulk}} figé"/>
-    <part Name="Description" Short="Le skulk a été extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
+    <part Name="Description" Short="Du skulk fut extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
     <xtagGrammar gender="m" massNoun="true"/>
   </object>
   <object Name="Congealed Love" Load="Merge">
     <part Name="Render" DisplayName="{{love|amour}} figé"/>
-    <part Name="Description" Short="L’amour a été extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
+    <part Name="Description" Short="De l’amour fut extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
     <xtagGrammar gender="m" massNoun="true"/>
   </object>
   <object Name="Congealed Rubbergum" Load="Merge">
     <part Name="Render" DisplayName="{{rubbergum|rubbergum}} figé"/>
-    <part Name="Description" Short="Le rubbergum a été extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
+    <part Name="Description" Short="Du rubbergum fut extrait de son injecteur, épaissi dans l’air âcre et mis en bouteille pour un usage culinaire."/>
     <xtagGrammar gender="m" massNoun="true"/>
   </object>
 </objects>

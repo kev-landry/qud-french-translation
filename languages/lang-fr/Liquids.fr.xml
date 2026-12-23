@@ -261,7 +261,7 @@
     <circulatoryLossNoun>suintement</circulatoryLossNoun>
     <displayName>{{slimy|vase}}</displayName>
     <adjective>{{slimy|visqueux}}</adjective>
-    <waterRitualName>liquide</waterRitualName>
+    <waterRitualName>vase</waterRitualName>
     <smearedAdjective>{{slimy|visqueux}}</smearedAdjective>
     <smearedName>{{slimy|visqueux}}</smearedName>
     <stainedName>{{g|vase}}</stainedName>
@@ -297,7 +297,7 @@
 
         Votre Rapidité augmente de {{rules|=boost=}} de façon permanente.
       </boostedMessage>
-      <accomplishmentText>Vous avez bu la crème éclatante du récif de Palladium et y avez gagné en rapidité.</accomplishmentText>
+      <accomplishmentText>Vous avez bu la crème éclatante du Récif de Palladium et y avez gagné en rapidité.</accomplishmentText>
       <muralText>Voyez =player.name= briser les os des poleis et en boire la moelle ! Que le sang de la cité te vivifie, notre Saad !</muralText>
       <gospelText>En traversant =terrain.t=, =player.name= fit halte dans une taverne de =landmark.nearest=. Là, =player.subjective= remporta un pari et but triomphalement un dram de scorie solaire. =player.Subjective= =player.verb:were= revigoré et quitta la taverne à une vitesse impossible à suivre.</gospelText>
     </part>

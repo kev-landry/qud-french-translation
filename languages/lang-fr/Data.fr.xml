@@ -297,10 +297,10 @@
     <tag Name="Description" Value="puissants de souffle de gaz corrosif"/>
   </object>
   <object Name="ProceduralCookingIngredient_sleepGasBreath" Load="Merge">
-    <tag Name="Description" Value="de souffle de gaz du sommeil"/>
+    <tag Name="Description" Value="de souffle de gaz soporifique"/>
   </object>
   <object Name="ProceduralCookingIngredient_elderSleepGasBreath" Load="Merge">
-    <tag Name="Description" Value="puissants de souffle de gaz du sommeil"/>
+    <tag Name="Description" Value="puissants de souffle de gaz soporifique"/>
   </object>
   <object Name="ProceduralCookingIngredient_normalityGasBreath" Load="Merge">
     <tag Name="Description" Value="de souffle de gaz de normalité"/>
@@ -448,42 +448,42 @@
   </object>
   <object Name="Data_Asterisk_Joppa" Load="Merge">
     <tag Name="DisplayName" Value="Joppa"/>
-    <tag Name="Postfix" Value="Il est sculpté en relief avec des vignes d’eau rampant le long de chaque point."/>
+    <tag Name="Postfix" Value="De la vigne d’eau y est sculptée en relief, rampant le long de chaque pointe."/>
   </object>
   <object Name="Data_Asterisk_GritGate" Load="Merge">
     <tag Name="DisplayName" Value="Grit Gate"/>
-    <tag Name="Postfix" Value="Il est gravé avec des lignes angulaires destinées à évoquer des schémas et des circuits."/>
+    <tag Name="Postfix" Value="Il est estampé de lignes anguleuses, censées évoquer des schémas et des circuits."/>
   </object>
   <object Name="Data_Asterisk_BeyLah" Load="Merge">
     <tag Name="DisplayName" Value="Bey Lah"/>
-    <tag Name="Postfix" Value="Il est gravé avec des empreintes de pattes cervicales qui vont des rayures au centre."/>
+    <tag Name="Postfix" Value="Des empreintes de sabots de cervidé y sont gravées, qui mènent des rayons au centre."/>
   </object>
   <object Name="Data_Asterisk_Kyakukya" Load="Merge">
     <tag Name="DisplayName" Value="Kyakukya"/>
-    <tag Name="Postfix" Value="Il est gravé avec de minuscules champignons partout."/>
+    <tag Name="Postfix" Value="De minuscules champignons y sont gravés à l’eau-forte, partout."/>
   </object>
   <object Name="Data_Asterisk_Ezra" Load="Merge">
     <tag Name="DisplayName" Value="Ezra"/>
-    <tag Name="Postfix" Value="Il est sculpté en relief avec différents types de muses."/>
+    <tag Name="Postfix" Value="Divers types de musa y sont sculptés en relief."/>
   </object>
   <object Name="Data_Asterisk_YdFreehold" Load="Merge">
-    <tag Name="DisplayName" Value="Domaine libre d’Yd"/>
-    <tag Name="Postfix" Value="Il est sculpté en relief avec des figures de svardym sautant des rayons vers le centre."/>
+    <tag Name="DisplayName" Value="le Domaine libre d’Yd"/>
+    <tag Name="Postfix" Value="Des figures de svardym y sont sculptées en relief, sautillant des rayons vers le moyeu."/>
   </object>
   <object Name="Data_Asterisk_SixDayStilt" Load="Merge">
-    <tag Name="DisplayName" Value="Six Day Stilt"/>
-    <tag Name="Postfix" Value="Il est gravé avec un prédicateur, la main tendue, sur chaque rayon."/>
+    <tag Name="DisplayName" Value="le Six Day Stilt"/>
+    <tag Name="Postfix" Value="Un prédicateur, la main tendue, y est gravé sur chaque rayon."/>
   </object>
   <object Name="Data_Asterisk_Mopango" Load="Merge">
     <tag Name="DisplayName" Value="le mopango"/>
-    <tag Name="Postfix" Value="Il est gravé avec des étoiles sur chaque rayon et une rondure circulaire autour du centre."/>
+    <tag Name="Postfix" Value="Il est estampé d’éclats d’étoile le long de chaque rayon, et d’une rondeur circulaire autour du moyeu."/>
   </object>
   <object Name="Data_Asterisk_Pariahs" Load="Merge">
-    <tag Name="DisplayName" Value="les paria"/>
-    <tag Name="Postfix" Value="Il est gravé avec des routes sinuantes, une seule figure marchant sur elles."/>
+    <tag Name="DisplayName" Value="les parias"/>
+    <tag Name="Postfix" Value="Des routes sinueuses y sont gravées, qu’arpente une seule silhouette solitaire."/>
   </object>
   <object Name="Data_Asterisk_Chavvah" Load="Merge">
     <tag Name="DisplayName" Value="Chavvah"/>
-    <tag Name="Postfix" Value="Il est gravé avec des racines cristallines qui s’enroulent autour de chaque rayon."/>
+    <tag Name="Postfix" Value="Des racines cristallines y sont gravées, enlaçant chaque rayon."/>
   </object>
 </objects>
