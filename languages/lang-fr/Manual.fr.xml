@@ -6,7 +6,9 @@ Utilisez ensuite le reste de cette aide comme manuel de référence.
 
 {{W|1. Se déplacer}}
 
-{{?KB|Déplacez-vous avec les touches directionnelles (~CmdMoveN, ~CmdMoveE, etc.) ou en cliquant sur la carte.}}{{?Gamepad|Indiquez une direction avec ~UI:Navigate et appuyez sur ~Take A Step pour avancer d’une case, ou maintenez ~Take A Step pour vous déplacer en continu.}}{{?Gamepad|
+{{?KB|Déplacez-vous avec les touches directionnelles (~CmdMoveN, ~CmdMoveE, etc.)
+ou en cliquant sur la carte.}}{{?Gamepad|Indiquez une direction avec ~UI:Navigate et appuyez sur ~Take A Step
+pour avancer d’une case, ou maintenez ~Take A Step pour vous déplacer en continu.}}{{?Gamepad|
 Vous pouvez aussi explorer automatiquement la carte avec ~CmdAutoExplore.}}
 
 {{W|2. Interagir avec les choses}}
@@ -15,18 +17,19 @@ Placez-vous à côté d’un PNJ ou d’un autre objet et appuyez sur ~CmdUse.
 
 {{W|3. Examiner les choses}}
 
-{{?KB|Appuyez sur }}~CmdLook pour passer en mode Observation, puis déplacez le curseur sur la carte.{{?KB|
-Vous pouvez aussi faire un {{hotkey|right-click}} pour examiner rapidement.}}
+{{?KB|Appuyez sur }}~CmdLook pour passer en mode Observation, puis déplacez
+le curseur sur la carte.{{?KB|
+Ou faites un {{hotkey|clic droit}} pour un coup d’œil rapide.}}
 
 {{W|4. Utiliser vos capacités}}
 
 {{?KB|Cliquez sur un bouton de la barre de capacités en bas de l’écran
-ou appuyez sur le raccourci correspondant.}}{{?Gamepad|Parcourez la barre de raccourcis en bas de l’écran avec ~UI:Navigate/left et ~UI:Navigate/right,
-puis appuyez sur ~Use Ability pour utiliser une capacité.}}
+ou appuyez sur le raccourci correspondant.}}{{?Gamepad|Parcourez la barre de raccourcis en bas de l’écran avec ~UI:Navigate/left
+et ~UI:Navigate/right, puis appuyez sur ~Use Ability pour utiliser une capacité.}}
 
 {{W|5. Consulter votre fiche de personnage}}
 
-{{?KB|Appuyez sur ~CmdCharacter pour afficher les informations principales de votre personnage.
+{{?KB|Appuyez sur ~CmdCharacter pour afficher l’essentiel sur votre personnage.
 Appuyez sur ~CmdEquipment pour afficher votre équipement.
 Appuyez sur ~CmdInventory pour afficher votre inventaire.
 Appuyez sur ~CmdJournal pour afficher votre journal.
@@ -34,8 +37,8 @@ Appuyez sur ~CmdQuests pour afficher vos quêtes.
 Appuyez sur ~CmdSkillsPowers pour afficher vos compétences.
 Appuyez sur ~CmdFactions pour afficher vos relations avec les factions.
 
-Vous pouvez parcourir ces pages avec ~Page Left et ~Page Right.}}{{?Gamepad|Appuyez sur ~CmdCharacter pour afficher les informations principales de votre personnage.
-Parcourez les autres pages de votre fiche de personnage avec ~Page Left et ~Page Right.}}
+Vous pouvez parcourir ces pages avec ~Page Left et ~Page Right.}}{{?Gamepad|Appuyez sur ~CmdCharacter pour afficher l’essentiel sur votre personnage.
+Parcourez les autres pages de votre fiche avec ~Page Left et ~Page Right.}}
 
 {{W|6. Afficher la liste des points d’intérêt}}
 
@@ -43,252 +46,284 @@ Appuyez sur ~CmdMoveToPointOfInterest.
 
 {{W|7. Afficher des informations supplémentaires sur les objets de la carte}}
 
-Appuyez sur ~Highlight pour afficher une surcouche donnant des informations supplémentaires, comme l’hostilité des créatures
-(rouge = hostile, jaune = neutre, vert = amicale), et fait ressortir clairement
-les objets intéressants.
+Appuyez sur ~Highlight pour afficher une surcouche avec plus d’informations,
+comme l’hostilité des créatures (rouge = hostile, jaune = neutre,
+vert = amicale), et une vue claire des objets intéressants.
 
 {{W|8. Passer à une autre carte}}
 
-Il suffit de sortir de l’écran, ou d’accéder à la carte du monde avec ~CmdMoveU.
+Sortez simplement de l’écran, ou gagnez la carte du monde avec ~CmdMoveU.
 
 {{W|9. Attaquer un ennemi}}
 
-Pour effectuer une attaque de base, avancez simplement sur une créature hostile.
+Pour une attaque de base, avancez simplement sur une créature hostile.
 Vous pouvez aussi utiliser une capacité d’attaque.
 </topic>
   <topic name="Attributes" DisplayName="Attributs">
 [[{{C|Force}}]]
-Votre Force détermine les dégâts que vous infligez au corps à corps (en améliorant
-votre pénétration d’armure), votre capacité à résister aux déplacements forcés et votre
-capacité de charge.
+Votre Force détermine les dégâts que vous infligez au corps à corps (en
+améliorant votre pénétration d’armure), votre capacité à résister aux
+déplacements forcés et votre capacité de charge.
 
 [[{{C|Agilité}}]]
-Votre Agilité détermine votre précision avec les armes de corps à corps et à distance,
-ainsi que votre capacité à esquiver les attaques.
+Votre Agilité détermine votre précision avec les armes de corps à corps et à
+distance, ainsi que votre capacité à esquiver les attaques.
 
 [[{{C|Endurance}}]]
-Votre Endurance détermine votre nombre de points de vie, votre vitesse de régénération
-des points de vie et votre capacité à résister au poison et aux maladies.
+Votre Endurance détermine votre nombre de points de vie, votre vitesse de
+régénération des points de vie et votre capacité à résister au poison et aux
+maladies.
 
 [[{{C|Intelligence}}]]
-Votre Intelligence détermine votre nombre de points de compétence et votre capacité
-à examiner les artefacts.
+Votre Intelligence détermine votre nombre de points de compétence et votre
+capacité à examiner les artefacts.
 
 [[{{C|Volonté}}]]
-Votre Volonté modifie le temps de recharge de vos capacités activées, détermine votre
-capacité à résister aux attaques mentales et modifie la vitesse de régénération de vos
-points de vie.
+Votre Volonté modifie le temps de recharge de vos capacités activées,
+détermine votre capacité à résister aux attaques mentales et modifie la
+vitesse de régénération de vos points de vie.
 
 [[{{C|Ego}}]]
-Votre Ego détermine la puissance de vos mutations mentales, votre capacité à marchander
-avec les commerçants et votre capacité à dominer la volonté des autres êtres vivants.
+Votre Ego détermine la puissance de vos mutations mentales, votre capacité à
+marchander avec les commerçants et votre capacité à dominer la volonté des
+autres êtres vivants.
 
 [[{{C|Valeur d’armure et valeur d’esquive (VA / VE)}}]]
-Votre valeur d’armure (VA) mesure votre protection contre les attaques physiques qui vous
-touchent. Plus elle est élevée, moins une attaque adverse risque de vous infliger de graves
-dégâts. La plupart des personnages commencent avec une VA de base de 0.
+Votre valeur d’armure (VA) mesure votre protection contre les attaques
+physiques qui vous touchent. Plus elle est élevée, moins une attaque adverse
+risque de vous infliger de graves dégâts. La plupart des personnages
+commencent avec une VA de base de 0.
 
-Votre valeur d’esquive (VE) mesure la probabilité que les attaques physiques vous touchent.
-Plus elle est élevée, moins une attaque adverse risque de vous atteindre. Votre VE est
-modifiée par votre modificateur d’Agilité. La plupart des personnages commencent avec une
-VE de base de 6.
+Votre valeur d’esquive (VE) mesure la probabilité que les attaques physiques
+vous touchent. Plus elle est élevée, moins une attaque adverse risque de
+vous atteindre. Votre VE est modifiée par votre modificateur d’Agilité. La
+plupart des personnages commencent avec une VE de base de 6.
 
 [[{{C|Armure mentale (AM)}}]]
-Votre armure mentale (AM) mesure votre protection contre les attaques mentales, de la même
-façon que votre valeur d’armure mesure votre protection contre les attaques physiques.
-Plus elle est élevée, moins une attaque mentale adverse risque d’avoir un effet grave sur
-vous. Votre AM est modifiée par votre modificateur de Volonté. La plupart des personnages
+Votre armure mentale (AM) mesure votre protection contre les attaques
+mentales, de la même façon que votre valeur d’armure mesure votre protection
+contre les attaques physiques. Plus elle est élevée, moins une attaque
+mentale adverse risque d’avoir un effet grave sur vous. Votre AM est
+modifiée par votre modificateur de Volonté. La plupart des personnages
 commencent avec une AM de base de 4.
 
 [[{{C|Rapidité (RAP)}}]]
-Votre Rapidité mesure la vitesse à laquelle vous accomplissez chacune de vos actions.
-Votre Rapidité de base est de 100. Notez qu’il existe très peu de moyens d’augmenter
-cette valeur.
+Votre Rapidité mesure la vitesse à laquelle vous accomplissez chacune de vos
+actions. Votre Rapidité de base est de 100. Notez qu’il existe très peu de
+moyens d’augmenter cette valeur.
 
 [[{{C|Vitesse de déplacement (VD)}}]]
-Votre vitesse de déplacement mesure la vitesse à laquelle vous marchez ou volez.
-Votre vitesse de déplacement de base est de 100.
+Votre vitesse de déplacement mesure la vitesse à laquelle vous marchez ou
+volez. Votre vitesse de déplacement de base est de 100.
 
 [[{{C|Température (T)}}]]
-Votre température indique à quel point vous avez chaud ou froid. Si vous êtes transi·e,
-votre Rapidité est réduite de moitié. Si vous êtes gelé·e, vous ne pouvez plus effectuer
-d’actions physiques. Si vous êtes en feu, vous subissez des dégâts de chaleur à chaque tour
-jusqu’à ce que votre température diminue.
+Votre température indique à quel point vous avez chaud ou froid. Si le froid
+vous transit, votre Rapidité est réduite de moitié. Si le gel vous prend,
+vous ne pouvez plus effectuer d’actions physiques. Si vous êtes en feu, vous
+subissez des dégâts de chaleur à chaque tour jusqu’à ce que votre
+température diminue.
 
 [[{{C|Résistance à l’acide}}]]
-Votre résistance à l’acide mesure la quantité de dégâts d’acide que vous absorbez.
-Sa valeur de base est de 0. À 100, vous êtes immunisé·e aux dégâts d’acide.
+Votre résistance à l’acide mesure la quantité de dégâts d’acide que vous
+absorbez. Sa valeur de base est de 0. À 100, vous ne subissez aucun dégât
+d’acide.
 
 [[{{C|Résistance au froid}}]]
-Votre résistance au froid mesure la quantité de dégâts de froid que vous absorbez et votre
-isolation contre les effets qui réduisent votre température. Sa valeur de base est de 0.
-À 100, vous êtes immunisé·e aux dégâts de froid et votre température ne peut plus diminuer.
+Votre résistance au froid mesure la quantité de dégâts de froid que vous
+absorbez et votre isolation contre les effets qui réduisent votre
+température. Sa valeur de base est de 0. À 100, vous ne subissez aucun dégât
+de froid et votre température ne peut plus diminuer.
 
 [[{{C|Résistance électrique}}]]
-Votre résistance électrique mesure la quantité de dégâts électriques que vous absorbez et
-votre résistance au courant électrique. Sa valeur de base est de 0. À 100, vous êtes
-immunisé·e aux dégâts électriques et ne conduisez pas l’électricité.
+Votre résistance électrique mesure la quantité de dégâts électriques que
+vous absorbez et votre résistance au courant électrique. Sa valeur de base
+est de 0. À 100, vous ne subissez aucun dégât électrique et ne conduisez pas
+l’électricité.
 
 [[{{C|Résistance à la chaleur}}]]
-Votre résistance à la chaleur mesure la quantité de dégâts de chaleur que vous absorbez et
-votre isolation contre les effets qui augmentent votre température. Sa valeur de base est
-de 0. À 100, vous êtes immunisé·e aux dégâts de chaleur et votre température ne peut plus
-augmenter.
+Votre résistance à la chaleur mesure la quantité de dégâts de chaleur que
+vous absorbez et votre isolation contre les effets qui augmentent votre
+température. Sa valeur de base est de 0. À 100, vous ne subissez aucun dégât
+de chaleur et votre température ne peut plus augmenter.
 </topic>
   <topic name="Skills" DisplayName="Compétences">
-Vos compétences représentent les aptitudes acquises au cours de votre vie. Chaque arbre de
-compétences en regroupe plusieurs. Vous commencez avec différentes compétences déterminées
-par votre caste ou votre vocation. Vous pouvez en acheter d’autres en dépensant les points
-de compétence gagnés à chaque niveau ; plus votre Intelligence est élevée, plus vous recevez
-de points de compétence.
+Vos compétences représentent les aptitudes acquises au cours de votre vie.
+Chaque arbre de compétences en regroupe plusieurs. Vous commencez avec
+différentes compétences déterminées par votre caste ou votre vocation. Vous
+pouvez en acheter d’autres en dépensant les points de compétence gagnés à
+chaque niveau ; plus votre Intelligence est élevée, plus vous recevez de
+points de compétence.
 
-Pour acheter une nouvelle compétence, vous devez d’abord acquérir la compétence racine de
-son arbre. Vous devez également satisfaire à ses prérequis d’attributs ou de pouvoirs. Votre
-caste ou votre vocation peut toutefois vous accorder certaines compétences sans leur
-compétence racine.
+Pour acheter une nouvelle compétence, vous devez d’abord acquérir la
+compétence racine de son arbre. Vous devez également satisfaire à ses
+prérequis d’attributs ou de pouvoirs. Votre caste ou votre vocation peut
+toutefois vous accorder certaines compétences sans leur compétence racine.
 
-Les compétences confèrent souvent des capacités activées. Après avoir acheté une compétence,
-vous pouvez accéder à sa capacité depuis le menu Gérer les capacités ('~CmdAbilities').
+Les compétences confèrent souvent des capacités activées. Après avoir acheté
+une compétence, vous pouvez accéder à sa capacité depuis le menu Gérer les
+capacités ('~CmdAbilities').
 </topic>
   <topic name="Mutations and Defects" DisplayName="Mutations et défauts">
-Les mutations sont des pouvoirs biologiques particuliers dont sont dotés les habitants de
-Qud ; les Pur-souche des arcologies extérieures n’en possèdent pas. Il existe deux types de
-mutations : physiques et mentales. Chaque mutation possède un niveau. Le niveau de vos
-mutations physiques et le temps de recharge des capacités qu’elles confèrent sont fixes.
-En revanche, le niveau de vos mutations mentales est modifié par votre modificateur d’Ego,
-et le temps de recharge de leurs capacités varie de 5 % pour chaque point de Volonté
-au-dessus ou en dessous de 16.
+Les mutations sont des pouvoirs biologiques particuliers dont sont dotés les
+habitants de Qud ; les Purs-souches des arcologies extérieures n’en
+possèdent pas. Il existe deux types de mutations : physiques et mentales.
+Chaque mutation possède un niveau. Le niveau de vos mutations physiques et
+le temps de recharge des capacités qu’elles confèrent sont fixes. En
+revanche, le niveau de vos mutations mentales est modifié par votre
+modificateur d’Ego, et le temps de recharge de leurs capacités varie de 5%
+pour chaque point de Volonté au-dessus ou en dessous de 16.
 
-La plupart des personnages commencent avec des mutations de niveau 1. Vous gagnez un point
-de mutation à chaque nouveau niveau et pouvez le dépenser pour augmenter de 1 le niveau de
-l’une de vos mutations. Aucune mutation ne peut dépasser 1 + la moitié de votre niveau de
-personnage. De plus, les points de mutation ne peuvent augmenter une mutation qu’au niveau
-10, même si votre Ego peut porter vos mutations mentales au-delà de cette limite.
+La plupart des personnages commencent avec des mutations de niveau 1. Vous
+gagnez un point de mutation à chaque nouveau niveau et pouvez le dépenser
+pour augmenter de 1 le niveau de l’une de vos mutations. Aucune mutation ne
+peut dépasser 1 + la moitié de votre niveau de personnage. De plus, les
+points de mutation ne peuvent augmenter une mutation qu’au niveau 10, même
+si votre Ego peut porter vos mutations mentales au-delà de cette limite.
 
-Vous pouvez aussi dépenser 4 points de mutation pour choisir une nouvelle mutation parmi
-trois propositions aléatoires. La mutation choisie commence au niveau 1. Une Chimère ne se
-voit proposer que des mutations physiques ; un Esper, que des mutations mentales ; les autres
-personnages reçoivent trois choix entièrement aléatoires. Les mutations confèrent souvent des
-capacités activées. Après avoir obtenu une mutation, vous pouvez accéder à sa capacité depuis
-le menu Gérer les capacités ('~CmdAbilities').
+Vous pouvez aussi dépenser 4 points de mutation pour choisir une nouvelle
+mutation parmi trois propositions aléatoires. La mutation choisie commence
+au niveau 1. Une Chimère ne se voit proposer que des mutations physiques ;
+un Esper, que des mutations mentales ; les autres personnages reçoivent
+trois choix entièrement aléatoires. Les mutations confèrent souvent des
+capacités activées. Après avoir obtenu une mutation, vous pouvez accéder à
+sa capacité depuis le menu Gérer les capacités ('~CmdAbilities').
 
-Les défauts sont des mutations aux effets principalement négatifs. Certains mutants commencent
-avec un seul défaut. Les défauts ne possèdent pas de niveau.
+Les défauts sont des mutations aux effets principalement négatifs. Certains
+mutants commencent avec un seul défaut. Les défauts ne possèdent pas de
+niveau.
 </topic>
   <topic name="Artifacts" DisplayName="Artifacts">
-Les artefacts sont des objets d’une complexité technologique telle que peu d’habitants de Qud
-les comprennent. Un artefact non identifié vous apparaît comme un « artefact étrange ». Vous
-pouvez l’examiner pour tenter de l’identifier. En cas de réussite, vous réduisez le nombre de
-fonctions possibles : ce qui semblait n’être qu’un « gourdin » pourra, par exemple, être
-reconnu comme un « fusil ». Vous finirez peut-être par l’identifier complètement. Chaque échec
-d’identification comporte toutefois un faible risque de briser l’objet. Vos chances de réussite
-dépendent de votre Intelligence.
+Les artefacts sont des objets d’une complexité technologique telle que peu
+d’habitants de Qud les comprennent. Un artefact non identifié vous apparaît
+comme un « artefact étrange ». Vous pouvez l’examiner pour tenter de
+l’identifier. En cas de réussite, vous réduisez le nombre de fonctions
+possibles : ce qui semblait n’être qu’un « gourdin » pourra, par exemple,
+être reconnu comme un « fusil ». Vous finirez peut-être par l’identifier
+complètement. Chaque échec d’identification comporte toutefois un faible
+risque de briser l’objet. Vos chances de réussite dépendent de votre
+Intelligence.
 </topic>
   <topic name="Tonics" DisplayName="Toniques">
-Les toniques sont des préparations chimiques qui améliorent vos caractéristiques mentales et
-physiques de diverses manières. Ce sont des artefacts : vous devez donc les identifier pour
-comprendre leurs effets. Ingérer un tonique alors qu’un autre agit déjà est dangereux ; plus
-vous en ingérez, plus ils risquent de réagir défavorablement entre eux. Une Endurance élevée
-augmente vos chances de supporter plusieurs toniques sans effet indésirable.
+Les toniques sont des préparations chimiques qui améliorent vos
+caractéristiques mentales et physiques de diverses manières. Ce sont des
+artefacts : vous devez donc les identifier pour comprendre leurs effets.
+Ingérer un tonique alors qu’un autre agit déjà est dangereux ; plus vous en
+ingérez, plus ils risquent de réagir défavorablement entre eux. Une
+Endurance élevée augmente vos chances de supporter plusieurs toniques sans
+effet indésirable.
 
-Les toniques produisent des effets plus puissants chez les Pur-souche que chez les humains
-mutants. La chimie corporelle instable des mutants leur donne également 5 % de chances qu’un
-tonique produise un effet indésirable à la place de son effet normal.
+Les toniques produisent des effets plus puissants chez les Purs-souches que
+chez les humains mutants. La chimie corporelle instable des mutants leur
+donne également 5% de chances qu’un tonique produise un effet indésirable à
+la place de son effet normal.
 
-La compétence Bricolage permet de préparer des toniques. Outre des bits, leur fabrication
-nécessite souvent un ingrédient naturel.
+La compétence Bricolage permet de préparer des toniques. Outre des bits,
+leur fabrication nécessite souvent un ingrédient naturel.
 </topic>
   <topic name="Weapons and Armor" DisplayName="Armes et armures">
 [[{{C|Armes}}]]
-Chaque arme possède une valeur de pénétration et une valeur de dégâts (par exemple,
-{{C|→}}4 et {{R|♥}}1d4). La pénétration des armes de corps à corps dépend de votre Force,
-mais elle est plafonnée selon le matériau de l’arme ; examinez une arme avec 'l' pour voir
-son plafond de pénétration. Les armes de tir possèdent une pénétration fixe qui ne dépend pas
-de votre Force. Les armes peuvent aussi modifier d’autres caractéristiques ; examinez-les avec
-'l' pour connaître tous leurs effets.
+Chaque arme possède une valeur de pénétration et une valeur de dégâts (par
+exemple, {{C|→}}4 et {{R|♥}}1d4). La pénétration des armes de corps à corps dépend de
+votre Force, mais elle est plafonnée selon le matériau de l’arme ; examinez
+une arme avec 'l' pour voir son plafond de pénétration. Les armes de tir
+possèdent une pénétration fixe qui ne dépend pas de votre Force. Les armes
+peuvent aussi modifier d’autres caractéristiques ; examinez-les avec 'l'
+pour connaître tous leurs effets.
 
 [[{{C|Armures}}]]
-La plupart des pièces d’armure possèdent une valeur d’armure et une valeur d’esquive (par
-exemple, {{b|♦}}4 {{K|○}}4), qui augmentent vos propres {{b|♦}}VA et {{K|○}}VE (voir
-{{g|Attributs}}). Les pièces d’armure peuvent aussi modifier d’autres caractéristiques ;
-examinez-les avec 'l' pour connaître tous leurs effets.
+La plupart des pièces d’armure possèdent une valeur d’armure et une valeur
+d’esquive (par exemple, {{b|♦}}4 {{K|○}}4), qui augmentent vos propres {{b|♦}}VA et {{K|○}}VE (voir
+{{g|Attributs}}). Les pièces d’armure peuvent aussi modifier d’autres
+caractéristiques ; examinez-les avec 'l' pour connaître tous leurs effets.
 </topic>
   <topic name="Combat" DisplayName="Combat">
 [[{{C|Combat au corps à corps}}]]
-Le combat au corps à corps oppose deux adversaires adjacents équipés d’armes de mêlée
-ordinaires, comme des épées, des dagues, des haches ou des gourdins. Pour attaquer un
-adversaire hostile adjacent, déplacez-vous simplement dans sa direction. Pour attaquer
-autre chose, comme un adversaire non hostile ou un mur, utilisez '~CmdAttackDirection'
-et choisissez la direction dans laquelle vous souhaitez attaquer.
+Le combat au corps à corps oppose deux adversaires adjacents équipés d’armes
+de mêlée ordinaires, comme des épées, des dagues, des haches ou des
+gourdins. Pour attaquer un adversaire hostile adjacent, déplacez-vous
+simplement dans sa direction. Pour attaquer autre chose, comme un adversaire
+non hostile ou un mur, utilisez '~CmdAttackDirection' et choisissez la
+direction dans laquelle vous souhaitez attaquer.
 
-Lorsque vous effectuez une attaque au corps à corps contre une cible, les événements
-suivants se produisent :
+Lorsque vous effectuez une attaque au corps à corps contre une cible, les
+événements suivants se produisent :
 
 [[{{c|1. Déterminer si vous touchez la cible.}}]]
-Votre jet d’attaque est égal à 1d20, plus votre modificateur d’Agilité et tous les bonus
-conférés par votre arme ou vos compétences. Si ce résultat dépasse la valeur d’esquive
-(VE) de votre adversaire, vous le touchez. Une icône en forme de cercle vide au-dessus de
-votre cible indique que votre attaque a échoué.
+Votre jet au toucher est égal à 1d20, plus votre modificateur d’Agilité et
+tous les bonus conférés par votre arme ou vos compétences. Si ce résultat
+dépasse la valeur d’esquive (VE) de votre adversaire, vous le touchez. Une
+icône en forme de cercle vide au-dessus de votre cible indique que votre
+attaque a manqué.
 
 [[{{c|2. Déterminer si un bouclier bloque l’attaque.}}]]
-Si la cible est équipée d’un bouclier, elle a 25 % de chances de base de bloquer avec,
-une probabilité qui augmente grâce aux compétences. Un blocage réussi ajoute la valeur
-d’armure (VA) du bouclier à la VA de la cible pour cette attaque.
+Si la cible est équipée d’un bouclier, elle a 25% de chances de base de
+bloquer l’attaque, et davantage selon ses compétences. Un blocage réussi
+ajoute la valeur d’armure (VA) du bouclier à la VA de la cible pour cette
+attaque.
 
 [[{{c|3. Déterminer à quel point votre attaque pénètre l’armure de la cible.}}]]
-Chaque arme possède une valeur de pénétration ({{C|→}}4, par exemple). Cette valeur
-représente la valeur d’armure (VA) que votre arme pénètre généralement sans difficulté.
-Si la valeur de pénétration de votre arme dépasse largement la VA de la cible, votre arme
-pénétrera probablement plusieurs fois. Chaque fois que votre arme pénètre l’armure de la
-cible, celle-ci subit des dégâts égaux à la valeur de dégâts de votre arme ({{R|♥}}1d4, par
-exemple). Une icône en forme de cercle plein au-dessus de la cible indique que votre attaque
-l’a touchée sans parvenir à pénétrer son armure. Une icône en forme de cœur indique que
-votre attaque a touché la cible et pénétré son armure.
+Chaque arme possède une valeur de pénétration ({{C|→}}4, par exemple). Cette
+valeur représente la valeur d’armure (VA) que votre arme pénètre
+généralement sans difficulté. Si la valeur de pénétration de votre arme
+dépasse largement la VA de la cible, votre arme pénétrera probablement
+plusieurs fois. Chaque fois que votre arme pénètre l’armure de la cible,
+celle-ci subit des dégâts égaux à la valeur de dégâts de votre arme ({{R|♥}}1d4,
+par exemple). Une icône en forme de cercle plein au-dessus de la cible
+indique que votre attaque l’a touchée sans parvenir à pénétrer son armure.
+Une icône en forme de cœur indique que votre attaque a touché la cible et
+pénétré son armure.
 
 [[{{c|4. Déterminer si plusieurs attaques sont effectuées.}}]]
-Vous avez 15 % de chances d’effectuer une attaque supplémentaire avec votre main
-secondaire. Les personnages possédant plusieurs membres peuvent effectuer encore d’autres
-attaques.
+Vous avez 15% de chances d’effectuer une attaque supplémentaire avec votre
+main secondaire. Les personnages possédant plusieurs membres peuvent
+effectuer encore d’autres attaques.
 
 [[{{C|Combat à distance}}]]
-Le combat à distance oppose deux adversaires équipés d’armes de tir, comme des arcs, des
-pistolets ou des fusils. Pour effectuer une attaque à distance, appuyez sur '~CmdFire' afin
-de viser avec votre arme, puis de nouveau sur '~CmdFire' pour tirer.
+Le combat à distance oppose deux adversaires équipés d’armes de tir, comme
+des arcs, des pistolets ou des fusils. Pour effectuer une attaque à
+distance, appuyez sur '~CmdFire' afin de viser avec votre arme, puis de
+nouveau sur '~CmdFire' pour tirer.
 
-Lorsque vous effectuez une attaque à distance, les événements suivants se produisent :
+Lorsque vous effectuez une attaque à distance, les événements suivants se
+produisent :
 
 [[{{c|1. Déterminer la trajectoire de votre projectile.}}]]
-L’écart probable d’un projectile par rapport à sa trajectoire prévue dépend de votre
-Agilité et de la précision de votre arme.
+L’écart probable d’un projectile par rapport à sa trajectoire prévue dépend
+de votre Agilité et de la précision de votre arme.
 
-[[{{c|2. Toucher le premier objet de taille moyenne ou supérieure situé sur la}}
-{{c|trajectoire.}}]]
+[[{{c|2. Toucher le premier objet de taille moyenne ou plus sur la trajectoire}}
+{{c|du projectile.}}]]
 
 [[{{c|3. Déterminer à quel point le projectile pénètre l’armure de la cible.}}]]
-Cette étape se résout de la même manière que pour une attaque au corps à corps.
+Cette étape se résout de la même manière que pour une attaque au corps à
+corps.
 
 [[{{c|4. Déterminer si plusieurs attaques sont effectuées.}}]]
-Certaines compétences vous permettent de tirer plusieurs projectiles avec certaines armes
-à distance.
+Certains pouvoirs vous permettent de tirer plusieurs projectiles avec
+certaines armes de tir.
 
-Si vous êtes engagé·e au corps à corps avec plusieurs adversaires hostiles, chacune de vos
-attaques à distance a 50 % de chances de dévier (de 45 degrés vers la gauche ou la droite).
+Si vous êtes aux prises, au corps à corps, avec plusieurs adversaires
+hostiles, chacune de vos attaques à distance a 50% de chances de dévier (de
+45 degrés vers la gauche ou la droite).
 </topic>
-  <topic name="Saving Throws" DisplayName="Lancers de sauvegarde">
-Certains effets ou certaines capacités obligent les créatures à réussir un jet de sauvegarde
-sous peine d’en subir les conséquences. Chaque jet de sauvegarde est associé à un attribut et
-à une difficulté. Pour le réussir, lancez 1d20 et ajoutez le modificateur de l’attribut
-concerné. Si le résultat atteint ou dépasse la difficulté, le jet est réussi ; sinon, il
-échoue. Pour certains jets contre les capacités d’une créature, le modificateur d’attribut de
-cette créature s’ajoute également à la difficulté.
+  <topic name="Saving Throws" DisplayName="Jets de sauvegarde">
+Certains effets ou certaines capacités obligent les créatures à réussir un
+jet de sauvegarde sous peine d’en subir les conséquences. Chaque jet de
+sauvegarde est associé à un attribut et à une difficulté. Pour le réussir,
+lancez 1d20 et ajoutez le modificateur de l’attribut concerné. Si le
+résultat atteint ou dépasse la difficulté, le jet est réussi ; sinon, il
+échoue. Pour certains jets contre les capacités d’une créature, le
+modificateur d’attribut de cette créature s’ajoute également à la
+difficulté.
 </topic>
   <topic name="Action Costs" DisplayName="Coûts d’action">
-Le temps nécessaire pour accomplir une action est représenté par son coût en action. La
-plupart des tâches ont un coût de 1 000. Votre Rapidité augmente la vitesse à laquelle vous
-récupérez ce coût et vous permet ainsi d’agir plus souvent que les créatures plus lentes.
+Le temps nécessaire pour accomplir une action est représenté par son coût en
+action. La plupart des tâches ont un coût de 1000. Votre Rapidité augmente
+la vitesse à laquelle vous récupérez ce coût et vous permet ainsi d’agir
+plus souvent que les créatures plus lentes.
 
-Certaines compétences, mutations et pièces d’équipement vous permettent d’effectuer des
-actions précises à coût réduit, voire nul.
+Certaines compétences, mutations et pièces d’équipement vous permettent
+d’effectuer des actions précises à coût réduit, voire nul.
 </topic>
   <topic name="Credits" DisplayName="Crédits">
 
@@ -296,27 +331,27 @@ actions précises à coût réduit, voire nul.
                       Brian Bucklew et Jason Grinblat
                       
 
-              QA &amp;&amp; Design supplémentaire - Nick Decapua
-              Programmation supplémentaire - Corey Frang
-                               Musique - Craig Hamilton            
-                                  QA - Autumn McDonell
-              Programmation supplémentaire - Bastia Rosen
-         Écriture et conception supplémentaires - Caelyn Sandel
-                    Musique supplémentaire - Brandon Tanner        
-                            Tile Art - Samuel Wilson
-                Conception supplémentaire de l’interface utilisateur - Polat Yarisci
-                        Design son - A Shell in the Pit
-            QA, Design supplémentaire, &amp;&amp;
-              Programmation supplémentaire - Thaumatic Systems        
-              Programmation supplémentaire - Brian Reynolds
-                       Conseiller juridique - Thomas C. Allison, P.A.
+       QA &amp;&amp; conception supplémentaire - Nick Decapua
+         Programmation supplémentaire - Corey Frang
+                              Musique - Craig Hamilton            
+                                   QA - Autumn McDonell
+         Programmation supplémentaire - Bastia Rosen
+Écriture &amp;&amp; conception supplémentaires - Caelyn Sandel
+               Musique supplémentaire - Brandon Tanner        
+              Illustration des tuiles - Samuel Wilson
+Conception d’interface supplémentaire - Polat Yarisci
+                    Conception sonore - A Shell in the Pit
+     QA, conception supplémentaire, &amp;&amp;
+         Programmation supplémentaire - Thaumatic Systems        
+         Programmation supplémentaire - Brian Reynolds
+                    Conseil juridique - Thomas C. Allison, P.A.
                       
-                      Art de fond - Cyril van der Haegen
-                            Art du logo - Laura &amp;&amp; Jeff Bucholtz
-                Gestion communautaire - Ivy Melinda &amp;&amp; l’équipe du maire
+                 Illustration de fond - Cyril van der Haegen
+                 Illustration du logo - Laura &amp;&amp; Jeff Bucholtz
+           Animation de la communauté - Ivy Melinda &amp;&amp; l’équipe du maire
 
 
-                                {{C|Publié par}}
+                                {{C|Édité par}}
                                 Kitfox Games
 
                                 Tina Liu
@@ -325,7 +360,7 @@ actions précises à coût réduit, voire nul.
                                 Tanya X. Short
                                 
 
-                                {{C|Merci spécialement}}
+                                {{C|Remerciements particuliers}}
                                 Ashenai
                                 Riley Vincent
                                 Gibbed
@@ -376,7 +411,7 @@ actions précises à coût réduit, voire nul.
                                 Tarn &amp;&amp; Zach Adams
                                 
 
-                                {{C|Patrons}}
+                                {{C|Mécènes}}
                                 Reed (mutated human) et Tiffany (rabbit)
                                 epsalon
                                 Tim Linscott
@@ -458,7 +493,7 @@ actions précises à coût réduit, voire nul.
                                 Ethan Rigby
                                 Ethan "Kobold" CB
                                 Maria Ross Colton Chamberlin
-                                {{w-W-Y-Y-Y-Y-Y-W-w sequence|Paingouin}} "Jordan B.
+                                {{w-W-Y-Y-Y-Y-Y-W-w sequence|Paingouin}} "Jordan B."
                                 James Lagervall
                                 Doug "Severian" Callahan
                                 Leo Durante
@@ -485,7 +520,7 @@ actions précises à coût réduit, voire nul.
 
   ]]
 </topic>
-  <topic name="Open Source Licenses" DisplayName="Licences à code source ouvert">
+  <topic name="Open Source Licenses" DisplayName="Licences open source">
 [[{{c|Licence pour Harmony (https://github.com/pardeike/Harmony)}}
   {{W|Licence MIT}}
 
@@ -496,7 +531,8 @@ actions précises à coût réduit, voire nul.
 
   Copyright (c) 2018 
   
-{{c|Licence pour UnityStandaloneFileBrowser (https://github.com/gkngkc/UnityStandaloneFileBrowser)}}
+{{c|Licence pour UnityStandaloneFileBrowser
+ (https://github.com/gkngkc/UnityStandaloneFileBrowser)}}
   {{W|Licence MIT}}
 
   Copyright (c) 2017 Gökhan Gökçe
@@ -513,9 +549,23 @@ actions précises à coût réduit, voire nul.
 
 
 {{W|Licence MIT}} {{c|- Texte intégral}}
-  Toute personne qui obtient une copie de ce logiciel et des fichiers de documentation associés (le "Logiciel") est autorisée, gratuitement, à utiliser le Logiciel sans restriction, y compris, sans limitation, les droits d’utilisation, de copie, de modification, de fusion, de publication, de distribution, de sous-licence et/ou de vente de copies du Logiciel, et à autoriser les personnes auxquelles le Logiciel est fourni pour le faire, sous réserve des conditions suivantes : l’avis de copyright ci-dessus et le présent avis d’autorisation doivent être inclus dans toutes les copies ou parties substantielles du Logiciel.
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions :
 
-  Le logiciel est fourni "tel quel", sans garantie de quelque nature que ce soit, expresse ou implicite, y compris mais sans s’y limiter, les garanties de commercialisation, d’aptitude à un usage particulier et de non-violation. En aucun cas les auteurs ou les titulaires des droits d’auteur ne seront tenus responsables de toute réclamation, dommage ou autre responsabilité, qu’elle soit dans le cadre d’une action contractuelle, délictuelle ou contraire, découlant du logiciel ou de l’utilisation ou d’autres transactions dans le logiciel.]]
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.]]
 
 </topic>
 </help>

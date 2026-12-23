@@ -15,16 +15,6 @@
 {"code": "N1", "context": "Tutorial ExploreWorldMap instruction (kbm)", "file": "Strings.fr.xml", "id": "There's a village to the north called Joppa. Let's go there.\n\nPress =commandKey:CmdMoveN= or =commandKey:AdventureMouseContextAction=."}
 {"code": "N1", "context": "Tutorial ExploreWorldMap instruction (kbm)", "file": "Strings.fr.xml", "id": "You can look around here just like on a local map.\n\nPress =commandKey:CmdLook="}
 {"code": "N1", "context": "Tutorial FightBear info", "file": "Strings.fr.xml", "id": "Oh! Another creature. Let's look at it more closely.\n\nWhen you come across something new, it's always a good idea to inspect it."}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=Across1]#1/page[]#3/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AlchemistMutterings]#1/page[]#1/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AmaranthinePrism]#1/page[]#2/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=AphorismsAboutBirds]#1/page[]#7/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=DagashasSpur]#1/page[]#1/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=Lives1]#1/page[]#6/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=MimicandMadpole]#1/page[]#2/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=MimicandMadpole]#1/page[]#3/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=NachamsRibbon]#1/page[]#1/text()"}
-{"code": "N1", "file": "Books.fr.xml", "key": "books/book[ID=VaamsLens]#1/page[]#1/text()"}
 {"code": "N1", "file": "Furniture.fr.xml", "key": "objects/object[Name=Harp]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BaseNephilimLightCircle]#1/part[Name=RulesDescription]#1/@Text"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BlazeTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
