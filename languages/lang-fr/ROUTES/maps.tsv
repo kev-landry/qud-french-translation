@@ -363,6 +363,8 @@ zone-name	Tunnels of Ur	tunnels d’Ur
 zone-name	Swilling Vast	vaste lampée
 zone-name	Tomb of the Eaters	tombe des Dévoreurs
 zone-name	rusted archway	arche rouillée
+zone-name	Rustwell	puits de rouille
+zone-name	Stiltgrounds	terres du Stilt
 
 # The hollow tree of Bey Lah (=EskhindRoadDirection=, VariableReplacers.fr.cs).
 road-direction	north	nord

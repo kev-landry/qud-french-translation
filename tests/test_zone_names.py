@@ -5,6 +5,14 @@ from pathlib import Path
 
 LANGUAGE = Path(__file__).resolve().parents[1] / 'languages/lang-fr'
 
+# The English names that the game looks for in the displayed name of a zone
+# (2.0.212.33: ZoneManager.SetActiveZone, SpreadPax.paxPlaces and paxPlacesAlias).
+SEARCHED = (
+    'Asphalt Mines', 'Bethesda Susa', 'City of Bones', 'Golgotha', 'Great Sea', 'Grit Gate',
+    'Joppa', 'Kyakukya', 'Omonporch', 'Red Rock', 'rusted archway', 'Rustwell', 'Six Day Stilt',
+    'Stiltgrounds', 'Swilling Vast', 'Tomb of the Eaters', 'Tunnels of Ur',
+)
+
 
 def zone_names():
     names = set()
@@ -23,6 +31,15 @@ class ZoneNameTests(unittest.TestCase):
             with self.subTest(place=english):
                 self.assertTrue(any(french.casefold() in name for name in names),
                                 f'"{french}" is not in a zone name of Worlds.fr.xml')
+
+    def test_every_searched_place_is_mapped_or_kept_in_english(self):
+        lines = (LANGUAGE / 'ROUTES/maps.tsv').read_text(encoding='utf-8').splitlines()
+        mapped = {line.split('\t')[1].casefold() for line in lines if line.startswith('zone-name\t')}
+        names = [name.casefold() for name in zone_names()]
+        for english in SEARCHED:
+            with self.subTest(place=english):
+                self.assertTrue(english.casefold() in mapped or any(english.casefold() in name for name in names),
+                                f'the game looks for "{english}": give it a zone-name line in ROUTES/maps.tsv')
 
 
 if __name__ == '__main__':
