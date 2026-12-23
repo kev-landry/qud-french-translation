@@ -456,6 +456,8 @@ accept the differences listed in `tools/token-equivalences.json`:
   sentence insists (*Allez y jeter un œil vous-même*);
 - `=pronouns.possessive=` may be left out of a gesture, which English writes between
   asterisks: `*secoue la tête*` for `*shakes =pronouns.possessive= head*`;
+- `=...is=` may be left out of a question, where French asks with another verb:
+  `Que fait =pet.a.name= ici ?` for `Why =pet.is= there =pet.a.name= here?`;
 - `=player.formalAddressTerm=` may be added, with `|le` or not, where English writes
   *friend*: `Que l’eau te garde, =player.formalAddressTerm|le=`;
 - `=ifplayerplural:vous:te=` may be added for a speaker who says *tu* to a player alone

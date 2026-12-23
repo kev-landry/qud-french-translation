@@ -61,6 +61,8 @@ TITLE_CAPITALS = re.compile(r"\|(?:title|titleCaseWithArticle|initLowerIfArticle
 TOKEN_RULES = load_rules()
 # What a character does while speaking: "*shakes =pronouns.possessive= head*".
 GESTURE = re.compile(r"\*[^*]+\*")
+# A sentence of a source text; a token holds no full stop followed by a space.
+SENTENCE = re.compile(r"(?<=[.!?])\s+")
 # Read by the French language provider. The game looks the attribute up under this
 # exact name, so another spelling ("Gender") or another value is ignored in game.
 GENDER = re.compile(r"/xtagGrammar\[\]#\d+/@(gender)$", re.I)
@@ -206,7 +208,9 @@ def check_tokens(source, value, location, findings):
     possessors = []
     tokens = source_tokens(value, possessors)
     gestures = [token for gesture in GESTURE.findall(source) for token in ident_tokens(gesture)]
-    missing, extra = token_difference(ident_tokens(source), tokens, TOKEN_RULES, gestures, possessors)
+    questions = [token for sentence in SENTENCE.split(source) if sentence.rstrip().endswith("?")
+                 for token in ident_tokens(sentence)]
+    missing, extra = token_difference(ident_tokens(source), tokens, TOKEN_RULES, gestures, possessors, questions)
     if missing or extra:
         findings["T1"].append({**location, "missing": missing, "extra": extra})
     elif tokens and stray_delimiter(value) and not stray_delimiter(source):

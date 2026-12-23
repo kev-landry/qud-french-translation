@@ -45,6 +45,7 @@ def load_rules(path=RULES_FILE):
         "addable": [key.split(".") for key in data["addable"]],
         "droppable": [key.split(".") for key in data["droppable"]],
         "droppable_in_gestures": [key.split(".") for key in data["droppable_in_gestures"]],
+        "droppable_in_questions": [key.split(".") for key in data["droppable_in_questions"]],
         "substitutions": [(_subject_pattern(source), french) for source, french in data["substitutions"]],
     }
 
@@ -142,7 +143,7 @@ def without_possessors(token, rules):
     return (rules["possessor"].sub("", token), possessors) if possessors else (token, [])
 
 
-def token_difference(source, target, rules, gestures=(), possessors=()):
+def token_difference(source, target, rules, gestures=(), possessors=(), questions=()):
     """Tokens missing from a translation and tokens it adds, as two sorted lists.
 
     Both arguments are lists of canonical tokens. The additions, omissions and
@@ -150,6 +151,7 @@ def token_difference(source, target, rules, gestures=(), possessors=()):
     the tokens of the source that are written in a gesture (*shakes his head*).
     possessors lists the possessors that the translation names with |of: each stands
     for one possessive token of the source.
+    questions lists the tokens of the source that are written in a question.
     """
     missing = Counter(source) - Counter(target)
     extra = Counter(target) - Counter(source)
@@ -176,6 +178,7 @@ def token_difference(source, target, rules, gestures=(), possessors=()):
                 missing[token] -= 1
                 break
     missing -= Counter(token for token in gestures if _is_listed(token, rules["droppable_in_gestures"]))
+    missing -= Counter(token for token in questions if _is_listed(token, rules["droppable_in_questions"]))
     lost = [token for token in missing.elements() if not _is_listed(token, rules["droppable"])]
     kept = [token for token in extra.elements() if not _is_listed(token, rules["addable"])]
     return sorted(lost), sorted(kept)

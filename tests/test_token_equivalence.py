@@ -101,6 +101,18 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.assertEqual(difference(["=object.the.name=", "=part.ordinalName="], ["=part.ordinalName|of#object="]),
                          (["=object.the.name="], []))
 
+    def test_the_verb_to_be_of_a_question_may_be_left_out(self):
+        def difference(english, french, questions=()):
+            return token_difference([canonical(token, RULES) for token in english],
+                                    [canonical(token, RULES) for token in french], RULES, (), (),
+                                    [canonical(token, RULES) for token in questions])
+
+        asked = ["=pet.is=", "=pet.a.name="]
+        self.assertEqual(difference(asked, ["=pet.a.name="], asked), ([], []))
+        # Not in a statement, and no other token.
+        self.assertEqual(difference(asked, ["=pet.a.name="]), (["=pet.is="], []))
+        self.assertEqual(difference(asked, ["=pet.is="], asked), (["=pet.a.name="], []))
+
     def test_postprocessor_word_may_be_translated(self):
         self.same("=object.name|when.confused:coral polyp|article=",
                   "=object.name|when.confused:polype de corail|article=")

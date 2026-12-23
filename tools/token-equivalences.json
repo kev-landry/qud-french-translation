@@ -45,6 +45,10 @@
     "droppable_in_gestures: the same, only for a token that the source writes between",
     "asterisks: *shakes =pronouns.possessive= head* is « *secoue la tête* » in French.",
     "",
+    "droppable_in_questions: the same, only for a token of a sentence of the source that",
+    "ends with a question mark. English asks with the verb \"to be\" where French has",
+    "another verb: \"Why =pet.is= there =pet.a.name= here?\" is « Que fait =pet.a.name= ici ? ».",
+    "",
     "substitutions: a token of the source, and the token that may take its place in a",
     "translation, once. {x} is the same subject on both sides. A name followed by a",
     "hard-coded verb becomes a verb token, which also conjugates for the player:",
@@ -92,6 +96,7 @@
   "addable": ["ifPlural", "isPlural", "ifplural", "isplural", "ifplayerplural", "formalAddressTerm"],
   "droppable": ["reflexive"],
   "droppable_in_gestures": ["pronouns.possessive"],
+  "droppable_in_questions": ["is"],
   "substitutions": [
     ["={x}.The.name=", "={x}.Does:*="],
     ["={x}.the.name=", "={x}.does:*="],
