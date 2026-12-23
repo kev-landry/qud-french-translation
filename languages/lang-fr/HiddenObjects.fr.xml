@@ -5,20 +5,20 @@
     <part Name="Description" Short="Une créature d’immensité gravit la ligne haute du regard et rayonne la Lumière-Dieu. Des hanches poudrées de paillettes du Spindle soutiennent une forme de créature esquissée à l’être par le rayonnement de fond sentient de ce plan, et de larges ailes à bandes sont affûtées pour planer sur les vents stellaires. Enfin, une lumière irisduelle, qui baratte sous =pronouns.possessive:f= peau de verre tx, se réfracte jusqu’au métaspectre de l’impossibilité et se déverse hors du corps en spirales de cornu."/>
     <part Name="Honorifics" Ordinary="{{M|Formée d’étoiles}}"/>
     <tag Name="PronounSet" Value="qe/qem/qyr"/>
-    <part Name="BlowAwayGas" Message="=subject.T= =verb:frapper= =subject.possessive= ailes cerclées et dissipe le =gas= !"/>
-    <part Name="TimeCubeProtection" Message="=subject.T= =verb:entrer= Un cocon de l’espace-temps !"/>
+    <part Name="BlowAwayGas" Message="=subject.T= =verb:battre= de =subject.possessive:pl= ailes à bandes et chasse au loin un nuage =gas|de= !"/>
+    <part Name="TimeCubeProtection" Message="=subject.T= =verb:entrer= dans un cocon d’espace-temps !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nephal_Starhoof" Load="Merge">
-    <part Name="Render" DisplayName="étoile de l’empreinte"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="sabot à l’empreinte d’étoile"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Prism Girshling" Load="Merge">
     <part Name="Render" DisplayName="girshlin prismatique"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Prism Girshling Cresh" Load="Merge">
-    <part Name="Render" DisplayName="crête de prisme"/>
+    <part Name="Render" DisplayName="crèche de prisme"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="LightCircleEhalcodon" Load="Merge">
@@ -372,7 +372,7 @@
   <object Name="Phasic Screw" Load="Merge">
     <part Name="Render" DisplayName="vis phasique"/>
     <part Name="Description" Short="Des panneaux quartzifères tournent en hélices tranchantes autour d’un pôle magnétique. Leurs faces de miroir renvoient des particules hors des dimensions latérales, à travers la poche affaiblie de l’interespace. Une fraction d’énergie est captée."/>
-    <part Name="ChargeSink" NameForStatus="HyperdimensionnelRotary"/>
+    <part Name="ChargeSink" NameForStatus="Rotor hyperdimensionnel"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseEaterMonument" Load="Merge">
@@ -415,7 +415,7 @@
   <object Name="Eater Sign 2" Load="Merge">
     <part Name="Render" DisplayName="panneau"/>
     <part Name="Description" Short="Des icônes en feu d’étoile sautillent sur un panneau de bronze holographique."/>
-    <part Name="Chat" Says="À l’est, vers les transporteurs du Point de Tifaret"/>
+    <part Name="Chat" Says="À l’est, vers les mouveurs du Point de Tifaret"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Sign 3" Load="Merge">
@@ -425,7 +425,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="StationWall" Load="Merge">
-    <part Name="Render" DisplayName="mur de la gare"/>
+    <part Name="Render" DisplayName="mur de station"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MotedAir" Load="Merge">
@@ -439,7 +439,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="QuantumReverbLightRail" Load="Merge">
-    <part Name="Render" DisplayName="rail léger"/>
+    <part Name="Render" DisplayName="rail de lumière"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Fromshunter" Load="Merge">
@@ -450,7 +450,7 @@
   <object Name="ProjectileFromShunter" Load="Merge">
     <part Name="Render" DisplayName="{{o|rayon déphasé}}"/>
     <part Name="Projectile" PassByVerb="discorporate"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gimeleth" Load="Merge">
@@ -491,7 +491,7 @@
   <object Name="Sheva Bell" Load="Merge">
     <part Name="Render" DisplayName="cloche chantante"/>
     <part Name="Description" Short="La panse de bronze stellaire luisant fut coulée contre la bouche parfaite d’un rotachthon et garnie d’un battant en zêtachrome. Quand on la sonne, l’onde sonore se décale en juxtaposition avec l’expérience subjective de qui l’écoute, et les rituels d’être et d’aller sont annoncés."/>
-    <part Name="Interactable" Action="le son"/>
+    <part Name="Interactable" Action="faire sonner"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Blueshifted Chrome" Load="Merge">
@@ -587,17 +587,17 @@
   <object Name="Eel Grass" Load="Merge">
     <part Name="Render" DisplayName="zostère"/>
     <part Name="Description" Short="Des mottes ondulantes tâtent l’air, assoiffées, et sécrètent une cire censée les protéger des éruptions empoisonnées de leur lointain soleil nain."/>
-    <xtagGrammar iArticle="" adjunctNoun="groupe" gender="f"/>
+    <xtagGrammar iArticle="" adjunctNoun="touffe" gender="f"/>
   </object>
   <object Name="Wheel of Qv" Load="Merge">
     <part Name="Render" DisplayName="roue de Qv"/>
     <part Name="Description" Short="Les spirales de la liane se serrent contre la pression d’une huitième dimension cachée de l’espace (qui ne s’active que hors de la densité du fluide étrange où elles ont coutume d’être submergées). Quand cela se produit, leurs broches croisées d’argon solide ronchonnent à une fréquence qui gangrène tous les métaux connus de la terre. &#10;"/>
-    <xtagGrammar iArticle="" adjunctNoun="groupe" gender="f"/>
+    <xtagGrammar iArticle="" adjunctNoun="touffe" gender="f"/>
   </object>
   <object Name="StarshipGeometricWall" Load="Merge">
     <part Name="Render" DisplayName="cloison géométrique"/>
     <part Name="Description" Short="Des bandes de fulcrète, de métal et de mousse protègent du vide de l’espace et offrent à l’intérieur plat une texture agréable à l’œil, qui tient le cœur haut dans les longues traversées."/>
-    <xtagGrammar massNoun="true" gender="f"/>
+    <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="StarshipGeometricWallBright Endcap" Load="Merge">
     <part Name="Render" DisplayName="mur intérieur"/>
@@ -647,13 +647,13 @@
   <object Name="Starship Pilot Console" Load="Merge">
     <part Name="Render" DisplayName="console de pilotage"/>
     <part Name="Description" Short="La lunule de verre montre des bras en spirale et les chenaux sans fin qui coulent entre eux. Pinces, curseurs, siffleurs et cadrans s’alignent sur le pourtour et donnent prise à la navigation dans le manifold."/>
-    <part Name="ChargeSink" NameForStatus="Contrôle de vol"/>
+    <part Name="ChargeSink" NameForStatus="Contrôle du vol stellaire"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starship Copilot Console" Load="Merge">
     <part Name="Render" DisplayName="console de copilote"/>
     <part Name="Description" Short="Des diagnostics de vaisseau et d’étoile dévalent la lunule de verre jusque dans les banques de données. Un déploiement de bascules, de glissoirs et de sphères de précision flanque le tableau de bord, sur des panneaux courbes, et donne prise aux requêtes dans le manifold."/>
-    <part Name="ChargeSink" NameForStatus="Surveillance des vols étoiles"/>
+    <part Name="ChargeSink" NameForStatus="Surveillance du vol stellaire"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starship1 ExitHatch" Load="Merge">
@@ -668,7 +668,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Starship1 Copilot Seat" Load="Merge">
-    <part Name="Render" DisplayName="siège du co-pilote"/>
+    <part Name="Render" DisplayName="siège de copilote"/>
     <part Name="Description" Short="Les coussins du siège sont coconnés de vinyle, à la teinte d’un océan gelé que la chaleur des marées libère et répand. Cadrans de commande, curseurs et interrupteurs quadrillent le panneau plat de l’accoudoir."/>
     <part Name="Chair" NameForStatus="Systèmes ergonomiques"/>
     <xtagGrammar gender="m"/>
@@ -698,7 +698,7 @@
   <object Name="Starship1 Status Panel" Load="Merge">
     <part Name="Render" DisplayName="panneau d’état"/>
     <part Name="Description" Short="En travers d’un champ de verre à vide et de chrome, des diodes clignotent en séquence hédronique."/>
-    <part Name="ChargeSink" NameForStatus="Les diodes d’état hédronique"/>
+    <part Name="ChargeSink" NameForStatus="Diodes d’état de l’hédron"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Starship1 Cargo Crate" Load="Merge">
@@ -730,7 +730,7 @@
   <object Name="Star Carousel Pilot Console" Load="Merge">
     <part Name="Render" DisplayName="console de pilotage"/>
     <part Name="Description" Short="Un panneau de lames sonores, aux rapports harmoniques, brille dans une lumière bleue sculptée. L’espace bourdonne du schéma de commande résiduel des vols passés."/>
-    <part Name="ChargeSink" NameForStatus="Spirale en piqué"/>
+    <part Name="ChargeSink" NameForStatus="Embardée en spirale"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Carousel Pilot Console N" Load="Merge">
@@ -744,7 +744,7 @@
   <object Name="Star Carousel Passenger Console 1" Load="Merge">
     <part Name="Render" DisplayName="console de pilotage"/>
     <part Name="Description" Short="Des représentations audiovisuelles du manifold d’humidité éclaboussent la surface holographique du panneau. Une petite mélodie, douce et vide, monte de la lumière d’en dessous."/>
-    <part Name="ChargeSink" NameForStatus="L’humidité exotique manifold"/>
+    <part Name="ChargeSink" NameForStatus="Manifold d’humidité exotique"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Star Carousel Passenger Console 2" Load="Merge">
@@ -841,7 +841,7 @@
   <object Name="ReshephWall3" Load="Merge">
     <part Name="Render" DisplayName="panneau d’état de l’ordinateur principal"/>
     <part Name="Description" Short="En travers d’un champ de verre à vide et de zêtachrome, des diodes clignotent en gyres."/>
-    <part Name="ChargeSink" NameForStatus="Observation qualitative"/>
+    <part Name="ChargeSink" NameForStatus="Observation des qualia"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReshephWall4" Load="Merge">
@@ -853,19 +853,19 @@
   <object Name="ReshephWall5" Load="Merge">
     <part Name="Render" DisplayName="lecteur à photons"/>
     <part Name="Description" Short="Des têtes laser tracent la mise en mouvement des galaxies spirales et gravent des hologrammes sur des plateaux de matière noire."/>
-    <part Name="ChargeSink" NameForStatus="ParcoursRadiationPalimpsest"/>
+    <part Name="ChargeSink" NameForStatus="Palimpseste du rayonnement de fond"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReshephWall6" Load="Merge">
     <part Name="Render" DisplayName="évent de normalité"/>
     <part Name="Description" Short="Des bouffées de normalité en cristallisation sont chassées par les évents d’échappement, pour garder les noyaux de calcul libres et phénoménologiquement souples."/>
-    <part Name="ChargeSink" NameForStatus="L’orthogonisation à travers le débit"/>
+    <part Name="ChargeSink" NameForStatus="Débit orthogonalisé"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReshephWall7" Load="Merge">
     <part Name="Render" DisplayName="échantillonneur d’aléa véritable"/>
     <part Name="Description" Short="Si une machine lance et arrête un monde avec assez de hâte, il s’engendre des qualia que l’on peut échantillonner mais non modéliser."/>
-    <part Name="ChargeSink" NameForStatus="Le mondeGen/WorldDestruct"/>
+    <part Name="ChargeSink" NameForStatus="Génération/Destruction de monde"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseHologramProjector" Load="Merge">
@@ -909,7 +909,7 @@
   <object Name="BaseArkCore" Load="Merge">
     <part Name="Render" DisplayName="noyau non déterministe"/>
     <part Name="Description" Short="Un rideau de bleu, de magenta et d’écarlate est tendu sur le réceptacle sacré, aux tons de lune-et-soleil et d’or d’hypernova (des spécifications de couleur transmises directement par l’être machinique issu de l’enthéos du dedans). De l’amatérialité brute est titrée hors de la paroi du conteneur et canalisée, par doses réglées, vers des processeurs qui la craquent afin de faire l’incalculable : décider à partir de rien."/>
-    <part Name="ChargeSink" NameForStatus="Matérialité"/>
+    <part Name="ChargeSink" NameForStatus="Amatérialité"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sheyd" Load="Merge">
@@ -919,7 +919,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sheyd_Claw" Load="Merge">
-    <part Name="Render" DisplayName="griffe de {{K|diamants}}"/>
+    <part Name="Render" DisplayName="griffe de {{K|diamant}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wood-Carved Bookshelf" Load="Merge">
@@ -938,8 +938,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wood-Carved Clothespress" Load="Merge">
-    <part Name="Render" DisplayName="presse à linge en bois sculpté"/>
-    <part Name="Description" Short="Nulle presse à linge, nul cabinet ne s’achève au cadran solaire sans un tiroir secret, où les enfants puissent garder leurs présents féeriques et les retrouver la nuit de leur projection de mort."/>
+    <part Name="Render" DisplayName="armoire à linge en bois sculpté"/>
+    <part Name="Description" Short="Nulle armoire à linge, nul cabinet ne s’achève au cadran solaire sans un tiroir secret, où les enfants puissent garder leurs présents féeriques et les retrouver la nuit de leur projection de mort."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wood-Carved Table" Load="Merge">
@@ -965,7 +965,7 @@
   <object Name="Star Orchid Limestone" Load="Merge">
     <part Name="Render" DisplayName="calcaire d’orchidée stellaire"/>
     <part Name="Description" Short="De l’astrocalcite brute, fondue dans l’échappement des vaisseaux stellaires, garde les biogéométries et les teintes vives de la vie à coquille. Elle finira pressurisée et polie jusqu’à sa forme de maçonnerie."/>
-    <xtagGrammar massNoun="false" gender="m"/>
+    <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Starship Nozzle" Load="Merge">
     <part Name="Render" DisplayName="tuyère de vaisseau stellaire"/>
@@ -993,7 +993,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Engine Crabs" Load="Merge">
-    <part Name="Render" DisplayName="crabes à moteur"/>
+    <part Name="Render" DisplayName="crabes de moteur"/>
     <part Name="Description" Short="De petits décapodes à carapace de chrome voyagèrent d’étoile en étoile en parasites de moteurs à hédron, buvant les écoulements de la torche et grignotant les lignes conductrices. Maintenant, ils musent à leur jardin de retraite, après avoir été tirés par la tuyère d’un vaisseau désarmé et avoir surfé jusqu’à la casse."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1027,7 +1027,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Village Monument Orb" Load="Merge">
-    <part Name="Render" DisplayName="orbe en verre"/>
+    <part Name="Render" DisplayName="orbe vitreux"/>
     <part Name="Description" Short="Une lentille de verre a fait croûte sur la pierre lisse, et ses ailettes cinétiques ont été cisaillées aux pôles."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1061,7 +1061,7 @@
   <object Name="Mechanical Golem" Load="Merge">
     <part Name="Description" Short="Des métaux de rebut, venus de toute la table des éléments, sont soudés en une sculpture aux traits mythiques : =body.features=. De vieilles coulures, soupe et =catalyst=, tachent son torse rouillé et, dans la lumière qui couve, sa posture évoque une présence à l’agonie : =atzmus.creature=. Des membres de fer ont été battus selon une forme : =armament.skill.snippet=. Et, au centre de la masse, pend, en sceau brisé, =hamsa.an=."/>
     <part Name="Interactable" Action="entrer" Message="=object.Does:être= bien trop vieux et rouillé pour qu’on y entre."/>
-    <part Name="ChargeSink" NameForStatus="PrimeMover"/>
+    <part Name="ChargeSink" NameForStatus="Premier moteur"/>
   </object>
   <object Name="Chiliad Slynth Joppa" Load="Merge">
     <part Name="Render" DisplayName="irrigateur slynth"/>
@@ -1169,7 +1169,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Starshiib Hologram" Load="Merge">
-    <part Name="Render" DisplayName="hologramme de l’hôte d’outre-monde"/>
+    <part Name="Render" DisplayName="hologramme d’être d’outre-monde"/>
     <part Name="Description" Short="Des piquants, rétrécis en vis de calcite, marquent la créature d’une grille hexagonale, et des oreilles d’une expressivité universelle fouettent de haut en bas comme des quarks. Un manteau gyroscopique de commodore reste immobile, tandis que la périphérie de la sculpture de lumière tressaille des mouvements subtils de la vie."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1296,9 +1296,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Flowers" Load="Merge">
-    <part Name="Render" DisplayName="floraison =creatureRegionNoun="/>
+    <part Name="Render" DisplayName="=creatureRegionNoun= en fleur"/>
     <part Name="Description" Short="Un stigmate et un style, curieux du vent, se tendent hors de la poche d’une floraison galante."/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Frogs" Load="Merge">
     <part Name="Render" DisplayName="grenouille =creatureRegionAdjective="/>
@@ -1432,7 +1432,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Trees" Load="Merge">
-    <part Name="Render" DisplayName="ombrage =creatureRegionNoun="/>
+    <part Name="Render" DisplayName="=creatureRegionNoun= ombreux"/>
     <part Name="Description" Short="=pronouns.Subjective= =verb:avoir:afterpronoun= reçu la taille et l’humidité d’un soin idolâtre, et =pronouns.possessive:m= pot fut rémaillé à la mode de Yawningmoon."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1481,7 +1481,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Hoof" Load="Merge">
-    <part Name="Render" DisplayName="pied"/>
+    <part Name="Render" DisplayName="sabot"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Fangs" Load="Merge">
@@ -1489,7 +1489,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Pincer" Load="Merge">
-    <part Name="Render" DisplayName="griffe"/>
+    <part Name="Render" DisplayName="pince"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Claw" Load="Merge">
@@ -1497,16 +1497,16 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Spade" Load="Merge">
-    <part Name="Render" DisplayName="hache"/>
+    <part Name="Render" DisplayName="bêche"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Peck" Load="Merge">
-    <part Name="Render" DisplayName="bec"/>
+    <part Name="Render" DisplayName="coup de bec"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Prism Point" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|point de prisme}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="{{Y|pointe de prisme}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Pistil" Load="Merge">
     <part Name="Render" DisplayName="pistil"/>
@@ -1521,7 +1521,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Muscular Foot" Load="Merge">
-    <part Name="Render" DisplayName="pied musculaire"/>
+    <part Name="Render" DisplayName="pied musculeux"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Pseudopod" Load="Merge">
@@ -1529,19 +1529,19 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Strangle" Load="Merge">
-    <part Name="Render" DisplayName="main d’étranglement"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="étranglement"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Creature Spines" Load="Merge">
-    <part Name="Render" DisplayName="épines"/>
+    <part Name="Render" DisplayName="épine"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Bark" Load="Merge">
-    <part Name="Render" DisplayName="coquille"/>
+    <part Name="Render" DisplayName="écorce"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chiliad Creature Bands" Load="Merge">
-    <part Name="Render" DisplayName="bandes de broyage"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="anneau broyeur"/>
+    <xtagGrammar gender="m"/>
   </object>
 </objects>

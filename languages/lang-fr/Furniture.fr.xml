@@ -3,13 +3,13 @@
   <object Name="GritGateCommPanel" Load="Merge">
     <part Name="Render" DisplayName="panneau de communication"/>
     <part Name="Description" Short="Des lamelles de métal diffusent le volume d’un haut-parleur bidirectionnel. Un petit bouton saille du coin inférieur."/>
-    <part Name="ChargeSink" NameForStatus="Intercom"/>
+    <part Name="ChargeSink" NameForStatus="Interphone"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GritGateMainframeRoomCommPanel" Load="Merge">
     <part Name="Render" DisplayName="panneau de communication"/>
     <part Name="Description" Short="Des lamelles de métal diffusent le volume d’un haut-parleur bidirectionnel. Un petit bouton saille du coin inférieur."/>
-    <part Name="ChargeSink" NameForStatus="Intercom"/>
+    <part Name="ChargeSink" NameForStatus="Interphone"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bell of Rest" Load="Merge">
@@ -188,12 +188,12 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fused Security Door" Load="Merge">
-    <part Name="Render" DisplayName="porte de sécurité fusionnée"/>
+    <part Name="Render" DisplayName="porte de sécurité soudée"/>
     <part Name="Description" Short="Une plaque de métal striée est ajustée à l’arc de l’embrasure. Ses gonds et ses rails furent fondus et soudés au bâti du mur."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Troll Door" Load="Merge">
-    <part Name="Render" DisplayName="porte en métal en chute"/>
+    <part Name="Render" DisplayName="porte en métal affaissée"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Troll Door 1" Load="Merge">
@@ -234,7 +234,7 @@
     <xtagGrammar iArticle="la" gender="f"/>
   </object>
   <object Name="Crypt Door" Load="Merge">
-    <part Name="Render" DisplayName="porte en marbre gravée avec plaque"/>
+    <part Name="Render" DisplayName="porte en marbre richement gravée avec plaque"/>
     <part Name="Description" Short="De clairs entrelacs tracent le sens de toute une vie à travers le vide de marbre noir qu’est la surface de la porte. Un nom de famille est inscrit sur une plaque commémorative."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -257,7 +257,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Recoming Nook Door" Load="Merge">
-    <part Name="Render" DisplayName="porte en marbre gravée avec plaque"/>
+    <part Name="Render" DisplayName="porte en marbre richement gravée avec plaque"/>
     <part Name="Description" Short="De clairs entrelacs tracent le sens de toute une vie à travers le vide de marbre noir qu’est la surface de la porte. Un nom de famille est inscrit sur une plaque commémorative."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -321,8 +321,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Powered Orrery" Load="Merge">
-    <part Name="Render" DisplayName="sphère armillaire à propulsion"/>
-    <part Name="ChargeSink" NameForStatus="Les moteurs servo"/>
+    <part Name="Render" DisplayName="sphère armillaire motorisée"/>
+    <part Name="ChargeSink" NameForStatus="Servomoteurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Kiln" Load="Merge">
@@ -350,7 +350,7 @@
     <part Name="Render" DisplayName="irrigateur {{B|hydraulique}}"/>
     <part Name="Description" Short="De l’acier aimanté pousse un diaphragme vers le haut, et l’eau vitale est propulsée par des tuyaux de chrome jusqu’aux plantes assoiffées."/>
     <part Name="RadiusEventSender" NameForStatus="Système d’irrigation"/>
-    <part Name="ChargeSink" NameForStatus="Les moteurs servo"/>
+    <part Name="ChargeSink" NameForStatus="Servomoteurs"/>
     <tag Name="HeroNameTitleDescriptor" Value="Aqueux,Généreux,Prodigue,Nourricier,Abondant,Porteur d’eau"/>
     <tag Name="HeroNameTitleClientele" Value="les cultures,les fermiers,les plantes,la ferme"/>
     <xtagGrammar gender="m"/>
@@ -358,7 +358,7 @@
   <object Name="Clockthing_QGirl" Load="Merge">
     <part Name="Render" DisplayName="horloge de Barathrum avec {{Y|pendule}} de {{M|Q Girl}}"/>
     <part Name="Description" Short="Q Girl remplaça le vieil oscillateur de cette horloge de Barathrum par un pendule qui se balance. Désormais, les quelques heures par jour que le Temps escroque à ses observateurs sont réduites à de simples minutes."/>
-    <part Name="ChargeSink" NameForStatus="Les moteurs servo"/>
+    <part Name="ChargeSink" NameForStatus="Servomoteurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Hydraulic Bubblething" Load="Merge">
@@ -370,12 +370,12 @@
   <object Name="Gas Burner" Load="Merge">
     <part Name="Render" DisplayName="brûleur à gaz"/>
     <part Name="Description" Short="Du gaz est poussé dans un tuyau et s’enflamme. La rosée donne du grain aux cannelures des embouts."/>
-    <part Name="ChargeSink" NameForStatus="Lumière pilote"/>
+    <part Name="ChargeSink" NameForStatus="Veilleuse"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Powered Telescope" Load="Merge">
     <part Name="Render" DisplayName="télescope motorisé"/>
-    <part Name="ChargeSink" NameForStatus="Les moteurs servo"/>
+    <part Name="ChargeSink" NameForStatus="Servomoteurs"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Rock Tumbler" Load="Merge">
@@ -456,7 +456,7 @@
   <object Name="Unicomputer" Load="Merge">
     <part Name="Render" DisplayName="uniordinateur"/>
     <part Name="Description" Short="Dans un châssis de métal, des glyphes d’ambre chevauchent les lignes de balayage que peint un rayon cathodique. Des touches en tronc de pyramide sont rangées en files silencieuses."/>
-    <part Name="ChargeSink" NameForStatus="Le processeur"/>
+    <part Name="ChargeSink" NameForStatus="Processeur"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Liquid-Cooled Unicomputer" Load="Merge">
@@ -510,7 +510,7 @@
   <object Name="Glass Printer" Load="Merge">
     <part Name="Render" DisplayName="imprimante à verre"/>
     <part Name="Description" Short="Derrière la vitre d’un cadre bronzé se tiennent les instruments programmables de la verrerie : le fourneau et la canne à souffler pour le travail à chaud, le graisseur et la meule pour le travail à froid."/>
-    <part Name="ChargeSink" NameForStatus="Fabrication en verre"/>
+    <part Name="ChargeSink" NameForStatus="Fabrication de verre"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Regen Tank" Load="Merge">
@@ -527,14 +527,14 @@
   <object Name="Psiamp Sarcophagus" Load="Merge">
     <part Name="Render" DisplayName="sarcophage psionique"/>
     <part Name="Description" Short="Il est ouvré dans un calcaire d’un autre monde. La pierre fut extraite d’un monde à la dérive, qui tourne autour d’une étoile enténébrée dont la faible luminescence n’a pas blanchi l’étoffe du vide dans le corail de la roche. Il isole à présent son dormeur des rayons de la matérialité et le conduit vers l’éther psychique."/>
-    <part Name="Enclosing" NameForStatus="Les écouteurs"/>
+    <part Name="Enclosing" NameForStatus="Amplificateur psionique"/>
     <tag Name="QuestableVerb" Value="pénétrer dans"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Base Ring Gate" Load="Merge">
     <part Name="Render" DisplayName="portail"/>
     <part Name="Description" Short="Des rubans d’eau gravissent en haut relief des colonnes de marbre d’une blancheur d’os. Ils montent l’archivolte et serpentent entre des anneaux en hélice, avant un brusque virage vers le haut sur la clef de voûte. Ici devient là-bas."/>
-    <xtagGrammar iArticle="la" gender="m"/>
+    <xtagGrammar iArticle="le" gender="m"/>
   </object>
   <object Name="Ruined Ring Gate" Load="Merge">
     <part Name="Render" DisplayName="portail en ruine"/>
@@ -584,7 +584,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Solar Condenser" Load="Merge">
-    <part Name="Render" DisplayName="condensateur solaire"/>
+    <part Name="Render" DisplayName="condenseur solaire"/>
     <part Name="Description" Short="Des collerettes de chrome portent à son maximum la surface où l’air évaporé se dépose de nouveau, en rosée distillée."/>
     <part Name="TemperatureAdjuster" NameForStatus="Système de refroidissement"/>
     <part Name="LiquidProducer" NameForStatus="Système de collecte"/>
@@ -628,11 +628,11 @@
   <object Name="NormCore" Load="Merge">
     <part Name="Render" DisplayName="noyau de la norme"/>
     <part Name="Description" Short="Des collecteurs de diamant pressurisent le quartz jusqu’à sa forme Ω et cristallisent l’espace-temps le long des lignes telluriques de la région locale. Des gouttes de normalité, condensées sur le conduit, réfractent la lumière dans une dimension intérieure."/>
-    <part Name="DeploymentMaintainer" NameForStatus="Projet de champ"/>
+    <part Name="DeploymentMaintainer" NameForStatus="Projecteur de champ"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="NormCore1" Load="Merge">
-    <part Name="Render" DisplayName="noyau de norme mk I"/>
+    <part Name="Render" DisplayName="noyau de la norme mk I"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="NormCore2" Load="Merge">
@@ -665,47 +665,47 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseBookshelf" Load="Merge">
-    <part Name="Render" DisplayName="étagère de livres en bois"/>
+    <part Name="Render" DisplayName="étagère à livres en bois"/>
     <part Name="Description" Short="Des planches de bois sont clouées à l’orthogonale, et la poussière dort sur les jaquettes de papier."/>
     <part Name="Container" Preposition="sur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Joppa Bookshelf" Load="Merge">
-    <part Name="Render" DisplayName="étagère de livres en bois"/>
+    <part Name="Render" DisplayName="étagère à livres en bois"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="NuntuBookshelf" Load="Merge">
-    <part Name="Render" DisplayName="étagère de livres en bois"/>
+    <part Name="Render" DisplayName="étagère à livres en bois"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="NuntuBookshelf2" Load="Merge">
-    <part Name="Render" DisplayName="étagère de livres en bois"/>
+    <part Name="Render" DisplayName="étagère à livres en bois"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Village Bookshelf" Load="Merge">
-    <part Name="Render" DisplayName="étagère de livres en bois"/>
+    <part Name="Render" DisplayName="étagère à livres en bois"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="UndergroundBookshelf" Load="Merge">
-    <part Name="Render" DisplayName="étagère de livres en bois"/>
+    <part Name="Render" DisplayName="étagère à livres en bois"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="UndergroundMerchantBookshelf" Load="Merge">
-    <part Name="Render" DisplayName="étagère de livres en bois"/>
+    <part Name="Render" DisplayName="étagère à livres en bois"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="HydroponBookshelf" Load="Merge">
-    <part Name="Render" DisplayName="étagère de livres en bois"/>
+    <part Name="Render" DisplayName="étagère à livres en bois"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Redrock Bookshelf" Load="Merge">
-    <part Name="Render" DisplayName="étagère de livres en bois"/>
+    <part Name="Render" DisplayName="étagère à livres en bois"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseBed" Load="Merge">
     <tag Name="HeroNameTitleDescriptor" Value="Reposant,Moelleux,Bosselé,Dur,Luxueux,Confortable,Plié en portefeuille,Sans-ressort"/>
     <tag Name="HeroNameTitleClientele" Value="les las,les fatigués"/>
-    <xtagTextFragments Skin="draps" PoeticFeatures="stature allongée,surfaces douces,platitude engageante"/>
+    <xtagTextFragments Skin="draps" PoeticFeatures="stature allongée,surfaces douces,planéité engageante"/>
     <tag Name="QuestableVerb" Value="dormir dans"/>
   </object>
   <object Name="Bed" Load="Merge">
@@ -853,7 +853,7 @@
   <object Name="Torture Chair" Load="Merge">
     <part Name="Render" DisplayName="fauteuil de torture"/>
     <part Name="Description" Short="Dans son nouveau contexte, le fauteuil peptique menace. Du sang séché peint le siège de plastique, et ses cathéters s’effilochent comme un nœud de vers."/>
-    <part Name="Chair" NameForStatus="Systèmes d’interrogation améliorés"/>
+    <part Name="Chair" NameForStatus="Systèmes d’interrogatoire renforcé"/>
     <tag Name="HeroNameTitleDescriptor" Value="Tourmenteur,Atroce,Saigneur,Boucher,Cruel,Destructeur,Exsanguinateur,Empaleur,Transperceur"/>
     <tag Name="HeroNameTitleClientele" Value="les inquisiteurs,les interrogateurs,les sadiques,les cruels,les pénitents,les tortionnaires"/>
     <xtagGrammar gender="m"/>
@@ -1037,7 +1037,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Multicabinet" Load="Merge">
-    <part Name="Render" DisplayName="armoire de tiroirs coulissants"/>
+    <part Name="Render" DisplayName="armoire à tiroirs coulissants"/>
     <part Name="Description" Short="Des tiroirs coulissants en métal galvanisé sont rangés dans une armoire, en rectangles de dimensions variées. Le rangement est fractal."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1135,7 +1135,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wide Bottle" Load="Merge">
-    <part Name="Render" DisplayName="bouteille en verre large"/>
+    <part Name="Render" DisplayName="bouteille large en verre"/>
     <part Name="Description" Short="Du verre fut soufflé en une large panse et une tige mince, dans la tradition du lagynos des montagnes tapissées de bosquets. Les premiers artisans de ce style travaillaient-ils dans l’air épais et mûr du bois de musas ? Les paillettes du Spindle saupoudraient-elles leurs marbres et leurs cannes ?"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1223,49 +1223,49 @@
   </object>
   <object Name="JoppaOven" Load="Merge">
     <part Name="Render" DisplayName="four en argile"/>
-    <tag Name="PresetMealMessage" Value="Mangez du matz à la pomme, tout frais."/>
+    <tag Name="PresetMealMessage" Value="Manger du matz à la pomme, tout frais."/>
     <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans l’épais four d’argile, et avec elle vient une odeur de confiture de pommes-étoiles chaude et de matz grillé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="KyakukyaOven" Load="Merge">
     <part Name="Render" DisplayName="four en boue"/>
-    <tag Name="PresetMealMessage" Value="Buvez du cidre chaud aux champignons."/>
+    <tag Name="PresetMealMessage" Value="Boire du cidre chaud aux champignons."/>
     <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le four de boue rond, et avec elle vient une odeur de cidre chaud aux épices et de champignons en saumure."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="EzraOven" Load="Merge">
     <part Name="Render" DisplayName="four en argile"/>
-    <tag Name="PresetMealMessage" Value="Mangez de la chèvre en feuille douce."/>
+    <tag Name="PresetMealMessage" Value="Manger de la chèvre en feuille douce."/>
     <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le four d’argile rond, et avec elle vient une odeur de chèvre à la vapeur et de bananes douces."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdFreeholdOven" Load="Merge">
     <part Name="Render" DisplayName="four en argile"/>
-    <tag Name="PresetMealMessage" Value="Mangez un peu de Langue et Joue."/>
+    <tag Name="PresetMealMessage" Value="Manger un peu de Langue et Joue."/>
     <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le four d’argile rond, et avec elle vient une odeur de langue fermentée et d’amour figé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MopangoOven" Load="Merge">
     <part Name="Render" DisplayName="four en os"/>
-    <tag Name="PresetMealMessage" Value="Mangez de la babka à l’os."/>
+    <tag Name="PresetMealMessage" Value="Manger de la babka à l’os."/>
     <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le four d’os rond, et avec elle vient une odeur de pâte levée, de bananes douces et de skulk tiède."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="StiltOven" Load="Merge">
     <part Name="Render" DisplayName="four en pierre"/>
-    <tag Name="PresetMealMessage" Value="Mangez un peu de Chaud et Épineux."/>
+    <tag Name="PresetMealMessage" Value="Manger un peu de Chaud et Épineux."/>
     <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le four de pierre claire, et avec elle vient une odeur de confiture de fruits épineux chaude et de queue rôtie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BeyLahOven" Load="Merge">
     <part Name="Render" DisplayName="four en argile"/>
-    <tag Name="PresetMealMessage" Value="Mangez de la soupe de mah lah."/>
+    <tag Name="PresetMealMessage" Value="Manger de la soupe de mah lah."/>
     <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans l’épais four d’argile, et avec elle vient une odeur de bouillon de lah et de matz à la vapeur."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GritGateOven" Load="Merge">
     <part Name="Render" DisplayName="four électrique"/>
-    <tag Name="PresetMealMessage" Value="Mangez le Porridge."/>
+    <tag Name="PresetMealMessage" Value="Manger le Porridge."/>
     <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le sombre four électrique, et avec elle vient une odeur de yuckwheat amer et de plasma bouilli."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1459,7 +1459,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Light Sculpture" Load="Merge">
-    <part Name="Render" DisplayName="sculpture à lumière"/>
+    <part Name="Render" DisplayName="sculpture de lumière"/>
     <part Name="Description" Short="Une lumière laser bleue jaillit du faisceau de référence et réimagine un front d’onde sculpté au tour à lumière. L’air y ajoute une couche de grain."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1490,7 +1490,7 @@
   </object>
   <object Name="Harp" Load="Merge">
     <part Name="Render" DisplayName="harpe"/>
-    <part Name="Description" Short="Des cordes en boyau de gnou courent en strates par-dessus la table d’harmonie, et de l’or rose coiffe le genou et la tête de bois précieux. Le cadre forme une moitié de cœur ; la favorite des Dévoreurs demeure."/>
+    <part Name="Description" Short="Des cordes en boyau de gnou courent en strates par-dessus la table d’harmonie, et de l’or rose coiffe le genou et la tête de bois précieux.&#10;Le cadre forme une moitié de cœur ; la favorite des Dévoreurs demeure."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Rectangular Bells" Load="Merge">
@@ -1546,12 +1546,12 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ImplantedEaterStatue" Load="Merge">
-    <part Name="Render" DisplayName="statue du Dévoreur implanté"/>
+    <part Name="Render" DisplayName="statue de Dévoreur implanté"/>
     <part Name="Description" Short="L’érosion en a lissé les traits jusqu’à l’abstraction, mais la statue se dressa jadis en monument au couplage de la machine et des gens."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="EaterStatue" Load="Merge">
-    <part Name="Render" DisplayName="statue du Dévoreur"/>
+    <part Name="Render" DisplayName="statue de Dévoreur"/>
     <part Name="Description" Short="Des traits jaillissent d’une toile de pierre et se fracassent en une figure du passé profond. Chevelure, peau, front, cuisse : les détails font éclore en vous une émotion neuve, le sentiment de l’étrange-familier. En tournant autour de l’effigie pétrifiée, vous vous demandez avec émerveillement comment ce Dévoreur a réussi à s’inciser dans votre tresse d’espace-temps."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1649,7 +1649,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BethsaidaShrine" Load="Merge">
-    <part Name="Render" DisplayName="sanctuaire de Bethsaïda"/>
+    <part Name="Render" DisplayName="sanctuaire de Girsh Bethsaïda"/>
     <part Name="Description" Short="Des épaules tombantes bordent la vallée d’un dos de pierre fissuré, et deux paires de bras accouplés se rejoignent par leurs cent jointures : c’est la vivification du demi-dieu, telle que la dépeignit le tailleur de pierre. Des générations de mousse ourlent les pattes variqueuses de la bête."/>
     <tag Name="WorshippedAs" Value="Bethsaïda"/>
     <xtagGrammar gender="m"/>
@@ -1679,25 +1679,25 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="RuinedNephilimShrime" Load="Merge">
-    <part Name="Render" DisplayName="sanctuaire détruit"/>
+    <part Name="Render" DisplayName="sanctuaire en ruine"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="JoppaReshephShrine" Load="Merge">
-    <part Name="Render" DisplayName="sanctuaire à Resheph"/>
+    <part Name="Render" DisplayName="sanctuaire de Resheph"/>
     <part Name="Epithets" Primary=", le dernier sultan"/>
     <part Name="ZoneLandmarkObject" Preposition="près de"/>
     <tag Name="WorshippedAs" Value="Resheph"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eater Hologram" Load="Merge">
-    <part Name="Render" DisplayName="hologramme du Dévoreur"/>
+    <part Name="Render" DisplayName="hologramme de Dévoreur"/>
     <part Name="Description" Short="De la lumière brûlée jaillit sur la plaque de chrome et se fracasse en une figure du passé profond. Chevelure, peau, front, cuisse : les traits font éclore en vous une émotion neuve, le sentiment de l’étrange-familier. Tandis que vous vous déplacez, la figure bouge en parallaxe ; vous vous demandez avec émerveillement comment ce Dévoreur a réussi à s’inciser dans votre tresse d’espace-temps."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="hologram of Shekhinah" Load="Merge">
     <part Name="Render" DisplayName="hologramme de Shekhinah"/>
     <part Name="Description" Short="Le glorieux Shekhinah, Adonis d’Argent et Premier Père, pose en une lumineuse pantomime. De la stature des étoiles sans âge, fixe et permanent, Il jauge le temple érigé en Son honneur et penche la tête en signe d’approbation. Comme il sied au souvenir de Son union avec la Kasaphescence, Il vêt Sa manifestation de teintes céruléennes, délaissant les viridiens et les roux des humbles plantes et de la terre d’argile."/>
-    <part Name="Chat" Says="[Shekhinah se tourne vers vous, ses bras larges.]"/>
+    <part Name="Chat" Says="[Shekhinah se tourne vers vous, les bras grands ouverts.]"/>
     <tag Name="WorshippedAs" Value="Shekhinah"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1715,7 +1715,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Village Monument Birdhouse" Load="Merge">
-    <part Name="Render" DisplayName="columbarium de pierre"/>
+    <part Name="Render" DisplayName="colombier de pierre"/>
     <part Name="Description" Short="Dans cette salle à hydromel pour petits amis ailés sont gravées des histoires qu’ils ne peuvent comprendre."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1764,7 +1764,7 @@
     <part Name="RulesDescription" Text="Cet objet commémore une scène de l’histoire du {{M|Domaine libre d’Yd}}.&#10;&#10;Des siècles après l’apogée du Gyre, les svardym Goek, Mak et Geeub rencontrèrent le galgal Mille-Yeux tandis qu’ils languissaient dans une éponge du récif. Ensemble, ils fondèrent le Domaine libre d’Yd pour y passer le restant de leurs jours.&#10;"/>
   </object>
   <object Name="Yd Village Monument 2" Load="Merge">
-    <part Name="RulesDescription" Text="Cet objet commémore une scène de l’histoire du {{M|Domaine libre d’Yd}}.&#10;&#10;En 901, les habitants du Domaine libre d’Yd et ses fondateurs abolirent toute forme de hiérarchie dans leur colonie. L’anarchie et l’authenticité devinrent ainsi les deux piliers de la vie civique du Domaine.&#10;"/>
+    <part Name="RulesDescription" Text="Cet objet commémore une scène de l’histoire du {{M|Domaine libre d’Yd}}.&#10;&#10;En 901, les villageois du Domaine libre d’Yd et ses fondateurs abolirent toute forme de hiérarchie dans leur communauté. L’anarchie et l’authenticité devinrent ainsi les deux piliers de la vie civique du Domaine libre.&#10;"/>
   </object>
   <object Name="Sign" Load="Merge">
     <part Name="Description" Short="Un panneau de terre cuite fut peint à l’ocre et au fer moulu."/>
@@ -2146,7 +2146,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CryptPlaqueTutor" Load="Merge">
-    <part Name="Render" DisplayName="porte en marbre gravée avec plaque"/>
+    <part Name="Render" DisplayName="porte en marbre richement gravée avec plaque"/>
     <part Name="Description" Short=""/>
     <xtagGrammar gender="f"/>
   </object>

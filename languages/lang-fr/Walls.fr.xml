@@ -97,7 +97,7 @@
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Mudroot" Load="Merge">
-    <part Name="Render" DisplayName="racine de boue enroulée"/>
+    <part Name="Render" DisplayName="racine de boue enchevêtrée"/>
     <part Name="Description" Short="Des tresses de fibreuses veines de plante enserrent de la boue tassée et pleurent un sang saumâtre."/>
     <xtagGrammar massNoun="false" gender="f"/>
   </object>
@@ -231,7 +231,7 @@
   <object Name="WornWoodWall" Load="Merge">
     <part Name="Render" DisplayName="bois détérioré"/>
     <part Name="Description" Short="Voici plusieurs troncs écorcés de tige de saumure jaunâtre, scellés à la boue."/>
-    <xtagGrammar iArticle="" gender="m"/>
+    <xtagGrammar iArticle="" massNoun="true" gender="m"/>
   </object>
   <object Name="WornWoodWall with Mask" Load="Merge">
     <part Name="Render" DisplayName="bois détérioré avec masque suspendu"/>
@@ -239,7 +239,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BrickWall" Load="Merge">
-    <part Name="Render" DisplayName="briques"/>
+    <part Name="Render" DisplayName="brique"/>
     <part Name="Description" Short="Des lingots d’argile cuite sont posés en travers pour former une barrière. Chaque brique porte les entailles variées du temps, les défauts dus aux écarts de température du four et les champignons de la boue qui l’a vue naître."/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
@@ -391,12 +391,12 @@
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="CryochamberWall" Load="Merge">
-    <part Name="Render" DisplayName="pilastre gelé"/>
+    <part Name="Render" DisplayName="pilier givré"/>
     <part Name="Description" Short="Une brume glaciale s’enroule hors d’évents latéraux, taillés dans le lambris de chrome d’un pilier de marbre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CryochamberWallBroken" Load="Merge">
-    <part Name="Render" DisplayName="pilastre gelé"/>
+    <part Name="Render" DisplayName="pilier givré"/>
     <part Name="Description" Short="Une rosée froide habille les évents latéraux, taillés dans le lambris de chrome d’un pilier de marbre."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -426,11 +426,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SixDayStiltPillarWall1" Load="Merge">
-    <part Name="Render" DisplayName="colonne de marbre ciselé"/>
+    <part Name="Render" DisplayName="colonne de marbre cannelée"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SixDayStiltPillarWall2" Load="Merge">
-    <part Name="Render" DisplayName="colonne de marbre ciselé"/>
+    <part Name="Render" DisplayName="colonne de marbre cannelée"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Relief1" Load="Merge">
@@ -501,7 +501,7 @@
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="CatacombWall" Load="Merge">
-    <part Name="Render" DisplayName="os compactés"/>
+    <part Name="Render" DisplayName="os compacté"/>
     <part Name="Description" Short="Les formes d’os du corps humain sont dérangées pour paver comme il faut. Les crânes ronds exigent des nœuds de cubitus pour combler les vides de leurs suites. Les bornes de ce monde sont d’un blanc de riz et pleines de présence."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
@@ -523,27 +523,27 @@
     <part Name="Description" Short="sultan_wall"/>
   </object>
   <object Name="SultanWall_Period1" Load="Merge">
-    <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:1="/>
+    <part Name="Render" DisplayName="pierre sculptée du sultanat =sultan:1|de="/>
     <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:1=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Period2" Load="Merge">
-    <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:2="/>
+    <part Name="Render" DisplayName="pierre sculptée du sultanat =sultan:2|de="/>
     <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:2=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Period3" Load="Merge">
-    <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:3="/>
+    <part Name="Render" DisplayName="pierre sculptée du sultanat =sultan:3|de="/>
     <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:3=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Period4" Load="Merge">
-    <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:4="/>
+    <part Name="Render" DisplayName="pierre sculptée du sultanat =sultan:4|de="/>
     <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:4=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Period5" Load="Merge">
-    <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:5="/>
+    <part Name="Render" DisplayName="pierre sculptée du sultanat =sultan:5|de="/>
     <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:5=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -553,32 +553,32 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SultanWall_Ornate_Period5" Load="Merge">
-    <part Name="Render" DisplayName="pierre sculptée du sultanat de =sultan:5="/>
+    <part Name="Render" DisplayName="pierre sculptée du sultanat =sultan:5|de="/>
     <part Name="Description" Short="De gigantesques et vieilles pierres furent empilées, épannelées et sculptées en longs arcs, au goût du jour, sous =sultan:5=. Depuis lors, l’ouvrage a accumulé les collaborateurs, et leurs signatures sont inscrites partout : ici, la lacune qu’y laissa la retouche d’un vandale ; là, les doux coups du pinceau du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="InnerSultanWall_Period1" Load="Merge">
-    <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:1="/>
+    <part Name="Render" DisplayName="marbre doré du sultanat =sultan:1|de="/>
     <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InnerSultanWall_Period2" Load="Merge">
-    <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:2="/>
+    <part Name="Render" DisplayName="marbre doré du sultanat =sultan:2|de="/>
     <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InnerSultanWall_Period3" Load="Merge">
-    <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:3="/>
+    <part Name="Render" DisplayName="marbre doré du sultanat =sultan:3|de="/>
     <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InnerSultanWall_Period4" Load="Merge">
-    <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:4="/>
+    <part Name="Render" DisplayName="marbre doré du sultanat =sultan:4|de="/>
     <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InnerSultanWall_Period5" Load="Merge">
-    <part Name="Render" DisplayName="marbre doré du sultanat de =sultan:5="/>
+    <part Name="Render" DisplayName="marbre doré du sultanat =sultan:5|de="/>
     <part Name="Description" Short="De la pierre précieuse fut traînée hors des confins de la terre qui rêve, empilée en desseins cyclopéens et sculptée jusqu’à la splendeur de mille fleurons éclos. L’air sans moiteur préserve la dorure, mais le temps en a adouci les arêtes."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -621,7 +621,7 @@
   <object Name="GolemInteriorWall" Load="Merge">
     <part Name="Render" DisplayName="argile électrocuite, métal plaqué et tissu"/>
     <part Name="Description" Short="Une muqueuse moite s’étend sur de l’argile cuite à l’électricité et des plaques de métal soudées. Sous une pellicule translucide, des grilles de sous-circuits clignotent de leur lumière d’or."/>
-    <xtagGrammar massNoun="false" gender="f"/>
+    <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="GolemInteriorWall Endcap" Load="Merge">
     <part Name="Render" DisplayName="extrémité de mur intérieur"/>
@@ -708,18 +708,18 @@
   </object>
   <object Name="CryochamberPlaque" Load="Merge">
     <part Name="Render" DisplayName="plaque de chrome"/>
-    <part Name="Chat" Says="Chambre non occupée : attendant des spécimens"/>
+    <part Name="Chat" Says="CHAMBRE INOCCUPÉE : EN ATTENTE DE SPÉCIMEN"/>
     <part Name="Description" Short="La surface luisante du vif-chrome nage en motifs de réfraction mouvants. À mesure que sa lumière se concentre, des glyphes commencent à paraître."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CryochamberPlaqueSpider" Load="Merge">
-    <part Name="Chat" Says="Spécimen : Araignée de phase"/>
+    <part Name="Chat" Says="SPÉCIMEN : ARAIGNÉE DE PHASE"/>
   </object>
   <object Name="CryochamberPlaqueRhinox" Load="Merge">
     <part Name="Chat" Says="SPÉCIMEN : RHINOX"/>
   </object>
   <object Name="CryochamberPlaqueSkybear" Load="Merge">
-    <part Name="Chat" Says="Exemples : Saad Amus, l’ours du ciel, champion du salum"/>
+    <part Name="Chat" Says="SPÉCIMEN : SAAD AMUS, L’OURS DU CIEL, CHAMPION DE SALUM"/>
   </object>
   <object Name="CryochamberPlaqueYempris" Load="Merge">
     <part Name="Chat" Says="SPÉCIMEN : YEMPURIS PHI"/>

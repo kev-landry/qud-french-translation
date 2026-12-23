@@ -3,6 +3,5 @@
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 2]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 3]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 4]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
-{"code": "N1", "file": "Furniture.fr.xml", "key": "objects/object[Name=Harp]#1/part[Name=Description]#1/@Short"}
 {"code": "T2", "context": "AmputateLimb Popup Limb Description", "file": "Strings.fr.xml", "id": "=limb.ordinalName==limb.equipped.name|wrap: (:)=", "value": "=limb.ordinalName= =limb.equipped.name|wrap: (:)="}
 {"code": "T2", "context": "Core Move To Edge Command DirectionPicker Label", "file": "Strings.fr.xml", "id": "Move to which edge? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)", "value": "Vers quel bord ? =glyph:Up= =glyph:Down= =glyph:Right= =glyph:Left="}

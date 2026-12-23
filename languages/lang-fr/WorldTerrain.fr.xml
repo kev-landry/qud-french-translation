@@ -222,7 +222,7 @@
   <object Name="TerrainRustWell" Load="Merge">
     <part Name="Render" DisplayName="puits de rouille"/>
     <part Name="Description" Short="Des lianes rouges de qudzu prennent pour treillis des puits de chrome forés dans la terre."/>
-    <xtagGrammar iArticle="le" gender="m"/>
+    <xtagGrammar iArticle="les" gender="m"/>
   </object>
   <object Name="TerrainGolgotha" Load="Merge">
     <part Name="Render" DisplayName="Golgotha"/>

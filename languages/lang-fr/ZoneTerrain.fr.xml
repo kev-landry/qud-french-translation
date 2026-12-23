@@ -130,7 +130,7 @@
   <object Name="Slime Grass" Load="Merge">
     <part Name="Render" DisplayName="herbe-écume"/>
     <part Name="Description" Short="Les brins luisent d’une pellicule écumante."/>
-    <xtagGrammar iArticle="" adjunctNoun="groupe" gender="f"/>
+    <xtagGrammar iArticle="" adjunctNoun="touffe" gender="f"/>
     <stag Name="Plank" Value="chaume"/>
     <stag Name="Fiber" Value="ficelle"/>
     <stag Name="FiberMaterial" Value="chaume"/>
@@ -138,7 +138,7 @@
   <object Name="Grave Moss" Load="Merge">
     <part Name="Render" DisplayName="mousse des tombes"/>
     <part Name="Description" Short="Elle est achrome et cassante ; elle crisse sous le pied. La façon dont elle s’amasse en tapis doit épouser la forme des talus de corps, humides de vie, dont elle fleurit jadis et, le sang rouge sombre aidant, fleurira de nouveau."/>
-    <xtagGrammar iArticle="" gender="f"/>
+    <xtagGrammar iArticle="" massNoun="true" gender="f"/>
   </object>
   <object Name="Stillvine" Load="Merge">
     <part Name="Render" DisplayName="vigne immobile"/>
@@ -181,7 +181,7 @@
   <object Name="Noisegrass" Load="Merge">
     <part Name="Render" DisplayName="herbe bruissante"/>
     <part Name="Description" Short="Du potentiel réel surfe sur le rhizome, au gré de vagues hachées, et se quantifie en brins d’herbe ligneux."/>
-    <xtagGrammar iArticle="" gender="f"/>
+    <xtagGrammar iArticle="" massNoun="true" gender="f"/>
   </object>
   <object Name="Yempuris" Load="Merge">
     <part Name="Render" DisplayName="yempuris phi"/>
@@ -323,9 +323,9 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TauSoft" Load="Merge">
-    <part Name="Render" DisplayName="soft luisant"/>
+    <part Name="Render" DisplayName="soft lumineux"/>
     <part Name="Description" Short="Des racines-cœurs s’emmêlent au nœud psychique béant de l’arbre de cristal. Elles brûlent de la lumière d’une matière à ressentir, gazeuse : toutes les parcelles d’ordre ambiant de la terre et de la roche, qu’anime une torsion plus profonde des dimensions. C’est un rivage de la mer psychique."/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseStalagmite" Load="Merge">
     <part Name="Render" DisplayName="stalagmite"/>
@@ -333,7 +333,7 @@
   </object>
   <object Name="MiasmaticStalagmite" Load="Merge">
     <part Name="Description" Short="Un escadron de membres en pierre coulée agrippe le sol de la grotte, et un tronc de calcite rubanée pique l’air putride. Sa pointe tournoyante est drapée d’os fait vapeur."/>
-    <part Name="Render" DisplayName="stalagmite de cendres"/>
+    <part Name="Render" DisplayName="stalagmite cendreuse"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="DirtFloor" Load="Merge">
@@ -460,7 +460,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FrostWeb" Load="Merge">
-    <part Name="Render" DisplayName="toile de gel"/>
+    <part Name="Render" DisplayName="toile de givre"/>
     <part Name="Description" Short="Une soie luisante fut filée en spirale de capture et montée sur une série de fils de pont. Des fractales de givre texturent les fils hors du plan 2D."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -470,17 +470,17 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Stairs" Load="Merge">
-    <part Name="Render" DisplayName="escalier"/>
+    <part Name="Render" DisplayName="escaliers"/>
     <xtagGrammar massNoun="false" gender="m"/>
   </object>
   <object Name="StairsUp" Load="Merge">
-    <part Name="Render" DisplayName="escalier montant"/>
+    <part Name="Render" DisplayName="escaliers montants"/>
     <part Name="Description" Short="De la poussière fleurit sur l’escalier qui monte."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="StairsDown" Load="Merge">
-    <part Name="Render" DisplayName="escalier descendant"/>
-    <part Name="Description" Short="La lumière reflue de l’escalier qui descend."/>
+    <part Name="Render" DisplayName="escaliers descendants"/>
+    <part Name="Description" Short="La lumière décline le long de l’escalier qui descend."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="SlimyShaft" Load="Merge">
@@ -524,48 +524,48 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Yd StairsDown Kitchen" Load="Merge">
-    <part Name="Render" DisplayName="escalier vers la cuisine"/>
+    <part Name="Render" DisplayName="escaliers vers la cuisine"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Columbarium" Load="Merge">
-    <part Name="Render" DisplayName="escalier vers le columbarium"/>
+    <part Name="Render" DisplayName="escaliers vers le columbarium"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Library" Load="Merge">
-    <part Name="Render" DisplayName="escalier vers la bibliothèque"/>
+    <part Name="Render" DisplayName="escaliers vers la bibliothèque"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Living Quarters" Load="Merge">
-    <part Name="Render" DisplayName="escalier vers les logements"/>
+    <part Name="Render" DisplayName="escaliers vers les logements"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Workshop" Load="Merge">
-    <part Name="Render" DisplayName="escalier vers l’atelier"/>
+    <part Name="Render" DisplayName="escaliers vers l’atelier"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Infirmary" Load="Merge">
-    <part Name="Render" DisplayName="escalier vers le quartier de convalescence"/>
+    <part Name="Render" DisplayName="escaliers vers le quartier de convalescence"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Market" Load="Merge">
-    <part Name="Render" DisplayName="escalier vers le marché"/>
+    <part Name="Render" DisplayName="escaliers vers le marché"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Many Eyes" Load="Merge">
-    <part Name="Render" DisplayName="escalier vers Mille-Yeux"/>
+    <part Name="Render" DisplayName="escaliers vers Mille-Yeux"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yd StairsDown Salon" Load="Merge">
-    <part Name="Render" DisplayName="escalier vers le salon"/>
+    <part Name="Render" DisplayName="escaliers vers le salon"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chavvah Spiral StairsUp" Load="Merge">
-    <part Name="Render" DisplayName="escalier en spirale montant"/>
+    <part Name="Render" DisplayName="escaliers en spirale montants"/>
     <part Name="Description" Short="Des troncs de cône lisses et nébuleux planent en une hélice de suspension psionique."/>
     <xtagGrammar iArticle="" gender="m"/>
   </object>
   <object Name="Chavvah Spiral StairsDown" Load="Merge">
-    <part Name="Render" DisplayName="escalier en spirale descendant"/>
+    <part Name="Render" DisplayName="escaliers en spirale descendants"/>
     <part Name="Description" Short="Des troncs de cône lisses et nébuleux planent en une hélice de suspension psionique."/>
     <xtagGrammar iArticle="" gender="m"/>
   </object>
