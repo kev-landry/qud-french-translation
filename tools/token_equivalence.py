@@ -30,6 +30,7 @@ def load_rules(path=RULES_FILE):
     return {
         "free": [key.split(".") for key in data["free_parameters"]],
         "flags": set(data["flags"]),
+        "free_defaults": [key.split(".") for key in data["free_defaults"]],
         "possessive_keys": [key.split(".") for key in data["possessive_forms"]["keys"]],
         "possessive_forms": set(data["possessive_forms"]["forms"]),
         "demonstratives": [key.split(".") for key in data["demonstratives"]],
@@ -39,6 +40,10 @@ def load_rules(path=RULES_FILE):
                                 % (data["possessor_postprocessor"][0].lower(), data["possessor_postprocessor"][0].upper(),
                                    re.escape(data["possessor_postprocessor"][1:]))),
         "possessive_postprocessors": {"|" + key for key in data["possessive_postprocessors"]},
+        "word_first": [key.split(".") for key in data["word_first"]],
+        "free_capitals": set(data["free_capitals"]),
+        "addable_tokens": set(data["addable_tokens"]),
+        "contraction": "=" + data["contractions"],
         "french_only": [key.split(".") for key in data["french_only"]],
         "optional_second": [key.split(".") for key in data["optional_second"]],
         "free_postprocessors": {"|" + key for key in data["free_postprocessors"]},
@@ -102,6 +107,10 @@ def canonical(token, rules):
     if not parts:
         return token
     name, segments = parts
+    # =pronouns.Possessive= and =pronouns.possessive= are the same token of a rebuilt sentence.
+    subject, dot, rest = name.partition(".")
+    if dot and subject in rules["free_capitals"]:
+        name = subject + dot + ".".join(_lower_initial(word) for word in rest.split("."))
     # Indexes of the token's own parameters: those before any post-processor.
     own = []
     for index, segment in enumerate(segments):
@@ -111,13 +120,20 @@ def canonical(token, rules):
             own.append(index)
 
     if _matches(name, rules["free"]):
+        # The first parameter of a verb is the verb, whatever it spells: "long" is a flag elsewhere.
+        word_first = own[0] if own and _matches(name, rules["word_first"]) else None
         for index in own:
-            if segments[index][1:] not in rules["flags"] and not segments[index][1:].isdigit():
+            if index == word_first \
+                    or segments[index][1:] not in rules["flags"] and not segments[index][1:].isdigit():
                 segments[index] = ":*"
         # The second word of "tour restant:tours restants" is an irregular plural.
         if len(own) == 2 and segments[own[0]] == segments[own[1]] == ":*" \
                 and _matches(name, rules["optional_second"]):
             del segments[own[1]]
+    elif _matches(name, rules["free_defaults"]):
+        # =object.tag:FallPreposition:down=: the name of the tag stays, its default is text.
+        for index in own[1:]:
+            segments[index] = ":*"
     elif _matches(name, rules["possessive_keys"]) and len(own) == 1 \
             and segments[own[0]][1:] in rules["possessive_forms"]:
         del segments[own[0]]
@@ -134,8 +150,13 @@ def canonical(token, rules):
         if len(things) <= 2:
             for index in reversed(things):
                 del segments[index]
-    for index in range(1, len(segments)):
-        if segments[index][0] == ":" and segments[index - 1] in rules["free_postprocessors"]:
+    # The parameters of a post-processor are those that follow it, up to the next one.
+    # One without a letter is punctuation, which stays: |wrap:(:) is not |wrap:[:].
+    free = False
+    for index, segment in enumerate(segments):
+        if segment[0] == "|":
+            free = segment in rules["free_postprocessors"]
+        elif segment[0] == ":" and free and any(character.isalpha() for character in segment):
             segments[index] = ":*"
     return "=" + name + "".join(segments) + "="
 
@@ -197,7 +218,8 @@ def token_difference(source, target, rules, gestures=(), possessors=(), question
     missing -= Counter(token for token in gestures if _is_listed(token, rules["droppable_in_gestures"]))
     missing -= Counter(token for token in questions if _is_listed(token, rules["droppable_in_questions"]))
     lost = [token for token in missing.elements() if not _is_listed(token, rules["droppable"])]
-    kept = [token for token in extra.elements() if not _is_listed(token, rules["addable"])]
+    kept = [token for token in extra.elements()
+            if not _is_listed(token, rules["addable"]) and token not in rules["addable_tokens"]]
     return sorted(lost), sorted(kept)
 
 
@@ -228,3 +250,9 @@ def _is_possessive_of(token, possessor, rules):
 def _is_listed(token, keys):
     parts = _split(token)
     return bool(parts) and _matches(parts[0], keys)
+
+
+def is_contraction(token, rules):
+    """A verb that English glues to its pronoun: =verb:'re:afterpronoun= after =pronouns.Subjective=."""
+    return token.startswith(rules["contraction"])
+

@@ -434,7 +434,8 @@ in the map stays in English.
 ## What the checks accept
 
 `tools/dev.sh check` (T1) compares the tokens of a
-translation with those of the English source. Besides `|le`, `|de` and `|au`, they
+translation with those of the English source, in every table: strings, descriptions,
+names. Besides `|le`, `|de` and `|au`, they
 accept the differences listed in `tools/token-equivalences.json`:
 
 - the parameters of verb and plural tokens, and of tokens that only choose one of
@@ -444,7 +445,14 @@ accept the differences listed in `tools/token-equivalences.json`:
 - `pluralize` and `things` may take an irregular plural the source does not have;
 - the words of `threshold` may be translated, not its number;
 - `this` and `that` may take the noun that follows (see *This and that*);
-- the word of `|when.confused:...` may be translated;
+- the word of `|when.confused:...` may be translated, and the words that `|wrap:`
+  writes around a value (`=attackerstat|wrap:(avec :)=` for `|wrap:(using :)`), but
+  not its punctuation (`|wrap: (:)` stays);
+- the word between the two numbers of a range may be translated
+  (`=min.range: à #max=`, *10 à 20*), and the words that `ifAny` chooses
+  (`=containers.ifAny:dans =`);
+- the text that `tag`, `prop` and `property` write when the thing has no such tag may be
+  translated, not the name of the tag (`=object.tag:FallPreposition:dans=`);
 - a bare possessive may take `:m`, `:f` or `:pl`, or the body part that follows it
   (`=subject.its#part=`), and `|bodypart` and `|category` may be added like `|le`;
 - the possessive of a name may take the thing possessed, and its colour
@@ -459,6 +467,12 @@ accept the differences listed in `tools/token-equivalences.json`:
   `=itemAdjective|article= =spice:items.weapons.!random=`. It may not be dropped;
 - `=spice.commonPhrases.adventurer.!random=` may become
   `=spice.commonPhrases.greetingFriend.!random=`, whose words agree with the player;
+- in a description, which is rebuilt in French, a pronoun token may take or lose its
+  capital (`=pronouns.Possessive:f= lignée` for *by =pronouns.possessive= lineage*); a verb
+  that English writes without a token takes one, with its pronoun if the sentence needs it
+  (`qu’=pronouns.subjective= =verb:avoir:afterpronoun= entendu` for *=pronouns.subjective=
+  heard*); and a verb that English glues to its pronoun
+  (`=pronouns.Subjective==verb:'re:afterpronoun=`, *They're*) is written after a space;
 - `=faction.name=` may become `=faction.the.name=`, which has the French article;
 - `=object.them=` may become `=object.the.name=`: a thing is named again after *dans* or
   *sur*, which take no pronoun (*entrer dans la mare*, not *dans elle*). Only a thing needs

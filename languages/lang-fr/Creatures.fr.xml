@@ -4552,7 +4552,7 @@
   </object>
   <object Name="Kipper" Load="Merge">
     <part Name="Render" DisplayName="saurisseur"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:pétrir:afterpronoun= des restes de confitures et de pâte contre =pronouns.possessive:f= blouse. Des tiges de yuckwheat coupées décorent à =pronouns.possessive:m= insu =pronouns.possessive:pl= mèches grises. =pronouns.Subjective= =verb:sentir:afterpronoun= le repas d’enfance."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:pétrir:afterpronoun= des restes de confitures et de pâte contre =pronouns.possessive:f= blouse. Des tiges de yuckwheat coupées décorent, sans le vouloir, =pronouns.possessive:pl= mèches grises. =pronouns.Subjective= =verb:sentir:afterpronoun= le repas d’enfance."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Vintner" Load="Merge">
@@ -4710,7 +4710,7 @@
   </object>
   <object Name="Ctesiphus" Load="Merge">
     <part Name="Render" DisplayName="Ctesiphus"/>
-    <part Name="Description" Short="Par une nuit zébrée d’étoiles, un chat rayonnant traversa le terreau marécageux et s’aventura dans Joppa. Réveillés par les cris de joie d’une fillette, les cultivateurs de vigne d’eau se rassemblèrent pour célébrer cet heureux présage et louer la générosité de la lune des scarabées. Depuis, Ctesiphus passe ses journées blotti à l’ombre des huttes de tige de saumure ou flânant sur les chemins de terre. Pourvu qu’on l’approche avec douceur, il accueille volontiers les caresses de ses amis comme celles des inconnus.&#10;&#10;{{m|phosphorescent}}"/>
+    <part Name="Description" Short="Par une nuit zébrée d’étoiles, un chat rayonnant traversa le terreau marécageux et s’aventura dans Joppa. Réveillés par les cris de joie d’une fillette, les cultivateurs de vigne d’eau se rassemblèrent pour célébrer cet heureux présage et louer la générosité de la lune des scarabées. Depuis, Ctesiphus =verb:passer= =pronouns.possessive:pl= journées tantôt à l’ombre des huttes de tige de saumure, où =pronouns.subjective= =verb:se pelotonner:afterpronoun=, tantôt à flâner sur les chemins de terre. Pourvu qu’on l’approche avec précaution, =pronouns.subjective= =verb:accueillir:afterpronoun= la main des amis comme celle des inconnus.&#10;&#10;{{m|phosphorescent}}"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Tam" Load="Merge">
@@ -4898,12 +4898,12 @@
   <object Name="Eskhind" Load="Merge">
     <part Name="Render" DisplayName="Eskhind"/>
     <xtagGrammar Proper="true" gender="f"/>
-    <part Name="Description" Short="Sa fière posture et l’intensité brûlante de ses yeux la distinguent de sa parenté cervidée. La fourrure de ses joues, d’un roux poudré, adoucit ces gemmes de jade acérées, et son philtrum fendu est le seul écart dans les lignes neutres et fines de ses lèvres. Hormis ses manchettes de cuir, rien de ce qu’elle porte n’est de facture hindren."/>
+    <part Name="Description" Short="Par =pronouns.possessive:f= fière posture et l’intensité brûlante de =pronouns.possessive:pl= yeux, =pronouns.subjective= =verb:trancher:afterpronoun= sur =pronouns.possessive:f= parenté cervidée. =pronouns.Possessive:pl= joues à la fourrure d’un roux poudré adoucissent ces gemmes de jade acérées, et =pronouns.possessive:m= philtrum fendu est le seul écart dans les lignes neutres et effilées de =pronouns.possessive:pl= lèvres. Hormis =pronouns.possessive:pl= manchettes de cuir, rien de =pronouns.possessive:f= mise n’est de facture hindren."/>
   </object>
   <object Name="Meyehind" Load="Merge">
     <part Name="Render" DisplayName="Meyehind"/>
     <xtagGrammar Proper="true" gender="f"/>
-    <part Name="Description" Short="La mince charpente de cette grande perche du peuple-cerf se voûte avec timidité. Mais ses yeux vifs brillent comme des émeraudes, pleins de perspicacité et d’une curiosité agressive, et ses doigts fins battent les rythmes complexes de la sylve."/>
+    <part Name="Description" Short="La mince charpente de cette grande perche du peuple-cerf se voûte avec timidité. Mais =pronouns.possessive:pl= yeux vifs brillent comme des émeraudes, pleins de perspicacité et d’une curiosité agressive, et des doigts fins battent les rythmes complexes de la sylve."/>
   </object>
   <object Name="Liihart" Load="Merge">
     <part Name="Render" DisplayName="Liihart"/>
@@ -4913,18 +4913,18 @@
   <object Name="Isahind" Load="Merge">
     <part Name="Render" DisplayName="Isahind"/>
     <xtagGrammar Proper="true" gender="f"/>
-    <part Name="Description" Short="Une vapeur glacée s’échappe de ses mains, remonte le long de sa tunique de facture étrangère et embrume ses cheveux sombres, qui lui tombent aux épaules. Mais ce qui la distingue le plus de sa parenté hindren, c’est le sourire chaleureux qu’elle adresse à tous, même aux intrus de la sylve."/>
+    <part Name="Description" Short="Une vapeur glacée s’échappe de =pronouns.possessive:pl= mains, remonte le long de =pronouns.possessive:f= tunique de facture étrangère et embrume =pronouns.possessive:pl= cheveux sombres, qui tombent jusqu’aux épaules. Mais ce qui frappe le plus chez =pronouns.objective=, au milieu de =pronouns.possessive:f= parenté hindren, c’est le sourire chaleureux qu’=pronouns.subjective= =verb:adresser:afterpronoun= à tous, même aux intrus de la sylve."/>
   </object>
   <object Name="Neelahind" Load="Merge">
     <part Name="Render" DisplayName="Neelahind"/>
     <part Name="Honorifics" Primary="Gardienne"/>
     <xtagGrammar Proper="true" gender="f"/>
-    <part Name="Description" Short="Toute en muscles souples et en vigilance farouche, Neelahind incarne sa charge de Gardienne de Bey Lah. Elle s’épanouit dans son armure, mais quiconque soutient son regard attentif discerne une vérité secrète : dans le corps robuste de la guerrière se cache une faundren effrayée et troublée."/>
+    <part Name="Description" Short="Tout en muscles souples et en vigilance farouche, Neelahind =verb:incarner= =pronouns.possessive:f= charge de gardienne de Bey Lah. =pronouns.Subjective= =verb:s’épanouir:afterpronoun= jusqu’à emplir les tassettes de =pronouns.possessive:m= armure, mais l’œil attentif qui croise le sien entrevoit une vérité secrète : dans le corps massif et robuste de la guerrière se cache une faundren effrayée et troublée."/>
   </object>
   <object Name="Keh" Load="Merge">
     <part Name="Render" DisplayName="Hindriarche Keh"/>
     <xtagGrammar Proper="true" gender="f"/>
-    <part Name="Description" Short="Le temps a plissé ses oreilles et creusé un profond sillon dans sa gorge. La voix tranchante qui en sort lance et arrête le mouvement de la vie dans la prairie. L’arc de la tradition l’a nommée Hindriarche, titre inscrit dans la coupe en guirlande de ses cheveux, et la pente du temps l’a figée dans l’esprit des faundren comme Grand-Biche. Pour tous, à Bey Lah, elle est la loi souveraine."/>
+    <part Name="Description" Short="Le temps a plissé =pronouns.possessive:pl= oreilles et creusé un profond sillon dans =pronouns.possessive:f= gorge. La voix tranchante qui en sort lance et arrête le mouvement de la vie dans la prairie. L’arc de la tradition a inscrit =pronouns.possessive:m= titre de Hindriarche dans la coupe en guirlande de =pronouns.possessive:pl= cheveux, et la pente du temps a figé =pronouns.possessive:m= image de Grand-Biche dans l’esprit des faundren. Pour tous, à Bey Lah, =pronouns.subjective= =verb:être:afterpronoun= la loi souveraine."/>
   </object>
   <object Name="PariahKeh" Load="Merge">
     <part Name="Render" DisplayName="Keh-hind"/>
@@ -4934,12 +4934,12 @@
   <object Name="Kesehind" Load="Merge">
     <part Name="Render" DisplayName="Kesehind"/>
     <xtagGrammar Proper="true" gender="m"/>
-    <part Name="Description" Short="Les tresses d’épais muscles de son cou suivent les lignes telluriques de la fourrure sur son visage renfrogné. Il serre durement son arme contre lui, et sa lèvre dessine un rictus qui dit assez combien il est épris de son rôle de brute attitrée."/>
+    <part Name="Description" Short="Les tresses des muscles épais du cou suivent les lignes telluriques de la fourrure sur =pronouns.possessive:m= visage renfrogné. =pronouns.Subjective= =verb:étreindre:afterpronoun= durement =pronouns.possessive:m= arme, et =pronouns.subjective= =verb:peindre:afterpronoun= de =pronouns.possessive:f= lèvre un rictus qui dit assez combien =pronouns.subjective= =verb:être:afterpronoun= =pronouns.agree:épris= de =pronouns.possessive:m= rôle de brute attitrée."/>
   </object>
   <object Name="Angohind" Load="Merge">
     <part Name="Render" DisplayName="Angohind"/>
     <xtagGrammar Proper="true" gender="m"/>
-    <part Name="Description" Short="Ce faundren menu et svelte plisse ses yeux d’un bleu de Spindle. Comme celui des autres jeunes, son visage brille d’une curiosité ardente. Mais la sienne est tempérée par l’aplomb et affûtée comme la pointe d’une dague par une discipline d’une précocité saisissante."/>
+    <part Name="Description" Short="Ce faundren menu et svelte plisse =pronouns.possessive:pl= yeux d’un bleu de Spindle. Comme celui des autres jeunes, =pronouns.possessive:m= visage brille d’une curiosité ardente. Mais, à la différence de la leur, =pronouns.possessive:f= curiosité est tempérée par l’aplomb et affûtée comme la pointe d’une dague par une discipline d’une précocité saisissante."/>
   </object>
   <object Name="Mayor Nuntu" Load="Merge">
     <part Name="Description" Short="Une toge enveloppe =pronouns.possessive:f= carcasse massive au poil éclatant, et un chapeau à large bord ombrage =pronouns.possessive:pl= yeux sages, largement écartés. Une vie sédentaire a sapé un peu de =pronouns.possessive:f= force de singe : des épaules de colosse s’affaissent de tout leur poids sur une canne, un ventre gonfle le lin autour de =pronouns.possessive:f= taille, et des joues rebondies et tombantes bordent un sourire chaleureux, accueillant."/>
@@ -4948,7 +4948,7 @@
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Warden Indrix" Load="Merge">
-    <part Name="Description" Short="Sous une crinière de poils drus, les lèvres du Gardien Indrix remuent sans produire aucun son, peut-être pour former une litanie au nom du dieu vengeur qu’il sert. Ce poil grossier descend en une masse ininterrompue le long de son torse, humain mais plus large et plus tendu de muscles que celui de n’importe quel homme, et ne disparaît que derrière la ceinture de son kilt. Hormis le maire Nuntu et le Gardien lui-même, nul ne connaît les circonstances qui ont séparé Indrix des siens ; personne n’ose en parler, de peur de provoquer sa colère. L’une de ses grandes cornes recourbées a pourtant été tranchée net. Elle pend avec plusieurs autres à une ceinture basse sur ses hanches, faisant d’Indrix le seul guerrier à porter son propre appendice comme trophée."/>
+    <part Name="Description" Short="Sous une crinière de poils drus, les lèvres du Gardien Indrix remuent sans produire aucun son, peut-être pour former une litanie au nom du dieu vengeur qu’=pronouns.subjective= =verb:servir:afterpronoun=. Ce poil dru descend en une masse ininterrompue le long de =pronouns.possessive:m= torse, humain mais plus large et plus tendu de muscles que celui de n’importe quel homme, et ne disparaît que derrière la ceinture de =pronouns.possessive:m= kilt. Hormis le maire Nuntu et le Gardien =pronouns.reflexive=, nul ne connaît les circonstances qui ont éloigné Indrix de =pronouns.possessive:f= parenté ; personne n’ose en parler, de peur de s’attirer la colère du Gardien. L’une de =pronouns.possessive:pl= grandes cornes recourbées a pourtant été détachée net de =pronouns.possessive:f= tête. Elle pend avec plusieurs autres à une ceinture portée bas sur les hanches d’Indrix, et c’est à =pronouns.objective= que revient la distinction d’être le seul guerrier à porter =pronouns.possessive:m= propre appendice en trophée."/>
     <part Name="Render" DisplayName="Indrix"/>
     <part Name="Honorifics" Primary="Gardien"/>
     <part Name="Titles" Primary="Paria barbicorne"/>

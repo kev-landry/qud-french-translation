@@ -46,7 +46,8 @@ from glossary import check_glossary
 from merge3 import MARK, TOKEN, roots_in, string_keys
 from review_names import ARTICLE, named_objects, visible_name
 from table_xml import ENGINE_LOOKUPS, structural_slots
-from token_equivalence import canonical, is_french_only, load_rules, token_difference, without_possessors
+from token_equivalence import (canonical, is_contraction, is_french_only, load_rules, token_difference,
+                               without_possessors)
 from typography import check_typography, displayed_values
 
 BOOLEAN = {"true", "false"}
@@ -85,11 +86,6 @@ LABELS = {
     "P1": "straight apostrophe in displayed text", "P2": "no space before ? ! : ;",
     "L1": "glossary term not followed", "L2": "protected name changed",
 }
-
-
-# Tables outside Strings whose texts are message templates: their tokens are
-# compared with the English export, as those of a string are with its ID.
-MESSAGE_FAMILIES = {"damagetypes"}
 
 
 def leading_colour(value):
@@ -171,10 +167,19 @@ def string_entries(files):
             yield os.path.basename(path), elem.get("Context") or "", ident, value
 
 
-def glue(text):
-    """Literal text found between two consecutive tokens, in order."""
-    spans = [m.span() for m in TOKEN.finditer(text)]
-    return [text[a[1]:b[0]] for a, b in zip(spans, spans[1:]) if b[0] - a[1] <= 1]
+def glue(text, source=False):
+    """Literal text found between two consecutive tokens, in order.
+
+    In a source, a verb that English glues to its pronoun (They're) counts as written
+    after a space, which is how French writes it.
+    """
+    found = list(TOKEN.finditer(text))
+    gaps = []
+    for before, after in zip(found, found[1:]):
+        gap = text[before.end():after.start()]
+        if len(gap) <= 1:
+            gaps.append(" " if source and not gap and is_contraction(after.group(), TOKEN_RULES) else gap)
+    return gaps
 
 
 def ident_tokens(ident):
@@ -217,8 +222,8 @@ def check_tokens(source, value, location, findings):
         findings["T1"].append({**location, "extra": ["="]})
     elif not value.strip():
         return
-    elif ident_tokens(source) == tokens and glue(source) != glue(value) \
-            and any(g == "" for g in glue(source)):
+    elif ident_tokens(source) == tokens and glue(source, True) != glue(value) \
+            and any(g == "" for g in glue(source, True)):
         findings["T2"].append({**location, "value": value})
 
 
@@ -265,7 +270,9 @@ def check_structural(export, lang, findings):
                 if key.endswith("/@Load") or key not in source:
                     continue
                 original = source[key]
-                if family in MESSAGE_FAMILIES and original.startswith(MARK):
+                # A token of a description or of a name is compared with the English
+                # export, as those of a string are with its ID.
+                if TOKEN.search(original) or TOKEN.search(value):
                     check_tokens(original.removeprefix(MARK), value, location, findings)
                 record = {**location, "export": original[:80], "value": value[:80]}
                 # Body text often starts with a marker on its own indented line.
@@ -282,7 +289,9 @@ def check_structural(export, lang, findings):
                 elif MARK not in original and value != original and "/@" in key:
                     # Attributes only: text nodes are translatable without a marker in some families.
                     findings["K1"].append(record)
-                if MARK in original and value.count("{{") != value.count("}}"):
+                # Compare with the source, as for the strings: a text may leave a colour open
+                # for the code to close (the prefix of a sermon, closed by its postfix).
+                if MARK in original and value.count("{{") - value.count("}}") != original.count("{{") - original.count("}}"):
                     findings["M1"].append(record)
 
 

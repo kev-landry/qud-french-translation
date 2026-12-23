@@ -47,9 +47,15 @@ KEYS = {
 for family in ("activatedabilities", "templates", "mutations"):
     KEYS[family].update(stat=("Name",), statline=("Name",), switch=("Name",), case=("Value",))
 
-# Part attributes read as dictionary keys / enum names by the engine (2.0.212.33),
-# although the export marks them as translatable.
-ENGINE_LOOKUPS = re.compile(r"part\[Name=ArmsOnEquip\]#\d+/@(BaseHands|BaseHand|BaseArm|Category)$")
+# Values that the engine reads as dictionary keys, enum names or single characters
+# (2.0.212.33), although the export marks them as translatable: the hands of ArmsOnEquip;
+# the category of a modification, which the schemasoft implant and the data disks compare
+# with an English list; the letter of a tinkering bit, of which the game keeps one character.
+ENGINE_LOOKUPS = re.compile(
+    r"part\[Name=ArmsOnEquip\]#\d+/@(BaseHands|BaseHand|BaseArm|Category)$"
+    r"|mod\[Part=[^\]]+\]#\d+/@TinkerCategory$"
+    r"|tag\[Name=DisplayCharacter\]#\d+/@Value$"
+)
 
 
 def indexed_nodes(root):

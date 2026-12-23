@@ -85,6 +85,25 @@ class PayloadTests(unittest.TestCase):
         self.assertEqual({'T1': [(['=target.Does:*='], ['=targt.Does:*='])]},
                          findings_for('=targt.Does:subir= =amount.things:dégât= à cause du feu !'))
 
+    def test_tokens_of_a_description_are_compared_with_the_export(self):
+        def table(text):
+            return ET.fromstring('<objects><object Name="Honey Skunk"><part Name="Description" '
+                                 f'Short="{text}"/></object></objects>')
+
+        def findings_for(text):
+            findings = defaultdict(list)
+            english = table("▶=pronouns.Subjective==verb:'re:afterpronoun= become sticky with =pronouns.possessive= honey.")
+            check_structural({'creatures': [('Creatures.example.xml', english)]},
+                             {'creatures': [('Creatures.fr.xml', table(text))]}, findings)
+            return {code: [(row.get('missing'), row.get('extra')) for row in rows] for code, rows in findings.items()}
+
+        # The sentence is rebuilt: the possessive opens it, the glued verb is written after a space.
+        self.assertEqual({}, findings_for('=pronouns.Possessive:m= miel a rendu poisseux ce que '
+                                          '=pronouns.subjective= =verb:devenir:afterpronoun=.'))
+        # A pronoun written in full instead of its token is a lost token.
+        self.assertEqual({'T1': [(['=pronouns.possessive='], [])]},
+                         findings_for('=pronouns.Subjective= =verb:devenir:afterpronoun= poisseux de son miel.'))
+
     def test_invalid_tables(self):
         path = self.root / mod.FRENCH / 'Items.fr.xml'
         for data in ('<objects/>', '<objects Lang="en"/>', '<objects Lang="fr">&#9654;</objects>'):

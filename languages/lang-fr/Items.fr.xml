@@ -2502,9 +2502,9 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Luminous Mote" Load="Merge">
-    <part Name="Render" DisplayName="{{W-Y-y-K sequence|particule}} {{W|lumineuse}}"/>
+    <part Name="Render" DisplayName="{{W-Y-y-K sequence|grain}} {{W|lumineux}}"/>
     <part Name="Description" Short="De la couleur tourbillonne autour d’un grain de poussière-lueur."/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Floating Glowsphere" Load="Merge">
     <part Name="Render" DisplayName="{{Y|sphère lumineuse flottante}}"/>
@@ -2714,7 +2714,7 @@
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Vaam's Lens" Load="Merge">
-    <part Name="Render" DisplayName="{{C-c-K-K sequence|lentille}} de {{K-K-K-K-c-C-Y sequence|Vaam}}"/>
+    <part Name="Render" DisplayName="{{C-c-K-K sequence|lentille}} de {{K-K-K-K-c-C-Y sequence|Va’am}}"/>
     <part Name="Description" Short="Un tambour d’océan, d’un zircon inconnu, se nettoie de la poussière jusqu’au dernier grain par annulation électrostatique. La croix centrale offre une prise à qui le manie."/>
     <part Name="ReduceCooldowns" NameForStatus="Accélération cinétique"/>
     <xtagGrammar Proper="true" gender="f"/>

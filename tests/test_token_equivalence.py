@@ -3,7 +3,8 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
-from token_equivalence import canonical, is_french_only, load_rules, token_difference, without_possessors  # noqa: E402
+from token_equivalence import (canonical, is_contraction, is_french_only, load_rules,  # noqa: E402
+                               token_difference, without_possessors)
 
 RULES = load_rules()
 
@@ -227,6 +228,76 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.assertEqual(([], [agreed]), self.difference([masculine], [agreed, agreed]))
         self.assertEqual((["=spice.commonPhrases.listen.!random="], [agreed]),
                          self.difference(["=spice.commonPhrases.listen.!random="], [agreed]))
+
+    def test_the_word_between_the_numbers_of_a_range_may_be_translated(self):
+        self.same("=min.range: to #max=", "=min.range: à #max=")
+        # It may not be added, dropped, nor given another second number.
+        self.different("=min.range#max=", "=min.range: à #max=")
+        self.different("=min.range: to #max=", "=min.range#max=")
+        self.different("=min.range: to #max=", "=min.range: à #min=")
+
+    def test_the_words_that_a_list_selects_may_be_translated(self):
+        self.same("=containers.ifAny:in =", "=containers.ifAny:dans =")
+        self.same("=containers.ifAny:in :nowhere=", "=containers.ifAny:dans :nulle part=")
+        self.different("=containers.ifAny:in =", "=containers.ifAny=")
+        self.different("=containers.ifAny:in =", "=liquids.ifAny:dans =")
+        # ifAny as the flag of another token is not a word.
+        self.different("=subject.formatDirection:ifAny#direction=", "=subject.formatDirection:le cas échéant#direction=")
+
+    def test_the_default_of_a_tag_may_be_translated_and_its_name_may_not(self):
+        self.same("=object.tag:FallPreposition:down=", "=object.tag:FallPreposition:dans=")
+        self.same("=blueprint.Tag:AbilityName:Quill Fling=", "=blueprint.Tag:AbilityName:Jet de piquants=")
+        self.same("=subject.property:Title:stranger=", "=subject.property:Title:étranger=")
+        self.different("=object.tag:FallPreposition:down=", "=object.tag:PrépositionDeChute:dans=")
+        self.different("=object.tag:FallPreposition:down=", "=object.tag:FallPreposition=")
+        self.different("=object.tag:FallPreposition=", "=object.tag:FallPreposition:dans=")
+        self.different("=object.tag:FallPreposition=", "=object.tag:Preposition=")
+
+    def test_the_words_around_a_wrapped_value_may_be_translated(self):
+        self.same("=attacker|wrap:from =", "=attacker|wrap:de =")
+        self.same("=attackerstat|wrap:(using :)=", "=attackerstat|wrap:(avec :)=")
+        self.same("=limb.equipped.name|wrap: (:)=", "=limb.equipped.name|wrap: (:)=")
+        self.same("=roll|wrap:modified to |color:C=", "=roll|wrap:modifié à |color:C=")
+        # Their number stays, the token and what follows the wrapping too.
+        self.different("=attackerstat|wrap:(using :)=", "=attackerstat|wrap:(avec =")
+        self.different("=attacker|wrap:from =", "=attacker=")
+        self.different("=attacker|wrap:from =", "=defender|wrap:de =")
+        self.different("=roll|wrap:modified to |color:C=", "=roll|wrap:modifié à |color:R=")
+        self.different("=bonus.absOrEmpty|wrap::%=", "=bonus.absOrEmpty|wrap:%=")
+        # Punctuation is not a word: it stays, and a word does not become punctuation.
+        self.different("=limb.equipped.name|wrap: (:)=", "=limb.equipped.name|wrap: [:]=")
+        self.different("=attackerstat|wrap:(using :)=", "=attackerstat|wrap:(:)=")
+
+    def test_the_first_parameter_of_a_verb_is_a_verb_even_when_it_spells_a_flag(self):
+        # "long" is a flag of a name; here it is the verb "to long".
+        self.same("=verb:long:afterpronoun=", "=verb:rêver:afterpronoun=")
+        self.same("=subject.Does:long=", "=subject.Does:rêver=")
+        # A flag after the verb stays a flag, and so does a flag of a token that has no verb.
+        self.different("=verb:long:afterpronoun=", "=verb:rêver=")
+        self.different("=subject.the.name:long=", "=subject.the.name:single=")
+
+    def test_a_pronoun_of_a_description_may_take_or_lose_its_capital(self):
+        self.same("=pronouns.possessive=", "=pronouns.Possessive:f=")
+        self.same("=pronouns.Subjective=", "=pronouns.subjective=")
+        self.same("=pronouns.personTerm=", "=pronouns.PersonTerm=")
+        # Only pronouns: the capital of a name says where the sentence starts.
+        self.different("=subject.the.name=", "=subject.The.name=")
+        self.different("=pronouns.possessive=", "=pronouns.objective=")
+
+    def test_a_verb_and_its_pronoun_may_be_added_where_english_writes_a_bare_verb(self):
+        # "phrases =pronouns.subjective= heard uttered": « qu’=pronouns.subjective= =verb:avoir:afterpronoun= entendu ».
+        self.assertEqual(([], []), self.difference(["=pronouns.subjective="],
+                                                   ["=pronouns.subjective=", "=verb:avoir:afterpronoun="]))
+        self.assertEqual(([], []), self.difference(["=pronouns.personTerm=", "=verb:wear:afterpronoun="],
+                                                   ["=pronouns.PersonTerm=", "=pronouns.subjective=", "=verb:porter:afterpronoun="]))
+        # A verb token without afterpronoun, another pronoun or a lost token are still reported.
+        self.assertEqual(([], ["=verb:*="]), self.difference([], ["=verb:avoir="]))
+        self.assertEqual(([], ["=pronouns.possessive="]), self.difference([], ["=pronouns.possessive:m="]))
+        self.assertEqual((["=pronouns.subjective="], []), self.difference(["=pronouns.subjective="], []))
+
+    def test_a_verb_glued_to_its_pronoun_is_a_contraction(self):
+        self.assertTrue(is_contraction("=verb:'re:afterpronoun=", RULES))
+        self.assertFalse(is_contraction("=verb:are:afterpronoun=", RULES))
 
     def test_the_word_for_friend_may_be_added(self):
         self.assertEqual(([], []), self.difference([], ["=player.formalAddressTerm="]))
