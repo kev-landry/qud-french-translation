@@ -20,7 +20,7 @@ A2	Congealed Shade Oil	{{shade|huile d’ombre}} figée	Head noun huile precedes
 A2	Congealed Skulk	{{skulk|skulk}} figé	Head noun skulk precedes the separately styled complement.
 A3	Corpus	{{W|Corps des chou-chous}}	Book title.
 A3	CouncilAtGammaRock	{{W|Conseil à Gamma Rock}}	Book title.
-A3	Crime and Punishment	{{W|Crime et punition}}	Book title.
+A3	Crime and Punishment	{{W|Crime et châtiment}}	Book title.
 A2	Dagasha's Spur	{{K sequence|éperon}} de {{K-K-K-K-c-C-Y-C-c sequence|Dagasha}}	Head noun éperon precedes the separately styled complement.
 A3	DarkCalculus	{{W|Sur les origines et la nature du calcul obscur}}	Book title.
 A3	DisquisitionOnTheMaladyOfTheMimic	{{W|Disquisition sur la maladie du mimétique}}	Book title.
@@ -35,7 +35,7 @@ A2	Fist of the Ape God	{{r|poing du}} {{Y|dieu singe}}	Head noun poing precedes 
 A3	FromEntropytoHierarchy	{{W|Entropie et hiérarchie}}	Book title.
 A3	FromEntropytoHierarchy2	{{W|Entropie et hiérarchie, 2e édition}}	Book title.
 A2	Ghostly Flames	{{fiery|flammes}} {{ghostly|fantomatiques}}	Head noun flammes precedes the separately styled complement.
-A3	GolemOperatingManual	{{W|Manuel pour les grandes créatures}}	Book title.
+A3	GolemOperatingManual	{{W|MANUEL D’UTILISATION POUR GRANDE CRÉATURE}}	Book title, in capitals as in the game.
 A3	HandENuke	{{m|Hand-E-Nuke}}	Individual weapon name.
 A3	HeirloomsCatalog	{{W|Héritiers de Qud}}	Book title.
 A3	HistoryofJoppaVol1	{{W|Histoire de Joppa, Vol. 1}}	Book title.
@@ -54,9 +54,8 @@ A3	Lurking Beth	Beth embusquée	Named creature.
 A3	MerchantAdvertisement	{{W|Publicité}}	Book title.
 A3	MimicandMadpole	{{W|Mimétique et Têtard fou}}	Book title.
 A3	ModuloMoonStair	{{W|Modulo Escalier de la Lune et l’arbre de vie}}	Book title.
-A2	MumblesInfection	{{R|infection}} {{M|à}} {{R|marmonnements}}	Head noun infection precedes the separately styled complement.
 A2	MurmurMask	{{Y-y-y-Y sequence|masque}} du {{K-C-K sequence|murmure}}	Head noun masque precedes the separately styled complement.
-A3	MurmursPrayer	{{W|Prière des murmureurs}}	Book title.
+A3	MurmursPrayer	{{W|Prière des Murmures}}	Book title.
 A2	Nacham's Ribbon	{{C-c-K-K-K-K sequence|ruban}} de {{K-K-K-K-K-c-C-Y sequence|Nacham}}	Head noun ruban precedes the separately styled complement.
 A2	Neuro Animator	{{Y|animateur}} {{nanoneuro|nano-neuro}}	Head noun animateur precedes the separately styled complement.
 A2	Nuclear Cell	{{c|cellule}} {{m|nucléaire}}	Head noun cellule precedes the separately styled complement.
@@ -84,4 +83,5 @@ A2	Vaam's Lens	{{C-c-K-K sequence|lentille}} de {{K-K-K-K-c-C-Y sequence|Vaam}}	
 # A1: the second column is the table key reported by the check, not a blueprint.
 A1	objects/object[Name=La Jeunesse]#1/part[Name=Render]#1/@DisplayName	{{r|La}} {{r-R-R-W-W-w-w sequence|Jeunesse}}	The article is part of the proper name, as in English.
 A1	skills/skill[Name=Self-discipline]#1/power[Name=Mind over Body]#1/@DisplayName	L’esprit domine le corps	Power title written as a sentence; the article belongs to it.
+A3	VISAGE	{{visage|VISAGE}}	Acronym, spelled out in the description.
 A1	worlds/world[Name=NorthSheva]#1/@DisplayName	La Sheva du Nord	World name keeps its article, as in English (The North Sheva).

@@ -2118,7 +2118,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="VISAGE" Load="Merge">
-    <part Name="Render" DisplayName="{{visage|visage}}"/>
+    <part Name="Render" DisplayName="{{visage|VISAGE}}"/>
     <part Name="Description" Short="Vision Instrumentée et Sens Augmentés (Gamme E)&#10;&#10;Des données sont peintes et repeintes d’une lunule de verre à l’autre, de la visière au bracelet. Alors que la bordure extérieure brille d’or sur la Gamme F, elle s’éteint en gris sur ce modèle."/>
     <part Name="MultiIntPropertyChanger" NameForStatus="Systèmes de numérisation"/>
     <xtagGrammar gender="m"/>
@@ -2507,7 +2507,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Floating Glowsphere" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|sphère-lueur flottante}}"/>
+    <part Name="Render" DisplayName="{{Y|sphère lumineuse flottante}}"/>
     <part Name="Description" Short="Une manière d’opale phosphorescente tient dans la paume d’une main et luit de la lumière d’aurores absorbées il y a des chiliades. Elle flotte alentour, préternaturelle."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -3286,7 +3286,7 @@
   </object>
   <object Name="SkinGlitter1" Load="Merge">
     <part Name="Description" Short="Un treillis fractal, en application dermique, conduit la lueur intérieure vers le monde extérieur."/>
-    <part Name="Render" DisplayName="{{Y|paillette de peau}}"/>
+    <part Name="Render" DisplayName="{{Y|paillette dermique}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="+8% de chances de réfracter les attaques basées sur la lumière"/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
@@ -3411,7 +3411,7 @@
   </object>
   <object Name="SkinGlitter2" Load="Merge">
     <part Name="Description" Short="Un treillis fractal, en application dermique, conduit la lueur intérieure vers le monde extérieur."/>
-    <part Name="Render" DisplayName="{{Y|paillette de peau}}"/>
+    <part Name="Render" DisplayName="{{Y|paillette dermique}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="+16% de chances de réfracter les attaques basées sur la lumière"/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
@@ -3835,7 +3835,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Crime and Punishment" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Crime et punition}}"/>
+    <part Name="Render" DisplayName="{{W|Crime et châtiment}}"/>
     <part Name="Description" Short="Le plat de couverture de ce tome antique et pesant a passé à la teinte moyenne de dix mille familles de poussières et d’huiles de peau."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3857,7 +3857,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MurmursPrayer" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Prière des murmureurs}}"/>
+    <part Name="Render" DisplayName="{{W|Prière des Murmures}}"/>
     <part Name="Description" Short="Ce volume en gros caractères est fait de papier de brinestalk, réduit en pâte et pressé à la main. Sa couverture est protégée par de la résine."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -3880,7 +3880,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GolemOperatingManual" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Manuel pour les grandes créatures}}"/>
+    <part Name="Render" DisplayName="{{W|MANUEL D’UTILISATION POUR GRANDE CRÉATURE}}"/>
     <part Name="Description" Short="De fines pages de parchemin réglé sont reliées en un codex algébrique."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3956,7 +3956,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Glowsphere" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|sphère-lueur}}"/>
+    <part Name="Render" DisplayName="{{Y|sphère lumineuse}}"/>
     <part Name="Description" Short="Une manière d’opale phosphorescente tient dans la paume d’une main et luit de la lumière d’aurores absorbées il y a des chiliades."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -4552,7 +4552,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="MumblesInfection" Load="Merge">
-    <part Name="Render" DisplayName="{{R|infection}} {{M|à}} {{R|marmonnements}}"/>
+    <part Name="Render" DisplayName="{{R|bouch}}{{M|e m}}{{R|armonnante}}"/>
     <part Name="Description" Short="Des dizaines de bouches minuscules pavent la peau infectée ; leurs lèvres moites se pincent à contretemps et halètent du babil. De temps à autre, la cacophonie s’harmonise en parole sensée."/>
     <xtagGrammar gender="f"/>
   </object>
