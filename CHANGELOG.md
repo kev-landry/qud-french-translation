@@ -28,7 +28,7 @@
   tête » for the player. The thing possessed is given to the token
   (`=subject.the.name's:tête=`), or takes its possessor (`=part.ordinalName|of#object=`).
 - Translate damage messages, causes of death, the properties given by items and
-  meals, and 475 kinds of sentences written in the game's code, among them trade,
+  meals, and 482 kinds of sentences written in the game's code, among them trade,
   the water ritual, interrupted actions, abilities, the player's chronicle, what killed
   the player and the blows that armor stops.
 - Translate the sentences that the game writes with its own possessive (« Le nez du
