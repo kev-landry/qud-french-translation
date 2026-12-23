@@ -52,12 +52,12 @@ automatique. Peu de ces textes ont été relus en jeu.
 |---|---|---|
 | 💬 **Dialogues** | 208 conversations, plus de 4 500 répliques | ✅ Réécrits, une voix par personnage |
 | 🐾 **Créatures** | Noms et descriptions, chérubins compris | ✅ Descriptions réécrites, noms corrigés |
-| 📜 **Chroniques** | 5 773 fragments : sultans, villages, quêtes, cuisine (`HistorySpice`) | 🟡 Sultans, villages, quêtes de village et noms de plats réécrits ; un millier de fragments à relire |
-| ⚔️ **Phrases écrites dans le code** | 200 règles : combat, morts, commerce, rituel de l’eau, capacités, journal… | 🟡 Une partie ; plusieurs centaines d’autres mêlent encore français et anglais |
+| 📜 **Chroniques** | 5 773 fragments : sultans, villages, quêtes, cuisine (`HistorySpice`) | ✅ Sultans, villages, quêtes de village, noms de plats et listes de mots réécrits |
+| ⚔️ **Phrases écrites dans le code** | 415 règles : combat, morts, commerce, rituel de l’eau, capacités, journal, mutations, descriptions d’objets, fresques des exploits du joueur… | 🟡 Une partie ; d’autres mêlent encore français et anglais |
 | 🩸 **Dégâts et propriétés** | Dégâts et causes de mort, propriétés des objets et des repas | ✅ Traduits, avec les accords |
-| 🖥️ **Interface, compétences, mutations, manuel** | Menus, options, messages, effets, descriptions | 🟡 Traduits, corrigés par endroits |
-| 📖 **Livres et quêtes** | Livres du jeu, journal de quêtes | 🟠 Quelques textes réécrits, le reste à reprendre |
-| 🎒 **Objets, meubles, murs, plats** | Noms et descriptions, avec quelques créatures cachées | 🟡 Objets réécrits ; environ 800 descriptions de meubles, murs, plats et objets cachés encore automatiques |
+| 🖥️ **Interface, compétences, mutations, manuel** | Menus, options, messages, effets, descriptions | 🟡 Chaînes d’interface, compétences et capacités comparées à l’anglais et réécrites ; descriptions des mutations encore automatiques |
+| 📖 **Livres et quêtes** | 53 livres du jeu, journal de quêtes | ✅ Livres et quêtes réécrits |
+| 🎒 **Objets, meubles, murs, plats, terrains** | Noms et descriptions, avec quelques créatures cachées | ✅ Descriptions réécrites, environ 450 noms corrigés |
 
 Deux choses servent à tous ces textes :
 
