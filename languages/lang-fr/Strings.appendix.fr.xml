@@ -11,7 +11,133 @@
   <string Context="subtype.Arconaut.extrainfo" ID="Starts with random junk and artifacts">Commence avec un bric-à-brac et des artefacts aléatoires</string>
   <string Context="subtype.Nomad.extrainfo" ID="Starts with a {{B|recycling suit}}">Commence avec une {{B|combinaison de recyclage}}</string>
   <string Context="subtype.Tinker.extrainfo" ID="Begins with a number of random artifacts and scrap">Commence avec un certain nombre d’artefacts aléatoires et de la ferraille</string>
-  <string Context="subtype.Water Merchant.extrainfo" ID="Allowed entrance to many settlements for purposes of trade">Peut entrer dans de nombreuses colonies pour y commercer</string>
+  <string Context="subtype.Water Merchant.extrainfo" ID="Allowed entrance to many settlements for purposes of trade">Peut entrer dans de nombreuses communautés pour y commercer</string>
   <string Context="subtype.Water Merchant.extrainfo" ID="Starts with trade goods">Commence avec des marchandises</string>
   <string Context="subtype.Watervine Farmer.extrainfo" ID="Starts with random cooking ingredients">Commence avec des ingrédients de cuisine aléatoires</string>
+  <string Context="SunderMind Range" ID="sight">vue</string>
+  <string Context="Bleeding Effect DisplayName" ID="{{r|bleeding}}">{{r|saignement}}</string>
+  <string Context="CardiacArrest Effect DisplayName" ID="{{W|cardiac arrest}}">{{W|arrêt cardiaque}}</string>
+  <string Context="Confused Effect DisplayName" ID="{{R|confused}}">{{R|confus}}</string>
+  <string Context="Cripple Effect DisplayName" ID="{{R|crippled}}">{{R|infirme}}</string>
+  <string Context="CyberneticRejectionSyndrome Effect DisplayName" ID="{{c|cybernetic rejection syndrome}}">{{c|syndrome de rejet cybernétique}}</string>
+  <string Context="DeepDream Effect DisplayName" ID="{{b|deep dreaming}}">{{b|en rêve profond}}</string>
+  <string Context="FoliageCamouflaged Effect DisplayName" ID="{{camouflage|camouflaged}}">{{camouflage|camouflé}}</string>
+  <string Context="Frenzied Effect DisplayName" ID="{{B|frenzied}}">{{B|frénétique}}</string>
+  <string Context="FuriouslyConfused Effect DisplayName" ID="{{R|FURIOUS}}">{{R|FURIEUX}}</string>
+  <string Context="Gleaming Effect DisplayName" ID="{{K|gleaming}}">{{K|luisant}}</string>
+  <string Context="Grounded Effect DisplayName" ID="{{w|grounded}}">{{w|cloué au sol}}</string>
+  <string Context="Hampered Effect DisplayName" ID="{{w|hampered}}">{{w|entravé}}</string>
+  <string Context="Heal20_ProceduralCookingTriggeredAction Effect DisplayName" ID="heal 20 hp">récupère 20 PV</string>
+  <string Context="Hoarshroom_Tonic Effect DisplayName" ID="{{C|illuminated}}">{{C|luminescent}}</string>
+  <string Context="HulkHoney_Tonic Effect DisplayName" ID="{{G|hulk}} {{w|honey}} tonic">tonique de {{w|miel}} de {{G|colosse}}</string>
+  <string Context="HulkHoney_Tonic_Allergy Effect DisplayName" ID="{{R|enraged}}">{{R|enragé}}</string>
+  <string Context="ICamouflageEffect Effect DisplayName" ID="camouflaged">camouflé</string>
+  <string Context="ITimeDilated Effect DisplayName" ID="time-dilated">dilatation temporelle</string>
+  <string Context="Immobilized Effect DisplayName" ID="immobilized">immobilisé</string>
+  <string Context="IrisdualMolting Effect DisplayName" ID="{{rainbow|irisdual molting}}">{{rainbow|mue irisduelle}}</string>
+  <string Context="LatchedOnto Effect DisplayName" ID="{{r|latched onto}}">{{r|agrippé}}</string>
+  <string Context="LifeDrain Effect DisplayName" ID="syphoned">vitalité siphonnée</string>
+  <string Context="LiquidCovered Effect DisplayName" ID="covered in liquid">couvert de liquide</string>
+  <string Context="LiquidStained Effect DisplayName" ID="stained by liquid">taché de liquide</string>
+  <string Context="LongbladeEffect_EnGarde Effect DisplayName" ID="{{G|En garde!}}">{{G|En garde !}}</string>
+  <string Context="LongbladeStance_Aggressive Effect DisplayName" ID="{{R|aggressive stance}}">{{R|posture offensive}}</string>
+  <string Context="LongbladeStance_Defensive Effect DisplayName" ID="{{G|defensive stance}}">{{G|posture défensive}}</string>
+  <string Context="LongbladeStance_Dueling Effect DisplayName" ID="{{W|dueling stance}}">{{W|posture de duel}}</string>
+  <string Context="Lost Effect DisplayName" ID="lost">perdu</string>
+  <string Context="LoveTonic Effect DisplayName" ID="{{amorous|love}} tonic">tonique d’{{amorous|amour}}</string>
+  <string Context="Luminous Effect DisplayName" ID="{{m|phosphorescent}}">{{m|phosphorescent}}</string>
+  <string Context="Meditating Effect DisplayName" ID="meditating">en méditation</string>
+  <string Context="MobilityImpaired Effect DisplayName" ID="{{B|mobility impaired}}">{{B|mobilité réduite}}</string>
+  <string Context="Mutating Effect DisplayName" ID="{{M|mutating}}">{{M|en mutation}}</string>
+  <string Context="MutationInfection Effect DisplayName" ID="&amp;minhabited">&amp;mhabité</string>
+  <string Context="NocturnalApexed Effect DisplayName" ID="{{r|prowling}}">{{r|rôdeur}}</string>
+  <string Context="Nosebleed Effect DisplayName" ID="{{r|nosebleed}}">{{r|saignement de nez}}</string>
+  <string Context="Nullphased Effect DisplayName" ID="{{g|nullphased}}">{{g|en phase nulle}}</string>
+  <string Context="Omniphase Effect DisplayName" ID="{{Y|omniphase}}">{{Y|omniphase}}</string>
+  <string Context="Overburdened Effect DisplayName" ID="{{K|overburdened}}">{{K|surchargé}}</string>
+  <string Context="Paralyzed Effect DisplayName" ID="{{C|paralyzed}}">{{C|paralysé}}</string>
+  <string Context="PhasePoisoned Effect DisplayName" ID="{{g|phase spider venom}}">{{g|venin d’araignée de phase}}</string>
+  <string Context="Piloting Effect DisplayName" ID="{{C|piloting}}">{{C|aux commandes}}</string>
+  <string Context="PoisonGasPoison Effect DisplayName" ID="{{G|poisoned by gas}}">{{G|empoisonné par un gaz}}</string>
+  <string Context="Poisoned Effect DisplayName" ID="{{G|poisoned}}">{{G|empoisonné}}</string>
+  <string Context="ProceduralCookingEffectUnit_10Regeneration Effect DisplayName" ID="+10% to natural healing rate">+10% à la vitesse de guérison naturelle</string>
+  <string Context="ProceduralCookingEffectUnit_1Str Effect DisplayName" ID="+1 STR">+1 Force</string>
+  <string Context="ProceduralCookingEffectUnit_XP Effect DisplayName" ID="+XP">+XP</string>
+  <string Context="Prone Effect DisplayName" ID="{{C|prone}}">{{C|à terre}}</string>
+  <string Context="Proselytized Effect DisplayName" ID="{{Y|proselytized}}">{{Y|converti}}</string>
+  <string Context="QuantumStabilized Effect DisplayName" ID="{{m|quantum-locked}}">{{m|verrouillage quantique}}</string>
+  <string Context="Refresh Effect DisplayName" ID="{{G|refreshed}}">{{G|revigoré}}</string>
+  <string Context="RifleMark Effect DisplayName" ID="{{R|marked}}">{{R|marqué}}</string>
+  <string Context="Rubbergum_Tonic Effect DisplayName" ID="{{rubbergum|rubbergum}} tonic">tonique de {{rubbergum|rubbergum}}</string>
+  <string Context="Rubbergum_Tonic_Allergy Effect DisplayName" ID="{{W|floppy}}">{{W|flasque}}</string>
+  <string Context="Rusted Effect DisplayName" ID="{{r|rusted}}">{{r|rouillé}}</string>
+  <string Context="Salve_Tonic Effect DisplayName" ID="{{Y|salve}} tonic">tonique d’{{Y|onguent}}</string>
+  <string Context="Scintillating Effect DisplayName" ID="{{rainbow|scintillating}}">{{rainbow|scintillant}}</string>
+  <string Context="ShadeOil_Tonic Effect DisplayName" ID="{{shade|shade oil}} tonic">tonique d’{{shade|huile d’ombre}}</string>
+  <string Context="Shaken Effect DisplayName" ID="shaken">ébranlé</string>
+  <string Context="Shamed Effect DisplayName" ID="{{r|shamed}}">{{r|couvert de honte}}</string>
+  <string Context="ShatterArmor Effect DisplayName" ID="{{r|cleaved}}">{{r|armure fendue}}</string>
+  <string Context="ShatterMentalArmor Effect DisplayName" ID="{{psionic|psionically cleaved}}">{{psionic|armure mentale fendue}}</string>
+  <string Context="ShatteredArmor Effect DisplayName" ID="cracked">fêlé</string>
+  <string Context="ShatteredArmor Effect DisplayName" ID="{{r|cracked}}">{{r|fêlé}}</string>
+  <string Context="ShieldWall Effect DisplayName" ID="shield wall">mur de boucliers</string>
+  <string Context="ShieldWall Effect DisplayName" ID="{{g|shield wall}}">{{g|mur de boucliers}}</string>
+  <string Context="Sitting Effect DisplayName" ID="{{C|sitting}}">{{C|assis}}</string>
+  <string Context="Skulk_Tonic Effect DisplayName" ID="{{skulk|skulk}} tonic">tonique de {{skulk|skulk}}</string>
+  <string Context="Spectacles Effect DisplayName" ID="corrected vision">vue corrigée</string>
+  <string Context="SphynxSalt_Tonic Effect DisplayName" ID="{{sphynx|sphynx}} {{Y|salt}} tonic">tonique de {{Y|sel}} de {{sphynx|sphynx}}</string>
+  <string Context="SporeCloudPoison Effect DisplayName" ID="{{W|covered in spores}}">{{W|couvert de spores}}</string>
+  <string Context="Springing Effect DisplayName" ID="springing">bondissant</string>
+  <string Context="Stasis Effect DisplayName" ID="{{M|stasis}}">{{M|stase}}</string>
+  <string Context="Stasis Effect DisplayName" ID="{{M|in stasis}}">{{M|en stase}}</string>
+  <string Context="Str3_ProceduralCookingTriggeredAction Effect DisplayName" ID="+3 Str for the next three hours">+3 Force pendant les trois prochaines heures</string>
+  <string Context="Stressed Effect DisplayName" ID="{{B|stressed}}">{{B|stressé}}</string>
+  <string Context="Stun Effect DisplayName" ID="{{C|stunned}}">{{C|étourdi}}</string>
+  <string Context="StunGasStun Effect DisplayName" ID="{{C|stunned by gas}}">{{C|étourdi par un gaz}}</string>
+  <string Context="Submerged Effect DisplayName" ID="{{B|submerged}}">{{B|immergé}}</string>
+  <string Context="Suppressed Effect DisplayName" ID="suppressed">cloué sur place</string>
+  <string Context="Swimming Effect DisplayName" ID="{{B|swimming}}">{{B|à la nage}}</string>
+  <string Context="SynapseSnap Effect DisplayName" ID="synapse snap">vivacité synaptique</string>
+  <string Context="Terrified Effect DisplayName" ID="{{W|terrified}}">{{W|terrifié}}</string>
+  <string Context="TimeCubed Effect DisplayName" ID="time cubed">temps au cube</string>
+  <string Context="ToughnessBoosted Effect DisplayName" ID="{{g|vitalized}}">{{g|vivifié}}</string>
+  <string Context="ToughnessDrained Effect DisplayName" ID="{{r|drained}}">{{r|drainé}}</string>
+  <string Context="Trance Effect DisplayName" ID="trance">transe</string>
+  <string Context="Trance Effect DisplayName" ID="entranced">en transe</string>
+  <string Context="Ubernostrum_Tonic Effect DisplayName" ID="{{ubernostrum|ubernostrum}} tonic">tonique d’{{ubernostrum|ubernostrum}}</string>
+  <string Context="Unpiloted Effect DisplayName" ID="{{C|unpiloted}}">{{C|sans pilote}}</string>
+  <string Context="UrbanCamouflaged Effect DisplayName" ID="{{urban camouflage|urban camouflage}}">{{urban camouflage|camouflage urbain}}</string>
+  <string Context="VehicleUnpowered Effect DisplayName" ID="{{K|unpowered}}">{{K|hors tension}}</string>
+  <string Context="Wading Effect DisplayName" ID="{{B|wading}}">{{B|à gué}}</string>
+  <string Context="Wakeful Effect DisplayName" ID="{{W|wakeful}}">{{W|éveillé}}</string>
+  <string Context="Wakeful Effect DisplayName" ID="{{W|safe mode}}">{{W|mode sans échec}}</string>
+  <string Context="WakingDream Effect DisplayName" ID="waking dream">rêve éveillé</string>
+  <string Context="WarTrance Effect DisplayName" ID="{{r|war trance}}">{{r|transe guerrière}}</string>
+  <string Context="WarmingUp Effect DisplayName" ID="{{C|warming up}}">{{C|en échauffement}}</string>
+  <string Context="CardiacArrest Effect StateDescription" ID="{{W|in cardiac arrest}}">{{W|en arrêt cardiaque}}</string>
+  <string Context="CyberneticRejectionSyndrome Effect StateDescription" ID="{{c|subject to cybernetic rejection syndrome}}">{{c|atteint du syndrome de rejet cybernétique}}</string>
+  <string Context="DeepDream Effect StateDescription" ID="{{b|deeply dreaming}}">{{b|en rêve profond}}</string>
+  <string Context="LongbladeStance_Aggressive Effect StateDescription" ID="{{R|in aggressive stance}}">{{R|en posture offensive}}</string>
+  <string Context="LongbladeStance_Defensive Effect StateDescription" ID="{{G|in defensive stance}}">{{G|en posture défensive}}</string>
+  <string Context="LongbladeStance_Dueling Effect StateDescription" ID="{{W|in dueling stance}}">{{W|en posture de duel}}</string>
+  <string Context="LoveTonic Effect StateDescription" ID="under the effects of {{amorous|love}} tonic">sous l’effet du tonique d’{{amorous|amour}}</string>
+  <string Context="PhasePoisoned Effect StateDescription" ID="{{g|poisoned with phase spider venom}}">{{g|empoisonné au venin d’araignée de phase}}</string>
+  <string Context="Rubbergum_Tonic Effect StateDescription" ID="under the effects of {{rubbergum|rubbergum}} tonic">sous l’effet du tonique de {{rubbergum|rubbergum}}</string>
+  <string Context="Salve_Tonic Effect StateDescription" ID="under the effects of {{Y|salve}} tonic">sous l’effet du tonique d’{{Y|onguent}}</string>
+  <string Context="ShadeOil_Tonic Effect StateDescription" ID="under the effects of {{shade|shade oil}} tonic">sous l’effet du tonique d’{{shade|huile d’ombre}}</string>
+  <string Context="ShatterArmor Effect StateDescription" ID="{{r|cleaved}}">{{r|armure fendue}}</string>
+  <string Context="ShatterMentalArmor Effect StateDescription" ID="{{psionic|psionically cleaved}}">{{psionic|armure mentale fendue}}</string>
+  <string Context="Skulk_Tonic Effect StateDescription" ID="under the effects of {{skulk|skulk}} tonic">sous l’effet du tonique de {{skulk|skulk}}</string>
+  <string Context="SphynxSalt_Tonic Effect StateDescription" ID="under the effects of {{sphynx|sphynx}} {{Y|salt}} tonic">sous l’effet du tonique de {{Y|sel}} de {{sphynx|sphynx}}</string>
+  <string Context="SynapseSnap Effect StateDescription" ID="synaptically snappy">doué de vivacité synaptique</string>
+  <string Context="Ubernostrum_Tonic Effect StateDescription" ID="under the effects of {{ubernostrum|ubernostrum}} tonic">sous l’effet du tonique d’{{ubernostrum|ubernostrum}}</string>
+  <string Context="UrbanCamouflaged Effect StateDescription" ID="{{urban camouflage|camouflage for an urban environment}}">{{urban camouflage|en camouflage urbain}}</string>
+  <string Context="WarTrance Effect StateDescription" ID="in a {{r|war trance}}">en {{r|transe guerrière}}</string>
+  <string Context="TetheredOnboardRecoilerTeleporter TetherStatus" ID="Tethered">Attachée</string>
+  <string Context="TetheredOnboardRecoilerTeleporter TetherStatus" ID="Broken">Rompue</string>
+  <string Context="TetheredOnboardRecoilerTeleporter Destination" ID="{{R|Uninitialized}}">{{R|Non initialisée}}</string>
+  <string Context="MarkovBook Decorate Title - (Unabridged) suffix" ID=": Unabridged" Value=" : texte intégral"/>
+  <string Context="CharacterStatusScreen MutationRankText format" ID="{{{{G|RANK {0}/10}}}}">{{{{G|RANG {0}/10}}}}</string>
+  <string Context="CharacterStatusScreen static text" ID="SECONDARY ATTRIBUTES">ATTRIBUTS SECONDAIRES</string>
+  <string Context="CharacterStatusScreen static text" ID="RESISTANCES">RÉSISTANCES</string>
 </strings>

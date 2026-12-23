@@ -86,7 +86,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(Faction), "GetFormattedName", Type.EmptyTypes);
+            MethodInfo method = FrenchRoutes.Method(typeof(Faction), "GetFormattedName", Type.EmptyTypes);
             if (method != null) yield return method;
         }
 

@@ -315,6 +315,138 @@ namespace LanguagesOfQudFrench
             return fallback;
         }
 
+        private static readonly FieldInfo ContextTables = AccessTools.Field(typeof(StringsLoader), "CStrings");
+        private static readonly Dictionary<string, string[]> AbilityNames = new Dictionary<string, string[]>();
+        private static object AbilityNameTables;
+
+        /// <summary>
+        /// The names under which the game may show the activated ability that its data calls
+        /// <paramref name="name"/>, in English ("Shield Slam"): the one to write first, then
+        /// every other form, the English one included. An ability takes its name from a table
+        /// string whose text is that English name, in a context of its own ("ShieldWall Ability
+        /// Name"), or from the code, through the map "ability" of ROUTES/maps.tsv. All the
+        /// contexts are read, so that no list of them has to be kept. Never throws.
+        /// </summary>
+        public static string[] DisplayedAbilityNames(string name)
+        {
+            if (string.IsNullOrEmpty(name)) return new[] { name };
+            try
+            {
+                if (!Active) return new[] { name };
+                object tables = ContextTables == null ? null : ContextTables.GetValue(null);
+                string[] known;
+                lock (Sync)
+                {
+                    // The game builds its tables again when the mods or the language change.
+                    if (!ReferenceEquals(tables, AbilityNameTables))
+                    {
+                        AbilityNames.Clear();
+                        AbilityNameTables = tables;
+                    }
+                    if (AbilityNames.TryGetValue(name, out known)) return known;
+                }
+                // In the order of trust: the name written in the code, the contexts that name
+                // an ability, then any other context, which only serves the comparison.
+                List<string> forms = new List<string> { TranslateWord("ability", name) }, others = new List<string>();
+                IEnumerable<KeyValuePair<string, XRL.Collections.StringMap<string>>> contexts =
+                    tables as IEnumerable<KeyValuePair<string, XRL.Collections.StringMap<string>>>;
+                if (contexts != null)
+                {
+                    foreach (KeyValuePair<string, XRL.Collections.StringMap<string>> context in contexts)
+                    {
+                        string french;
+                        if (context.Value == null || !context.Value.TryGetValue(name, out french) || string.IsNullOrEmpty(french)) continue;
+                        bool naming = context.Key != null && context.Key.IndexOf("ability name", StringComparison.OrdinalIgnoreCase) >= 0;
+                        (naming ? forms : others).Add(french);
+                    }
+                }
+                forms.AddRange(others);
+                // What the game gives when no context is named; it also stands in for the
+                // contexts if a later version of the game keeps them elsewhere.
+                forms.Add(TableText(null, name, name));
+                List<string> distinct = new List<string>();
+                foreach (string form in forms)
+                {
+                    if (!string.IsNullOrEmpty(form) && form != name && !distinct.Contains(form)) distinct.Add(form);
+                }
+                // The English name comes last: it is written only when nothing translates it.
+                distinct.Add(name);
+                known = distinct.ToArray();
+                lock (Sync)
+                {
+                    if (AbilityNames.Count >= MaxRemembered) AbilityNames.Clear();
+                    AbilityNames[name] = known;
+                }
+                return known;
+            }
+            catch (Exception error)
+            {
+                LogOnce(FrenchGrammarData.LogPrefix + "DisplayedAbilityNames failed: " + error);
+                return new[] { name };
+            }
+        }
+
+        private static readonly Dictionary<string, string> EffectNames = new Dictionary<string, string>();
+        private static object EffectNameTables;
+
+        /// <summary>
+        /// The name of an effect as the player reads it. The game has moved the names of some
+        /// effects to its tables, under the context "Asleep Effect DisplayName"; the others are
+        /// still text literals of their class ("{{R|confused}}"), which no table reaches. The
+        /// mod keeps their French in Strings.appendix.fr.xml under the same kind of context
+        /// ("Confused Effect DisplayName"), so that an entry is already in place the day the
+        /// game exports its string. The class of the effect is tried first, then the classes it
+        /// derives from. A name that the code builds ("sitting on " and a chair) goes through
+        /// the route NameTag, with the tags that show the same states after a name. Only what is displayed changes: the name that the effect keeps,
+        /// which the game compares and saves, stays as the code wrote it. The state that an
+        /// effect describes itself in ("in cardiac arrest") has contexts of the same form,
+        /// "… Effect StateDescription": <paramref name="kind"/> names which. Never throws.
+        /// </summary>
+        public static string EffectName(Effect effect, string name, string kind = "DisplayName")
+        {
+            if (effect == null || string.IsNullOrEmpty(name)) return name;
+            try
+            {
+                if (!Active) return name;
+                object tables = ContextTables == null ? null : ContextTables.GetValue(null);
+                Type type = effect.GetType();
+                string key = type.FullName + "\n" + kind + "\n" + name, known;
+                lock (Sync)
+                {
+                    // The game builds its tables again when the mods or the language change.
+                    if (!ReferenceEquals(tables, EffectNameTables))
+                    {
+                        EffectNames.Clear();
+                        EffectNameTables = tables;
+                    }
+                    if (EffectNames.TryGetValue(key, out known)) return known;
+                }
+                string french = null;
+                for (Type owner = type; french == null && owner != null && typeof(Effect).IsAssignableFrom(owner); owner = owner.BaseType)
+                {
+                    french = TableText(owner.Name + " Effect " + kind, name, null);
+                }
+                if (french == null) french = Translate("NameTag", name);
+                lock (Sync)
+                {
+                    if (EffectNames.Count >= MaxRemembered) EffectNames.Clear();
+                    EffectNames[key] = french;
+                }
+                return french;
+            }
+            catch (Exception error)
+            {
+                LogOnce(FrenchGrammarData.LogPrefix + "EffectName failed: " + error);
+                return name;
+            }
+        }
+
+        /// <summary>The displayed form of the name that an effect keeps.</summary>
+        public static string EffectName(Effect effect)
+        {
+            return effect == null ? null : EffectName(effect, effect.DisplayName);
+        }
+
         /// <summary>The French name of a body part or equipment slot, or the name unchanged.</summary>
         public static string TranslateBodyPart(string name)
         {
@@ -342,6 +474,35 @@ namespace LanguagesOfQudFrench
                 LogOnce(FrenchGrammarData.LogPrefix + "Body part translation failed: " + error);
                 return name;
             }
+        }
+
+        /// <summary>
+        /// The method <paramref name="name"/> of <paramref name="type"/> that takes exactly
+        /// <paramref name="parameters"/>, inherited ones included; null when there is none.
+        /// Reflection alone is not safe here: asked for HandleEvent(GetShortDescriptionEvent)
+        /// on a class that only has HandleEvent(MinEvent), it returns the latter, because the
+        /// argument can be converted. A patch written for one event would then run for every
+        /// event of the game and read its fields in an object of another class.
+        /// </summary>
+        public static MethodInfo Method(Type type, string name, Type[] parameters)
+        {
+            return Exact(type == null ? null : AccessTools.Method(type, name, parameters), parameters);
+        }
+
+        /// <summary>As <see cref="Method"/>, for a method that <paramref name="type"/> declares itself.</summary>
+        public static MethodInfo DeclaredMethod(Type type, string name, Type[] parameters)
+        {
+            return Exact(type == null ? null : AccessTools.DeclaredMethod(type, name, parameters), parameters);
+        }
+
+        private static MethodInfo Exact(MethodInfo method, Type[] parameters)
+        {
+            if (method == null || parameters == null) return method;
+            ParameterInfo[] declared = method.GetParameters();
+            if (declared.Length != parameters.Length) return null;
+            for (int i = 0; i < declared.Length; i++)
+                if (declared[i].ParameterType != parameters[i]) return null;
+            return method;
         }
 
         /// <summary>
@@ -442,7 +603,7 @@ namespace LanguagesOfQudFrench
         public static IEnumerable<MethodBase> TargetMethods()
         {
             Type type = AccessTools.TypeByName("XRL.Messages.MessageQueue");
-            MethodInfo method = type == null ? null : AccessTools.Method(type, "AddPlayerMessage", new[] { typeof(string), typeof(string), typeof(bool) });
+            MethodInfo method = type == null ? null : FrenchRoutes.Method(type, "AddPlayerMessage", new[] { typeof(string), typeof(string), typeof(bool) });
             if (method != null) yield return method;
         }
 
@@ -571,7 +732,7 @@ namespace LanguagesOfQudFrench
         public static IEnumerable<MethodBase> TargetMethods()
         {
             Type type = AccessTools.TypeByName("XRL.LoreGenerator");
-            MethodInfo method = type == null ? null : AccessTools.Method(type, "GenerateLandmarkDirectionsTo", new[] { typeof(string), typeof(bool) });
+            MethodInfo method = type == null ? null : FrenchRoutes.Method(type, "GenerateLandmarkDirectionsTo", new[] { typeof(string), typeof(bool) });
             if (method != null) yield return method;
         }
 
@@ -583,6 +744,151 @@ namespace LanguagesOfQudFrench
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("Landmark", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The character sheet: « SECONDARY ATTRIBUTES » and « RESISTANCES » are texts of the
+    /// screen itself, which no table holds. Each text of the screen that has an entry in
+    /// Strings.appendix.fr.xml under « CharacterStatusScreen static text » takes its French.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchCharacterSheetPatch
+    {
+        private const string Context = "CharacterStatusScreen static text";
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = FrenchRoutes.DeclaredMethod(typeof(Qud.UI.CharacterStatusScreen), "UpdateViewFromData", Type.EmptyTypes);
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(Qud.UI.CharacterStatusScreen __instance)
+        {
+            try
+            {
+                if (__instance == null) return;
+                foreach (XRL.UI.UITextSkin skin in __instance.GetComponentsInChildren<XRL.UI.UITextSkin>(true))
+                {
+                    string text = skin == null ? null : skin.text;
+                    if (string.IsNullOrEmpty(text) || text.Length > 40) continue;
+                    string french = FrenchRoutes.TableText(Context, text.Trim(), null);
+                    if (!string.IsNullOrEmpty(french) && french != text) skin.SetText(french);
+                }
+            }
+            catch (Exception)
+            {
+                // The screen keeps its English titles.
+            }
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("CharacterSheet", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The menu of an object marks the key of each action in its label: the first letter
+    /// equal to the key becomes the key itself, coloured. « é » is not « e »: with the key E,
+    /// « équiper » read « équipEr ». When the label starts with the accented form of the key,
+    /// that first letter loses its accent, and the game marks it: « Equiper ».
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchHotkeyPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = FrenchRoutes.DeclaredMethod(typeof(EquipmentAPI), "ApplyHotkey", new[] { typeof(string), typeof(char), typeof(string), typeof(TextBuilder) });
+            if (method != null) yield return method;
+        }
+
+        public static void Prefix(ref string __0, char __1)
+        {
+            try
+            {
+                if (string.IsNullOrEmpty(__0) || __0.Contains("{{") || __0.Contains("&")) return;
+                string first = __0.Substring(0, 1).Normalize(System.Text.NormalizationForm.FormD);
+                if (first.Length < 2 || char.ToLowerInvariant(first[0]) != char.ToLowerInvariant(__1)) return;
+                __0 = first[0] + __0.Substring(1);
+            }
+            catch (Exception)
+            {
+                // The label keeps its accent, and the game marks another letter.
+            }
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Hotkey", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// A plural object without an adjunct noun of its own gets « set » from the game, for
+    /// « a set of stairs ». French says « des escaliers »: the default is dropped, and the
+    /// name takes the plural article. An adjunct noun that the tables declare stays
+    /// (« une paire de gants »).
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchAdjunctNounPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = FrenchRoutes.DeclaredMethod(typeof(GameObject), "GetAdjunctNoun", new[] { typeof(string).MakeByRefType(), typeof(bool).MakeByRefType(), typeof(bool) });
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(ref string Noun, ref bool Post)
+        {
+            if (Noun != null && Noun == GameObject.DefaultAdjunctNoun)
+            {
+                Noun = null;
+                Post = false;
+            }
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("AdjunctNoun", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Character creation: the breadcrumb of the starting location shows the first line of
+    /// its name, "salt marsh" of "salt marsh / village". French puts the noun first, and
+    /// the four villages would all read « village »: the breadcrumb takes the whole name on
+    /// one line, « village des marais salés ».
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchStartingLocationPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = FrenchRoutes.DeclaredMethod(typeof(XRL.CharacterBuilds.Qud.UI.QudChooseStartingLocationModuleWindow), "GetBreadcrumb", Type.EmptyTypes);
+            if (method != null) yield return method;
+        }
+
+        public static void Postfix(XRL.CharacterBuilds.Qud.UI.QudChooseStartingLocationModuleWindow __instance, XRL.CharacterBuilds.UIBreadcrumb __result)
+        {
+            try
+            {
+                XRL.CharacterBuilds.Qud.QudChooseStartingLocationModule module = __instance == null ? null : __instance.module;
+                string name = module == null || module.startingLocation == null ? null : module.startingLocation.Name;
+                if (__result == null || string.IsNullOrEmpty(name)) return;
+                string[] lines = name.Replace("\r", "").Split('\n');
+                for (int i = 0; i < lines.Length; i++) lines[i] = ConsoleLib.Console.ColorUtility.StripFormatting(lines[i]).Trim();
+                __result.Title = string.Join(" ", lines).Trim();
+            }
+            catch (Exception)
+            {
+                // The breadcrumb keeps the title that the game gave it.
+            }
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("StartingLocation", original, exception);
         }
     }
 
@@ -607,7 +913,7 @@ namespace LanguagesOfQudFrench
             {
                 if (type == null || !type.IsClass || type.ContainsGenericParameters) continue;
                 MethodInfo method;
-                try { method = AccessTools.DeclaredMethod(type, "HandleEvent", signature); }
+                try { method = FrenchRoutes.DeclaredMethod(type, "HandleEvent", signature); }
                 catch (Exception) { continue; }
                 if (method != null && !method.IsAbstract && !method.IsStatic) yield return method;
             }
@@ -615,7 +921,9 @@ namespace LanguagesOfQudFrench
 
         public static void Prefix(GetShortDescriptionEvent __0, out int[] __state)
         {
-            __state = __0 == null ? null : new[] { __0.Infix.Length, __0.Postfix.Length };
+            __state = __0 == null || __0.Infix == null || __0.Postfix == null || __0.Base == null
+                ? null
+                : new[] { __0.Infix.Length, __0.Postfix.Length, __0.Base.Length };
         }
 
         public static void Postfix(GetShortDescriptionEvent __0, int[] __state)
@@ -623,6 +931,8 @@ namespace LanguagesOfQudFrench
             if (__0 == null || __state == null) return;
             FrenchRoutes.TranslateAdded("Description", __0.Infix, __state[0], byLine: true);
             FrenchRoutes.TranslateAdded("Description", __0.Postfix, __state[1], byLine: true);
+            // What a part adds to the description itself, after a space ("It's unusually large.").
+            FrenchRoutes.TranslateAdded("Description", __0.Base, __state[2], byLine: true);
         }
 
         public static Exception Cleanup(MethodBase original, Exception exception)
@@ -671,7 +981,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(GetChoiceTagEvent), "For", new[] { typeof(IConversationElement), typeof(string) });
+            MethodInfo method = FrenchRoutes.Method(typeof(GetChoiceTagEvent), "For", new[] { typeof(IConversationElement), typeof(string) });
             if (method != null) yield return method;
         }
 
@@ -698,7 +1008,7 @@ namespace LanguagesOfQudFrench
 
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.DeclaredMethod(typeof(WaterRitual), "HandleEvent", new[] { typeof(DisplayTextEvent) });
+            MethodInfo method = FrenchRoutes.DeclaredMethod(typeof(WaterRitual), "HandleEvent", new[] { typeof(DisplayTextEvent) });
             if (method != null) yield return method;
         }
 
@@ -732,7 +1042,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(RandomStatue), "SetCreature", new[] { typeof(GameObject) });
+            MethodInfo method = FrenchRoutes.Method(typeof(RandomStatue), "SetCreature", new[] { typeof(GameObject) });
             if (method != null) yield return method;
         }
 
@@ -764,8 +1074,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(PlayerMuralController), "updatePlayerMural",
-                new[] { typeof(List<Location2D>), typeof(JournalAccomplishment), typeof(int) });
+            MethodInfo method = FrenchRoutes.Method(typeof(PlayerMuralController), "updatePlayerMural", new[] { typeof(List<Location2D>), typeof(JournalAccomplishment), typeof(int) });
             if (method != null) yield return method;
         }
 
@@ -793,7 +1102,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(EndgameCredits), "PrepSizes", Type.EmptyTypes);
+            MethodInfo method = FrenchRoutes.Method(typeof(EndgameCredits), "PrepSizes", Type.EmptyTypes);
             if (method != null) yield return method;
         }
 
@@ -883,7 +1192,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(GameObject), "SetActivatedAbilityDisplayName", new[] { typeof(Guid), typeof(string) });
+            MethodInfo method = FrenchRoutes.Method(typeof(GameObject), "SetActivatedAbilityDisplayName", new[] { typeof(Guid), typeof(string) });
             if (method != null) yield return method;
         }
 
@@ -935,7 +1244,7 @@ namespace LanguagesOfQudFrench
             if (type == null) yield break;
             foreach (string name in Names)
             {
-                MethodInfo method = AccessTools.Method(type, name, Type.EmptyTypes);
+                MethodInfo method = FrenchRoutes.Method(type, name, Type.EmptyTypes);
                 if (method != null && method.ReturnType == typeof(string)) yield return method;
             }
         }
@@ -1064,6 +1373,193 @@ namespace LanguagesOfQudFrench
     }
 
     /// <summary>
+    /// The name of an effect, where the game shows it: the status bar, the character sheet
+    /// and the description of a creature read Effect.GetDescription(), which half of the
+    /// effect classes override. Every class that declares it is patched, so that a new effect
+    /// needs a table entry and no code; so is GetStateDescription(), the state that the token
+    /// =effect.being.effected= cites. See <see cref="FrenchRoutes.EffectName(Effect, string, string)"/>.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchEffectDescriptionPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            Type[] types;
+            try { types = typeof(Effect).Assembly.GetTypes(); }
+            catch (ReflectionTypeLoadException partial) { types = partial.Types; }
+            foreach (Type type in types)
+            {
+                if (type == null || !typeof(Effect).IsAssignableFrom(type) || type.ContainsGenericParameters) continue;
+                foreach (string name in new[] { "GetDescription", "GetStateDescription" })
+                {
+                    MethodInfo method;
+                    try { method = FrenchRoutes.DeclaredMethod(type, name, Type.EmptyTypes); }
+                    catch (Exception) { continue; }
+                    if (method != null && !method.IsAbstract && !method.IsStatic && method.ReturnType == typeof(string)) yield return method;
+                }
+            }
+        }
+
+        public static void Postfix(MethodBase __originalMethod, Effect __instance, ref string __result)
+        {
+            bool state = __originalMethod != null && __originalMethod.Name == "GetStateDescription";
+            __result = FrenchRoutes.EffectName(__instance, __result, state ? "StateDescription" : "DisplayName");
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("EffectDescription", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The three places that show the name kept by an effect without asking for its
+    /// description: the token =effect.name=, the line of the character sheet, and the name
+    /// without colours that a few messages cite. Each read of the field becomes the displayed
+    /// name; the field itself is left alone.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchEffectNamePatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo token = AccessTools.DeclaredMethod(typeof(XRL.World.Text.Delegates.EffectReplacers), "Name");
+            if (token != null) yield return token;
+            Type line = AccessTools.TypeByName("Qud.UI.CharacterEffectLine");
+            MethodInfo sheet = line == null ? null : AccessTools.DeclaredMethod(line, "setData");
+            if (sheet != null) yield return sheet;
+            MethodInfo stripped = AccessTools.DeclaredPropertyGetter(typeof(Effect), "DisplayNameStripped");
+            if (stripped != null) yield return stripped;
+        }
+
+        public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
+        {
+            FieldInfo kept = AccessTools.Field(typeof(Effect), "DisplayName");
+            MethodInfo displayed = FrenchRoutes.Method(typeof(FrenchRoutes), "EffectName", new[] { typeof(Effect) });
+            foreach (CodeInstruction instruction in instructions)
+            {
+                if (instruction.opcode == OpCodes.Ldfld && kept != null && Equals(instruction.operand, kept))
+                {
+                    instruction.opcode = OpCodes.Call;
+                    instruction.operand = displayed;
+                }
+                yield return instruction;
+            }
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("EffectName", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// An implant that the code names when the object is made: "Skillsoft [" and the name of
+    /// its skill, "Schemasoft [" and a class of schematics with its tier. The name is saved
+    /// with the object; InitChip leaves a chip that has its skill or its class alone, and a
+    /// French name matches no rule.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchChipNamePatch
+    {
+        private static readonly Type[] Chips =
+        {
+            typeof(CyberneticsSingleSkillsoft), typeof(CyberneticsTreeSkillsoft), typeof(CyberneticsSchemasoft),
+        };
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (Type chip in Chips)
+            {
+                // The three InitChip do not take the same parameters: each class declares one.
+                MethodInfo method = AccessTools.DeclaredMethod(chip, "InitChip");
+                if (method != null) yield return method;
+            }
+        }
+
+        public static void Postfix(IPart __instance)
+        {
+            GameObject chip = __instance == null ? null : __instance.ParentObject;
+            if (!FrenchRoutes.Active || chip == null || chip.Render == null) return;
+            chip.Render.DisplayName = FrenchRoutes.Translate("Statue", chip.Render.DisplayName);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("ChipName", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// The history books of the village of the end of the game: VillageCodaBase writes
+    /// "History of " before the name of the village, and "This book recounts a tale…" as the
+    /// first line, where an ordinary village reads both in the tables. The title is also the
+    /// name of the book. All are saved with the object.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchCodaBookPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (string name in new[] { "generateHistoryBooks", "generatePreacherBook" })
+            {
+                MethodInfo method = AccessTools.DeclaredMethod(typeof(VillageCodaBase), name);
+                if (method != null) yield return method;
+            }
+        }
+
+        public static void Postfix(object __result)
+        {
+            if (!FrenchRoutes.Active || __result == null) return;
+            GameObject one = __result as GameObject;
+            IEnumerable<GameObject> several = __result as IEnumerable<GameObject>;
+            if (one != null) Rewrite(one);
+            if (several != null) foreach (GameObject book in several) Rewrite(book);
+        }
+
+        private static void Rewrite(GameObject book)
+        {
+            if (book == null) return;
+            if (book.Render != null) book.Render.DisplayName = FrenchRoutes.Translate("Statue", book.Render.DisplayName);
+            VillageHistoryBook pages = book.GetPart<VillageHistoryBook>();
+            if (pages == null) return;
+            pages.Title = FrenchRoutes.Translate("Statue", pages.Title);
+            int end = pages.Text == null ? -1 : pages.Text.IndexOf('\n');
+            if (end > 0) pages.Text = FrenchRoutes.Translate("Statue", pages.Text.Substring(0, end)) + pages.Text.Substring(end);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("CodaBook", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// What a tattoo shows when the code writes it: the village of the end of the game
+    /// tattoos "a scene from the history of the village …" on its villagers, in English. A
+    /// description that comes from the tables, or that the player typed, matches no rule.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchTattooPatch
+    {
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            MethodInfo method = FrenchRoutes.DeclaredMethod(typeof(Tattoos), "ApplyTattoo", new[] { typeof(GameObject), typeof(XRL.World.Anatomy.BodyPart), typeof(bool), typeof(bool), typeof(string), typeof(string), typeof(string) });
+            if (method != null) yield return method;
+        }
+
+        public static void Prefix(ref string Desc)
+        {
+            Desc = FrenchRoutes.Translate("Statue", Desc);
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("Tattoo", original, exception);
+        }
+    }
+
+    /// <summary>
     /// The shrine of the player in the village of the end of the game: VillageCoda writes
     /// "shrine to " before the name, where the shrines of the sultans take theirs from the
     /// tables.
@@ -1073,7 +1569,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(VillageCoda), "SetStatueVisuals", new[] { typeof(GameObject) });
+            MethodInfo method = FrenchRoutes.Method(typeof(VillageCoda), "SetStatueVisuals", new[] { typeof(GameObject) });
             if (method != null) yield return method;
         }
 
@@ -1100,7 +1596,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(SoupSludge), "CatalyzeName", Type.EmptyTypes);
+            MethodInfo method = FrenchRoutes.Method(typeof(SoupSludge), "CatalyzeName", Type.EmptyTypes);
             if (method != null) yield return method;
         }
 
@@ -1144,6 +1640,13 @@ namespace LanguagesOfQudFrench
             new KeyValuePair<Type, string>(typeof(VillageCoda), "SetStatueDescription"),
             new KeyValuePair<Type, string>(typeof(VillageCoda), "generateWarden"),
             new KeyValuePair<Type, string>(typeof(VillageCoda), "generateMayor"),
+            // "alter the phase of " + the projectile: the purpose that a normality field refuses.
+            new KeyValuePair<Type, string>(typeof(CyberneticsPhaseAdaptiveScope), "TryDesyncPhase"),
+            new KeyValuePair<Type, string>(typeof(CyberneticsPhaseAdaptiveScope), "TrySyncPhase"),
+            // "Succumbed to glotrot": what a tomb of the plagueyard of the last village says.
+            new KeyValuePair<Type, string>(typeof(VillageCodaBase), "FabricatePlagueyard"),
+            // "no bits": what an empty bit locker lists under « Vous avez : ».
+            new KeyValuePair<Type, string>(typeof(BitLocker), "GetBitsString"),
         };
 
         public static IEnumerable<MethodBase> TargetMethods()
@@ -1181,10 +1684,14 @@ namespace LanguagesOfQudFrench
     /// <summary>
     /// English words that a method of the game compares with a text it took from the tables:
     /// a container is opened, not examined, when its preposition equals "in", and that
-    /// preposition is the table string "dans". Each literal listed here is replaced, where the
-    /// method loads it, by what the tables give for the string named beside it, so that both
-    /// sides of the comparison come from the same entry, whatever its French. To cover
-    /// another comparison, add a line to <see cref="Compared"/>.
+    /// preposition is the table string "dans"; the character sheet shows the armour that
+    /// counts in combat when the short name of the statistic equals "AV", which the tables
+    /// give as « VA ». Each literal listed here is replaced, where the method loads it, by
+    /// what the tables give for the string or the statistic named beside it, so that both
+    /// sides of the comparison come from the same entry, whatever its French. The same is
+    /// done for an English word that a method writes where it has no name to give: a beak
+    /// that has no variant yet is "beak", and takes the name of the object "Beak" (« bec »).
+    /// To cover another literal, add a line to <see cref="Compared"/>.
     /// </summary>
     [HarmonyPatch]
     public static class FrenchComparedLiteralPatch
@@ -1192,12 +1699,37 @@ namespace LanguagesOfQudFrench
         private sealed class Entry
         {
             public Type Type;
-            public string Method, Literal, Context, Id;
+            public string Method, Literal;
+            // The table string that the other side of the comparison comes from…
+            public string Context, Id;
+            // …or the statistic whose short name it is (Statistics.fr.xml)…
+            public string Statistic;
+            // …or the object whose name it is, in lower case and without colour.
+            public string Blueprint;
         }
+
+        private static readonly Type AttributeLine = AccessTools.TypeByName("Qud.UI.CharacterAttributeLine");
 
         private static readonly Entry[] Compared =
         {
             new Entry { Type = typeof(Container), Method = "AttemptOpen", Literal = "in", Context = "Container part - default =preposition=", Id = "in" },
+            new Entry { Type = AttributeLine, Method = "setData", Literal = "MS", Statistic = "MoveSpeed" },
+            new Entry { Type = AttributeLine, Method = "setData", Literal = "AV", Statistic = "AV" },
+            new Entry { Type = AttributeLine, Method = "setData", Literal = "DV", Statistic = "DV" },
+            new Entry { Type = AttributeLine, Method = "setData", Literal = "MA", Statistic = "MA" },
+            new Entry { Type = typeof(XRL.World.Parts.Mutation.Beak), Method = "CollectStats", Literal = "beak", Blueprint = "Beak" },
+            // The range of Sunder Mind, "sight": a string of Strings.appendix.fr.xml, which the game does not export.
+            new Entry { Type = typeof(XRL.World.Parts.Mutation.SunderMind), Method = "CollectStats", Literal = "sight", Context = "SunderMind Range", Id = "sight" },
+            // A made-up book: the game writes ": Unabridged" twice, in the table string and after it. The table
+            // string keeps the title alone (Strings.fr.xml), and this literal brings the French words once.
+            new Entry { Type = typeof(MarkovBook), Method = "SetContents", Literal = ": Unabridged", Context = "MarkovBook Decorate Title - (Unabridged) suffix", Id = ": Unabridged" },
+            // The rank of a mutation on the character sheet: the game reads the table string, then
+            // overwrites it with this English format.
+            new Entry { Type = typeof(Qud.UI.CharacterStatusScreen), Method = "HandleHighlightMutation", Literal = "{{{{G|RANK {0}/10}}}}", Context = "CharacterStatusScreen MutationRankText format", Id = "{{{{G|RANK {0}/10}}}}" },
+            // The state of the tether of an onboard recoiler and its missing destination, in its ability window.
+            new Entry { Type = typeof(TetheredOnboardRecoilerTeleporter), Method = "CollectStats", Literal = "Tethered", Context = "TetheredOnboardRecoilerTeleporter TetherStatus", Id = "Tethered" },
+            new Entry { Type = typeof(TetheredOnboardRecoilerTeleporter), Method = "CollectStats", Literal = "Broken", Context = "TetheredOnboardRecoilerTeleporter TetherStatus", Id = "Broken" },
+            new Entry { Type = typeof(TetheredOnboardRecoilerTeleporter), Method = "CollectStats", Literal = "{{R|Uninitialized}}", Context = "TetheredOnboardRecoilerTeleporter Destination", Id = "{{R|Uninitialized}}" },
         };
 
         public static IEnumerable<MethodBase> TargetMethods()
@@ -1205,7 +1737,7 @@ namespace LanguagesOfQudFrench
             HashSet<MethodBase> seen = new HashSet<MethodBase>();
             foreach (Entry entry in Compared)
             {
-                MethodInfo method = AccessTools.DeclaredMethod(entry.Type, entry.Method);
+                MethodInfo method = entry.Type == null ? null : AccessTools.DeclaredMethod(entry.Type, entry.Method);
                 if (method != null && seen.Add(method)) yield return method;
             }
         }
@@ -1213,6 +1745,8 @@ namespace LanguagesOfQudFrench
         public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions, MethodBase original)
         {
             MethodInfo tableText = AccessTools.Method(typeof(FrenchRoutes), "TableText");
+            MethodInfo shortName = AccessTools.Method(typeof(FrenchComparedLiteralPatch), "ShortName");
+            MethodInfo objectName = AccessTools.Method(typeof(FrenchComparedLiteralPatch), "ObjectName");
             foreach (CodeInstruction instruction in instructions)
             {
                 Entry found = null;
@@ -1229,20 +1763,128 @@ namespace LanguagesOfQudFrench
                     yield return instruction;
                     continue;
                 }
-                // TableText(context, id, fallback): the literal itself is the fallback.
-                CodeInstruction context = new CodeInstruction(OpCodes.Ldstr, found.Context);
-                context.labels.AddRange(instruction.labels);
-                context.blocks.AddRange(instruction.blocks);
-                yield return context;
-                yield return new CodeInstruction(OpCodes.Ldstr, found.Id);
+                // TableText(context, id, fallback), ShortName(statistic, fallback),
+                // ObjectName(blueprint, fallback): the literal itself is the fallback.
+                bool fromString = found.Statistic == null && found.Blueprint == null;
+                CodeInstruction first = new CodeInstruction(OpCodes.Ldstr, found.Statistic ?? found.Blueprint ?? found.Context);
+                first.labels.AddRange(instruction.labels);
+                first.blocks.AddRange(instruction.blocks);
+                yield return first;
+                if (fromString) yield return new CodeInstruction(OpCodes.Ldstr, found.Id);
                 yield return new CodeInstruction(OpCodes.Ldstr, text);
-                yield return new CodeInstruction(OpCodes.Call, tableText);
+                yield return new CodeInstruction(OpCodes.Call, fromString ? tableText : found.Statistic != null ? shortName : objectName);
+            }
+        }
+
+        /// <summary>The short name that the tables give to a statistic, or <paramref name="fallback"/>. Never throws.</summary>
+        public static string ShortName(string statistic, string fallback)
+        {
+            try
+            {
+                string name = Statistic.GetStatShortName(statistic);
+                return string.IsNullOrEmpty(name) ? fallback : name;
+            }
+            catch (Exception)
+            {
+                return fallback;
+            }
+        }
+
+        /// <summary>The name that the tables give to an object, in lower case and without colour, or <paramref name="fallback"/>. Never throws.</summary>
+        public static string ObjectName(string blueprint, string fallback)
+        {
+            try
+            {
+                GameObjectBlueprint found = FrenchRoutes.Active ? GameObjectFactory.Factory.GetBlueprintIfExists(blueprint) : null;
+                string name = found == null ? null : found.CachedDisplayNameStrippedLC;
+                return string.IsNullOrEmpty(name) ? fallback : name;
+            }
+            catch (Exception)
+            {
+                return fallback;
             }
         }
 
         public static Exception Cleanup(MethodBase original, Exception exception)
         {
             return FrenchRoutes.Report("ComparedLiteral", original, exception);
+        }
+    }
+
+    /// <summary>
+    /// Names of activated abilities that the data of the game lists in English, for a method
+    /// that compares them with the name an ability is shown under, or writes them: the lens
+    /// that halves the cooldown of "Shield Slam,Shield Wall" never worked in French, where
+    /// these abilities are « Coup de bouclier » and « Mur de boucliers ». In each method listed
+    /// here, a list read from the data (CachedCommaExpansion) becomes the names that the game
+    /// shows (<see cref="FrenchRoutes.DisplayedAbilityNames"/>): every form of each name where
+    /// the method compares, one name each, in the same order, where it writes. To cover
+    /// another method, add a line to <see cref="Readers"/>.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FrenchNamedAbilityPatch
+    {
+        private sealed class Reader
+        {
+            public Type Type;
+            public string Method;
+            public Type[] Parameters;
+            public bool Compares;
+        }
+
+        private static readonly Reader[] Readers =
+        {
+            new Reader { Type = typeof(ReduceCooldowns), Method = "Applicable", Parameters = new[] { typeof(ActivatedAbilityEntry) }, Compares = true },
+            new Reader { Type = typeof(ReduceCooldowns), Method = "HandleEvent", Parameters = new[] { typeof(GetShortDescriptionEvent) }, Compares = false },
+        };
+
+        private static readonly Dictionary<MethodBase, Reader> Targets = new Dictionary<MethodBase, Reader>();
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (Reader reader in Readers)
+            {
+                MethodInfo method = FrenchRoutes.DeclaredMethod(reader.Type, reader.Method, reader.Parameters);
+                if (method == null || Targets.ContainsKey(method)) continue;
+                Targets[method] = reader;
+                yield return method;
+            }
+        }
+
+        public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions, MethodBase original)
+        {
+            Reader reader;
+            Targets.TryGetValue(original, out reader);
+            MethodInfo names = AccessTools.Method(typeof(FrenchNamedAbilityPatch), reader != null && reader.Compares ? "Compared" : "Written");
+            foreach (CodeInstruction instruction in instructions)
+            {
+                yield return instruction;
+                MethodInfo called = instruction.operand as MethodInfo;
+                if (reader != null && called != null && called.Name == "CachedCommaExpansion") yield return new CodeInstruction(OpCodes.Call, names);
+            }
+        }
+
+        /// <summary>Every name that one of the abilities listed may be shown under.</summary>
+        public static IReadOnlyList<string> Compared(IReadOnlyList<string> listed)
+        {
+            if (listed == null || !FrenchRoutes.Active) return listed;
+            List<string> names = new List<string>();
+            foreach (string name in listed) names.AddRange(FrenchRoutes.DisplayedAbilityNames(name));
+            return names;
+        }
+
+        /// <summary>The name that each ability listed is shown under.</summary>
+        public static IReadOnlyList<string> Written(IReadOnlyList<string> listed)
+        {
+            if (listed == null || !FrenchRoutes.Active) return listed;
+            List<string> names = new List<string>(listed.Count);
+            foreach (string name in listed) names.Add(FrenchRoutes.DisplayedAbilityNames(name)[0]);
+            return names;
+        }
+
+        public static Exception Cleanup(MethodBase original, Exception exception)
+        {
+            return FrenchRoutes.Report("NamedAbility", original, exception);
         }
     }
 
@@ -1260,7 +1902,7 @@ namespace LanguagesOfQudFrench
 
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(AnimateObject), "Animate", new[] { typeof(GameObject), typeof(GameObject), typeof(GameObject) });
+            MethodInfo method = FrenchRoutes.Method(typeof(AnimateObject), "Animate", new[] { typeof(GameObject), typeof(GameObject), typeof(GameObject) });
             if (method != null) yield return method;
         }
 
@@ -1283,7 +1925,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(VillageCoda), "GenerateSultanEntity", new[] { typeof(GameObject) });
+            MethodInfo method = FrenchRoutes.Method(typeof(VillageCoda), "GenerateSultanEntity", new[] { typeof(GameObject) });
             if (method != null) yield return method;
         }
 
@@ -1399,7 +2041,7 @@ namespace LanguagesOfQudFrench
         public static IEnumerable<MethodBase> TargetMethods()
         {
             Type type = AccessTools.TypeByName("XRL.UI.JournalScreen");
-            MethodInfo method = type == null ? null : AccessTools.Method(type, "GetTabDisplayName", new[] { typeof(string) });
+            MethodInfo method = type == null ? null : FrenchRoutes.Method(type, "GetTabDisplayName", new[] { typeof(string) });
             if (method != null) yield return method;
         }
 
@@ -1423,9 +2065,9 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo steps = AccessTools.Method(typeof(SpreadPax), "Init", Type.EmptyTypes);
+            MethodInfo steps = FrenchRoutes.Method(typeof(SpreadPax), "Init", Type.EmptyTypes);
             if (steps != null) yield return steps;
-            MethodInfo start = AccessTools.Method(typeof(XRLGame), "StartQuest", new[] { typeof(Quest), typeof(string), typeof(string), typeof(string) });
+            MethodInfo start = FrenchRoutes.Method(typeof(XRLGame), "StartQuest", new[] { typeof(Quest), typeof(string), typeof(string), typeof(string) });
             if (start != null) yield return start;
         }
 
@@ -1482,7 +2124,7 @@ namespace LanguagesOfQudFrench
             if (Circumstance == null || Motive == null) yield break;
             foreach (Type part in new[] { typeof(KithAndKinMotive), typeof(KithAndKinAccusation), typeof(KithAndKinFinale) })
             {
-                MethodInfo method = AccessTools.DeclaredMethod(part, "HandleEvent", new[] { typeof(PrepareTextEvent) });
+                MethodInfo method = FrenchRoutes.DeclaredMethod(part, "HandleEvent", new[] { typeof(PrepareTextEvent) });
                 if (method != null) yield return method;
             }
         }
@@ -1525,9 +2167,9 @@ namespace LanguagesOfQudFrench
 
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo leader = AccessTools.Method(typeof(HindrenQuestOutcome), "KehIsReplacedByEskhind", Type.EmptyTypes);
+            MethodInfo leader = FrenchRoutes.Method(typeof(HindrenQuestOutcome), "KehIsReplacedByEskhind", Type.EmptyTypes);
             if (leader != null) yield return leader;
-            MethodInfo exile = AccessTools.Method(typeof(HindrenQuestOutcome), "Exile", new[] { typeof(GameObject), typeof(GlobalLocation) });
+            MethodInfo exile = FrenchRoutes.Method(typeof(HindrenQuestOutcome), "Exile", new[] { typeof(GameObject), typeof(GlobalLocation) });
             if (exile != null) yield return exile;
         }
 
@@ -1563,7 +2205,7 @@ namespace LanguagesOfQudFrench
         {
             foreach (Type spawner in new[] { typeof(CherubimSpawner), typeof(HexacherubimSpawner) })
             {
-                MethodInfo spawn = AccessTools.Method(spawner, "HandleEvent", new[] { typeof(BeforeObjectCreatedEvent) });
+                MethodInfo spawn = FrenchRoutes.Method(spawner, "HandleEvent", new[] { typeof(BeforeObjectCreatedEvent) });
                 if (spawn != null) yield return spawn;
             }
         }
@@ -1600,7 +2242,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo replace = AccessTools.Method(typeof(CherubimSpawner), "ReplaceDescription", new[] { typeof(GameObject), typeof(string), typeof(string) });
+            MethodInfo replace = FrenchRoutes.Method(typeof(CherubimSpawner), "ReplaceDescription", new[] { typeof(GameObject), typeof(string), typeof(string) });
             if (replace != null) yield return replace;
         }
 
@@ -1634,7 +2276,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo kind = AccessTools.Method(typeof(GameObject), "GetCreatureType", new[] { typeof(bool), typeof(bool) });
+            MethodInfo kind = FrenchRoutes.Method(typeof(GameObject), "GetCreatureType", new[] { typeof(bool), typeof(bool) });
             if (kind != null) yield return kind;
         }
 
@@ -1661,7 +2303,7 @@ namespace LanguagesOfQudFrench
         public static IEnumerable<MethodBase> TargetMethods()
         {
             Type coda = AccessTools.TypeByName("XRL.World.ZoneBuilders.VillageCoda");
-            MethodInfo golem = coda == null ? null : AccessTools.Method(coda, "GenerateMechanicalGolem", Type.EmptyTypes);
+            MethodInfo golem = coda == null ? null : FrenchRoutes.Method(coda, "GenerateMechanicalGolem", Type.EmptyTypes);
             if (golem != null) yield return golem;
         }
 
@@ -1715,7 +2357,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo evaluate = AccessTools.Method(typeof(EndGame), "EvaluateSpecific", Type.EmptyTypes);
+            MethodInfo evaluate = FrenchRoutes.Method(typeof(EndGame), "EvaluateSpecific", Type.EmptyTypes);
             if (evaluate != null) yield return evaluate;
         }
 
@@ -1775,7 +2417,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo like = AccessTools.Method(typeof(XRL.World.Skills.Cooking.CookingRecipe), "RecipeNameIsLike", new[] { typeof(string), typeof(string) });
+            MethodInfo like = FrenchRoutes.Method(typeof(XRL.World.Skills.Cooking.CookingRecipe), "RecipeNameIsLike", new[] { typeof(string), typeof(string) });
             if (like != null) yield return like;
         }
 
@@ -1806,7 +2448,7 @@ namespace LanguagesOfQudFrench
 
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo generate = AccessTools.Method(typeof(NewGovernment), "Generate", Type.EmptyTypes);
+            MethodInfo generate = FrenchRoutes.Method(typeof(NewGovernment), "Generate", Type.EmptyTypes);
             if (generate != null) yield return generate;
         }
 
@@ -1832,7 +2474,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo list = AccessTools.Method(typeof(Grammar), "MakeTheList", new[] { typeof(IReadOnlyList<string>), typeof(bool) });
+            MethodInfo list = FrenchRoutes.Method(typeof(Grammar), "MakeTheList", new[] { typeof(IReadOnlyList<string>), typeof(bool) });
             if (list != null) yield return list;
         }
 
@@ -1862,7 +2504,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo process = AccessTools.Method(typeof(GolemQuestSelection), "ProcessDescription", new[] { typeof(GameObject), typeof(GameObject) });
+            MethodInfo process = FrenchRoutes.Method(typeof(GolemQuestSelection), "ProcessDescription", new[] { typeof(GameObject), typeof(GameObject) });
             if (process != null) yield return process;
         }
 
@@ -1912,9 +2554,9 @@ namespace LanguagesOfQudFrench
 
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo enter = AccessTools.Method(typeof(ZoneManager), "SetActiveZone", new[] { typeof(Zone) });
+            MethodInfo enter = FrenchRoutes.Method(typeof(ZoneManager), "SetActiveZone", new[] { typeof(Zone) });
             if (enter != null) yield return enter;
-            MethodInfo quest = AccessTools.Method(typeof(SpreadPax), "Check", Type.EmptyTypes);
+            MethodInfo quest = FrenchRoutes.Method(typeof(SpreadPax), "Check", Type.EmptyTypes);
             if (quest != null) yield return quest;
         }
 
@@ -1940,7 +2582,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(WorldFactory), "ZoneDisplayName", new[] { typeof(string) });
+            MethodInfo method = FrenchRoutes.Method(typeof(WorldFactory), "ZoneDisplayName", new[] { typeof(string) });
             if (method != null) yield return method;
         }
 

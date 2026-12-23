@@ -29,13 +29,13 @@ mod: the mod ships no binary.
 | `Interruption` | what stops an automatic action, « Vous cessez d’explorer : … » | `AutoAct.Interrupt(string, …)` |
 | `ChoiceTag` | the tag after a choice of a conversation, `[Accept Quest]` | `GetChoiceTagEvent.For` |
 | `Dialogue` | the reputation that the water ritual adds under a line of dialogue, and a choice that the code adds to a conversation (« I have more to ask. ») | `WaterRitual.HandleEvent(DisplayTextEvent)`, `ConversationsAPI.AddChoice` |
-| `Statue` | the name of the statue of a creature and the first line of its description, the name of a mural of the player, of the shrine and of the cult that the last village gives the player, and of a soup sludge that takes a liquid (« triboue »); they are saved with the object | `RandomStatue.SetCreature`, `PlayerMuralController.updatePlayerMural`, `VillageCoda.SetStatueVisuals`, `VillageCoda.GenerateSultanEntity`, `SoupSludge.CatalyzeName` |
+| `Statue` | a name or a text that the code writes once, when it makes the object, and that is saved with it: the name of the statue of a creature and the first line of its description, the name of a mural of the player, of the shrine and of the cult that the last village gives the player, of a soup sludge that takes a liquid (« triboue »), of a skillsoft or a schemasoft, the title and the first line of the history books of the last village, the tattoo of its villagers | `RandomStatue.SetCreature`, `PlayerMuralController.updatePlayerMural`, `VillageCoda.SetStatueVisuals`, `VillageCoda.GenerateSultanEntity`, `SoupSludge.CatalyzeName`, `InitChip` of the three chips, `VillageCodaBase.generateHistoryBooks` and `generatePreacherBook`, `Tattoos.ApplyTattoo` |
 | `ParticleText` | a text that floats above a creature | the `ParticleText` methods of `GameObject` |
 | `ScreenTitle` | a title fixed in the scene of the game | `TradeScreen.UpdateTitleBars` (`InventoryCategories.fr.cs`) |
 | `Ability` | the name of an activated ability written in the code, « Prowl », and its description | `ActivatedAbilities.AddAbility`, `GameObject.SetActivatedAbilityDisplayName`, `ActivatedAbilityEntry.Read` (saved games) |
 | `Journal` | an entry of the chronicle of the player, « You journeyed to Red Rock. », what a mural and a gospel say of the same deed (« =name= hiked the salted marshes… »), and what killed the player, which ends it; all are saved with the game | `JournalAPI.AddAccomplishment`, `KilledPlayerEvent.Send` |
 | `Quest` | the quest of Pax Klanq: its name, the texts of its end, and each step as two lines (its name, its text) | `XRLGame.StartQuest`, `SpreadPax.Init` |
-| `NameTag` | a tag after a name, `[swimming]` or `(capacitor: Full)`; the result agrees with the name | none: `FrenchDescriptionBuilder` (`NameBuilder.fr.cs`) hands it over |
+| `NameTag` | a tag after a name, `[swimming]` or `(capacitor: Full)`; the result agrees with the name. Also the name of an effect that the code builds, « sitting on » and a chair: see « Names of effects » below | `FrenchDescriptionBuilder` (`NameBuilder.fr.cs`) hands the tags over; for the effects, `GetDescription()` and `GetStateDescription()` of every effect class that declares them, the token `=effect.name=`, the line of the character sheet and `Effect.DisplayNameStripped` |
 | (body parts) | name of a body part or equipment slot | `BodyPart.GetCardinalName`, `GetOrdinalName`, `GetCardinalDescription`, `GetOrdinalDescription` |
 
 The manifest includes `languages/lang-fr` only for French. In English the game
@@ -54,10 +54,46 @@ place. A route with several patches writes a line for each: `AbilityName` and `S
 for `Ability`, `PlayerMural` for `Statue`, `JournalMural` and `DeathReason` for `Journal`. Other patches write
 the same line without being routes: `Faction`, `Title`,
 `LiquidName` and `FilterBar` (the filters of the trade screen) give a French name,
+`AdjunctNoun` drops the « set » that the game gives a plural object without an adjunct noun
+(« des escaliers descendants », not « un ensemble d’escaliers descendants »), `CharacterSheet`
+gives the texts of the character sheet that no table holds their French from
+`Strings.appendix.fr.xml` (context « CharacterStatusScreen static text »), `Hotkey` lets an
+accented first letter carry the key of an action (« Equiper » for the key E, not « équipEr »),
+`StartingLocation` gives the breadcrumb of character creation the whole name of the starting
+location on one line (« village des marais salés »: the game shows the first line only, and
+French puts « village » first),
 `EndgameTombstone` gives the credits the sentence that the summary screen reads in
 `Strings.fr.xml`, `Cherub` and `CherubDescription` rebuild the name, the powers and the description of a
 cherub (maps `cherub-…`), `JournalTab` names the tabs of the journal (map `journal-tab`; a table string that receives the English name of a tab writes `=locationPath|category=`), `Inquiry` and `InquiryOutcome` give the English words of the inquiry of
 Bey Lah in French (*trade*, *Hindriarch Esk*; map `inquiry`), `TheList` and `GolemDescription` write the description of a golem (its features without « the », the creature and the object drawn at random with a French article; map `golem-feature`), `NewGovernment` gives the village that turns to anarchy the governor of the string table (« le peuple »), `AToAn` leaves « a » alone in French where the game would write « an » before a vowel, `CreatureType` and `MechanicalGolem` put after the name the adjective that the code writes before it (« porte animée » for « animated porte »), `PathType` names the road or the river of a village quest (map `path-type`), `EpilogueFaction` names what the Barathrumites become at the end of the game (map `epilogue-faction`), `FugueContext` names what made a copy of the player (map `fugue-context`), `RecipeTile` gives a recipe the picture of its dish (map `recipe-tile`), `MeaningfulWord` draws the word of a made-up name among the French words that carry meaning (see `docs/french-tokens.md`), `ZoneSearch` and `ZoneName` are described below.
+
+### Names of effects
+
+The game shows the name of an effect in the status bar, on the character sheet and in the
+description of a creature. It has moved the names of some sixty effects to its tables
+(context `Asleep Effect DisplayName`); about a hundred others are still text literals of
+their class (`"{{R|confused}}"` in `Confused.cs`), which no table reaches.
+
+- **A fixed name** gets an entry in `Strings.appendix.fr.xml`, the string table of the mod,
+  under the context that the game would give it: the name of the class, then
+  ` Effect DisplayName`, with the English literal as `ID`, colours included.
+  `FrenchRoutes.EffectName` looks there first, for the class of the effect and then for the
+  classes it derives from. The day the game exports the string, the entry is already in
+  place: move it to `Strings.fr.xml`.
+- **A name that the code builds** (`"{{C|sitting on " + chair + "}}"`) goes through the route
+  `NameTag` (rules `effect-…`), which already writes the same states between brackets after
+  a name.
+- **The state that an effect describes itself in** (`"{{W|in cardiac arrest}}"`, from
+  `GetStateDescription()`) has entries of the same form, ` Effect StateDescription`.
+
+Only what is displayed changes. The name kept by the effect stays as the code wrote it: the
+game saves it and compares it, and a saved game stays readable in English. A new effect of
+the game or of a mod needs an entry and no code. To list the literals of a version of the
+game, search the decompiled `XRL.World.Effects` for `DisplayName = "` and for the `return "`
+of each `GetDescription()`.
+
+The token `=effect.being.effected=` of the two-headed mutation writes « being » before that
+name; the mod redefines it (`VariableReplacers.BeingEffected`): « l’effet confus ».
 
 ### Names that the game searches
 
@@ -258,18 +294,39 @@ l’atelier d’Argyve », « dans sa tente », « près du moulin de village »
   route `Journal` (`coda-end-…`), and does the same for what the shrine of the player
   shows, the reason of the reputation that the warden gives and what the mayor is asked to
   teach (`coda-shrine-depicts`, `coda-warden-reason`, `coda-teach-dish`); another method is
-  one line in its list. `FrenchComparedLiteralPatch` is its counterpart for an English word
+  one line in its list (the purpose « alter the phase of » that a phase-adaptive scope
+  gives to a normality field is covered that way, rule `scope-alter-phase`). `FrenchComparedLiteralPatch` is its counterpart for an English word
   that the code compares with a text of the tables (a container is « opened » when its
   preposition equals "in", which the tables give as « dans »): the literal is replaced by
-  the same table string, one line per comparison. A literal that ends with a space keeps it through a group
-  (`(?<gap> )?`, `{?{gap}}`). Still in English: the title and the first line of the history
-  books, the description of the walls and tents of the village.
+  the same table string, one line per comparison; a line may also name a statistic, whose
+  short name replaces the literal (the character sheet shows the armour, the dodge and the
+  mental armour that count in combat, and the speed of movement as the game reckons it, only
+  when the short name of the statistic equals "AV", "DV", "MA" or "MS": « VA », « VE »,
+  « AM » and « VD » in French). `FrenchNamedAbilityPatch` does it for the
+  English names of abilities that an object lists in its data (`IncludeAbilities="Shield
+  Slam,Shield Wall"`) and that the code compares with the name an ability is shown under,
+  or writes in a description: the list becomes the names that the tables and the map
+  `ability` give, one line per method that reads such a list (it writes `NamedAbility` in
+  `Player.log`). Without it the lens of Va’am never shortened a cooldown in French. Two
+  values of an object that the code compares with its name must be the same text in the
+  table (`DiThermoBeam`: `HeatName` is the `DisplayName`, letter for letter). A literal that ends with a space keeps it through a group
+  (`(?<gap> )?`, `{?{gap}}`). The history books and the book of the preacher, the tattoo of
+  the villagers and the tombs of the plagueyard are French too (`FrenchCodaBookPatch`,
+  `FrenchTattooPatch`, rules `coda-book…`, `coda-tattoo`, `coda-tomb`). Still in English:
+  the walls and tents of the village, next point.
+- The village of the end of the game (`VillageCodaBase`) still writes in English the name and
+  the description of its tents and of its walls: `string.Format` sentences with four to six
+  French words in them, which no pattern can cut apart safely. They need the arguments of the
+  table strings of an ordinary village (contexts « VillageBase getAVillageCanvas… » and
+  « getAVillageWall… »), that is a patch of `getAVillageCanvas` and `getAVillageWall`.
 - A part adds its lines to a description through the route `Description`, whatever the
-  part (`FrenchDescriptionPatch` finds them all). Lines without a rule yet: `Pounder`,
-  `SlowDangerousMovement`, `SmartItem`, the
-  « adjusted by » forms of `NavigationBonus`, a `GenericPowerTransmission` whose kind
-  comes from the object data, and what `Gigantism` and `Tinkering_Mine` write in the base
-  of the description, which the route does not see.
+  part (`FrenchDescriptionPatch` finds them all), and so does what a part writes in the
+  description itself, after the text of the tables (`Gigantism`, a disarmed mine: the
+  pattern takes the space that the game puts first, `(?<gap> )?`). Lines without a rule:
+  a `GenericPowerTransmission` whose kind comes from the object data, and three that no
+  object of the game can show: `Pounder` and `SmartItem`, which no object has, and the
+  « adjusted by » forms of `NavigationBonus`, which need a bonus that goes from a loss to a
+  gain.
 - The murals and the gospels of the player (`muralText`, `gospelText`) go through the
   route `Journal`: the 73 that the game's code writes have a rule (`journal-mural-…`,
   `journal-gospel-…`). The game expands their tokens after the rule (`=name=`,
@@ -280,6 +337,11 @@ l’atelier d’Argyve », « dans sa tente », « près du moulin de village »
   *passé simple*, in a wording that needs no agreement with the player. A place comes
   from `Grammar.GetProsaicZoneName`, which the mod writes in French (« les environs de
   Joppa », « un lieu sans nom »).
+- A patch finds a game method by its parameter types through `FrenchRoutes.Method` or
+  `FrenchRoutes.DeclaredMethod`, never through `AccessTools` directly: reflection returns
+  `HandleEvent(MinEvent)` when asked for `HandleEvent(GetShortDescriptionEvent)` on a class
+  that lacks the latter, and the patch would then run for every event of the game (it
+  froze the start of a new game on 2026-12-23). `tests/test_patch_lookups.py` checks it.
 - Texts that never pass through a route cannot be reached: each needs its own patch, as
   the tabs of the journal have. A text that the game's code compares must stay in
   English where it is compared, and be translated only where it is displayed.

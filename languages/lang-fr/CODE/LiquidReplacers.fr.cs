@@ -6,6 +6,7 @@ using HarmonyLib;
 using XRL;
 using XRL.World;
 using XRL.World.Parts;
+using XRL.World.Text;
 using XRL.World.Text.Attributes;
 using XRL.World.Text.Delegates;
 
@@ -42,6 +43,35 @@ namespace LanguagesOfQudFrench
                 if (!string.IsNullOrEmpty(adjective)) adjectives.Add(adjective);
             }
             return FrenchNames.LiquidName(adjectives, LiquidVolume.Liquids[main].GetName(volume), FrenchGrammarData.Lexicon);
+        }
+    }
+
+    /// <summary>
+    /// =subject.from.container.direction#volume#direction=: where a liquid is taken from.
+    /// The game writes "from " and the bare name of the container ("from waterskin to the
+    /// north"). French needs "de" contracted with the article of the name: "de la gourde",
+    /// "du tonneau au nord", "de vous-même". An open volume has no container: the direction
+    /// alone, which the tables give, as the game does.
+    /// </summary>
+    [HasVariableReplacer(Lang = "fr")]
+    public static class ContainerReplacers
+    {
+        [VariableReplacer(new string[] { "from.container.direction" }, Override = true)]
+        public static void CollectFrom(VariableContext Context, GameObject Actor, LiquidVolume Liquid, string Direction = null)
+        {
+            GameObject container = Liquid.ParentObject;
+            if (Liquid.IsOpenVolume())
+            {
+                string toward = Actor.GetDirectionToward(container);
+                Context.Value.Append(Direction != null && toward == "?"
+                    ? XRL.Rules.Directions.GetIncomingDirectionDescription(Direction)
+                    : Actor.DescribeDirectionFrom(container));
+                return;
+            }
+            string source = Actor != container ? "=object.the.name=".StartReplace().SetObject(container).ToString()
+                : Actor.IsPlayer() ? "vous-même" : Actor.GetPronounProvider().Reflexive;
+            Context.Value.Append(FrenchGrammar.De(source, FrenchGrammarData.Lexicon));
+            if (container.CurrentCell != null && Actor != container) Context.Value.Compound(Actor.DescribeDirectionToward(container));
         }
     }
 
@@ -85,7 +115,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(LiquidVolume), "GetLiquidName", Type.EmptyTypes);
+            MethodInfo method = FrenchRoutes.Method(typeof(LiquidVolume), "GetLiquidName", Type.EmptyTypes);
             if (method != null) yield return method;
         }
 

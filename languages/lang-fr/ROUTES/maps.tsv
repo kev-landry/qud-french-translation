@@ -45,6 +45,8 @@ loss-term	leaking	fuir
 loss-term	fuites	fuir
 loss-term	oozing	suinter
 loss-term	écoulement	suinter
+loss-term	fluxing	fluer
+loss-term	fluxation	fluer
 
 # PassByVerb of a projectile (ObjectBlueprints): how a missed shot goes past.
 pass-by	crackles	frôle en crépitant
@@ -876,3 +878,102 @@ charge-rate	much less quickly	bien moins vite
 charge-rate	less quickly	moins vite
 charge-only	in combat	en combat
 charge-only	not in combat	hors combat
+
+# Windup: who tries, by number of the subject.
+try	tries	essaie
+try	try	essaient
+
+# SlowDangerousMovement: what the creature does to whatever is in its way.
+slow-consume	, consuming anything in	, qui dévorera tout sur son passage
+slow-consume	, potentially consuming anything in	, qui pourrait tout dévorer sur son passage
+
+# What a chimera grows (Bodies.xml, the part types that have a ChimeraWeight), with its verb.
+grown-part	A head	Une tête pousse
+grown-part	A face	Un visage pousse
+grown-part	A back	Un dos pousse
+grown-part	A arm	Un bras pousse
+grown-part	An arm	Un bras pousse
+grown-part	A hand	Une main pousse
+grown-part	A foot	Un pied pousse
+grown-part	A set of hands	Une paire de mains pousse
+grown-part	A set of feet	Une paire de pieds pousse
+
+# ModDefib: the coloured words of the cause.
+defib-shock	electrical shock	choc électrique
+
+# CyberneticsSchemasoft.InitChip: the label of the name, one of nine classes of schematics
+# with one of three tiers, then the class and the tier as the rules text writes them (after
+# « tous les schémas »).
+schema-label	Ammo and Energy Cells, Low Tier	Munitions et cellules énergétiques, bas niveau
+schema-label	Ammo and Energy Cells, Mid Tier	Munitions et cellules énergétiques, niveau moyen
+schema-label	Ammo and Energy Cells, High Tier	Munitions et cellules énergétiques, haut niveau
+schema-label	Pistols, Low Tier	Pistolets, bas niveau
+schema-label	Pistols, Mid Tier	Pistolets, niveau moyen
+schema-label	Pistols, High Tier	Pistolets, haut niveau
+schema-label	Rifles, Low Tier	Fusils, bas niveau
+schema-label	Rifles, Mid Tier	Fusils, niveau moyen
+schema-label	Rifles, High Tier	Fusils, haut niveau
+schema-label	Melee Weapons, Low Tier	Armes de mêlée, bas niveau
+schema-label	Melee Weapons, Mid Tier	Armes de mêlée, niveau moyen
+schema-label	Melee Weapons, High Tier	Armes de mêlée, haut niveau
+schema-label	Grenades, Low Tier	Grenades, bas niveau
+schema-label	Grenades, Mid Tier	Grenades, niveau moyen
+schema-label	Grenades, High Tier	Grenades, haut niveau
+schema-label	Tonics, Low Tier	Toniques, bas niveau
+schema-label	Tonics, Mid Tier	Toniques, niveau moyen
+schema-label	Tonics, High Tier	Toniques, haut niveau
+schema-label	Utility, Low Tier	Objets utilitaires, bas niveau
+schema-label	Utility, Mid Tier	Objets utilitaires, niveau moyen
+schema-label	Utility, High Tier	Objets utilitaires, haut niveau
+schema-label	Armor, Low Tier	Armures, bas niveau
+schema-label	Armor, Mid Tier	Armures, niveau moyen
+schema-label	Armor, High Tier	Armures, haut niveau
+schema-label	Heavy Weapons, Low Tier	Armes lourdes, bas niveau
+schema-label	Heavy Weapons, Mid Tier	Armes lourdes, niveau moyen
+schema-label	Heavy Weapons, High Tier	Armes lourdes, haut niveau
+schema-of	ammo and energy cells	de munitions et de cellules énergétiques
+schema-of	pistols	de pistolets
+schema-of	rifles	de fusils
+schema-of	melee weapons	d’armes de mêlée
+schema-of	grenades	de grenades
+schema-of	tonics	de toniques
+schema-of	utility	d’objets utilitaires
+schema-of	armor	d’armures
+schema-of	heavy weapons	d’armes lourdes
+schema-tier	low tier	de bas niveau
+schema-tier	mid tier	de niveau moyen
+schema-tier	high tier	de haut niveau
+
+# SapChargeOnHit: the coloured words, the player as the destination, and the end of the
+# sentence when no cell stores the charge.
+sap	ribbon of electricity	ruban d’électricité
+sap	you	vous
+sap	into the air	se perd dans l’air
+# The pronoun that the game writes after « on » (the objective of a pronoun set): a thing
+# has « le », which cannot follow a preposition.
+after-preposition	lui	lui
+after-preposition	elle	elle
+after-preposition	ellui	ellui
+after-preposition	eux	eux
+after-preposition	elles	elles
+after-preposition	le	lui
+after-preposition	xem	xem
+after-preposition	zir	zir
+
+# MissileWeapon.MissileHit, MentalShield: what a shot of the player did instead of damage.
+shot-outcome	, but your mental attack has no effect	, mais votre attaque mentale reste sans effet
+
+# The village of the end of the game: what killed the dead of its plagueyard.
+coda-disease	glotrot	au glotrot
+coda-disease	ironshank	à l’ironshank
+
+# Names of effects that the code assembles: the coloured sigle of a penalty, and what follows
+# "nose" in the name of a nosebleed (circulatoryLossNoun, in English and in Liquids.fr.xml).
+effect-stat	AV	VA
+nose-loss	bleed	saignement de nez
+nose-loss	saignement	saignement de nez
+nose-loss	leak	fuite nasale
+nose-loss	fuite	fuite nasale
+nose-loss	ooze	suintement nasal
+nose-loss	suintement	suintement nasal
+nose-loss	fluxation	fluxation nasale

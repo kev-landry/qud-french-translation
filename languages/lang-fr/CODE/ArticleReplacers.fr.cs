@@ -158,7 +158,6 @@ namespace LanguagesOfQudFrench
             string noun;
             bool post;
             Object.GetAdjunctNoun(out noun, out post, asIfKnown);
-            if (string.IsNullOrEmpty(noun) && Object.GetPlurality(asIfKnown)) noun = GameObject.DefaultAdjunctNoun;
 
             string name = onlyDirect
                 ? stripped ? Object.DisplayNameOnlyDirectAndStripped : Object.DisplayNameOnlyDirect

@@ -108,8 +108,8 @@ MessageLog	You have finished the step, {{G|Enquêter à Bey Lah}}, of the quest 
 Popup	You receive une dague en bronze et 3 gourdes!	Vous recevez une dague en bronze et 3 gourdes !	receive-item	code:ReceiveItem.cs:122
 Popup	You share your eau fraîche with Mehmet and begin the water ritual.	Vous partagez votre eau fraîche avec Mehmet et commencez le rituel de l’eau.	water-ritual-share	code:WaterRitual.cs:114
 Popup	There are hostiles nearby!	Des ennemis sont à proximité !	hostiles-nearby	code:XRLCore.cs:1464
-Popup	Would you like to walk to the nearest stairway up?	Voulez-vous marcher jusqu’à l’escalier montant le plus proche ?	stairway-up	code:XRLCore.cs:1531
-Popup	Would you like to walk to the nearest stairway down?	Voulez-vous marcher jusqu’à l’escalier descendant le plus proche ?	stairway-down	code:XRLCore.cs:1545
+Popup	Would you like to walk to the nearest stairway up?	Voulez-vous marcher jusqu’aux escaliers montants les plus proches ?	stairway-up	code:XRLCore.cs:1531
+Popup	Would you like to walk to the nearest stairway down?	Voulez-vous marcher jusqu’aux escaliers descendants les plus proches ?	stairway-down	code:XRLCore.cs:1545
 Popup	You regain your bearings.	Vous retrouvez vos repères.	regain-bearings	code:Lost.cs:125
 Popup	You don't have anything to use in that slot.	Vous n’avez rien à utiliser dans cet emplacement.	empty-slot	code:EquipmentScreen.cs:49
 Popup	select an action	choisissez une action	trade-select-action	code:TradeUI.cs:1161
@@ -680,3 +680,106 @@ Description	{{rules|Regains charge when worn or held in hand, much more quickly 
 Description	{{rules|Regains charge when worn ou held in hand, much more quickly while in combat.}}	{{rules|Se recharge au port ou à la prise en main, bien plus vite en combat.}}	equip-charge	code:EquipCharge.cs:75
 Description	{{rules|Regains charge when carried not in combat.}}	{{rules|Se recharge au transport hors combat.}}	equip-charge	code:EquipCharge.cs:136
 Journal	On the jour des Ides of Iyur Ut, vous êtes mort de soif.	Le jour des Ides d’Iyur Ut, vous êtes mort de soif.	journal-death	code:CalendarReplacers.cs:127
+
+# --- Eating, winding up, the purpose of a phase change
+Popup	You eat la pomme-étoile.\nSon jus coule sur votre menton.\nYou are now {{|{{g|Rassasié}}}} and {{|{{Y|Soif}}}}.	Vous mangez la pomme-étoile.\nSon jus coule sur votre menton.\nVotre état : {{|{{g|Rassasié}}}}, {{|{{Y|Soif}}}}.	eat-player+eat-status	code:Food.cs:198
+Popup	You eat le pain de vigne d’eau.\nYou are now {{|{{W|Faim}}}} and {{|{{R|Déshydraté !}}}}.	Vous mangez le pain de vigne d’eau.\nVotre état : {{|{{W|Faim}}}}, {{|{{R|Déshydraté !}}}}.	eat-player+eat-status	code:Food.cs:198
+Popup	You try to remonter le pétrisseur de carcasses, but il's unresponsive.	Vous essayez de remonter le pétrisseur de carcasses, qui ne réagit pas.	windup-fail-player	code:Windup.cs:115
+MessageLog	Le fouilleur tries to remonter un pétrisseur de carcasses, but il's unresponsive.	Le fouilleur essaie de remonter un pétrisseur de carcasses, qui ne réagit pas.	windup-fail	code:Windup.cs:119
+MessageLog	Les fouilleurs try to remonter un pétrisseur de carcasses, but il's unresponsive.	Les fouilleurs essaient de remonter un pétrisseur de carcasses, qui ne réagit pas.	windup-fail	code:Windup.cs:119
+Popup	You remonter le pétrisseur de carcasses.	Vous remontez le pétrisseur de carcasses.	windup-player	code:Windup.cs:126
+MessageLog	Le fouilleur remonters un pétrisseur de carcasses.	Le fouilleur remonte un pétrisseur de carcasses.	windup	code:Windup.cs:130
+MessageLog	Le fouilleur essaie de remonter la pente.	Le fouilleur essaie de remonter la pente.	-	code:constructed
+Popup	You eat la pomme-étoile.	Vous mangez la pomme-étoile.	eat-player	code:Food.cs:198
+Popup	You are now {{|{{g|Rassasié}}}} and {{|{{g|Désaltéré}}}}.	Votre état : {{|{{g|Rassasié}}}}, {{|{{g|Désaltéré}}}}.	eat-status	code:Food.cs:198
+Journal	alter the phase of 	faire changer de phase 	scope-alter-phase	code:CyberneticsPhaseAdaptiveScope.cs:194
+
+# --- Gigantism, a disarmed mine, a creature that prepares to move
+Description	 Il's unusually large.	 D’une taille hors du commun.	gigantism-large	code:Gigantism.cs:41
+Description	You're unusually large.	D’une taille hors du commun.	gigantism-large	code:Gigantism.cs:41
+Description	 Elle's been disarmed.	 Son mécanisme a été désamorcé.	mine-disarmed	code:Tinkering_Mine.cs:275
+Description	Il's preparing to move vers le nord, consuming anything in son path.	Déplacement imminent vers le nord, qui dévorera tout sur son passage.	slow-prepare	code:SlowDangerousMovement.cs:65
+Description	Il's preparing to move vers l’est, potentially consuming anything in son path.	Déplacement imminent vers l’est, qui pourrait tout dévorer sur son passage.	slow-prepare	code:SlowDangerousMovement.cs:65
+Description	Ils're preparing to move vers le sud.	Déplacement imminent vers le sud.	slow-prepare	code:SlowDangerousMovement.cs:65
+
+# --- A chimera grows a part
+MessageLog	A hand grows out of your dos!	Une main pousse sur votre dos !	chimera-grows	code:Mutations.cs:640
+Popup	A set of feet grows out of your bras gauche!	Une paire de pieds pousse sur votre bras gauche !	chimera-grows	code:Mutations.cs:640
+MessageLog	A head grows out of le fouilleur's dos!	Une tête pousse sur le dos du fouilleur !	chimera-grows	code:Mutations.cs:640
+MessageLog	A arm grows out of Mehmet's tête!	Un bras pousse sur la tête de Mehmet !	chimera-grows	code:Mutations.cs:640
+MessageLog	A tentacle grows out of your dos!	A tentacle grows out of your dos!	-	code:constructed
+
+# --- The shock of a defibrillator
+MessageLog	{{R|You take 3 damage from an {{electrical|electrical shock}} delivered by your gants à défibrillateur.}}	{{R|Vous subissez 3 dégâts à cause d’un {{electrical|choc électrique}} délivré par vos gants à défibrillateur.}}	damage-defib-player	code:ModDefib.cs:97
+MessageLog	Le fouilleur takes 2 damage from an {{electrical|electrical shock}} delivered by son plastron.	Le fouilleur subit 2 dégâts à cause d’un {{electrical|choc électrique}} délivré par son plastron.	damage-defib	code:ModDefib.cs:97
+
+# --- Implants named and described by the code
+Statue	{{Y|Skillsoft [{{W|Hache}}]}}	{{Y|skillsoft [{{W|Hache}}]}}	chip-skillsoft	code:CyberneticsSingleSkillsoft.cs:112
+Statue	{{Y|Skillsoft Plus [{{W|Bricolage}}]}}	{{Y|skillsoft plus [{{W|Bricolage}}]}}	chip-skillsoft-plus	code:CyberneticsTreeSkillsoft.cs:152
+Statue	{{Y|Schemasoft [{{C|Rifles, Low Tier}}]}}	{{Y|schemasoft [{{C|Fusils, bas niveau}}]}}	chip-schemasoft	code:CyberneticsSchemasoft.cs:160
+Statue	{{Y|Schemasoft [{{C|Ammo and Energy Cells, High Tier}}]}}	{{Y|schemasoft [{{C|Munitions et cellules énergétiques, haut niveau}}]}}	chip-schemasoft	code:CyberneticsSchemasoft.cs:160
+Description	{{rules|You gain the skill Charge.}}	{{rules|Vous obtenez la compétence Charge.}}	chip-skill	code:CyberneticsSingleSkillsoft.cs:44
+Description	{{rules|You gain access to the Hache skill tree.}}	{{rules|Vous accédez à l’arbre de compétences Hache.}}	chip-skill-tree	code:CyberneticsTreeSkillsoft.cs:47
+Description	{{rules|You gain access to every schematic of low tier rifles.}}	{{rules|Vous accédez à tous les schémas de fusils de bas niveau.}}	chip-schematics	code:CyberneticsSchemasoft.cs:48
+Description	{{rules|You gain access to every schematic of mid tier melee weapons.}}	{{rules|Vous accédez à tous les schémas d’armes de mêlée de niveau moyen.}}	chip-schematics	code:CyberneticsSchemasoft.cs:48
+Description	{{rules|Activated. Cooldown 100.	{{rules|Activé. Temps de recharge : 100.	implant-activated	code:CyberneticsStasisArena.cs:81
+Description	Pick an exclusion zone of up to 9 squares; the rest of the zone, other than the square you are in, is enveloped in stasis fields that last 5-7 turns.	Choisissez une zone d’exclusion d’au plus 9 cases ; le reste de la zone, hormis la case où vous êtes, est enveloppé de champs de stase qui durent 5-7 tours.	stasis-arena	code:CyberneticsStasisArena.cs:81
+Description	Pick an exclusion zone of up to 1 square; the rest of the zone, other than the square you are in, is enveloped in stasis fields that last 1 turn.	Choisissez une zone d’exclusion d’au plus 1 case ; le reste de la zone, hormis la case où vous êtes, est enveloppé de champs de stase qui durent 1 tour.	stasis-arena	code:CyberneticsStasisArena.cs:81
+Description	Choose one creature in sight. All creatures in the zone other than you and it, excepting creatures in the same square as one of you, are put in stasis for 12 turns.}}	Choisissez une créature en vue. Toutes les créatures de la zone, hormis vous et elle, et hormis celles qui partagent la case de l’un de vous deux, sont mises en stase pendant 12 tours.}}	stasis-entangler	code:CyberneticsStasisEntangler.cs:276
+Description	Compute power on the local lattice increases this implant's effectiveness.}}	La puissance de calcul du réseau local augmente l’efficacité de cet implant.}}	implant-compute	code:CyberneticsStasisArena.cs:81
+
+# --- A weapon that drains charge
+MessageLog	A {{W|ribbon of electricity}} leaps from le fouilleur to your gantelet.	Un {{W|ruban d’électricité}} quitte le fouilleur et bondit vers votre gantelet.	sap-other	code:SapChargeOnHit.cs:41
+MessageLog	A {{W|ribbon of electricity}} leaps from le fouilleur and une cellule chimique on lui to your gantelet.	Un {{W|ruban d’électricité}} quitte le fouilleur et une cellule chimique sur lui et bondit vers votre gantelet.	sap-other-gear	code:SapChargeOnHit.cs:383
+MessageLog	A {{W|ribbon of electricity}} leaps from l’automate and une cellule chimique et deux lampes on le to son gantelet.	Un {{W|ruban d’électricité}} quitte l’automate et une cellule chimique et deux lampes sur lui et bondit vers son gantelet.	sap-other-gear	code:SapChargeOnHit.cs:383
+MessageLog	A {{W|ribbon of electricity}} leaps from une cellule chimique on le fouilleur into the air.	Un {{W|ruban d’électricité}} quitte une cellule chimique sur le fouilleur et se perd dans l’air.	sap-other-on	code:SapChargeOnHit.cs:389
+MessageLog	A {{W|ribbon of electricity}} leaps from you to le gantelet.	Un {{W|ruban d’électricité}} quitte votre corps et bondit vers le gantelet.	sap-self	code:SapChargeOnHit.cs:41
+MessageLog	A {{W|ribbon of electricity}} leaps from you and une lampe on vous to son gantelet.	Un {{W|ruban d’électricité}} quitte votre corps et une lampe sur vous et bondit vers son gantelet.	sap-self-gear	code:SapChargeOnHit.cs:383
+MessageLog	A {{W|ribbon of electricity}} leaps from deux cellules chimiques on your person into the air.	Un {{W|ruban d’électricité}} quitte deux cellules chimiques sur vous et se perd dans l’air.	sap-person	code:SapChargeOnHit.cs:389
+MessageLog	A {{W|ribbon of electricity}} leaps from le fouilleur to you.	Un {{W|ruban d’électricité}} quitte le fouilleur et bondit vers vous.	sap-other	code:SapChargeOnHit.cs:426
+
+# --- What a shot did instead of damage
+MessageLog	You hit le fouilleur with un trait psionique, but your mental attack has no effect.	Vous touchez le fouilleur avec un trait psionique, mais votre attaque mentale reste sans effet.	missile-player-outcome	code:MissileWeapon.cs:2051
+MessageLog	You critically hit l’automate with un trait psionique, but your mental attack has no effect.	Vous touchez de façon critique l’automate avec un trait psionique, mais votre attaque mentale reste sans effet.	missile-player-outcome	code:MissileWeapon.cs:2051
+MessageLog	Something hits l’automate with un trait psionique, but your mental attack has no effect.	Quelque chose touche l’automate avec un trait psionique, mais votre attaque mentale reste sans effet.	missile-unseen-outcome	code:MissileWeapon.cs:2046
+MessageLog	La tourelle hits l’automate with un trait psionique, but your mental attack has no effect.	La tourelle touche l’automate avec un trait psionique, mais votre attaque mentale reste sans effet.	missile-outcome	code:MissileWeapon.cs:2042
+MessageLog	Votre grappin fails to penetrate la tortue's armor, mais parvient tout de même à s’accrocher!	Votre grappin ne perce pas l’armure de la tortue, mais parvient tout de même à s’accrocher !	missile-no-pierce	code:MissileWeapon.cs:1814
+MessageLog	Le grappin du fouilleur fails to penetrate your armor, mais parvient tout de même à s’accrocher!	Le grappin du fouilleur ne perce pas votre armure, mais parvient tout de même à s’accrocher !	missile-no-pierce-you	code:MissileWeapon.cs:1825
+MessageLog	Le canon fails to penetrate your armor with son projectile, mais parvient tout de même à s’accrocher!	Le canon ne perce pas votre armure avec son projectile, mais parvient tout de même à s’accrocher !	missile-no-pierce-you	code:MissileWeapon.cs:1821
+MessageLog	Your mental attack does not affect l’automate.	Votre attaque mentale n’affecte pas l’automate.	mental-attack-no-effect	code:MentalShield.cs:55
+Journal	no bits	aucun bit	bits-none	code:BitLocker.cs:42
+
+# --- The village of the end of the game: books, tattoos, tombs
+Statue	History of Kyakukya, Vol. IV	Histoire de Kyakukya, vol. IV	coda-book-volume	code:VillageCodaBase.cs:2825
+Statue	History of Abal	Histoire d’Abal	coda-book	code:VillageCodaBase.cs:2845
+Statue	{{w|This book recounts a tale from the history of the village Abal.}}	{{w|Ce livre raconte un épisode de l’histoire du village d’Abal.}}	coda-book-intro	code:VillageCodaBase.cs:2829
+Statue	a scene from the history of the village {{M|Abal}}{{C|: Au mois de Tuum Ut, les villageois bâtirent un puits.}}	une scène de l’histoire du village d’{{M|Abal}} {{C|: Au mois de Tuum Ut, les villageois bâtirent un puits.}}	coda-tattoo	code:VillageCodaBase.cs:2424
+Journal	Succumbed to glotrot	Succomba au glotrot	coda-tomb	code:VillageCodaBase.cs:1366
+Journal	Succumbed to ironshank	Succomba à l’ironshank	coda-tomb	code:VillageCodaBase.cs:1370
+MessageLog	Le paladin de flux begins fluxation!	Le paladin de flux commence à fluer !	bleed-start	code:Bleeding.cs:313
+
+# --- Names of effects that the code assembles
+NameTag	{{C|sitting on un tabouret}}	{{C|assis sur un tabouret}}	effect-sitting	code:Sitting.cs:40
+NameTag	{{C|lying on un lit}}	{{C|allongé sur un lit}}	effect-lying	code:Prone.cs:60
+NameTag	{{C|enclosed in une cuve}}	{{C|enfermé dans une cuve}}	effect-enclosed	code:Enclosed.cs:30
+NameTag	{{B|engulfed by un cube gélatineux}}	{{B|englouti par un cube gélatineux}}	effect-engulfed	code:Engulfed.cs:30
+NameTag	{{C|piloting un golem}}	{{C|aux commandes d’un golem}}	effect-piloting	code:Piloting.cs:30
+NameTag	{{R|marked by un tireur}}	{{R|marqué par un tireur}}	effect-marked	code:RifleMark.cs:60
+NameTag	stuck in une toile	coincé dans une toile	effect-stuck-in	code:Stuck.cs:340
+NameTag	stuck	coincé	effect-stuck	code:Stuck.cs:350
+NameTag	{{r|cleaved ({{C|-3 AV}})}}	{{r|armure fendue ({{C|-3}} {{C|VA}})}}	effect-cleaved	code:ShatterArmor.cs:60
+NameTag	{{psionic|psionically cleaved (-2 MA)}}	{{psionic|armure mentale fendue (-2 AM)}}	effect-cleaved-mind	code:ShatterMentalArmor.cs:60
+NameTag	time-dilated ({{C|-20}} Quickness)	dilatation temporelle ({{C|-20}} Rapidité)	effect-time-dilated	code:ITimeDilated.cs:40
+NameTag	{{r|nosesaignement}}	{{r|saignement de nez}}	effect-nose	code:Nosebleed.cs:65
+NameTag	{{K|nosefuite}}	{{K|fuite nasale}}	effect-nose	code:Nosebleed.cs:65
+NameTag	{{r|hemorrhaging}}	{{r|hémorragie}}	effect-hemorrhage	code:Nosebleed.cs:63
+
+# --- Seen half English in game on 2026-12-24
+MessageLog	Your balle de plomb fails to penetrate le schiste's armor!	Votre balle de plomb ne perce pas l’armure du schiste !	missile-no-pierce-yours	log:2026-12-24
+MessageLog	You hit something au nord-est!	Vous touchez quelque chose au nord-est !	missile-hit-something	log:2026-12-24
+MessageLog	{{R|You are overwhelmed with terror!}}	{{R|La terreur vous submerge !}}	terror-player	log:2026-12-24
+MessageLog	Le babouin is overwhelmed with terror!	Le babouin cède à la terreur !	terror	code:Terrified.cs:114
+MessageLog	La flaque de {{Y|sel}} {{Y|dilué}} is destroyed!	La flaque de {{Y|sel}} {{Y|dilué}} n’existe plus !	thing-destroyed	log:2026-12-24
+Popup	Your genome enters an excited state! Would you like to spend {{rules|4}} mutation points to buy a mutation before rapidly mutating?	Votre génome entre dans un état d’excitation ! Voulez-vous dépenser {{rules|4}} points de mutation pour acheter une mutation avant de muter rapidement ?	genome-excited-buy	log:2026-12-24
+Popup	Your genome enters an excited state!	Votre génome entre dans un état d’excitation !	genome-excited	code:Leveler.cs:343
+Popup	You gain Deux cœurs!	Vous obtenez Deux cœurs !	mutation-gained	log:2026-12-24

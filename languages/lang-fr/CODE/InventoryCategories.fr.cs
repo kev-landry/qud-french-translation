@@ -47,9 +47,9 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo bar = AccessTools.Method(typeof(FilterBar), "SetCategories", new[] { typeof(IEnumerable<string>), typeof(Func<string, string>) });
+            MethodInfo bar = FrenchRoutes.Method(typeof(FilterBar), "SetCategories", new[] { typeof(IEnumerable<string>), typeof(Func<string, string>) });
             if (bar != null) yield return bar;
-            MethodInfo button = AccessTools.Method(typeof(FilterBarCategoryButton), "SetCategory", new[] { typeof(string), typeof(string) });
+            MethodInfo button = FrenchRoutes.Method(typeof(FilterBarCategoryButton), "SetCategory", new[] { typeof(string), typeof(string) });
             if (button != null) yield return button;
         }
 
@@ -78,7 +78,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(TradeScreen), "UpdateTitleBars", Type.EmptyTypes);
+            MethodInfo method = FrenchRoutes.Method(typeof(TradeScreen), "UpdateTitleBars", Type.EmptyTypes);
             if (method != null) yield return method;
         }
 

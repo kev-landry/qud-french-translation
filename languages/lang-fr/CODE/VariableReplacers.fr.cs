@@ -95,6 +95,20 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
+        /// =effect.being.effected=: what the second head of a two-headed creature shakes off.
+        /// The game writes "being " before the name of the effect ("shake off being
+        /// confused"), "the effect" or "a mental state" when the effect has none. In French
+        /// the name follows « l’effet », whatever its form: « chasser l’effet confus ».
+        /// </summary>
+        [VariableReplacer(new string[] { "being.effected" }, Override = true)]
+        public static void BeingEffected(VariableContext Context, XRL.World.Effect fx, bool Definite = true)
+        {
+            string state = fx == null ? null : fx.GetStateDescription();
+            if (string.IsNullOrEmpty(state)) Context.Value.Append(Definite ? "l\u2019effet" : "un état mental");
+            else Context.Value.Append("l\u2019effet ").Append(state);
+        }
+
+        /// <summary>
         /// Replaces the native |spaceAfter, which the game uses to join an article and a
         /// name ("=article|spaceAfter==name="): no space after an apostrophe, so that an
         /// elided article gives "l’automate". Otherwise identical: no space after a

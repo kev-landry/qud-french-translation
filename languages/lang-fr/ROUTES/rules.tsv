@@ -41,6 +41,13 @@ missile-hits	MessageLog	^(?<who>.+?) (?<hit>hits|hit|critically hits|critically 
 # Projectile.Does("hit") when the shooter is not seen: only the direction is named.
 missile-hits-player-from	MessageLog	^(?<what>.+?) (?<hit>hits|hit|critically hits|critically hit) you (?<mult>\(x\d+\)) (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part) for (?<n>\d+) damage!$	{what} {hit:hits-you} {mult} et {hit:inflicts} {n:dégât|dégâts}, en provenance {from} !
 missile-hits-from	MessageLog	^(?<what>.+?) (?<hit>hits|hit|critically hits|critically hit) (?<target>.+) (?<mult>\(x\d+\)) (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part) for (?<n>\d+) damage!$	{what} {hit:hits} {target} {mult} et {hit:inflicts} {n:dégât|dégâts}, en provenance {from} !
+# A shot of the player that hits and does something else than damage: the game writes no
+# multiplier and no damage, and ends the sentence with what happened instead (a mental attack
+# on a mindless target; a table string, already French, for the rest).
+missile-player-outcome	MessageLog	^You (?<hit>hit|critically hit) (?<target>.+?) with (?<projectile>.+?)(?:(?<but>, but your mental attack has no effect)(?<more>, .+)?|(?<outcome>, .+))\.$	Vous {hit:you-hit} {target} avec {projectile}{?{but:shot-outcome}}{?{more}}{?{outcome}}.
+missile-unseen-outcome	MessageLog	^Something hits (?<target>.+?) with (?<projectile>.+?)(?:(?<but>, but your mental attack has no effect)(?<more>, .+)?|(?<outcome>, .+))\.$	Quelque chose touche {target} avec {projectile}{?{but:shot-outcome}}{?{more}}{?{outcome}}.
+missile-outcome	MessageLog	^(?<who>.+?) (?<hit>hits|hit|critically hits|critically hit) (?<target>.+?) with (?<projectile>.+?)(?:(?<but>, but your mental attack has no effect)(?<more>, .+)?|(?<outcome>, .+))\.$	{who} {hit:hits} {target} avec {projectile}{?{but:shot-outcome}}{?{more}}{?{outcome}}.
+mental-attack-no-effect	MessageLog	^Your mental attack does not affect (?<target>.+)\.$	Votre attaque mentale n’affecte pas {target}.
 missile-wild-shot	MessageLog	^Your shot goes wild!$	Votre tir s’égare !
 # MissileWeapon.Fire: a shot that misses. The verb is the PassByVerb of the projectile, to
 # which the game adds its English ending: the tables keep it in English for that reason.
@@ -50,9 +57,11 @@ missile-pass-player	MessageLog	^(?<what>.+?) (?<verb>\S+) past (?<from>du (?:nor
 missile-pass-near	MessageLog	^(?<what>.+?) (?<verb>\S+) past (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part)\.$	{what} vous {verb:pass-by}, en provenance {from}.
 missile-pass	MessageLog	^(?<what>.+?) (?<verb>\S+) past (?<who>.+?)( (?<from>du (?:nord|sud)(?:-est|-ouest)?|de l’(?:est|ouest)|d’en (?:bas|haut)|de près|de quelque part))?!$	{what} {verb:pass-by} {who}{?, en provenance {from}} !
 # MissileWeapon.MissileHit: the armor stops the shot. Tonic, for a syringe that breaks.
+# A grappling gun adds what it does all the same, after a comma: a table string, already French.
 tonic-no-pierce	MessageLog	^(?!You )(?<what>.+?) fails to penetrate (?<target>.+?)'s? armor and \S+ destroyed\.$	{what} ne perce pas l’armure {target:de} et se brise.
-missile-no-pierce-you	MessageLog	^(?!You )(?<who>.+?) (?<pierce>fails|fail) to penetrate your armor( with (?<weapon>.+))?!$	{who} {pierce:no-pierce} votre armure{? avec {weapon}} !
-missile-no-pierce	MessageLog	^(?!You )(?<who>.+?) (?<pierce>fails|fail) to penetrate (?<target>.+?)'s? armor( with (?<weapon>.+))?!$	{who} {pierce:no-pierce} l’armure {target:de}{? avec {weapon}} !
+missile-no-pierce-yours	MessageLog	^Your (?<what>.+?) (?<pierce>fails|fail) to penetrate (?<target>.+?)'s? armor(?<outcome>, .+)?!$	Votre {what} {pierce:no-pierce} l’armure {target:de}{?{outcome}} !
+missile-no-pierce-you	MessageLog	^(?!You )(?<who>.+?) (?<pierce>fails|fail) to penetrate your armor( with (?<weapon>.+?))?(?<outcome>, .+)?!$	{who} {pierce:no-pierce} votre armure{? avec {weapon}}{?{outcome}} !
+missile-no-pierce	MessageLog	^(?!You )(?<who>.+?) (?<pierce>fails|fail) to penetrate (?<target>.+?)'s? armor( with (?<weapon>.+?))?(?<outcome>, .+)?!$	{who} {pierce:no-pierce} l’armure {target:de}{? avec {weapon}}{?{outcome}} !
 
 # --- Thrown weapons: GameObject.PerformThrow ----------------------------------
 thrown-player	MessageLog	^You hit (?<target>.+) with (?<weapon>.+) (?<mult>\(x\d+\)) for (?<n>\d+) damage!$	Vous touchez {target} avec {weapon} {mult} et infligez {n:dégât|dégâts} !
@@ -123,8 +132,8 @@ receive-item	Popup	^You receive (?<items>.+)!$	Vous recevez {items} !
 water-ritual-share	Popup	^You share your (?<liquid>.+) with (?<speaker>.+) and begin the water ritual\.$	Vous partagez votre {liquid} avec {speaker} et commencez le rituel de l’eau.
 # XRLCore, rest and autoexplore commands
 hostiles-nearby	Popup	^There are hostiles nearby!$	Des ennemis sont à proximité !
-stairway-up	Popup	^Would you like to walk to the nearest stairway up\?$	Voulez-vous marcher jusqu’à l’escalier montant le plus proche ?
-stairway-down	Popup	^Would you like to walk to the nearest stairway down\?$	Voulez-vous marcher jusqu’à l’escalier descendant le plus proche ?
+stairway-up	Popup	^Would you like to walk to the nearest stairway up\?$	Voulez-vous marcher jusqu’aux escaliers montants les plus proches ?
+stairway-down	Popup	^Would you like to walk to the nearest stairway down\?$	Voulez-vous marcher jusqu’aux escaliers descendants les plus proches ?
 # Lost.Remove
 regain-bearings	Popup	^You regain your bearings\.$	Vous retrouvez vos repères.
 # EquipmentScreen
@@ -430,6 +439,10 @@ damage-slammed-player	MessageLog,Popup	^You take ((?<n>\d+)|(?<none>no)) damage 
 damage-slammed	MessageLog,Popup	^(?!You )(?<victim>.+?) ((?<verb>takes|take) (?<n>\d+)|(?<none>takes no|take no)) damage from being slammed into ((?<one>a wall)|(?<k>\d+) walls) by (?<who>your|the|son|sa|ses|leur|leurs|.+?'s?) charge!$	{victim}{? {verb:takes} {n:dégât|dégâts}}{? {none:takes}} à cause {who's:charge:de} et d’un choc contre {?{one:wall}}{?{k} murs} !
 damage-spacetime-player	MessageLog,Popup	^You take ((?<n>\d+)|(?<none>no)) damage from (?<who>your|the|son|sa|ses|leur|leurs|.+?'s?) failed assault on the structure of spacetime\.$	Vous{? subissez {n:dégât|dégâts}}{? {none:no-damage}} à cause {who's:assaut manqué:de} contre la structure de l’espace-temps.
 damage-spacetime	MessageLog,Popup	^(?!You )(?<victim>.+?) ((?<verb>takes|take) (?<n>\d+)|(?<none>takes no|take no)) damage from (?<who>your|the|son|sa|ses|leur|leurs|.+?'s?) failed assault on the structure of spacetime\.$	{victim}{? {verb:takes} {n:dégât|dégâts}}{? {none:takes}} à cause {who's:assaut manqué:de} contre la structure de l’espace-temps.
+# ModDefib.CheckDefib: the shock of a defibrillator, which names the item and its bearer.
+# The shock is coloured: it is captured, so that its French keeps the colour.
+damage-defib-player	MessageLog,Popup	^You take ((?<n>\d+)|(?<none>no)) damage from an (?<shock>electrical shock) delivered by (?<who>your|the|son|sa|ses|leur|leurs|.+?'s?) (?<item>.+)\.$	Vous{? subissez {n:dégât|dégâts}}{? {none:no-damage}} à cause d’un {shock:defib-shock} délivré par {item:of:who}.
+damage-defib	MessageLog,Popup	^(?!You )(?<victim>.+?) ((?<verb>takes|take) (?<n>\d+)|(?<none>takes no|take no)) damage from an (?<shock>electrical shock) delivered by (?<who>your|the|son|sa|ses|leur|leurs|.+?'s?) (?<item>.+)\.$	{victim}{? {verb:takes} {n:dégât|dégâts}}{? {none:takes}} à cause d’un {shock:defib-shock} délivré par {item:of:who}.
 damage-from-player	MessageLog,Popup	^You take ((?<n>\d+)|(?<none>no)) damage from (?<who>your|the|son|sa|ses|leur|leurs|.+?'s?) (?<cause>.+?)((?<bang>!)|(?<dot>\.))$	Vous{? subissez {n:dégât|dégâts}}{? {none:no-damage}} à cause {cause:damage-cause:of:who:de}{? {bang}}{?{dot}}
 damage-from	MessageLog,Popup	^(?!You )(?<victim>.+?) ((?<verb>takes|take) (?<n>\d+)|(?<none>takes no|take no)) damage from (?<who>your|the|son|sa|ses|leur|leurs|.+?'s?) (?<cause>.+?)((?<bang>!)|(?<dot>\.))$	{victim}{? {verb:takes} {n:dégât|dégâts}}{? {none:takes}} à cause {cause:damage-cause:of:who:de}{? {bang}}{?{dot}}
 damage-run-over-player	MessageLog,Popup	^You take ((?<n>\d+)|(?<none>no)) damage being run over by (?<what>.+)\.$	Vous{? subissez {n:dégât|dégâts}}{? {none:no-damage}} sous les roues {what:de}.
@@ -558,3 +571,100 @@ coda-warden-reason	Journal	^,friend,defending their village$	,friend,avoir défe
 coda-teach-dish	Journal	^What a savory smell! Teach me to cook the favorite dish of(?<gap> )?$	Quelle odeur appétissante ! Apprenez-moi à cuisiner le plat que préfère{?{gap}}
 # EquipCharge: one or two ways to be carried, then what combat changes. Nouns, so that nothing agrees with the object.
 equip-charge	Description	^Regains charge when (?<a>worn|held in hand|carried|implanted|objects are nearby|enclosing something|containing inventory|existing)(?: (?:or|ou) (?<b>worn|held in hand|carried|implanted|objects are nearby|enclosing something|containing inventory|existing))?(?:, (?<rate>(?:much )?(?:more|less) quickly) while in combat| (?<only>in combat|not in combat))?\.$	Se recharge {a:charge-when}{? ou {b:charge-when}}{?, {rate:charge-rate} en combat}{? {only:charge-only}}.
+# --- Eating: Food.HandleEvent(InventoryActionEvent) puts in one popup what is eaten, the
+# message of the food (from the tables) and the two states of the stomach, which are labels
+# of the tables ("Faim", "Désaltéré"): each line is read alone, and the states stay labels.
+eat-player	Popup	^You eat (?<food>.+)\.$	Vous mangez {food}.
+eat-status	Popup	^You are now (?<hunger>.+) and (?<thirst>.+)\.$	Votre état : {hunger}, {thirst}.
+# --- Windup.HandleEvent(InventoryActionEvent): the verb is the table string "Windup default
+# verb" (« remonter »), which the code conjugates as an English verb. Change the word here
+# when that string changes. A subject in the plural would give the bare French infinitive,
+# which a rule cannot tell from a French sentence: it is left as the game writes it.
+windup-fail-player	Popup	^You try to remonter (?<what>.+), but .+? unresponsive\.$	Vous essayez de remonter {what}, qui ne réagit pas.
+windup-fail	MessageLog	^(?<who>.+?) (?<try>tries|try) to remonter (?<what>.+), but .+? unresponsive\.$	{who} {try:try} de remonter {what}, qui ne réagit pas.
+windup-player	Popup	^You remonter (?<what>.+)\.$	Vous remontez {what}.
+windup	MessageLog	^(?<who>.+?) remonters (?<what>.+)\.$	{who} remonte {what}.
+# --- CyberneticsPhaseAdaptiveScope.TryDesyncPhase, TrySyncPhase: the purpose that a
+# normality field refuses, glued to the name of the projectile and written after « pour »
+# by the table string of RealityStabilized (FrenchLiteralPatch). The name follows a verb, so
+# that no « de » meets its article.
+scope-alter-phase	Journal	^alter the phase of(?<gap> )?$	faire changer de phase{?{gap}}
+# VillageCodaBase.FabricatePlagueyard, by FrenchLiteralPatch: a tomb of the plagueyard, in the
+# words of the tomb of Rebekah.
+coda-tomb	Journal	^Succumbed to (?<disease>glotrot|ironshank)$	Succomba {disease:coda-disease}
+# BitLocker.GetBitsString, by FrenchLiteralPatch: the list of an empty bit locker.
+bits-none	Journal	^no bits$	aucun bit
+# --- Gigantism and Tinkering_Mine write in the description itself, after the text of the
+# tables and a space; SlowDangerousMovement (saltwurm, star kraken) under it. The game opens
+# each with a pronoun and a contracted English verb ("Il's"): French does without a subject
+# and without a verb, which fits a creature, a thing, several and the player alike.
+gigantism-large	Description	^(?<gap> )?\S+ unusually large\.$	{?{gap}}D’une taille hors du commun.
+mine-disarmed	Description	^(?<gap> )?\S+ been disarmed\.$	{?{gap}}Son mécanisme a été désamorcé.
+slow-prepare	Description	^\S+ preparing to move (?<dir>.+?)(?:(?<eat>, (?:potentially )?consuming anything in) \S+ path)?\.$	Déplacement imminent {dir}{?{eat:slow-consume}}.
+# --- Mutations.AddChimericBodyPart: a chimera grows a part. The new part still has the
+# English name of its type (eight types can grow: map grown-part); the place it grows from
+# is already French.
+chimera-grows	MessageLog,Popup	^(?<new>(?:Some|An?|A set of) [a-z ]+?) grows out of (?<who>your|.+?'s?) (?<at>.+)!$	{new:grown-part} sur {at:of:who} !
+# --- Implants that the code names and describes: a skillsoft takes the name of its skill
+# (already French: Skills.fr.xml), a schemasoft a class of objects and a tier. InitChip writes
+# the name once, when the object is made (FrenchChipNamePatch); the rules text goes through
+# CyberneticsBaseItem, with the other lines of the description. The label of a schemasoft
+# is one coloured text, class and tier: the map schema-label has it whole.
+chip-skillsoft-plus	Statue	^Skillsoft Plus \[(?<skill>.+)\]$	skillsoft plus [{skill}]
+chip-skillsoft	Statue	^Skillsoft \[(?<skill>.+)\]$	skillsoft [{skill}]
+chip-schemasoft	Statue	^Schemasoft \[(?<label>[A-Za-z ]+, (?:Low|Mid|High) Tier)\]$	schemasoft [{label:schema-label}]
+chip-skill	Description	^You gain the skill (?<skill>.+)\.$	Vous obtenez la compétence {skill}.
+chip-skill-tree	Description	^You gain access to the (?<skill>.+) skill tree\.$	Vous accédez à l’arbre de compétences {skill}.
+chip-schematics	Description	^You gain access to every schematic of (?<tier>low tier|mid tier|high tier) (?<class>.+)\.$	Vous accédez à tous les schémas {class:schema-of} {tier:schema-tier}.
+# --- CyberneticsStasisArena and CyberneticsStasisEntangler compute their rules text from the
+# compute power; the table text is never shown.
+implant-activated	Description	^Activated\. Cooldown (?<n>\d+)\.$	Activé. Temps de recharge : {n}.
+stasis-arena	Description	^Pick an exclusion zone of up to (?<n>\d+) squares?; the rest of the zone, other than the square you are in, is enveloped in stasis fields that last (?:(?<t>\d+) turns?|(?<range>\d+-\d+) turns)\.$	Choisissez une zone d’exclusion d’au plus {n:case|cases} ; le reste de la zone, hormis la case où vous êtes, est enveloppé de champs de stase qui durent {?{t:tour|tours}}{?{range} tours}.
+stasis-entangler	Description	^Choose one creature in sight\. All creatures in the zone other than you and it, excepting creatures in the same square as one of you, are put in stasis for (?:(?<t>\d+) turns?|(?<range>\d+-\d+) turns)\.$	Choisissez une créature en vue. Toutes les créatures de la zone, hormis vous et elle, et hormis celles qui partagent la case de l’un de vous deux, sont mises en stase pendant {?{t:tour|tours}}{?{range} tours}.
+implant-compute	Description	^Compute power on the local lattice increases this implant's effectiveness\.$	La puissance de calcul du réseau local augmente l’efficacité de cet implant.
+# --- SapChargeOnHit: a weapon that drains the charge of its target and of what the target
+# carries. The game fills "leaps from %o to %w" with names that are already French: the
+# target, « you », or a list of things « on » it; then the weapon, with « your » when the
+# player holds it. French makes the source the object of « quitter », which needs no « de »
+# before each thing of a list. The coloured words are captured and keep their colour.
+sap-self-gear	MessageLog	^A (?<ribbon>ribbon of electricity) leaps from you and (?<gear>.+) on \S+ (?:to (?:(?<you>you)|(?<mine>your) (?<item>.+)|(?<to>.+))|(?<air>into the air))\.$	Un {ribbon:sap} quitte votre corps et {gear} sur vous et {?bondit vers {you:sap}}{?bondit vers {item:of:mine}}{?bondit vers {to}}{?{air:sap}}.
+sap-self	MessageLog	^A (?<ribbon>ribbon of electricity) leaps from you (?:to (?:(?<you>you)|(?<mine>your) (?<item>.+)|(?<to>.+))|(?<air>into the air))\.$	Un {ribbon:sap} quitte votre corps et {?bondit vers {you:sap}}{?bondit vers {item:of:mine}}{?bondit vers {to}}{?{air:sap}}.
+sap-person	MessageLog	^A (?<ribbon>ribbon of electricity) leaps from (?<gear>.+) on your person (?:to (?:(?<you>you)|(?<mine>your) (?<item>.+)|(?<to>.+))|(?<air>into the air))\.$	Un {ribbon:sap} quitte {gear} sur vous et {?bondit vers {you:sap}}{?bondit vers {item:of:mine}}{?bondit vers {to}}{?{air:sap}}.
+sap-other-gear	MessageLog	^A (?<ribbon>ribbon of electricity) leaps from (?<who>.+?) and (?<gear>.+) on (?<them>\S+) (?:to (?:(?<you>you)|(?<mine>your) (?<item>.+)|(?<to>.+))|(?<air>into the air))\.$	Un {ribbon:sap} quitte {who} et {gear} sur {them:after-preposition} et {?bondit vers {you:sap}}{?bondit vers {item:of:mine}}{?bondit vers {to}}{?{air:sap}}.
+sap-other-on	MessageLog	^A (?<ribbon>ribbon of electricity) leaps from (?<gear>.+) on (?<who>.+?) (?:to (?:(?<you>you)|(?<mine>your) (?<item>.+)|(?<to>.+))|(?<air>into the air))\.$	Un {ribbon:sap} quitte {gear} sur {who} et {?bondit vers {you:sap}}{?bondit vers {item:of:mine}}{?bondit vers {to}}{?{air:sap}}.
+sap-other	MessageLog	^A (?<ribbon>ribbon of electricity) leaps from (?<who>.+?) (?:to (?:(?<you>you)|(?<mine>your) (?<item>.+)|(?<to>.+))|(?<air>into the air))\.$	Un {ribbon:sap} quitte {who} et {?bondit vers {you:sap}}{?bondit vers {item:of:mine}}{?bondit vers {to}}{?{air:sap}}.
+# --- The village of the end of the game writes in its code what an ordinary village reads
+# in the tables (contexts « VillageBase … »): same French. The books (FrenchCodaBookPatch):
+# their title, which is also their name, and their first line. The tattoo of a villager
+# (FrenchTattooPatch): the colon is coloured with the story, and captured with it; its
+# French space comes before the colour.
+coda-book-volume	Statue	^History of (?<village>.+), Vol\. (?<n>[IVXLCDM]+)$	Histoire {village:de}, vol. {n}
+coda-book	Statue	^History of (?<village>.+)$	Histoire {village:de}
+coda-book-intro	Statue	^This book recounts a tale from the history of the village (?<village>.+)\.$	Ce livre raconte un épisode de l’histoire du village {village:de}.
+coda-tattoo	Statue	^a scene from the history of the village (?<village>.+?)(?<story>: .+)$	une scène de l’histoire du village {village:de} {story}
+# --- Names of effects that the code assembles (docs/route-rules.md, « Names of effects »):
+# the fixed names are in Strings.appendix.fr.xml, in the same words. The thing comes with
+# its article, already French. They share the route of the tags after a name, which are
+# the same states between brackets.
+effect-sitting	NameTag	^sitting on (?<what>.+)$	assis sur {what}
+effect-lying	NameTag	^lying on (?<what>.+)$	allongé sur {what}
+effect-enclosed	NameTag	^enclosed in (?<what>.+)$	enfermé dans {what}
+effect-engulfed	NameTag	^engulfed by (?<what>.+)$	englouti par {what}
+effect-piloting	NameTag	^piloting (?<what>.+)$	aux commandes {what:de}
+effect-marked	NameTag	^marked by (?<who>.+)$	marqué par {who}
+effect-stuck-in	NameTag	^stuck in (?<what>.+)$	coincé dans {what}
+effect-stuck	NameTag	^stuck$	coincé
+effect-cleaved	NameTag	^cleaved \((?<n>-\d+) (?<stat>AV)\)$	armure fendue ({n} {stat:effect-stat})
+effect-cleaved-mind	NameTag	^psionically cleaved \((?<n>-\d+) MA\)$	armure mentale fendue ({n} AM)
+effect-time-dilated	NameTag	^time-dilated \((?<n>-?\d+) Quickness\)$	dilatation temporelle ({n} Rapidité)
+# Nosebleed glues "nose" to the name of what the creature loses, which Liquids.fr.xml gives.
+effect-nose	NameTag	^nose(?<loss>\S+)$	{loss:nose-loss}
+effect-hemorrhage	NameTag	^hemorrhaging$	hémorragie
+# --- Seen half English in game on 2026-12-24
+missile-hit-something	MessageLog	^You hit something (?<where>.+)!$	Vous touchez quelque chose {where} !
+terror-player	MessageLog	^You are overwhelmed with terror!$	La terreur vous submerge !
+terror	MessageLog	^(?<who>.+) (?:is|are) overwhelmed with terror!$	{who} cède à la terreur !
+thing-destroyed	MessageLog	^(?<what>.+) (?:is|are) destroyed!$	{what} n’existe plus !
+genome-excited-buy	Popup	^Your genome enters an excited state! Would you like to spend (?<n>.+) mutation points to buy (?:an? |une )?mutation before rapidly mutating\?$	Votre génome entre dans un état d’excitation ! Voulez-vous dépenser {n} points de mutation pour acheter une mutation avant de muter rapidement ?
+genome-excited	Popup	^Your genome enters an excited state!$	Votre génome entre dans un état d’excitation !
+mutation-gained	Popup	^You gain (?<mutation>[^0-9].*)!$	Vous obtenez {mutation} !

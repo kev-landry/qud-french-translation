@@ -67,7 +67,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(Grammar), "GetProsaicZoneName", new[] { typeof(Zone) });
+            MethodInfo method = FrenchRoutes.Method(typeof(Grammar), "GetProsaicZoneName", new[] { typeof(Zone) });
             if (method != null) yield return method;
         }
 
@@ -98,7 +98,7 @@ namespace LanguagesOfQudFrench
         {
             foreach (string name in Names)
             {
-                MethodInfo method = AccessTools.Method(typeof(Grammar), name, new[] { typeof(string) });
+                MethodInfo method = FrenchRoutes.Method(typeof(Grammar), name, new[] { typeof(string) });
                 if (method != null) yield return method;
             }
         }
@@ -137,7 +137,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(Grammar), "ConvertAtoAn", new[] { typeof(string) });
+            MethodInfo method = FrenchRoutes.Method(typeof(Grammar), "ConvertAtoAn", new[] { typeof(string) });
             if (method != null) yield return method;
         }
 
@@ -165,7 +165,7 @@ namespace LanguagesOfQudFrench
     {
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            MethodInfo method = AccessTools.Method(typeof(Grammar), "GetRandomMeaningfulWord", new[] { typeof(string) });
+            MethodInfo method = FrenchRoutes.Method(typeof(Grammar), "GetRandomMeaningfulWord", new[] { typeof(string) });
             if (method != null) yield return method;
         }
 

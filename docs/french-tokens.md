@@ -494,7 +494,7 @@ What the French tokens do not handle yet, so that a translator knows when to
 write around them:
 
 - Present tense only (see *Limits* under *Verbs*).
-- 110 values of the tables hold a bare possessive without a form, which gives the
+- 21 values of the tables hold a bare possessive without a form, which gives the
   possessor's own word (*sa* for a female possessor, whatever the noun);
   `translations/todo/possessives.jsonl` lists them.
 - A creature's name does not agree with its sex: a female hunter is still
