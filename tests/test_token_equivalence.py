@@ -193,6 +193,41 @@ class TokenEquivalenceTest(unittest.TestCase):
         self.assertEqual(([token], []), token_difference([token, token], [], RULES, [token]))
         self.assertEqual((["=subject.name="], []), token_difference(["=subject.name="], [], RULES, ["=subject.name="]))
 
+    def test_the_thing_of_a_possessor_may_be_translated(self):
+        self.same("=subject.Poss:grotesque protuberance=", "=subject.Poss:protubérance grotesque=")
+        self.different("=subject.Poss:grotesque protuberance=", "=subject.Poss=")
+        self.different("=subject.Poss:grotesque protuberance=", "=object.Poss:protubérance grotesque=")
+        # The thing that the game gives by name stays as it is.
+        self.same("=subject.poss#back=", "=subject.poss#back=")
+        self.different("=subject.poss#back=", "=subject.poss#head=")
+
+    def test_an_article_may_move_to_the_word_that_comes_first(self):
+        adjective, weapon = "=itemAdjective=", "=spice:items.weapons.!random="
+        with_article = lambda token: token[:-1] + "|article="
+        self.assertEqual(([], []), self.difference([with_article(adjective), weapon], [with_article(weapon), adjective]))
+        # Followed by another post-processor, it moves alone.
+        self.assertEqual(([], []), self.difference(["=a|article|de=", "=b="], ["=a|de=", "=b|article="]))
+        # It may not be dropped, added, or given to a token that the source does not have.
+        self.assertEqual(([with_article(adjective)], [adjective]),
+                         self.difference([with_article(adjective), weapon], [adjective, weapon]))
+        self.assertEqual(([weapon], [with_article(weapon)]),
+                         self.difference([adjective, weapon], [adjective, with_article(weapon)]))
+        self.assertEqual(([with_article(adjective), weapon], [adjective, "=other|article="]),
+                         self.difference([with_article(adjective), weapon], [adjective, "=other|article="]))
+        # One move counts once.
+        self.assertEqual(([with_article(adjective)], [adjective]),
+                         self.difference([with_article(adjective), with_article(adjective), weapon],
+                                         [with_article(weapon), adjective, adjective]))
+
+    def test_a_list_of_words_may_give_way_to_the_one_that_agrees(self):
+        masculine = "=spice.commonPhrases.adventurer.!random="
+        agreed = "=spice.commonPhrases.greetingFriend.!random="
+        self.assertEqual(([], []), self.difference([masculine], [agreed]))
+        self.assertEqual(([agreed], [masculine]), self.difference([agreed], [masculine]))
+        self.assertEqual(([], [agreed]), self.difference([masculine], [agreed, agreed]))
+        self.assertEqual((["=spice.commonPhrases.listen.!random="], [agreed]),
+                         self.difference(["=spice.commonPhrases.listen.!random="], [agreed]))
+
     def test_the_word_for_friend_may_be_added(self):
         self.assertEqual(([], []), self.difference([], ["=player.formalAddressTerm="]))
 

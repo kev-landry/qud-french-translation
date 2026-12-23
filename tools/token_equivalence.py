@@ -42,6 +42,7 @@ def load_rules(path=RULES_FILE):
         "french_only": [key.split(".") for key in data["french_only"]],
         "optional_second": [key.split(".") for key in data["optional_second"]],
         "free_postprocessors": {"|" + key for key in data["free_postprocessors"]},
+        "movable_postprocessors": ["|" + key for key in data["movable_postprocessors"]],
         "addable": [key.split(".") for key in data["addable"]],
         "droppable": [key.split(".") for key in data["droppable"]],
         "droppable_in_gestures": [key.split(".") for key in data["droppable_in_gestures"]],
@@ -51,7 +52,9 @@ def load_rules(path=RULES_FILE):
 
 
 def _subject_pattern(source):
-    """A substitution source as a pattern whose group is the subject {x}."""
+    """A substitution source as a pattern whose group is the subject {x}, empty when it names none."""
+    if "{x}" not in source:
+        return re.compile(re.escape(source) + "()")
     before, after = source.split("{x}")
     return re.compile(re.escape(before) + r"([\w.@$]+)" + re.escape(after))
 
@@ -170,6 +173,20 @@ def token_difference(source, target, rules, gestures=(), possessors=(), question
             if carried is not None:
                 extra[carried] -= 1
                 missing[carried[:-len(tail) - 1] + "="] -= 1
+    # |article goes with the word that French writes first: one token of the source
+    # loses it and another takes it, and nothing else of the two tokens changes.
+    for segment in rules["movable_postprocessors"]:
+        while True:
+            lost = next((token for token in missing.elements()
+                         if extra[_without_segment(token, segment)] > 0), None)
+            taken = next((token for token in extra.elements()
+                          if missing[_without_segment(token, segment)] > 0), None)
+            if lost is None or taken is None:
+                break
+            missing[lost] -= 1
+            extra[_without_segment(lost, segment)] -= 1
+            extra[taken] -= 1
+            missing[_without_segment(taken, segment)] -= 1
     for token in list(missing.elements()):
         for pattern, french in rules["substitutions"]:
             match = pattern.fullmatch(token)
@@ -182,6 +199,16 @@ def token_difference(source, target, rules, gestures=(), possessors=(), question
     lost = [token for token in missing.elements() if not _is_listed(token, rules["droppable"])]
     kept = [token for token in extra.elements() if not _is_listed(token, rules["addable"])]
     return sorted(lost), sorted(kept)
+
+
+def _without_segment(token, segment):
+    """The token without one of its segments ("|article"), or None if it does not have it."""
+    parts = _split(token)
+    if not parts or segment not in parts[1]:
+        return None
+    segments = list(parts[1])
+    segments.remove(segment)
+    return "=" + parts[0] + "".join(segments) + "="
 
 
 def _subject(token):

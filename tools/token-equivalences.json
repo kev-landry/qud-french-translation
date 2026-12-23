@@ -5,7 +5,8 @@
     "",
     "free_parameters: tokens whose parameters are words to translate: a verb phrase",
     "(=subject.Does:vous manquer= for =subject.Does:miss=), a noun to put in the plural",
-    "(=n.pluralize:point=), or text that the game only selects (=faction.ifPlural:sont:est=).",
+    "(=n.pluralize:point=), text that the game only selects (=faction.ifPlural:sont:est=), or",
+    "the thing that a possessor owns (=subject.Poss:protubérance grotesque=).",
     "Their parameters may differ from the source, except the",
     "flags and the numbers, which must stay as they are. The number of parameters must not change.",
     "",
@@ -14,6 +15,11 @@
     "",
     "free_postprocessors: post-processors whose parameter is a word to translate",
     "(|when.confused:polype de corail).",
+    "",
+    "movable_postprocessors: post-processors that go with the first word of a group, which",
+    "is not the same word in French. One token of the source loses it and another takes it:",
+    "=weapon|article= =adjective= (une épée polaire) for =adjective|article= =weapon=",
+    "(a polar sword). It may not be dropped, nor added.",
     "",
     "possessive_forms: bare possessive tokens may take one form parameter that the",
     "source does not have (=subject.its:f= for =subject.its=), or the body part that",
@@ -56,7 +62,9 @@
     "its noun, which then agrees: =amount.things:dégât= for =amount= damage. A name takes",
     "the article that English leaves out: =faction.the.name|de= for =faction.name= chapter.",
     "A thing is named again after \"dans\", which takes no pronoun: dans =pool.the.name=",
-    "for enter =pool.them=.",
+    "for enter =pool.them=. A list of words that has only masculine forms gives way to the",
+    "list that agrees with the player: =spice.commonPhrases.greetingFriend.!random= for",
+    "=spice.commonPhrases.adventurer.!random=.",
     "",
     "A key matches the end of the token name, with or without a capital initial:",
     "\"does\" matches =subject.Does:...= and =does:...=, \"it.does\" matches",
@@ -71,10 +79,11 @@
     "isPlural", "ifPlural", "ifStack", "ifPluralOrStack", "ifplayerplural",
     "ispluralifknown", "isPluralIfKnown", "ismassorplural", "isMassOrPlural",
     "ismassorpluralifknown", "isMassOrPluralIfKnown", "if", "ternary",
-    "sign", "threshold", "nounIfBareIndicative"
+    "sign", "threshold", "nounIfBareIndicative", "poss"
   ],
   "optional_second": ["pluralize", "plural", "things"],
   "free_postprocessors": ["when.confused"],
+  "movable_postprocessors": ["article"],
   "flags": [
     "afterpronoun", "adverb", "avoidPronoun",
     "withTitles", "long", "single", "asIfKnown", "notAsPossessed",
@@ -107,6 +116,7 @@
     ["={x}.a.number=", "={x}.things:*="],
     ["={x}=", "={x}.things:*="],
     ["={x}.name=", "={x}.the.name="],
-    ["={x}.them=", "={x}.the.name="]
+    ["={x}.them=", "={x}.the.name="],
+    ["=spice.commonPhrases.adventurer.!random=", "=spice.commonPhrases.greetingFriend.!random="]
   ]
 }
