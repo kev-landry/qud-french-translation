@@ -62,7 +62,7 @@ dossier `Mods` : `tools/dev.sh install` y place seulement les fichiers du mod.
 `tools/dev.sh find` cherche vos mots dans le français, dans l’anglais et dans le
 `Context`, sans tenir compte des majuscules, des accents, des apostrophes ni des
 couleurs. Dans une phrase, le nom d’une créature ou d’un objet et le verbe qui le
-suit viennent d’un jeton : la commande sait en écarter jusqu’à trois mots au début
+suit viennent d’un token : la commande sait en écarter jusqu’à trois mots au début
 ou à la fin (« the snapjaw rolls on the ground » trouve `… on the ground!`), mais
 elle trouve mieux avec les mots fixes de la phrase. Les résultats exacts viennent en
 premier. Chacun donne le fichier, la ligne, le texte anglais et le texte français :
@@ -85,7 +85,7 @@ languages/lang-fr/Strings.fr.xml  [missing: no French entry]
 
 Collez cette ligne dans le fichier indiqué, avant `</strings>`, et remplacez le
 texte anglais placé entre les deux balises par votre traduction, en gardant ses
-jetons. Un même texte anglais sert souvent à plusieurs endroits du jeu : si la
+tokens. Un même texte anglais sert souvent à plusieurs endroits du jeu : si la
 commande donne plusieurs lignes à ajouter, ajoutez-les toutes, chacune avec son
 `Context`. Si elle ne trouve rien, la phrase est peut-être assemblée par le code du
 jeu : voir les [règles de route](docs/route-rules.md).
@@ -136,30 +136,30 @@ Tout est dans `languages/lang-fr/`.
   autres fichiers, les attributs de texte : `DisplayName`, `Short`, `Description`…
 - **Ne se touche pas** : `ID="…"`, qui est le texte anglais et sert de clé, ainsi que
   `Context`, `Name` et les autres identifiants.
-- **Les jetons**, entre deux signes égal, se recopient tels quels. Vous pouvez les
+- **Les tokens**, entre deux signes égal, se recopient tels quels. Vous pouvez les
   déplacer dans la phrase, pas les traduire ni les supprimer. Seules exceptions :
   le verbe, le mot à accorder et les ajouts `|de`, `|au`, `|le` du
-  [tableau des jetons](#les-jetons).
+  [tableau des tokens](#les-tokens).
 - **Les couleurs** se gardent : dans `{{W|texte}}`, on traduit le texte, pas la
   lettre. Les codes `&amp;C` et `^k` restent tels quels.
 - Dans `Naming.fr.xml`, les fragments `prefix`, `infix` et `postfix` sont des
   syllabes qui composent des noms, pas des mots.
 - `CODE/`, `ROUTES/` et `tools/` ne se modifient pas sans en parler d’abord.
 
-## Les jetons
+## Les tokens
 
-Le jeu remplace un jeton par un nom, un verbe ou un nombre au moment d’afficher la
+Le jeu remplace un token par un nom, un verbe ou un nombre au moment d’afficher la
 phrase. En français, c’est lui qui choisit l’article, la contraction, la
-conjugaison et l’accord : écrivez le jeton, pas le résultat.
+conjugaison et l’accord : écrivez le token, pas le résultat.
 
 Dans ce tableau, « fouilleur » est un nom masculin, « hache » un nom féminin à
 « h » aspiré, « automate » un nom qui s’élide, « fouilleurs » un pluriel, « Mehmet »
 et « Iseppa » des noms propres, « joueur » la personne qui joue. Chaque résultat est
-calculé par les tests du projet avec les fonctions de grammaire du mod ; le jeton
+calculé par les tests du projet avec les fonctions de grammaire du mod ; le token
 lui-même ne s’exécute qu’en jeu.
 
 <!-- token-examples:start -->
-| Besoin | Jeton | Résultat |
+| Besoin | Token | Résultat |
 |---|---|---|
 | Nom avec « le, la, l’, les » | `=subject.the.name=` | fouilleur → le fouilleur ; hache → la hache à main ; automate → l’automate ; fouilleurs → les fouilleurs ; Mehmet → Mehmet |
 |  | `=subject.The.name=` | hache → La hache à main |
@@ -198,11 +198,11 @@ lui-même ne s’exécute qu’en jeu.
 |  | `=subject.The.name's:blessures=` | joueur → Vos blessures |
 |  | `=subject.the.name's:withTitles:défense mentale=` | Iseppa → la défense mentale d’Iseppa |
 |  | `=subject.the.name's:cendre étouffante:W=` | hache → la {{W|cendre étouffante}} de la hache à main |
-| Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur | `=part.ordinalName\|of#possessor=` | « bras gauche » + fouilleur → le bras gauche du fouilleur ; « bras gauche » + joueur → votre bras gauche |
+| Chose écrite par un autre token, qui appartient à un être nommé ou au joueur | `=part.ordinalName\|of#possessor=` | « bras gauche » + fouilleur → le bras gauche du fouilleur ; « bras gauche » + joueur → votre bras gauche |
 |  | `=part.ordinalName\|Of#possessor=` | « mains » + Iseppa → Les mains d’Iseppa ; « mains » + joueur → Vos mains |
 |  | `=weapon.the.name\|of#possessor=` | « la hache à main » + fouilleurs → la hache à main des fouilleurs ; « la hache à main » + joueur → votre hache à main ; « l’épée » + joueur → votre épée ; « les gants » + Mehmet → les gants de Mehmet |
 | Possesseur après un nom, dans un texte toujours à la troisième personne | `=subject.t's\|de=` | Mehmet → de Mehmet ; fouilleur → du fouilleur |
-| Possessif accordé avec un objet du jeton | `=subject.its.item#item=` | fouilleur + dague → sa dague ; fouilleur + épée → son épée ; fouilleur + gants → ses gants ; fouilleurs + dague → leur dague ; joueur + gants → vos gants |
+| Possessif accordé avec un objet du token | `=subject.its.item#item=` | fouilleur + dague → sa dague ; fouilleur + épée → son épée ; fouilleur + gants → ses gants ; fouilleurs + dague → leur dague ; joueur + gants → vos gants |
 | Possessif devant un nom masculin, ou féminin commençant par une voyelle | `=subject.its:m=` | fouilleur → son ; fouilleurs → leur ; joueur → votre |
 | Possessif devant un nom féminin | `=subject.its:f=` | fouilleur → sa ; fouilleurs → leur |
 | Possessif devant un nom pluriel | `=subject.its:pl=` | fouilleur → ses ; fouilleurs → leurs ; joueur → vos |
@@ -218,31 +218,31 @@ lui-même ne s’exécute qu’en jeu.
 - Le mot avant le point (`subject`, `object`, `n`…) désigne ce dont on parle ; il
   vient du texte anglais et ne change pas.
 - Pour un nom, un sujet suivi de son verbe ou un possessif, une majuscule au nom
-  du jeton en met une au résultat : `=subject.The.name=`, `=subject.Does:glisser=`.
-  Les autres jetons n’ont pas de forme à majuscule.
-- Le verbe d’un jeton s’écrit à l’infinitif, en français. Les verbes réguliers
+  du token en met une au résultat : `=subject.The.name=`, `=subject.Does:glisser=`.
+  Les autres tokens n’ont pas de forme à majuscule.
+- Le verbe d’un token s’écrit à l’infinitif, en français. Les verbes réguliers
   (en -er, en -ir comme « finir », en -dre comme « attendre ») sont conjugués sans
   rien ajouter ; un verbe irrégulier s’ajoute dans
   `languages/lang-fr/GRAMMAR/verbs.tsv` s’il n’y est pas, ni lui ni sa terminaison
   (« venir » couvre « devenir »). `tools/dev.sh check` échoue pour un verbe qu’il ne
   sait pas conjuguer du tout ; il ne voit pas un verbe irrégulier en -ir conjugué à
   tort comme « finir ».
-- Le résultat d’un jeton ne se voit qu’en jeu. Hors du jeu, `check` vérifie que les
-  jetons sont ceux de l’anglais ; le tableau ci-dessus montre ce que chaque forme
+- Le résultat d’un token ne se voit qu’en jeu. Hors du jeu, `check` vérifie que les
+  tokens sont ceux de l’anglais ; le tableau ci-dessus montre ce que chaque forme
   donne.
-- Un seul ajout `|de` ou `|au` par jeton. N’ajoutez pas `|le` au nom d’un objet, qui
+- Un seul ajout `|de` ou `|au` par token. N’ajoutez pas `|le` au nom d’un objet, qui
   a déjà son article.
 - Un possessif seul ne connaît pas le nom qui le suit : dites-le-lui avec `:m`,
   `:f` ou `:pl`, comme dans `=subject.its:f=` suivi de « main ».
 - « The snapjaw's head » se dit « la tête du claquemâchoire », et « votre tête »
-  pour le joueur : donnez la chose possédée au jeton du possesseur
-  (`=subject.the.name's:tête=`). Quand un autre jeton écrit la chose (une partie du
-  corps, une arme), c’est lui qui prend le possesseur, et le jeton possessif de
+  pour le joueur : donnez la chose possédée au token du possesseur
+  (`=subject.the.name's:tête=`). Quand un autre token écrit la chose (une partie du
+  corps, une arme), c’est lui qui prend le possesseur, et le token possessif de
   l’anglais disparaît : `=part.ordinalName|of#possessor=`, où « possessor » est le nom
-  du possesseur dans la phrase (subject, object…). N’écrivez jamais un jeton en `'s`
+  du possesseur dans la phrase (subject, object…). N’écrivez jamais un token en `'s`
   suivi d’un nom.
 
-La [référence des jetons français](docs/french-tokens.md) décrit les cas plus rares.
+La [référence des tokens français](docs/french-tokens.md) décrit les cas plus rares.
 
 ## Le style
 
@@ -258,10 +258,10 @@ La [référence des jetons français](docs/french-tokens.md) décrit les cas plu
   de choisir « tu » pour un personnage, lisez toutes ses répliques.
 - *Live and drink*, le salut de Qud, se dit « Que l’eau vous garde. », ou « Que l’eau
   te garde. » si le personnage tutoie.
-- *Friend*, quand on s’adresse à la personne qui joue, vient d’un jeton qui s’accorde
+- *Friend*, quand on s’adresse à la personne qui joue, vient d’un token qui s’accorde
   avec elle : « l’ami » ou « l’amie » dans un salut ou un adieu, « ami » ou « amie » au
   milieu d’une phrase. Il est décrit dans la
-  [référence des jetons](docs/french-tokens.md#words-that-name-or-address-a-person).
+  [référence des tokens](docs/french-tokens.md#words-that-name-or-address-a-person).
 - Une personne dite *they* ou *ey* est « iel », puis « ellui » et « ellui-même ».
 - Un nom de capacité, un bouton ou un titre prend une majuscule au premier mot
   seulement : « Marquer la cible », pas « Marquer La Cible ».
@@ -303,10 +303,10 @@ La [référence des jetons français](docs/french-tokens.md) décrit les cas plu
 
 - L’apostrophe est l’apostrophe typographique `’`, dans tout texte affiché :
   « l’eau », « d’Ezra », « aujourd’hui ». L’apostrophe droite `'` ne reste que là où
-  on ne traduit pas : les `ID`, les jetons, les identifiants.
+  on ne traduit pas : les `ID`, les tokens, les identifiants.
 - Une espace simple avant `?`, `!`, `:` et `;` ; aucune avant la virgule et le point.
 - `tools/dev.sh typography --fix` applique ces deux règles à votre place, sans
-  toucher aux `ID`, aux jetons ni aux couleurs. Seule exception : dans un jeton qui
+  toucher aux `ID`, aux tokens ni aux couleurs. Seule exception : dans un token qui
   choisit entre deux textes (`=subject.ifPlural:ils n’ont rien:il n’a rien=`), ces
   textes sont affichés tels quels, et leur apostrophe est corrigée aussi.
 - Un mot que le joueur doit taper pour confirmer (quitter, abandonner, ouvrir
@@ -354,8 +354,8 @@ la liste par code détaille juste au-dessus.
 
 | Code | Ce que le contrôle a trouvé | Que faire |
 |---|---|---|
-| `T1` | Les jetons du français ne sont pas ceux de l’anglais | Recopiez les jetons de l’`ID` ; les seules différences admises sont dans [What the checks accept](docs/french-tokens.md#what-the-checks-accept) |
-| `T2` | Le texte entre deux jetons collés a changé | Laissez les deux jetons collés, comme dans l’`ID` |
+| `T1` | Les tokens du français ne sont pas ceux de l’anglais | Recopiez les tokens de l’`ID` ; les seules différences admises sont dans [What the checks accept](docs/french-tokens.md#what-the-checks-accept) |
+| `T2` | Le texte entre deux tokens collés a changé | Laissez les deux tokens collés, comme dans l’`ID` |
 | `B1` | `true` ou `false` a été traduit | Remettez la valeur anglaise |
 | `K1`, `E1` | Un identifiant ou une valeur technique a été modifié | Remettez la valeur anglaise |
 | `M1` | Une couleur `{{…}}` n’est pas refermée | Comptez les `{{` et les `}}` |
@@ -376,8 +376,8 @@ employé dans un autre sens. L’exception s’écrit alors avec sa raison, dans
 pour un terme, jamais dans `tools/check-baseline.jsonl`.
 
 `check` lance aussi les tests du projet. Ceux de la typographie rejouent la
-correction sur les tables et vérifient qu’elle ne modifie ni un `ID`, ni un jeton
-tel que le jeu le lit, ni une couleur ; ceux des jetons calculent chaque résultat
+correction sur les tables et vérifient qu’elle ne modifie ni un `ID`, ni un token
+tel que le jeu le lit, ni une couleur ; ceux des tokens calculent chaque résultat
 du tableau ci-dessus.
 
 ## Signaler un problème
@@ -394,7 +394,7 @@ et une capture d’écran.
   `tools/dev.sh debug on` ; `tools/dev.sh gender-misses`, les noms dont le genre n’est
   déclaré nulle part ; `tools/dev.sh routes`, les phrases assemblées par le code du
   jeu ; `tools/dev.sh log`, ce que le jeu a écrit à propos du mod.
-- [Jetons français](docs/french-tokens.md), [noms d’objets](docs/object-names.md),
+- [Tokens français](docs/french-tokens.md), [noms d’objets](docs/object-names.md),
   [règles de route](docs/route-rules.md), [empaquetage](docs/releasing.md),
   [mise à jour du jeu](docs/updating-to-a-new-game-version.md).
 - Après une modification de `CODE/`, `tools/dev.sh smoke` compile le code avec les

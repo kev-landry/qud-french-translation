@@ -100,9 +100,9 @@ Rien n'est accepté sans relecture.
 
 - ne pas modifier les clés techniques comme `ID`, `Name`, `Context` ou `Load="Merge"` ;
 - traduire uniquement les contenus et attributs visibles, depuis l’anglais et selon le sens ;
-- conserver les jetons tels que `=currentLanguage=` et `=commandKey:CmdUse=`, les couleurs
+- conserver les tokens tels que `=currentLanguage=` et `=commandKey:CmdUse=`, les couleurs
   `{{W|...}}`, les `[[...]]` et les entités XML ; seuls le verbe et le mot à accorder d’un
-  jeton se traduisent ;
+  token se traduisent ;
 - conserver `Lang="fr"` et `Encoding="utf-8"` à la racine des tables ;
 - ne pas traduire les syllabes `prefix`, `infix` et `postfix` de `Naming`, qui servent
   à fabriquer les noms propres procéduraux ;
@@ -111,7 +111,7 @@ Rien n'est accepté sans relecture.
   `? ! : ;` (`tools/dev.sh typography --fix` le fait pour vous) ;
 - respecter la terminologie de [`translations/glossary.json`](translations/glossary.json).
 
-Détails, tableau des jetons et exemples dans [CONTRIBUTING.md](CONTRIBUTING.md).
+Détails, tableau des tokens et exemples dans [CONTRIBUTING.md](CONTRIBUTING.md).
 
 </details>
 
@@ -142,7 +142,7 @@ Le [mod d’origine](https://github.com/YiffyC/CoQ-fr) reposait sur une premièr
 automatique, un glossaire et des corrections ciblées. Dans ce fork, l’IA reprend les textes
 depuis l’anglais, un personnage ou un écran à la fois : lire le contexte dans le jeu, fixer
 la voix et les termes, écrire, puis lancer les vérifications automatiques. Elles portent
-sur les jetons, les couleurs, la typographie et le glossaire, pas sur le sens : la relecture
+sur les tokens, les couleurs, la typographie et le glossaire, pas sur le sens : la relecture
 en jeu reste nécessaire.
 
 - [`TRANSLATION_STATUS.md`](TRANSLATION_STATUS.md) : état de la traduction, avec ce qui manque
@@ -211,7 +211,7 @@ languages/
     Strings.fr.xml
     Strings.Conversations.fr.xml
     …
-docs/                guides : jetons, noms, règles de route, publication, mise à jour
+docs/                guides : tokens, noms, règles de route, publication, mise à jour
 tests/               tests de la grammaire, des règles et des outils
 tools/
   dev.sh             toutes les commandes : tools/dev.sh help

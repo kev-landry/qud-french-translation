@@ -45,7 +45,7 @@ def table(rows):
     grouped = {}
     for need, token, subject, argument, expected in rows:
         grouped.setdefault((need, token), []).append(f"{_given(subject, argument)} → {expected}")
-    lines = ["| Besoin | Jeton | Résultat |", "|---|---|---|"]
+    lines = ["| Besoin | Token | Résultat |", "|---|---|---|"]
     previous = None
     for (need, token), results in grouped.items():
         # GitHub needs \| inside a table, even in code.

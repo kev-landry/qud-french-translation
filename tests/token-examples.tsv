@@ -91,21 +91,21 @@ Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	
 Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.The.name's:blessures=	joueur		Vos blessures
 Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.the.name's:withTitles:défense mentale=	Iseppa		la défense mentale d’Iseppa
 Chose qui appartient à un être nommé ou au joueur (« the snapjaw's head »)	=subject.the.name's:cendre étouffante:W=	hache		la {{W|cendre étouffante}} de la hache à main
-Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=part.ordinalName|of#possessor=	"bras gauche"	fouilleur	le bras gauche du fouilleur
-Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=part.ordinalName|of#possessor=	"bras gauche"	joueur	votre bras gauche
-Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=part.ordinalName|Of#possessor=	"mains"	Iseppa	Les mains d’Iseppa
-Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=part.ordinalName|Of#possessor=	"mains"	joueur	Vos mains
-Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"la hache à main"	fouilleurs	la hache à main des fouilleurs
-Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"la hache à main"	joueur	votre hache à main
-Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"l’épée"	joueur	votre épée
-Chose écrite par un autre jeton, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"les gants"	Mehmet	les gants de Mehmet
+Chose écrite par un autre token, qui appartient à un être nommé ou au joueur	=part.ordinalName|of#possessor=	"bras gauche"	fouilleur	le bras gauche du fouilleur
+Chose écrite par un autre token, qui appartient à un être nommé ou au joueur	=part.ordinalName|of#possessor=	"bras gauche"	joueur	votre bras gauche
+Chose écrite par un autre token, qui appartient à un être nommé ou au joueur	=part.ordinalName|Of#possessor=	"mains"	Iseppa	Les mains d’Iseppa
+Chose écrite par un autre token, qui appartient à un être nommé ou au joueur	=part.ordinalName|Of#possessor=	"mains"	joueur	Vos mains
+Chose écrite par un autre token, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"la hache à main"	fouilleurs	la hache à main des fouilleurs
+Chose écrite par un autre token, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"la hache à main"	joueur	votre hache à main
+Chose écrite par un autre token, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"l’épée"	joueur	votre épée
+Chose écrite par un autre token, qui appartient à un être nommé ou au joueur	=weapon.the.name|of#possessor=	"les gants"	Mehmet	les gants de Mehmet
 Possesseur après un nom, dans un texte toujours à la troisième personne	=subject.t's|de=	Mehmet		de Mehmet
 Possesseur après un nom, dans un texte toujours à la troisième personne	=subject.t's|de=	fouilleur		du fouilleur
-Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleur	dague	sa dague
-Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleur	épée	son épée
-Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleur	gants	ses gants
-Possessif accordé avec un objet du jeton	=subject.its.item#item=	fouilleurs	dague	leur dague
-Possessif accordé avec un objet du jeton	=subject.its.item#item=	joueur	gants	vos gants
+Possessif accordé avec un objet du token	=subject.its.item#item=	fouilleur	dague	sa dague
+Possessif accordé avec un objet du token	=subject.its.item#item=	fouilleur	épée	son épée
+Possessif accordé avec un objet du token	=subject.its.item#item=	fouilleur	gants	ses gants
+Possessif accordé avec un objet du token	=subject.its.item#item=	fouilleurs	dague	leur dague
+Possessif accordé avec un objet du token	=subject.its.item#item=	joueur	gants	vos gants
 Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.its:m=	fouilleur		son
 Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.its:m=	fouilleurs		leur
 Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.its:m=	joueur		votre

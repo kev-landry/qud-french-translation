@@ -45,14 +45,14 @@ less "$out/dry/merge-report.json"
 - `deleted` : vérifier les suppressions. `tools/table_xml.py` décrit les clés
   des tables. Une suppression structurelle exige une clé non vide et unique
   pour l’élément et chacun de ses ancêtres sous la racine du document.
-- `blocked` : consulter `details.blocked`. Une modification de jetons dans un
+- `blocked` : consulter `details.blocked`. Une modification de tokens dans un
   paragraphe mêlant texte et balises nécessite une intervention manuelle sur
   une copie des tables. Relancer ensuite la fusion avec cette copie dans `--fr`.
   Le programme écrit le rapport et suspend la génération des XML en cas de blocage.
 
-### Définir les reports de jetons
+### Définir les reports de tokens
 
-Pour remplacer un fragment français par des jetons, créez un fichier JSON.
+Pour remplacer un fragment français par des tokens, créez un fichier JSON.
 Chaque clé désigne un contexte. `old` cible l’ID anglais exact et `replace`
 associe chaque fragment français à sa nouvelle forme :
 
@@ -68,7 +68,7 @@ Pour une règle commune au contexte, utilisez directement un objet de
 remplacements, par exemple `{"Calendar": {"premier": "=day="}}`. La règle
 s’applique si tous les fragments figurent dans la valeur. Les autres chaînes
 utilisent l’appariement automatique. Définissez `rules=(--rules chemin/vers/regles.json)`
-et relancez la commande de l’étape 2. Vérifiez que les jetons obtenus
+et relancez la commande de l’étape 2. Vérifiez que les tokens obtenus
 correspondent à ceux du nouvel ID.
 
 ## 3. Vérifier la stabilité et appliquer
@@ -109,7 +109,7 @@ les relectures non traitées des versions précédentes et dédoublonnez par
 | `review.jsonl` | Ancien et nouvel anglais à comparer avec la traduction, balises comprises. |
 | `moved.jsonl` | Changements de contexte avec la valeur française transférée. |
 | `deleted.jsonl` | Archive des chaînes retirées : fichier, contexte, ID et valeur française. |
-| `tokens.jsonl` | Journal des reports appliqués, avec jetons avant et après. |
+| `tokens.jsonl` | Journal des reports appliqués, avec tokens avant et après. |
 | `new-strings.jsonl` | Paires contexte + ID sans correspondance exacte. `previous` propose d’anciennes traductions du même ID dans d’autres contextes. |
 | `new-fields.jsonl` | Nouveaux champs des autres tables. `▶` est le repère de l’export, à retirer lors de la traduction. |
 | `ambiguous.jsonl` | Clés conservées avec leurs candidats, à départager manuellement. |
