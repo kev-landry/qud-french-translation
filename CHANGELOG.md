@@ -23,7 +23,7 @@
   tête » for the player. The thing possessed is given to the token
   (`=subject.the.name's:tête=`), or takes its possessor (`=part.ordinalName|of#object=`).
 - Translate damage messages, causes of death, the properties given by items and
-  meals, and 415 kinds of sentences written in the game's code, among them trade,
+  meals, and 467 kinds of sentences written in the game's code, among them trade,
   the water ritual, interrupted actions, abilities, the player's chronicle, what killed
   the player and the blows that armor stops.
 - Translate the sentences that the game writes with its own possessive (« Le nez du
@@ -77,6 +77,28 @@
   shrine shows, why its warden is a friend and the dish its mayor teaches. Say how an
   object regains its charge. Title the window of a container « Ouverture » again, and
   give an object brought to life the pronouns of a creature.
+- Fix five places where the game compares a French text with an English word, so that the
+  rule behind it works in French: Va’am's lens shortens the cooldown of its two abilities,
+  the di-thermo beam changes its name when it is flipped, the character sheet shows the
+  armour, dodge, mental armour and move speed that count in combat, a schemasoft teaches
+  the modifications of its class, and the bits keep their letters for colour-blind players.
+- Show the names of effects from the tables wherever the game displays them, those that
+  the code still writes itself included (« confused », « prone », « terrified »), the names
+  that it assembles (« sitting on » and a chair) and the states that effects describe.
+- Write in French the popup of a meal, the part that a chimera grows, the shock of a
+  defibrillator, the ribbon of electricity of a charge-sapping weapon, what a shot did
+  instead of damage, what gigantism and a disarmed mine add to a description, the names and
+  rules of skillsofts, schemasofts and stasis implants, the books, tattoos and tombs of the
+  last village, where a liquid is collected from, the range of Sunder Mind, the tether of an
+  onboard recoiler and the mark of an unabridged book.
+- Rewrite from the English the texts of the mutations, of the creature-only mutations and of
+  the skills, the options screen, the effect details, the meal messages, the rules of
+  implants and items, the unidentified artifacts and what the creatures say or do. Repair
+  36 of the 41 known defects, and add *Spindle* to the glossary.
+- Compare the names of objects with the English one by one: correct 186 names of creatures,
+  natural weapons and items (« sabot » for *hoof*, « coup de bec » for *peck*, one form for
+  golems) and 77 names of furniture, walls, hidden objects and terrain. Stairs are plural,
+  as the game counts them. Translate the last English labels of the interface.
 
 ## 0.8.0
 

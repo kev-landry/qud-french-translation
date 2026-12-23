@@ -111,6 +111,7 @@ Tout est dans `languages/lang-fr/`.
 | Contenu en jeu | Fichier |
 |---|---|
 | Interface, messages de combat et du journal | `Strings.fr.xml`, `Strings.Extend.fr.xml` |
+| Textes que le jeu n’exporte pas encore : noms d’une centaine d’effets (« confus », « à terre »), atouts des génotypes et des castes | `Strings.appendix.fr.xml` |
 | Dialogues des personnages | `Strings.Conversations.fr.xml` |
 | Livres | `Books.fr.xml` |
 | Créatures | `Creatures.fr.xml` |
@@ -122,6 +123,7 @@ Tout est dans `languages/lang-fr/`.
 | Propriétés données par les objets et les repas | `PropertyDescriptions.fr.xml` |
 | Chroniques des sultans | `HistorySpice.jsonc` |
 | Factions | `Factions.fr.xml` |
+| Phrases que le code du jeu assemble (« Le fouilleur is stunned! ») | `ROUTES/rules.tsv`, `ROUTES/maps.tsv` : voir [les règles de route](docs/route-rules.md) |
 | Genre des noms, élisions (« le hibou », « l’homme ») | `GRAMMAR/genders.tsv`, `GRAMMAR/elision.tsv` |
 | Conjugaison, pluriels, féminins irréguliers | `GRAMMAR/verbs.tsv`, `GRAMMAR/english-verbs.tsv`, `GRAMMAR/plurals.tsv`, `GRAMMAR/adjectives.tsv` |
 | Adjectifs placés avant le nom ; mots que le jeu ajoute aux noms en anglais | `GRAMMAR/adjectives-before-noun.tsv`, `GRAMMAR/english-name-parts.tsv` |

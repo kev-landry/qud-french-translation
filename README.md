@@ -44,20 +44,21 @@ procéduraux.
 
 ## ✨ Ce qui est traduit
 
-Presque tous les textes du jeu ont une version française, mais pas de la même qualité :
-une partie est réécrite depuis l’anglais, le reste est encore une première traduction
-automatique. Peu de ces textes ont été relus en jeu.
+Tous les textes que le jeu exporte ont une version française. La plupart sont réécrits
+depuis l’anglais ou ont été comparés à lui ; le reste est une première traduction
+automatique, relue et gardée. Peu de ces textes ont été relus en jeu : c’est ce qui manque
+le plus.
 
 | | Contenu | État |
 |---|---|---|
 | 💬 **Dialogues** | 208 conversations, plus de 4 500 répliques | ✅ Réécrits, une voix par personnage |
-| 🐾 **Créatures** | Noms et descriptions, chérubins compris | ✅ Descriptions réécrites, noms corrigés |
+| 🐾 **Créatures** | Noms et descriptions, chérubins compris | ✅ Descriptions réécrites ; noms des créatures et de leurs armes naturelles comparés à l’anglais un par un |
 | 📜 **Chroniques** | 5 773 fragments : sultans, villages, quêtes, cuisine (`HistorySpice`) | ✅ Sultans, villages, quêtes de village, noms de plats et listes de mots réécrits |
-| ⚔️ **Phrases écrites dans le code** | 415 règles : combat, morts, commerce, rituel de l’eau, capacités, journal, mutations, descriptions d’objets, fresques des exploits du joueur… | 🟡 Une partie ; d’autres mêlent encore français et anglais |
+| ⚔️ **Phrases écrites dans le code** | 467 règles : combat, morts, commerce, rituel de l’eau, capacités, journal, mutations, descriptions d’objets, fresques des exploits du joueur… | 🟡 Une partie ; d’autres mêlent encore français et anglais, et 440 règles n’ont pas encore été vues en jeu |
 | 🩸 **Dégâts et propriétés** | Dégâts et causes de mort, propriétés des objets et des repas | ✅ Traduits, avec les accords |
-| 🖥️ **Interface, compétences, mutations, manuel** | Menus, options, messages, effets, descriptions | 🟡 Chaînes d’interface, compétences et capacités comparées à l’anglais et réécrites ; descriptions des mutations encore automatiques |
+| 🖥️ **Interface, compétences, mutations, manuel** | Menus, options, messages, effets, descriptions | ✅ Chaînes d’interface, options, compétences, capacités et mutations comparées à l’anglais et réécrites ; noms des effets en français |
 | 📖 **Livres et quêtes** | 53 livres du jeu, journal de quêtes | ✅ Livres et quêtes réécrits |
-| 🎒 **Objets, meubles, murs, plats, terrains** | Noms et descriptions, avec quelques créatures cachées | ✅ Descriptions réécrites, environ 450 noms corrigés |
+| 🎒 **Objets, meubles, murs, plats, terrains** | Noms et descriptions, avec quelques créatures cachées | ✅ Descriptions réécrites, environ 550 noms corrigés ; une trentaine de noms au pluriel prennent encore un article faux (« un mains bioniques ») |
 
 Deux choses servent à tous ces textes :
 
@@ -65,7 +66,7 @@ Deux choses servent à tous ces textes :
   ordre des adjectifs sont calculés en français pour les noms que le jeu insère ;
 - 📚 **le [glossaire](translations/glossary.json)** : une seule traduction par terme propre à Qud.
 
-Les chiffres détaillés, et la façon de les obtenir, sont dans
+Les chiffres détaillés, la façon de les obtenir et **ce qui reste à faire** sont dans
 [l’état de la traduction](TRANSLATION_STATUS.md).
 
 ---
