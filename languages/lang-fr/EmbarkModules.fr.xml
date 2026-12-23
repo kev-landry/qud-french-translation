@@ -18,7 +18,7 @@
       </mode>
       <mode ID="Roleplay" Title="Jeu de rôle">
         <description>
-          Points de contrôle dans les colonies.
+          Points de contrôle dans les communautés.
               </description>
       </mode>
       <mode ID="Wander" Title="Randonnée">
@@ -26,7 +26,7 @@
           {{c|∙}} La plupart des créatures sont neutres envers vous au départ.
           {{c|∙}} Tuer ne rapporte pas d’XP.
           {{c|∙}} Les découvertes et le rituel de l’eau rapportent plus d’XP.
-          {{c|∙}} Points de contrôle dans les colonies.
+          {{c|∙}} Points de contrôle dans les communautés.
               </description>
       </mode>
       <mode ID="Daily" Title="Partie du jour">

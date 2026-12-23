@@ -61,7 +61,7 @@
   </faction>
   <faction Name="Methanogens" DisplayName="méthanogènes" FormatWithArticle="true">
     <interests>
-      <interest Tags="methane" WillBuy="false" WillSell="true" Description="les emplacements des marais de méthane"/>
+      <interest Tags="methane" WillBuy="false" WillSell="true" Description="les emplacements des marécages de méthane"/>
     </interests>
   </faction>
   <faction Name="Thermoacidophiles" DisplayName="thermoacidophiles" FormatWithArticle="true"/>
@@ -150,13 +150,13 @@
   </faction>
   <faction Name="Quetzal Council" DisplayName="Conseil de Quetzal" FormatWithArticle="true" Plural="false">
     <interests>
-      <interest Tags="self-sovereignty" Description="l’autonomie"/>
-      <interest Tags="plaguemitigation" Description="l’atténuation des épidémies"/>
+      <interest Tags="self-sovereignty" Description="la souveraineté de soi"/>
+      <interest Tags="plaguemitigation" Description="l’atténuation des fléaux"/>
     </interests>
   </faction>
-  <faction Name="Chiliad Mamon" DisplayName="Petits-enfants de Mammon" FormatWithArticle="true">
+  <faction Name="Chiliad Mamon" DisplayName="Petits-enfants de Mamon" FormatWithArticle="true">
     <interests>
-      <interest Tags="generationaltrauma" Description="le traumatisme causé par des cicatrices générationnelles"/>
+      <interest Tags="generationaltrauma" Description="le traumatisme des cicatrices générationnelles"/>
     </interests>
   </faction>
 </factions>

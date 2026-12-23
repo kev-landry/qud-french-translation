@@ -68,8 +68,8 @@
     </interests>
   </faction>
   <faction Name="Mechanimists" DisplayName="Mécanimistes" FormatWithArticle="true"/>
-  <faction Name="Gyre Wights" DisplayName="Gyre wights" FormatWithArticle="true"/>
-  <faction Name="Mamon" DisplayName="Enfants de Mammon" FormatWithArticle="true"/>
+  <faction Name="Gyre Wights" DisplayName="revenants du Gyre" FormatWithArticle="true"/>
+  <faction Name="Mamon" DisplayName="Enfants de Mamon" FormatWithArticle="true"/>
   <faction Name="Seekers" DisplayName="Chercheurs de la Voie sans regard" FormatWithArticle="true"/>
   <faction Name="Wardens" DisplayName="Communion des gardiens" FormatWithArticle="true" Plural="false"/>
   <faction Name="Water" DisplayName="barons de l’eau" FormatWithArticle="true"/>

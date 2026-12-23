@@ -237,7 +237,7 @@
     </namestyle>
     <namestyle Name="Qudish Spindle Site" Load="Merge">
       <templates Load="Replace">
-        <template Name="Les éclats =name="/>
+        <template Name="Spindle =name="/>
       </templates>
     </namestyle>
     <namestyle Name="Qudish Water Site" Load="Merge">

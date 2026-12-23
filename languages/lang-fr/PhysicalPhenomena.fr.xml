@@ -20,9 +20,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MiasmaticAsh" Load="Merge">
-    <part Name="Render" DisplayName="cendres osseuses"/>
+    <part Name="Render" DisplayName="cendre osseuse"/>
     <part Name="Description" Short="Des bribes d’os, réduites en aérosol, forment un épais brouillard de charbon. La lumière s’y perd."/>
-    <tag Name="GasGenerationName" Value="Génération de cendres osseuses"/>
+    <tag Name="GasGenerationName" Value="Génération de cendre osseuse"/>
     <tag Name="LevelEffectDescription" Value="les dégâts et la difficulté des jets contre l’asphyxie"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -147,7 +147,7 @@
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Space-Time Anomaly" Load="Merge">
-    <part Name="Render" DisplayName="vortex de l’espace-temps"/>
+    <part Name="Render" DisplayName="vortex spatio-temporel"/>
     <part Name="Description" Short="Des images brillantes de lieux et de temps lointains se projettent depuis les faces d’une chose-prisme platonique, et les ondes sonores sont écartelées jusqu’à l’asymptote. Les lignes telluriques sont ici nouées, et l’illusion de la localité se froisse et s’efface."/>
     <xtagGrammar gender="m"/>
   </object>

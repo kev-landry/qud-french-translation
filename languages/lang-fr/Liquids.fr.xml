@@ -90,7 +90,7 @@
     <stainedName>{{C|convalessence}}</stainedName>
     <part Name="MessageOnDrink" Message="C’est effervescent !"/>
     <freezeObject Name="CryoGas">
-      <verb>sublimer</verb>
+      <verb>se sublimer</verb>
     </freezeObject>
   </liquid>
   <liquid Name="Gel">
@@ -139,7 +139,7 @@
     <smearedAdjective>{{K|encré}}</smearedAdjective>
     <smearedName>{{K|encré}}</smearedName>
     <stainedName>{{K|encre}}</stainedName>
-    <part Name="MessageOnDrink" Message="C’est très noir."/>
+    <part Name="MessageOnDrink" Message="Ça a vraiment un goût d’encre."/>
   </liquid>
   <liquid Name="Lava">
     <circulatoryLossTerm>fuites</circulatoryLossTerm>
@@ -158,17 +158,17 @@
       <gospelText>En voyageant à travers =player.zone.name=, =name= a fait halte dans une taverne de =landmark.nearest=. Là, =player.subjective= a perdu un pari et a bu d’un air penaud un dram de lave. Miraculeusement, =player.subjective= a quitté la taverne indemne.</gospelText>
     </part>
     <freezeObject Name="SmallBoulder">
-      <verb>solidifier</verb>
+      <verb>se solidifier</verb>
     </freezeObject>
     <freezeObject Name="MediumBoulder">
-      <verb>solidifier</verb>
+      <verb>se solidifier</verb>
     </freezeObject>
     <freezeObject Name="Shale">
-      <verb>solidifier</verb>
+      <verb>se solidifier</verb>
     </freezeObject>
   </liquid>
   <liquid Name="NeutronFlux">
-    <circulatoryLossTerm>fluxant</circulatoryLossTerm>
+    <circulatoryLossTerm>fluxation</circulatoryLossTerm>
     <circulatoryLossNoun>fluxation</circulatoryLossNoun>
     <displayName>{{Y|flux}} de {{neutronic|neutrons}}</displayName>
     <adjective>{{neutronic|neutronique}}</adjective>
@@ -198,7 +198,7 @@
     <smearedAdjective>{{K|suintant}}</smearedAdjective>
     <smearedName>{{K|suintant}}</smearedName>
     <stainedName>{{K|fange}}</stainedName>
-    <part Name="MessageOnDrink" Message="C’est dégoûtant !"/>
+    <part Name="MessageOnDrink" Message="C’est répugnant !"/>
     <part Name="DiseaseOnGoingProne" Message="De la fange putride gicle dans votre bouche. Son goût infect vous donne un haut-le-cœur."/>
     <part Name="DiseaseOnDrink" Message="Vous vous sentez malade !"/>
   </liquid>
@@ -241,7 +241,7 @@
     <part Name="SaltOnDrink" Message="Beurk, c’est salé !"/>
     <part Name="AltAdjectiveWhenPurityBelow" Alt="{{w|saumâtre}}"/>
     <freezeObject Name="Halite">
-      <verb>solidifier</verb>
+      <verb>se solidifier</verb>
     </freezeObject>
   </liquid>
   <liquid Name="Sap">
@@ -278,7 +278,7 @@
     <stainedName>{{w|boue}}</stainedName>
     <part Name="RustOnGoingProne" Message="De la boue brune gicle dans votre bouche. Son goût métallique vous fait grimacer."/>
     <part Name="PoisonOnDrink" Message="Vous vous sentez malade !"/>
-    <part Name="MessageOnDrink" Message="C’est horrible !"/>
+    <part Name="MessageOnDrink" Message="C’est effroyable !"/>
   </liquid>
   <liquid Name="Sunslag">
     <circulatoryLossTerm>fuites</circulatoryLossTerm>
@@ -331,10 +331,10 @@
     <stainedName>{{Y|cire}}</stainedName>
     <part Name="TemperatureChangeOnDrink" Message="C’est chaud et dégoûtant."/>
     <freezeObject Name="Wax Nodule">
-      <verb>geler</verb>
+      <verb>se figer</verb>
     </freezeObject>
     <freezeObject Name="Wax Block">
-      <verb>solidifier</verb>
+      <verb>se solidifier</verb>
     </freezeObject>
   </liquid>
   <liquid Name="Wine">

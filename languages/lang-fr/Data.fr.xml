@@ -2,166 +2,166 @@
 <objects Lang="fr" Encoding="utf-8">
   <object Name="BaseUnknown" Load="Merge">
     <part Name="Render" DisplayName="artefact étrange"/>
-    <part Name="Description" Short="La poussière détermine le dispositif."/>
+    <part Name="Description" Short="La poussière saupoudre l’appareil énigmatique."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownGigantic" Load="Merge">
-    <part Name="Description" Short="La poussière détermine le gigantesque appareil."/>
+    <part Name="Description" Short="La poussière saupoudre l’appareil gigantesque."/>
     <part Name="SizeAdjective" Adjective="géant"/>
   </object>
   <object Name="UnknownOddTrinket" Load="Merge">
     <part Name="Render" DisplayName="babiole curieuse"/>
-    <part Name="Description" Short="Une lumière brille sur le bord d’une petie babiole."/>
+    <part Name="Description" Short="La lumière miroite sur le liseré d’un petit bibelot."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownStrangeTubes" Load="Merge">
     <part Name="Render" DisplayName="tubes étranges"/>
-    <part Name="Description" Short="Les tubes à usage inconnu s’étendent à travers des joints soudés."/>
+    <part Name="Description" Short="Des tubes à l’usage inconnu s’écartent à leurs joints soudés."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownStrangeFurniture" Load="Merge">
-    <part Name="Render" DisplayName="meubles étranges"/>
-    <part Name="Description" Short="Un objet assis d’intention vide capte la poussière et l’éclairage."/>
+    <part Name="Render" DisplayName="meuble étrange"/>
+    <part Name="Description" Short="Un objet assis là, au dessein vacant, prend la poussière et la lumière égarée."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="m"/>
   </object>
   <object Name="UnknownBizarreContraption" Load="Merge">
     <part Name="Render" DisplayName="appareil bizarre"/>
-    <part Name="Description" Short="Les boutons et les rivets croisent la machine inscrutable."/>
+    <part Name="Description" Short="Boutons et rivets s’entrecroisent sur la machine impénétrable."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownMed" Load="Merge">
     <part Name="Render" DisplayName="tube"/>
-    <part Name="Description" Short="Une étrange substance remplit un canal de verre."/>
+    <part Name="Description" Short="Une substance étrange remplit un conduit de verre."/>
     <part Name="SizeAdjective" Adjective="petit"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownStrangeMeat" Load="Merge">
     <part Name="Render" DisplayName="morceau de viande étrange"/>
-    <part Name="Description" Short="Un organe inconnu gémit du désespoir de la vie."/>
+    <part Name="Description" Short="Un organe inconnu bêle avec le désespoir de la vie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownStrangePlant" Load="Merge">
     <part Name="Render" DisplayName="plante étrange"/>
-    <part Name="Description" Short="Un tendre vert inconnu se tord en cercles de feuilles."/>
+    <part Name="Description" Short="Une vrille verte inconnue, engainée de feuilles, s’enroule sur elle-même."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownPistol" Load="Merge">
     <part Name="Render" DisplayName="pistolet"/>
-    <part Name="Description" Short="Des taches traversent le baril court d’une arme non identifiée."/>
+    <part Name="Description" Short="Des marques sillonnent le canon court d’une arme à feu non identifiée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownRifle" Load="Merge">
     <part Name="Render" DisplayName="fusil"/>
-    <part Name="Description" Short="Des taches traversent le long baril d’une arme non identifiée."/>
+    <part Name="Description" Short="Des marques sillonnent le canon long d’une arme à feu non identifiée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownCannon" Load="Merge">
     <part Name="Render" DisplayName="canon"/>
-    <part Name="Description" Short="Le Smokecar noircit la visée en fer et s’étire le long du canal principal de la grande arme."/>
+    <part Name="Description" Short="Une balafre de fumée noircit la mire de fer et s’étire le long du conduit principal de la grosse arme."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownBow" Load="Merge">
     <part Name="Render" DisplayName="arc"/>
-    <part Name="Description" Short="Le fil d’étirement relie les nocks d’un arc non identifié."/>
+    <part Name="Description" Short="Un fil élastique relie les encoches d’un arc non identifié."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownGrenade" Load="Merge">
     <part Name="Render" DisplayName="grenade"/>
-    <part Name="Description" Short="Un canister d’explosion est enveloppé de métal indéchiffrable."/>
+    <part Name="Description" Short="Une cartouche de déflagration est gainée d’un métal indéchiffré."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownClub" Load="Merge">
     <part Name="Render" DisplayName="gourdin"/>
-    <part Name="Description" Short="Une pièce de matériau fusionné fait un bâton de battage."/>
+    <part Name="Description" Short="Un gros morceau de matière fondue fait un bâton à cogner."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownKnife" Load="Merge">
     <part Name="Render" DisplayName="couteau"/>
-    <part Name="Description" Short="Un bord tranchant surpasse une poignée étrange."/>
+    <part Name="Description" Short="Un tranchant affûté surmonte une poignée étrange."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSword" Load="Merge">
     <part Name="Render" DisplayName="épée"/>
-    <part Name="Description" Short="Une lame de longueur considérable passe par une poignée étrange."/>
+    <part Name="Description" Short="Une lame d’une longueur considérable traverse une poignée étrange."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownAxe" Load="Merge">
     <part Name="Render" DisplayName="hache"/>
-    <part Name="Description" Short="Un bord à la lame est suspendu sur un hachage taché par le doigt."/>
+    <part Name="Description" Short="Un tranchant surplombe un manche maculé de traces de doigts."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownShield" Load="Merge">
     <part Name="Render" DisplayName="bouclier"/>
-    <part Name="Description" Short="Un écran courbé en matière de surface dure est utilisé par une prise soudée."/>
+    <part Name="Description" Short="Un écran bombé, dont la matière résiste aux chocs, se manie par une poignée soudée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownArmor" Load="Merge">
     <part Name="Render" DisplayName="armure"/>
-    <part Name="Description" Short="Une cuirassée en forme d’origine inconnue protège la bonne partie du corps."/>
+    <part Name="Description" Short="Une cuirasse galbée d’origine inconnue protège la bonne partie d’un corps."/>
     <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="UnknownHelmet" Load="Merge">
     <part Name="Render" DisplayName="casque"/>
-    <part Name="Description" Short="Un capot a été conçu à des fins inconnues."/>
+    <part Name="Description" Short="Un couvre-chef a été façonné dans un but inconnu."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownMask" Load="Merge">
     <part Name="Render" DisplayName="masque"/>
-    <part Name="Description" Short="Un faux visage était conçu pour la mode et cousu avec une intention inconnue."/>
+    <part Name="Description" Short="Un faux visage a été taillé à la mode et cousu dans une intention inconnue."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownGoggles" Load="Merge">
     <part Name="Render" DisplayName="lunettes de protection"/>
-    <part Name="Description" Short="Les voyants arrondis sont tenus par une corde."/>
+    <part Name="Description" Short="Des voyants arrondis sont retenus par une sangle."/>
     <xtagGrammar adjunctNoun="paire" gender="f"/>
   </object>
   <object Name="UnknownGloves" Load="Merge">
     <part Name="Render" DisplayName="gants"/>
-    <part Name="Description" Short="Des écharpes étranges vont s’adapter à la plupart des poignets et des doigts."/>
+    <part Name="Description" Short="D’étranges mitaines iront à la plupart des poignets et des doigts."/>
     <xtagGrammar adjunctNoun="paire" gender="m"/>
   </object>
   <object Name="UnknownJewelry" Load="Merge">
-    <part Name="Render" DisplayName="bijoux"/>
-    <part Name="Description" Short="Un torc rond brille pour les yeux non intentionnés."/>
-    <xtagGrammar adjunctNoun="pièce" gender="m"/>
+    <part Name="Render" DisplayName="bijou"/>
+    <part Name="Description" Short="Un torque arrondi luit pour des yeux à qui il n’était pas destiné."/>
+    <xtagGrammar adjunctNoun="" gender="m"/>
   </object>
   <object Name="UnknownCloak" Load="Merge">
     <part Name="Render" DisplayName="cape"/>
-    <part Name="Description" Short="Un tissu de quelque type était cousu à une fin inconnue."/>
+    <part Name="Description" Short="Une étoffe quelconque a été suturée à une fin inconnue."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownBackpack" Load="Merge">
     <part Name="Render" DisplayName="sac à dos"/>
-    <part Name="Description" Short="Un sac à ceinture était cousu pour transporter quelque chose."/>
+    <part Name="Description" Short="Un sac à sangles a été cousu pour porter quelque chose."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownBoots" Load="Merge">
     <part Name="Render" DisplayName="bottes"/>
-    <part Name="Description" Short="Des taches d’usage prolongé traversent la surface de la chaussure."/>
+    <part Name="Description" Short="Les marques d’un long usage sillonnent la surface des chaussures."/>
     <xtagGrammar adjunctNoun="paire" gender="f"/>
   </object>
   <object Name="UnknownBottle" Load="Merge">
     <part Name="Render" DisplayName="bouteille"/>
-    <part Name="Description" Short="C’est un vaisseau de bonne et inhabituelle fabrication."/>
+    <part Name="Description" Short="C’est un récipient de bonne et singulière facture."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="UnknownDataDisk" Load="Merge">
     <part Name="Render" DisplayName="disque de données"/>
-    <part Name="Description" Short="Les morceaux dorment jusqu’à ce qu’ils soient animés à l’intérieur de leur cercueil rectangulaire."/>
+    <part Name="Description" Short="Des bits dorment dans leur cercueil rectangulaire jusqu’à ce qu’on les anime."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownTool" Load="Merge">
     <part Name="Render" DisplayName="outil"/>
-    <part Name="Description" Short="L’ensemble des parties étranges est regroupé comme une sorte d’outil."/>
+    <part Name="Description" Short="L’assortiment de pièces étranges s’additionne en une sorte d’outil."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownEmptyMed" Load="Merge">
     <part Name="Render" DisplayName="tube"/>
-    <part Name="Description" Short="L’air vide presse un canal de verre."/>
+    <part Name="Description" Short="De l’air vide pressurise un conduit de verre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallMilkyTube" Load="Merge">
-    <part Name="Render" DisplayName="tube {{Y|lacté}}"/>
+    <part Name="Render" DisplayName="tube {{Y|laiteux}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallSmokeyTube" Load="Merge">
@@ -185,7 +185,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallGoldFleckedTube" Load="Merge">
-    <part Name="Render" DisplayName="tube {{W|doré}}"/>
+    <part Name="Render" DisplayName="tube {{W|moucheté d’or}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UnknownSmallMuddyTube" Load="Merge">
@@ -201,7 +201,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProceduralCookingIngredient_artifacts" Load="Merge">
-    <tag Name="Description" Value="à base d’artéfacts"/>
+    <tag Name="Description" Value="à base d’artefacts"/>
   </object>
   <object Name="ProceduralCookingIngredient_thirst" Load="Merge">
     <tag Name="Description" Value="à base d’eau et de soif"/>
@@ -396,23 +396,23 @@
     <tag Name="Description" Value="à base d’Ego"/>
   </object>
   <object Name="BitType_0_R_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{R|systèmes de puissance de déchets}}"/>
-    <tag Name="DisplayCharacter" Value="B. Le"/>
+    <tag Name="DisplayName" Value="{{R|systèmes d’alimentation de rebut}}"/>
+    <tag Name="DisplayCharacter" Value="A"/>
   </object>
   <object Name="BitType_0_G_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{G|de la résine de cristal}}"/>
-    <tag Name="DisplayCharacter" Value="B. Le"/>
+    <tag Name="DisplayName" Value="{{G|cristal de rebut}}"/>
+    <tag Name="DisplayCharacter" Value="B"/>
   </object>
   <object Name="BitType_0_B_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{B|déchets métalliques}}"/>
-    <tag Name="DisplayCharacter" Value="C. Le"/>
+    <tag Name="DisplayName" Value="{{B|métal de rebut}}"/>
+    <tag Name="DisplayCharacter" Value="C"/>
   </object>
   <object Name="BitType_0_C_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{C|déchets électroniques}}"/>
+    <tag Name="DisplayName" Value="{{C|électronique de rebut}}"/>
     <tag Name="DisplayCharacter" Value="D"/>
   </object>
   <object Name="BitType_1_r_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{r|systèmes d’alimentation en phase}}"/>
+    <tag Name="DisplayName" Value="{{r|systèmes d’alimentation phasiques}}"/>
     <tag Name="DisplayCharacter" Value="1"/>
   </object>
   <object Name="BitType_2_g_Data" Load="Merge">
@@ -424,23 +424,23 @@
     <tag Name="DisplayCharacter" Value="3"/>
   </object>
   <object Name="BitType_4_c_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{c|électronique vierge}}"/>
+    <tag Name="DisplayName" Value="{{c|électronique impeccable}}"/>
     <tag Name="DisplayCharacter" Value="4"/>
   </object>
   <object Name="BitType_5_K_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{K|les nanomatériaux}}"/>
+    <tag Name="DisplayName" Value="{{K|nanomatériaux}}"/>
     <tag Name="DisplayCharacter" Value="5"/>
   </object>
   <object Name="BitType_6_W_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{W|photonics}}"/>
+    <tag Name="DisplayName" Value="{{W|photonique}}"/>
     <tag Name="DisplayCharacter" Value="6"/>
   </object>
   <object Name="BitType_7_Y_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{Y|Microcontroles d’IA}}"/>
+    <tag Name="DisplayName" Value="{{Y|microcontrôleurs d’IA}}"/>
     <tag Name="DisplayCharacter" Value="7"/>
   </object>
   <object Name="BitType_8_M_Data" Load="Merge">
-    <tag Name="DisplayName" Value="{{M|métacrystal}}"/>
+    <tag Name="DisplayName" Value="{{M|métacristal}}"/>
     <tag Name="DisplayCharacter" Value="8"/>
   </object>
   <object Name="Data_Asterisk_SpiceVillage" Load="Merge">
@@ -475,7 +475,7 @@
     <tag Name="Postfix" Value="Un prédicateur, la main tendue, y est gravé sur chaque rayon."/>
   </object>
   <object Name="Data_Asterisk_Mopango" Load="Merge">
-    <tag Name="DisplayName" Value="le mopango"/>
+    <tag Name="DisplayName" Value="les mopango"/>
     <tag Name="Postfix" Value="Il est estampé d’éclats d’étoile le long de chaque rayon, et d’une rondeur circulaire autour du moyeu."/>
   </object>
   <object Name="Data_Asterisk_Pariahs" Load="Merge">

@@ -2,13 +2,13 @@
 <biomes Lang="fr" Encoding="utf-8">
   <biome Name="Fungal">
     <variant Name="Weak">
-      <noun>plaque fongique</noun>
+      <noun>carré de champignons</noun>
     </variant>
     <variant Name="Medium">
-      <noun>bosquet fongique</noun>
+      <noun>bosquet de champignons</noun>
     </variant>
     <variant Name="Strong">
-      <noun>forêt fongique</noun>
+      <noun>forêt de champignons</noun>
       <journalSecret>une forêt de {{m|champignons}}</journalSecret>
     </variant>
   </biome>
@@ -49,7 +49,7 @@
       <adjective>voilé de rouille</adjective>
     </variant>
     <variant Name="Strong">
-      <noun>marécage rouillé</noun>
+      <noun>marécage de rouille</noun>
       <journalSecret>un marécage de {{rusty|rouille}}</journalSecret>
     </variant>
   </biome>

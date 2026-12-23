@@ -696,17 +696,17 @@
     <key>l</key>
   </inventoryAction>
   <inventoryAction Name="CookTreatDiseaseOnset">
-    <display>Traiter l’apparition de la maladie.</display>
+    <display>Traiter les maladies naissantes.</display>
     <key>d</key>
   </inventoryAction>
   <inventoryAction Name="ToggleScrapOff">
-    <display>ne plus traiter ces objets comme des déchets</display>
-    <preferToHighlight>déchets</preferToHighlight>
+    <display>ne plus traiter ces objets comme de la ferraille</display>
+    <preferToHighlight>ferraille</preferToHighlight>
     <key>S</key>
   </inventoryAction>
   <inventoryAction Name="ToggleScrapOn">
-    <display>traiter ces objets comme des déchets</display>
-    <preferToHighlight>déchets</preferToHighlight>
+    <display>traiter ces objets comme de la ferraille</display>
+    <preferToHighlight>ferraille</preferToHighlight>
     <key>S</key>
   </inventoryAction>
   <inventoryAction Name="DisarmMine">
@@ -770,37 +770,37 @@
     <key>c</key>
   </inventoryAction>
   <inventoryAction Name="TelekineticPull">
-    <display>tirer télékinétiquement vers vous</display>
+    <display>attirer à vous par télékinésie</display>
     <key>p</key>
   </inventoryAction>
   <inventoryAction Name="TelekineticPullOne">
-    <display>en tirer un télékinétiquement vers vous</display>
+    <display>en attirer un seul à vous par télékinésie</display>
     <key>P</key>
   </inventoryAction>
   <inventoryAction Name="TelekineticPullAndTake">
-    <display>tirer télékinétiquement vers vous et prendre</display>
+    <display>attirer à vous par télékinésie et prendre</display>
     <preferToHighlight>prendre</preferToHighlight>
     <key>t</key>
   </inventoryAction>
   <inventoryAction Name="TelekineticPullAndTakeOne">
-    <display>en tirer un télékinétiquement vers vous et le prendre</display>
+    <display>en attirer un seul à vous par télékinésie et le prendre</display>
     <preferToHighlight>prendre</preferToHighlight>
     <key>T</key>
   </inventoryAction>
   <inventoryAction Name="TelekineticHurl">
-    <display>lancer télékinétiquement</display>
+    <display>projeter par télékinésie</display>
     <key>h</key>
   </inventoryAction>
   <inventoryAction Name="TelekineticHurlOne">
-    <display>en lancer un télékinétiquement</display>
+    <display>en projeter un seul par télékinésie</display>
     <key>H</key>
   </inventoryAction>
   <inventoryAction Name="TelekineticMove">
-    <display>déplacer télékinétiquement</display>
+    <display>déplacer par télékinésie</display>
     <key>m</key>
   </inventoryAction>
   <inventoryAction Name="TelekineticMoveOne">
-    <display>en déplacer un télékinétiquement</display>
+    <display>en déplacer un seul par télékinésie</display>
     <key>M</key>
   </inventoryAction>
   <inventoryAction Name="ToggleAllowAutogetStart">

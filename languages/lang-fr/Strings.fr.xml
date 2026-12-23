@@ -9,7 +9,7 @@
   <string Context="Redeem Code" ID="Reloading configuration...">Rechargement de la configuration...</string>
   <string Context="Redeem Code" ID="Your new pet is ready to love.">Votre nouveau familier est prêt à vous aimer.</string>
   <string Context="Redeem Code" ID="The pet finished downloading!">Le téléchargement du familier est terminé !</string>
-  <string Context="Ability bar, skill cooldown update" ID=" [=turns.things:turn=]" Value=" [=turns.things:turn=]"/>
+  <string Context="Ability bar, skill cooldown update" ID=" [=turns.things:turn=]" Value=" [=turns.things:tour=]"/>
   <string Context="GameManager - Restart status bar" ID="Restarting application...">Redémarrage de l’application...</string>
   <string Context="Tutorial BattleRemains inventory nudge" ID="You should view the tooltip before equipping the axe.">Consultez l’infobulle avant d’équiper la hache.</string>
   <string Context="Tutorial BattleRemains odd event" ID="Huh, you somehow destroyed the battle axe. Let's move on.">Tiens, vous avez trouvé moyen de détruire la hache de bataille. Continuons.</string>
@@ -214,7 +214,7 @@
   <string Context="HighScoresScreen Achievements Title" ID="{{W|ACHIEVEMENTS}}">{{W|SUCCÈS}}</string>
   <string Context="HighScoresScreen Ended Runs Title" ID="{{W|ENDED RUNS}}">{{W|PARTIES TERMINÉES}}</string>
   <string Context="HighScoresScreen Fetching Leaderboard" ID="Fetching leaderboard">Récupération du classement…</string>
-  <string ID="=leaderboard|upper= =friendsOnly.if:(friends only)=">=leaderboard|upper= =friendsOnly.if:(friends only)=</string>
+  <string ID="=leaderboard|upper= =friendsOnly.if:(friends only)=">=leaderboard|upper= =friendsOnly.if:(amis seulement)=</string>
   <string Context="HighScoresScreen FetchLeaderboard GameRunningOffline" ID="{{R|The game is currently running offline.}}">{{R|Le jeu est actuellement hors ligne.}}</string>
   <string Context="HighScoresScreen FetchLeaderboard ErrorRetry" ID="An error has occurred, would you like to try again?">Une erreur s’est produite, voulez-vous réessayer ?</string>
   <string Context="HighScoresScreen FetchLeaderboard Empty Leaderboard" ID="Empty leaderboard">Classement vide</string>
@@ -287,7 +287,7 @@
   <string Context="Character Status Screen Tab Name (Short)" ID="Attributes">Attributs</string>
   <string Context="Character Status Screen Tab Name (Long)" ID="Attributes &amp;&amp; Powers">Attributs et pouvoirs</string>
   <string Context="CharacterStatusScreen classtext line" ID="=subject.genotype.name= =subject.subtype.name=">=subject.genotype.name= =subject.subtype.name=</string>
-  <string Context="CharacterStatusScreen stats line level hp xp weight" ID="Level: =level= » HP: =hp=/=hpfull= » XP: =xp=/=xpnextlevel= » Weight: =weight=#">Niveau : =level= » PV : =hp=/=hpfull= » PX : =xp=/=xpnextlevel= » Poids : =weight=#</string>
+  <string Context="CharacterStatusScreen stats line level hp xp weight" ID="Level: =level= » HP: =hp=/=hpfull= » XP: =xp=/=xpnextlevel= » Weight: =weight=#">Niveau : =level= » PV : =hp=/=hpfull= » XP : =xp=/=xpnextlevel= » Poids : =weight=#</string>
   <string Context="CharacterStatusScreen attribute points" ID="Attribute Points: {{=color=|=ap=}}">Points d’attribut : {{=color=|=ap=}}</string>
   <string Context="CharacterStatusScreen mutation points short" ID="MP: {{=color=|=mp=}}">PM : {{=color=|=mp=}}</string>
   <string Context="CharacterStatusScreen mutation points long" ID="=subject.mutationTerm|initUpper= Points: {{=color=|=mp=}}">Points de =subject.mutationTerm|initUpper= : {{=color=|=mp=}}</string>
@@ -299,7 +299,7 @@
   <string Context="CharacterStatusScreen MutationType Mental" ID="{{c|[Mental =subject.MutationTerm=]}}">{{c|[=subject.MutationTerm= mentale]}}</string>
   <string Context="CharacterStatusScreen MutationDetailsShort" ID="=mutation.details:short=">=mutation.details:short=</string>
   <string Context="CharacterStatusScreen MutationDetails" ID="=mutation.details=">=mutation.details=</string>
-  <string Context="CharacterStatusScreen highlight cp" ID="Your {{W|Compute Power (CP)}} scales the bonuses of certain compute-enabled items and cybernetic implants. Your base compute power is 0.">Votre {{W|puissance de calcul (PC)}} augmente les bonus de certains objets informatisés et implants cybernétiques. Votre puissance de calcul de base est de 0.</string>
+  <string Context="CharacterStatusScreen highlight cp" ID="Your {{W|Compute Power (CP)}} scales the bonuses of certain compute-enabled items and cybernetic implants. Your base compute power is 0.">Votre {{W|puissance de calcul}} augmente les bonus de certains objets informatisés et implants cybernétiques. Votre puissance de calcul de base est de 0.</string>
   <string Context="CharacterStatusScreen Statistic HelpText BaseValue" ID="Your base =statName= is =statValue=.">Votre valeur de base en =statName= est de =statValue=.</string>
   <string Context="CharacterStatusScreen Show Effects description" ID="Show Effects">Afficher les effets</string>
   <string Context="CharacterStatusScreen Buy Mutation description" ID="Buy =subject.MutationTerm=">Achat de =subject.MutationTerm=</string>
@@ -475,7 +475,7 @@
   <string Context="ModManagerUI DisableMod Gamepad" ID="{{W|[=commandKey:Accept=]}} {{y|Disable mod}}">{{W|[=commandKey:Accept=]}} {{y|Désactiver le mod}}</string>
   <string Context="ModManagerUI RecompileMod Gamepad" ID="{{W|[=commandKey:Accept=]}} {{y|Recompile mod}}">{{W|[=commandKey:Accept=]}} {{y|Recompiler le mod}}</string>
   <string Context="ModManagerUI SetBackButtonText Gamepad" ID="{{W|[=commandKey:Cancel=]}} {{y|=text=}}">{{W|[=commandKey:Cancel=]}} {{y|=text=}}</string>
-  <string Context="ModManagerUI SetBackButtonText Standard" ID="{{W|[Esc]}} {{y|=text=}}">{{W|[Esc]}} {{y|=text=}}</string>
+  <string Context="ModManagerUI SetBackButtonText Standard" ID="{{W|[Esc]}} {{y|=text=}}">{{W|[Échap]}} {{y|=text=}}</string>
   <string Context="ModManagerUI PromptScripting Title" ID="{{W|Unapproved Scripting}}">{{W|Scripts non approuvés}}</string>
   <string Context="ModManagerUI PromptScripting Text" ID="Scripting mods are currently disabled. Do you want to enable them?&#10;&#10;Scripts may contain malicious code with unfettered access to your computer.&#10;You can change this option again later in =options[OptionAllowCSMods].path=." Value="Les mods contenant des scripts sont actuellement désactivés. Voulez-vous les autoriser ?&#10;&#10;Ces scripts peuvent contenir du code malveillant disposant d’un accès illimité à votre ordinateur.&#10;Vous pourrez modifier cette option ultérieurement dans =options[OptionAllowCSMods].path=."/>
   <string Context="ModManagerUI ByAuthor" ID="by =author=">par =author=</string>
@@ -504,14 +504,14 @@
   <string Context="ModToolkit menu item text" ID="Histographicnomicon">Histographicnomicon</string>
   <string Context="ModToolkit menu item text" ID="Waveform Collapse Map Generator">Générateur de cartes par effondrement d’onde</string>
   <string Context="Nearby objects window header" ID="Nearby objects">Objets proches</string>
-  <string Context="Nearby objects right text" ID="{{K|=item.weight= lbs.}}">{{K|=item.weight= lbs.}}</string>
-  <string Context="Nearby object prefix text (unused for now)" ID="{{K|&lt;autogot&gt;}}">{{K|&lt;autogot&gt;}}</string>
+  <string Context="Nearby objects right text" ID="{{K|=item.weight= lbs.}}">{{K|=item.weight= lb}}</string>
+  <string Context="Nearby object prefix text (unused for now)" ID="{{K|&lt;autogot&gt;}}">{{K|&lt;ramassage auto&gt;}}</string>
   <string Context="PlayerStatusBar Weight and Water" ID="=totalWeight=/=weightLimit=# {{blue|=water=$}}">=totalWeight=/=weightLimit=# {{blue|=water=$}}</string>
   <string Context="PlayerStatusBar Temperature" ID="T:=temperature==glyph.strip:Degree=">T:=temperature==glyph.strip:Degree=</string>
   <string Context="PlayerStatusBar Date And Time" ID="=time= =day= of =month=">=time= =day= =month|de=</string>
   <string Context="PlayerStatusBar HP" ID="HP: =hp=">HP: =hp=</string>
   <string Context="PlayerStatus HP Bar" ID="{{Y|HP: {{=healthColor=|=hitpoints=}} / =baseHitpoints=}}">{{Y|PV : {{=healthColor=|=hitpoints=}} / =baseHitpoints=}}</string>
-  <string Context="PlayerStatusBar XPBar Text" ID="LVL: =level= Exp: =xp= / =xpForNextLevel=">LVL: =level= Exp: =xp= / =xpForNextLevel=</string>
+  <string Context="PlayerStatusBar XPBar Text" ID="LVL: =level= Exp: =xp= / =xpForNextLevel=">Niv. : =level= XP : =xp= / =xpForNextLevel=</string>
   <string Context="PopupMessage UI Cancel Button Text" ID="{{W|[=commandKey:Cancel=]}} {{y|Cancel}}">{{W|[=commandKey:Cancel=]}} {{y|Annuler}}</string>
   <string Context="PopupMessage UI Copy Button Text (gamepad)" ID="{{y|Copy}}">{{y|Copier}}</string>
   <string Context="PopupMessage UI Copy Button Text (kbm)" ID="{{W|[C]}} {{y|Copy}}">{{W|[C]}} {{y|Copier}}</string>
@@ -530,7 +530,7 @@
   <string Context="PopupMessage UI Submit Button Text (kbm)" ID="{{y|Submit}}">{{y|Envoyer}}</string>
   <string Context="PopupMessage UI Hold Button Text" ID="{{W|[=commandKey:CmdOptions=]}} {{y|Hold to Accept}}">{{W|[=commandKey:CmdOptions=]}} {{y|Maintenir pour accepter}}</string>
   <string Context="PopupMessage UI Trade Button Text" ID="[{{W|=commandKey:CmdStartTrade=}}] {{y|Trade}}">[{{W|=commandKey:CmdStartTrade=}}] {{y|Échanger}}</string>
-  <string Context="HistoricEntity Name Unknown" ID="&lt;unknown&gt;">&lt;unknown&gt;</string>
+  <string Context="HistoricEntity Name Unknown" ID="&lt;unknown&gt;">&lt;inconnu&gt;</string>
   <string Context="Region Discovery Popup" ID="You discover the location of =region=.">Vous découvrez l’emplacement de =region=.</string>
   <string Context="Region Discovery Accomplishment" ID="You discovered the location of =region=.">Vous avez découvert l’emplacement de =region=.</string>
   <string Context="Region Discovery mural text" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the location of =region=, once thought lost to the sands of time.">L’=spice:commonPhrases.intrepid.!random|capitalize= =name= découvrit l’emplacement de =region=, que l’on croyait perdu dans les sables du temps.</string>
@@ -544,14 +544,14 @@
   <string Context="HistoricEvent AddQuestsForRelic Quest Name" ID="Recover =relic|strip=">Récupérer =relic|strip=</string>
   <string Context="QudHistoryHelpers NameItem" ID="=object|wordRoot|initCap==spice:items.suffixes.!random=">=object|wordRoot|initCap==spice:items.suffixes.!random=</string>
   <string Context="QudHistoryHelpers NameItem" ID="=object|wordRoot|capitalize==spice:items.suffixes.!random=">=object|wordRoot|capitalize==spice:items.suffixes.!random=</string>
-  <string Context="QudHistoryHelpers NameItemNounRoot" ID="=coinflip.if:the ==spice:items.blessing.!random= of =object|randomMeaningfulWord=">=coinflip.if:the ==spice:items.blessing.!random= de =object|randomMeaningfulWord=</string>
+  <string Context="QudHistoryHelpers NameItemNounRoot" ID="=coinflip.if:the ==spice:items.blessing.!random= of =object|randomMeaningfulWord=">=spice:items.blessing.!random= =object|randomMeaningfulWord|de==coinflip.if:=</string>
   <string Context="QudHistoryHelpers NameItemNounRoot" ID="=object|randomMeaningfulWord|'s= =spice:items.blessing.!random=">=spice:items.blessing.!random= =object|randomMeaningfulWord|'s|de=</string>
   <string Context="QudHistoryHelpers NameItemAdjRoot" ID="=object|wordRoot==spice:items.suffixes.!random=">=object|wordRoot==spice:items.suffixes.!random=</string>
-  <string Context="QudHistoryHelpers NameItemAdjRoot" ID="=coinflip.if:the ==object|randomMeaningfulWord= =spice:items.blessing.!random=">=coinflip.if:the ==object|randomMeaningfulWord= =spice:items.blessing.!random=</string>
+  <string Context="QudHistoryHelpers NameItemAdjRoot" ID="=coinflip.if:the ==object|randomMeaningfulWord= =spice:items.blessing.!random=">=coinflip.if:==spice:items.blessing.!random= =object|randomMeaningfulWord=</string>
   <string Context="QudHistoryHelpers GenerateLocationName" ID="=seed|wordRoot|capitalize=abad">=seed|wordRoot|capitalize=abad</string>
   <string Context="QudHistoryHelpers GenerateLocationName" ID="=seed|wordRoot|capitalize=grad">=seed|wordRoot|capitalize=grad</string>
   <string Context="QudHistoryHelpers GenerateLocationName" ID="=seed|wordRoot|capitalize=platz">=seed|wordRoot|capitalize=platz</string>
-  <string Context="QudHistoryHelpers GenerateLocationName" ID="=seed|randomMeaningfulWord|capitalize= City">=seed|randomMeaningfulWord|capitalize= City</string>
+  <string Context="QudHistoryHelpers GenerateLocationName" ID="=seed|randomMeaningfulWord|capitalize= City">=seed|randomMeaningfulWord|capitalize=ville</string>
   <string Context="QudHistoryHelpers default Cognomen" ID="the Untitled">le Sans-Titre</string>
   <string Context="QudHistoryHelpers ListAllCognomen single" ID=" =cognomen=" Value=" =cognomen="/>
   <string Context="QudHistoryHelpers GetMaskName" ID="Kesil Face">Visage de Kesil</string>
@@ -886,7 +886,7 @@
   <string Context="AutoAct climb methods 'stairways'" ID="stairways leading upward">escaliers menant vers le haut</string>
   <string Context="AutoAct climb methods 'stairways'" ID="stairways leading downward">escaliers menant vers le bas</string>
   <string Context="AutoAct climb interrupt popup" ID="There are no =stairways= nearby.">Il n’y a pas d’=stairways= à proximité.</string>
-  <string Context="AutoAct climb interrupt message" ID="You can't figure out how to safely reach the stairs from here.">Vous ne trouvez aucun moyen sûr d’atteindre l’escalier depuis votre position.</string>
+  <string Context="AutoAct climb interrupt message" ID="You can't figure out how to safely reach the stairs from here.">Vous ne trouvez aucun moyen sûr d’atteindre les escaliers depuis votre position.</string>
   <string Context="AutoAct Wait Status Bar Done Resting" ID="Done resting.">Repos terminé.</string>
   <string Context="AutoAct Wait Resting until morning..." ID="Resting until morning... (=num.things:turn=)">Repos jusqu’au matin… (=num.things:tour=)</string>
   <string Context="AutoAct Rest Loading Status Bar" ID="Resting until party healed... Turn: =num=">Repos jusqu’à ce que tout le groupe soit guéri… Tour : =num=</string>
@@ -920,7 +920,7 @@
   <string Context="Quit Without Saving No Checkpoint" ID="If you quit without saving, you will lose all your progress and your character will be lost. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type '=abandonConfirm=' to confirm." Value="Si vous quittez sans sauvegarder, vous perdrez toute votre progression ainsi que votre personnage. Voulez-vous vraiment QUITTER et PERDRE VOTRE PROGRESSION ?&#10;&#10;Saisissez « =abandonConfirm= » pour confirmer."/>
   <string Context="Quit Without Saving With Checkpoint" ID="If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type '=abandonConfirm=' to confirm." Value="Si vous quittez sans sauvegarder, vous perdrez toute progression non sauvegardée. Voulez-vous vraiment QUITTER et PERDRE VOTRE PROGRESSION ?&#10;&#10;Saisissez « =abandonConfirm= » pour confirmer."/>
   <string Context="Core Saved Notify" ID="Game saved!">Partie sauvegardée !</string>
-  <string Context="Core Move To Edge Command DirectionPicker Label" ID="Move to which edge? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)">Vers quel bord ? =glyph:Up= =glyph:Down= =glyph:Right= =glyph:Left=</string>
+  <string Context="Core Move To Edge Command DirectionPicker Label" ID="Move to which edge? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)">Vers quel bord ? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)</string>
   <string Context="Core Wait Turns - Ask number popup" ID="How many turns would you like to wait?">Combien de tours voulez-vous attendre ?</string>
   <string Context="Core Wait Turns - Bottom Status Bar" ID="Waiting for =turns.things:turn=...">Attente de =turns.things:tour=...</string>
   <string Context="Core Wait Turns - Invalid Number (negative)" ID="=turns= is not a valid number of turns to wait.">=turns= n’est pas un nombre valide de tours à attendre.</string>
@@ -1253,7 +1253,7 @@
   <string Context="XRLUITradeUI Left Drams Value" ID=" {{C|=total:0.???=}} drams " Value=" {{C|=total:0.???=}} drams "/>
   <string Context="Console Trade UI Total" ID=" {{C|=total:0.???=}} drams" Value=" {{C|=total:0.???=}} drams"/>
   <string Context="Console Trade UI Free Drams" ID=" {{W|$=freeDrams=}} " Value=" {{W|$=freeDrams=}} "/>
-  <string Context="XRLUITradeUI Lbs" ID=" {{=color=|=effectiveWeight=/=maxWeight= lbs.}} " Value=" {{=color=|=effectiveWeight=/=maxWeight= lbs.}} "/>
+  <string Context="XRLUITradeUI Lbs" ID=" {{=color=|=effectiveWeight=/=maxWeight= lbs.}} " Value=" {{=color=|=effectiveWeight=/=maxWeight= lb}}"/>
   <string Context="XRLUITradeUI Cant Repair" ID="=trader.T= =trader.verb:do= not have the skill to repair items.">=trader.T= =trader.verb:ne pas avoir= les compétences nécessaires pour réparer les objets.</string>
   <string Context="XRLUITradeUI Cant Recharge" ID="=trader.T= =trader.verb:do= not have the skill to recharge items.">=trader.T= =trader.verb:ne pas avoir= les compétences nécessaires pour recharger les objets.</string>
   <string Context="XRLUITradeUI TryRemove" ID="Trade could not be completed, =subject.the.name|strip= couldn't drop object: =object.name=">Échange impossible : =subject.the.name|strip= n’a pas pu lâcher l’objet =object.name=.</string>
@@ -1324,9 +1324,9 @@
   <string Context="UI PickTarget Fail Out Of Range" ID="You must select a location within =range.things:tile=!">Vous devez sélectionner un emplacement à moins de =range.things:case= !</string>
   <string Context="UI PickTarget Fail Not Visible" ID="You may only select a visible square!">Vous ne pouvez choisir qu’une case visible !</string>
   <string Context="UI PickTarget Fail Not Explored" ID="You may only select an explored square!">Vous ne pouvez choisir qu’une case explorée !</string>
-  <string Context="Quest UI Step Failed" ID="=glyph:Cross= {{black|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}">=glyph:Cross= {{black|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}</string>
-  <string Context="Quest UI Step Finished" ID="=glyph:Check= {{white|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}">=glyph:Check= {{white|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}</string>
-  <string Context="Quest UI Step Open" ID="=glyph:Bullet= {{white|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}">=glyph:Bullet= {{white|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}</string>
+  <string Context="Quest UI Step Failed" ID="=glyph:Cross= {{black|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}">=glyph:Cross= {{black|=step.optional.if:(facultatif) |colonAfter|spaceAfter==step.name=}}</string>
+  <string Context="Quest UI Step Finished" ID="=glyph:Check= {{white|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}">=glyph:Check= {{white|=step.optional.if:(facultatif) |colonAfter|spaceAfter==step.name=}}</string>
+  <string Context="Quest UI Step Open" ID="=glyph:Bullet= {{white|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}">=glyph:Bullet= {{white|=step.optional.if:(facultatif) |colonAfter|spaceAfter==step.name=}}</string>
   <string Context="Quest UI Quest Bonus Reward Line" ID="Bonus reward for completing this quest by level &amp;C=level=&amp;y.">Récompense supplémentaire si cette quête est terminée au plus tard au niveau &amp;C=level=&amp;y.</string>
   <string Context="Quest UI Quest Cancel Line" ID=" =commandKeyConsole:Cancel= to exit " Value=" =commandKeyConsole:Cancel= pour quitter "/>
   <string Context="Skill UI Has Power Has SP" ID="{{W|=skill.name=}} [{{C|=skill.cost=}}sp]">{{W|=skill.name=}} [{{C|=skill.cost=}} PC]</string>
@@ -1357,10 +1357,10 @@
   <string Context="Skill UI Console List Element" ID=" - =elements.join=" Value=" - =elements.join="/>
   <string Context="Skill UI Console Cursor" ID="{{Y|&gt;}}">{{Y|&gt;}}</string>
   <string Context="Skill UI Console Keybinds" ID="[=commandKeyShort:CmdMoveN=-Up =commandKeyShort:CmdMoveS=-Down =commandKeyShort:CmdMoveW=-Collapse =commandKeyShort:CmdMoveE=-Expand =commandKeyShort:Accept=-Buy]">[=commandKeyShort:CmdMoveN=-Haut =commandKeyShort:CmdMoveS=-Bas =commandKeyShort:CmdMoveW=-Réduire =commandKeyShort:CmdMoveE=-Développer =commandKeyShort:Accept=-Acheter]</string>
-  <string Context="Skill UI Console More" ID="{{W|&lt;More...&gt;}}">{{W|&lt;More...&gt;}}</string>
-  <string Context="Console UI WorldCreationProgress Title" ID="[ Creating World ]">[ Creating World ]</string>
+  <string Context="Skill UI Console More" ID="{{W|&lt;More...&gt;}}">{{W|&lt;Suite...&gt;}}</string>
+  <string Context="Console UI WorldCreationProgress Title" ID="[ Creating World ]">[ Création du monde ]</string>
   <string Context="Console UI WorldCreationProgress Step Complete" ID="{{G|Complete!}}">{{G|C’est terminé !}}</string>
-  <string Context="Message Log Popup Window Title" ID="Message Log">Message Log</string>
+  <string Context="Message Log Popup Window Title" ID="Message Log">Journal des messages</string>
   <string Context="UI.Books nav shortcuts" ID=" [=navLeft=]-Previous Page [=navRight=]-Next Page [=commandKey:Cancel=]-Exit " Value=" [=navLeft=]-Page précédente [=navRight=]-Page suivante [=commandKey:Cancel=]-Quitter "/>
   <string Context="UI.Books static book title" ID="[ {{Y|=title=}} ]">[ {{Y|=title=}} ]</string>
   <string Context="UI.Books static book page" ID="[ Page {{C|=page=}} of {{C|=pagecount=}} ]">[ Page {{C|=page=}} sur {{C|=pagecount=}} ]</string>
@@ -1378,7 +1378,7 @@
   <string Context="Popup AskString ChooseColor" ID="Choose color">Choisissez une couleur</string>
   <string Context="Popup ConsoleUI AskString EnterToConfirm NoFormatting" ID="[Enter to confirm]">[Entrée pour confirmer]</string>
   <string Context="Popup ConsoleUI AskString EnterToConfirm WithFormatting" ID="[{{W|Enter}} to confirm]">[{{W|Entrée}} pour confirmer]</string>
-  <string Context="Popup ConsoleUI PickOption More" ID="{{W|&lt;More...&gt;}}">{{W|&lt;More...&gt;}}</string>
+  <string Context="Popup ConsoleUI PickOption More" ID="{{W|&lt;More...&gt;}}">{{W|&lt;Suite...&gt;}}</string>
   <string Context="Popup PickSeveral Accept" ID="{{y|[=commandKeyConsole:CmdDelete=] Accept}}">{{y|[=commandKeyConsole:CmdDelete=] Accepter}}</string>
   <string Context="Popup PickSeveral DeselectAll" ID="{{y|=commandKeyConsole:Take All= Deselect All}}">{{y|=commandKeyConsole:Take All= Tout désélectionner}}</string>
   <string Context="Popup PickSeveral SelectAll" ID="{{y|=commandKeyConsole:Take All= Select All}}">{{y|=commandKeyConsole:Take All= Tout sélectionner}}</string>
@@ -1414,10 +1414,10 @@
   <string Context="Tinkering ConsoleUI ListOfCommandsAndKeybinds" ID="=commandKeyConsole:Accept= Mod Item  =commandKeyConsole:CmdInsert= List Mods  =commandKeyConsole:Cancel= Exit">=commandKeyConsole:Accept= Modifier l’objet  =commandKeyConsole:CmdInsert= Liste des mods  =commandKeyConsole:Cancel= Quitter</string>
   <string Context="Tinkering ConsoleUI NoItemSchematics" ID="You don't have any item schematics.">Vous n’avez aucun schéma d’objet.</string>
   <string Context="Tinkering ConsoleUI Keybinds &amp; Commands line" ID="=commandKeyConsole:Accept= Build  =commandKeyConsole:V Positive=/=commandKeyConsole:V Negative= Scroll  =commandKeyConsole:Cancel= Exit">=commandKeyConsole:Accept= Construire  =commandKeyConsole:V Positive=/=commandKeyConsole:V Negative= Défiler  =commandKeyConsole:Cancel= Quitter</string>
-  <string Context="Tinkering ConsoleUI Bit Locker" ID="Bit Locker">Bit Locker</string>
+  <string Context="Tinkering ConsoleUI Bit Locker" ID="Bit Locker">Réserve de bits</string>
   <string ID="=have.magnitude=">=have.magnitude=</string>
   <string Context="Tinkering ConsoleUI Bitcost" ID="=bit= =description=">=bit= =description=</string>
-  <string Context="Tinkering ConsoleUI -or-" ID="-or-">- ou...</string>
+  <string Context="Tinkering ConsoleUI -or-" ID="-or-">-ou-</string>
   <string Context="Tinkering FakeIngredient" ID="You can't craft with that =object=.">Vous ne pouvez rien fabriquer avec ceci : =object=.</string>
   <string Context="Tinkering MissingIngredient" ID="You don't have the required ingredient: =ingredients.orList=!">Vous n’avez pas l’ingrédient nécessaire : =ingredients.orList= !</string>
   <string Context="DataDisk InventoryActionEvent MissingRequiredBits" ID="You don't have the required &lt;=bitcost=&gt; bits! You have:&#10;&#10;=bits=" Value="Vous n’avez pas les bits &lt;=bitcost=&gt; requis ! Vous avez :&#10;&#10;=bits="/>
@@ -1445,13 +1445,13 @@
   <string Context="ModDependencies DependencyMissing" ID="Missing">Manquante</string>
   <string Context="ModDependencies Dependency Status" ID="{{=color=|=id= (=version=): =status=}}">{{=color=|=id= (=version=): =status=}}</string>
   <string Context="ModDependencies DependenciesMissing" ID="=modtitle= is missing one or more dependencies.">Il manque une ou plusieurs dépendances à =modtitle=.</string>
-  <string Context="ModDependencies RequiredHeader" ID="{{W|=== Required ===}}">{{W|=== Required ===}}</string>
-  <string Context="ModDependencies OptionalHeader" ID="{{W|=== Optional ===}}">{{W|=== Optional ===}}</string>
+  <string Context="ModDependencies RequiredHeader" ID="{{W|=== Required ===}}">{{W|=== Requises ===}}</string>
+  <string Context="ModDependencies OptionalHeader" ID="{{W|=== Optional ===}}">{{W|=== Facultatives ===}}</string>
   <string Context="ModNewVersion NewVersionAvailable" ID="=modtitle= has a new version available: =version=.">=modtitle= dispose d’une nouvelle version : =version=.</string>
-  <string Context="ModInfo ModLogToClipboard TitleWithVersion" ID="=== =modtitle= =version= Errors ===">=== =modtitle= =version= Errors ===</string>
-  <string Context="ModInfo ModLogToClipboard TitleNoVersion" ID="=== =modtitle= Errors ===">=== =modtitle= Errors ===</string>
+  <string Context="ModInfo ModLogToClipboard TitleWithVersion" ID="=== =modtitle= =version= Errors ===">=== =modtitle= =version= - Erreurs ===</string>
+  <string Context="ModInfo ModLogToClipboard TitleNoVersion" ID="=== =modtitle= Errors ===">=== =modtitle= - Erreurs ===</string>
   <string Context="ModInfo ModLogToClipboard No Errors" ID="None">Aucune</string>
-  <string Context="ModInfo ModLogToClipboard WarningsHeader" ID="== Warnings ==">== Warnings ==</string>
+  <string Context="ModInfo ModLogToClipboard WarningsHeader" ID="== Warnings ==">== Avertissements ==</string>
   <string Context="ModInfo ModLogToClipboard No Warnings" ID="None">Aucun</string>
   <string Context="Journal Map Note, describe directions" ID="=note.location=">=note.location=</string>
   <string Context="Journal Map Note, last visitied" ID="Last visited on =time.day= of =time.month=">Dernière visite : le =time.day= =time.month|de=</string>
@@ -1672,7 +1672,7 @@
   <string Context="DescriptionBuilder Single Title Clause" ID="and =title.toString=">et =title.toString=</string>
   <string Context="DescriptionBuilder Multiple With Clause" ID="with =withClauses.andList=">avec =withClauses.andList=</string>
   <string Context="hostile perception verb" ID="perceive">percevoir</string>
-  <string Context="GetCooldownEvent Willpower Adjustment Reason" ID="=isHigh.if:high:low= =willpower.Name=">=isHigh.if:high:low= =willpower.Name=</string>
+  <string Context="GetCooldownEvent Willpower Adjustment Reason" ID="=isHigh.if:high:low= =willpower.Name=">=willpower.Name= =isHigh.if:élevée:faible=</string>
   <string Context="GetJumpingBehaviorEvent - Default AbilityName" ID="Jump">Saut</string>
   <string Context="GetJumpingBehaviorEvent - Default Verb" ID="jump">sauter</string>
   <string Context="GetMutationTermEvent - Default Term" ID="mutation">mutation</string>
@@ -2262,7 +2262,7 @@
   <string Context="CookingDomainRegenLowtier_OnDamaged Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance">chaque fois que =subject.thisCreature= =subject.verb:subir= des dégâts (=tier.a.number=% de chances),</string>
   <string Context="CookingDomainRegenLowtier_OnDamaged Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance">chaque fois que =subject.thisCreature= =subject.verb:subir= des dégâts (8-10% de chances),</string>
   <string Context="CookingDomainRegenHightier_OnDamaged Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's a 30-40% chance">chaque fois que =subject.thisCreature= =subject.verb:subir= des dégâts (30-40% de chances),</string>
-  <string Context="CookingDomainRegenLowtier_OnSalve Description" ID="whenever =subject.thisCreature= =subject.verb:use= a salve or ubernostrum injector,">chaque fois que =subject.thisCreature= =subject.verb:utiliser= un injecteur de baume ou d’ubernostrum,</string>
+  <string Context="CookingDomainRegenLowtier_OnSalve Description" ID="whenever =subject.thisCreature= =subject.verb:use= a salve or ubernostrum injector,">chaque fois que =subject.thisCreature= =subject.verb:utiliser= un injecteur d’onguent ou d’ubernostrum,</string>
   <string Context="CookingDomainRegenLowtier_BleedResistUnit" ID="=tier.signed= to saves vs. bleeding">=tier.signed= aux jets de sauvegarde contre le saignement</string>
   <string Context="CookingDomainRegenLowtier_BleedResistUnit Description - Unknown rolls" ID="+8-12 to saves vs. bleeding">+8-12 aux jets de sauvegarde contre le saignement</string>
   <string Context="CookingDomainRegenLowtier_RegenerationUnit Description" ID="=tier.signed=% to natural healing rate">=tier.signed=% à la vitesse de guérison naturelle</string>
@@ -2438,7 +2438,7 @@
   <string Context="RealityStabilized ShortCircuitDevice, other user" ID="=user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.">=user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:projeter= des étincelles partout.</string>
   <string Context="RealityStabilized blocked by solid, metal" ID="=subject.The.name= {{electrical|=subject.verb:spark= and =subject.verb:buzz=}} for a moment, but nothing else happens.">=subject.The.name= {{electrical|=subject.verb:étinceler= et =subject.verb:bourdonner=}} un instant, mais rien d’autre ne se passe.</string>
   <string Context="RealityStabilized blocked by solid" ID="=subject.The.name= {{C|=subject.verb:shift= and =subject.verb:waver=}} for a moment, but nothing else happens.">=subject.The.name= {{C|=subject.verb:se décaler= et =subject.verb:vaciller=}} un instant, mais rien d’autre ne se passe.</string>
-  <string Context="Rebuked Effect DisplayName" ID="{{C|rebuked}}">{{C|rebuked}}</string>
+  <string Context="Rebuked Effect DisplayName" ID="{{C|rebuked}}">{{C|réprimandé}}</string>
   <string Context="Rebuked Dismiss" ID="=subject.Does:dismiss= =object.the.name= from =subject.its= service.">=subject.Does:congédier= =object.the.name= de =subject.its:m= service.</string>
   <string Context="Rebuked Applied" ID="=subject.Does:rebuke= =object.the.name= into submission.">=subject.Does:réprimander= =object.the.name= jusqu’à la soumission.</string>
   <string Context="Rebuke Removed" ID="=subject.Does:wander= away disinterestedly.">=subject.Does:s’éloigner= avec indifférence.</string>
@@ -2469,7 +2469,7 @@
   <string Context="TeleportTo default leaveVerb" ID="disappear">disparaître</string>
   <string Context="TeleportTo default arriveVerb" ID="appear">apparaître</string>
   <string Context="GameObject Fail Popup Frozen" ID="You are frozen solid!">Vous êtes =subject.agree:gelé= de part en part !</string>
-  <string Context="GameObject DisplayName Unknown" ID="&lt;unknown&gt;">&lt;unknown&gt;</string>
+  <string Context="GameObject DisplayName Unknown" ID="&lt;unknown&gt;">&lt;inconnu&gt;</string>
   <string Context="GameObject ConfirmUseImportant ConfirmationPopup" ID="=subject.Does:are:single= important. Are you sure you want to =verb= them =extra=?">=subject.Does:être:single= =subject.agree:important=. Voulez-vous vraiment =verb= cet objet =extra= ?</string>
   <string Context="GameObject ConfirmUseImportant DefaultVerb" ID="use">utiliser</string>
   <string Context="RandomlySpendPoints spentPointsReport fragment" ID="=subject.Possessive= base rank in =mutation.name= increases to =mutation.baseLevel|rules=">=subject.Possessive:m= rang de base dans =mutation.name= passe à =mutation.baseLevel|rules=</string>
@@ -2626,9 +2626,9 @@
   <string Context="MarkovBook Accomplishment text" ID="You read =title=.">Vous avez lu =title=.</string>
   <string Context="MarkovBook Accomplishment mural text" ID="In the month of =month= of =year=, =name= penned the influential book, =title=.">Au mois =month|de= de l’an =year=, =name= rédigea un livre influent, =title=.</string>
   <string Context="MarkovBook Accomplishment gospel text" ID="At a remote library near =landmark.nearest=, =name= met with a group of blind scribes and together they penned the beloved codex =title=.">Dans une bibliothèque éloignée près =landmark.nearest|de=, =name= rencontra un groupe de scribes aveugles et, ensemble, ils rédigèrent =title=, le codex tant aimé.</string>
-  <string Context="MarkovBook Decorate Title - (Volume #Roman)" ID="=title=, Vol. =volume.roman=">=title=, Vol. =volume.roman=</string>
-  <string Context="MarkovBook Decorate Title - (Unabridged)" ID="=title=: Unabridged">=title=: Unabridged</string>
-  <string Context="MarkovBook Decorate Title - (n'th edition)" ID="=title=, =edition.ordinal.digits= Edition">=title=, =edition.ordinal.digits= Edition</string>
+  <string Context="MarkovBook Decorate Title - (Volume #Roman)" ID="=title=, Vol. =volume.roman=">=title=, vol. =volume.roman=</string>
+  <string Context="MarkovBook Decorate Title - (Unabridged)" ID="=title=: Unabridged">=title=</string>
+  <string Context="MarkovBook Decorate Title - (n'th edition)" ID="=title=, =edition.ordinal.digits= Edition">=title=, =edition.ordinal.digits= tirage</string>
   <string Context="MarkovBook Long Book, Prefix Editor's Note" ID="{{C|Editor's note:}} =note=&#10;&#10;" Value="{{C|Note de l’éditeur :}} =note=&#10;&#10;"/>
   <string Context="MarkovBook Long Book, Prefix Author's Note" ID="{{C|Author's note:}} =note=&#10;&#10;" Value="{{C|Note de l’auteur :}} =note=&#10;&#10;"/>
   <string Context="MerchantRevealer DisplayName" ID="advertisement for =mapnote.text|initLower=">publicité pour =mapnote.text|initLower=</string>
@@ -2763,10 +2763,10 @@
   <string Context="EquipmentLoadoutManager Equipment Display Name" ID="=subject.shortsingle|strip=">=subject.shortsingle|strip=</string>
   <string Context="EquipmentLoadoutSystem equipment choice for body part" ID="=bodypart.cardinal=: =equipped.shortsingle|strip=">=bodypart.cardinal=: =equipped.shortsingle|strip=</string>
   <string Context="EquipmentLoadoutSystem equipment choice for body part is explicitly not to have any equipment" ID="{{K|=bodypart.cardinal=: Empty}}">{{K|=bodypart.cardinal= : vide}}</string>
-  <string Context="LevelHPGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:hitpoint=">=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:hitpoint=</string>
-  <string Context="LevelSPGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:Skill Point=">=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:Skill Point=</string>
-  <string Context="LevelMPGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:Mutation Point=">=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:Mutation Point=</string>
-  <string Context="LevelAPGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:Attribute Point=">=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:Attribute Point=</string>
+  <string Context="LevelHPGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:hitpoint=">=subject.They= =subject.ternaryVerb#positive:gagner:perdre:afterpronoun= {{rules|=value=}} =value.pluralize:point de vie=</string>
+  <string Context="LevelSPGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:Skill Point=">=subject.They= =subject.ternaryVerb#positive:gagner:perdre:afterpronoun= {{rules|=value=}} =value.pluralize:point de compétence=</string>
+  <string Context="LevelMPGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:Mutation Point=">=subject.They= =subject.ternaryVerb#positive:gagner:perdre:afterpronoun= {{rules|=value=}} =value.pluralize:point de mutation=</string>
+  <string Context="LevelAPGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:Attribute Point=">=subject.They= =subject.ternaryVerb#positive:gagner:perdre:afterpronoun= {{rules|=value=}} =value.pluralize:point d’attribut=</string>
   <string Context="LevelABGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} to each attribute">=subject.They= =subject.ternaryVerb#positive:gagner:perdre:afterpronoun= {{rules|=value=}} à chaque attribut</string>
   <string Context="LevelGainDetailed" ID="=subject.Does:have= gained a level! =subject.They= =subject.is= now level {{C|=level=}}!">=subject.Does:avoir= gagné un niveau ! =subject.They= =subject.is= désormais au niveau {{C|=level=}} !</string>
   <string Context="LevelGain" ID="=subject.Does:gain= a level!">=subject.Does:gagner= un niveau !</string>
@@ -2838,7 +2838,7 @@
   <string Context="MakersMark: Unknown CrafterName" ID="a crafter">un artisan</string>
   <string Context="MakersMark - Description message" ID="=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.">=subject.This:category= =subject.descriptiveCategory|pluralize#subject= =subject.verb:porter= la marque de =names.andList= (=names.pluralize:artisan=).</string>
   <string Context="MakersMark - Get Crafter Name" ID="=subject.refname:MakersMark:long:withTitles|strip=">=subject.refname:MakersMark:long:withTitles|strip=</string>
-  <string Context="Notes" ID="Notes: =note=">Notes: =note=</string>
+  <string Context="Notes" ID="Notes: =note=">Notes : =note=</string>
   <string Context="OriginalItemType Snapshot =originalItem=" ID="=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=">=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=</string>
   <string Context="OriginalItemType Description Prefix" ID="This item is a named =originalItem=.&#10;" Value="Cet objet porte un nom propre ; modèle : =originalItem=.&#10;&#10;"/>
   <string Context="Opening Story Dialog - Joppa" ID="On the =day= of =month=, you arrive at the oasis-hamlet of {{green|Joppa}}, along the far rim of {{Y|Moghra'yi, the Great Salt Desert}}.&#10;&#10;All around you, moisture farmers tend to groves of viridian watervine. There are huts wrought from rock salt and brinestalk.&#10;&#10;On the horizon, {{r|Qud's}} jungles strangle chrome steeples and rusted archways to the earth. Further and beyond, the fabled {{C|Spindle}} rises above the fray and pierces the cloud-ribboned sky." Value="Le =day= =month|de=, vous arrivez au hameau-oasis de {{green|Joppa}}, sur le rebord lointain de {{Y|Moghra’yi, le Grand Désert de Sel}}.&#10;&#10;Tout autour de vous, des fermiers d’humidité entretiennent des bosquets de vigne d’eau viridienne. Des huttes y sont bâties en sel gemme et en tige de saumure.&#10;&#10;À l’horizon, les jungles de {{r|Qud}} étranglent des clochers de chrome et des arches rouillées, qu’elles tirent vers la terre. Plus loin encore, par-delà, le légendaire {{C|Spindle}} s’élève au-dessus de la mêlée et perce le ciel enrubanné de nuages."/>
@@ -3030,7 +3030,7 @@
   <string Context="BootSequence Default VerbOnBootDone" ID="click">cliqueter</string>
   <string Context="BootSequence Default VerbOnBootAborted" ID="bloop">gargouiller</string>
   <string Context="BootSequence Boot Message" ID="=subject.Does#verb=.">=subject.Does#verb=.</string>
-  <string Context="BootSequence Display Adjective" ID="[{{K|=timeLeft= sec}}]" OrderAdjust="40">[{{K|=timeLeft= sec}}]</string>
+  <string Context="BootSequence Display Adjective" ID="[{{K|=timeLeft= sec}}]" OrderAdjust="40">[{{K|=timeLeft= s}}]</string>
   <string Context="Bootsequence Description" ID="=subject.Its= readout indicates that =subject.its= startup sequence will take an estimated =timeLeft.cardinal= more =timeLeft.pluralize:round=.">=subject.Its:m= affichage indique que =subject.its:f= séquence de démarrage durera encore environ =timeLeft.cardinal= =timeLeft.pluralize:tour=.</string>
   <string Context="BreakableInMelee Break Message" ID="=subject.Does:break=.">=subject.Does:break=.</string>
   <string Context="BubbleLevel Sound Message" ID="=subject.Does:plop=.">=subject.Does:plop=.</string>
@@ -3088,8 +3088,8 @@
   <string Context="DataDisk InventoryActionsEvent MissingIngredientList" ID="You don't have the required ingredient: =ingredientList.orlist=">Vous n’avez pas l’ingrédient nécessaire : =ingredientList.orlist=</string>
   <string Context="DataDisk InventoryActionsEvent CannotUseIngredient" ID="You cannot use the ingredient!">Vous ne pouvez pas utiliser l’ingrédient !</string>
   <string Context="DataDisk You tinker up..." ID="=subject.Does:tinker= up =number.a.or.cardinal.names#object=!">=subject.Does:bricoler= =number.a.or.cardinal.names#object= !</string>
-  <string Context="DecoyHologramEmitter ChargeDraw Stat M" ID="Medium">Moyenne</string>
-  <string Context="DecoyHologramEmitter ChargeDraw Stat L" ID="Low">Basse</string>
+  <string Context="DecoyHologramEmitter ChargeDraw Stat M" ID="Medium">moyenne</string>
+  <string Context="DecoyHologramEmitter ChargeDraw Stat L" ID="Low">faible</string>
   <string Context="DecoyHologramEmitter Hologram Description" ID="Light stammers in parallax to form the image of an object. =subject.description.short=">La lumière bégaie en parallaxe pour former l’image d’un objet. =subject.description.short=</string>
   <string Context="DecoyHologram Emitter Appear Message" ID="An image of =subject.property:HologramOf= appears.">Une image =subject.property:HologramOf|de= apparaît.</string>
   <string Context="DecoyHologramEmitter Target Picker Label" ID="Summon Decoy">Invoquer un leurre</string>
@@ -3183,7 +3183,7 @@
   <string Context="Graffiti Text" ID="=markovShort:18|obfuscate=">=markovShort:18|obfuscate=</string>
   <string Context="Graffitied AddGraffiti Infix" ID="Graffiti is scrawled across the surface. It reads: &#10;&#10;&quot;=text|color#foreground=&quot;&#10;" Value="Un graffiti est griffonné sur la surface. On y lit : &#10;&#10;« =text|color#foreground= »&#10;"/>
   <string Context="GreaseBoots Behavior Description" ID="You may walk freely over webs.">Vous pouvez marcher librement sur les toiles.</string>
-  <string Context="Hangable DisplayName Tag" ID="{{y|[hanging]}}" OrderAdjust="0">{{y|[hanging]}}</string>
+  <string Context="Hangable DisplayName Tag" ID="{{y|[hanging]}}" OrderAdjust="0">{{y|[suspendu]}}</string>
   <string Context="Hangable DisplayName Tag" ID="{{y|[on ground]}}" OrderAdjust="0">{{y|[au sol]}}</string>
   <string Context="Harvestable DefaultVerb" ID="harvest">récolter</string>
   <string Context="Harvestable FromRandomTable ShowSource" ID="=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.">=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= pour en tirer =result.a.name=.</string>
@@ -3217,14 +3217,14 @@
   <string Context="MechanicalWings TryStartupFail Bootup" ID="=subject.The.name= =subject.is= still starting up.">=subject.The.name= =subject.is= encore en cours de démarrage.</string>
   <string Context="MechanicalWings TryStartupFail BootupNonObvious" ID="=subject.The.name= =subject.is= unresponsive.">=subject.The.name= =subject.is= sans réaction.</string>
   <string ID="=subject.Does:dissipate=.">=subject.Does:dissipate=.</string>
-  <string Context="MoteProperties GetLitDescription Blazing" ID="{{Y|blazing}}">{{Y|blazing}}</string>
-  <string Context="MoteProperties GetLitDescription Bright" ID="{{W|bright}}">{{W|bright}}</string>
-  <string Context="MoteProperties GetLitDescription Dim" ID="dim">dim</string>
-  <string Context="MoteProperties GetLitDescription Faint" ID="{{K|faint}}">{{K|faint}}</string>
+  <string Context="MoteProperties GetLitDescription Blazing" ID="{{Y|blazing}}">{{Y|éclat ardent}}</string>
+  <string Context="MoteProperties GetLitDescription Bright" ID="{{W|bright}}">{{W|éclat vif}}</string>
+  <string Context="MoteProperties GetLitDescription Dim" ID="dim">éclat faible</string>
+  <string Context="MoteProperties GetLitDescription Faint" ID="{{K|faint}}">{{K|éclat ténu}}</string>
   <string Context="MoveCostMultiplier RulesPostfix" ID="=amount.signed= =statistics[MoveSpeed].name=">=amount.signed= =statistics[MoveSpeed].name=</string>
   <string Context="MovespeedInLiquid RulesPostfix" ID="=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of =liquid=">=amount.signed= =statistics[MoveSpeed].name= dans au moins =minamount= =minamount.pluralize:dram= =liquid|de=</string>
   <string Context="MovespeedInLiquid RulesPostfix" ID="=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of liquid">=amount.signed= =statistics[MoveSpeed].name= dans au moins =minamount= =minamount.pluralize:dram= de liquide</string>
-  <string Context="MultiIntPropertyChanger NameForStatus TechScanning" ID="ActiveSystems">ActiveSystems</string>
+  <string Context="MultiIntPropertyChanger NameForStatus TechScanning" ID="ActiveSystems">Systèmes actifs</string>
   <string Context="MultiNavigationBonus LostReduced AllTerrain" ID="Chance of becoming lost reduced by =min.range#max=%. =part.statusSummary|addParens=">Risque de se perdre réduit de =min.range#max=%. =part.statusSummary|addParens=</string>
   <string Context="MultiNavigationBonus LostReduced OtherTerrain" ID="Chance of becoming lost in other terrain reduced by =min.range#max=%. =part.statusSummary|addParens=">Risque de se perdre sur les autres terrains réduit de =min.range#max=%. =part.statusSummary|addParens=</string>
   <string Context="MultiNavigationBonus LostReduced CertainTerrain" ID="Chance of becoming lost in certain terrain reduced by =min.range#max=%. =part.statusSummary|addParens=">Risque de se perdre sur certains terrains réduit de =min.range#max=%. =part.statusSummary|addParens=</string>
@@ -3261,7 +3261,7 @@
   <string Context="PointedAsteriskBuilder BuildAsteriskName" ID="=points=-pointed asterisk of =useArticle.if:the= {{=color=|=factionName=}}">astérisque à =points= pointes=useArticle.if:= {{=color=|=factionName|de=}}</string>
   <string Context="PortableWall default Message" ID="You open the box and expose the compressed foamcrete to air. It starts to expand.">Vous ouvrez la boîte et exposez à l’air le béton expansé qu’elle comprime. Il commence à gonfler.</string>
   <string Context="PortableWall default DeployingWhat (used in title bar when picking tiles)" ID="Wall">Mur</string>
-  <string Context="PoweredFloating NameForStatus TechScanning" ID="HoverSystems">HoverSystems</string>
+  <string Context="PoweredFloating NameForStatus TechScanning" ID="HoverSystems">Systèmes de sustentation</string>
   <string Context="PoweredFloating FailureMessage" ID="=subject.Does:do= not seem to be able to float at this time.">=subject.Does:ne pas sembler= pouvoir flotter pour le moment.</string>
   <string Context="PoweredFloating CheckFloating Cease Announce" ID="=subject.Does:cease= floating near you.">=subject.Does:cesser= de flotter près de vous.</string>
   <string Context="PoweredFloating CheckFloating FallScoop Announce" ID="=subject.Does:fall= to the ground; you scoop =subject.them= up.">=subject.Does:tomber= par terre ; vous ramassez =subject.the.name=.</string>
@@ -3700,7 +3700,7 @@
   <string Context="BioAmmoLoader SupplyHostWithLiquid Success" ID="=subject.Does:transfer= =liquid.cardinal.drams.of.liquid#amount|strip= to =object.aForNPCSubject.name=.">=subject.Does:transférer= =liquid.cardinal.drams.of.liquid#amount|strip= à =object.aForNPCSubject.name=.</string>
   <string Context="CooldownAmmoLoader GetCoolingdownMessage WithReadout" ID="=subject.Does:need= =left.things:more round:more rounds= before =subject.they= can be fired again.">=subject.Does:avoir= besoin de =left.things:tour supplémentaire:tours supplémentaires= ; ensuite =subject.they= =subject.isplural:pourront:pourra= tirer à nouveau.</string>
   <string Context="CooldownAmmoLoader GetCoolingdownMessage NoReadout" ID="=subject.Does:are= unresponsive as =subject.it.does:cool= down.">=subject.Does:être= sans réaction : =subject.it.does:refroidir=.</string>
-  <string Context="CooldownAmmoLoader CooldownDisplay WithReadout" ID="[=left= sec]">[=left= sec]</string>
+  <string Context="CooldownAmmoLoader CooldownDisplay WithReadout" ID="[=left= sec]">[=left= s]</string>
   <string Context="CooldownAmmoLoader CooldownDisplay NoReadout" ID="[cooldown]">[temps de recharge]</string>
   <string Context="ElectricalDischargeLoader NameForStatus TechScanning" ID="ElectricalDischargeSystem">Système de décharge électrique</string>
   <string Context="ElectricalDischargeLoader MissileWeaponStatusEvent NoEnergyCell" ID="[{{K|empty}}]">[{{K|vide}}]</string>
@@ -3748,8 +3748,8 @@
   <string Context="MagazineAmmoLoader ReloadEvent NoMoreAmmo" ID="You have no more ammo for =object.the.name=.">Vous n’avez plus de munitions pour =object.the.name=.</string>
   <string Context="MagazineAmmoLoader ReloadEvent AlreadyFull" ID="=subject.Does:are= already fully loaded.">=subject.Does:être= déjà pleinement chargé.</string>
   <string Context="MagazineAmmoLoader DisplayName Tag WithAmmo" ID="[=object.name=]">[=object.name=]</string>
-  <string Context="MagazineAmmoLoader DisplayName Tag NoAmmo" ID="[{{K|empty}}]">[{{K|empty}}]</string>
-  <string Context="MagazineAmmoLoader Load Success" ID="You reload =object.the.name= with =ammo.a.or.stack.name=.">Vous rechargez =object.the.name= avec =ammo.a.or.stack.name=.</string>
+  <string Context="MagazineAmmoLoader DisplayName Tag NoAmmo" ID="[{{K|empty}}]">[{{K|vide}}]</string>
+  <string Context="MagazineAmmoLoader Load Success" ID="You reload =object.the.name= with =ammo.a.or.stack.name=.">Vous rechargez =object.the.name= : =ammo.a.or.stack.name=.</string>
   <string Context="MagazineAmmoLoader SupplyWithAmmo AskNumber (ProperName Ammo)" ID="Supply =host.the.name= with how many of =ammo.name:single=? (max=equals==amount=)">Approvisionner =host.the.name= avec combien de =ammo.name:single= ? (max=equals==amount=)</string>
   <string Context="MagazineAmmoLoader SupplyWithAmmo AskNumber" ID="Supply =host.the.name= with how many =ammo.pluralName=? (max=equals==amount=)">Approvisionner =host.the.name= avec combien de =ammo.pluralName= ? (max=equals==amount=)</string>
   <string Context="MagazineAmmoLoader SupplyWithAmmo Success (ProperName Ammo)" ID="=subject.Does:transfer= =ammo.name:single= to =host.aForNPCSubject.name=.">=subject.Does:transférer= =ammo.name:single= à =host.aForNPCSubject.name=.</string>
@@ -3847,7 +3847,7 @@
   <string Context="ModEngraved Description Adjective" ID="{{engraved|engraved}}" OrderAdjust="0">{{engraved|gravé}}</string>
   <string Context="Engraved Postfix" ID="Engraved: This item is engraved with a scene from the life of the ancient =sultanTerm= {{magenta|=sultan=}}:&#10;&#10;=engraving=" Value="Gravé : cet objet est gravé d’une scène de la vie de l’ancien =sultanTerm= {{magenta|=sultan=}} :&#10;&#10;=engraving="/>
   <string Context="ModEngraved Story Marred" ID="&lt;marred and unreadable&gt;">&lt;abîmé et illisible&gt;</string>
-  <string Context="ModExtradimensional Techscanning NameForStatus" ID="***ERROR***">***ERROR***</string>
+  <string Context="ModExtradimensional Techscanning NameForStatus" ID="***ERROR***">***ERREUR***</string>
   <string Context="ModExtradimensional DisplayName Adjective" ID="{{extradimensional|extradimensional}}" OrderAdjust="0">{{extradimensional|extradimensionnel}}</string>
   <string Context="ModExtraDimensional Description" ID="Extradimensional: This item recently materialized in this dimension having inherited some properties from its home dimension, {{O|=dimensionName=}}.&#10;" Value="Extradimensionnel : cet objet s’est récemment matérialisé dans cette dimension après avoir hérité de certaines propriétés de sa dimension d’origine, {{O|=dimensionName=}}.&#10;"/>
   <string Context="ModExtraDimensional Make Popup Title" ID="Pick item">Choisissez un objet</string>
@@ -4139,11 +4139,11 @@
   <string Context="LifeDrain Fail Invalid Target or Self" ID="You cannot syphon vim from =object.the.name=.">Vous ne pouvez pas siphonner la vitalité =object.the.name|de=.</string>
   <string Context="LifeDrain ActivatedAbility Name" ID="Syphon Vim">Siphon de vitalité</string>
   <string Context="LightManip Lase Fail too weak" ID="Your capacity is too weak.">Votre capacité est trop faible.</string>
-  <string Context="LightManip Lase TargetPicker Label" ID="Lase">Lase</string>
+  <string Context="LightManip Lase TargetPicker Label" ID="Lase">Laser</string>
   <string Context="LightManip Lase Fail blackout" ID="The darkness absorbs the laser beam.">L’obscurité absorbe le faisceau laser.</string>
   <string Context="LightManip Lase Fail refracted" ID="=subject.Does#verb= the laser beam!">=subject.Does#verb= le rayon laser !</string>
-  <string Context="LightManip Lase ActivatedAbility Button" ID="Lase (=radius.things:charge=)">Lase (=radius.things:charge=)</string>
-  <string Context="LightManip ActivatedAbility Lase" ID="Lase">Lase</string>
+  <string Context="LightManip Lase ActivatedAbility Button" ID="Lase (=radius.things:charge=)">Laser (=radius.things:charge=)</string>
+  <string Context="LightManip ActivatedAbility Lase" ID="Lase">Laser</string>
   <string Context="LightManip ActivatedAbility AmbientLight" ID="Ambient Light">Lumière ambiante</string>
   <string Context="MassMind Passive With FungalVisionary" ID="You feel a small ripple in space and time.">Vous ressentez une petite ondulation dans l’espace et le temps.</string>
   <string Context="MassMind Passive Exhaust" ID="{{R|Someone reaches through the aggregate mind and exhausts your power!}}">{{R|Quelqu’un vous atteint à travers l’Esprit collectif et épuise votre pouvoir !}}</string>
@@ -4170,7 +4170,7 @@
   <string Context="Psychometry Success Identify" ID="You flush with understanding of the =object.isplural:artifacts':artifact's= past and determine =object.them= to be =object.a.name:single=.">Le passé =object.isplural:de ces artefacts:de cet artefact= vous apparaît soudain, et vous reconnaissez =object.the.name= : =object.a.name:single=.</string>
   <string Context="Psychometry can't identify" ID="=object.This:single= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= method of construction.">=object.This:artefact:single= =object.isplural:artefacts:artefact= =object.is= trop =object.isplural:complexes:complexe= pour que vous déchiffriez =object.its:f= méthode de construction.</string>
   <string Context="Psychometry reverse engineer" ID="You abide the memory of =object.a.or.the==object.shortsingle's= creation. You learn to build =sample.pluralize=.">Vous revivez le souvenir du moment où =object.a.or.the==object.shortsingle's= fut =object.agree:créé=. Vous apprenez à fabriquer =sample.pluralize=.</string>
-  <string Context="Psychometry Ability Placeholder Text" ID="To use Psychometry, interact with an artifact and then choose 'read history with Psychometry.">Pour utiliser la Psychométrie, interagissez avec un artefact, puis choisissez « lire l’histoire avec la Psychométrie ».</string>
+  <string Context="Psychometry Ability Placeholder Text" ID="To use Psychometry, interact with an artifact and then choose 'read history with Psychometry.">Pour utiliser la psychométrie, interagissez avec un artefact, puis choisissez « lire l’histoire avec la psychométrie ».</string>
   <string Context="Psychometry Activated Ability Name" ID="Psychometry">Psychométrie</string>
   <string Context="Psychometry Activate Fail Confused" ID="You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but you are too confused.">Vous vous efforcez d’écarter le voile du temps pour utiliser la psychométrie sur =object.the.name:single=, mais votre confusion est trop grande.</string>
   <string Context="Psychometry Activate Fail Cooldown" ID="You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but your psyche is too exhausted.">Vous vous efforcez d’écarter le voile du temps pour utiliser la psychométrie sur =object.the.name:single=, mais votre psyché est trop épuisée.</string>
@@ -4178,7 +4178,7 @@
   <string Context="Pyrokinesis TargetPicker Label" ID="Toast">Griller</string>
   <string Context="Pyrokinesis ActivatedAbility Name" ID="Toast">Griller</string>
   <string Context="SensePsychic hostile perception verb" ID="sense">percevoir</string>
-  <string Context="SpaceTimeVortex TargetPicker Label" ID="Space-Time Vortex">Vortex de l’espace-temps</string>
+  <string Context="SpaceTimeVortex TargetPicker Label" ID="Space-Time Vortex">Vortex spatio-temporel</string>
   <string Context="SpaceTimeVortex Fail Out Of Range" ID="That target is out of range! (5 squares)">Cette cible est hors de portée ! (5 cases)</string>
   <string Context="SpaceTimeVortex Player Message" ID="You sunder spacetime.">Vous déchirez l’espace-temps.</string>
   <string Context="SpaceTimeVortex Appears Message" ID="=subject.A.name= =subject.verb:appear= =subject.to.the.direction=!">=subject.A.name= =subject.verb:appear= =subject.to.the.direction=!</string>
@@ -4344,7 +4344,7 @@
   <string Context="Stinger strike message log" ID="=subject.Does:strike= =object.aForNPCSubject.name= with =subject.their= =stinger.name=!">=subject.Does:porter= un coup =object.aForNPCSubject.name|au= avec =subject.their:m= =stinger.name= !</string>
   <string Context="Stinger Activated Ability Name" ID="Sting">Piquer</string>
   <string Context="Stinger Resist Venom" ID="=subject.Does:resist= the effects of =object.the.name's:withTitles= venom!">=subject.Does:résister= aux effets =object.the.name's:withTitles:venin|de= !</string>
-  <string Context="Stinger VenomType" ID="poisonous">empoisonné</string>
+  <string Context="Stinger VenomType" ID="poisonous">toxique</string>
   <string Context="Stinger VenomType" ID="confusing">de confusion</string>
   <string Context="Stinger VenomType" ID="paralyzing">paralysant</string>
   <string Context="ThickFur Extra Physical Feature" ID="thick fur">fourrure épaisse</string>
@@ -4684,7 +4684,7 @@
   <string Context="AmputateLimb Fail Cannot Move" ID="You cannot amputate =object.the.name's:withTitles= limbs.">Vous ne pouvez pas amputer =object.the.name's:withTitles:membres=.</string>
   <string Context="AmputateLimb Fail No Limbs" ID="=subject.Does:have= no limbs.">=subject.Does:ne pas avoir= de membres.</string>
   <string Context="AmputateLimb Fail No Limbs Amputatable" ID="=subject.Does:have= no limbs that can be amputated.">=subject.Does:ne pas avoir= de membre qui puisse être amputé.</string>
-  <string Context="AmputateLimb Popup Limb Description" ID="=limb.ordinalName==limb.equipped.name|wrap: (:)=">=limb.ordinalName= =limb.equipped.name|wrap: (:)=</string>
+  <string Context="AmputateLimb Popup Limb Description" ID="=limb.ordinalName==limb.equipped.name|wrap: (:)=">=limb.ordinalName==limb.equipped.name|wrap: (:)=</string>
   <string Context="AmputateLimb Popup Title" ID="Amputate which limb?">Amputer quel membre ?</string>
   <string Context="AmputateLimb Fail Cannot Bring Self" ID="You cannot bring yourself to amputate your =limb.ordinalName=.">Vous ne pouvez pas vous résoudre à amputer =limb.isPlural:vos:votre= =limb.ordinalName=.</string>
   <string Context="AmputateLimb Fail Cannot Amputate Limb Holding Amputating Weapon" ID="=subject.Does:cannot= amputate the =limb.type.name= holding =subject.its.item#weapon=.">=subject.Does:ne pas pouvoir= amputer =limb.type.name|le= qui tient =subject.its.item#weapon=.</string>
@@ -4735,7 +4735,7 @@
   <string Context="Survival Skill Terrain Name" ID="rivers and lakes">rivières et lacs</string>
   <string Context="Charge ActivatedAbility Name" ID="Charge">Charge</string>
   <string Context="Sprint ActivatedAbility Name" ID="Sprint">Sprint</string>
-  <string Context="Sprint Behavior verb" ID="sprint">sprint</string>
+  <string Context="Sprint Behavior verb" ID="sprint">sprinter</string>
   <string Context="Tinker Recharge" ID="You don't have any =bits.bitString= bits, which are required for recharging.">Vous n’avez pas de bits =bits.bitString=, qui sont nécessaires à la recharge.</string>
   <string Context="Tinker Recharge" ID="It would take {{C|=needed=}} =bits.bitString= =needed.ifplural:bits:bit= to fully recharge =object.the.name:single=. You have {{C|=available=}}. How many do you want to use?">Il faudrait {{C|=needed=}} =needed.ifplural:bits:bit= =bits.bitString= pour recharger entièrement =object.the.name:single=. Vous en avez {{C|=available=}}. Combien voulez-vous en utiliser ?</string>
   <string Context="Tinker Recharge" ID="You have =partial.if:partially =recharged =object.the.name:single=.">Vous avez =partial.if:partiellement =rechargé =object.the.name:single=.</string>
@@ -4759,7 +4759,7 @@
   <string Context="StairsUp HowToGoUp" ID="Use =commandKey:CmdMoveU= to ascend.">Utilisez =commandKey:CmdMoveU= pour monter.</string>
   <string Context="StairsUp LockedNoKey" ID="=object.Does:are= locked, and you don't have the key.">=object.Does:être= =object.agree:verrouillé=, et vous n’avez pas la clé.</string>
   <string Context="CrematoryMachineRoomTerminal Additional Option" ID="...">...</string>
-  <string ID="&lt;more...&gt;">&lt;more...&gt;</string>
+  <string ID="&lt;more...&gt;">&lt;suite...&gt;</string>
   <string Context="Container part - default =preposition=" ID="in">dans</string>
   <string Context="Container Fail Cannot Trade" ID="You cannot trade with =object.the.name=.">Vous ne pouvez pas commercer avec =object.the.name=.</string>
   <string Context="Container Not Yours, Confirm Open" ID="That is not owned by you. Are you sure you want to open it?">Cela ne vous appartient pas. Voulez-vous vraiment l’ouvrir ?</string>
@@ -4843,13 +4843,13 @@
   <string Context="Disassembly Message, learned no newline" ID="=itemsMessage= =learnedMessage=">=itemsMessage= =learnedMessage=</string>
   <string Context="Disassembly Message, only bits" ID="=itemsMessage= =bitMessage=">=itemsMessage= =bitMessage=</string>
   <string Context="Disassembly Message, nothing gained" ID="=itemsMessage=">=itemsMessage=</string>
-  <string Context="TinkerData InvalidBlueprint" ID="&lt;invalid blueprint&gt;">&lt;invalid blueprint&gt;</string>
+  <string Context="TinkerData InvalidBlueprint" ID="&lt;invalid blueprint&gt;">&lt;modèle d’objet invalide&gt;</string>
   <string Context="TinkerData MakesABatchOf" ID="Makes a batch of =nummade.cardinal=.">Ça fait un lot de =nummade.cardinal=.</string>
   <string Context="TinkerData Description none" ID="&lt;none&gt;">&lt;aucun&gt;</string>
   <string Context="TinkerData DataDisk PickBlueprint PopupTitle" ID="Pick a Blueprint:">Choisissez un plan :</string>
   <string Context="Unit Add Body Part" ID="Extra =part.name= slot">Emplacement supplémentaire : =part.name=</string>
   <string Context="Unit Cybernetic Install" ID="Cybernetic implant installed">Implant cybernétique installé</string>
-  <string Context="Unit Gain Level" ID="=amount.signed= =amount.pluralize:level=">=amount.signed= =amount.pluralize:level=</string>
+  <string Context="Unit Gain Level" ID="=amount.signed= =amount.pluralize:level=">=amount.signed= =amount.pluralize:niveau=</string>
   <string Context="Unit Gain Experience" ID="=amount.signed= experience">=amount.signed= points d’expérience</string>
   <string Context="Generic out of range error popup message" ID="That is out of range! (=range.things:square=)">C’est hors de portée ! (=range.things:case=)</string>
   <string Context="TargetSelfConfirm" ID="Are you sure you want to target =subject.itself=?">Voulez-vous vraiment vous viser =subject.itself= ?</string>
@@ -4889,7 +4889,7 @@
   <string Context="Settlements Generate Farm Name TitleFinal chance" ID="=prefixPlusSuffix|title=">=prefixPlusSuffix|title=</string>
   <string Context="Settlements Generate Farm Name TitleFinal chance" ID="=article|spaceAfter==prefix|title= =suffix|title=">=article|spaceAfter==suffix|title= =prefix|title|de=</string>
   <string Context="Settlements Generate Farm Name TitleFinal chance" ID="the =suffix|title= of =article|spaceAfter==prefix=">=article|spaceAfter==suffix|title= =prefix|de=</string>
-  <string Context="Replacer =ActivatedAbilityEntry.cooldown.rounds=" ID="=cooldown.things:round=">=cooldown.things:round=</string>
+  <string Context="Replacer =ActivatedAbilityEntry.cooldown.rounds=" ID="=cooldown.things:round=">=cooldown.things:tour=</string>
   <string Context="checkbox basic (checked)" ID="[■]">[■]</string>
   <string Context="checkbox basic (unchecked)" ID="[ ]">[ ]</string>
   <string Context="checkbox with color (checked)" ID="{{y|[{{G|■}}]}}">{{y|[{{G|■}}]}}</string>
@@ -4906,7 +4906,7 @@
   <string Context="keybind" ID="unknown key">touche inconnue</string>
   <string Context="keybind" ID="{{W|Alt}}">{{W|Alt}}</string>
   <string Context="Dimension unset" ID="an uncharted dimension">une dimension inconnue</string>
-  <string Context="Replacer =mound.complete.days=" ID="=days.cardinal= =days.pluralize:day=">=days.cardinal= =days.pluralize:day=</string>
+  <string Context="Replacer =mound.complete.days=" ID="=days.cardinal= =days.pluralize:day=">=days.cardinal= =days.pluralize:jour=</string>
   <string Context="Replacer =mound.complete.days= less than a day" ID="soon">bientôt</string>
   <string Context="Faction Delegate faction.the.name#color" ID="=withArticle.if:the= =displayName|color#color=">=withArticle.if:the= =displayName|color#color=</string>
   <string Context="GameObject toString Player" ID="The Player">Le joueur</string>
@@ -4919,7 +4919,7 @@
   <string Context="default fragment ValuedOre" ID="precious metals">métaux précieux</string>
   <string Context="GameObject Delegate AOrStack Single" ID="=object.a.name:single=">=object.a.name:single=</string>
   <string Context="GameObject Delegate AOrStack Multiple" ID="=object.name=">=object.name=</string>
-  <string Context="Default adjunctNoun" ID="=item.isPlural:set:one=">=item.isPlural:set:one=</string>
+  <string Context="Default adjunctNoun" ID="=item.isPlural:set:one=">=item.isPlural:ensemble:un=</string>
   <string Context="ModGigantic Description Replacer - =what=" ID="item">objet</string>
   <string Context="ModGigantic Description Replacer - =what=" ID="weapon">objet</string>
   <string Context="ModGigantic Description Replacer - Liquid Volume" ID="=optionalIt==subject.verb:hold= twice as much liquid">=optionalIt==subject.verb:contenir= deux fois plus de liquide</string>
@@ -4931,7 +4931,7 @@
   <string Context="ModGigantic Description Replacer - Damage" ID="=optionalIt==subject.verb:have= +3 damage">=optionalIt==subject.verb:infliger= +3 dégâts</string>
   <string Context="ModGigantic Description Replacer - Cudgel" ID="=optionalIt==subject.verb:are|when#useIs= twice as effective when you Slam with =subject.them=">=optionalIt==subject.verb:être|when#useIs= deux fois plus efficace quand vous =subject.them= maniez pour une Percussion</string>
   <string Context="ModGigantic Description Replacer - Axe" ID="=optionalIt==subject.verb:cleave= for -3 AV">=optionalIt==subject.verb:fendre= l’armure pour -3 VA</string>
-  <string Context="ModGigantic Description Replacer - Wielding By Others" ID="=subject.they= must be wielded =twoSlots.if:four:two=-handed by non-gigantic creatures">=subject.they= doit être manié à =twoSlots.if:quatre:deux= mains par les créatures non géantes</string>
+  <string Context="ModGigantic Description Replacer - Wielding By Others" ID="=subject.they= must be wielded =twoSlots.if:four:two=-handed by non-gigantic creatures">=subject.they= =subject.ifPlural:doivent être maniés:doit être manié= à =twoSlots.if:quatre:deux= mains par les créatures non géantes</string>
   <string Context="ModGigantic Description Replacer - Cant Be Wielded By Others" ID="=optionalIt=can only be equipped by gigantic creatures">=optionalIt=seules les créatures géantes peuvent s’en équiper</string>
   <string Context="ModGigantic Description Replacer - Dig" ID="=optionalIt==subject.verb:dig= twice as fast">=optionalIt==subject.verb:creuser= deux fois plus vite</string>
   <string Context="ModGigantic Description Replacer - Finalize No Weapon Properties" ID="=subject.isPlural:These:This= =subject.pluralize#what= =otherProps.andList=.">=subject.isPlural:ces:cet= =subject.pluralize#what= =otherProps.andList=.</string>
@@ -4973,7 +4973,7 @@
   <string Context="Text Replacer listDirectionsTo separate givers (last, and previous had direction)" ID=", or " Value=", ou "/>
   <string Context="Text Replacer listDirectionsTo separate giver (last, and previous had no direction)" ID=" or " Value=" ou "/>
   <string Context="Text Replacer listDirectionsTo separate giver (not last)" ID=", " Value=", "/>
-  <string Context="Text Replacer listDirectionsTo append direction" ID=", =sameDirection.if:also ::==direction=">, =sameDirection.if:also ::==direction=</string>
+  <string Context="Text Replacer listDirectionsTo append direction" ID=", =sameDirection.if:also ::==direction=">, =sameDirection.if:aussi ::==direction=</string>
   <string Context="ProperAndList replacer - collect names" ID="=subject.shortname=">=subject.shortname=</string>
   <string Context="ProperAndList replacer - pluralize name" ID="=name|pluralize=">=name|pluralize=</string>
   <string Context="ProperAndList replacer - proper names" ID="=properNames.andList=">=properNames.andList=</string>
@@ -4996,12 +4996,12 @@
   <string Context="Replacer =number.bytes= kilobytes" ID="=kb:0= KB">=kb:0= KB</string>
   <string Context="Replacer =number.bytes= bytes" ID="=num= bytes">=num= octets</string>
   <string Context="SaveBonus No Effect" ID="no effect">aucun effet</string>
-  <string Context="DelegatesTinkering Cost BitCost" ID="{{K|| Bit Cost |}}&#10;=coststring=" Value="{{K|| Bit Cost |}}&#10;=coststring="/>
-  <string Context="DelegatesTinkering Cost  Ingredients" ID="{{K|| Ingredients |}}">{{K|| Ingredients |}}</string>
-  <string Context="DelegatesTinkering Cost  IngredientsOr" ID="-or-">- ou...</string>
+  <string Context="DelegatesTinkering Cost BitCost" ID="{{K|| Bit Cost |}}&#10;=coststring=" Value="{{K|| Coût en bits |}}&#10;=coststring="/>
+  <string Context="DelegatesTinkering Cost  Ingredients" ID="{{K|| Ingredients |}}">{{K|| Ingrédients |}}</string>
+  <string Context="DelegatesTinkering Cost  IngredientsOr" ID="-or-">-ou-</string>
   <string Context="DelegatesTinkering Cost  Ingredients Item" ID="{{R|X}} =tinkereditem=">{{R|X}} =tinkereditem=</string>
   <string Context="StatLineNode xml template - invalid node name" ID="{{K|%%}}">{{K|%%}}</string>
-  <string Context="StatLineNode xml template" ID="=node.displayName=: =node.statNode#stats=">=node.displayName=: =node.statNode#stats=</string>
+  <string Context="StatLineNode xml template" ID="=node.displayName=: =node.statNode#stats=">=node.displayName= : =node.statNode#stats=</string>
   <string Context="StatNode xml template - invalid node name" ID="{{K|%%}}">{{K|%%}}</string>
   <string Context="XML stat / statline node - Unit pluralization template" ID="=unit|value.pluralize=">=unit|value.pluralize=</string>
   <string Context="TextBuilder.Compound - default space" ID=" " Value=" "/>
@@ -5064,7 +5064,7 @@
   <string Context="KithAndKinGameState MotiveEvidence Esk RumorClue 1" ID="The faundren tell me that Eskhind's sister had a period of complete silence; she may have been ill.">Les faundren me disent que la sœur d’Eskhind a traversé une période de silence complet ; elle était peut-être malade.</string>
   <string Context="KithAndKinGameState MotiveEvidence Esk RumorClueConvo 1" ID="You know auntie Eskhind's little sister, Liihart? She's always been quiet, but she didn't talk at all for, uh, two whole weeks before they left!">Vous connaissez Liihart, la petite sœur de tante Eskhind ? Elle a toujours été discrète, mais elle n’a pas dit un mot pendant, euh, deux semaines entières avant leur départ !</string>
   <string Context="KithAndKinGameState MotiveEvidence Esk ItemClue 0" ID="I found the village stores of Bey Lah untouched; Eskhind must have traded something for her basics.">J’ai trouvé intactes les réserves du village de Bey Lah ; Eskhind a dû échanger quelque chose contre le nécessaire.</string>
-  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClueReveal 0" ID="Whoever stole Kindrish didn't steal from the village stores. These chests are simply packed with dried lah, vinewafers, and waterskins.">Qui a volé Kindrish n’a rien volé dans les réserves du village. Ces coffres débordent de lah séché, de vinewafers et d’outres.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClueReveal 0" ID="Whoever stole Kindrish didn't steal from the village stores. These chests are simply packed with dried lah, vinewafers, and waterskins.">Qui a volé Kindrish n’a rien volé dans les réserves du village. Ces coffres débordent de lah séché, de galettes de vigne et d’outres.</string>
   <string Context="KithAndKinGameState MotiveEvidence Esk ItemClue 1" ID="Eskhind is showing signs of a leg injury. Perhaps she was in a fight. " Value="Eskhind montre les signes d’une blessure à la jambe. Peut-être s’est-elle battue. "/>
   <string Context="KithAndKinGameState MotiveEvidence Esk ItemClueReveal 1" ID="Eskhind appears to be favoring a leg, though she has concealed any injury. " Value="Eskhind semble ménager une jambe, mais elle dissimule toute blessure. "/>
   <string Context="KithAndKinGameState MotiveEvidence Esk LookText 1" ID="Eskhind is favoring a leg.">Eskhind ménage une jambe.</string>

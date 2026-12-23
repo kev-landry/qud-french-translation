@@ -467,6 +467,7 @@
     "chrome": "chrome",
     "Tree of Life": "Arbre de la Vie",
     "Freehold": "Domaine libre",
+    "Spindle": "Spindle",
     "Six Day Stilt": "Six Day Stilt",
     "ironshank": "ironshank",
     "to-hit": "au toucher",
@@ -559,6 +560,7 @@
     "chrome": ["chrome", "chromes", "Chrome"],
     "Tree of Life": ["Arbre de la Vie"],
     "Freehold": ["Domaine libre", "domaine libre", "domaines libres", "Domaines libres"],
+    "Spindle": ["Spindle"],
     "Six Day Stilt": ["Six Day Stilt"],
     "ironshank": ["ironshank"],
     "to-hit": ["au toucher"],
@@ -611,6 +613,7 @@
     "Hydropon": "« l’Hydropon » pour le lieu, « un hydropon » pour le nom commun.",
     "decoy": "Choix de Kevin.",
     "Stopsvalinn": "Le jeu écrit les deux formes ; une seule en français.",
+    "Spindle": "Nom propre de la tour, gardé en anglais ; le nom commun (broche, fuseau) se traduit.",
     "Prime Mover": "Choix de Kevin.",
     "lithified": "Choix de Kevin : « pétrifi- », jamais « lithifi- ».",
     "Sunder Mind": "Nom de la mutation, validé par Kevin (2026-12-23).",
@@ -651,6 +654,28 @@
       {
         "source_contains": "Goatfolk,hate,",
         "reason": "Étiquette staticFaction : le premier champ est l’identifiant de la faction, lu par le jeu, et reste en anglais."
+      }
+    ],
+    "Spindle": [
+      {
+        "context_contains": "Furniture | Lathe | Description",
+        "source_contains": "Handwheel and spindle turn",
+        "reason": "Nom commun : la broche d’un tour, pas la tour de Qud."
+      },
+      {
+        "context_contains": "Furniture | Wire Extruder | Description",
+        "source_contains": "A glinting spindle of steel",
+        "reason": "Nom commun : la broche d’une extrudeuse."
+      },
+      {
+        "context_contains": "HiddenObjects | Bending Gjaus | Description",
+        "source_contains": "A spindle of air-chugging greenculm",
+        "reason": "Nom commun : un fuseau de chaume."
+      },
+      {
+        "context_contains": "Items | PrecisionForceLathe | Description",
+        "source_contains": "a force spindle spins",
+        "reason": "Nom commun : la broche de force d’un tour."
       }
     ]
   },
