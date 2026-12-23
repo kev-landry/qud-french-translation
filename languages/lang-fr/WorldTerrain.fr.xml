@@ -5,22 +5,22 @@
   </object>
   <object Name="TerrainDesertCanyon" Load="Merge">
     <part Name="Render" DisplayName="canyons du désert"/>
-    <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient affamées, et elles se nourrissaient de schiste et de calcaire avant de prendre une pause gonflée dans la Grande Mer Salée. Maintenant, les plaies des fissures sont pourries au rouge et au sel."/>
+    <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient voraces : elles se repurent de schiste et de calcaire, puis prirent, gonflées, leur répit dans la Grande Mer de Sel. À présent, les plaies-fissures ont pourri en cramoisi et en sel."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainDesertCanyon2" Load="Merge">
     <part Name="Render" DisplayName="canyons du désert"/>
-    <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient affamées, et elles se nourrissaient de schiste et de calcaire avant de prendre une pause gonflée dans la Grande Mer Salée. Maintenant, les plaies des fissures sont pourries au rouge et au sel."/>
+    <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient voraces : elles se repurent de schiste et de calcaire, puis prirent, gonflées, leur répit dans la Grande Mer de Sel. À présent, les plaies-fissures ont pourri en cramoisi et en sel."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainDesertCanyon3" Load="Merge">
     <part Name="Render" DisplayName="canyons du désert"/>
-    <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient affamées, et elles se nourrissaient de schiste et de calcaire avant de prendre une pause gonflée dans la Grande Mer Salée. Maintenant, les plaies des fissures sont pourries au rouge et au sel."/>
+    <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient voraces : elles se repurent de schiste et de calcaire, puis prirent, gonflées, leur répit dans la Grande Mer de Sel. À présent, les plaies-fissures ont pourri en cramoisi et en sel."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainDesertCanyon4" Load="Merge">
     <part Name="Render" DisplayName="canyons du désert"/>
-    <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient affamées, et elles se nourrissaient de schiste et de calcaire avant de prendre une pause gonflée dans la Grande Mer Salée. Maintenant, les plaies des fissures sont pourries au rouge et au sel."/>
+    <part Name="Description" Short="Il y a longtemps, les rivières elles-mêmes étaient voraces : elles se repurent de schiste et de calcaire, puis prirent, gonflées, leur répit dans la Grande Mer de Sel. À présent, les plaies-fissures ont pourri en cramoisi et en sel."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSaltmarsh" Load="Merge">
@@ -40,44 +40,44 @@
   </object>
   <object Name="TerrainSaltdunes" Load="Merge">
     <part Name="Render" DisplayName="dunes de sel"/>
-    <part Name="Description" Short="Les dunes de la mer d’ivoire sont comme des vagues gelées en place. Il y a des fissures dans le sel de la terre, bouillonnée par le soleil des joyaux, contractée et cassée. L’horizon fond la ciel avec la vaste plaine de Moghra’yi, le Grand désert de sel."/>
+    <part Name="Description" Short="Les dunes de la mer d’ivoire sont comme des vagues figées sur place. Il y a des fissures dans le sel, là où la terre, cloquée par le soleil serti de joyaux, se contracta et se brisa. L’horizon fond ensemble le ciel et la vaste plaine de Moghra’yi, le Grand Désert de Sel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainSaltdunes2" Load="Merge">
     <part Name="Render" DisplayName="dunes de sel"/>
-    <part Name="Description" Short="Les dunes de la mer d’ivoire sont comme des vagues gelées en place. Il y a des fissures dans le sel de la terre, bouillonnée par le soleil des joyaux, contractée et cassée. L’horizon fond la ciel avec la vaste plaine de Moghra’yi, le Grand désert de sel."/>
+    <part Name="Description" Short="Les dunes de la mer d’ivoire sont comme des vagues figées sur place. Il y a des fissures dans le sel, là où la terre, cloquée par le soleil serti de joyaux, se contracta et se brisa. L’horizon fond ensemble le ciel et la vaste plaine de Moghra’yi, le Grand Désert de Sel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainTremblezone" Load="Merge">
     <part Name="Render" DisplayName="dunes de sel"/>
-    <part Name="Description" Short="Les dunes de la mer d’ivoire sont comme des vagues gelées en place. Il y a des fissures dans le sel de la terre, bouillonnée par le soleil des joyaux, contractée et cassée. L’horizon fond la ciel avec la vaste plaine de Moghra’yi, le Grand désert de sel."/>
+    <part Name="Description" Short="Les dunes de la mer d’ivoire sont comme des vagues figées sur place. Il y a des fissures dans le sel, là où la terre, cloquée par le soleil serti de joyaux, se contracta et se brisa. L’horizon fond ensemble le ciel et la vaste plaine de Moghra’yi, le Grand Désert de Sel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainFlowerfields" Load="Merge">
     <part Name="Render" DisplayName="champs de fleurs"/>
-    <part Name="Description" Short="Le filament prismatique colonise les fissures entre la pourriture salée. Elle dit qu’il y a des prairies ici."/>
+    <part Name="Description" Short="Du filament prismatique colonise les fissures entre les pourritures salées. Il y a des prairies ici, dit-Elle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainJungle" Load="Merge">
     <part Name="Render" DisplayName="jungle"/>
-    <part Name="Description" Short="Les tresses de racines et les rubans de feuilles dimensionnent le sol plat. Quelque chose est chez une feuille abandonnée."/>
+    <part Name="Description" Short="Des tresses de racines et des rubans de frondes donnent ses dimensions au terreau plat. De quelque chose, une feuille délaissée fait la demeure."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainDeepJungle" Load="Merge">
     <part Name="Render" DisplayName="jungle profonde"/>
-    <part Name="Description" Short="Une flore florissante emplit le sol de racines labyrinthiques, et un toit à haute couronne étouffe les derniers rayons de lumière."/>
+    <part Name="Description" Short="Des flores florissantes tassent le terreau de racines denses comme un dédale, et une canopée en haute couronne étouffe les derniers rais de lumière."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainFungalBase" Load="Merge">
     <part Name="Render" DisplayName="Bois arc-en-ciel"/>
-    <part Name="Description" Short="Les spores dansent dans des tourbillons sur des capuchons de champignons kaleidoscopiques. Des rivières de bouillie primordiale, illuminées par le feu, gargouillent une mélodie accélérée."/>
+    <part Name="Description" Short="Des spores dansent en remous sur des chapeaux de champignons kaléidoscopiques. Des rivières de soupe primordiale, baignées d’une lueur de lave, gargouillent une mélodie qui s’anime."/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainMoonStair" Load="Merge">
     <part Name="Render" DisplayName="Escalier de la Lune"/>
-    <part Name="Description" Short="Les prismes hexagonaux émergent de lits de marbre noir, et leurs bords se désintègrent en une rosée de statique tiède. L’Étage murmure à une fréquence basse."/>
+    <part Name="Description" Short="Des prismes hexagonaux jaillissent de lits de marbre noir, et leurs arêtes décohèrent en tiède rosée statique. L’Escalier ronronne à basse fréquence."/>
     <tag Name="IndefiniteArticle" Value="l’"/>
     <tag Name="DefiniteArticle" Value="l’"/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
@@ -94,17 +94,17 @@
   </object>
   <object Name="TerrainHills" Load="Merge">
     <part Name="Render" DisplayName="collines"/>
-    <part Name="Description" Short="Des clignotements dans le graphe d’ondes de pierre au fil du temps."/>
+    <part Name="Description" Short="Des à-coups dans le graphe d’ondes de la pierre au fil du temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainMountains" Load="Merge">
     <part Name="Render" DisplayName="montagnes"/>
-    <part Name="Description" Short="Dans le graphe d’ondes de pierre au fil du temps, où les plaques du monde se sont envahies par la guerre, une paix calme s’est installée."/>
+    <part Name="Description" Short="Dans le graphe d’ondes de la pierre au fil du temps, là où les plaques du monde se tourmentèrent jadis jusqu’à la guerre, une paix tranquille s’est établie."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainBananaGrove" Load="Merge">
     <part Name="Render" DisplayName="bois de bananiers"/>
-    <part Name="Description" Short="Les millions de doigts enfoncés du buisson s’élancent dans une douce opulence."/>
+    <part Name="Description" Short="Le million de doigts entrelacés du bosquet oscille dans une douce opulence. Depuis son recoin de montagnes, des frondes verdoyantes font un nid à la base du Spindle."/>
     <xtagGrammar massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainWater" Load="Merge">
@@ -115,14 +115,14 @@
   <object Name="TerrainRiverSvy" Load="Merge">
     <part Name="Render" DisplayName="rivière Svy"/>
     <xtagGrammar Proper="true" massNoun="false" gender="f"/>
-    <part Name="Description" Short="Svy s’enfonce dans le sol et se jette dans le tissu de la vigne, ses rives sont ombragées par les carcasses de géants."/>
+    <part Name="Description" Short="La Svy se presse par-dessus les pics coiffés de sel et se répand dans le terreau tressé de lianes. Des géants, en carcasses de chrome, ombragent ses rives."/>
     <tag Name="IndefiniteArticle" Value="la"/>
     <tag Name="DefiniteArticle" Value="la"/>
   </object>
   <object Name="TerrainRiverOpal" Load="Merge">
     <part Name="Render" DisplayName="rivière Opal"/>
     <xtagGrammar Proper="true" massNoun="false" gender="f"/>
-    <part Name="Description" Short="Le Spindle scintille en effigie aquatique sur sa surface, elle transporte le granit écrasé à travers un passage de montagne et dans sa forêt feuilletée."/>
+    <part Name="Description" Short="Le Spindle scintille en effigie d’eau à sa surface. Elle charrie du granit broyé par un col de montagne, jusque dans son estuaire feuillu."/>
     <tag Name="IndefiniteArticle" Value="la"/>
     <tag Name="DefiniteArticle" Value="la"/>
   </object>
@@ -136,28 +136,28 @@
     <xtagGrammar Proper="true" massNoun="false" gender="f"/>
     <tag Name="IndefiniteArticle" Value="la"/>
     <tag Name="DefiniteArticle" Value="la"/>
-    <part Name="Description" Short="Yonth déplace le massif vers l’étrange Est et introduit ses eaux anonymes dans Qud. Les poissons se nourrissent de ses chips de basalte."/>
+    <part Name="Description" Short="La Yonth rompt le massif qui mène à l’étrange Est et en fait entrer les eaux sans nom dans Qud. Des choses-poissons se repaissent de ses éclats de basalte."/>
   </object>
   <object Name="TerrainMountainStream" Load="Merge">
     <part Name="Render" DisplayName="ruisseau de montagne"/>
-    <part Name="Description" Short="Les Alpes anciennes s’ouvrent dans le passé éternel et se remplissent d’une eau fraîche."/>
+    <part Name="Description" Short="De vieilles alpes, ouvertes dans le passé sans âge, s’emplissent d’une fraîche saumure."/>
     <xtagGrammar massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainLakeHinnom" Load="Merge">
     <part Name="Render" DisplayName="lac Hinnom"/>
-    <part Name="Description" Short="Les doigts de corail poussent du tronc de l’éponge et perçant la floraison des algues, où les esh blancs affluent par centaines."/>
+    <part Name="Description" Short="Des doigts de corail pointent hors du lit d’éponge et percent l’efflorescence d’algues, où les esh blancs s’assemblent par centaines."/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainPalladiumReef" Load="Merge">
     <part Name="Render" DisplayName="Récif de Palladium"/>
-    <part Name="Description" Short="Une arcologie de polypes brillants s’étend sur les treillis soudés de l’Antiquité, et une riche diversité de vie les peuple."/>
+    <part Name="Description" Short="Une arcologie de polypes éclatants s’arque par-dessus le treillis soudé d’autrefois, et une riche diversité de vie la peuple."/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainRuins" Load="Merge">
     <part Name="Render" DisplayName="ruines"/>
-    <part Name="Description" Short="Les mystérieuses œuvres des Dévoreurs, enveloppées de vigne, s’effondrent ici, tissées sur la tour cyclope dans un passé éternel. Les échafauds et les parapets en chrome qui s’élèvent au-dessus des grappes de schiste laissent deviner les labyrinthes qui les entourent."/>
+    <part Name="Description" Short="Ici s’effritent les ouvrages des mystérieux Dévoreurs, emmaillotés de lianes, façonnés au tour cyclopéen dans un passé sans âge. Des clochers et des parapets de chrome, qui s’élèvent au-dessus de l’étreinte du schiste, laissent deviner les labyrinthes au-dessous."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TerrainBaroqueRuins" Load="Merge">
@@ -167,7 +167,7 @@
   </object>
   <object Name="TerrainJoppa" Load="Merge">
     <part Name="Render" DisplayName="Joppa"/>
-    <part Name="Description" Short="Les fourmis dans la paille viridienne, les agriculteurs aspirent les dernières gouttes d’humidité vierge de la terre salée."/>
+    <part Name="Description" Short="Fourmis dans la paille viridienne, les cultivateurs soutirent les dernières gouttes d’humidité immaculée à la terre pailletée de sel."/>
     <xtagGrammar Proper="true" massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainJoppaRuins" Load="Merge">
@@ -177,14 +177,14 @@
   </object>
   <object Name="TerrainTheSpindle" Load="Merge">
     <part Name="Render" DisplayName="Spindle"/>
-    <part Name="Description" Short="Ici se trouve le sol sacré où le Spindle, une aiguille sans longueur en bleu maya, fait éclater la terre revêtue de tombes et perce le firmament."/>
+    <part Name="Description" Short="Ici s’étend le sol consacré où le Spindle, aiguille sans longueur d’un bleu maya, rompt la terre parée de tombes et perce le firmament."/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
   </object>
   <object Name="TerrainOmonporch" Load="Merge">
     <part Name="Render" DisplayName="Omonporch"/>
-    <part Name="Description" Short="Dans l’ombre des arbres étouffants, les centaines d’arches et de bassins des monuments funéraires s’envolent, regardant au-dessus des arcades en marbre qui couvrent les catacombes des Dévoreurs de terre."/>
+    <part Name="Description" Short="À travers l’ombrage d’arbres étouffants volent les cent arches et contreforts de monuments funéraires. Ils se penchent sur des arcades de marbre qui coiffent les catacombes des Dévoreurs de la terre."/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainKyakukya" Load="Merge">
@@ -194,7 +194,7 @@
   </object>
   <object Name="TerrainRedRock" Load="Merge">
     <part Name="Render" DisplayName="Red Rock"/>
-    <part Name="Description" Short="Une surface naturellement rouge de pierre sort du rocher salé."/>
+    <part Name="Description" Short="Un affleurement de pierre, naturellement rougi, saille hors du roc salé."/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainJoppaRedrockChannel" Load="Merge">
@@ -216,7 +216,7 @@
   </object>
   <object Name="TerrainGritGate" Load="Merge">
     <part Name="Render" DisplayName="Grit Gate"/>
-    <part Name="Description" Short="La moitié supérieure de la porte colossale est encore debout, inscrite avec des runes de cent langues indéchiffrables. En dessous de ses barres chromées, un large passage s’ouvre dans la terre humide de la jungle."/>
+    <part Name="Description" Short="Debout encore, la moitié supérieure de la porte colossale, où sont inscrites les runes de cent langues indéchiffrables. Sous ses palis de chrome, un large passage s’ouvre dans le terreau de la jungle."/>
     <xtagGrammar Proper="true" massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainRustWell" Load="Merge">
@@ -226,22 +226,22 @@
   </object>
   <object Name="TerrainGolgotha" Load="Merge">
     <part Name="Render" DisplayName="Golgotha"/>
-    <part Name="Description" Short="Enveloppés dans la jungle pourrie sont les bouches des grottes de rouille de Golgotha, le cimetière du chrome."/>
+    <part Name="Description" Short="Dans le linceul de la jungle pourrissante s’ouvrent les bouches des grottes de rouille de Golgotha, cimetière du chrome."/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>
   </object>
   <object Name="TerrainBethesdaSusa" Load="Merge">
     <part Name="Render" DisplayName="Bethesda Susa"/>
-    <part Name="Description" Short="La pierre déplacée depuis des siècles entoure l’architecture sans angle de la grotte de Bethsaïda."/>
+    <part Name="Description" Short="La pierre, déplacée par les éons, ensevelit l’architecture sans angles du repaire de Bethsaïda."/>
     <xtagGrammar Proper="true" massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainAsphaltMines" Load="Merge">
     <part Name="Render" DisplayName="mines d’asphalte"/>
-    <part Name="Description" Short="Les décombres entourent cette mine abandonnée où les tribus antiques ont aspiré le sang noir à leurs propres fins inscrutables."/>
+    <part Name="Description" Short="Des décombres enserrent cette mine abandonnée, où d’antiques tribus siphonnèrent le sang noir pour leurs propres fins impénétrables."/>
     <xtagGrammar iArticle="les" gender="f"/>
   </object>
   <object Name="TerrainRustedArchway" Load="Merge">
     <part Name="Render" DisplayName="arche rouillée"/>
-    <part Name="Description" Short="Un arc de rouille peint le ciel et entoure le chemin qu’avaient emprunté les gigantes en chrome."/>
+    <part Name="Description" Short="Un arc de rouille peint le ciel et encercle le chemin que prirent jadis des gargantuas en chrome."/>
     <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="TerrainEynRoj" Load="Merge">
@@ -253,7 +253,7 @@
   </object>
   <object Name="TerrainPalladiumReef 3l" Load="Merge">
     <part Name="Render" DisplayName="Domaine libre d’Yd"/>
-    <part Name="Description" Short="La topologie des tuyaux colorés montés dans le lit d’éponge est une étoile de la communauté lyrique."/>
+    <part Name="Description" Short="Une topologie de tuyauterie teinte, montée dans le lit d’éponge, est l’étoile polaire de la communauté lyrique."/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
     <xtagGrammar Proper="true" massNoun="false" gender="m"/>

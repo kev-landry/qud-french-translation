@@ -5,6 +5,7 @@
     <relictypemapping Name="poignard" Type="ShortBlade"/>
     <relictypemapping Name="dague" Type="ShortBlade"/>
     <relictypemapping Name="épée" Type="LongBlade"/>
+    <!-- "l’épée", "outil de l’étoile" and "Lire l’horoscope": former texts of HistorySpice.jsonc, still in the history of older saves -->
     <relictypemapping Name="l’épée" Type="LongBlade"/>
     <relictypemapping Name="marteau" Type="Cudgel"/>
     <relictypemapping Name="masse" Type="Cudgel"/>
@@ -28,6 +29,7 @@
     <relictypemapping Name="gantelets" Type="Hands"/>
     <relictypemapping Name="orbe flottant" Type="Floating"/>
     <relictypemapping Name="artefact" Type="Artifact"/>
+    <relictypemapping Name="instrument stellaire" Type="Artifact"/>
     <relictypemapping Name="outil de l’étoile" Type="Artifact"/>
     <relictypemapping Name="fusil" Type="Rifle"/>
     <relictypemapping Name="arme longue" Type="Rifle"/>
@@ -39,6 +41,7 @@
     <relictypemapping Name="philosophie" Type="Book"/>
     <relictypemapping Name="hypothèse" Type="Book"/>
     <relictypemapping Name="récit" Type="Book"/>
+    <relictypemapping Name="horoscope" Type="Book"/>
     <relictypemapping Name="Lire l’horoscope" Type="Book"/>
     <relictypemapping Name="allégorie" Type="Book"/>
     <relictypemapping Name="vérité hivernale" Type="Book"/>

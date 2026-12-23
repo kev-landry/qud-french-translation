@@ -188,7 +188,7 @@
       <text>Présentez vos preuves à la Gardienne Neelahind et accusez la personne qui a volé Kindrish.</text>
     </step>
   </quest>
-  <quest ID="The Buried Watchers" Name="Les veilleurs ensevelis" Accomplishment="Vous avez rendu visite à une communauté de mopango établie dans la Tombe." Hagiograph="Dans les profondeurs de la Tombe des Dévoreurs à Omonporch, =name= découvrit un clan de mopango en plein rituel secret. Iel accueillit le sultan parmi les siens et révéla ses secrets à =player.objective=." Gospel="Dans les profondeurs de la Tombe des Dévoreurs à Omonporch, =name= découvrit un clan de mopango en plein rituel secret. Iel accueillit le =sultanTerm= parmi les siens et révéla ses secrets à =player.objective=.">
+  <quest ID="The Buried Watchers" Name="Les veilleurs ensevelis" Accomplishment="Vous avez rendu visite à une coterie de mopango établie dans la Tombe." Hagiograph="Dans les profondeurs de la Tombe des Dévoreurs, à Omonporch, =name= surprit un clan de mopango en plein rituel secret. Le clan accueillit le sultan en son sein et partagea ses secrets avec =player.objective=." Gospel="Dans les profondeurs de la Tombe des Dévoreurs, à Omonporch, =name= surprit un clan de mopango en plein rituel secret. Le clan accueillit le =sultanTerm= en son sein et partagea ses secrets avec =player.objective=.">
     <step ID="Visit the Mopango Settlement in the Tomb of the Eaters" Name="Visiter la colonie mopango de la Tombe des Dévoreurs">
       <text>Trouvez Vivira, une tourelle amicale des catacombes du nord-ouest, et dites-lui que Zothom vous envoie.</text>
     </step>
@@ -207,9 +207,9 @@
       <text>Choisissez la meilleure façon d’employer le dispositif répulsif.</text>
     </step>
   </quest>
-  <quest ID="Tomb of the Eaters" Name="Tombe des Dévoreurs" Accomplishment="Vous avez quitté la Tombe des Dévoreurs après avoir désactivé le champ magnétique du Spindle.">
-    <step ID="Recover the Mark of Death" Name="Récupérer la Marque de la Mort">
-      <text>Retrouvez le sceau perdu utilisé par les Dévoreurs pour marquer leurs morts.</text>
+  <quest ID="Tomb of the Eaters" Name="Tombe des Dévoreurs" Accomplishment="Vous avez quitté la Tombe des Dévoreurs après avoir réussi à désactiver le champ magnétique du Spindle.">
+    <step ID="Recover the Mark of Death" Name="Retrouver la Marque de la Mort">
+      <text>Retrouvez le sceau perdu dont les Dévoreurs marquaient leurs morts.</text>
     </step>
     <step ID="Inscribe the Mark" Name="Inscrire la Marque">
       <text>Tatouez la Marque sur votre corps.</text>
@@ -217,7 +217,7 @@
     <step ID="Enter the Tomb of the Eaters" Name="Entrer dans la Tombe des Dévoreurs">
       <text>Trouvez un moyen d’entrer dans la Tombe scellée.</text>
     </step>
-    <step ID="Ascend the Tomb and Cross into Brightsheol" Name="Gravir la Tombe et gagner Brightsheol">
+    <step ID="Ascend the Tomb and Cross into Brightsheol" Name="Gravir la Tombe et passer dans Brightsheol">
       <text>Gravissez la Tombe et trouvez la chambre funéraire de Resheph. De là, découvrez un moyen de gagner Brightsheol.</text>
     </step>
     <step ID="Disable the Spindle's Magnetic Field" Name="Désactiver le champ magnétique du Spindle">
@@ -227,7 +227,7 @@
       <text>Retournez à Grit Gate et parlez à Barathrum.</text>
     </step>
   </quest>
-  <quest ID="Landing Pads" Name="Pistes d’atterrissage">
+  <quest ID="Landing Pads" Name="Des feuilles où se poser">
     <step ID="Consult Settlements" Name="Consulter les communautés">
       <text>Convainquez les dirigeants d’au moins trois communautés d’offrir un refuge aux slynth.</text>
     </step>
@@ -240,25 +240,25 @@
   </quest>
   <quest ID="Return to the Hydropon" Name="Retour à l’Hydropon">
     <step ID="Return to the Hydropon" Name="Retourner à l’Hydropon">
-      <text>Une fois les slynth installés dans leur nouveau foyer, parlez à Thah à l’Hydropon.</text>
+      <text>Une fois les slynth arrivés dans leur nouveau foyer, parlez à Thah à l’Hydropon.</text>
     </step>
   </quest>
-  <quest ID="If, Then, Else" Name="Si, alors, sinon" Accomplishment="Vous avez aidé Chavvah, l’Arbre de la Vie, à accomplir le rituel du -sinon et à se séparer pour toujours de l’un de ses carillons-entités." Hagiograph="Beauté de la soustraction ! Sécateur au poing, =name= tailla l’Arbre de la Vie pour lui donner une forme plus esthétique." Gospel="Agissant en accord avec les nombreuses volontés de l’Arbre de la Vie, =name= apporta une pierre de transit au Soft lumineux sous le tronc de Chavvah. Là, =player.subjective= accomplit un rituel secret et regagna la surface, et rien en =player.objective= ne fut plus jamais pareil.">
+  <quest ID="If, Then, Else" Name="Si, alors, sinon" Accomplishment="Vous avez aidé Chavvah, l’Arbre de la Vie, à accomplir le rituel du -sinon et à retrancher pour toujours l’un de ses carillons-entités." Hagiograph="Beauté de la soustraction ! L’=player.agree:élagueur= =name= tailla l’Arbre de la Vie pour lui donner une forme plus esthétique." Gospel="Agissant en accord avec les nombreuses volontés de l’Arbre de la Vie, =name= apporta une roche de transit au Soft lumineux, sous le tronc de Chavvah. Là, =player.subjective= accomplit un rituel secret et regagna la surface, =player.agree:changé= à jamais.">
     <step ID="Gather Tau's Chime" Name="Récupérer le carillon de Tau">
-      <text>Récupérez le carillon de Tau sur sa branche du Keter.</text>
+      <text>Récupérez le carillon de Tau sur sa branche, dans le keter.</text>
     </step>
     <step ID="Go to the Bottom of Taproot" Name="Atteindre le fond de la Racine pivotante">
-      <text>Descendez le long de la racine pivotante de Chavvah jusqu’à son extrémité, 40 strates plus bas.</text>
+      <text>Descendez le long de la racine pivotante de Chavvah jusqu’à son extrémité, à 40 strates de profondeur.</text>
     </step>
     <step ID="Reunite Tau with Her Chime" Name="Réunir Tau et son carillon">
-      <text>Mettez son carillon en contact avec la Racine pivotante et achevez le rituel du -sinon.</text>
+      <text>Touchez la Racine pivotante avec son carillon et achevez le rituel du -sinon.</text>
     </step>
     <step ID="Return to the Keter" Name="Retourner au Keter">
-      <text>Retournez au Keter et parlez à Dyvvrach.</text>
+      <text>Retournez au keter et parlez à Dyvvrach.</text>
     </step>
   </quest>
   <quest ID="The Golem" Name="Le Golem" Accomplishment="">
-    <step ID="Soup" Name="Obtenir le fluide sanguin">
+    <step ID="Soup" Name="Se procurer le fluide sanguin">
       <text>Apportez 20 drams de soupe primordiale à Pax Klanq.</text>
     </step>
     <step ID="Body" Name="Choisir un corps">
@@ -287,42 +287,42 @@
     <step ID="Barathrum" Name="Préparer l’ascension">
       <text>Faites entrer Barathrum dans le golem.</text>
     </step>
-    <step ID="Ascend" Name="Entamer l’ascension">
+    <step ID="Ascend" Name="Faire l’ascension">
       <text>Activez les mécanismes d’ascension du Spindle.</text>
     </step>
   </quest>
   <quest ID="Reclamation" Name="Reconquête">
     <property Name="MessageLeaving">
-      Quitter le champ de bataille pourrait donner aux Templiers le temps de se regrouper et alourdir les pertes barathrumites. Poursuivre ?
+      Quitter le champ de bataille pourrait donner aux Templiers le temps de se regrouper et alourdir les pertes barathrumites. Continuer ?
       </property>
     <property Name="MessageArrival">
       {{m|ULLLLLLLLLLLLQ !}}
       
-      La douloureuse plainte du monde poussée par le Nephilim retentit, et votre corps palpite dans l’air électrique !
+      Le gémissement de monde endolori des Nephilim retentit, et votre corps palpite dans l’air électrique !
       
-      Il est arrivé, {{R|=direction=}}.
+      La bête est arrivée, {{R|=direction=}}.
       </property>
     <property Name="MessageArrivalSuper">
       {{m|QQQYQQQYQQQYQQQYQQQ !}}
 
-      Les éjectas d’une explosion stellaire pleuvent en rubans incandescents, et les plaintes indicibles de l’univers primordial manquent d’annihiler votre corps !
+      Les éjectas d’un sursaut d’étoiles pleuvent en rubans ardents, et peu s’en faut que les gémissements indicibles de l’univers primordial ne nient votre corps jusqu’au néant !
 
       =name= descend, {{R|=direction=}}.
       </property>
     <step ID="Warleader1" Name="Vaincre =name=">
-      <text>Éliminez la menace du chef de guerre templier aux abords d’Omonporch.</text>
+      <text>Écartez des abords d’Omonporch la menace du chef de guerre templier.</text>
     </step>
     <step ID="Warleader2" Name="Vaincre =name=">
-      <text>Éliminez la menace du chef de guerre templier aux abords d’Omonporch.</text>
+      <text>Écartez des abords d’Omonporch la menace du chef de guerre templier.</text>
     </step>
     <step ID="Warleader3" Name="Vaincre =name=">
-      <text>Éliminez la menace du chef de guerre templier aux abords d’Omonporch.</text>
+      <text>Écartez des abords d’Omonporch la menace du chef de guerre templier.</text>
     </step>
     <step ID="Warleader4" Name="Vaincre =name=">
-      <text>Éliminez la menace du chef de guerre templier aux abords d’Omonporch.</text>
+      <text>Écartez des abords d’Omonporch la menace du chef de guerre templier.</text>
     </step>
-    <step ID="Nephal" Name="La bête qui rôde">
-      <text>Éliminez la menace de =name=.</text>
+    <step ID="Nephal" Name="La bête qui se traîne">
+      <text>Éliminez la menace que représente =name=.</text>
     </step>
   </quest>
 </quests>

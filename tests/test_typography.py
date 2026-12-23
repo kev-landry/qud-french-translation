@@ -277,7 +277,7 @@ class RealTableTests(unittest.TestCase):
         names = [elem.get('Name') for elem in ET.parse(typography.LANG / 'Relics.fr.xml').getroot().iter('relictypemapping')]
         matching = [name for name in names if name.casefold() in texts]
         self.assertGreaterEqual(len(matching), 40)
-        for name in ('l’épée', 'outil de l’étoile', 'Lire l’horoscope'):
+        for name in ('épée', 'instrument stellaire', 'horoscope'):
             self.assertIn(name, matching)
 
 

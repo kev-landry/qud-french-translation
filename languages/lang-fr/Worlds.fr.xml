@@ -4,22 +4,22 @@
   <world Name="Tzimtzlum" Load="Merge" DisplayName="Tzimtzlum"/>
   <world Name="Interior" Load="Merge" DisplayName="À l’intérieur">
     <cell Name="Golem" Load="Merge">
-      <zone Level="10" x="1" y="1" Load="Merge" Name="puits de contrôle" NameContext="Le Golem" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="fosse de commande" NameContext="le golem" IndefiniteArticle="une" DefiniteArticle="la"/>
     </cell>
     <cell Name="TempleMechaMkI" Load="Merge">
-      <zone Level="10" x="1" y="1" Load="Merge" Name="puits de contrôle" NameContext="Temple mecha mk I" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="fosse de commande" NameContext="le mécha du temple mk I" IndefiniteArticle="une" DefiniteArticle="la"/>
     </cell>
     <cell Name="TempleMechaMkII" Load="Merge">
-      <zone Level="10" x="1" y="1" Load="Merge" Name="puits de contrôle" NameContext="Temple mecha mk II" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="fosse de commande" NameContext="le mécha du temple mk II" IndefiniteArticle="une" DefiniteArticle="la"/>
     </cell>
     <cell Name="Mover" Load="Merge">
-      <zone Level="10" x="1" y="1" Load="Merge" Name="atrium" NameContext="Déplaceur" IndefiniteArticle="l’" DefiniteArticle="l’"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="atrium" NameContext="le mouveur" IndefiniteArticle="un" DefiniteArticle="l’"/>
     </cell>
     <cell Name="ShevaStarship" Load="Merge">
-      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Exode" NameContext="Le quai du voyageur" IndefiniteArticle="" DefiniteArticle=""/>
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Exode" NameContext="le Quai de l’Astronaute" IndefiniteArticle="" DefiniteArticle=""/>
     </cell>
     <cell Name="ShevaStarCarousel" Load="Merge">
-      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Vqvtl 3" NameContext="Le quai du voyageur" IndefiniteArticle="" DefiniteArticle=""/>
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="vqvtl 3" NameContext="le Quai de l’Astronaute" IndefiniteArticle="" DefiniteArticle=""/>
     </cell>
     <cell Name="Coda" Load="Merge">
       <zone Level="10" x="1" y="1" Load="Merge" Name="coda" IndefiniteArticle="la" DefiniteArticle="la"/>
@@ -44,8 +44,8 @@
       <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="grottes sous le lac Hinnom" IndefiniteArticle="les" DefiniteArticle="les"/>
     </cell>
     <cell Name="PalladiumReefCell" Load="Merge">
-      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus du récif de Palladium" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="récif de Palladium" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus du Récif de Palladium" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="Récif de Palladium" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="récif souterrain" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="YdFreeholdCell" Load="Merge">
@@ -56,7 +56,7 @@
       <zone Level="11" x="1" y="1" Load="Merge" ProperName="true" Name="Domaine libre d’Yd" IndefiniteArticle="le" DefiniteArticle="le"/>
     </cell>
     <cell Name="MoonStairCell" Load="Merge">
-      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de l’escalier de la Lune" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de l’Escalier de la Lune" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="Escalier de la Lune" IndefiniteArticle="l’" DefiniteArticle="l’"/>
       <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="escalier souterrain" IndefiniteArticle="un" DefiniteArticle="l’"/>
     </cell>
@@ -93,19 +93,19 @@
       <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="jungle profonde souterraine" IndefiniteArticle="une" DefiniteArticle="la"/>
     </cell>
     <cell Name="Fungal" Load="Merge">
-      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus du bois d’arc-en-ciel" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Bois d’arc-en-ciel" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="" NameContext="Le bois de l’arc-en-ciel"/>
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus du Bois arc-en-ciel" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Bois arc-en-ciel" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="" NameContext="le Bois arc-en-ciel"/>
     </cell>
     <cell Name="Fungal Outskirts" Load="Merge">
-      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus du bois d’arc-en-ciel" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Bois d’arc-en-ciel" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="" NameContext="Le bois de l’arc-en-ciel"/>
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus du Bois arc-en-ciel" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Bois arc-en-ciel" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="" NameContext="le Bois arc-en-ciel"/>
     </cell>
     <cell Name="DesertCanyon" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus du canyon du désert" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="canyon du désert" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="canyon du désert souterrain" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="canyon souterrain du désert" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="Hills" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des collines" IndefiniteArticle="le" DefiniteArticle="le"/>
@@ -114,17 +114,17 @@
     </cell>
     <cell Name="Mountains" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des montagnes" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="montagnes" IndefiniteArticle="les" DefiniteArticle="les"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="montagnes" IndefiniteArticle="des" DefiniteArticle="les"/>
       <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="montagnes souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
     </cell>
     <cell Name="SaltDesertCell" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus du désert salé" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="désert salé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="désert de sel souterrain" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="désert salé souterrain" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="SixDayStilt" Load="Merge">
-      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des Stiltgrounds" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="" NameContext="Les Stiltgrounds"/>
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des terres du Stilt" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="" NameContext="les terres du Stilt"/>
       <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Six Day Stilt" IndefiniteArticle="le" DefiniteArticle="le"/>
     </cell>
     <cell Name="Kyakukya" Load="Merge">
@@ -136,28 +136,28 @@
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de Joppa" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="périphérie" NameContext="Joppa" IndefiniteArticle="la" DefiniteArticle="la"/>
       <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Joppa" IndefiniteArticle="" DefiniteArticle=""/>
-      <zone Level="11" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="12" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="13" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="14" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="14" x="1" y="0" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11" x="1" y="1" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="12" x="1" y="1" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="13" x="1" y="1" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="14" x="1" y="1" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="14" x="1" y="0" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="JoppaRuins" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de Joppa" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="périphérie" NameContext="Joppa" IndefiniteArticle="la" DefiniteArticle="la"/>
       <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Joppa" IndefiniteArticle="" DefiniteArticle=""/>
-      <zone Level="11" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="12" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="13" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="14" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="14" x="1" y="0" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11" x="1" y="1" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="12" x="1" y="1" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="13" x="1" y="1" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="14" x="1" y="1" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="14" x="1" y="0" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="Rustwell" Load="Merge">
-      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des puits de rouille" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="1" y="1" Load="Merge" Name="Rustwell" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="11" x="1" y="1" Load="Merge" Name="Rustwell" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="12" x="1" y="1" Load="Merge" Name="Rustwell" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="13" x="1" y="1" Load="Merge" Name="Rustwell" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des Puits de rouille" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="puits de rouille" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11" x="1" y="1" Load="Merge" Name="puits de rouille" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="12" x="1" y="1" Load="Merge" Name="puits de rouille" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="13" x="1" y="1" Load="Merge" Name="puits de rouille" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="Gritgate" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de Grit Gate" IndefiniteArticle="le" DefiniteArticle="le"/>
@@ -169,15 +169,15 @@
       <zone Level="13" x="1" y="1" Load="Merge" Name="niveau d’entrée" NameContext="Grit Gate" IndefiniteArticle="un" DefiniteArticle="le"/>
       <zone Level="13" x="2" y="0" Load="Merge" ProperName="true" Name="Grit Gate" IndefiniteArticle="" DefiniteArticle=""/>
       <zone Level="13" x="1" y="0" Load="Merge" ProperName="true" Name="Grit Gate" IndefiniteArticle="" DefiniteArticle=""/>
-      <zone Level="14" x="1" y="0" Load="Merge" ProperName="true" Name="Barathrum’s Study" NameContext="Grit Gate" IndefiniteArticle="" DefiniteArticle=""/>
+      <zone Level="14" x="1" y="0" Load="Merge" ProperName="true" Name="cabinet de Barathrum" NameContext="Grit Gate" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="15" x="1" y="0" Load="Merge" Name="tunnels inférieurs" NameContext="Grit Gate" IndefiniteArticle="les" DefiniteArticle="les"/>
     </cell>
     <cell Name="Golgotha" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de Golgotha" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="10" x="0-2" y="0-2" Load="Merge" NameContext="Golgotha"/>
       <zone Level="10" x="1" y="1" Load="Merge" NameContext="Golgotha"/>
-      <zone Level="11-14" x="1" y="1" Load="Merge" Name="déchets" NameContext="Golgotha" IndefiniteArticle="des" DefiniteArticle="les"/>
-      <zone Level="15" x="1" y="1" Load="Merge" ProperName="true" Name="cloaque" NameContext="Golgotha" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="11-14" x="1" y="1" Load="Merge" Name="conduits à ordures" NameContext="Golgotha" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="15" x="1" y="1" Load="Merge" ProperName="true" Name="Cloaque" NameContext="Golgotha" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="16-20" x="1" y="1" Load="Merge" Name="cavernes souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
       <zone Level="21-30" x="1" y="1" Load="Merge" Name="cavernes souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
       <zone Level="31-40" x="1" y="1" Load="Merge" Name="cavernes souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
@@ -194,12 +194,12 @@
       <zone Level="10" x="0-2" y="0-2" Load="Merge" NameContext="les mines d’asphalte"/>
       <zone Level="10" x="1" y="1" Load="Merge" NameContext="les mines d’asphalte"/>
       <zone Level="11-14" x="0-2" y="0-2" Load="Merge" Name="puits supérieurs" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
-      <zone Level="15" x="0-2" y="0-2" Load="Merge" Name="poteaux intermédiaires" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
-      <zone Level="16-18" x="0-2" y="0-2" Load="Merge" Name="poteaux intermédiaires" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
+      <zone Level="15" x="0-2" y="0-2" Load="Merge" Name="puits intermédiaires" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
+      <zone Level="16-18" x="0-2" y="0-2" Load="Merge" Name="puits intermédiaires" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
       <zone Level="19-22" x="0-2" y="0-2" Load="Merge" Name="puits profonds" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
       <zone Level="23-27" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Darkunder" NameContext="les mines d’asphalte" IndefiniteArticle="" DefiniteArticle=""/>
-      <zone Level="28" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="ville des os" NameContext="les mines d’asphalte" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="29" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Grande mer" NameContext="les mines d’asphalte" IndefiniteArticle="la" DefiniteArticle="la"/>
+      <zone Level="28" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Ville des os" NameContext="les mines d’asphalte" IndefiniteArticle="la" DefiniteArticle="la"/>
+      <zone Level="29" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Grande Mer" NameContext="les mines d’asphalte" IndefiniteArticle="la" DefiniteArticle="la"/>
       <zone Level="30-35" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="tunnels d’Ur" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
       <zone Level="36-40" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Étendue de Swilling" NameContext="les mines d’asphalte" IndefiniteArticle="l’" DefiniteArticle="l’"/>
       <zone Level="40" x="1" y="1" Load="Merge" ProperName="true" Name="Étendue de Swilling" NameContext="les mines d’asphalte" IndefiniteArticle="l’" DefiniteArticle="l’"/>
@@ -209,105 +209,105 @@
       <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="périphérie" NameContext="Bethesda Susa" IndefiniteArticle="la" DefiniteArticle="la"/>
       <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Bethesda Susa" IndefiniteArticle="" DefiniteArticle=""/>
       <zone Level="11-26" x="1" y="1" Load="Merge" Name="tunnels" NameContext="Bethesda Susa" IndefiniteArticle="les" DefiniteArticle="les"/>
-      <zone Level="11" x="1" y="0" Load="Merge" Name="passage de rivière" NameContext="Bethesda Susa" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="11" x="1" y="1" Load="Merge" Name="quai détruit" NameContext="Bethesda Susa" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="11" x="1" y="2" Load="Merge" Name="passage de rivière" NameContext="Bethesda Susa" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11" x="1" y="0" Load="Merge" Name="passage fluvial" NameContext="Bethesda Susa" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11" x="1" y="1" Load="Merge" Name="quai en ruine" NameContext="Bethesda Susa" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11" x="1" y="2" Load="Merge" Name="passage fluvial" NameContext="Bethesda Susa" IndefiniteArticle="un" DefiniteArticle="le"/>
       <zone Level="12" x="1" y="1" Load="Merge" Name="bassins de guérison" NameContext="Bethesda Susa" IndefiniteArticle="des" DefiniteArticle="les"/>
       <zone Level="13" x="1" y="1" Load="Merge" Name="bassins de guérison" NameContext="Bethesda Susa" IndefiniteArticle="des" DefiniteArticle="les"/>
       <zone Level="14" x="1" y="1" Load="Merge" Name="bassins de guérison" NameContext="Bethesda Susa" IndefiniteArticle="des" DefiniteArticle="les"/>
-      <zone Level="15" x="1" y="1" Load="Merge" Name="garde abandonnée" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="16-17" x="1" y="1" Load="Merge" Name="salle en ruines" NameContext="Bethesda Susa" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="18" x="1" y="1" Load="Merge" Name="salle en ruines" NameContext="Bethesda Susa" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="19-20" x="1" y="1" Load="Merge" Name="salle en ruines" NameContext="Bethesda Susa" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="21" x="1" y="1" Load="Merge" Name="garde abandonnée" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="22" x="1" y="1" Load="Merge" Name="garde abandonnée" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="15" x="1" y="1" Load="Merge" Name="salle abandonnée" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="16-17" x="1" y="1" Load="Merge" Name="salle en ruine" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="18" x="1" y="1" Load="Merge" Name="salle en ruine" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="19-20" x="1" y="1" Load="Merge" Name="salle en ruine" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="21" x="1" y="1" Load="Merge" Name="salle abandonnée" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="22" x="1" y="1" Load="Merge" Name="salle abandonnée" NameContext="Bethesda Susa" IndefiniteArticle="une" DefiniteArticle="la"/>
       <zone Level="23" x="1" y="1" Load="Merge" Name="service de cybernétique" NameContext="Bethesda Susa" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="24" x="1" y="1" Load="Merge" ProperName="true" Name="cryobarrio" NameContext="Bethesda Susa" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="25" x="1" y="1" Load="Merge" ProperName="true" Name="cryobarrio" NameContext="Bethesda Susa" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="26" x="1" y="1" Load="Merge" ProperName="true" Name="temple du rocher" NameContext="Bethesda Susa" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="26" x="1" y="1" Load="Merge" ProperName="true" Name="Temple du Rocher" NameContext="Bethesda Susa" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="27-30" x="1" y="1" Load="Merge" Name="cavernes souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
       <zone Level="31-40" x="1" y="1" Load="Merge" Name="cavernes souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
       <zone Level="41-49" x="1" y="1" Load="Merge" Name="cavernes souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
     </cell>
     <cell Name="BananaGrove" Load="Merge">
-      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus d’un bosquet de bananes" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="bosquet de bananes" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="grotte souterraine de bananes" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus d’un bois de bananiers" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="bois de bananiers" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="bois de bananiers souterrain" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="TheSpindle" Load="Merge">
-      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="ciel autour de la Spindle" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="11" x="0-2" y="0-2" Load="Merge" Name="catacombes populaires" NameContext="la tombe des Dévoreurs" IndefiniteArticle="des" DefiniteArticle="les"/>
-      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="côtes structurelles" NameContext="la tombe des dévoreurs" IndefiniteArticle="les" DefiniteArticle="les"/>
-      <zone Level="10" x="1" y="2" Load="Merge" Name="grand vestibule" NameContext="la tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0" y="2" Load="Merge" Name="grand vestibule" NameContext="la tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0" y="0" Load="Merge" Name="grand vestibule" NameContext="la tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="0" y="1" Load="Merge" Name="grand vestibule" NameContext="la tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="2" y="0" Load="Merge" Name="couloir d’accès" NameContext="la tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="10" x="2" y="2" Load="Merge" Name="couloir d’accès" NameContext="la tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="9" x="0" y="0-2" Load="Merge" Name="Colombarium : propriétaires et changeurs" NameContext="la tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="9" x="1-2" y="0" Load="Merge" Name="Crematoire" NameContext="la tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="9" x="1-2" y="2" Load="Merge" Name="Crematoire" NameContext="la tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="9" x="2" y="1" Load="Merge" Name="salle cérémonielle de la machine" NameContext="la tombe des dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="8" x="0-2" y="0-2" Load="Merge" Name="cryptes inférieures : guerriers et tutors" NameContext="la tombe des dévoreurs" IndefiniteArticle="les" DefiniteArticle="les"/>
-      <zone Level="8" x="1" y="1" Load="Merge" Name="Chaîne de pivot" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="7" x="0-2" y="0-2" Load="Merge" Name="grottes supérieures : prêtres et familles royales" NameContext="la tombe des dévoreurs" IndefiniteArticle="les" DefiniteArticle="les"/>
-      <zone Level="7" x="1" y="1" Load="Merge" Name="Chaîne de pivot" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="6" x="0-2" y="0-2" Load="Merge" Name="côtes structurelles" NameContext="la tombe des dévoreurs" IndefiniteArticle="les" DefiniteArticle="les"/>
-      <zone Level="6" x="0" y="2" Load="Merge" Name="chemin liminal" NameContext="la tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="5" x="0" y="2" Load="Merge" Name="tombe de =sultan:1=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="5" x="0" y="1" Load="Merge" Name="tombe de =sultan:1=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="5" x="0" y="0" Load="Merge" Name="tombe de =sultan:1=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="5" x="1" y="0" Load="Merge" Name="tombe de =sultan:1=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="5" x="2" y="0" Load="Merge" Name="tombe de =sultan:1=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="5" x="2" y="1" Load="Merge" Name="tombe de =sultan:1=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="5" x="2" y="2" Load="Merge" Name="tombe de =sultan:1=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="4" x="0" y="2" Load="Merge" Name="tombe de =sultan:2=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="4" x="0" y="1" Load="Merge" Name="tombe de =sultan:2=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="4" x="0" y="0" Load="Merge" Name="tombe de =sultan:2=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="4" x="1" y="0" Load="Merge" Name="tombe de =sultan:2=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="4" x="2" y="0" Load="Merge" Name="tombe de =sultan:2=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="4" x="2" y="1" Load="Merge" Name="tombe de =sultan:2=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="4" x="2" y="2" Load="Merge" Name="tombe de =sultan:2=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="3" x="0" y="2" Load="Merge" Name="tombe de =sultan:3=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="3" x="0" y="1" Load="Merge" Name="tombe de =sultan:3=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="3" x="0" y="0" Load="Merge" Name="tombe de =sultan:3=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="3" x="1" y="0" Load="Merge" Name="tombe de =sultan:3=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="3" x="2" y="0" Load="Merge" Name="tombe de =sultan:3=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="3" x="2" y="1" Load="Merge" Name="tombe de =sultan:3=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="3" x="2" y="2" Load="Merge" Name="tombe de =sultan:3=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="2" x="0" y="2" Load="Merge" Name="tombe de =sultan:4=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="2" x="0" y="1" Load="Merge" Name="tombe de =sultan:4=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="2" x="0" y="0" Load="Merge" Name="tombe de =sultan:4=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="2" x="1" y="0" Load="Merge" Name="tombe de =sultan:4=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="2" x="2" y="0" Load="Merge" Name="tombe de =sultan:4=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="2" x="2" y="1" Load="Merge" Name="tombe de =sultan:4=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="2" x="2" y="2" Load="Merge" Name="tombe de =sultan:4=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="1" x="0" y="2" Load="Merge" Name="tombe de =sultan:5=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="1" x="0" y="1" Load="Merge" Name="tombe de =sultan:5=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="1" x="0" y="0" Load="Merge" Name="tombe de =sultan:5=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="1" x="1" y="0" Load="Merge" Name="tombe de =sultan:5=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="1" x="2" y="0" Load="Merge" Name="tombe de =sultan:5=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="1" x="2" y="1" Load="Merge" Name="tombe de =sultan:5=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="1" x="2" y="2" Load="Merge" Name="tombe de =sultan:5=" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="0" x="0" y="2" Load="Merge" Name="tombe inachevée" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="0" x="0" y="1" Load="Merge" Name="tombe inachevée" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="0" x="0" y="0" Load="Merge" Name="tombe inachevée" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="0" x="1" y="0" Load="Merge" Name="tombe inachevée" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="0" x="2" y="0" Load="Merge" Name="tombe inachevée" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="0" x="2" y="1" Load="Merge" Name="tombe inachevée" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="0" x="2" y="2" Load="Merge" Name="tombe inachevée" NameContext="la tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="0-14" x="1" y="1" Load="Merge" Name="Chaîne de pivot" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="10" x="1" y="1" Load="Merge" Name="Chambre de l’Ascension" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="14" x="1" y="1" Load="Merge" Name="baie de Tether" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="0-5" x="1" y="2" Load="Merge" Name="ciel autour de la Spindle" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="ciel autour du Spindle" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="11" x="0-2" y="0-2" Load="Merge" Name="Catacombes du Peuple" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="les" DefiniteArticle="les"/>
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="nervure structurelle" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="10" x="1" y="2" Load="Merge" Name="Grand Vestibule" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="0" y="2" Load="Merge" Name="Grand Vestibule" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="0" y="0" Load="Merge" Name="Grand Vestibule" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="0" y="1" Load="Merge" Name="Grand Vestibule" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="2" y="0" Load="Merge" Name="couloir d’accès" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="2" y="2" Load="Merge" Name="couloir d’accès" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="9" x="0" y="0-2" Load="Merge" Name="Columbarium : seigneurs fonciers et changeurs" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="9" x="1-2" y="0" Load="Merge" Name="Crématoire" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="9" x="1-2" y="2" Load="Merge" Name="Crématoire" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="9" x="2" y="1" Load="Merge" Name="salle des machines du Crématoire" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="la" DefiniteArticle="la"/>
+      <zone Level="8" x="0-2" y="0-2" Load="Merge" Name="Cryptes inférieures : guerriers et précepteurs" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="les" DefiniteArticle="les"/>
+      <zone Level="8" x="1" y="1" Load="Merge" Name="Canal du Spindle" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="7" x="0-2" y="0-2" Load="Merge" Name="Cryptes supérieures : prêtres et familles royales" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="les" DefiniteArticle="les"/>
+      <zone Level="7" x="1" y="1" Load="Merge" Name="Canal du Spindle" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="6" x="0-2" y="0-2" Load="Merge" Name="nervure structurelle" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="6" x="0" y="2" Load="Merge" Name="Voie liminale" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="la" DefiniteArticle="la"/>
+      <zone Level="5" x="0" y="2" Load="Merge" Name="tombeau =sultan:1|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="5" x="0" y="1" Load="Merge" Name="tombeau =sultan:1|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="5" x="0" y="0" Load="Merge" Name="tombeau =sultan:1|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="5" x="1" y="0" Load="Merge" Name="tombeau =sultan:1|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="5" x="2" y="0" Load="Merge" Name="tombeau =sultan:1|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="5" x="2" y="1" Load="Merge" Name="tombeau =sultan:1|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="5" x="2" y="2" Load="Merge" Name="tombeau =sultan:1|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="4" x="0" y="2" Load="Merge" Name="tombeau =sultan:2|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="4" x="0" y="1" Load="Merge" Name="tombeau =sultan:2|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="4" x="0" y="0" Load="Merge" Name="tombeau =sultan:2|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="4" x="1" y="0" Load="Merge" Name="tombeau =sultan:2|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="4" x="2" y="0" Load="Merge" Name="tombeau =sultan:2|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="4" x="2" y="1" Load="Merge" Name="tombeau =sultan:2|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="4" x="2" y="2" Load="Merge" Name="tombeau =sultan:2|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="3" x="0" y="2" Load="Merge" Name="tombeau =sultan:3|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="3" x="0" y="1" Load="Merge" Name="tombeau =sultan:3|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="3" x="0" y="0" Load="Merge" Name="tombeau =sultan:3|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="3" x="1" y="0" Load="Merge" Name="tombeau =sultan:3|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="3" x="2" y="0" Load="Merge" Name="tombeau =sultan:3|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="3" x="2" y="1" Load="Merge" Name="tombeau =sultan:3|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="3" x="2" y="2" Load="Merge" Name="tombeau =sultan:3|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="2" x="0" y="2" Load="Merge" Name="tombeau =sultan:4|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="2" x="0" y="1" Load="Merge" Name="tombeau =sultan:4|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="2" x="0" y="0" Load="Merge" Name="tombeau =sultan:4|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="2" x="1" y="0" Load="Merge" Name="tombeau =sultan:4|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="2" x="2" y="0" Load="Merge" Name="tombeau =sultan:4|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="2" x="2" y="1" Load="Merge" Name="tombeau =sultan:4|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="2" x="2" y="2" Load="Merge" Name="tombeau =sultan:4|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="1" x="0" y="2" Load="Merge" Name="tombeau =sultan:5|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="1" x="0" y="1" Load="Merge" Name="tombeau =sultan:5|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="1" x="0" y="0" Load="Merge" Name="tombeau =sultan:5|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="1" x="1" y="0" Load="Merge" Name="tombeau =sultan:5|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="1" x="2" y="0" Load="Merge" Name="tombeau =sultan:5|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="1" x="2" y="1" Load="Merge" Name="tombeau =sultan:5|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="1" x="2" y="2" Load="Merge" Name="tombeau =sultan:5|de=" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="0" x="0" y="2" Load="Merge" Name="tombeau inachevé" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="0" x="0" y="1" Load="Merge" Name="tombeau inachevé" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="0" x="0" y="0" Load="Merge" Name="tombeau inachevé" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="0" x="1" y="0" Load="Merge" Name="tombeau inachevé" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="0" x="2" y="0" Load="Merge" Name="tombeau inachevé" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="0" x="2" y="1" Load="Merge" Name="tombeau inachevé" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="0" x="2" y="2" Load="Merge" Name="tombeau inachevé" NameContext="la Tombe des Dévoreurs" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="0-14" x="1" y="1" Load="Merge" Name="Canal du Spindle" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Chambre de l’Ascension" IndefiniteArticle="la" DefiniteArticle="la"/>
+      <zone Level="14" x="1" y="1" Load="Merge" Name="Baie de l’Amarre" IndefiniteArticle="la" DefiniteArticle="la"/>
+      <zone Level="0-5" x="1" y="2" Load="Merge" Name="ciel autour du Spindle" IndefiniteArticle="le" DefiniteArticle="le"/>
     </cell>
     <cell Name="Omonporch" Load="Merge">
       <zone Level="6-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus d’Omonporch" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="0-5" x="1" y="0" Load="Merge" Name="ciel au-dessus d’Omonporch" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="" NameContext="Omonporch"/>
-      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="grotte souterraine de bananes" IndefiniteArticle="une" DefiniteArticle="la"/>
-      <zone Level="10" x="1" y="0" Load="Merge" Name="Arcade jusqu’aux portes jumelles" NameContext="Omonporch" IndefiniteArticle="une" DefiniteArticle="l’"/>
-      <zone Level="10" x="1" y="1" Load="Merge" Name="Cour des sultans" NameContext="Omonporch" IndefiniteArticle="une" DefiniteArticle="la"/>
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="bois de bananiers souterrain" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="0" Load="Merge" Name="Arcade des Portes jumelles" NameContext="Omonporch" IndefiniteArticle="l’" DefiniteArticle="l’"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Cour des sultans" NameContext="Omonporch" IndefiniteArticle="la" DefiniteArticle="la"/>
       <zone Level="10" x="0" y="0" Load="Merge" ProperName="true" Name="Ezra" IndefiniteArticle="" DefiniteArticle=""/>
     </cell>
     <cell Name="Redrock" Load="Merge">
@@ -322,9 +322,9 @@
     </cell>
     <cell Name="JoppaRedrockChannel" Load="Merge">
       <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="marais salé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="14" x="1" y="0" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="14" x="1" y="1" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="14" x="1" y="2" Load="Merge" Name="tunnel embouteillé" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="14" x="1" y="0" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="14" x="1" y="1" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="14" x="1" y="2" Load="Merge" Name="tunnel gorgé d’eau" IndefiniteArticle="un" DefiniteArticle="le"/>
     </cell>
     <cell Name="RuinsCell" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de quelques ruines" IndefiniteArticle="le" DefiniteArticle="le"/>
@@ -337,9 +337,9 @@
     <cell Name="BaroqueRuinsCell" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de quelques ruines baroques" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="ruines baroques" IndefiniteArticle="des" DefiniteArticle="les"/>
-      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="ruines de style baroque souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
-      <zone Level="16-30" x="0-2" y="0-2" Load="Merge" Name="ruines de style baroque souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
-      <zone Level="31-40" x="0-2" y="0-2" Load="Merge" Name="ruines de style baroque souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="ruines baroques souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="16-30" x="0-2" y="0-2" Load="Merge" Name="ruines baroques souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="31-40" x="0-2" y="0-2" Load="Merge" Name="ruines baroques souterraines" IndefiniteArticle="des" DefiniteArticle="les"/>
     </cell>
     <cell Name="JoppaTutorialArea" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus des marais salés" IndefiniteArticle="le" DefiniteArticle="le"/>
@@ -352,49 +352,49 @@
   </world>
   <world Name="NorthSheva" Load="Merge" DisplayName="La Sheva du Nord">
     <cell Name="DefaultNorthShevaCell" Load="Merge">
-      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="orbite haute" IndefiniteArticle="une" DefiniteArticle="l’"/>
+      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="haute orbite" IndefiniteArticle="une" DefiniteArticle="la"/>
     </cell>
     <cell Name="ArrivariumCell" Load="Merge">
       <zone Level="10" x="1" y="0" Load="Merge" Name="Arrivarium" NameContext="la Sheva du Nord" IndefiniteArticle="un" DefiniteArticle="l’"/>
     </cell>
     <cell Name="EarthGateCell" Load="Merge">
       <zone Level="10" x="1" y="0" Load="Merge" Name="Porte de la Terre" NameContext="la Sheva du Nord" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="10" x="1" y="1" Load="Merge" Name="Paroi noire" NameContext="la Sheva du Nord" IndefiniteArticle="la" DefiniteArticle="la"/>
-      <zone Level="10" x="1" y="2" Load="Merge" Name="Paroi noire" NameContext="la Sheva du Nord" IndefiniteArticle="la" DefiniteArticle="la"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Mur noir" NameContext="la Sheva du Nord" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="2" Load="Merge" Name="Mur noir" NameContext="la Sheva du Nord" IndefiniteArticle="le" DefiniteArticle="le"/>
     </cell>
     <cell Name="TifaretCell" Load="Merge">
-      <zone Level="10" x="1" y="2" Load="Merge" Name="Escalier étroit" NameContext="la Sheva du Nord" IndefiniteArticle="un" DefiniteArticle="l’"/>
-      <zone Level="9" x="1" y="2" Load="Merge" Name="Escalier étroit" NameContext="la Sheva du Nord" IndefiniteArticle="un" DefiniteArticle="l’"/>
-      <zone Level="8" x="1" y="2" Load="Merge" Name="pont des Eidolons" NameContext="la Sheva du Nord" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="8" x="2" y="2" Load="Merge" Name="Point de Tifaret" NameContext="la Sheva du Nord" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="2" Load="Merge" Name="Escalier doux" NameContext="la Sheva du Nord" IndefiniteArticle="un" DefiniteArticle="l’"/>
+      <zone Level="9" x="1" y="2" Load="Merge" Name="Escalier doux" NameContext="la Sheva du Nord" IndefiniteArticle="un" DefiniteArticle="l’"/>
+      <zone Level="8" x="1" y="2" Load="Merge" Name="Pont des Eidolons" NameContext="la Sheva du Nord" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="8" x="2" y="2" Load="Merge" Name="Point de Tifaret" NameContext="la Sheva du Nord" IndefiniteArticle="le" DefiniteArticle="le"/>
     </cell>
     <cell Name="ArkStopCell" Load="Merge">
       <zone Level="10" x="1" y="0" Load="Merge" Name="Arche du Nord" NameContext="la Sheva du Nord" IndefiniteArticle="l’" DefiniteArticle="l’"/>
       <zone Level="10" x="0" y="0" Load="Merge" Name="Arche du Nord" NameContext="la Sheva du Nord" IndefiniteArticle="l’" DefiniteArticle="l’"/>
     </cell>
     <cell Name="ArkArchCell" Load="Merge">
-      <zone Level="10" x="1" y="2" Load="Merge" Name="arc de protection" NameContext="l’Arche du Nord" IndefiniteArticle="l’" DefiniteArticle="l’"/>
-      <zone Level="10" x="1" y="1" Load="Merge" Name="arc de protection" NameContext="l’Arche du Nord" IndefiniteArticle="l’" DefiniteArticle="l’"/>
-      <zone Level="10" x="1" y="0" Load="Merge" Name="arc de protection" NameContext="l’Arche du Nord" IndefiniteArticle="l’" DefiniteArticle="l’"/>
+      <zone Level="10" x="1" y="2" Load="Merge" Name="Arc de protection" NameContext="l’Arche du Nord" IndefiniteArticle="l’" DefiniteArticle="l’"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Arc de protection" NameContext="l’Arche du Nord" IndefiniteArticle="l’" DefiniteArticle="l’"/>
+      <zone Level="10" x="1" y="0" Load="Merge" Name="Arc de protection" NameContext="l’Arche du Nord" IndefiniteArticle="l’" DefiniteArticle="l’"/>
     </cell>
     <cell Name="ArkSiachCell" Load="Merge">
-      <zone Level="10" x="1" y="2" Load="Merge" Name="grand Siach" NameContext="l’Arche du Nord" IndefiniteArticle="le" DefiniteArticle="le"/>
-      <zone Level="10" x="2" y="2" Load="Merge" Name="espace sculpté en bois" NameContext="l’Arche du Nord" IndefiniteArticle="un" DefiniteArticle="l’"/>
+      <zone Level="10" x="1" y="2" Load="Merge" Name="Grand Siach" NameContext="l’Arche du Nord" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="2" y="2" Load="Merge" Name="espace sculpté dans le bois" NameContext="l’Arche du Nord" IndefiniteArticle="un" DefiniteArticle="l’"/>
     </cell>
     <cell Name="QuayStopCell" Load="Merge">
-      <zone Level="10" x="2" y="2" Load="Merge" Name="quai du voyageur" NameContext="la Sheva du Nord" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="10" x="2" y="2" Load="Merge" Name="Quai de l’Astronaute" NameContext="la Sheva du Nord" IndefiniteArticle="le" DefiniteArticle="le"/>
     </cell>
     <cell Name="QuayCellSurface" Load="Merge">
-      <zone Level="10" x="0" y="2" Load="Merge" Name="marécages du nord" NameContext="Le quai du voyageur" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="10" x="0" y="2" Load="Merge" Name="mouillages du nord" NameContext="le Quai de l’Astronaute" IndefiniteArticle="des" DefiniteArticle="les"/>
     </cell>
     <cell Name="QuayCell" Load="Merge">
-      <zone Level="10" x="0" y="0" Load="Merge" Name="marécages du nord" NameContext="Le quai du voyageur" IndefiniteArticle="des" DefiniteArticle="les"/>
-      <zone Level="10" x="0" y="1" Load="Merge" Name="marécages du nord" NameContext="Le quai du voyageur" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="10" x="0" y="0" Load="Merge" Name="mouillages du nord" NameContext="le Quai de l’Astronaute" IndefiniteArticle="des" DefiniteArticle="les"/>
+      <zone Level="10" x="0" y="1" Load="Merge" Name="mouillages du nord" NameContext="le Quai de l’Astronaute" IndefiniteArticle="des" DefiniteArticle="les"/>
     </cell>
     <cell Name="StarOrchidTempleCell" Load="Merge">
-      <zone Level="10" x="1" y="1" Load="Merge" Name="Temple de l’Orchidée stellaire" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="9" x="1" y="1" Load="Merge" Name="Temple de l’Orchidée stellaire" IndefiniteArticle="un" DefiniteArticle="le"/>
-      <zone Level="8" x="1" y="1" Load="Merge" Name="Temple de l’Orchidée stellaire" IndefiniteArticle="un" DefiniteArticle="le"/>
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Temple de l’Orchidée stellaire" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="9" x="1" y="1" Load="Merge" Name="Temple de l’Orchidée stellaire" IndefiniteArticle="le" DefiniteArticle="le"/>
+      <zone Level="8" x="1" y="1" Load="Merge" Name="Temple de l’Orchidée stellaire" IndefiniteArticle="le" DefiniteArticle="le"/>
     </cell>
   </world>
 </worlds>

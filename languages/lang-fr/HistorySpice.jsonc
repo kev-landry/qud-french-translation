@@ -20,7 +20,7 @@
         ],
         "nounsPlural=": [
           "prismes",
-          "verre",
+          "verres",
           "miroirs"
         ],
         "practices=": [
@@ -650,7 +650,7 @@
           "vaisseaux des Destins"
         ],
         "practices=": [
-          "lancer des dés à =spice:numbers.!random= faces",
+          "lancer des dés à =spice:instancesOf.twoToTen.!random= faces",
           "jouer à pile ou face",
           "laisser le hasard décider de toute issue",
           "jeter des os pour présager l’avenir",
@@ -816,7 +816,7 @@
           "astrolabe",
           "carte",
           "sextant",
-          "couchage",
+          "sac de couchage",
           "journal",
           "bateau",
           "paire de sandales"
@@ -827,7 +827,7 @@
           "astrolabes",
           "cartes",
           "sextants",
-          "couchages",
+          "sacs de couchage",
           "journaux",
           "bateaux",
           "paires de sandales"
@@ -1076,7 +1076,7 @@
         "forged": "fabriqua",
         "forge": "fabriquer",
         "items=": [
-          "Lire l’horoscope"
+          "horoscope"
         ],
         "studying": "retrouver dans les étoiles la forme",
         "foundingVerbTombInscription=": [
@@ -1094,7 +1094,7 @@
         "forged": "inventa",
         "forge": "inventer",
         "items=": [
-          "outil de l’étoile"
+          "instrument stellaire"
         ],
         "studying": "retrouver dans les étoiles la forme",
         "foundingVerbTombInscription=": [
@@ -1415,13 +1415,13 @@
       "rouge",
       "bleu",
       "vert",
-      "déchets d’ivoire",
+      "ivoire",
       "argent",
-      "éboine",
-      "de l’ambre",
+      "ébène",
+      "ambre",
       "cyan",
       "jaune",
-      "de couleur violette",
+      "violet",
       "noir",
       "blanc",
       "brun"
@@ -1592,34 +1592,34 @@
     ],
     "typeOfVillage=": [
       "repaire",
-      "le dé",
-      "un abri",
+      "antre",
+      "abri",
       "sanctuaire",
       "refuge",
-      "commune",
+      "bourg",
       "district",
-      "district",
+      "enceinte",
       "ville",
       "village",
-      "village",
-      "résidence",
+      "hameau",
+      "demeure",
       "siège",
-      "région",
-      "un quart",
-      "dans le coin",
+      "contrée",
+      "quartier",
+      "recoin",
       "niche",
-      "berth",
+      "mouillage",
       "champ",
       "zone",
       "point",
       "chambre",
       "site",
-      "point",
-      "la frange",
+      "lieu",
+      "lisière",
       "environs",
-      "central",
-      "oppidan",
-      "logement"
+      "centre",
+      "oppidum",
+      "logis"
     ],
     "metals=": [
       "aluminium",
@@ -1673,54 +1673,54 @@
       "croissant"
     ],
     "anatomicalPrefixes=": [
-      "- le sous-",
-      "- l’hypo-",
-      "- le système de sécurité",
-      "- le",
-      "- Je suis super...",
-      "- le",
-      "rétrospectivement",
-      "le pro"
+      "sous-",
+      "hypo-",
+      "infra-",
+      "inter-",
+      "super-",
+      "supra-",
+      "rétro",
+      "pro"
     ],
     "siteNameForms=": [
       "Les =nameRoot= =top1="
     ],
     "gossip": {
       "twoFaction=": [
-        "=f1= a volé =item.a==item.name|strip= à =f2=.",
-        "=f1= a vendu =item.a==item.name|strip= à =f2= pour trop d’argent.",
-        "=f1= a tué un chef de =f2=.",
-        "=f1= a jeté un doute sur la croyance de =f2=.",
-        "=f1= a insulté les femmes de =f2=.",
-        "=f1= a trompé =f2= et ils ont partagé leur eau douce.",
-        "=f1= a semé les champs de =f2= avec du sel.",
-        "=f1= a réfuté un célèbre théorème de =f2=.",
-        "=f1= a découvert quelques ancêtres de =f2=.",
-        "=f1= a brûlé un village de =f2=.",
-        "=f1= a battu =f2= à plusieurs reprises à la mise en dés.",
-        "=f1= a libéré des serpents dans un camp de =f2=.",
-        "=f1= méprisa un célèbre poète vénéré par =f2=.",
-        "=f1= empoisonna l’eau douce de =f2=.",
-        "=f1= fit passer pour un chef de =f2=.",
-        "=f1= mena une équipe de raids sur un camp de =f2=.",
-        "=f1= prépara un repas rance à =f2=.",
-        "=f1= raconta des blagues de merde à =f2=.",
-        "=f1= alluma un feu de phare pour avertir les ennemis de =f2=.",
-        "=f1= refusa l’entrée d’une bibliothèque locale à =f2=.",
-        "=f1= vendit à un aventurier une carte pour une caisse de trésor appartenant à =f2=.",
-        "=f1= mangea un tas de fruits appartenant à =f2=.",
-        "=f1= réprogramma un robot appartenant à =f2=.",
-        "=f1= brûla un chef de =f2= dans l’effigie.",
-        "=f1= a donné =f2= les lectures horoscopiques défavorables.",
-        "=f1= a remis en question l’origine de la lune, insultant les croyances de =f2=.",
-        "=f1= a loué un être très entropique, insultant =f2=."
+        "On a dérobé =item.a==item.name|strip= =f2|au= : c’est un coup =f1|de=.",
+        "Le prix payé =f1|au= par =f2= pour =item.a==item.name|strip= était bien trop élevé.",
+        "Un chef =f2|de= a péri de la main =f1|de=.",
+        "Les croyances =f2|de= ont été mises en doute par =f1=.",
+        "Les femmes =f2|de= ont essuyé les insultes =f1|de=.",
+        "Une ruse =f1|de= a soutiré un peu d’eau douce =f2|au=.",
+        "Les champs =f2|de= ont été semés de sel par =f1=.",
+        "Un théorème célèbre =f2|de= a été réfuté par =f1=.",
+        "Quelques ancêtres =f2|de= ont été déterrés par =f1=.",
+        "Un village =f2|de= a été incendié par =f1=.",
+        "Partie après partie, les dés ont donné la victoire =f1|au= contre =f2=.",
+        "Des serpents ont été lâchés dans un camp =f2|de= par =f1=.",
+        "Un poète célèbre, objet de la vénération =f2|de=, a été dénigré par =f1=.",
+        "L’eau douce =f2|de= a été empoisonnée par =f1=.",
+        "L’identité d’un chef =f2|de= a été usurpée par =f1=.",
+        "Un camp =f2|de= a subi un raid mené par =f1=.",
+        "Le repas cuisiné par =f1= pour =f2= était rance.",
+        "Des blagues grivoises ont été racontées =f2|au= par =f1=.",
+        "Un feu de signal a été allumé par =f1= pour avertir les ennemis =f2|de=.",
+        "L’entrée d’une bibliothèque des environs a été refusée =f2|au= par =f1=.",
+        "Un aventurier a acheté =f1|au= la carte d’une chambre au trésor =f2|de=.",
+        "Un tas de fruits qui appartenaient =f2|au= a été mangé par =f1=.",
+        "Un robot qui appartenait =f2|au= a été reprogrammé par =f1=.",
+        "Un chef =f2|de= a été brûlé en effigie par =f1=.",
+        "Les horoscopes établis par =f1= pour =f2= étaient défavorables.",
+        "L’origine de la lune a été remise en question par =f1=, ce qui insulte les croyances =f2|de=.",
+        "Un être hautement entropique a reçu les louanges =f1|de=, ce qui insulte =f2=."
       ],
       "leadIns=": [
-        "Vous avez entendu ?",
-        "J’ai entendu ça.",
-        "Quelqu’un m’a dit que",
-        "On dit que",
-        "Les oiseaux disent que"
+        "Vous savez la nouvelle ?",
+        "J’ai entendu dire ceci :",
+        "Quelqu’un m’a dit ceci :",
+        "La rumeur dit ceci :",
+        "Les oiseaux jasent :"
       ]
     },
     "pronouns": {
@@ -1901,9 +1901,9 @@
         "toujours"
       ],
       "entwined=": [
-        "entrelacé",
-        "tressée",
-        "embrasser"
+        "entrelacés",
+        "tressés",
+        "enlacés"
       ],
       "blessed=": [
         "vénérable",
@@ -2244,10 +2244,10 @@
       ],
       "yard=": [
         "cour",
-        "coupe",
-        "à quatre angles",
-        "carré",
-        "quatre"
+        "bercail",
+        "cloître",
+        "parvis",
+        "préau"
       ],
       "stretches=": [
         "s’étend"
@@ -2287,14 +2287,14 @@
       ],
       "family=": [
         "famille",
-        "les chats",
-        "le clan",
-        "de la race",
-        "famille",
+        "parentèle",
+        "clan",
+        "nichée",
+        "parenté",
         "enfants",
-        "Les gens",
-        "la tribu",
-        "génération"
+        "gens",
+        "tribu",
+        "progéniture"
       ],
       "familySingular=": [
         "famille",
@@ -2389,32 +2389,32 @@
         "posément"
       ],
       "someone=": [
-        "Quelqu’un",
-        "Quelqu’un",
-        "Une personne mystérieuse.",
+        "quelqu’un",
+        "quelqu’un",
+        "une personne mystérieuse",
         "un enfant",
         "une femme",
         "un homme",
         "un bébé",
-        "Quelqu’un",
-        "Quelqu’un",
-        "Quelqu’un",
-        "Quelqu’un",
-        "Quelqu’un",
-        "Une personne mystérieuse.",
+        "quelqu’un",
+        "quelqu’un",
+        "quelqu’un",
+        "quelqu’un",
+        "quelqu’un",
+        "une personne mystérieuse",
         "un enfant",
         "une femme",
         "un homme",
-        "Quelqu’un",
-        "Quelqu’un",
-        "Quelqu’un"
+        "quelqu’un",
+        "quelqu’un",
+        "quelqu’un"
       ],
       "group=": [
         "groupe",
         "secte",
         "organisation",
-        "partie",
-        "la cabale",
+        "faction",
+        "cabale",
         "groupe d’amis",
         "groupe d’amants"
       ],
@@ -2428,8 +2428,8 @@
       ],
       "starapplefarm=": [
         "=^:farm.!random=",
-        "le jardin",
-        "la forêt"
+        "verger",
+        "pommeraie"
       ],
       "pigfarm=": [
         "=^:farm.!random=",
@@ -2446,10 +2446,10 @@
         "étendue"
       ],
       "secluded=": [
-        "reculé",
-        "silence",
+        "discret",
+        "paisible",
         "petit",
-        "éloigné"
+        "lointain"
       ],
       "spouse=": [
         "âme sœur",
@@ -2503,10 +2503,10 @@
         "union"
       ],
       "picks=": [
-        "les choix",
-        "les abattages",
-        "les boissons",
-        "les prunes"
+        "choisit",
+        "élague",
+        "vanne",
+        "cueille"
       ],
       "bodyOfWater=": [
         "mer",
@@ -2535,17 +2535,17 @@
         "ami"
       ],
       "hunter=": [
-        "le stalker",
+        "traqueur",
         "assassin"
       ],
       "entropist=": [
         "entropiste"
       ],
       "puff=": [
-        "la souffle",
-        "le mouvement",
-        "à la tête",
-        "sniff"
+        "bouffée",
+        "volute",
+        "goulée",
+        "reniflée"
       ],
       "cooking=": [
         "la cuisine",
@@ -2585,9 +2585,9 @@
         "porte",
         "portail",
         "entrée",
-        "déménagement",
-        "porte",
-        "éclaboussure"
+        "issue",
+        "grille",
+        "trappe"
       ],
       "object=": [
         "objet"
@@ -2660,9 +2660,9 @@
         "tourment"
       ],
       "plague=": [
-        "la peste",
+        "peste",
         "malédiction",
-        "le vex"
+        "avanie"
       ],
       "woe=": [
         "malheur",
@@ -3496,24 +3496,24 @@
         "racine"
       ],
       "farmyPrefixes=": [
-        "le sel",
-        "très loin",
-        "à l’intérieur",
-        "étroite"
+        "sel-",
+        "outre-",
+        "sous-",
+        "mince-"
       ],
       "starapplefarmyPrefixes=": [
-        "fruits",
-        "pomme",
-        "rouge",
-        "sucre",
+        "fruit-",
+        "pomme-",
+        "rouge-",
+        "suave-",
         "=^:farmyPrefixes.!random=",
         "=^:farmyPrefixes.!random=",
         "=^:farmyPrefixes.!random="
       ],
       "pigfarmyPrefixes=": [
-        "boue",
-        "porc",
-        "fœtus",
+        "boue-",
+        "cochon-",
+        "groin-",
         "=^:farmyPrefixes.!random=",
         "=^:farmyPrefixes.!random=",
         "=^:farmyPrefixes.!random="
@@ -3722,37 +3722,37 @@
         "recouvrit =^:deadlyLiquids.!random|de="
       ],
       "murdered=": [
-        "couché à mort",
-        "à la main",
-        "abattu par balle",
-        "empoisonné",
-        "poussé par une falaise",
-        "Il a été trompé en sautant dans un bassin de =^:deadlyLiquids.!random=",
-        "noyés dans un lac de =liquid=",
-        "jetés dans un bassin de =^:deadlyLiquids.!random=",
-        "assassiné dans des circonstances mystérieuses",
-        "mangé vivant",
-        "assassiné après avoir déshonoré",
-        "cuites pour la nourriture",
-        "coupe en morceaux",
-        "couverts par =^:deadlyLiquids.!random="
+        "périt sous les coups de couteau",
+        "périt sous le surin",
+        "périt sous les balles",
+        "périt par le poison",
+        "périt d’une poussée, du haut d’une falaise",
+        "sauta, sur la foi d’un mensonge, dans une mare =^:deadlyLiquids.!random|de=",
+        "périt par noyade dans un lac =liquid|de=",
+        "périt dans une mare =^:deadlyLiquids.!random|de=",
+        "périt par le meurtre, dans des circonstances mystérieuses",
+        "finit sous les crocs, encore en vie",
+        "périt de la main d’un assassin, après une médisance",
+        "finit dans la marmite",
+        "finit en petits morceaux",
+        "finit sous =^:deadlyLiquids.!random|le="
       ],
       "groupMurdered=": [
-        "=^:groupMurdered_By.!random= par",
-        "=^:groupMurdered_By.!random= par",
+        "=^:groupMurdered_By.!random=, de la main de",
+        "=^:groupMurdered_By.!random=, de la main de",
         "=^:groupMurdered_NotBy.!random="
       ],
       "groupMurdered_By=": [
-        "sacrifié",
-        "brûlé sur le bûcher",
-        "enterré vivant",
-        "tiré et divisé en quatre",
-        "momifié",
-        "décapité"
+        "périt en sacrifice",
+        "périt sur le bûcher",
+        "finit sous terre, encore en vie",
+        "périt par écartèlement",
+        "finit en momie",
+        "eut la tête tranchée"
       ],
       "groupMurdered_NotBy=": [
-        "tué après avoir préparé un repas rancide pour",
-        "=^:murderedSimple.!random= en représailles pour avoir volé"
+        "périt pour avoir servi un repas rance à",
+        "périt =^:murderedSimple.!random= pour un vol aux dépens de"
       ],
       "deadlyLiquids=": [
         "lave",
@@ -3771,7 +3771,7 @@
       "murderedSimple=": [
         "=spice:commonPhrases.bludgeoned.!random=",
         "=spice:commonPhrases.stabbed.!random=",
-        "coup de feu"
+        "abattu d’une balle"
       ],
       "overTime=": [
         "au fil du temps",
@@ -3799,7 +3799,7 @@
       "furnitureStuckPreposition=": [
         "dans",
         "sous",
-        "à l’intérieur",
+        "jusque dans",
         "derrière"
       ],
       "bodyPartMaimed=": [
@@ -4121,7 +4121,7 @@
         "=^:misc.!random="
       ],
       "weapons=": [
-        "l’épée",
+        "épée",
         "hache",
         "marteau",
         "poignard",
@@ -4171,7 +4171,7 @@
         "garçon",
         "fille",
         "ami",
-        "cohorte",
+        "compère",
         "cousin",
         "frère",
         "sœur",
@@ -4195,7 +4195,7 @@
       ]
     },
     "numbers=": [
-      "une",
+      "un",
       "deux",
       "trois",
       "quatre",
@@ -4346,103 +4346,103 @@
         "sans limites"
       ],
       "Beguiling=": [
-        "Charmant =cult=",
-        "=cult= et l’amour"
+        "=cult= de charme",
+        "=cult= et de l’Amour"
       ],
       "Burgeoning=": [
-        "Le vertant =cult=",
-        "=cult=, Aspect des plantes"
+        "=cult= tout de verdure",
+        "=cult=, Aspect des Plantes"
       ],
       "Clairvoyance=": [
-        "Tout-voyant =cult=",
-        "=cult= et l’œil"
+        "=cult= qui voit tout",
+        "=cult= et de l’Œil"
       ],
       "Confusion=": [
-        "Entropique =cult=",
-        "=cult= et Entropie"
+        "=cult= entropique",
+        "=cult= et de l’Entropie"
       ],
       "Cryokinesis=": [
-        "Frigide =cult=",
-        "=cult=, L’Aspect de l’Hiver"
+        "=cult= polaire",
+        "=cult=, Aspect de l’Hiver"
       ],
       "Domination=": [
-        "Tyrannique =cult="
+        "=cult= tyrannique"
       ],
       "Disintegration=": [
         "=cult=, visage =^:void.!random|le|de="
       ],
       "Ego Projection=": [
-        "Le récit de la culte =cult=",
-        "La culte =cult= et la projection astrale"
+        "=cult= du plan astral",
+        "=cult= et de la Projection astrale"
       ],
       "Force Bubble=": [
-        "Caché la culte =cult=",
-        "Perdu la culte =cult="
+        "=cult= invisible",
+        "=cult= introuvable"
       ],
       "Force Wall=": [
-        "Disjointed =cult=",
-        "=cult=, le divisé"
+        "=cult= en morceaux",
+        "=cult=, que tout divise"
       ],
       "Light Manipulation=": [
-        "Shining =cult=",
-        "=cult= et la lumière"
+        "=cult= qui resplendit",
+        "=cult= et de la Lumière"
       ],
       "Mass Mind=": [
-        "Unité =cult=",
+        "=cult= à l’unisson",
         "=cult=, Aspect de l’Unité"
       ],
       "Mental Mirror=": [
-        "Deux faces =cult=",
-        "=cult= et le parallèle"
+        "=cult= à deux visages",
+        "=cult= et du Parallèle"
       ],
       "Precognition=": [
-        "=cult= et les précédents",
-        "Leur fonctionnement =cult="
+        "=cult= et de l’Avant",
+        "=cult= oraculaire"
       ],
       "Psychometry=": [
-        "=cult=, chrome et cuivre",
-        "=cult=, le circuit-maze"
+        "=cult=, Chrome et Laiton",
+        "=cult=, le Labyrinthe de circuits"
       ],
       "Pyrokinesis=": [
-        "La fièvre =cult=",
-        "=cult=, Aspect de feu"
+        "=cult= fébrile",
+        "=cult=, Aspect du Feu"
       ],
       "Spacetime Vortex=": [
-        "voyage =cult=",
-        "cosmique =cult=",
-        "=cult= la porte"
+        "=cult= nomade",
+        "=cult= cosmique",
+        "=cult=, la Porte"
       ],
       "Stunning Force=": [
-        "violente =cult=",
-        "=cult=, Aspect d’inertie"
+        "=cult= féroce",
+        "=cult=, Aspect de l’Inertie"
       ],
       "Sunder Mind=": [
-        "cerveau =cult=",
-        "=cult= et l’esprit"
+        "=cult= au tempérament cérébral",
+        "=cult= et de l’Esprit"
       ],
       "Syphon Vim=": [
-        "vampirique =cult=",
-        "=cult=, le Succubus"
+        "=cult= vampirique",
+        "=cult=, le Succube"
       ],
       "Telekinesis=": [
-        "=cult=, le Mover",
-        "Les bras longs =cult="
+        "=cult=, la Main qui déplace",
+        "=cult= au bras long"
       ],
       "Teleportation=": [
-        "=cult=, le ici et là",
-        "enracinés =cult="
+        "=cult=, l’Ici et le Là",
+        "=cult= en état d’intrication"
       ],
       "Teleport Other=": [
-        "à l’échec =cult=",
-        "débile =cult="
+        "=cult= volage",
+        "=cult= fantasque"
       ],
       "Time Dilation=": [
-        "=cult=, maintenant et puis",
-        "Immortel =cult="
+        "=cult=, de Temps à Autre",
+        "=cult= à la vie éternelle"
       ],
       "Temporal Fugue=": [
-        "=cult=, les nombreux",
-        "populaire =cult="
+        "=cult=, la Multitude",
+        "=cult= populaire"
       ],
       "_failureredirect": "spice.extradimensional.cultForms"
     },
@@ -4467,9 +4467,9 @@
     },
     "advertisements": {
       "merchants=": [
-        "Viens voir =mapnote.text|initLower|colorSafe= pour les produits de la plus haute qualité. =mapnote.location=.",
-        "Les meilleurs produits de =mapnote.text|initLower|colorSafe=. Voyage =mapnote.location=.",
-        "Je suis là.\n\n=mapnote.location=."
+        "Rendez-vous chez =mapnote.text|initLower|colorSafe= : les marchandises y sont de toute première qualité.\n\nAdresse : =mapnote.location=.",
+        "Les plus belles marchandises vous attendent chez =mapnote.text|initLower|colorSafe=.\n\nItinéraire : =mapnote.location=.",
+        "Venez !\n\n=mapnote.location=."
       ]
     },
     "tombstones": {
@@ -4612,15 +4612,15 @@
         "=aLegendaryCreatureName="
       ],
       "specialCausesDeath=": [
-        "décès de causes naturelles",
-        "décès de vieillesse",
-        "décès de causes =spice:adjectives.!random|pluralize=",
-        "décès de causes =spice:adjectives.!random|pluralize="
+        "mourut de causes naturelles",
+        "mourut de vieillesse",
+        "mourut de causes =spice:adjectives.!random|pluralize=",
+        "mourut de causes =spice:adjectives.!random|pluralize="
       ],
       "furnitureDeath=": [
-        "écrasé sous =furnitureName-an=",
-        "piégé à l’intérieur de =furnitureName-an=",
-        "Je l’ai =their= =bodyPartName= collé =spice:instancesOf.furnitureStuckPreposition.!random= =furnitureName-an="
+        "périt sous le poids =furnitureName-an|de=",
+        "périt en captivité à l’intérieur =furnitureName-an|de=",
+        "se coinça =their= =bodyPartName= =spice:instancesOf.furnitureStuckPreposition.!random= =furnitureName-an="
       ],
       "martyrDeath=": [
         "=spice:instancesOf.murdered.!random= pour =spice:commonPhrases.honoring.!random= =sacredThing=",
@@ -4896,8 +4896,8 @@
           "=^:welcome.!random|capitalize=. =^:hereYoullFind.!random|capitalize=. =^:youMayDrink.!random|capitalize=."
         ],
         "welcome=": [
-          "bienvenue au village =spice.entity:name|de=, =spice:commonPhrases.adventurer.!random=",
-          "=spice:commonPhrases.adventurer.!random=, bienvenue au village =spice.entity:name|de="
+          "bienvenue au village =spice.entity:name|de=, =spice:commonPhrases.greetingFriend.!random=",
+          "=spice:commonPhrases.greetingFriend.!random=, bienvenue au village =spice.entity:name|de="
         ],
         "hereYoullFind=": [
           "vous trouverez ici ombre et pitance, ainsi que d’autres provisions qui vous aideront à mieux fouiller les cavernes de rouille en quête de trésors",
@@ -4918,10 +4918,10 @@
           "mettre en œuvre des talents martiaux et de protéger le village"
         ],
         "introDialog=": [
-          "Tenez-vous à carreau, =spice:commonPhrases.adventurer.!random=.",
-          "Que l’eau vous garde, =spice:commonPhrases.adventurer.!random=.",
-          "Pas d’histoires, =spice:commonPhrases.adventurer.!random=.",
-          "Je vous ai à l’œil, =spice:commonPhrases.adventurer.!random=."
+          "Tenez-vous à carreau, =spice:commonPhrases.greetingFriend.!random=.",
+          "Que l’eau vous garde, =spice:commonPhrases.greetingFriend.!random=.",
+          "Pas d’histoires, =spice:commonPhrases.greetingFriend.!random=.",
+          "Je vous ai à l’œil, =spice:commonPhrases.greetingFriend.!random=."
         ]
       },
       "merchant": {
@@ -5226,7 +5226,7 @@
             "je saurai =spice:instancesOf.reward.!random= =spice:commonPhrases.services.!random="
           ],
           "byThe_TellNoOne=": [
-            "Par =sacredThing=, =^:tellNoOne.!random=",
+            "par =sacredThing=, =^:tellNoOne.!random=",
             "=^:tellNoOne.!random="
           ],
           "tellNoOne=": [
@@ -5239,12 +5239,12 @@
     },
     "construction": {
       "adjectives=": [
-        "fort",
         "solide",
-        "étroit",
+        "robuste",
+        "étanche",
         "fragile",
-        "la qualité",
-        "massif"
+        "de qualité",
+        "énorme"
       ]
     },
     "cooking": {
@@ -6655,7 +6655,7 @@
             ],
             "nounPlural=": [
               "éponge",
-              "éponge de bop",
+              "éponge bop",
               "joue de bop"
             ],
             "noun=": [
@@ -7544,7 +7544,7 @@
         "Saltdunes": {
           "someIngredients=": [
             "sel",
-            "tige-de-saumure",
+            "tige de saumure",
             "épine-de-chien",
             "larves de kraken de sel",
             "poil de dromade",
@@ -7558,8 +7558,8 @@
             "une feuille d’épine-de-chien",
             "un fil de bannière issachari",
             "une épine de fractus",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "Saltmarsh": {
@@ -7580,7 +7580,7 @@
             "sel",
             "joue de poisson-lueur",
             "thorax de libellule",
-            "tige-de-saumure",
+            "tige de saumure",
             "épine-de-chien",
             "viande de croco",
             "chair de poisson"
@@ -7592,7 +7592,7 @@
             "sel",
             "joue de poisson-lueur",
             "thorax de libellule",
-            "tige-de-saumure",
+            "tige de saumure",
             "épine-de-chien",
             "viande de croco",
             "chair de poisson"
@@ -7603,8 +7603,8 @@
             "une aile diaphane",
             "un dram d’eau",
             "une feuille d’épine-de-chien",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ],
           "aInedible=": [
             "une feuille de nénuphar-lueur",
@@ -7612,8 +7612,8 @@
             "une aile diaphane",
             "un dram d’eau",
             "une feuille d’épine-de-chien",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "DesertCanyon": {
@@ -7634,8 +7634,8 @@
             "une aile de sauterelle des sels",
             "une plume de corbeau-lueur",
             "une aile diaphane",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "Hills": {
@@ -7657,8 +7657,8 @@
             "une corne de caméléon",
             "une petite pierre",
             "un caillou",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart=",
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de=",
             "un croc de claquemâchoire"
           ]
         },
@@ -7682,8 +7682,8 @@
             "une aile de sauterelle des sels",
             "une plume de corbeau-lueur",
             "une aile diaphane",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "Jungle": {
@@ -7712,8 +7712,8 @@
             "une racine de palétuvier chatoyant",
             "une épine de mille-épines",
             "un chapeau de champignon",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "DeepJungle": {
@@ -7744,8 +7744,8 @@
             "une feuille de palétuvier chatoyant",
             "une racine de palétuvier chatoyant",
             "une brique de fulcrète",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "Ruins": {
@@ -7780,8 +7780,8 @@
             "une racine de palétuvier chatoyant",
             "une épine de mille-épines",
             "un chapeau de champignon",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "BaroqueRuins": {
@@ -7835,8 +7835,8 @@
             "un microcontrôleur",
             "un circuit intact",
             "un fossile vectorisé",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "TheSpindle": {
@@ -7872,8 +7872,8 @@
             "une carte de circuit",
             "un cube de gélatine",
             "un ongle",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "Water": {
@@ -7897,8 +7897,8 @@
             "une feuille de nénuphar-lueur",
             "une dent de têtard fou",
             "un thorax de libellule",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "Mountains": {
@@ -7917,8 +7917,8 @@
             "un os de cannibale",
             "une petite pierre",
             "un caillou",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "Fungal": {
@@ -7935,8 +7935,8 @@
             "un pied de champignon",
             "un champignon vénéneux",
             "un chapeau de champignon",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "BananaGrove": {
@@ -7969,8 +7969,8 @@
             "une feuille de diacalyptus",
             "un œil de gibbon",
             "un copeau de fresque",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "LakeHinnom": {
@@ -7997,8 +7997,8 @@
             "une masse spongieuse",
             "un doigt de corail",
             "un éclat de cristacier",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "PalladiumReef": {
@@ -8034,8 +8034,8 @@
             "une masse spongieuse",
             "un doigt de corail",
             "un éclat de cristacier",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "MoonStair": {
@@ -8073,8 +8073,8 @@
             "un solide de Platon",
             "une scutelle de carapace étoilée",
             "un brin d’herbe à bruit",
-            "=creaturePossessive= =creatureBodyPart=",
-            "=creaturePossessive= =creatureBodyPart="
+            "=creatureBodyPart= =creaturePossessive|de=",
+            "=creatureBodyPart= =creaturePossessive|de="
           ]
         },
         "Brightsheol": {
@@ -8432,26 +8432,26 @@
               "dans les eaux dormantes du marécage"
             ],
             "creatureRegionAdjective=": [
-              "marécage",
-              "la saline",
-              "le lily",
-              "la plaine",
-              "boue",
-              "eau salée",
-              "la sédation"
+              "des marais",
+              "de saumure",
+              "des nénuphars",
+              "des clairières",
+              "des boues",
+              "d’eau salée",
+              "des laîches"
             ],
             "creatureRegionNoun=": [
-              "marshdweller",
-              "brinestalker",
-              "lilyeater",
-              "marsheater",
-              "mudeater"
+              "hante-marais",
+              "rôde-saumure",
+              "mange-nénuphars",
+              "mange-marais",
+              "mange-boue"
             ],
             "creatureAlteredLocale=": [
               "le marais"
             ],
             "creatureAlteredCast=": [
-              "a briny cast"
+              "une teinte de saumure"
             ],
             "baseColor=": [
               "y",
@@ -8459,7 +8459,7 @@
               "g"
             ],
             "pluralRegionName=": [
-              "marshlands"
+              "marais"
             ],
             "regionCrop=": [
               "vigne d’eau"
@@ -8479,24 +8479,24 @@
               "au creux du schiste qui s’effrite"
             ],
             "creatureRegionAdjective=": [
-              "canyon",
-              "tranchée",
-              "vallée",
-              "le cliff",
-              "gorge"
+              "des canyons",
+              "des tranchées",
+              "des vallées",
+              "des falaises",
+              "des gorges"
             ],
             "creatureRegionNoun=": [
-              "détenteur de",
-              "dévoreur de schiste",
-              "éclaboussure",
-              "dérivé",
-              "érossionniste"
+              "hante-gorges",
+              "mange-schiste",
+              "niche-falaise",
+              "dévale-pente",
+              "érosionniste"
             ],
             "creatureAlteredLocale=": [
               "les canyons"
             ],
             "creatureAlteredCast=": [
-              "une fonte de schiste"
+              "une teinte de schiste"
             ],
             "baseColor=": [
               "y",
@@ -8509,7 +8509,7 @@
               "canyons du désert"
             ],
             "regionCrop=": [
-              "arbres de pomme-étoile"
+              "arbres à pomme-étoile"
             ]
           },
           "Hills": {
@@ -8519,25 +8519,25 @@
               "à la lumière du haut soleil de sel"
             ],
             "creatureRegionAdjective=": [
-              "colline",
-              "monticule",
-              "le soleil",
-              "la pierre",
-              "la roche",
-              "le noyau"
+              "des collines",
+              "des tertres",
+              "du soleil",
+              "des pierres",
+              "des rochers",
+              "des buttes"
             ],
             "creatureRegionNoun=": [
-              "dévoreur de citrouille",
-              "habitant des collines",
-              "le boulanger",
-              "dévoreur de pierres",
-              "enfant de montagne"
+              "mange-calcaire",
+              "hante-collines",
+              "cuit-au-soleil",
+              "mange-pierre",
+              "enfant des collines"
             ],
             "creatureAlteredLocale=": [
               "les collines"
             ],
             "creatureAlteredCast=": [
-              "une fonte de pierre"
+              "une teinte de pierre"
             ],
             "baseColor=": [
               "y",
@@ -8548,7 +8548,7 @@
               "collines"
             ],
             "regionCrop=": [
-              "arbres de pomme-étoile"
+              "arbres à pomme-étoile"
             ]
           },
           "Flowerfields": {
@@ -8569,7 +8569,7 @@
             "over=": [
               "à couvert sous la canopée étouffante",
               "en couronne autour du dédale de racines",
-              "à l’intérieur d’un faisceau de nimbus évidé"
+              "à l’intérieur d’un charme nimbus évidé"
             ]
           },
           "RiverSvy": {
@@ -8958,11 +8958,11 @@
     },
     "satellitePower": {
       "occlusionReasons=": [
-        "débris orbitaux",
+        "des débris orbitaux",
         "une tempête de verre",
-        "un troupeau d’oiseaux",
-        "pluie acide",
-        "film à dérive",
+        "une nuée d’oiseaux",
+        "une pluie acide",
+        "un film à la dérive",
         "une anomalie non identifiée"
       ]
     },
