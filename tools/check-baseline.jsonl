@@ -4,38 +4,5 @@
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 3]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 4]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
 {"code": "N1", "file": "Furniture.fr.xml", "key": "objects/object[Name=Harp]#1/part[Name=Description]#1/@Short"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BaseNephilimLightCircle]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BlazeTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BlazeTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=DermalInsulation]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=GraftedMirrorArm]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=GunRack]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=HighGradeDermalInsulation]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=HolographicVisage]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=HulkHoneyTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=HulkHoneyTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=LoveTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=MedassistModule]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=MicromanipulatorArray]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=NocturnalApex]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=OpticalMultiscanner]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=Otherpearl]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=PalladiumElectrodeposits]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=ParabolicMuscularSubroutine]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=SalveTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=SalveTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=ShadeOilTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=ShadeOilTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=SkulkTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=SkulkTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=SkybearJetpack]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=SocialCoprocessor]#1/part[Name=CyberneticsBaseItem]#1/@BehaviorDescription"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=SphynxSaltTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=SphynxSaltTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=Symbiotic Firefly]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=The Kesil Face]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=Turbow]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=UbernostrumTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
-{"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=UbernostrumTonic]#1/part[Name=RulesDescription]#1/@Text"}
 {"code": "T2", "context": "AmputateLimb Popup Limb Description", "file": "Strings.fr.xml", "id": "=limb.ordinalName==limb.equipped.name|wrap: (:)=", "value": "=limb.ordinalName= =limb.equipped.name|wrap: (:)="}
 {"code": "T2", "context": "Core Move To Edge Command DirectionPicker Label", "file": "Strings.fr.xml", "id": "Move to which edge? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)", "value": "Vers quel bord ? =glyph:Up= =glyph:Down= =glyph:Right= =glyph:Left="}

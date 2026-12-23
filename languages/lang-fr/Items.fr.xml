@@ -150,7 +150,7 @@
   <object Name="Maghammer" Load="Merge">
     <part Name="Render" DisplayName="{{c-C-Y-W alternation|magmarteau}}"/>
     <part Name="Description" Short="Des bandes de tores en magnétite aigue-marine s’enroulent autour de la partie frappante d’une lourde matraque à deux poings. Au bas de la poignée, une fente reçoit une batterie pour donner du jus aux aimants."/>
-    <part Name="LatchesOn" BehaviorDescription="Se fixe sur des objets métalliques pendant 8 à 12 tours."/>
+    <part Name="LatchesOn" BehaviorDescription="S’accroche aux objets métalliques pendant 8 à 12 tours."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Rhinox-Skull Maul" Load="Merge">
@@ -211,7 +211,7 @@
   <object Name="Steel Butcher Knife" Load="Merge">
     <part Name="Render" DisplayName="couteau de boucher en {{Y|acier}}"/>
     <part Name="Description" Short="Une lame large et brillante a été peinte d’entrailles."/>
-    <part Name="IntPropertyChanger" NameForStatus="Effet"/>
+    <part Name="IntPropertyChanger" NameForStatus="Tranchant"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dagger3" Load="Merge">
@@ -257,7 +257,7 @@
   <object Name="Vibro Dagger" Load="Merge">
     <part Name="Render" DisplayName="{{c|vibropoignard}}"/>
     <part Name="Description" Short="Une lame mate de plastifer ionique repose sur une poignée à cran de doigts. Chargée, elle se brouille d’un mouvement de grande amplitude et bouscule hors de son chemin les obstacles de matière."/>
-    <part Name="RulesDescription" Text="Lorsqu’elle est chargée, la valeur de pénétration de cette arme est égale à la valeur de l’armure du défenseur."/>
+    <part Name="RulesDescription" Text="Quand cette arme est chargée, sa valeur de pénétration est égale à la valeur d’armure du défenseur."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gaslight Dagger" Load="Merge">
@@ -497,7 +497,7 @@
   <object Name="Vibro Blade" Load="Merge">
     <part Name="Render" DisplayName="{{c|vibrolame}}"/>
     <part Name="Description" Short="Une longue lame mate de plastifer ionique repose sur une poignée à cran de doigts. Chargée, elle se brouille d’un mouvement de grande amplitude et bouscule hors de son chemin les obstacles de matière."/>
-    <part Name="RulesDescription" Text="Lorsqu’elle est chargée, la valeur de pénétration de cette arme est égale à la valeur de l’armure du défenseur."/>
+    <part Name="RulesDescription" Text="Quand cette arme est chargée, sa valeur de pénétration est égale à la valeur d’armure du défenseur."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Shayna" Load="Merge">
@@ -526,7 +526,7 @@
   <object Name="Difucila" Load="Merge">
     <part Name="Render" DisplayName="couperet gravé"/>
     <part Name="Description" Short="De beaux rubans de feuilles sont gravés le long des tranchants de la lame large et huilée. Sur la poignée de pin est sculpté son nom : Difucila."/>
-    <part Name="MakersMark" CrafterName="Les sparafuciles"/>
+    <part Name="MakersMark" CrafterName="Sparafucile"/>
     <xtagGrammar Proper="false" gender="m"/>
   </object>
   <object Name="Fist of the Ape God" Load="Merge">
@@ -560,10 +560,10 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="MasterworkCarbine" Load="Merge">
-    <part Name="MakersMark" CrafterName="Les sparafuciles"/>
+    <part Name="MakersMark" CrafterName="Sparafucile"/>
   </object>
   <object Name="MasterworkChainPistol" Load="Merge">
-    <part Name="MakersMark" CrafterName="Les sparafuciles"/>
+    <part Name="MakersMark" CrafterName="Sparafucile"/>
   </object>
   <object Name="Sniper Rifle" Load="Merge">
     <part Name="Render" DisplayName="fusil de précision"/>
@@ -581,9 +581,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileLaserRifle" Load="Merge">
-    <part Name="Render" DisplayName="{{C|rayons laser}}"/>
+    <part Name="Render" DisplayName="{{C|rayon laser}}"/>
     <part Name="Projectile" PassByVerb="streak"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chain Laser" Load="Merge">
@@ -630,7 +630,7 @@
   <object Name="ProjectileLightrail" Load="Merge">
     <part Name="Render" DisplayName="{{W|photon long}}"/>
     <part Name="Projectile" PassByVerb="hum"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Spaser Rifle" Load="Merge">
@@ -681,22 +681,22 @@
   </object>
   <object Name="Turbow" Load="Merge">
     <part Name="Render" DisplayName="{{turbow|turbow}}"/>
-    <part Name="EnergyAmmoLoader" NameForStatus="ServoAssist"/>
-    <part Name="MagazineAmmoLoader" NameForStatus="ProjectileDock"/>
+    <part Name="EnergyAmmoLoader" NameForStatus="Servo-assistance"/>
+    <part Name="MagazineAmmoLoader" NameForStatus="Logement de projectile"/>
     <part Name="Description" Short="Des servos cliquettent sur les gorges tournantes, et une turbine à air miniature exagère la traction de la corde."/>
-    <part Name="RulesDescription" Text="Cette arme augmente la pénétration de base de ses munitions de 4. Cette arme augmente le dégât de base de ses munitions de 4. Cette arme augmente le bonus de dégâts de ses munitions de 1."/>
+    <part Name="RulesDescription" Text="Cette arme augmente de 4 la pénétration de base de ses munitions.&#10;Cette arme augmente de 4 le dé de dégâts de ses munitions.&#10;Cette arme augmente de 1 le bonus aux dégâts de ses munitions."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseArrowProjectile" Load="Merge">
     <part Name="Projectile" PassByVerb="whistle"/>
   </object>
   <object Name="Wooden Arrow" Load="Merge">
-    <part Name="Render" DisplayName="flèche de bois"/>
+    <part Name="Render" DisplayName="flèche en bois"/>
     <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe de bois."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileWoodenArrow" Load="Merge">
-    <part Name="Render" DisplayName="{{w|flèche de bois}}"/>
+    <part Name="Render" DisplayName="{{w|flèche en bois}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Steel Arrow" Load="Merge">
@@ -736,7 +736,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fullerite Arrow" Load="Merge">
-    <part Name="Render" DisplayName="{{K|flèche de fullerite}}"/>
+    <part Name="Render" DisplayName="{{K|flèche en fullerite}}"/>
     <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe de fullerite."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -804,7 +804,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileFlamethrower" Load="Merge">
-    <part Name="Render" DisplayName="{{R|cour de flammes}}"/>
+    <part Name="Render" DisplayName="{{R|jet de flammes}}"/>
     <part Name="Projectile" PassByVerb="whoosh"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -866,13 +866,13 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileLinearCannon" Load="Merge">
-    <part Name="Render" DisplayName="{{y|projectile de fusil linéaire}}"/>
+    <part Name="Render" DisplayName="{{y|balle 1D}}"/>
     <part Name="Projectile" PassByVerb="dart"/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Blast Cannon" Load="Merge">
     <part Name="Render" DisplayName="canon à {{R|souffle}}"/>
-    <part Name="EquipCharge" NameForStatus="Lien d’alimentation en énergie"/>
+    <part Name="EquipCharge" NameForStatus="Liaison d’alimentation"/>
     <part Name="Description" Short="Des canons lisses et spiralés, de métal matricé, bercent un énorme cylindre de gaz ionique. Au tir, le mélange est hyperpressurisé en projectile et envoyé exploser au bout du regard."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -921,9 +921,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileLaserPistol" Load="Merge">
-    <part Name="Render" DisplayName="{{C|rayons laser}}"/>
+    <part Name="Render" DisplayName="{{C|rayon laser}}"/>
     <part Name="Projectile" PassByVerb="streak"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eigenpistol" Load="Merge">
@@ -942,7 +942,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileElectroPistol" Load="Merge">
-    <part Name="Render" DisplayName="{{W|paquet ion}}"/>
+    <part Name="Render" DisplayName="{{W|paquet d’ions}}"/>
     <part Name="Projectile" PassByVerb="fly"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -964,22 +964,22 @@
   <object Name="ProjectileHandrail" Load="Merge">
     <part Name="Render" DisplayName="{{W|photon long}}"/>
     <part Name="Projectile" PassByVerb="streak"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Di-Thermo Beam" Load="Merge">
     <part Name="Render" DisplayName="rayon {{R|dithermique}}"/>
     <part Name="Description" Short="Un tuyau de réfrigérant et un tuyau d’antigel sont verrouillés au canon en géométrie symétrique. D’une pichenette du pouce, le mécanisme tourne et inverse leur orientation."/>
-    <part Name="DiThermoBeam" HeatName="{{R|à la chaleur}} rayons" ColdName="{{C|à la chaleur}} rayons"/>
+    <part Name="DiThermoBeam" HeatName="rayon {{R|dithermique}}" ColdName="rayon {{C|dithermique}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileDiThermoBeamHeat" Load="Merge">
-    <part Name="Render" DisplayName="{{R|rayons de chaleur}}"/>
+    <part Name="Render" DisplayName="{{R|rayon de chaleur}}"/>
     <part Name="Projectile" PassByVerb="streak"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileDiThermoBeamCold" Load="Merge">
-    <part Name="Render" DisplayName="{{C|rayons froids}}"/>
+    <part Name="Render" DisplayName="{{C|rayon de froid}}"/>
     <part Name="Projectile" PassByVerb="streak"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -987,7 +987,7 @@
     <part Name="Render" DisplayName="aspirateur à main à gradient sanguin"/>
     <part Name="BioAmmoLoader" NameForStatus="Système de transfert de vitalité"/>
     <part Name="LiquidProducer" NameForStatus="Microtubules d’exsanguination"/>
-    <part Name="LiquidFueledPowerPlant" NameForStatus="Usine de puissance alimentée par liquide"/>
+    <part Name="LiquidFueledPowerPlant" NameForStatus="Extracteur biodynamique"/>
     <part Name="Description" Short="Du sang, tamisé de ses grumeaux, clapote dans une cartouche de tétraxénonoverre. La pression du vide aspire l’air par le canon, et des fentes, sur l’arrêtoir de culasse, exhalent un rot de métronome."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1020,8 +1020,8 @@
   <object Name="Psychal Fleshgun" Load="Merge">
     <part Name="Render" DisplayName="{{psychalflesh|arme de chair psychique}}"/>
     <part Name="Description" Short="De la chair crue est tendue sur une masse qui a, à peu près, la forme d’une arme de poing. La pression écrase une veine palpitante contre le dessous de la peau, et de la pulpe de sang est toussée par deux tubes de métal côtelés, au tic d’un métronome. À des moments hors séquence, une énergie invisible est canalisée le long des lignes telluriques psychiques jusque dans le fouillis d’organes, et produit un embarras qui coule."/>
-    <part Name="LiquidAmmoLoader" NameForStatus="BiodynamiquePsychalProjecteur"/>
-    <part Name="LiquidProducer" NameForStatus="La circulation"/>
+    <part Name="LiquidAmmoLoader" NameForStatus="Projecteur psychique biodynamique"/>
+    <part Name="LiquidProducer" NameForStatus="Greffe circulatoire"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectilePsychalFleshgun" Load="Merge">
@@ -1057,8 +1057,8 @@
   <object Name="Ruin of House Isner" Load="Merge">
     <part Name="Render" DisplayName="Ruine de la maison Isner"/>
     <part Name="Description" Short="L’ouvrage de ce pistolet, travaillé en laiton et en chrome, coupe le souffle : des plaquettes de bois de roi appellent la paume à une étreinte sans air, le chien épouse le pouce au micropouce près, et la mire entraîne l’œil le long du canon comme glisse la soie. Il est gravé tout autour de lierre flétri, et la bouche porte un baiser de sang."/>
-    <part Name="RulesDescription" Text="+1 Ego&#10;Les coups critiques réussis avec cette arme obtiennent un bonus supplémentaire de +4 pour les jets de pénétration.&#10;Quand cette arme tire une balle avec son dernier chargeur, la balle a une précision parfaite et est assurée de réussir un coup critique."/>
-    <part Name="TakenAccomplishment" Text="Vous avez récupéré le pistolet de maîtrise et la légendaire ode à la vengeance, =this.refname=." Hagiograph="Le sultan-pistole =name= a tué chacun des sept seigneurs de la maison Isner avec un revolver de maîtrise et a dévoré leurs cadavres." Gospel="Au fond des sauvages =landmark.nearest=, =name= a rencontré un clan de barons de l’eau qui pratiquaient un rituel secret. =name= a tué chacun des sept seigneurs avec un revolver de maîtrise et a dévoré leurs cadavres."/>
+    <part Name="RulesDescription" Text="+1 en Ego&#10;Les coups critiques portés avec cette arme reçoivent un bonus supplémentaire de +4 aux jets de pénétration.&#10;Quand cette arme tire sa dernière munition, le tir est d’une précision parfaite et donne à coup sûr un coup critique."/>
+    <part Name="TakenAccomplishment" Text="Vous avez récupéré le pistolet de maître et légendaire ode à la vengeance, la =this.refname=." Hagiograph="Le sultan-pistolero =name= abattit chacun des sept seigneurs de la maison Isner avec un revolver de maître et soupa sur leurs cadavres entassés." Gospel="Au fin fond des terres sauvages, près =landmark.nearest|de=, =name= tomba sur un clan de barons de l’eau qui accomplissaient un rituel secret. À cause de leurs yeux perfides, =name= abattit chacun des sept seigneurs avec un revolver de maître et soupa sur leurs cadavres entassés."/>
     <xtagGrammar Proper="true" gender="f"/>
     <tag Name="IndefiniteArticle" Value="la"/>
     <tag Name="DefiniteArticle" Value="la"/>
@@ -1095,9 +1095,9 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseBoulder" Load="Merge">
-    <part Name="Render" DisplayName="roche"/>
+    <part Name="Render" DisplayName="rocher"/>
     <part Name="SizeAdjective" Adjective="petit"/>
-    <xtagGrammar gender="f"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="SmallBoulder" Load="Merge">
     <part Name="Render" DisplayName="rocher"/>
@@ -1269,19 +1269,19 @@
   </object>
   <object Name="StasisGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade de {{m|stase}} mk I"/>
-    <part Name="DeploymentGrenade" ActivationVerb="détonner"/>
+    <part Name="DeploymentGrenade" ActivationVerb="détoner"/>
     <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est gravé d’une symbolique de l’arrêt."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="StasisGrenade2" Load="Merge">
     <part Name="Render" DisplayName="grenade de {{m|stase}} mk II"/>
-    <part Name="DeploymentGrenade" ActivationVerb="détonner"/>
+    <part Name="DeploymentGrenade" ActivationVerb="détoner"/>
     <part Name="Description" Short="Un banc d’hexagones de métal gaufré est bridé par un levier de chrome. Il est gravé d’une symbolique de l’arrêt."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="StasisGrenade3" Load="Merge">
     <part Name="Render" DisplayName="grenade de {{m|stase}} mk III"/>
-    <part Name="DeploymentGrenade" ActivationVerb="détonner"/>
+    <part Name="DeploymentGrenade" ActivationVerb="détoner"/>
     <part Name="Description" Short="Bridé à un levier à déclenchement rapide, un épais chemisage de métal gaine l’explosif. Il est gravé d’une symbolique de l’arrêt."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1347,19 +1347,19 @@
   </object>
   <object Name="FireSupportGrenade1" Load="Merge">
     <part Name="Render" DisplayName="grenade à {{spring-turret|tourelle à ressort}} mk I"/>
-    <part Name="DeploymentGrenade" ActivationVerb="déployer"/>
+    <part Name="DeploymentGrenade" ActivationVerb="se déployer"/>
     <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Le levier est porté par un mécanisme à ressort multidirectionnel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FireSupportGrenade2" Load="Merge">
     <part Name="Render" DisplayName="grenade à {{spring-turret|tourelle à ressort}} mk II"/>
-    <part Name="DeploymentGrenade" ActivationVerb="déployer"/>
+    <part Name="DeploymentGrenade" ActivationVerb="se déployer"/>
     <part Name="Description" Short="Un banc d’hexagones de métal gaufré est bridé par un levier de chrome. Le levier est porté par un mécanisme à ressort multidirectionnel."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="FireSupportGrenade3" Load="Merge">
     <part Name="Render" DisplayName="grenade à {{spring-turret|tourelle à ressort}} mk III"/>
-    <part Name="DeploymentGrenade" ActivationVerb="déployer"/>
+    <part Name="DeploymentGrenade" ActivationVerb="se déployer"/>
     <part Name="Description" Short="Bridé à un levier à déclenchement rapide, un épais chemisage de métal gaine l’explosif. Le levier est porté par un mécanisme à ressort multidirectionnel."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1437,7 +1437,7 @@
   </object>
   <object Name="Stinger" Load="Merge">
     <part Name="Render" DisplayName="dard"/>
-    <part Name="Description" Short="Une sorte de barbillon caudal, où perle un joyau de rosée venimeuse."/>
+    <part Name="Description" Short="Une sorte d’aiguillon au bout de la queue, où perle un joyau de rosée venimeuse."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Stinger Poison" Load="Merge">
@@ -1523,7 +1523,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileFlamingRay" Load="Merge">
-    <part Name="Render" DisplayName="{{R|cour de feu}}"/>
+    <part Name="Render" DisplayName="{{R|jet de feu}}"/>
     <part Name="Projectile" PassByVerb="whoosh"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1533,19 +1533,19 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileFreezingRay" Load="Merge">
-    <part Name="Render" DisplayName="{{C|courant de gel}}"/>
+    <part Name="Render" DisplayName="{{C|jet de givre}}"/>
     <part Name="Projectile" PassByVerb="whoosh"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileLightManipulation" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|éclaboussure de lumière}}"/>
+    <part Name="Render" DisplayName="{{Y|éclat de lumière}}"/>
     <part Name="Projectile" PassByVerb="streak"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
-    <xtagGrammar gender="f"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Black Robes" Load="Merge">
     <part Name="Render" DisplayName="robes noires"/>
-    <part Name="Description" Short="De la laine fut teinte dans un bain de dreadroot et de sel de fer, puis tissée pour réchauffer de larges épaules."/>
+    <part Name="Description" Short="De la laine, teinte dans un bain de dreadroot et de sel de fer, fut tissée pour réchauffer de larges épaules."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ash-Stained Robes" Load="Merge">
@@ -1866,7 +1866,7 @@
   <object Name="Strength Exo" Load="Merge">
     <part Name="Render" DisplayName="{{K-y-K-K-K-K-K-K-K-K sequence|exosquelette}} {{W-W-W-W-W-R sequence|motorisé}}"/>
     <part Name="BootSequence" VerbOnBootInitialized="geindre" VerbOnBootDone="ronronner" VerbOnBootAborted="cogner"/>
-    <part Name="EquipStatBoost" NameForStatus="Assistance Servo"/>
+    <part Name="EquipStatBoost" NameForStatus="Servo-assistance"/>
     <part Name="Description" Short="Des tubes d’ardoise s’assemblent en échafaudage de la forme humaine."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1898,7 +1898,7 @@
   <object Name="Witchwood Wreath" Load="Merge">
     <part Name="Render" DisplayName="couronne en {{W|bois de sorcière}}"/>
     <part Name="Description" Short="Des brindilles de l’arbre de sorcière sont pelées et tordues en guirlande pour le soleil du couchant."/>
-    <part Name="Harvestable" HarvestVerb="décomposition"/>
+    <part Name="Harvestable" HarvestVerb="défaire"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wide-brimmed Hat" Load="Merge">
@@ -2015,7 +2015,7 @@
   <object Name="Psychic Meridian" Load="Merge">
     <part Name="Render" DisplayName="{{psymeridian|méridien psychique}}"/>
     <part Name="Description" Short="De la matière de pensée, aérienne, fut déposée par la pression du royaume matériel en une substance gélifiée, puis enroulée en diadème. Une microvie cristalline la pare de joyaux : des symbiotes éclos au plus épais de la mer psychique."/>
-    <part Name="RulesDescription" Text="Les attaques psychiques échouées contre vous causent une hémorragie."/>
+    <part Name="RulesDescription" Text="Les attaques psychiques manquées contre vous provoquent une hémorragie chez l’attaquant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Enigma Cap" Load="Merge">
@@ -2036,7 +2036,7 @@
   <object Name="Psychodyne Helmet" Load="Merge">
     <part Name="Render" DisplayName="casque psychodyne"/>
     <part Name="Description" Short="Le tétraxénonoverre décale vers le bleu la lumière qui frappe la coque externe. Du côté interne, des électroaimants excitent une doublure en tissu de mollusque stellaire, pour créer l’acoustique psychique parfaite."/>
-    <part Name="EquipStatBoost" NameForStatus="Circuits psychodyne"/>
+    <part Name="EquipStatBoost" NameForStatus="Circuits psychodynes"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Issachari Sun Veil" Load="Merge">
@@ -2093,7 +2093,7 @@
   <object Name="Telescopic Monocle" Load="Merge">
     <part Name="Render" DisplayName="monocle télescopique"/>
     <part Name="Description" Short="Un verre bombé coiffe le plus étroit d’une série de tubes de laiton concentriques. Le plus large est muni d’une sangle de tête en cuir."/>
-    <part Name="Toolbox" BehaviorDescription="Il accorde une prime pour identifier des objets comme si votre score d’intelligence avait été augmenté de 5." NameForStatus="Magnification"/>
+    <part Name="Toolbox" BehaviorDescription="Confère un bonus à l’identification des artefacts, comme si votre score d’Intelligence était augmenté de 5." NameForStatus="Grossissement"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Spectacles" Load="Merge">
@@ -2114,19 +2114,19 @@
   <object Name="Telemetric Visor" Load="Merge">
     <part Name="Render" DisplayName="{{C|visière}} {{telemetric|télémétrique}}"/>
     <part Name="Description" Short="La lunule de verre est arrosée d’informations par tous les canaux électromagnétiques."/>
-    <part Name="IntPropertyChanger" NameForStatus="Scanner technique"/>
+    <part Name="IntPropertyChanger" NameForStatus="Analyse technologique"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="VISAGE" Load="Merge">
     <part Name="Render" DisplayName="{{visage|VISAGE}}"/>
     <part Name="Description" Short="Vision Instrumentée et Sens Augmentés (Gamme E)&#10;&#10;Des données sont peintes et repeintes d’une lunule de verre à l’autre, de la visière au bracelet. Alors que la bordure extérieure brille d’or sur la Gamme F, elle s’éteint en gris sur ce modèle."/>
-    <part Name="MultiIntPropertyChanger" NameForStatus="Systèmes de numérisation"/>
+    <part Name="MultiIntPropertyChanger" NameForStatus="Systèmes d’analyse"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Night-Sight Interpolators" Load="Merge">
     <part Name="Render" DisplayName="interpolateurs de {{K|vision nocturne}}"/>
     <part Name="Description" Short="Des moules annulaires, sur la monture de métal laminé, recueillent les données sensorielles ambiantes et s’en servent pour augmenter le tronc de pyramide de la vision."/>
-    <part Name="RulesDescription" Text="Vous bénéficiez de la vue nocturne.&#10;Vous pouvez voir deux espaces au-delà du premier objet occlusif dans votre ligne de vision."/>
+    <part Name="RulesDescription" Text="Confère la vision nocturne.&#10;Vous pouvez voir deux cases au-delà du premier objet qui bloque votre ligne de vue."/>
     <xtagGrammar adjunctNoun="paire" gender="m"/>
   </object>
   <object Name="Dream Rondure" Load="Merge">
@@ -2188,13 +2188,13 @@
   <object Name="Bio-Scanning Bracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelet d’{{bio|analyse biologique}}"/>
     <part Name="Description" Short="C’est un petit tableau mouvant des voltages de signes de vie, captés dans les signatures de chaleur et de son de la faune alentour."/>
-    <part Name="IntPropertyChanger" NameForStatus="Bioscans"/>
+    <part Name="IntPropertyChanger" NameForStatus="Analyse biologique"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Structural Scanning Bracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelet d’{{Y-y-y-K-K-y-y-Y sequence|analyse}} {{structural|structurelle}}"/>
     <part Name="Description" Short="Sur la monture de poignet, des modèles en trois dimensions, façonnés par l’écho, exposent les irrégularités structurelles des objets simples et inanimés alentour."/>
-    <part Name="IntPropertyChanger" NameForStatus="Scanner structurel"/>
+    <part Name="IntPropertyChanger" NameForStatus="Analyse structurelle"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Hologram Bracelet" Load="Merge">
@@ -2210,7 +2210,7 @@
   <object Name="Wristcalc" Load="Merge">
     <part Name="Render" DisplayName="calculette de poignet"/>
     <part Name="Description" Short="Des diodes brûlent leur lumière cyan à travers une atmosphère de verre, courbée autour d’un maillon de métal."/>
-    <part Name="Toolbox" BehaviorDescription="Quand il est équipé et alimenté, cet article donne un bonus à l’identification des artefacts comme si votre score d’intelligence était augmenté de 2." NameForStatus="Base de données"/>
+    <part Name="Toolbox" BehaviorDescription="Lorsqu’il est équipé et alimenté, cet objet confère un bonus à l’identification des artefacts, comme si votre score d’Intelligence était augmenté de 2." NameForStatus="Base de données"/>
     <part Name="ActiveLightSource" NameForStatus="Écran"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -2335,7 +2335,7 @@
   <object Name="Precision Nanon Fingers" Load="Merge">
     <part Name="Render" DisplayName="doigts de précision en {{Y|nanon}}"/>
     <part Name="Description" Short="Des rallonges de doigts en fullerène s’écartent comme des ongles de cour à la mode. De minuscules servos, logés dans les palmures, en resserrent ou en desserrent le tour selon ce qu’exige la tâche."/>
-    <part Name="RulesDescription" Text="Les effets de vos armes en pourcentage sont 3 fois plus susceptibles d’arriver, y compris la probabilité de chocs critiques."/>
+    <part Name="RulesDescription" Text="Les effets de vos armes qui dépendent d’un pourcentage ont 3 fois plus de chances de se produire, y compris les chances de base de coup critique."/>
     <part Name="AdjustSpecialEffectChances" NameForStatus="Optimisation du nanon"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2347,9 +2347,9 @@
   <object Name="Leyline Puppeteers" Load="Merge">
     <part Name="Render" DisplayName="{{psymeridian|marionnettistes de lignes telluriques}}"/>
     <part Name="Description" Short="Des rainures sont creusées dans les paumes des gants, séchées à l’électricité statique, selon les motifs impossibles de la géométrie des lignes telluriques. Les doigts s’articulent où les rayons se croisent et filent le latent jusqu’à l’être."/>
-    <part Name="RulesDescription" Text="Il faut 1 dram de flux de neutrons pour fonctionner.&#10;Très petite chance chaque tour que le flux de neutrons est consommé.&#10;+10 éclat psychique"/>
-    <part Name="ChargeSink" NameForStatus="Le système de circuits"/>
-    <part Name="EquipStatBoost" NameForStatus="La couche temporelle"/>
+    <part Name="RulesDescription" Text="Nécessite 1 dram de flux de neutrons pour fonctionner.&#10;À chaque tour, infime chance que du flux de neutrons soit consommé.&#10;+10 de lueur psychique"/>
+    <part Name="ChargeSink" NameForStatus="Circuits harmoniques telluriques"/>
+    <part Name="EquipStatBoost" NameForStatus="Gaine temporelle"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseBoot" Load="Merge">
@@ -2378,7 +2378,7 @@
   <object Name="Magnetized Boots" Load="Merge">
     <part Name="Render" DisplayName="bottes magnétisées"/>
     <part Name="Description" Short="De la trépointe à la cambrure, sous la botte maculée d’encre, une mince plaque de nickel magnétisé soude de force son porteur au terreau de fer."/>
-    <part Name="SaveModifier" NameForStatus="MagSoles"/>
+    <part Name="SaveModifier" NameForStatus="Semelles magnétiques"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Sandals of the River-Wives" Load="Merge">
@@ -2409,7 +2409,7 @@
   <object Name="Spring Boots" Load="Merge">
     <part Name="Render" DisplayName="bottes bondissantes"/>
     <part Name="Description" Short="Quelque bricoleur habile a soudé un tendon à ressort autour de chaque botte, pour imiter l’allure d’un grand oiseau en pleine course."/>
-    <part Name="RulesDescription" Text="Tant que vous portez cet objet pendant au moins 100 tours, vous sprintez à trois fois votre vitesse de mouvement."/>
+    <part Name="RulesDescription" Text="Tant que vous portez cet objet depuis au moins 100 tours, vous sprintez à trois fois votre vitesse de déplacement."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Grease Boots" Load="Merge">
@@ -2441,7 +2441,7 @@
     <part Name="Render" DisplayName="{{K|patins}} à {{rocket|fusée}}"/>
     <part Name="Description" Short="La botte à ailerons et à roues était devenue, au Sultanat tardif, le sceau de plusieurs sectes de socionautes. Des décennies durant, leurs devanciers avaient dévalé les pipelines à capsules de l’arcologie affaissée, la démantelant plaque par plaque, pourchassés par la maréchaussée mais portés par leurs patins jusqu’à l’abri de leurs repaires jupés de mousse. La métaphore s’étalait en grand sur les entrailles de verre de la cité : Brûlez le passé. Fusez vers l’avenir."/>
     <part Name="BootSequence" VerbOnBootInitialized="tousser" VerbOnBootDone="vrombir" VerbOnBootAborted="crachoter"/>
-    <part Name="SaveModifier" NameForStatus="Le train de conduite"/>
+    <part Name="SaveModifier" NameForStatus="Transmission"/>
     <part Name="TemperatureAdjuster" NameForStatus="Contrôle des émissions"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2498,7 +2498,7 @@
   <object Name="Symbiotic Firefly" Load="Merge">
     <part Name="Render" DisplayName="{{W-y-y-y sequence|luciole symbiotique}}"/>
     <part Name="Description" Short="Un grain de douce lumière fuse çà et là selon les motifs de la vie."/>
-    <part Name="RulesDescription" Text="Émet de la lumière dans le rayon 4. Éteint définitivement lorsqu’il n’est pas équipé."/>
+    <part Name="RulesDescription" Text="Émet de la lumière dans un rayon de 4.&#10;S’éteint définitivement une fois retirée."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Luminous Mote" Load="Merge">
@@ -2514,7 +2514,7 @@
   <object Name="Quantum Mote" Load="Merge">
     <part Name="Render" DisplayName="{{quantum|grain quantique}}"/>
     <part Name="Description" Short="Des particules clignotent hors d’un noyau probabiliste et reparaissent, tracées, sur des couches d’énergie distinctes."/>
-    <part Name="SaveModifier" NameForStatus="champ de probabilité"/>
+    <part Name="SaveModifier" NameForStatus="Champ de probabilité"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Point-Defense Drone" Load="Merge">
@@ -2523,9 +2523,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectilePointDefenseLaser" Load="Merge">
-    <part Name="Render" DisplayName="{{B|rayons laser}}"/>
+    <part Name="Render" DisplayName="{{B|rayon laser}}"/>
     <part Name="Projectile" PassByVerb="streak"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiral Rings" Load="Merge">
@@ -2534,16 +2534,16 @@
     <xtagGrammar adjunctNoun="ensemble" gender="m"/>
   </object>
   <object Name="Black Mote" Load="Merge">
-    <part Name="Render" DisplayName="particule {{K|noire}}"/>
+    <part Name="Render" DisplayName="grain {{K|noir}}"/>
     <part Name="Description" Short="Une particule noire défie le monde trempé de lumière et trace une orbite hélicoïdale."/>
-    <part Name="EquipStatBoost" NameForStatus="Système de déformation de lumière"/>
-    <part Name="CancelRangedAttacks" Message="=subject.T= =verb:swallow= =object.t=!" NameForStatus="Système de guerre spatiale"/>
-    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.T= =verb:trébucher= dans =object.t= !" NameForStatus="Capteur de proximité"/>
-    <xtagGrammar gender="f"/>
+    <part Name="EquipStatBoost" NameForStatus="Système de distorsion de la lumière"/>
+    <part Name="CancelRangedAttacks" Message="=subject.T= =verb:engloutir= =object.t= !" NameForStatus="Système de distorsion de l’espace"/>
+    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.T= =verb:basculer= dans =object.t= !" NameForStatus="Capteur de proximité"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseNephilimLightCircle" Load="Merge">
     <part Name="Render" DisplayName="cercle de lumière"/>
-    <part Name="RulesDescription" Text="+1 à tous les niveaux de mutation +6 au niveau de licence de cybernétique"/>
+    <part Name="RulesDescription" Text="+1 à tous les niveaux de mutation&#10;+6 au niveau de licence de cybernétique"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="LightCircleAgolgot" Load="Merge">
@@ -2630,8 +2630,8 @@
   <object Name="Stopsvaalinn" Load="Merge">
     <part Name="Render" DisplayName="{{R-r-K-y-Y sequence|Stopsvaalinn}}"/>
     <part Name="Description" Short="Un mille-feuille de rouille de tous âges donne de l’épaisseur à l’antique astagone à face plate. L’avant est peint aux armoiries d’une maison archaïque -- écriture runique blanche sur champ cramoisi."/>
-    <part Name="RulesDescription" Text="+1 Ego&#10;Vous pouvez activer cet objet pour faire apparaître un champ de force devant vous. Tant qu’il reste actif, les robots sont souvent incapables d’avancer dans votre direction."/>
-    <part Name="TakenAccomplishment" Text="Vous avez récupéré l’égide perdue de la maison Yish, =this.refname=." Hagiograph="Rappelez-vous comment =name= a déchiré la légendaire égide =this.refname= des pattes d’un petit claquemâchoire et de la descendance des Saad de Yish." Gospel="À la bataille de =landmark.nearest|title=, =name= a combattu pour soumettre les claquemâchoires. =player.Subjective= a porté une boucle avec une telle =spice:commonPhrases.finesse.!random= qu’il est devenu connu pour toujours comme =this.refname=."/>
+    <part Name="RulesDescription" Text="+1 en Ego&#10;Vous pouvez activer cet objet pour faire apparaître un champ de force devant vous. Tant qu’il reste actif, les robots sont souvent incapables d’avancer vers vous."/>
+    <part Name="TakenAccomplishment" Text="Vous avez récupéré l’égide perdue de la maison Yish, =this.refname=." Hagiograph="Rappelez-vous comment =name= arracha la légendaire égide =this.refname= des pattes d’un vil claquemâchoire et affirma descendre des Saad de Yish !" Gospel="À la bataille de =landmark.nearest|title=, =name= combattit pour soumettre les claquemâchoires. =player.Subjective= mania une rondache avec une telle =spice:commonPhrases.finesse.!random= que celle-ci porte à jamais le nom de =this.refname=."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Kindrish" Load="Merge">
@@ -2648,17 +2648,17 @@
   <object Name="SlogTrophy" Load="Merge">
     <part Name="Render" DisplayName="{{g-w-w-g-g sequence|annunclus de Slog}}"/>
     <part Name="Description" Short="Une ceinture de muscle en rubans serre le poignet et le mouille d’une graisse brûlante."/>
-    <part Name="RulesDescription" Text="Vous prenez la moitié des dégâts du poison."/>
+    <part Name="RulesDescription" Text="Vous ne subissez que la moitié des dégâts de poison."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SkybearJetpack" Load="Merge">
     <part Name="Render" DisplayName="{{R-r-w-W-Y-y sequence|flume-volant}} de {{b-B-C-c sequence|l’Ours du ciel}}"/>
     <part Name="Description" Short="Deux tourelles de chrome conducteur de soleil coiffent des cylindres de gaz ardent, à cheval sur un treillis métallique de piques qui ceint une sorte de marque de guilde. Une sextuple hélice de fumée, signature du moteur stellaire dont cet engin volant est ouvré de part en part, tournoie vers le ciel."/>
-    <part Name="RulesDescription" Text="Vous pouvez activer cet élément pour commencer à déserter. En déserter, chaque fois que vous vous déplacez dans une direction, vous déserter jusqu’à 20 espaces vers l’ennemi ou l’obstacle le plus proche et effectuez une attaque. Pour chaque trois espaces que vous déserter, vous obtenez +2 au toucher et +2 pour pénétration."/>
+    <part Name="RulesDescription" Text="Vous pouvez activer cet objet pour entrer en ruée.&#10;Pendant la ruée, chaque fois que vous vous déplacez dans une direction, vous vous ruez jusqu’à 20 cases plus loin vers l’ennemi ou l’obstacle le plus proche et vous portez une attaque.&#10;Pour chaque tranche de trois cases parcourues en ruée, vous gagnez +2 au toucher et +2 aux jets de pénétration."/>
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
-    <part Name="TakenAccomplishment" Text="L’Ours céleste vole de nouveau ! Vous avez arraché =this.refname= aux griffes du passé gelé." Hagiograph="Le souffle chaud et humide de l’abîme défosilia l’ours et nous apprit cette vérité : =name= est Saad Amus, Saad Amus est =name=." Gospel="Dans toute la =month=, =name= =spice:commonPhrases.ravaged.!random= la province de Bethesda Susa sur =player.possessive= un jetpack, =spice:elements.entity@elements[random].ravaging.!random= =mostHatedFaction.t|de= et =secondMostHatedFaction.t|de=. =player.Subjective= est devenu connu sous le nom de Bethesda =spice:commonPhrases.scourge.!random|capitalize=."/>
+    <part Name="TakenAccomplishment" Text="L’Ours du ciel vole de nouveau ! Vous avez arraché le =this.refname= aux griffes du passé gelé." Hagiograph="Le souffle chaud et humide des profondeurs de la terre défossilisa l’Ours du ciel et nous apprit cette vérité : =name= est Saad Amus, Saad Amus est =name=." Gospel="Tout au long du mois =month|de=, =name= =spice:commonPhrases.ravaged.!random= la province de Bethesda Susa sur =player.possessive:m= jetpack, =spice:elements.entity@elements[random].ravaging.!random= =mostHatedFaction.t|de= et =secondMostHatedFaction.t|de=. =player.Subjective= se fit connaître sous le nom de =spice:commonPhrases.scourge.!random|capitalize= de Bethesda."/>
   </object>
   <object Name="MurmurMask" Load="Merge">
     <part Name="Render" DisplayName="{{Y-y-y-Y sequence|masque}} du {{K-C-K sequence|murmure}}"/>
@@ -2678,7 +2678,7 @@
   <object Name="n-Pointed Asterisk" Load="Merge">
     <part Name="Render" DisplayName="astérisque à n pointes"/>
     <part Name="Description" Short="Une coupe de récif de déchets a été taillée au couteau en forme d’étoile. Des chiliades de choses vivantes, de roches et de matière d’ersatz enrubannent ses branches : une mosaïque de polypes, un bouquet de kelp, du verre brûlé, du chrome frappé en monnaie, de la coquille de nébuleuse, du lait d’iris et un duvet photonique égaré, pelé d’un hologramme qui se décompose."/>
-    <part Name="RulesDescription" Text="Cet article n’a pas besoin d’être équipé pour que ses effets soient actifs.&#10;"/>
+    <part Name="RulesDescription" Text="Cet objet n’a pas besoin d’être équipé pour que ses effets soient actifs.&#10;"/>
     <xtagGrammar iArticle="l’" gender="m"/>
   </object>
   <object Name="Cyclopean Prism" Load="Merge">
@@ -2687,7 +2687,7 @@
     <xtagGrammar Proper="true" gender="m"/>
     <tag Name="IndefiniteArticle" Value="le"/>
     <tag Name="DefiniteArticle" Value="le"/>
-    <part Name="TakenAccomplishment" Text="Vous avez saisi le verre noir de la =this.refname= dans vos mains." Hagiograph="Éternel =name= ! Tremblez devant le sultan-dieu façonné dans =player.possessive= propre substance onirique, qui porte le verre noir !" Gospel="En errant dans la jungle près de Kyakukya, =name= rêva que =player.subjective= gravitait autour d’une étoile obscure et amassait, dans son vaste disque d’accrétion, les éléments constitutifs du soi. Dès lors, =name= conserva sur =player.possessive= personne un prisme triangulaire dépourvu d’étoiles."/>
+    <part Name="TakenAccomplishment" Text="Vous avez serré dans vos mains le verre noir du =this.refname=." Hagiograph="Amarante =name= ! Tremblez devant le sultan-dieu façonné dans =player.possessive:f= propre substance onirique, qui porte le verre noir !" Gospel="En errant dans la jungle près de Kyakukya, =name= fit un rêve où =player.subjective= gravitait autour d’une étoile obscure et empilait, dans son vaste disque d’accrétion, les matériaux du soi. Dès lors, =name= garda sur =player.possessive:f= personne un prisme triangulaire sans étoiles."/>
   </object>
   <object Name="TauChime" Load="Merge">
     <part Name="Render" DisplayName="carillon de cristal immobile"/>
@@ -2697,20 +2697,20 @@
   <object Name="TauHeadpiece" Load="Merge">
     <part Name="Render" DisplayName="halo {{crystalline|cristallin}}"/>
     <part Name="Description" Short="Un pourpre byzantin couve, à mi-teinte, sur les prismes acérés et enchaînés du cristal. Le halo vibre d’une vie et d’une ingéniosité nouvelles."/>
-    <part Name="RulesDescription" Text="Vous confère « Réfléchissez vite » : l’utiliser réinitialise un temps de recharge au hasard."/>
+    <part Name="RulesDescription" Text="Vous confère Accélérer l’esprit : à l’usage, un temps de recharge tiré au hasard est réinitialisé."/>
     <part Name="BootSequence" VerbOnBootInitialized="vibrer" VerbOnBootDone="tinter" VerbOnBootAborted="s’immobiliser"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TauDagger" Load="Merge">
     <part Name="Render" DisplayName="dague {{crystalline|cristalline}}"/>
     <part Name="Description" Short="Le cristal brisé s’amincit en un rasoir haineux aux jointures des éclats. Il s’est fendu à la courbe de résonance de l’angoisse, puis est tombé de sa roche mère comme une promesse brisée."/>
-    <part Name="RulesDescription" Text="Il attaque l’AM au lieu de la VA."/>
+    <part Name="RulesDescription" Text="Attaque l’AM au lieu de la VA."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Nacham's Ribbon" Load="Merge">
     <part Name="Render" DisplayName="{{C-c-K-K-K-K sequence|ruban}} de {{K-K-K-K-K-c-C-Y sequence|Nacham}}"/>
     <part Name="Description" Short="Un rideau de câbles vrombissants fait un manteau aux épaules voûtées. Ils s’accordent à des fréquences neuronales depuis longtemps dormantes."/>
-    <part Name="Toolbox" BehaviorDescription="Lorsqu’il est alimenté, cet élément donne une chance de 40% qu’un élément réparé ait une modification aléatoire. Cela peut inclure des modifications d’élément qui ne sont normalement pas réparables."/>
+    <part Name="Toolbox" BehaviorDescription="Lorsqu’il est alimenté, cet objet donne 40% de chances qu’un objet bricolé reçoive une modification au hasard. Il peut s’agir d’une modification que le bricolage ne permet normalement pas."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Vaam's Lens" Load="Merge">
@@ -2727,13 +2727,13 @@
   <object Name="Kah's Loop" Load="Merge">
     <part Name="Render" DisplayName="{{C-c-K-K sequence|boucle}} de {{K-K-c-C-Y sequence|Kah}}"/>
     <part Name="Description" Short="Un câble côtelé de pointes d’aiguilles tangentes serre le membre et vivifie sa biomatière au-delà de toute attente."/>
-    <part Name="IntPropertyChanger" BehaviorDescription="Le porteur peut prendre toute mesure pendant le sprint sans pénalité supplémentaire." NameForStatus="?????"/>
+    <part Name="IntPropertyChanger" BehaviorDescription="Pendant un sprint, le porteur peut effectuer n’importe quelle action sans pénalité supplémentaire." NameForStatus="?????"/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="The Kesil Face" Load="Merge">
     <part Name="Render" DisplayName="visage de {{kesil|Kesil}}"/>
     <part Name="Description" Short="Des joyaux brillants sont semés sur les contours d’un visage galactique, et les arêtes tracées entre eux esquissent la silhouette d’un Fou ceint d’une écharpe. Au loin, sur la crête de chrome, des perles de lumière vive et brûlante suggèrent la forme d’une aiguière médiane et, au-delà de son bec, une structure vaste et chargée de temps. L’intérieur du masque est enrubanné des entrelacs brûlés du tour en gallium où il fut moulé ; il fut ensuite teint au lait d’iris de shedim et mis à sécher dans un bassin d’électricité statique tiède."/>
-    <part Name="RulesDescription" Text="+1 à tous les niveaux de mutation +6 au niveau de licence de cybernétique"/>
+    <part Name="RulesDescription" Text="+1 à tous les niveaux de mutation&#10;+6 au niveau de licence de cybernétique"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="The Shemesh Face" Load="Merge">
@@ -2769,11 +2769,11 @@
   <object Name="Otherpearl" Load="Merge">
     <part Name="Render" DisplayName="{{otherpearl|autreperle}}"/>
     <part Name="Description" Short="Une nacre de toutes les couleurs est durcie en une forme ontologiquement parfaite ; les mathématiques des sphères n’en sont que des approximations. Au-dedans, des motifs d’éther en rubans sont figés en stase et s’assemblent en un panorama au clair de lune, une scène attachée, on ne sait comment, au point de l’espace-temps d’où vous l’avez observée. Le sens de cet appariement est inconnu et inconnaissable."/>
-    <part Name="RulesDescription" Text="+40 éclairs psychiques. Les objets que vous trouvez sont cinq fois plus susceptibles de venir d’autres dimensions."/>
-    <part Name="TakenAccomplishment" Text="Vous avez serré =this.refname= et vous êtes habillé dans le miroir des réalités." Hagiograph="O ! Nos cœurs se sont tournés vers des restes d’étoiles lorsque =name= a récité une élégie pour l’inconnue Eudoxia !" Gospel="Dans le mois =month= de =year=, un administrateur corrompu a été nommé ministre d’une ville brillante avec des rues d’or et de verre. =spice:pronouns.subject.!random|capitalize= a interdit la pratique de composer des élegies, et =name= a été contraint de fuir."/>
+    <part Name="RulesDescription" Text="+40 de lueur psychique&#10;Les objets que vous trouvez ont cinq fois plus de chances de venir d’autres dimensions."/>
+    <part Name="TakenAccomplishment" Text="Vous avez serré l’=this.refname= dans vos mains et revêtu le miroir des réalités." Hagiograph="Ô ! Nos cœurs se changèrent en vestiges d’étoiles quand =name= récita une élégie pour Eudoxia, l’enfant inconnue !" Gospel="Au mois =month|de= de l’an =year=, un administrateur corrompu fut nommé ministre d’une cité étincelante aux rues d’or et de verre. =spice:pronouns.subject.!random|capitalize= proscrivit la composition d’élégies, et =name= dut prendre la fuite."/>
     <xtagGrammar Proper="true" gender="f"/>
-    <tag Name="IndefiniteArticle" Value="la"/>
-    <tag Name="DefiniteArticle" Value="la"/>
+    <tag Name="IndefiniteArticle" Value="l’"/>
+    <tag Name="DefiniteArticle" Value="l’"/>
   </object>
   <object Name="Flange from the Great Machine" Load="Merge">
     <part Name="Render" DisplayName="bride de la {{great machine|Grande Machine}}"/>
@@ -2789,18 +2789,18 @@
     <part Name="Render" DisplayName="rouage de la {{great machine|Grande Machine}}"/>
     <part Name="Description" Short="Désaccouplé de son temple-machine à lanternes, en orbite autour d’une étoile à quelque cent mille années-lumière, le grand rouage se dresse en stase. La poussière de cent planètes-foyers voisines coiffe ses dents cannelées, tandis que son alésage est glissant d’amarante et d’huile d’encens, cultivées sur la durée de vie d’une civilisation jardinée."/>
     <part Name="ModGlassArmor" MessageTemplate="=target.Does:subir= des dégâts (=amount=) à cause de l’armure dentée." MessageWithOriginTemplate="=target.Does:subir= des dégâts (=amount=) à cause de =origin.its:m= armure dentée."/>
-    <part Name="RulesDescription" Text="Les armes brandies bloquées par ce bouclier ont 10% de chances de se désarmer."/>
+    <part Name="RulesDescription" Text="Quand ce bouclier bloque une arme maniée, l’attaquant a 10% de chances d’être désarmé."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Gauge from the Great Machine" Load="Merge">
     <part Name="Render" DisplayName="jauge de la {{great machine|Grande Machine}}"/>
     <part Name="Description" Short="Un cadran d’horloge géant est tracé de lemniscates, pour jauger les pressions enthéogènes qui montent dans les cœurs abyssaux des soleils. Le prêtre de la machine qui en faisait les relevés, et dont le chant menait l’aiguille vers la gauche, est redevable au lointain collègue dont la coterie inventa la langue sifflée, 8000 ans plus tard."/>
-    <part Name="RulesDescription" Text="Berate, Intimidate et Menacing Stare sont également confondus par le rang de confusion 10."/>
+    <part Name="RulesDescription" Text="Réprimander, Intimidation et Regard menaçant plongent aussi dans la confusion, au rang de confusion 10."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="RelicTonic" Load="Merge">
     <part Name="Description" Short="Un tube de tétraxénonoverre étincelle au-dedans d’un sirop opalin."/>
-    <part Name="RulesDescription" Text="Vous obtenez soit un bonus permanent +2 pour un attribut aléatoire, soit deux points de mutation." GenotypeAlt="Vous gagnez deux points d’attribut."/>
+    <part Name="RulesDescription" Text="Vous gagnez soit un bonus permanent de +2 à un attribut tiré au hasard, soit deux points de mutation." GenotypeAlt="Vous gagnez deux points d’attribut."/>
   </object>
   <object Name="RelicBook" Load="Merge">
     <part Name="Description" Short="La lumière s’accroche à quatre coins opalins et à un médaillon en relief, serti au centre d’un pavage d’uuflax. Des merveilles sont tissées sur toute l’étendue du tome cyclopéen."/>
@@ -3120,7 +3120,7 @@
   </object>
   <object Name="Arthropod Corpse" Load="Merge">
     <part Name="Description" Short="Son torse est sens dessus dessous et fait germer un bouquet de pattes chiffonnées."/>
-    <part Name="Food" Message="En se croisant dans l’exosquelette, on trouve une viande douce qui se dissout sur la langue."/>
+    <part Name="Food" Message="L’exosquelette croque sous la dent, puis laisse place à une chair tendre qui fond sur votre langue."/>
   </object>
   <object Name="Crab Corpse" Load="Merge">
     <part Name="Description" Short="Son torse à carapace est sens dessus dessous et fait germer un bouquet de pattes chiffonnées."/>
@@ -3130,11 +3130,11 @@
   </object>
   <object Name="Scaled Reptile Corpse" Load="Merge">
     <part Name="Description" Short="Des écailles brisées gisent en tessellation plate."/>
-    <part Name="Food" Message="Mâcher à travers ses écailles est comme mordre une pierre. La viande est maigre mais nourrissante."/>
+    <part Name="Food" Message="Mâcher ses écailles, c’est comme mordre dans la pierre. La viande est maigre, mais rassasiante."/>
   </object>
   <object Name="Fish Corpse" Load="Merge">
     <part Name="Description" Short="Des écailles mouillées gisent en tessellation plate."/>
-    <part Name="Food" Message="La viande douce glisse des os de pin."/>
+    <part Name="Food" Message="La chair tendre se détache des arêtes."/>
   </object>
   <object Name="Frog Corpse" Load="Merge">
     <part Name="Description" Short="Des pieds écartés et des pattes brisées sont repliés sous un corps aplati."/>
@@ -3142,23 +3142,23 @@
   </object>
   <object Name="Worm Corpse" Load="Merge">
     <part Name="Description" Short="Des anneaux spongieux de corps de ver gisent, dégonflés et immobiles. De petites soies raclent la terre."/>
-    <part Name="Food" Message="Il mâche et mâche."/>
+    <part Name="Food" Message="Ça se mâche et ça se remâche."/>
   </object>
   <object Name="Snail Corpse" Load="Merge">
     <part Name="Description" Short="Une coquille vide gît, fendue en travers de sa spirale et teintée de mucus séché."/>
-    <part Name="Food" Message="Vous écrasez la coquille en morceaux et votre bouche se remplira de mucus chaud."/>
+    <part Name="Food" Message="Vous croquez la coquille en morceaux, et un mucus chaud vous remplit la bouche."/>
   </object>
   <object Name="Robot Corpse" Load="Merge">
     <part Name="Description" Short="Un cadavre."/>
   </object>
   <object Name="GenericFace" Load="Merge">
-    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de saurisseurs et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
+    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= dévora =this.an= à la lumière de la lune des scarabées." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de saurisseurs et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
   </object>
   <object Name="PlantFace" Load="Merge">
-    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de saurisseurs et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
+    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= dévora =this.an= à la lumière de la lune des scarabées." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de saurisseurs et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
   </object>
   <object Name="FungusFace" Load="Merge">
-    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= a dévoré =this.an= à la lumière de la Lune des Chitines." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de saurisseurs et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
+    <part Name="EatenAccomplishment" Text="Vous avez mangé =this.an=." Hagiograph="Malheur aux vaincus ! =name= dévora =this.an= à la lumière de la lune des scarabées." Gospel="Le =day= =month|de=, dans une taverne près =landmark.nearest|de=, =name= rencontra un groupe de saurisseurs et, trouvant une inspiration divine à =spice:elements.entity@elements[random].practices.!random=, cuisina =this.refname|le= et s’en régala."/>
   </object>
   <object Name="RobotLimb" Load="Merge">
     <part Name="Description" Short="Un morceau de débris métallique."/>
@@ -3202,7 +3202,7 @@
   <object Name="TarBones" Load="Merge">
     <part Name="Render" DisplayName="{{K|os encroûtés de goudron}}"/>
     <part Name="Description" Short="Du tissu se minéralisa tandis qu’il croissait, puis se rompit de l’arbre du vivant pour devenir un artefact de la vie. Il mijota ensuite dans de la tourbe brûlée et tourna en une glu dure."/>
-    <part Name="Food" Message="Trop collant pour ton goût."/>
+    <part Name="Food" Message="Bien trop gluant à votre goût."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ashes" Load="Merge">
@@ -3217,7 +3217,7 @@
   </object>
   <object Name="ExileCorpse" Load="Merge">
     <part Name="Render" DisplayName="{{Y|restes humains}}"/>
-    <part Name="Food" Message="Il a un goût mouillé et morose."/>
+    <part Name="Food" Message="Ça a un goût détrempé et morose."/>
     <part Name="Description" Short="D’une mare de résine de corail dépassent les os non blanchis d’un humain adulte. Ses restes ont ensemencé un bosquet de champignons d’un autre monde."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3228,12 +3228,12 @@
   </object>
   <object Name="CaverCorpse" Load="Merge">
     <part Name="Render" DisplayName="{{Y|os anciens}}"/>
-    <part Name="Food" Message="Les vaisseaux d’os délicats se décomposent."/>
+    <part Name="Food" Message="Les délicates gaufrettes d’os s’émiettent."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SkrefCorpse" Load="Merge">
     <part Name="Render" DisplayName="restes aplatis"/>
-    <part Name="Food" Message="Le pancake de viande est tendre."/>
+    <part Name="Food" Message="La galette de viande est tendre."/>
     <part Name="Description" Short="Ce sont là, semble-t-il, les restes aplatis de quelque humanoïde plein de vaine gloire."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3244,104 +3244,104 @@
   <object Name="BiologicalIndexer" Load="Merge">
     <part Name="Description" Short="Un minuscule réseau de graphène, qui confronte les données optiques à un répertoire de formes de vie organiques."/>
     <part Name="Render" DisplayName="{{Y|bioscanner optique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous avez accès aux points de vie, à l’armure et aux valeurs d’esquive des créatures biologiques."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous avez accès aux valeurs précises de points de vie, d’armure et d’esquive des créatures biologiques."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TechnologicalIndexer" Load="Merge">
     <part Name="Description" Short="Un minuscule réseau de graphène, qui confronte les données optiques à un répertoire de formes de vie robotiques et d’artefacts."/>
     <part Name="Render" DisplayName="{{Y|technoscanner optique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez accès aux valeurs précises de points de vie, d’armure et d’évasion des créatures robotiques et vous identifiez automatiquement les objets."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous avez accès aux valeurs précises de points de vie, d’armure et d’esquive des créatures robotiques, et vous identifiez automatiquement les artefacts."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ForceModulator" Load="Merge">
     <part Name="Description" Short="Les fréquences qu’émettent vos plus petits morceaux sont synchronisées sur la bande normalisée d’émission de force."/>
     <part Name="Render" DisplayName="{{Y|modulateur de force}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez marcher à travers des champs de force."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez traverser les champs de force."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CherubicVisage" Load="Merge">
     <part Name="Description" Short="Des instructions charnelles dictent la refonte de l’ossature du visage et de sa masse de tissus dodus en une physionomie douce et angélique. Par cette thaumaturgie, les gens de la chenue Ibul, bercée au sein d’une barrière de glace effondrée, errent dans ses rues éclairées aux réverbères avec un désintérêt aux joues roses."/>
     <part Name="Render" DisplayName="{{Y|visage chérubin}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+1 Ego"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+1 en Ego"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ElectromagneticSensor" Load="Merge">
     <part Name="Description" Short="Les petites distorsions que le peuple des machines cause dans le champ électromagnétique sont visibles à ce capteur."/>
     <part Name="Render" DisplayName="{{Y|capteur électromagnétique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous détectez les robots à proximité sans avoir besoin de les voir."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous détectez les robots proches sans avoir besoin de les voir."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="NavigationSystem" Load="Merge">
     <part Name="Description" Short="Des données de localisation géosociale sont peintes sur la lunule de verre, avec en dessous des représentations du limon vivant qui s’est déplacé sur la terre pour en prendre la place."/>
     <part Name="Render" DisplayName="{{Y|système de navigation}}"/>
     <part Name="MultiNavigationBonus" NameForStatus="Module de navigation"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vos risques de vous perdre dans les ruines sont réduits de 30 %.&#10;Vos risques de vous perdre sur les autres terrains sont réduits de 10 %.&#10;Ces effets ne se cumulent pas avec les bonus d’un bracelet-boussole."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vos risques de vous perdre dans les ruines sont réduits de 30%.&#10;Vos risques de vous perdre sur les autres terrains sont réduits de 10%.&#10;Ces effets ne se cumulent pas avec les bonus d’un bracelet-boussole."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TibularHydrojets" Load="Merge">
     <part Name="Render" DisplayName="{{Y|hydrojets tibiaux}}"/>
     <part Name="Description" Short="Des goulottes aplanies conduisent la force myoélectrique et poussent le corps à travers l’eau."/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+200 vitesse de déplacement pendant la natation."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+200 en vitesse de déplacement à la nage"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SkinGlitter1" Load="Merge">
     <part Name="Description" Short="Un treillis fractal, en application dermique, conduit la lueur intérieure vers le monde extérieur."/>
     <part Name="Render" DisplayName="{{Y|paillette dermique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+8% de chances de réfracter les attaques basées sur la lumière"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+8% de chances de réfracter les attaques à base de lumière"/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="SingleSkillsoft1" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas neuronaux d’une compétence particulière."/>
     <part Name="Render" DisplayName="{{Y|skillsoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez une compétence dont le coût est compris entre 0 et 50 PC."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez une compétence dont le coût est compris entre 0 et 50 PC."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DermalInsulation" Load="Merge">
     <part Name="Description" Short="Des écailles de fibre de verre, moelleuses comme des oreillers, se tendent autour d’un axe de soutien. Une fois posées, elles se dérouleront et gonfleront sous la peau."/>
     <part Name="Render" DisplayName="{{Y|isolation cutanée}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+6 résistance à la chaleur +6 résistance au froid +6 résistance électrique +6 résistance acide"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+6 de résistance à la chaleur&#10;+6 de résistance au froid&#10;+6 de résistance électrique&#10;+6 de résistance à l’acide"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="NightVision" Load="Merge">
     <part Name="Description" Short="Une rétine bourrée de nerfs disperse le rayonnement entrant et courbe la lumière, si bien que les iris virent au jade."/>
     <part Name="Render" DisplayName="{{Y|vision nocturne}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez la capacité de voir dans le noir."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous gagnez la capacité de voir dans le noir."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="HyperElasticAnkleTendons" Load="Merge">
     <part Name="Description" Short="Des cordes d’hydrogel, cerclées, sont liées en une seule."/>
     <part Name="Render" DisplayName="{{Y|tendons hyper-élastiques de la cheville}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+6 vitesse de mouvement"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+6 en vitesse de déplacement"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ParabolicMuscularSubroutine" Load="Merge">
     <part Name="Description" Short="Des faisceaux de nerfs, disposés de façon à stimuler les muscles du bras le long d’une règle à calcul parabolique."/>
     <part Name="Render" DisplayName="{{Y|sous-routine musculaire parabolique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Votre rayon de lancement est augmenté de 2. Lorsque vous lancez quelque chose sur une cible à l’intérieur de votre rayon de lancement, votre précision de lancement est de 100%."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Votre portée de lancer augmente de 2.&#10;Quand vous lancez quelque chose sur une cible à portée de lancer, votre précision de lancer est de 100%."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TranslucentSkin" Load="Merge">
     <part Name="Description" Short="Le derme diaphane fait ressortir, en silhouettes, les réseaux circulatoire, musculaire et nerveux."/>
     <part Name="Render" DisplayName="{{Y|peau translucide}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 DV"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 VE"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="StabilizerArmLocks" Load="Merge">
     <part Name="Description" Short="Des fermoirs de chrome verrouillent les articulations du bras, pour imiter l’immobilité de la non-vie."/>
     <part Name="Render" DisplayName="{{Y|verrous de bras stabilisateurs}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Pour déterminer votre précision avec des attaques à distance, votre agilité est traitée comme si elle était 6 points plus élevée."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Pour le calcul de votre précision lors des attaques à distance, votre Agilité compte comme si elle était supérieure de 6 points."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="RapidReleaseFingerFlexors" Load="Merge">
     <part Name="Description" Short="Des gaines de tissu à charge neuronique transmettent la volonté plus vite que n’y était parvenue la biologie cellulaire."/>
     <part Name="Render" DisplayName="{{Y|fléchisseurs de doigts à détente rapide}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous tirez avec des pistolets 25% plus vite."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous tirez au pistolet 25% plus vite."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CarbideHandBones" Load="Merge">
     <part Name="Description" Short="Le carbure bleu ne fait que se bosseler là où le faible collagène volerait en éclats."/>
     <part Name="Render" DisplayName="{{Y|os de la main en carbure}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vos poings causent des dégâts de 2d3."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vos poings infligent 2d3 points de dégâts."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CarbideFist" Load="Merge">
@@ -3352,152 +3352,152 @@
   <object Name="Pentaceps" Load="Merge">
     <part Name="Description" Short="Le quatuor des extenseurs du genou reçoit le renfort d’un cinquième, synthétique."/>
     <part Name="Render" DisplayName="{{Y|pentaceps}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Votre plage de charge est augmentée de 4 espaces."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="La portée de votre Charge augmente de 4 cases."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CommunicationsInterlock" Load="Merge">
     <part Name="Description" Short="Entre l’outil à fiches multiples et la boîte à chiffrer, on peut s’interfacer avec tous les ports robotiques disponibles."/>
     <part Name="Render" DisplayName="{{Y|interverrou de communication}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous réprimandez les robots comme si vous étiez 5 niveaux plus haut."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous réprimandez les robots comme si vous aviez 5 niveaux de plus."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="InflatableAxons" Load="Merge">
     <part Name="Description" Short="Des stents nanoscopiques gonflent les fils arachnéens du cerveau qui entravent la conduction de la volonté."/>
     <part Name="Render" DisplayName="{{Y|axons gonflables}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Activée ; temps de recharge : 100.&#10;Vous gagnez +40 de rapidité pendant 10 tours, puis vous devenez lent pendant 10 tours (-10 de rapidité)."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Activé. Temps de recharge : 100.&#10;Vous gagnez +40 de rapidité pendant 10 tours, puis vous tournez au ralenti pendant 10 tours (-10 de rapidité)."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="NocturnalApex" Load="Merge">
     <part Name="Description" Short="Les rythmes métaboliques des habitants de la Ville Sainte sont synchronisés à leurs rituels diurnes : le jour, reposer en prière à l’ombre d’une ziggourat cannelée ; la nuit, rôder dans les arboretums toxiques en quête de sacrifices."/>
     <part Name="Render" DisplayName="{{Y|prédateur nocturne}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Une fois par nuit, vous pouvez rôder : +6 en Agilité et +10 en vitesse de déplacement pendant 100 tours."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+10% à la vitesse de guérison naturelle pendant la journée.&#10;Une fois par nuit, vous pouvez rôder : +6 en Agilité et +10 en vitesse de déplacement pendant 100 tours."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="AirCurrentMicrosensor" Load="Merge">
     <part Name="Description" Short="Près de la Mer du Dieu Fumant, où l’eau de mer se brise contre la roche-soleil et jaillit en vapeur méphitique, un labyrinthe de grottes volcaniques forme un espace sans dimensions où l’utilité de la vue décroît. Chez les enfants des profondeurs, de nouveaux sens croissent à sa place."/>
     <part Name="Render" DisplayName="{{Y|microcapteur de courants d’air}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Les escaliers et les autres transitions de la carte vers le haut et vers le bas sont toujours révélés."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Les escaliers et les autres passages de la carte vers le haut ou vers le bas vous sont toujours révélés."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PneumaticPistons" Load="Merge">
     <part Name="Description" Short="Du gaz comprimé enfonce des tiges de piston dans une musculature poudrée de graphite et projette haut dans les airs la personne qui saute."/>
     <part Name="Render" DisplayName="{{Y|pistons pneumatiques}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Votre portée de saut est augmentée de 4 espaces."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="La portée de votre Saut augmente de 4 cases."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReactiveCranialPlating" Load="Merge">
     <part Name="Description" Short="Des plaques de carbure sont moulées à la forme du crâne et alliées à une mousse qui gonfle sous le choc."/>
     <part Name="Render" DisplayName="{{Y|blindage crânien réactif}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous ne pouvez pas être étonné par les effets cinétiques."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Les effets cinétiques ne peuvent ni vous hébéter ni vous étourdir."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PhaseHarmonicModulator" Load="Merge">
     <part Name="Description" Short="Des toupies inversées équilibrent la microstructure d’une unité de commande logée dans un disque bionique. Au-dedans, les phases de la réalité sont superposées et projetées vers l’extérieur."/>
     <part Name="Render" DisplayName="{{Y|modulateur d’harmoniques de phase}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez interagir avec des objets et des créatures en phase et hors phase."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez interagir avec les objets et les créatures, en phase comme hors de phase."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FireSuppressionSystem" Load="Merge">
     <part Name="Description" Short="Un gel activé par la chaleur est stocké dans une capsule bionique et distribué par des tuyaux de caoutchouc sous-cutanés."/>
     <part Name="Render" DisplayName="{{Y|système d’extinction d’incendie}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Il décharge automatiquement le gel retardant à chaque tour."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Projette automatiquement du gel ignifuge à chaque tour où vous êtes en feu."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="AnchorSpikes" Load="Merge">
     <part Name="Description" Short="Des pointes coiffées de cristacier sont suturées au squelette et, quand on les tend, jaillissent à travers la peau et le sol."/>
     <part Name="Render" DisplayName="{{Y|pointes d’ancrage}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous ne pouvez pas être forcé de bouger physiquement."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Aucun moyen physique ne peut vous forcer à vous déplacer."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SkinGlitter2" Load="Merge">
     <part Name="Description" Short="Un treillis fractal, en application dermique, conduit la lueur intérieure vers le monde extérieur."/>
     <part Name="Render" DisplayName="{{Y|paillette dermique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+16% de chances de réfracter les attaques basées sur la lumière"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+16% de chances de réfracter les attaques à base de lumière"/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="SingleSkillsoft2" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas neuronaux d’une compétence particulière."/>
     <part Name="Render" DisplayName="{{Y|skillsoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez une compétence dont le coût est compris entre 51 et 150 PC."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez une compétence dont le coût est compris entre 51 et 150 PC."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Schemasoft2" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas de toute une classe d’artefacts de bas niveau."/>
     <part Name="Render" DisplayName="{{Y|schemasoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez accès à tous les schémas pour une seule classe d’objets."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous accédez à tous les schémas d’une classe d’objets."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GroundingShunts" Load="Merge">
     <part Name="Description" Short="De la fibre de carbone jaillit de deux plots de contact électrodermiques."/>
     <part Name="Render" DisplayName="{{Y|shunts de mise à la terre}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+50 résistance électrique"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+50 de résistance électrique"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DermalPlating" Load="Merge">
     <part Name="Description" Short="Des plaques de carbure, minces comme des gaufrettes et liées entre elles, se pavent en une feuille sous-cutanée."/>
     <part Name="Render" DisplayName="{{Y|blindage dermique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+1 AV"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+1 VA"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TransparentSkin" Load="Merge">
     <part Name="Description" Short="La chair nouvelle est comme une pellicule de fantôme et ne voile rien de la machinerie de la vie."/>
     <part Name="Render" DisplayName="{{Y|peau transparente}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+3 DV"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+3 VE"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BionicHands" Load="Merge">
     <part Name="Description" Short="Une paire de mains toute neuve, fabriquée en graphène et en neutramousse. Leurs pylônes attendent l’enclenchement."/>
     <part Name="Render" DisplayName="{{Y|mains bioniques}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Agilité"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 en Agilité"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BionicArm" Load="Merge">
     <part Name="Description" Short="Un bras tout neuf, fabriqué en graphène et en neutramousse. Son pylône attend l’enclenchement."/>
     <part Name="Render" DisplayName="{{Y|bras bionique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Force"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 en Force"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UltraElasticAnkleTendons" Load="Merge">
     <part Name="Description" Short="Des cordes de neutramousse sont cerclées et liées en une colonne cannelée."/>
     <part Name="Render" DisplayName="{{Y|tendons ultra-élastiques de la cheville}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+10 vitesse de mouvement"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+10 en vitesse de déplacement"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BeautifulVisage" Load="Merge">
     <part Name="Description" Short="Des instructions dictent la refonte du visage en une physionomie qui éveille des désirs latents chez ceux qui la regardent."/>
     <part Name="Render" DisplayName="{{Y|visage harmonieux}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Ego"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 en Ego"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DopamineSynth" Load="Merge">
     <part Name="Description" Short="La cartouche microscopique synthétise de la dopamine à un rythme rapide et noie les voies neuronales dans une félicité motivante."/>
     <part Name="Render" DisplayName="{{Y|synthétiseur de dopamine}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Volonté"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 en Volonté"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BionicHeart" Load="Merge">
     <part Name="Description" Short="Un appareil tout en chrome qui pompe le sang en vagues régulières, loin du battement affolé des tissus musculaires poussés en carcasse."/>
     <part Name="Render" DisplayName="{{Y|cœur bionique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Durabilité"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 en Endurance"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GiantHands" Load="Merge">
     <part Name="Description" Short="Des âges durant, ils rêvèrent : « les mains doivent grandir ». Dans le doux lustre d’un laboratoire, le rêve fut réalisé."/>
     <part Name="Render" DisplayName="{{Y|mains géantes}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez utiliser des armes à deux mains dans une main."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez manier d’une seule main les armes à deux mains."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="MedassistModule" Load="Merge">
     <part Name="Description" Short="Des stents et des applicateurs pneumatiques sont câblés à une unité de commande intelligente, qui dicte l’injection de teintures protéiformes dans les veines."/>
     <part Name="Render" DisplayName="{{Y|module d’assistance médicale}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Réduit le coût d’action de l’application d’injecteurs de 80%. Peut être chargé avec jusqu’à 8 injecteurs, que l’IA du module vous administrera d’elle-même quand elle le jugera utile, sans coût d’action."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Réduit de 80% le coût d’action de l’application d’injecteurs.&#10;Peut recevoir jusqu’à 8 injecteurs, que l’IA du module vous administrera d’elle-même quand elle le jugera utile, sans coût d’action."/>
     <part Name="ReduceEnergyCosts" NameForStatus="Système de stent manuel"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PalladiumElectrodeposits" Load="Merge">
     <part Name="Description" Short="De la poussière ionique, dissoute du palladium, facilite le transfert du courant de calcul."/>
     <part Name="Render" DisplayName="{{Y|électrodépôts de palladium}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Il fournit 20 unités de puissance de calcul sur le réseau local. +2 Intelligence si implanté dans une tête."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Fournit 20 unités de puissance de calcul au réseau local.&#10;+2 en Intelligence en cas d’implantation dans une tête."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SecurityInterlock" Load="Merge">
@@ -3515,31 +3515,31 @@
   <object Name="HighGradeDermalInsulation" Load="Merge">
     <part Name="Description" Short="Des écailles de neutromousse, moelleuses comme des oreillers, se tendent autour d’un axe de soutien. Une fois posées, elles se dérouleront et gonfleront sous la peau."/>
     <part Name="Render" DisplayName="{{Y|isolation cutanée de haute qualité}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+9 résistance à la chaleur +9 résistance au froid +9 résistance électrique +9 résistance acide"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+9 de résistance à la chaleur&#10;+9 de résistance au froid&#10;+9 de résistance électrique&#10;+9 de résistance à l’acide"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="MatterRecompositer" Load="Merge">
     <part Name="Description" Short="Le flux, dans ce tonnelet milliscopique, peut plier l’espace à une échelle tout juste assez grande pour déporter non loin un châssis humain."/>
     <part Name="Render" DisplayName="{{Y|recompositeur de matière}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Activée ; temps de recharge : 100.&#10;Vous téléportez vers un espace exploré sur la carte."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Activé. Temps de recharge : 100.&#10;Vous vous téléportez sur une case explorée de la carte, tirée au hasard."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CustomVisage" Load="Merge">
     <part Name="Description" Short="Un logiciel de modelage d’une minutie extrême et des instructions de refonte faciale permettent à l’hôte de prendre le visage de son choix, et rendent à jamais les masques obsolètes."/>
     <part Name="Render" DisplayName="{{Y|visage personnalisé}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+300 réputation avec une faction que vous choisissez au moment de l’installation"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+300 de réputation auprès d’une faction que vous choisissez au moment de l’installation"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="EquipmentRack" Load="Merge">
     <part Name="Description" Short="Des tiges de montage en carbure échafaudent une étagère gyroscopique, conçue pour un surplus de bagages."/>
     <part Name="Render" DisplayName="{{Y|râtelier d’équipement}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez une place supplémentaire pour l’équipement de dos."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous gagnez un emplacement d’équipement supplémentaire sur le dos."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BionicLiver" Load="Merge">
     <part Name="Description" Short="De la bile digestive et de l’alcalin tourbillonnent dans des chambres de verre, tandis qu’un tissu synthétique tamise les biotoxines."/>
     <part Name="Render" DisplayName="{{Y|foie bionique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous êtes immunisé contre les poisons et les maladies."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Les poisons et les maladies n’ont aucun effet sur vous."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="AnomalyFumigator" Load="Merge">
@@ -3551,19 +3551,19 @@
   <object Name="SingleSkillsoft3" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas neuronaux d’une compétence particulière."/>
     <part Name="Render" DisplayName="{{Y|skillsoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous acquérez une compétence dont le coût est supérieur à 151 PC."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez une compétence dont le coût est supérieur à 151 PC."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Schemasoft3" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas de toute une classe d’artefacts de niveau moyen."/>
     <part Name="Render" DisplayName="{{Y|schemasoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez accès à tous les schémas pour une seule classe d’objets."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous accédez à tous les schémas d’une classe d’objets."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FulleriteHandBones" Load="Merge">
     <part Name="Description" Short="La fullerite noire ne fait que se bosseler là où le faible collagène volerait en éclats."/>
     <part Name="Render" DisplayName="{{Y|os de la main en fullerite}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vos poings causent des dommages 2d4 + 1."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vos poings infligent 2d4+1 points de dégâts."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FulleriteFist" Load="Merge">
@@ -3574,33 +3574,33 @@
   <object Name="MotorizedTreads" Load="Merge">
     <part Name="Description" Short="Des chenilles triangulaires emmaillotent les dents de rouages géants, dont la rotation fait la marche. Leur humain s’est évadé des limites du mouvement bipède."/>
     <part Name="Render" DisplayName="{{Y|chenilles motorisées}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+150 mouvements&#10;+4 aux jets de sauvegarde contre le mouvement forcé, le renversement et l’immobilisation&#10;Vous ne pouvez pas porter de chaussures.&#10;Cet implant ne peut pas être désinstallé."/>
-    <part Name="SaveModifier" NameForStatus="Le train de conduite"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+150 en vitesse de déplacement&#10;+4 aux jets de sauvegarde contre le mouvement forcé, le renversement et l’immobilisation&#10;Vous ne pouvez pas porter de chaussures.&#10;Cet implant ne peut pas être désinstallé."/>
+    <part Name="SaveModifier" NameForStatus="Transmission"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ReactiveTraumaPlate" Load="Merge">
     <part Name="Description" Short="Une plaque corporelle galbée, en plastacier, absorbe l’onde de choc des impacts et se désintègre dans la circulation sanguine."/>
     <part Name="Render" DisplayName="{{Y|plaque réactive antitraumatique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Neutralise une source de dommages qui causerait un dommage mortel ou qui atteint au moins 50% de votre HP max. Cet implant est détruit dans le processus."/>
-    <part Name="LifeSaver" LethalMessage="=object.name|Of#subject= =object.verb:éclater= vers l’extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages potentiellement mortels." MaxHitpointsThresholdMessage="=object.name|Of#subject= =object.verb:éclater= vers l’extérieur, détruisant =objpronouns.reflexive= pour prévenir les dommages catastrophiques." NameForStatus="Système d’intervention par traumatisme"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Neutralise une source de dégâts qui vous infligerait des dégâts mortels ou au moins 50% de vos points de vie maximum. Cet implant est détruit au passage."/>
+    <part Name="LifeSaver" LethalMessage="=object.name|Of#subject= =object.verb:éclater= vers l’extérieur, se détruisant pour empêcher des dégâts potentiellement mortels." MaxHitpointsThresholdMessage="=object.name|Of#subject= =object.verb:éclater= vers l’extérieur, se détruisant pour empêcher des dégâts catastrophiques." NameForStatus="Système d’intervention antitraumatique"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="GunRack" Load="Merge">
     <part Name="Description" Short="Le râtelier d’armes en chrome poli, monté sur le dos, a deux logements, pour asseoir un pistolet au-dessus de chaque épaule ou un seul fusil au-dessus de l’épaule de son choix."/>
     <part Name="Render" DisplayName="{{Y|râtelier d’armes}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtiendrez une zone d’armes de missiles supplémentaire à gauche et à droite. Vous ne pouvez pas porter d’équipement sur votre dos."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous gagnez un emplacement d’arme de tir supplémentaire à gauche et un autre à droite.&#10;Vous ne pouvez pas porter d’équipement sur le dos."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="OnboardRecoiler" Load="Merge">
     <part Name="Description" Short="Un noyau géospatial est muni d’une longe bionique."/>
     <part Name="Render" DisplayName="{{Y|recoiler embarqué}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez imprimer cet implant avec un emplacement (temps de recharge : 100) et reculer vers lui (temps de recharge : 50)."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez enregistrer un lieu dans cet implant (temps de recharge : 100) et y revenir par téléportation (temps de recharge : 50)."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MagneticCore" Load="Merge">
     <part Name="Description" Short="Du métal laminé est lié en sphères concentriques, ce qui adoucit les remous magnétiques et meut des orbites en champ proche."/>
     <part Name="Render" DisplayName="{{Y|noyau magnétique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez une autre zone d’équipement flottant."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous gagnez un emplacement d’équipement flottant supplémentaire."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Phase-Adaptive Scope" Load="Merge">
@@ -3612,80 +3612,80 @@
   <object Name="Schemasoft4" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas de toute une classe d’artefacts de haut niveau."/>
     <part Name="Render" DisplayName="{{Y|schemasoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez accès à tous les schémas pour une seule classe d’objets."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous accédez à tous les schémas d’une classe d’objets."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PrecisionForceLathe" Load="Merge">
     <part Name="Description" Short="Une poupée de tour à blindage magnétique tient l’espace en suspension cinétique, tandis qu’une broche de force le fait tourner et l’affûte en pointe."/>
     <part Name="Render" DisplayName="{{Y|tour à force de précision}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous fabriquez des couteaux de force dans des ouvertures de main ou d’arme lancée. Si vous lancez un couteau de force, un autre se matérialise immédiatement dans votre ouverture d’arme lancée. Les couteaux de force causent des dommages de 1d8, ont une valeur de pénétration égale à la valeur de leur armure de la cible et ont une portée de lancement de +6. Si vous avez installé un implant de modulateur de force, des couteaux de force peuvent être jetés à travers des champs de force.&#10;"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous fabriquez des couteaux de force dans vos emplacements de main ou d’arme de jet inoccupés.&#10;Si vous lancez un couteau de force, un autre se matérialise aussitôt dans votre emplacement d’arme de jet.&#10;Les couteaux de force infligent 1d8 points de dégâts, ont une valeur de pénétration égale à la valeur d’armure de leur cible et +6 de portée de lancer.&#10;Les couteaux de force disparaissent dès qu’ils perdent le contact avec vous ou ne sont plus équipés.&#10;Si vous avez un implant modulateur de force, les couteaux de force peuvent être lancés à travers les champs de force.&#10;"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ForceKnife" Load="Merge">
     <part Name="Render" DisplayName="couteau de {{C|force}}"/>
     <part Name="Description" Short="Une longueur d’espace brut fut cinétisée et affûtée en pointe."/>
-    <part Name="VibroWeapon" NameForStatus="PlanckEdge"/>
+    <part Name="VibroWeapon" NameForStatus="Tranchant de Planck"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GraftedMirrorArm" Load="Merge">
     <part Name="Description" Short="Un bras de plastifer bifurque de l’omoplate et copie les instructions que le nerf donne au muscle dans son jumeau, celui qui a poussé."/>
     <part Name="Render" DisplayName="{{Y|bras miroir greffé}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous gagnez une machine à lancer supplémentaire, et quand vous lancez, vous lancez de toutes vos machines à lancer en même temps."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous gagnez un emplacement d’arme de jet supplémentaire.&#10;Quand vous effectuez un lancer, vous lancez depuis tous vos emplacements d’arme de jet à la fois."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MicromanipulatorArray" Load="Merge">
     <part Name="Description" Short="Une douzaine d’armatures et de manipulateurs s’écartent en éventail d’une attelle de métal qui fusionne avec les métacarpes."/>
     <part Name="Render" DisplayName="{{Y|ensemble de micromanipulateurs}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez tinker et réparer au combat au coût d’une seule tour. Réduit le coût d’action des autres compétences de tinker de 40%. Confère un bonus pour identifier les artefacts, comme si votre score d’Intelligence était augmenté de 8. +10% de chance de récupérer des bits lors de la désintégration d’artefacts."/>
-    <part Name="Toolbox" NameForStatus="Les détecteurs de diagnostic"/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez bricoler et réparer en plein combat, au coût d’action d’un seul tour.&#10;Réduit de 40% le coût d’action des autres compétences de bricolage.&#10;Confère un bonus à l’identification des artefacts, comme si votre score d’Intelligence était augmenté de 8.&#10;+10% de chances de récupérer des bits en démontant des artefacts."/>
+    <part Name="Toolbox" NameForStatus="Capteurs de diagnostic"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PenetratingRadar" Load="Merge">
     <part Name="Description" Short="Des réseaux d’émetteurs-récepteurs picophasiques assemblent un modèle des environs, d’un détail exquis."/>
     <part Name="Render" DisplayName="{{Y|radar pénétrant}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez une visibilité totale dans un rayon de 10 espaces autour de vous, bloquée uniquement par des champs de force et des anomalies de l’espace-temps."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez une visibilité totale dans un rayon de 10 cases autour de vous, que seuls bloquent les champs de force et les anomalies de l’espace-temps."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BiodynamicPowerPlant" Load="Merge">
     <part Name="Description" Short="Une microturbine écume l’hémoénergie de la circulation du sang et des réactions chimiques qui s’y jouent."/>
     <part Name="Render" DisplayName="{{Y|centrale électrique biodynamique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Fournit une charge continue de 5000 unités par tour aux éléments équipés pouvant accéder aux systèmes d’alimentation à bord, tels que les éléments avec le mod Jacked."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Fournit en continu 5000 unités de charge par tour aux objets équipés qui peuvent se raccorder aux systèmes d’alimentation embarqués, comme ceux qui ont la modification « branché »."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="StasisProjector" Load="Merge">
     <part Name="Description" Short="Des cristaux s’involutent le long des angles de l’immobilité."/>
     <part Name="Render" DisplayName="{{Y|projecteur de stase}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Activée ; temps de recharge : 100.&#10;Crée jusqu’à 6 cases adjacentes de champ de stasis qui durent environ 5 tours."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Activé. Temps de recharge : 100.&#10;Crée jusqu’à 6 cases contiguës de champ de stase, qui durent environ 5 tours."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HolographicVisage" Load="Merge">
     <part Name="Description" Short="Une émulsion nappe la joue, et la lumière laser évoque une chaleur paréidolique."/>
     <part Name="Render" DisplayName="{{Y|visage holographique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+200 réputation avec une faction que vous choisissez lors de l’installation de cet implant. Vous pouvez activer cet implant pour changer la faction choisie."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+200 de réputation auprès d’une faction que vous choisissez en installant cet implant&#10;Vous pouvez activer cet implant pour changer la faction choisie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="OpticalMultiscanner" Load="Merge">
     <part Name="Description" Short="Un minuscule réseau de graphène, qui confronte les données optiques à l’ultime registre ontologique et phénoménologique."/>
     <part Name="Render" DisplayName="{{Y|multiscanner optique}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous obtenez accès aux valeurs précises des points de vie, de l’armure et des esquives des créatures robotiques, des créatures biologiques et des structures. Vous identifiez automatiquement les artefacts. Les escaliers et autres transitions de carte vers le haut ou vers le bas sont toujours révélés à vous."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous avez accès aux valeurs précises de points de vie, d’armure et d’esquive des créatures robotiques, des créatures biologiques et des structures.&#10;Vous identifiez automatiquement les artefacts.&#10;Les escaliers et les autres passages de la carte vers le haut ou vers le bas vous sont toujours révélés."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SocialCoprocessor" Load="Merge">
     <part Name="Description" Short="Autour d’un processeur central, des greffons neuronaux s’attachent aux lobes du cerveau d’où vient le sentiment de chaleur sociale."/>
     <part Name="Render" DisplayName="{{Y|coprocesseur social}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Chaque fois que vous effectuez le rituel de l’eau avec une nouvelle créature, vous gagnez 25 réputation. Si vous installez cet implant après avoir traité une créature pour la première fois, vous gagnez 25 réputation la prochaine fois que vous traitez avec elle. Les coûts de réputation dans le rituel de l’eau sont réduits de 20%. Vous pouvez prosélytiser une créature supplémentaire. La puissance de calcul sur le réseau local augmente l’efficacité de cet implant."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Chaque fois que vous effectuez le rituel de l’eau avec une nouvelle créature, vous gagnez 25 points de réputation supplémentaires. Si vous installez cet implant après avoir déjà traité avec une créature, vous gagnez 25 points de réputation la prochaine fois que vous traitez avec elle.&#10;Les coûts en réputation du rituel de l’eau sont réduits de 20%.&#10;Vous pouvez convertir une créature supplémentaire.&#10;La puissance de calcul du réseau local augmente l’efficacité de cet implant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="StasisEntangler" Load="Merge">
     <part Name="Description" Short="Des faces de cristal rasées sont mises en matrice et inclinées pour canaliser l’immobilité à travers un graphe de sommets vivants."/>
     <part Name="Render" DisplayName="{{Y|intriqueur de stase}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Activée. Temps de recharge 200.&#10;Vous choisissez une créature en ligne de vue. Toutes les autres créatures sont placées dans des champs de stase pendant 15 tours."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Activé. Temps de recharge : 200.&#10;Vous choisissez une créature dans votre ligne de vue. Toutes les autres créatures sont prises dans des champs de stase pendant 15 tours."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CrysteelHandBones" Load="Merge">
     <part Name="Description" Short="Le cristacier moucheté ne fait que se bosseler là où le faible collagène volerait en éclats."/>
     <part Name="Render" DisplayName="{{Y|os de la main en cristacier}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vos poings causent des dommages 3d4."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vos poings infligent 3d4 points de dégâts."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CrysteelFist" Load="Merge">
@@ -3696,42 +3696,42 @@
   <object Name="HighFidelityMatterRecompositer" Load="Merge">
     <part Name="Description" Short="Le flux, dans ce tonnelet milliscopique, peut plier l’espace à une échelle tout juste assez grande pour déporter non loin un châssis humain. Des circuits non linéaires calculent toutes les issues possibles et écartent celles qui font atterrir l’hôte hors de la zone visée."/>
     <part Name="Render" DisplayName="{{Y|recompositeur de matière à haute fidélité}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Activée ; temps de recharge : 50.&#10;Vous téléportez dans n’importe quel espace exploré sur la carte."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Activé. Temps de recharge : 50.&#10;Vous vous téléportez sur n’importe quelle case explorée de la carte."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TreeSkillsoft" Load="Merge">
     <part Name="Description" Short="Sur cette puce sont encodés les schémas neuronaux d’un arbre de compétences particulier."/>
     <part Name="Render" DisplayName="{{Y|skillsoft}}"/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous avez accès à un arbre de compétences."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Vous accédez à un arbre de compétences entier."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseCathedra" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|cathédra}}"/>
+    <part Name="Render" DisplayName="{{Y|cathèdre}}"/>
     <part Name="Description" Short=""/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CathedraSapphire" Load="Merge">
     <part Name="Render" DisplayName="{{Y|cathèdre à remplage de saphir}}"/>
     <part Name="Description" Short="En réticule autour du quadrilobe d’un dossier éléphantesque courent les glyphes limés du sans-regard, messages du mysterion confrère, par-delà le Golfe. Ailes et balustres sont ordonnés selon les dimensions parfaites de quelque étrange hiérarchie."/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 vitesse de déplacement&#10;+50 points de vie&#10;+100 capacité de transport&#10;+3 Ego&#10;Vous acquierez la capacité de voler.&#10;&#10;Activé. Temps de recharge 100.&#10;Vous invoquez une force concussive dans la région environnante, jetant les ennemis en arrière et les étonnant.&#10;&#10;Vous ne pouvez pas porter de matériel sur le dos.&#10;Cet implant ne peut pas être désinstallé."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 en vitesse de déplacement&#10;+50 points de vie&#10;+100 de capacité de transport&#10;+3 en Ego&#10;Vous gagnez la capacité de voler.&#10;&#10;Activé. Temps de recharge : 100.&#10;Vous invoquez autour de vous une force de choc qui repousse les ennemis et les étourdit.&#10;&#10;Vous ne pouvez pas porter d’équipement sur le dos.&#10;Cet implant ne peut pas être désinstallé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CathedraRuby" Load="Merge">
     <part Name="Render" DisplayName="{{Y|cathèdre à remplage de rubis}}"/>
     <part Name="Description" Short="Des crêtes de scorie interrompent la géométrie plane du siège gigantesque, cicatrices qui renvoient au moment où les mystes roulèrent, hors de la terre goulue, le rocher de rubis dont il fut taillé. Les panneaux du dossier et les pieds griffus sont brûlés et dérangés ; le rituel de la transformation ne finit jamais."/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 vitesse de déplacement&#10;+50 points de vie&#10;+100 capacité de transport&#10;+3 Ego&#10;Vous acquierez la capacité de voler.&#10;&#10;Activé. Temps de recharge 100.&#10;Vous générez un champ de pyrokinésie autour de votre personne.&#10;&#10;Vous ne pouvez pas porter de matériel sur le dos.&#10;Cet implant ne peut pas être désinstallé."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 en vitesse de déplacement&#10;+50 points de vie&#10;+100 de capacité de transport&#10;+3 en Ego&#10;Vous gagnez la capacité de voler.&#10;&#10;Activé. Temps de recharge : 100.&#10;Vous générez un champ de pyrokinésie autour de vous.&#10;&#10;Vous ne pouvez pas porter d’équipement sur le dos.&#10;Cet implant ne peut pas être désinstallé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CathedraWhiteOpal" Load="Merge">
     <part Name="Render" DisplayName="{{Y|cathèdre à remplage d’opale blanche}}"/>
     <part Name="Description" Short="Des chiliades de clinquant sont collées au peuple nu sculpté en relief sur le siège doré. Il habite cette colline d’or, les corps conjugués les uns aux autres de toutes les façons que permet la géométrie, et déborde de la crête jusqu’au bas des accoudoirs à volutes qui soutinrent jadis les membres frémissants d’un grand prêtre de la luxure."/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 vitesse de déplacement&#10;+50 points de vie&#10;+100 capacité de transport&#10;+3 Ego&#10;Vous acquierez la capacité de voler.&#10;&#10;Activé. Temps de recharge 100.&#10;Vous libérez une explosion de poussière scintillante autour de vous.&#10;&#10;Vous ne pouvez pas porter de matériel sur le dos.&#10;Cet implant ne peut pas être démonté."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 en vitesse de déplacement&#10;+50 points de vie&#10;+100 de capacité de transport&#10;+3 en Ego&#10;Vous gagnez la capacité de voler.&#10;&#10;Activé. Temps de recharge : 100.&#10;Vous libérez une explosion de poussière scintillante autour de vous.&#10;&#10;Vous ne pouvez pas porter d’équipement sur le dos.&#10;Cet implant ne peut pas être désinstallé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CathedraBlackOpal" Load="Merge">
     <part Name="Render" DisplayName="{{Y|cathèdre à remplage d’opale noire}}"/>
     <part Name="Description" Short="Sur toute l’étendue de son large dossier et de ses accoudoirs plans, des craquelures fines comme un cheveu partagent le siège et ses pierres vibrantes en amas de galaxies. À l’échelle microscopique, leurs motifs fractals dépassent le savoir-faire de charpentiers aujourd’hui fossiles ; ce doivent être les cicatrices des lignes telluriques."/>
-    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 vitesse de déplacement&#10;+50 points de vie&#10;+100 capacité de transport&#10;+3 Ego&#10;Vous gagnez la capacité de voler.&#10;&#10;Activée. Temps de recharge 100.&#10;Vous brisez l’espace-temps, téléportant vers un emplacement aléatoire dans Qud.&#10;&#10;Vous ne pouvez pas porter d’équipement sur le dos.&#10;Cette implant ne peut pas être désinstallé."/>
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 en vitesse de déplacement&#10;+50 points de vie&#10;+100 de capacité de transport&#10;+3 en Ego&#10;Vous gagnez la capacité de voler.&#10;&#10;Activé. Temps de recharge : 100.&#10;Vous déchirez l’espace-temps et vous téléportez en un lieu de Qud tiré au hasard.&#10;&#10;Vous ne pouvez pas porter d’équipement sur le dos.&#10;Cet implant ne peut pas être désinstallé."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseCyberneticsCreditWedge" Load="Merge">
@@ -3740,7 +3740,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Book" Load="Merge">
-    <xtagGrammar Proper="true" adjunctNoun="copie"/>
+    <xtagGrammar Proper="true" adjunctNoun="exemplaire"/>
     <part Name="Description" Short="Des pages craquantes de vélin de chèvre sont reliées en codex."/>
   </object>
   <object Name="FocalCookbook" Load="Merge">
@@ -3912,7 +3912,7 @@
   <object Name="Fidget Cell" Load="Merge">
     <part Name="Render" DisplayName="{{c|cellule}} à {{w|agitation}}"/>
     <part Name="Description" Short="Faire pivoter le cuboïde stannique autour de l’un de ses axes produit une légère résistance. Une dragonne et un cadre gyroscopique permettent à la cellule d’absorber et de stocker l’énergie cinétique de son porteur."/>
-    <part Name="EquipCharge" NameForStatus="Le convertisseur cinétique"/>
+    <part Name="EquipCharge" NameForStatus="Convertisseur cinétique"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Solar Cell" Load="Merge">
@@ -3974,7 +3974,7 @@
     <part Name="Render" DisplayName="{{W|écorce de bois de sorcière}}"/>
     <part Name="Food" Message="Un picotement chaud vous enveloppe."/>
     <part Name="Description" Short="Du lichen s’accroche dans les sillons sinueux d’une mue de bois, miroite et sent l’épice."/>
-    <part Name="RulesDescription" Text="Il guérit et confond lorsqu’on le mange."/>
+    <part Name="RulesDescription" Text="Soigne et plonge dans la confusion quand on la mange."/>
     <xtagGrammar adjunctNoun="portion" massNoun="true" gender="f"/>
   </object>
   <object Name="Scrap" Load="Merge">
@@ -4089,52 +4089,52 @@
   </object>
   <object Name="LoveTonic" Load="Merge">
     <part Name="Render" DisplayName="injecteur d’{{love|amour}}"/>
-    <part Name="RulesDescription" Text="Vous vous sentez inhabituellement amoureux pendant environ une demi-journée, pendant laquelle vous tomberez amoureux de la première chose que vous regardez. Si vous injectez quelqu’un d’autre, il tombera amoureux de vous et vous suivra pendant 3000 à 3600 tours. Il y a un taux d’échec de 1% pour chaque niveau supérieur à vous."/>
+    <part Name="RulesDescription" Text="Pendant environ une demi-journée, vous vous sentez d’humeur inhabituellement amoureuse, et vous aurez le coup de foudre pour la première chose que vous regarderez.&#10;Si vous faites l’injection à quelqu’un d’autre, cette personne aura le coup de foudre pour vous et vous suivra partout pendant 3000 à 3600 tours. Le taux d’échec est de 1% par niveau qu’elle a de plus que vous."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BlazeTonic" Load="Merge">
     <part Name="Render" DisplayName="injecteur de {{blaze|feu}}"/>
-    <part Name="RulesDescription" Text="Durée : 41-50 tours +100 résistance thermique Vous ne pouvez pas être gelé. Les dommages causés par la chaleur augmentent de 25%. -50 résistance au froid +10 Rapidité Votre température ne peut pas être augmentée par des sources de chaleur externes. Vous devez vous déplacer pour éviter de brûler et de perdre les effets de ce tonique." GenotypeAlt="Durée : 41-50 tours +100 résistance thermique Vous ne pouvez pas être gelé. Les dommages causés par la chaleur augmentent de 25%. -50 résistance au froid +20 Rapidité Votre température ne peut pas être augmentée par des sources de chaleur externes. Vous devez vous déplacer pour éviter de brûler et de perdre les effets de ce tonique."/>
+    <part Name="RulesDescription" Text="Durée : 41-50 tours&#10;+100 de résistance à la chaleur&#10;Vous ne pouvez pas geler.&#10;Les dégâts de chaleur que vous infligez augmentent de 25%.&#10;-50 de résistance au froid&#10;+10 de rapidité&#10;Votre température ne peut pas être augmentée par des sources de chaleur externes.&#10;Vous devez rester en mouvement pour éviter de vous embraser et de perdre les effets de ce tonique." GenotypeAlt="Durée : 41-50 tours&#10;+100 de résistance à la chaleur&#10;Vous ne pouvez pas geler.&#10;Les dégâts de chaleur que vous infligez augmentent de 25%.&#10;-50 de résistance au froid&#10;+20 de rapidité&#10;Votre température ne peut pas être augmentée par des sources de chaleur externes.&#10;Vous devez rester en mouvement pour éviter de vous embraser et de perdre les effets de ce tonique."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HulkHoneyTonic" Load="Merge">
     <part Name="Render" DisplayName="injecteur de {{w|miel}} de {{G|colosse}}"/>
-    <part Name="RulesDescription" Text="Durée : 41-50 tours +6 Force +2 points de vie temporaires par niveau -25 vitesse de déplacement Vous ne pouvez pas ressentir de douleur. Vous êtes immunisé contre la peur. Vous subissez de 1% de vos points de vie maximaux en dégâts à chaque tour (ce dégât ne peut pas vous réduire à moins d’un point de vie)." GenotypeAlt="Durée : 41-50 tours +9 Force +3 points de vie temporaires par niveau -25 vitesse de déplacement Vous ne pouvez pas ressentir de douleur. Vous êtes immunisé contre la peur. Vous subissez de 1% de vos points de vie maximaux en dégâts à chaque tour (ce dégât ne peut pas vous réduire à moins d’un point de vie)."/>
+    <part Name="RulesDescription" Text="Durée : 41-50 tours&#10;+6 en Force&#10;+2 points de vie temporaires par niveau&#10;-25 en vitesse de déplacement&#10;Vous ne pouvez pas ressentir la douleur.&#10;La peur n’a aucun effet sur vous.&#10;Vous subissez à chaque tour des dégâts égaux à 1% de vos points de vie maximum (ces dégâts ne peuvent pas vous faire descendre sous un point de vie)" GenotypeAlt="Durée : 41-50 tours&#10;+9 en Force&#10;+3 points de vie temporaires par niveau&#10;-25 en vitesse de déplacement&#10;Vous ne pouvez pas ressentir la douleur.&#10;La peur n’a aucun effet sur vous.&#10;Vous subissez à chaque tour des dégâts égaux à 1% de vos points de vie maximum (ces dégâts ne peuvent pas vous faire descendre sous un point de vie)"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SalveTonic" Load="Merge">
-    <part Name="Render" DisplayName="injecteur de {{Y|baume}}"/>
-    <part Name="RulesDescription" Text="Durée : 5 tours Vous récupérez 0,6 points de vie par niveau (minimum 3) à chaque tour." GenotypeAlt="Durée : 5 tours Vous récupérez 0,9 points de vie par niveau (minimum 5) à chaque tour."/>
+    <part Name="Render" DisplayName="injecteur d’{{Y|onguent}}"/>
+    <part Name="RulesDescription" Text="Durée : 5 tours&#10;Vous récupérez 0,6 point de vie par niveau (minimum 3) à chaque tour." GenotypeAlt="Durée : 5 tours&#10;Vous récupérez 0,9 point de vie par niveau (minimum 5) à chaque tour."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SkulkTonic" Load="Merge">
     <part Name="Render" DisplayName="injecteur de {{skulk|skulk}}"/>
-    <part Name="RulesDescription" Text="Durée : 1001-1200 tours Votre vitesse de déplacement augmente de 25% la nuit et sous terre, mais diminue de 20% la journée. +3 Agilité la nuit et sous terre -3 Agilité la journée Vous pouvez voir dans l’obscurité (rayon 8). Vous développez des griffes creuses. Vous subissez des dommages doubles des attaques basées sur la lumière." GenotypeAlt="Durée : 1001-1200 tours Votre vitesse de mouvement augmente de 40% la nuit et sous terre, mais diminue de 20% la journée. +4 Agilité la nuit et sous terre -3 Agilité la journée Vous pouvez voir dans l’obscurité (rayon 8). Vous subissez double dégâts des attaques basées sur la lumière."/>
+    <part Name="RulesDescription" Text="Durée : 1001-1200 tours&#10;Votre vitesse de déplacement augmente de 25% la nuit et sous terre, mais diminue de 20% à la lumière du jour.&#10;+3 en Agilité la nuit et sous terre, -3 en Agilité à la lumière du jour&#10;Vous pouvez voir dans le noir (rayon de 8).&#10;Des griffes de creusement vous poussent.&#10;Les attaques à base de lumière vous infligent le double de dégâts." GenotypeAlt="Durée : 1001-1200 tours&#10;Votre vitesse de déplacement augmente de 40% la nuit et sous terre, mais diminue de 20% à la lumière du jour.&#10;+4 en Agilité la nuit et sous terre, -3 en Agilité à la lumière du jour&#10;Vous pouvez voir dans le noir (rayon de 8).&#10;Les attaques à base de lumière vous infligent le double de dégâts."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SphynxSaltTonic" Load="Merge">
     <part Name="Render" DisplayName="injecteur de {{Y|sel}} de {{sphynx|sphynx}}"/>
-    <part Name="RulesDescription" Text="Durée : 18 à 22 tours Vous êtes immunisé contre les attaques confuses. Vos mutations mentales activées se réinitialisent deux fois plus rapidement." GenotypeAlt="Durée : 18 à 22 tours Vous êtes immunisé contre les attaques confuses. Vous voyez dans votre avenir proche (vous pouvez revenir au moment où vous avez utilisé ce médicament pour la première fois à la fin de sa durée)."/>
+    <part Name="RulesDescription" Text="Durée : 18-22 tours&#10;Les attaques de confusion n’ont aucun effet sur vous.&#10;Vos mutations mentales activables se rechargent deux fois plus vite." GenotypeAlt="Durée : 18-22 tours&#10;Les attaques de confusion n’ont aucun effet sur vous.&#10;Vous percevez votre avenir proche (à la fin de la durée de cette drogue, vous pouvez revenir au moment où vous l’avez prise)."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ShadeOilTonic" Load="Merge">
     <part Name="Render" DisplayName="injecteur d’{{shade|huile d’ombre}}"/>
-    <part Name="RulesDescription" Text="Durée : 41-50 tours +8 DV Il y a 25% de chance par tour que vous sortiez de la dimension spatiale pendant 1 à 3 tours." GenotypeAlt="Durée : 41-50 tours +8 DV Vous obtenez la capacité de sortir de la dimension spatiale pendant 7 à 9 tours."/>
+    <part Name="RulesDescription" Text="Durée : 41-50 tours&#10;+8 VE&#10;À chaque tour, vous avez 25% de chances de vous déphaser hors de la dimension spatiale pendant 1 à 3 tours." GenotypeAlt="Durée : 41-50 tours&#10;+8 VE&#10;Vous gagnez la capacité de vous déphaser hors de la dimension spatiale pendant 7 à 9 tours."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="UbernostrumTonic" Load="Merge">
     <part Name="Render" DisplayName="injecteur d’{{ubernostrum|ubernostrum}}"/>
-    <part Name="RulesDescription" Text="Durée : 10 tours Vous récupérez 0,6 points de vie par niveau (minimum 3) à chaque tour. À la fin du dixième tour, vous êtes purgé de tous les débogages biologiques à court terme et vous repoussez jusqu’à un appendice coupé." GenotypeAlt="Durée : 10 tours Vous récupérez 0,9 points de vie par niveau (minimum 5) à chaque tour. À la fin du dixième tour, vous êtes purgé de tous les débogages biologiques à court terme et vous repoussez jusqu’à un appendice coupé."/>
+    <part Name="RulesDescription" Text="Durée : 10 tours&#10;Vous récupérez 0,6 point de vie par niveau (minimum 3) à chaque tour.&#10;À la fin du dixième tour, tous vos effets de statut négatifs, biologiques et de courte durée disparaissent, et un membre tranché, au plus, repousse." GenotypeAlt="Durée : 10 tours&#10;Vous récupérez 0,9 point de vie par niveau (minimum 5) à chaque tour.&#10;À la fin du dixième tour, tous vos effets de statut négatifs, biologiques et de courte durée disparaissent, et un membre tranché, au plus, repousse."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="RubbergumTonic" Load="Merge">
-    <part Name="Render" DisplayName="injecteur de {{rubbergum|rubberie}}"/>
-    <part Name="RulesDescription" Text="Durée : 41-50 tours&#10;+100 de résistance électrique&#10;+25 de résistance au froid&#10;-1 VA&#10;+5 aux jets de sauvegarde contre l’immobilisation&#10;-5 aux jets de sauvegarde contre le saignement&#10;Vous ne subissez que la moitié des dégâts contondants.&#10;Vous ne subissez que la moitié des dégâts de chute.&#10;Vous ne pouvez pas être agrippé." GenotypeAlt="Durée : 41-50 tours&#10;+100 de résistance électrique&#10;+50 de résistance au froid&#10;-1 VA&#10;+5 aux jets de sauvegarde contre l’immobilisation&#10;-5 aux jets de sauvegarde contre le saignement&#10;Vous ne subissez que 25 % des dégâts contondants.&#10;Vous ne subissez que 25 % des dégâts de chute.&#10;Vous ne pouvez pas être agrippé.&#10;Ces effets se cumulent si plusieurs gommes élastiques sont ingérées."/>
+    <part Name="Render" DisplayName="injecteur de {{rubbergum|rubbergum}}"/>
+    <part Name="RulesDescription" Text="Durée : 41-50 tours&#10;+100 de résistance électrique&#10;+25 de résistance au froid&#10;-1 VA&#10;+5 aux jets de sauvegarde contre l’immobilisation&#10;-5 aux jets de sauvegarde contre le saignement&#10;Vous ne subissez que la moitié des dégâts contondants.&#10;Vous ne subissez que la moitié des dégâts de chute.&#10;Rien ne peut vous agripper." GenotypeAlt="Durée : 41-50 tours&#10;+100 de résistance électrique&#10;+50 de résistance au froid&#10;-1 VA&#10;+5 aux jets de sauvegarde contre l’immobilisation&#10;-5 aux jets de sauvegarde contre le saignement&#10;Vous ne subissez que 25% des dégâts contondants.&#10;Vous ne subissez que 25% des dégâts de chute.&#10;Rien ne peut vous agripper.&#10;Ces effets se cumulent si vous prenez plusieurs doses de rubbergum."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="NectarTonic" Load="Merge">
     <part Name="Render" DisplayName="injecteur de {{nectar|nectar}} des {{eater|Dévoreurs}}"/>
-    <part Name="RulesDescription" Text="Vous obtenez soit un bonus permanent +1 à un attribut aléatoire ou un point de mutation." GenotypeAlt="Vous gagnez un point d’attribut."/>
+    <part Name="RulesDescription" Text="Vous gagnez soit un bonus permanent de +1 à un attribut tiré au hasard, soit un point de mutation." GenotypeAlt="Vous gagnez un point d’attribut."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Tool" Load="Merge">
@@ -4144,13 +4144,13 @@
   <object Name="Basic Toolkit" Load="Merge">
     <part Name="Render" DisplayName="{{c|ensemble d’outils de base}}"/>
     <part Name="Description" Short="Une panoplie d’ustensiles de bricolage cliquette contre le fer-blanc : pince à épiler, marteau minuscule, pinces, pinces inversées, billes de verre et trois clés à écrous."/>
-    <part Name="Toolbox" BehaviorDescription="Cet élément augmente les chances de récupérer des bits supplémentaires lorsque vous désassemblez un artefact."/>
+    <part Name="Toolbox" BehaviorDescription="Cet objet augmente les chances de récupérer des bits supplémentaires quand vous démontez un artefact."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Advanced Toolkit" Load="Merge">
     <part Name="Render" DisplayName="{{C|ensemble d’outils avancé}}"/>
     <part Name="Description" Short="Une panoplie d’ustensiles de bricolage cliquette contre le carbure : voltmètre, polyjack, couteau à souder, écran ionique, carte de circuits et trois tubes à vide de rechange."/>
-    <part Name="Toolbox" BehaviorDescription="Lorsqu’il est alimenté, cet élément augmente considérablement les chances d’identifier les artefacts et de récupérer des bits supplémentaires lorsque vous les désassemblez. Lorsqu’il n’est pas alimenté, il fonctionne comme un ensemble d’outils de base, augmentant légèrement les chances de récupérer des bits supplémentaires."/>
+    <part Name="Toolbox" BehaviorDescription="Lorsqu’il est alimenté, cet objet augmente considérablement les chances d’identifier les artefacts et de récupérer des bits supplémentaires quand vous en démontez. Lorsqu’il n’est pas alimenté, il fonctionne comme un ensemble d’outils de base et augmente légèrement les chances de récupérer des bits supplémentaires."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Pickaxe" Load="Merge">
@@ -4260,7 +4260,7 @@
   <object Name="Desalination Pellet" Load="Merge">
     <part Name="Render" DisplayName="pastille de dessalement"/>
     <part Name="Description" Short="Un cachet d’un blanc crayeux, en treillis de riz, suce le sel des volumes liquides. La lettre « H » est gravée sur sa face."/>
-    <part Name="DesalinationPellet" Message="=subject.T= =verb:grésiller= pendant plusieurs secondes." DestroyMessage="=subject.T= =verb:grésiller= pendant plusieurs secondes, puis =verb:s’évaporer=." ConvertMessage="=object.T= =object.verb:réagir= étrangement avec =subject.t= et =object.verb:convertir= =pronouns.objective= à =volume.drams.of.liquid|strip=."/>
+    <part Name="DesalinationPellet" Message="=subject.T= =verb:grésiller= pendant plusieurs secondes." DestroyMessage="=subject.T= =verb:grésiller= pendant plusieurs secondes, puis =verb:s’évaporer=." ConvertMessage="=object.T= =object.verb:réagir= étrangement avec =subject.t= et =pronouns.objective= =object.verb:convertir= en =volume.drams.of.liquid|strip=."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metamorphic Polygel" Load="Merge">
@@ -4489,7 +4489,7 @@
   <object Name="Camel Bladder" Load="Merge">
     <part Name="Render" DisplayName="vessie de chameau"/>
     <part Name="Description" Short="Une grande vessie de chameau est nouée à la base et suspendue à une lanière d’intestin."/>
-    <part Name="RulesDescription" Text="Quand il est porté, le liquide dans cet objet ne compte pas pour votre charge."/>
+    <part Name="RulesDescription" Text="Quand cet objet est porté, le liquide qu’il contient ne compte pas dans votre charge."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Canteen" Load="Merge">
@@ -4647,7 +4647,7 @@
   <object Name="Wire Strand" Load="Merge">
     <part Name="Render" DisplayName="{{r|brin de fil}}"/>
     <part Name="Description" Short="Un cordon extrudé de minerai de métal conduit le courant quand on le met bout à bout."/>
-    <part Name="DeployableInfrastructure" DeployNoun="câblage" MessageByCountSuffix="&quot; de fil"/>
+    <part Name="DeployableInfrastructure" DeployNoun="câblage" MessageByCountSuffix="’ de fil"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Garbage" Load="Merge">
@@ -4663,14 +4663,14 @@
   <object Name="Bouquet" Load="Merge">
     <part Name="Render" DisplayName="bouquet de fleurs"/>
     <part Name="Description" Short="Une beauté colorée, humide de vie, fut rassemblée dans de la ficelle pour dire quelque chose. À présent, des tiges et des pétales morts s’agrippent désespérément les uns aux autres."/>
-    <part Name="Food" Message="Savoureux, mais pas particulièrement satisfaisant."/>
+    <part Name="Food" Message="C’est salé, mais pas particulièrement satisfaisant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Flowers" Load="Merge">
     <part Name="Render" DisplayName="fleurs"/>
     <part Name="Description" Short="Ce sont des arches de secrets de nectar, à l’ombre de leurs pétales."/>
-    <part Name="Food" Message="Savoureux, mais pas particulièrement satisfaisant."/>
-    <xtagGrammar adjunctNoun="groupe" massNoun="true" gender="f"/>
+    <part Name="Food" Message="C’est salé, mais pas particulièrement satisfaisant."/>
+    <xtagGrammar adjunctNoun="bouquet" massNoun="true" gender="f"/>
   </object>
   <object Name="Crystal Flowers" Load="Merge">
     <part Name="Render" DisplayName="fleurs de cristal"/>
@@ -4790,7 +4790,7 @@
   </object>
   <object Name="Clue_VillageStores" Load="Merge">
     <part Name="Render" DisplayName="réserves du village"/>
-    <part Name="Description" Short="Des bâtons de compte, tracés sous le couvercle du coffre, en dénombrent le contenu : pétales de lah séchés, vinewafers et outres."/>
+    <part Name="Description" Short="Des bâtons de compte, tracés sous le couvercle du coffre, en dénombrent le contenu : pétales de lah séchés, galettes de vigne et outres."/>
     <tag Name="IndefiniteArticle" Value="les"/>
     <tag Name="DefiniteArticle" Value="les"/>
     <xtagGrammar gender="f"/>

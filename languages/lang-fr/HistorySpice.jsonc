@@ -379,7 +379,7 @@
         "materials=": [
           "glace",
           "neige",
-          "gel",
+          "frimas",
           "givre"
         ],
         "adjectives=": [
@@ -2669,7 +2669,7 @@
         "misère",
         "affliction",
         "angoisse",
-        "agonie",
+        "supplice",
         "chagrin",
         "honte",
         "tourment"
@@ -3001,7 +3001,7 @@
       "society=": [
         "société",
         "culture",
-        "vie civile",
+        "vie civique",
         "ordre social"
       ],
       "bequeathed=": [
@@ -3979,7 +3979,7 @@
       "=spice:placeNouns.!random|le|au= gît =spice:instancesOf.divineFeeling.!random|le=",
       "=spice:placeNouns.!random|le|au= gît =spice:instancesOf.profaneFeeling.!random|le=",
       "on n’échange pas =sacredThing= contre quantité =valuedOre|de=",
-      "plantez des graines dans =arableLand= et récoltez =sacredThing=",
+      "semez des graines dans =arableLand= et récoltez =sacredThing=",
       "=spice:personNouns.!random|le= =spice:adjectives.!random= connaît =spice:commonPhrases.sanctity.!random|le= =sacredThing|de=",
       "=spice:personNouns.!random|le= =spice:adjectives.!random= connaît =spice:commonPhrases.profanity.!random|le= =profaneThing|de=",
       "=activity= mène =profaneThing|au=",
@@ -4002,7 +4002,7 @@
       "=spice:instancesOf.curse.!random= =profaneThing=",
       "nul autre que =spice:personNouns.!random|le= ne peut connaître =sacredThing=",
       "on n’échange pas =sacredThing= contre quantité =valuedOre|de=",
-      "plantez des graines dans =arableLand= et récoltez =sacredThing=",
+      "semez des graines dans =arableLand= et récoltez =sacredThing=",
       "=spice:personNouns.!random|le= =spice:adjectives.!random= connaît =spice:commonPhrases.sanctity.!random|le= =sacredThing|de=",
       "=spice:personNouns.!random|le= =spice:adjectives.!random= connaît =spice:commonPhrases.profanity.!random|le= =profaneThing|de=",
       "=activity= mène =profaneThing|au=",
@@ -4034,7 +4034,7 @@
     ],
     "textFilters": {
       "angry=": [
-        "Non !",
+        "NON !",
         "ARGH !"
       ],
       "corvid=": [
@@ -4142,7 +4142,7 @@
       ],
       "blessing=": [
         "bénédiction",
-        "cadeau",
+        "don",
         "joie",
         "victoire",
         "extase",
@@ -5637,7 +5637,7 @@
             ],
             "adj1=": [
               "à la gaufrette",
-              "au vinewafer",
+              "à la galette de vigne",
               "à la vigne d’eau",
               "à l’eau"
             ],
@@ -5648,13 +5648,13 @@
             ],
             "nounPlural=": [
               "gaufrettes",
-              "vinewafers",
+              "galettes de vigne",
               "eau douce",
               "matsa"
             ],
             "noun=": [
               "gaufrette",
-              "vinewafer",
+              "galette de vigne",
               "eau",
               "matsa"
             ]
@@ -8816,7 +8816,7 @@
             "residential": {
               "titles=": [
                 "maison",
-                "logement"
+                "demeure"
               ],
               "thingsTheyDid=": [
                 "les Dévoreurs demeuraient et rêvaient"

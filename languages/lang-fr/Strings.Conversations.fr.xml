@@ -3070,10 +3070,10 @@ Pouvez-vous me parler de votre village, Joppa ?
 Je suis en quête de travail.
   </string>
   <string Context="Conversation Mehmet.Name" ID="Mehmet, the tongue says. Live and drink, =name=.">
-Ma langue dit Mehmet. Que l’eau vous garde, =name=.
+Mehmet, dit la langue. Que l’eau vous garde, =name=.
   </string>
   <string Context="Conversation Mehmet.Village.Text" ID="Watervine farm in the lap of the marsh. You've sucked the moisture out a vinewafer, yea? We tend the plant here.">
-Une ferme de vigne d’eau au creux du marais. Vous avez déjà aspiré l’eau d’un vinewafer, pas vrai ? La plante, c’est ici qu’on la soigne.
+Une ferme de vigne d’eau au creux du marais. Vous avez déjà aspiré l’eau d’une galette de vigne, pas vrai ? La plante, c’est ici qu’on la soigne.
   </string>
   <string Context="Conversation Mehmet.VillageMore.Text" ID="Wind off the Great Desert cools a touch and gives up moisture. Just enough. A tongue can taste a hundred kinds of wind, y'know?&#10;&#10;Anywhile, that's where my wandering mind goes. More's about Joppa I say speak to our Elderfriend. Irudad. Up northwise the path.">
 Le vent du Grand Désert fraîchit un brin et lâche son humidité. Juste ce qu’il faut. Une langue peut goûter cent sortes de vent, vous savez ?
@@ -3081,7 +3081,7 @@ Le vent du Grand Désert fraîchit un brin et lâche son humidité. Juste ce qu�
 Enfin, c’est là que mon esprit vagabonde. Pour en savoir plus sur Joppa, moi je dis, parlez à notre ami l’Ancien. Irudad. Au nord, en remontant le chemin.
   </string>
   <string Context="Conversation Mehmet.Work.Text" ID="Aye? I have it, then.&#10;&#10;Somethin' is eating our watervine, 'round Beetle Moon. Q-ruun says he saw a creature, spider-like, slinking in the brine. But no cave spider would dare get so near Warden's stomps.&#10;&#10;I tasted a bit of red fleck in the pool. Shale, like we find in the soil by Red Rock...">
-Ma foi ? J’en ai, alors.
+Ma foi, j’en ai pour vous, dans ce cas.
 
 Y a quelque chose qui mange notre vigne d’eau, vers la lune des scarabées. Q-ruun dit avoir vu une créature, comme une araignée, qui se coulait dans la saumure. Mais pas une araignée de grotte n’oserait s’approcher autant des bottes de la Gardienne.
 
@@ -15108,7 +15108,7 @@ Je dois porter le carillon de Tau à la Racine pivotante, pour qu’elle puisse 
   </string>
   <string Context="Conversation Dreamer.Silent.Text" ID="{{emote|*The moment stretches on into a steep asymptote, the peaks and valleys of possible outcomes speeding by in an imaginary blur. You imagine the sound of a tiny metal thread brushing across the bottom of a dusty valley, amplified a thousand times.*}}">{{emote|*L’instant s’étire en une asymptote abrupte, et les pics et les vallées des issues possibles défilent dans un flou imaginaire. Vous imaginez le son d’un minuscule fil de métal qui frôle le fond d’une vallée poussiéreuse, amplifié mille fois.*}}</string>
   <string Context="Conversation Dreamer.Name.Text" ID="{{emote|*the entity chimes, and you witness water lapping at the long edge of a pebble beach. Slowly, the tide brushes clean the surface of each rock, etching time's passage onto millions of tiny canvases. Somewhere, something dies.*}}">{{emote|*L’entité carillonne, et vous voyez l’eau lécher la longue lisière d’une plage de galets. Lentement, la marée nettoie la surface de chaque pierre et grave le passage du temps sur des millions de toiles minuscules. Quelque part, quelque chose meurt.*}}</string>
-  <string Context="Conversation Dreamer.Gyredream.Text" ID="{{emote|*Your entire self buzzes at the sound of _'s chime, a shock from the center and radiating outward. Sensation bubbles up to the surface, a tightening of the self. It is as if cresting a great hill atop a cathedra or an oncoming witchwood overdose; the void yawns under you. Something terrible is born.*}}">{{emote|*Tout votre être bourdonne au son du carillon de _, un choc parti du centre et qui rayonne au-dehors. La sensation monte en bulles à la surface, le moi se resserre. C’est comme franchir la crête d’une haute colline sur une cathédra, ou sentir venir une surdose de bois de sorcière ; le vide bâille sous vous. Quelque chose de terrible est né.*}}</string>
+  <string Context="Conversation Dreamer.Gyredream.Text" ID="{{emote|*Your entire self buzzes at the sound of _'s chime, a shock from the center and radiating outward. Sensation bubbles up to the surface, a tightening of the self. It is as if cresting a great hill atop a cathedra or an oncoming witchwood overdose; the void yawns under you. Something terrible is born.*}}">{{emote|*Tout votre être bourdonne au son du carillon de _, un choc parti du centre et qui rayonne au-dehors. La sensation monte en bulles à la surface, le moi se resserre. C’est comme franchir la crête d’une haute colline sur une cathèdre, ou sentir venir une surdose de bois de sorcière ; le vide bâille sous vous. Quelque chose de terrible est né.*}}</string>
   <string Context="Conversation Dreamer.Gyredream.MeaningChoice.Text" ID="I don't understand. What could it mean?">
 Je ne comprends pas. Qu’est-ce que cela pourrait vouloir dire ?
   </string>

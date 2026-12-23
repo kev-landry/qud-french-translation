@@ -8,158 +8,158 @@
   </object>
   <object Name="BaseAnimal" Load="Merge">
     <xtagTextFragments Skin="peau" PoeticFeatures="dents luisantes,peau hispide,sabots sphériques" YounglingNoise="*hiiin*" Activity="flâner çà et là,grappiller de quoi manger,faire la sieste sous le haut soleil de sel" VillageActivity="dormir dans nos maisons,manger notre nourriture" GuestActivity="rompre le pain" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc" SacredThing="l’acte de procréation,l’ombre qui garde du soleil de sel,la sieste,l’abondance de nourriture" ArableLand="les pâturages" ValuedOre="ombre et pitance"/>
-    <tag Name="SimpleConversation" Value="{{emote|*soft growling*}}"/>
+    <tag Name="SimpleConversation" Value="{{emote|*doux grognement*}}"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:grogner= doucement."/>
   </object>
   <object Name="BaseAntelope" Load="Merge">
-    <tag Name="SimpleConversation" Value="{{emote|*idly grazes*}}"/>
+    <tag Name="SimpleConversation" Value="{{emote|*broute distraitement*}}"/>
   </object>
   <object Name="BaseBat" Load="Merge">
-    <tag Name="SimpleConversation" Value="{{emote|*idly flaps wings*}}"/>
+    <tag Name="SimpleConversation" Value="{{emote|*bat distraitement des ailes*}}"/>
   </object>
   <object Name="BaseBear" Load="Merge">
     <part Name="Render" DisplayName="ours de base"/>
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Ruminatif, sage, sensé, sans pitié, grand, animé"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Méditatif,Sage,Sensé,Peu somnolent,Grand,Fougueux"/>
     <tag Name="HeroNameTitleMayorSyn" Value="ours-esprit,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Ours-esprit,Maire,Ancien"/>
     <xtagTextFragments Skin="fourrure" PoeticFeatures="vastes épaules,truffe grasse,yeux sans âge" YounglingNoise="*grrr*" Activity="rugir après les poissons-lueurs" VillageActivity="hiberner près de notre âtre" SacredThing="le miel"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseBird" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Il est sage, érudit, grand, coloré, charmant, fort, sensé, intelligent, bruyant, plein de gorge, sonore."/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Érudit,Grand,Coloré,Bavard,Tonitruant,Sensé,Perspicace,Bruyant,À plein gosier,Sonore"/>
     <tag Name="HeroNameTitleMayorSyn" Value="porte-parole,orateur,chantre,sage,maire,oiseau ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Porte-parole,Orateur,Chantre,Sage,Maire,Oiseau ancien"/>
     <xtagTextFragments Skin="plumes" PoeticFeatures="bec sagittal,ailes de chérubin,port fier" YounglingNoise="*cui*" Activity="pépier entre congénères,chanter des chants d’oiseau,nicher,lézarder au soleil" VillageActivity="pépier à notre intention,lézarder au soleil,lancer à plein gosier des chants d’oiseau" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour cacher cela dans mon nid,pour pépier devant" SacredThing="l’art de la parole et du chant,le babil,le don de l’envol,les vers,l’air semé de sel" ArableLand="les hautes branches" ValuedOre="babioles de chrome,babioles brillantes"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:chirp=."/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:pépier=."/>
   </object>
   <object Name="BaseCat" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Le Sphinx, le Sphingeux, le Sphinx-like, le Astucieux, le Gracieux, le Léger, le Sage, le Sophiste"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Lustré,Sphinx,Pareil au sphinx,Rusé,Gracieux,Souple,Sage,Savant,Sophique"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sphinx,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sphinx,Maire,Ancien"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:meow=."/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:miauler=."/>
     <xtagTextFragments Skin="fourrure" PoeticFeatures="oreilles triangulaires,moustaches nacrées,yeux sans âge" YounglingNoise="*miaou*,*prrrup*" Activity="dormir et chasser les oiseaux tout le jour" VillageActivity="dormir dans nos maisons" SacredThing="le silence qui juge"/>
   </object>
   <object Name="BaseClam" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Invitant, tentant, ouvert, très ouvert, accueillant, séduisant"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Engageant,Tentant,Ouvert,Grand ouvert,Hospitalier,Séduisant"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dieu-palourde,maire-palourde,palourde ancienne"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dieu-palourde,Maire-palourde,Palourde ancienne"/>
     <xtagTextFragments Skin="coquille" PoeticFeatures="perles éblouissantes,beauté géométrique,port sans âge" YounglingNoise="*shloop*" Activity="bâiller d’un air engageant" VillageActivity="bâiller d’un air engageant" SacredThing="les dimensions de poche,la sûreté d’un lieu clos"/>
     <stag Name="HardMaterial" Value="coquille"/>
-    <tag Name="SimpleConversation" Value="{{emote|*sitting open invitingly*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:shloop=."/>
+    <tag Name="SimpleConversation" Value="{{emote|*bâille d’un air engageant*}}"/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:faire= « shloop »."/>
   </object>
   <object Name="BaseCrab" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Le sage, le grand, le sage, le judicieux, le géant, le dense, le gros, le plus gros, le plus gros."/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Grand,Savant,Judicieux,Géant,Dense,Épais,À la carapace ornée"/>
     <tag Name="HeroNameTitleMayorSyn" Value="roi,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Roi,Maire,Ancien"/>
     <xtagTextFragments Skin="chitine" PoeticFeatures="corniche de carapace sans âge,pinces titanesques,yeux sur échasses" YounglingNoise="*clic*,*croa*" Activity="trottiner sans but" VillageActivity="renforcer les murs de nos maisons" SacredThing="l’art de pincer"/>
     <stag Name="HardMaterial" Value="chitine"/>
-    <tag Name="SimpleConversation" Value="{{emote|*raucous croaking*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:croak=."/>
+    <tag Name="SimpleConversation" Value="{{emote|*croassements rauques*}}"/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:croasser=."/>
   </object>
   <object Name="BaseDog" Load="Merge">
-    <tag Name="PetResponse" Value="=subject.T= =verb:bark=."/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:aboyer=."/>
   </object>
   <object Name="BaseFish" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage, vieux, grand, géant, orné, flotté, très fin"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Vieux,Grand,Géant,Aux nageoires ornées,Véloce,Aux maintes nageoires"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dieu-poisson,maire-poisson,poisson ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dieu-poisson,Maire-poisson,Poisson ancien"/>
     <xtagTextFragments Skin="écailles" PoeticFeatures="nageoires galbées,iridescence,mince dimensionnalité" YounglingNoise="*blub*" Activity="nager en rond,grignoter des algues,pondre des œufs,nicher dans l’herbe de saumure" VillageActivity="nicher dans notre herbe de saumure,pondre des œufs" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour cacher cela dans l’eau" SacredThing="la nécessité de l’eau,l’eau,l’enfouissement,la nageoire" ArableLand="les mares d’eau,les rivières,les lacs" ValuedOre="trésors engloutis"/>
     <stag Name="HardMaterial" Value="écaille"/>
     <tag Name="SimpleConversation" Value="{{emote|*vous regarde sans ciller*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:gurgle=."/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:glouglouter=."/>
   </object>
   <object Name="BaseInsect" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Le sage, le grand, le vibrant, le mousson, le limber, le géant, le nymphosé"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Grand,Vibrant,Bigarré,Agile,Géant,Nymphosé"/>
     <tag Name="HeroNameTitleMayorSyn" Value="reine,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Reine,Maire,Ancien"/>
     <xtagTextFragments Skin="chitine" PoeticFeatures="ailes diaphanes,stigmates aériens,yeux photofractals" YounglingNoise="*bzzz*" Activity="bourdonner pour la ruche,fouir la terre,fouiller le fumier" VillageActivity="nicher méticuleusement,proliférer en nuées,pondre des œufs et cliqueter" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour nicher plus efficacement,pour ma ruche" SacredThing="la stridulation au clair de la lune des scarabées,la xénophagie,les hexapodes,les larves,la chitine,la protection d’un exosquelette" ArableLand="les aires de nidification,les aires d’essaimage" ValuedOre="pollen"/>
     <stag Name="HardMaterial" Value="chitine"/>
-    <tag Name="SimpleConversation" Value="{{emote|*Clickant fort*}}~{{emote|♪ Un bourdonnement doux ♪}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:buzz=."/>
+    <tag Name="SimpleConversation" Value="{{emote|*cliquètements secs*}}~{{emote|*doux bourdonnement*}}"/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:bourdonner=."/>
   </object>
   <object Name="BaseOoze" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Il est sage, grand, sage, judicieux, géant, sophique, érudit, cube, régulier, sphérique, platonique, symétrique, triangulaire."/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Grand,Savant,Judicieux,Géant,Sophique,Érudit,Cubique,Régulier,Sphérique,Platonique,Symétrique,Triangulaire"/>
     <tag Name="HeroNameTitleMayorSyn" Value="philosophe,maire,ancien,théoricien,sophiste"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Philosophe,Maire,Ancien,Théoricien,Sophiste"/>
     <xtagTextFragments Skin="membrane" PoeticFeatures="géométrie sans défaut,translucidité,clapotis paisible" YounglingNoise="*flotch*,*pschitt*" Activity="résorber la matière,onduler,fondre et figer" VillageActivity="trembloter en cadence,onduler,fondre et figer" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,à des fins de résorption,afin de pouvoir engloutir cela,pour absorber cela" SacredThing="les solides de Platon,le suintement,la gélatine,la dynamique des fluides,la membrane" ArableLand="les mares de liquide,la matière libre,la gélatine" ValuedOre="matière,vie"/>
     <stag Name="HardMaterial" Value="membrane"/>
-    <tag Name="SimpleConversation" Value="{{emote|*exude fort*}}~{{emote|* Le saut doux *}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:spurt=."/>
+    <tag Name="SimpleConversation" Value="{{emote|*suinte bruyamment*}}~{{emote|*doux jaillissement*}}"/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:gicler=."/>
   </object>
   <object Name="BaseReptile" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage, sage, judicieux, prudent, intelligent, chaud, solarié, encore"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Judicieux,Méfiant,Perspicace,Chaud,Baigné de soleil,Immobile"/>
     <tag Name="HeroNameTitleMayorSyn" Value="démon,wyrm,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Démon,Wyrm,Maire,Ancien"/>
     <xtagTextFragments Skin="écailles" PoeticFeatures="immobilité de pierre,iridescence,yeux mi-clos" YounglingNoise="*ssss*" Activity="lézarder au soleil,paresser sur les rochers chauds,siffler sous la lune des scarabées,gober des insectes" VillageActivity="lézarder au soleil,paresser sur les rochers chauds,siffler sous la lune des scarabées" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour m’asseoir dessus et me tenir au chaud,pour siffler devant" SacredThing="les rochers chauds,le soleil de sel,les larves d’insectes,la chaleur,les terriers" ArableLand="les rochers chauds" ValuedOre="larves d’insectes,rochers chauds"/>
     <stag Name="HardMaterial" Value="écaille"/>
     <tag Name="SimpleConversation" Value="{{w|*léger sifflement*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:hiss=."/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:siffler=."/>
   </object>
   <object Name="BaseFrog" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage, sage, judicieux, prudent, intelligent, chaud, solarié, encore"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Judicieux,Méfiant,Perspicace,Chaud,Baigné de soleil,Immobile"/>
     <tag Name="HeroNameTitleMayorSyn" Value="démon,grenouille,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Démon,Grenouille,Maire,Ancien"/>
     <xtagTextFragments Skin="peau" PoeticFeatures="immobilité de pierre,iridescence,yeux mi-clos" YounglingNoise="*bthp*" Activity="lézarder au soleil,paresser sur les rochers chauds,coasser sous la lune des scarabées,gober des insectes" VillageActivity="lézarder au soleil,paresser sur les rochers chauds,coasser sous la lune des scarabées" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour m’asseoir dessus et me tenir au chaud,pour coasser devant" SacredThing="les rochers chauds,le soleil de sel,les larves d’insectes,la chaleur,les étangs" ArableLand="les rochers chauds" ValuedOre="larves d’insectes,rochers chauds"/>
     <stag Name="HardMaterial" Value="os"/>
-    <tag Name="SimpleConversation" Value="{{emote|*ribbits*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:croak=."/>
+    <tag Name="SimpleConversation" Value="{{emote|*coasse*}}"/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:coasser=."/>
   </object>
   <object Name="BaseSpider" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Le sage, l’intelligent, le prudent, l’érudite, le grand, le géant, le fort"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Perspicace,Méfiant,Érudit,Grand,Géant,Aux pattes nombreuses"/>
     <tag Name="HeroNameTitleMayorSyn" Value="tisserand,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Tisserand,Maire,Ancien"/>
     <xtagTextFragments Skin="chitine" PoeticFeatures="octuor de gambettes,cent lentilles,port sans âge" YounglingNoise="*clic*" Activity="attendre les insectes errants" VillageActivity="tisser des toiles dans nos maisons" SacredThing="la théorie des graphes"/>
     <stag Name="HardMaterial" Value="chitine"/>
-    <tag Name="SimpleConversation" Value="{{emote|*idly weaving*}}"/>
+    <tag Name="SimpleConversation" Value="{{emote|*tisse distraitement*}}"/>
   </object>
   <object Name="BaseStar" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Le sage, le sage, le sage, l’érudite, le grand, le géant, le long, le fort, le gros"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Méfiant,Érudit,Grand,Géant,Long,Corpulent,Épais"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dieu-étoile,maire-étoile,étoile ancienne"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dieu-étoile,Maire-étoile,Étoile ancienne"/>
     <xtagTextFragments Skin="branchies" PoeticFeatures="ondulation,simplicité géométrique,port sans âge" YounglingNoise="*xxxff*" Activity="parcourir la courbure" VillageActivity="ramper çà et là,être insondable" SacredThing="l’altérité,les pentalogies,les quinconces"/>
     <stag Name="HardMaterial" Value="épines"/>
-    <tag Name="SimpleConversation" Value="{{emote|*inscrutably being*}}"/>
+    <tag Name="SimpleConversation" Value="{{emote|*existe, insondable*}}"/>
     <tag Name="PetResponse" Value="{{emote|*xxxff*}}"/>
   </object>
   <object Name="BaseTortoise" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage, sage, prudent, érudit, grand, géant, orné, lent, semblable à la pierre"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Méfiant,Érudit,Grand,Géant,À la carapace ornée,Lent,Pareil à la pierre"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sage,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sage,Maire,Ancien"/>
     <xtagTextFragments Skin="kératine" PoeticFeatures="immobilité de pierre,port sans âge,yeux mi-clos" YounglingNoise="*croa*" Activity="cheminer pesamment,vivre dans une coquille,faire la sieste à l’ombre" VillageActivity="dormir au fond d’une coquille" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour cacher cela dans ma coquille" SacredThing="le sanctuaire d’un lieu creux,la carapace,les légumes,la tranquillité,le foyer" ArableLand="les prés tranquilles,les recoins ombreux" ValuedOre="paix et tranquillité"/>
     <stag Name="HardMaterial" Value="carapace"/>
-    <tag Name="SimpleConversation" Value="{{emote|*éternue et renifle*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:croak=."/>
+    <tag Name="SimpleConversation" Value="{{emote|*renifle et éternue*}}"/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:croasser=."/>
   </object>
   <object Name="BaseUrchin" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Le sage, le sage, le sage, l’érudite, le grand, le géant, le grand, le grand, le grand"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Méfiant,Érudit,Grand,Géant,Large,Bulbeux"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dieu-oursin,maire-oursin,oursin ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dieu-oursin,Maire-oursin,Oursin ancien"/>
     <xtagTextFragments Skin="anneaux" PoeticFeatures="ondulation,simplicité géométrique,port sans âge" YounglingNoise="*vloup*" Activity="onduler avec sérénité" VillageActivity="baigner dans nos ragoûts,onduler près de nos ragoûts" SacredThing="le fait de n’avoir ni bras ni jambes ni tête"/>
     <stag Name="HardMaterial" Value="épines"/>
     <tag Name="SimpleConversation" Value="{{w|*ondule nonchalamment*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:undulate=."/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:onduler=."/>
   </object>
   <object Name="BaseWorm" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Le sage, le sage, le sage, l’érudite, le grand, le géant, le long, le fort, le gros"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Méfiant,Érudit,Grand,Géant,Long,Corpulent,Épais"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dieu-ver,maire-ver,ver ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dieu-ver,Maire-ver,Ver ancien"/>
     <xtagTextFragments Skin="anneaux" PoeticFeatures="ondulation,simplicité géométrique,port sans âge" YounglingNoise="*frrrt*" Activity="percer des tunnels dans la terre" VillageActivity="baigner dans nos ragoûts,faire de nos ragoûts des ragoûts de vers" SacredThing="le fait de n’avoir ni bras ni jambes"/>
     <stag Name="HardMaterial" Value="cocon"/>
-    <tag Name="SimpleConversation" Value="{{emote|*idly undulating*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:slither=."/>
+    <tag Name="SimpleConversation" Value="{{emote|*ondule nonchalamment*}}"/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:ramper=."/>
   </object>
   <object Name="Robot" Load="Merge">
-    <tag Name="PetResponse" Value="=subject.T= =verb:biper= et =verb:tapoter=."/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:biper= et =verb:faire= « boop »."/>
     <stag Name="HardMaterial" Value="carter"/>
   </object>
   <object Name="BaseRobot" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Infaillible, mis à jour, Infaillible, oracle, homme-comme, femme-comme, sans perte, invariable, certain"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Infaillible,Mis à jour,Sans rouille,Oraculaire,À forme d’homme,À forme de femme,Sans perte,Invariant,Certain"/>
     <tag Name="HeroNameTitleMayorSyn" Value="voyant,administrateur,oracle,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Voyant,Administrateur,Oracle,Maire,Ancien"/>
     <xtagTextFragments Skin="châssis" PoeticFeatures="éclat de chrome,diodes clignotantes,bouches d’aération" YounglingNoise="*bip*,*boop*" Activity="recomposer du sens à partir de siècles de bits inversés" VillageActivity="émettre une impulsion monotone" SacredThing="la vie des machines"/>
     <stag Name="HardMaterial" Value="carter"/>
-    <tag Name="SimpleConversation" Value="{{emote|♪ Boop de la musique ♪}}~{{emote|* Boop bip *}}~{{emote|♪ Boop boop boop ♪}}~{{emote|♪ Boop, boop, boop ♪}}"/>
+    <tag Name="SimpleConversation" Value="{{emote|*bip boop*}}~{{emote|*boop bip*}}~{{emote|*bip boop bip*}}~{{emote|*boop bip boop*}}"/>
   </object>
   <object Name="BaseMiner" Load="Merge">
     <part Name="Render" DisplayName="poseur de mines"/>
@@ -176,12 +176,12 @@
     <tag Name="SimpleConversation" Value="Lune et Soleil. Sagesse et volonté.~Que la terre donne pour nous cette saison.~Paix, =player.formalAddressTerm|le=."/>
   </object>
   <object Name="BaseApe" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Ruminatif, sage, sensé, rusé, grand, animé, judicieux"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Méditatif,Sage,Sensé,Perspicace,Grand,Fougueux,Judicieux"/>
     <tag Name="HeroNameTitleMayorSyn" Value="roi,reine,maire,ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Roi,Reine,Maire,Ancien"/>
     <xtagTextFragments Skin="fourrure" PoeticFeatures="vastes épaules,visage doux,yeux songeurs" YounglingNoise="*hou-hou*" Activity="battre les choses à mort" VillageActivity="garder une pose méditative" SacredThing="les baies et brindilles"/>
-    <tag Name="SimpleConversation" Value="{{emote|*pounds chest*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:gibber=."/>
+    <tag Name="SimpleConversation" Value="{{emote|*se frappe la poitrine*}}"/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:baragouiner=."/>
   </object>
   <object Name="BaseBaboon" Load="Merge">
     <part Name="Render" DisplayName="babouin"/>
@@ -207,7 +207,7 @@
   <object Name="Mopango Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de mopango"/>
     <part Name="Description" Short="Des écailles éraflées gisent en un tas enroulé sur lui-même."/>
-    <part Name="Food" Message="La viande est légèrement gambergeante."/>
+    <part Name="Food" Message="La viande a un léger goût de gibier."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseSwine" Load="Merge">
@@ -218,7 +218,7 @@
     <part Name="Description" Short="Une maille huilée et brossée pend en travers de =pronouns.possessive:m= échine tordue et de la mâchoire qui saille. =pronouns.Possessive:f= lignée enchevêtrée a sucé jusqu’à la couleur de =pronouns.possessive:pl= iris, et =pronouns.possessive:pl= lèvres roses et humides accrochent la lumière et la renvoient par-dessus un rictus tranchant."/>
   </object>
   <object Name="BasePlant" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage, erudite, sensible, sophique, feuilletée, verdoyante, fleurie, vieille, mûre"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Érudit,Sensé,Sophique,Feuillu,Verdoyant,Fleuri,Vieux,Mûr"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sultan,monarque,maire-plante,plante ancienne"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sultan,Monarque,Maire-plante,Plante ancienne"/>
     <xtagTextFragments Skin="cuticule" PoeticFeatures="pieds tressés,douce immobilité,port verdoyant" YounglingNoise="*frou-frou*" Activity="baigner dans le soleil,ondoyer au vent,enfoncer des racines dans le sol,servir de chemin aux insectes rampants" VillageActivity="baigner dans le soleil,enfoncer des racines dans le sol,ondoyer au vent" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour enterrer cela dans le sol,pour impressionner les autres plantes" SacredThing="le dioxyde de carbone,le soleil,l’eau,l’enracinement,l’eau bue à même le sol,chaque nuance de vert" ArableLand="la pleine lumière du soleil" ValuedOre="eau,dioxyde de carbone,lumière du soleil"/>
@@ -251,20 +251,20 @@
     <xtagTextFragments Skin="cuticule" PoeticFeatures="énormité,port verdoyant,douce immobilité"/>
   </object>
   <object Name="BaseFungus" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="&quot;Sage, savant, érudit, sensé, sophiste, frilli, pâle, fertile, vieux, sporide&quot;"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Érudit,Sensé,Sophique,À collerette,Blême,Fécond,Vieux,Sporulé"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sultan,monarque,maire-champignon,champignon ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sultan,Monarque,Maire-champignon,Champignon ancien"/>
     <xtagTextFragments Skin="stipe" PoeticFeatures="lamelles sifflantes,turgescence,faim de choses mortes" YounglingNoise="*flotch*" Activity="paresser à l’ombre" VillageActivity="paresser à l’ombre" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc" SacredThing="la biomasse nécrotique" ArableLand="les cadavres mûrs" ValuedOre="matière organique"/>
     <stag Name="HardMaterial" Value="chair"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:squish=."/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:faire= « flotch »."/>
   </object>
   <object Name="MutatedFungus" Load="Merge">
-    <tag Name="HeroNameTitleWiseDescriptor" Value="&quot;Sage, savant, érudit, sensé, sophiste, frilli, pâle, fertile, vieux, sporide&quot;"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sage,Savant,Érudit,Sensé,Sophique,À collerette,Blême,Fécond,Vieux,Sporulé"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sultan,monarque,maire-champignon,champignon ancien"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sultan,Monarque,Maire-champignon,Champignon ancien"/>
     <xtagTextFragments PoeticFeatures="lamelles sifflantes,turgescence,faim de choses mortes" YounglingNoise="*flotch*" Activity="paresser à l’ombre" VillageActivity="paresser à l’ombre" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc" SacredThing="la biomasse nécrotique" ArableLand="les cadavres mûrs" ValuedOre="matière organique"/>
     <stag Name="HardMaterial" Value="chair"/>
-    <tag Name="PetResponse" Value="=subject.T= =verb:squish=."/>
+    <tag Name="PetResponse" Value="=subject.T= =verb:faire= « flotch »."/>
   </object>
   <object Name="BaseNest" Load="Merge">
     <xtagTextFragments YounglingNoise="*flotch*" Activity="couver des larves" VillageActivity="couver des larves" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc" SacredThing="la nidification" ArableLand="les lieux humides" ValuedOre="humidité"/>
@@ -289,11 +289,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Stud" Load="Merge">
-    <part Name="Render" DisplayName="étalon"/>
+    <part Name="Render" DisplayName="goujon"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Blunt End" Load="Merge">
-    <part Name="Render" DisplayName="extrémité épaisse"/>
+    <part Name="Render" DisplayName="extrémité contondante"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="MetalFist" Load="Merge">
@@ -367,7 +367,7 @@
   </object>
   <object Name="Bear Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre d’ours"/>
-    <part Name="Food" Message="C’était un repas horrible."/>
+    <part Name="Food" Message="Ce fut un repas à donner la chair d’ours."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Pig" Load="Merge">
@@ -392,7 +392,7 @@
   </object>
   <object Name="Cannibal" Load="Merge">
     <part Name="Render" DisplayName="cannibale"/>
-    <part Name="Description" Short="La honte du soleil a laissé =pronouns.possessive:f= peau molle comme pulpe et d’un blanc d’araignée, et =pronouns.possessive:pl= capillaires sont injectés d’un sang deux tons trop sombre."/>
+    <part Name="Description" Short="À fuir le soleil, =pronouns.possessive:f= peau est devenue molle et blanche comme une araignée, et =pronouns.possessive:pl= capillaires charrient un sang deux tons trop sombre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cave Spider" Load="Merge">
@@ -438,7 +438,7 @@
   </object>
   <object Name="Dog" Load="Merge">
     <part Name="Render" DisplayName="chien sauvage"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:être:afterpronoun= une masse grondante de poils emmêlés."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:gronder:afterpronoun=, masse de poils emmêlés."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dog Corpse" Load="Merge">
@@ -458,7 +458,7 @@
   <object Name="Electrofuge Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre d’électrofuge"/>
     <part Name="Description" Short="Des poils de gaze s’écartent à angle droit de ses semblants de pattes chiffonnés."/>
-    <part Name="Food" Message="C’est délicieux."/>
+    <part Name="Food" Message="C’est foudroyant de saveur."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GiantAmoeba" Load="Merge">
@@ -503,8 +503,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Glowcrow_Peck" Load="Merge">
-    <part Name="Render" DisplayName="peau"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="coup de bec"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Glowfish" Load="Merge">
     <part Name="Render" DisplayName="poisson-lueur"/>
@@ -532,7 +532,7 @@
   </object>
   <object Name="Goat Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de chèvre"/>
-    <part Name="Food" Message="C’est cru avec du sang et du jeu."/>
+    <part Name="Food" Message="C’est cru, encore sanglant, avec un goût de gibier."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Horned Chameleon" Load="Merge">
@@ -542,7 +542,7 @@
   </object>
   <object Name="Horned Chameleon Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de caméléon cornu"/>
-    <part Name="Food" Message="Il a un goût lumineux et fruité."/>
+    <part Name="Food" Message="Ça a un goût vif et fruité."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="IrritableTortoise" Load="Merge">
@@ -616,7 +616,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileSpatSeed" Load="Merge">
-    <part Name="Render" DisplayName="semences"/>
+    <part Name="Render" DisplayName="graine"/>
     <part Name="Projectile" PassByVerb="whiz"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -640,7 +640,7 @@
   <object Name="Snapjaw Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de claquemâchoire"/>
     <part Name="Description" Short="Un monticule de fourrure mouillée et de chair en putréfaction donne un peu de relief au sol."/>
-    <part Name="Food" Message="La morsure a éclaté dans tant de fils de nerfs."/>
+    <part Name="Food" Message="La bouchée éclate en une multitude de filaments de tendon."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Snapjaw Scavenger" Load="Merge">
@@ -686,7 +686,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Beetlebum_Mandibles" Load="Merge">
-    <part Name="Render" DisplayName="mandibules grandes"/>
+    <part Name="Render" DisplayName="grandes mandibules"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Bloated Leech" Load="Merge">
@@ -697,7 +697,7 @@
   <object Name="ClockworkBeetle" Load="Merge">
     <part Name="Render" DisplayName="scarabée mécanique"/>
     <part Name="Description" Short="Des élytres noirs et luisants voltigent sur le dos d’une bestiole grosse comme une chèvre."/>
-    <builder Name="Roboticized" NamePrefix="" DescriptionPostfix="Il y a un tic aigu et persistant qui émane vers l’extérieur."/>
+    <builder Name="Roboticized" NamePrefix="" DescriptionPostfix="Un tic-tac sec et incessant s’en échappe."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Issachari Raider" Load="Merge">
@@ -772,7 +772,7 @@
   <object Name="Projectile_GlowmothGaze" Load="Merge">
     <part Name="Render" DisplayName="{{G|éclair de néon}}"/>
     <part Name="Projectile" PassByVerb="flicker"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Glowmoth Corpse" Load="Merge">
@@ -796,7 +796,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Knollworm_Beak" Load="Merge">
-    <part Name="Render" DisplayName="bec de démolition"/>
+    <part Name="Render" DisplayName="bec broyeur de crabes"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Knollworm Corpse" Load="Merge">
@@ -848,8 +848,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Salthopper_Mandibles" Load="Merge">
-    <part Name="Render" DisplayName="{{G|déchirement des mandibules}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="{{G|mandibules lacérantes}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Salthopper Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de sauterelle des sels"/>
@@ -861,8 +861,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SeedsproutWorm_Crush" Load="Merge">
-    <part Name="Render" DisplayName="bandes de broyage"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="anneaux broyeurs"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Seedsprout Worm Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de ver germinatif"/>
@@ -883,16 +883,16 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrapbot_Scrapsaw" Load="Merge">
-    <part Name="Render" DisplayName="{{c|scie de ferraille}}"/>
+    <part Name="Render" DisplayName="{{c|scie à ferraille}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Scrapbot Mechanimist" Load="Merge">
-    <part Name="Render" DisplayName="robot {{c|de ferraille}} reprogrammé"/>
+    <part Name="Render" DisplayName="pelleteur {{c|de ferraille}} reprogrammé"/>
     <part Name="RulesDescription" Text="{{y|Reprogrammé par}} les mécanimistes"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrapbot_Junkshovel" Load="Merge">
-    <part Name="Render" DisplayName="{{c|pelle de ferraille}}"/>
+    <part Name="Render" DisplayName="{{c|pelle à ferraille}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Slugsnout" Load="Merge">
@@ -901,8 +901,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Slugsnout Snout" Load="Merge">
-    <part Name="Render" DisplayName="museau de museau-limace"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="balle de museau-limace"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Projectile_Slugsnout_Slug" Load="Merge">
     <part Name="Render" DisplayName="balle"/>
@@ -910,7 +910,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Slugsnout Tusks" Load="Merge">
-    <part Name="Render" DisplayName="dents"/>
+    <part Name="Render" DisplayName="défenses"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Waydroid" Load="Merge">
@@ -919,8 +919,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Waydroid_Shockrod" Load="Merge">
-    <part Name="Render" DisplayName="roue de choc"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="bâton électrique"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Sprouting Orb" Load="Merge">
     <part Name="Render" DisplayName="orbe germinant"/>
@@ -929,7 +929,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TemplarSquireBase" Load="Merge">
-    <part Name="Render" DisplayName="écuyer du temple"/>
+    <part Name="Render" DisplayName="écuyer templier"/>
     <part Name="Description" Short="De la peau humide scintille derrière =pronouns.possessive:pl= oreilles. =pronouns.Possessive:m= échine se cambre en prévision de la courbure que le sang lui destine, et =pronouns.subjective= =verb:avancer:afterpronoun= =pronouns.possessive:m= menton à l’imitation de =pronouns.possessive:pl= aînés. La graisse d’épée tache =pronouns.possessive:pl= mains."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -949,7 +949,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Trash Monk" Load="Merge">
-    <part Name="Render" DisplayName="moine de la décharge"/>
+    <part Name="Render" DisplayName="moine des déchets"/>
     <part Name="Description" Short="Des ordures écaillées de rouille, prélevées sur une coupe transversale des éons, composent =pronouns.possessive:m= habit, moulé sur =pronouns.possessive:m= corps par toute une vie d’usure."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -959,7 +959,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Earthworm_Beak" Load="Merge">
-    <part Name="Render" DisplayName="bec grondant"/>
+    <part Name="Render" DisplayName="bec grinçant"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Earthworm Corpse" Load="Merge">
@@ -1042,7 +1042,7 @@
     <part Name="Description" Short="Un nœud d’œufs gainé de résine tressaute sur place. Des yeux croisés épient au travers de la membrane."/>
   </object>
   <object Name="Burrowing Girshling" Load="Merge">
-    <part Name="Render" DisplayName="girshlin déterré"/>
+    <part Name="Render" DisplayName="girshlin fouisseur"/>
     <part Name="Description" Short="La salive d’orchidée stellaire s’accumule au bout de =pronouns.possessive:pl= crocs fouisseurs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise de quelque extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1075,7 +1075,7 @@
   <object Name="Rank Fangs" Load="Merge">
     <part Name="Render" DisplayName="crocs {{g|fétides}}"/>
     <part Name="Description" Short="Une paire de poinçons calcifiés, affûtés par la lignée pour percer le mille-feuille de la peau. Une pellicule de boue de mort bouillonnante les rend glissants."/>
-    <part Name="RulesDescription" Text="5% de chance d’empoisonnement sur le coup&#10;5% de chance de maladie sur le coup&#10;5% de chance de rouille sur le coup"/>
+    <part Name="RulesDescription" Text="5% de chances d’empoisonner à l’impact&#10;5% de chances de transmettre une maladie à l’impact&#10;5% de chances de faire rouiller à l’impact"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Incandescent Fangs" Load="Merge">
@@ -1086,7 +1086,7 @@
   <object Name="Zigzag Fangs" Load="Merge">
     <part Name="Render" DisplayName="crocs en {{b|zigzag}}"/>
     <part Name="Description" Short="Une paire de poinçons calcifiés, affûtés par la lignée pour percer le mille-feuille de la peau. Une pellicule de gaz de rêve condensé les rend glissants."/>
-    <part Name="RulesDescription" Text="15% de chance de confusion sur la frappe"/>
+    <part Name="RulesDescription" Text="15% de chances de plonger dans la confusion à l’impact"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseHindren" Load="Merge">
@@ -1185,11 +1185,11 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Girshfly_Energy" Load="Merge">
-    <part Name="Render" DisplayName="éclairage jaunâtre"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="lueur jaunâtre"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Projectile_Girshfly_Energy" Load="Merge">
-    <part Name="Render" DisplayName="rayon de lumière {{W|jaune}}"/>
+    <part Name="Render" DisplayName="rayon de lumière {{W|jaunâtre}}"/>
     <part Name="Projectile" PassByVerb="hum"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1245,12 +1245,12 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chitinous Puma Claw" Load="Merge">
-    <part Name="Render" DisplayName="griffe chitineuse"/>
+    <part Name="Render" DisplayName="griffe cuirassée"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chitinous Puma Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de puma chitineux"/>
-    <part Name="Food" Message="La viande est dure et croustillante avec un plat à broches."/>
+    <part Name="Food" Message="La viande est dure et croque sous les éclats de carapace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dawnglider" Load="Merge">
@@ -1280,7 +1280,7 @@
   <object Name="Equimax" Load="Merge">
     <part Name="Render" DisplayName="équimax"/>
     <part Name="Description" Short="=pronouns.Possessive:f= peau au poil brossé s’est resserrée autour de =pronouns.possessive:m= garrot robuste, des flancs et des cuisses. Une riche robe de platine s’étale, lisse, sur un corps tranquille, puis fait éruption aux sabots en touffes sauvages. En travers d’un long chanfrein, des franges de crinière tombent en rideau sur =pronouns.possessive:pl= yeux."/>
-    <tag Name="SimpleConversation" Value="{{emote|*soft nickering*}}"/>
+    <tag Name="SimpleConversation" Value="{{emote|*doux hennissement*}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Equimax_Kick" Load="Merge">
@@ -1302,7 +1302,7 @@
   </object>
   <object Name="Fire ant corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de {{r|fourmi de feu}}"/>
-    <part Name="Description" Short="Son torse est sens dessus dessous et fait germer un bouquet de pattes chiffonnées où le feu couve."/>
+    <part Name="Description" Short="Son torse est sens dessus dessous, et il en jaillit un bouquet de pattes chiffonnées où le feu couve."/>
     <part Name="Food" Message="Ça a le goût du charbon sucré."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1313,17 +1313,17 @@
   </object>
   <object Name="Fire Snout Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de groin de feu"/>
-    <part Name="Food" Message="La viande de porc est rôtie et délicieuse."/>
+    <part Name="Food" Message="La viande de porc s’est rôtie toute seule, et elle est délicieuse."/>
     <part Name="Description" Short="Un monticule de poils brûlés et de chair en putréfaction donne un peu de relief au sol."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Fork-Horned Gnu" Load="Merge">
-    <part Name="Render" DisplayName="gnu à corne fourchue"/>
+    <part Name="Render" DisplayName="gnou à cornes fourchues"/>
     <part Name="Description" Short="Une crinière dévale =pronouns.possessive:pl= larges épaules de bête, en pente, et dépense son poids en mèches auburn. =pronouns.Possessive:pl= bois d’os et de velours fourchent en fractales."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gnu Hoof" Load="Merge">
-    <part Name="Render" DisplayName="pied"/>
+    <part Name="Render" DisplayName="sabot"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gelatinous Wedge" Load="Merge">
@@ -1351,8 +1351,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Girshworm_Crush" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|bandes de broyage}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="{{Y|anneaux broyeurs}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Gyre Wight of Agolgot" Load="Merge">
     <part Name="Render" DisplayName="revenant du Gyre d’Agolgot"/>
@@ -1372,7 +1372,7 @@
   <object Name="Ice frog corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de {{C|grenouille de glace}}"/>
     <part Name="Description" Short="De la peau de grenouille mouillée est plaquée au sol."/>
-    <part Name="Food" Message="La boue froide s’accroche."/>
+    <part Name="Food" Message="Le mucus froid s’accroche."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Infiltrator" Load="Merge">
@@ -1401,7 +1401,7 @@
   </object>
   <object Name="quillipede corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de mille-épines"/>
-    <part Name="Description" Short="Son torse est sens dessus dessous et fait germer un bouquet d’épines et de pattes chiffonnées."/>
+    <part Name="Description" Short="Son torse est sens dessus dessous, et il en jaillit un bouquet d’épines et de pattes chiffonnées."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Rifle Turret Tinker" Load="Merge">
@@ -1414,7 +1414,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Rustacean Crab_Claw" Load="Merge">
-    <part Name="Render" DisplayName="{{r|pince de crabe incrustée en rouille}}"/>
+    <part Name="Render" DisplayName="{{r|pince incrustée de rouille}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Rustacean Corpse" Load="Merge">
@@ -1446,8 +1446,8 @@
   </object>
   <object Name="Spark Tick Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de {{W|tique-étincelle}}"/>
-    <part Name="Description" Short="Son torse est sens dessus dessous et fait germer un bouquet de pattes chiffonnées. Un résidu voltaïque goutte et grésille."/>
-    <part Name="Food" Message="Il crépite et craque."/>
+    <part Name="Description" Short="Son torse est sens dessus dessous, et il en jaillit un bouquet de pattes chiffonnées. Un résidu voltaïque goutte et grésille."/>
+    <part Name="Food" Message="Ça crépite et ça pétille."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Two-Headed Slugsnout" Load="Merge">
@@ -1471,7 +1471,7 @@
   </object>
   <object Name="Voider Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre d’anéantisseur"/>
-    <part Name="Food" Message="Ta bouche commence à faire des bulles."/>
+    <part Name="Food" Message="Votre bouche se met à pétiller."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Yonderbrush" Load="Merge">
@@ -1487,24 +1487,24 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Goatfolk_Horns" Load="Merge">
-    <part Name="Render" DisplayName="cornes bouclées"/>
+    <part Name="Render" DisplayName="cornes enroulées"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Goatfolk Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de barbicorne"/>
     <part Name="Description" Short="Un monticule de poils mouillés et de chair en putréfaction donne un peu de relief au sol. Une unique corne ébréchée s’enroule hors de l’amas comme une pousse de champignon."/>
-    <part Name="Food" Message="C’est cru avec du sang et du jeu."/>
+    <part Name="Food" Message="C’est cru, encore sanglant, avec un goût de gibier."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Flayed Goatfolk Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de barbicorne écorché"/>
-    <part Name="Food" Message="C’est pourri !"/>
+    <part Name="Food" Message="C’est putride !"/>
     <part Name="Description" Short="Une charpente affaissée et cornue de tendons et de muscles pourrit dans un sang noir et putride."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Charred Goatfolk Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de barbicorne calciné"/>
-    <part Name="Food" Message="Putréfié !"/>
+    <part Name="Food" Message="Putride !"/>
     <part Name="Description" Short="La chair a été calcinée en bouillie noire et s’effrite des larges os. Une paire de cornes fumantes pointe au travers."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1581,7 +1581,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Oozing Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{K|pseudopode qui bouge}}"/>
+    <part Name="Render" DisplayName="{{K|pseudopode suintant}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Blue Jel" Load="Merge">
@@ -1599,7 +1599,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sludgy Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{w|pseudopode en boue}}"/>
+    <part Name="Render" DisplayName="{{w|pseudopode boueux}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chaingun Turret Tinker" Load="Merge">
@@ -1621,7 +1621,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cragmensch Fist" Load="Merge">
-    <part Name="Render" DisplayName="poing de la déesse"/>
+    <part Name="Render" DisplayName="poing chenu"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cragmensch Brainer" Load="Merge">
@@ -1630,7 +1630,7 @@
   </object>
   <object Name="Cragmensch Boulderer" Load="Merge">
     <part Name="Render" DisplayName="lanceur de rochers cragmensch"/>
-    <part Name="FabricateFromSelf" FabricateVerb="excaver"/>
+    <part Name="FabricateFromSelf" FabricateVerb="tailler"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cragmensch Luminary" Load="Merge">
@@ -1658,21 +1658,21 @@
   </object>
   <object Name="Electric Snail Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre d’escargot électrique"/>
-    <part Name="Food" Message="Vous écraserez la coquille en morceaux et votre bouche se remplira de slime crevassant."/>
+    <part Name="Food" Message="Vous croquez la coquille en morceaux, et un mucus crépitant vous remplit la bouche."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eyeless King Crab" Load="Merge">
-    <part Name="Render" DisplayName="crabe roi sans yeux"/>
+    <part Name="Render" DisplayName="crabe royal sans yeux"/>
     <part Name="Description" Short="Une monstrueuse corniche d’ivoire sans soleil se soulève sur des pattes pointues. =pronouns.Possessive:pl= tiges oculaires sont des cosses de stalagmite, où seule pousse désormais la mousse, et =pronouns.subjective= =verb:manier:afterpronoun= un monolithe de pince qui tranche la pierre comme de l’herbe sèche."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eyeless King Crab_Claw" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|cloche monstrueuse}}"/>
+    <part Name="Render" DisplayName="{{Y|pince monstrueuse}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Eyeless King Crab Corpse" Load="Merge">
-    <part Name="Render" DisplayName="cadavre de crabe roi sans yeux"/>
-    <part Name="Description" Short="Son monstrueux torse à carapace est sens dessus dessous et fait germer un bouquet de pattes chiffonnées."/>
+    <part Name="Render" DisplayName="cadavre de crabe royal sans yeux"/>
+    <part Name="Description" Short="Son monstrueux torse à carapace est sens dessus dessous, et il en jaillit un bouquet de pattes chiffonnées."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Fire Ant Queen" Load="Merge">
@@ -1782,7 +1782,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Plastronoid_Whacker" Load="Merge">
-    <part Name="Render" DisplayName="{{c|gémal}}"/>
+    <part Name="Render" DisplayName="{{c|cardan}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Psyberneticist" Load="Merge">
@@ -1798,7 +1798,7 @@
   <object Name="Traipsing Mortar" Load="Merge">
     <part Name="Render" DisplayName="{{c|mortier crapahuteur}}"/>
     <part Name="Description" Short="Un tube de mortier émaillé de cloques de feu tressaute sur un affût gyroscopique, entre une paire de pattes ruantes à sabots de chrome."/>
-    <part Name="FabricateFromSelf" FabricateAlternateSource="débris et débris" NameForStatus="MunitionsFab"/>
+    <part Name="FabricateFromSelf" FabricateAlternateSource="débris et rebuts" NameForStatus="Fabrique de munitions"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TraipsingMortar_LaunchAssembly" Load="Merge">
@@ -1811,7 +1811,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Lamprey Bite" Load="Merge">
-    <part Name="Render" DisplayName="{{B|morsure médium}}"/>
+    <part Name="Render" DisplayName="{{B|morsure psychique}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseBreather" Load="Merge">
@@ -1820,7 +1820,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Breather_Bite" Load="Merge">
-    <part Name="Render" DisplayName="dents tricuspiennes"/>
+    <part Name="Render" DisplayName="dents tricuspides"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Breather_Claw" Load="Merge">
@@ -1829,7 +1829,7 @@
   </object>
   <object Name="BaseBreatherCorpse" Load="Merge">
     <part Name="Description" Short="Une brume fume hors des fissures, entre ses écailles qui sèchent."/>
-    <part Name="Food" Message="Ça se fissure et remplit ta bouche de brouillard."/>
+    <part Name="Food" Message="Ça craque et vous remplit la bouche de brume."/>
   </object>
   <object Name="FireBreather" Load="Merge">
     <part Name="Render" DisplayName="barbe-flamme"/>
@@ -1910,7 +1910,7 @@
   <object Name="Troll Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de troll"/>
     <part Name="Description" Short="Un gros monticule de poils mouillés et de chair en putréfaction donne un peu de relief au sol."/>
-    <part Name="Food" Message="La viande est dure et enveloppée de cheveux."/>
+    <part Name="Food" Message="La viande est dure et drapée de poils."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Troll Foal" Load="Merge">
@@ -1945,7 +1945,7 @@
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="HagHands" Load="Merge">
-    <part Name="Render" DisplayName="main de {{K|l’abîme}}"/>
+    <part Name="Render" DisplayName="main {{K|ombreuse}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Addling Urchin" Load="Merge">
@@ -1959,7 +1959,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Adiyy_Bite" Load="Merge">
-    <part Name="Render" DisplayName="morsure chromée"/>
+    <part Name="Render" DisplayName="morsure achrome"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Agolzvuv" Load="Merge">
@@ -1968,11 +1968,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Agolzvuv_Foreleg_Barbs" Load="Merge">
-    <part Name="Render" DisplayName="pique de poignard"/>
+    <part Name="Render" DisplayName="patte avant barbelée"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Agolzvuv_Midleg_Barbs" Load="Merge">
-    <part Name="Render" DisplayName="coupe de poignard"/>
+    <part Name="Render" DisplayName="patte médiane barbelée"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Aloe Fugues" Load="Merge">
@@ -1982,7 +1982,7 @@
   </object>
   <object Name="Baetyl" Load="Merge">
     <part Name="Render" DisplayName="{{G|bétyle}}"/>
-    <part Name="PartsGas" NameForStatus="Particulaire Répulsion"/>
+    <part Name="PartsGas" NameForStatus="Répulsion de particules"/>
     <xtagTextFragments Skin="châssis" PoeticFeatures="éclat de chrome,diodes clignotantes,bouches d’aération" YounglingNoise="*bip*,*boop*" Activity="recomposer du sens à partir de siècles de bits inversés" VillageActivity="émettre une impulsion monotone" SacredThing="la vie des machines"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2004,7 +2004,7 @@
   <object Name="Bloated Pearlfrog Corpse" Load="Merge">
     <part Name="Description" Short="Des pieds écartés et des pattes brisées sont repliés sous un corps géant et aplati."/>
     <part Name="Render" DisplayName="cadavre de grenouille perle gonflée"/>
-    <part Name="Food" Message="La viande a le goût de la sciure immortelle."/>
+    <part Name="Food" Message="La viande a un goût de sciure sans âge."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Boosterbot" Load="Merge">
@@ -2013,7 +2013,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Boosterbot_Claw" Load="Merge">
-    <part Name="Render" DisplayName="main d’aide"/>
+    <part Name="Render" DisplayName="main secourable"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Boosterbot_Gun" Load="Merge">
@@ -2116,7 +2116,7 @@
   </object>
   <object Name="Mimic Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de mimétique"/>
-    <part Name="Food" Message="Il se dissout dans un mélange de saveurs."/>
+    <part Name="Food" Message="Ça se dissout en un mélange de saveurs."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Molting Basilisk" Load="Merge">
@@ -2141,12 +2141,12 @@
   </object>
   <object Name="Point-Defense Laser" Load="Merge">
     <part Name="Render" DisplayName="laser de défense rapprochée"/>
-    <part Name="RespondToEvent" NameForStatus="TrackingDataProcessor"/>
+    <part Name="RespondToEvent" NameForStatus="Processeur de données de suivi"/>
     <part Name="Description" Short="C’est un demi-œil robotique, sous la paupière d’un châssis fourchu, embelli de cils d’antenne. Un canon minuscule pointe hors de sa pupille et vibre. La paupière interne est articulée, ce qui permet au drone de guetter les projectiles qui arrivent et de les abattre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bot Mallet" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|marteau}}"/>
+    <part Name="Render" DisplayName="{{Y|maillet}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Phase Spider" Load="Merge">
@@ -2227,7 +2227,7 @@
   <object Name="Urchin Belcher Corpse" Load="Merge">
     <part Name="Description" Short="Un monticule d’écailles mouillées gît dans une couronne de mort boursouflée."/>
     <part Name="Render" DisplayName="cadavre d’éructeur d’oursins"/>
-    <part Name="Food" Message="La graisse humidifiée se dissout lentement."/>
+    <part Name="Food" Message="La graisse humectée se dissout lentement."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Waveform Worm" Load="Merge">
@@ -2236,8 +2236,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="WaveformWorm_Crush" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|bandes de broyage}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="{{Y|anneaux broyeurs}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="White Esh" Load="Merge">
     <part Name="Render" DisplayName="esh blanc"/>
@@ -2245,7 +2245,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="WhiteEsh_Beak" Load="Merge">
-    <part Name="Render" DisplayName="{{K|bec à crochet}}"/>
+    <part Name="Render" DisplayName="{{K|bec crochu}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Zealot" Load="Merge">
@@ -2275,22 +2275,22 @@
   </object>
   <object Name="Mechanimist Preacher 1" Load="Merge">
     <part Name="Render" DisplayName="prédicateur mécanimiste"/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur murmure inaudiblement, enfermé dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Preacher 2" Load="Merge">
     <part Name="Render" DisplayName="prédicateur mécanimiste"/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur murmure inaudiblement, enfermé dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Preacher 3" Load="Merge">
     <part Name="Render" DisplayName="prédicateur mécanimiste"/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur murmure inaudiblement, enfermé dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Preacher 4" Load="Merge">
     <part Name="Render" DisplayName="prédicateur mécanimiste"/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur murmure inaudiblement, enfermé dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Temple Paladin" Load="Merge">
@@ -2362,8 +2362,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BoneWorm_Crush" Load="Merge">
-    <part Name="Render" DisplayName="bandes de broyage"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="anneaux broyeurs"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Bone Worm Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de ver osseux"/>
@@ -2380,13 +2380,13 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="LightLock" Load="Merge">
-    <part Name="Render" DisplayName="éclairage"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="platine à lumière"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileLightLock" Load="Merge">
     <part Name="Render" DisplayName="{{W|photon gras}}"/>
     <part Name="Projectile" PassByVerb="crackle"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eaters' Crest" Load="Merge">
@@ -2417,7 +2417,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Winch_Lever" Load="Merge">
-    <part Name="Render" DisplayName="{{c|levier de la boucle}}"/>
+    <part Name="Render" DisplayName="{{c|levier de treuil}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gelatinous Cupola" Load="Merge">
@@ -2441,12 +2441,12 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gorged Growth" Load="Merge">
-    <part Name="Render" DisplayName="croissance engorgée"/>
+    <part Name="Render" DisplayName="excroissance engorgée"/>
     <part Name="Description" Short="Un tapis de sporophytes épuisés et humides tremblote, dans une extase repue, sur le treillis calcifié. Ils ont sucé le sang des êtres mouillés de vie alentour et fait croître l’os de l’échafaudage, dont l’extrémité supérieure s’achève en un bec monstrueux."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CalcifiedMossCasque" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|casque de mousse calcinée}}"/>
+    <part Name="Render" DisplayName="{{Y|casque de mousse calcifiée}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Greater Voider" Load="Merge">
@@ -2456,7 +2456,7 @@
   </object>
   <object Name="Greater Voider Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de grand anéantisseur"/>
-    <part Name="Food" Message="Ta bouche commence à faire des bulles."/>
+    <part Name="Food" Message="Votre bouche se met à pétiller."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="High Dervish of the Sightless Way" Load="Merge">
@@ -2656,7 +2656,7 @@
   <object Name="MopangoPilgrim" Load="Merge">
     <part Name="Render" DisplayName="pèlerin mopango"/>
     <part Name="Description" Short="=pronouns.Subjective= =verb:s’accroupir:afterpronoun= dans un doux halo de lumière froide, qui émane directement des plaques de =pronouns.possessive:f= carapace et de la fourrure qui les sépare. Chaque mouvement s’accompagne d’une musique sifflante, quand ces plaques glissent les unes sur les autres et murmurent une prière sans paroles."/>
-    <tag Name="HeroNameTitleWiseDescriptor" Value="Humble, inscrutable, impassif, simple, plain, longue vie, délibéré"/>
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Humble,Insondable,Impassible,Simple,Modeste,À la longue vie,Réfléchi"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sage,oracle,voyant,phare"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sage,Oracle,Voyant,Phare"/>
     <xtagGrammar gender="m"/>
@@ -2690,7 +2690,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DreamWren_Peck" Load="Merge">
-    <part Name="Render" DisplayName="bec"/>
+    <part Name="Render" DisplayName="coup de bec"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Enigma Snail" Load="Merge">
@@ -2709,13 +2709,13 @@
   </object>
   <object Name="LightRondure" Load="Merge">
     <part Name="Render" DisplayName="{{Y|rondeur de lumière}}"/>
-    <part Name="EquipCharge" NameForStatus="PowerUplink"/>
+    <part Name="EquipCharge" NameForStatus="Liaison d’alimentation"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileLaserColumn" Load="Merge">
     <part Name="Render" DisplayName="{{Y|colonne laser}}"/>
     <part Name="Projectile" PassByVerb="thrum"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Eigenturret Tinker" Load="Merge">
@@ -2747,7 +2747,7 @@
   </object>
   <object Name="Glittermensch Boulderer" Load="Merge">
     <part Name="Render" DisplayName="lanceur de rochers glittermensch"/>
-    <part Name="FabricateFromSelf" FabricateVerb="excaver"/>
+    <part Name="FabricateFromSelf" FabricateVerb="tailler"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Glittermensch Luminary" Load="Merge">
@@ -2786,7 +2786,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReefSlug_Foot" Load="Merge">
-    <part Name="Render" DisplayName="pieds crépus"/>
+    <part Name="Render" DisplayName="pied nacré"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Lithofex" Load="Merge">
@@ -2795,9 +2795,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileStoneGaze" Load="Merge">
-    <part Name="Render" DisplayName="{{K|regard méchant}}"/>
+    <part Name="Render" DisplayName="{{K|regard funeste}}"/>
     <part Name="Projectile" PassByVerb="crackle"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Memory Eater" Load="Merge">
@@ -2894,7 +2894,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="TriningLamprey_Bite" Load="Merge">
-    <part Name="Render" DisplayName="{{B|morsure médium}}"/>
+    <part Name="Render" DisplayName="{{B|morsure psychique}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Sultan Croc" Load="Merge">
@@ -2930,11 +2930,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Svardym_Spit" Load="Merge">
-    <part Name="Render" DisplayName="bouche des polypes écrasés"/>
+    <part Name="Render" DisplayName="bouche pleine de polypes écrasés"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileSvardymSpit" Load="Merge">
-    <part Name="Render" DisplayName="bande de salive"/>
+    <part Name="Render" DisplayName="boulette de restes"/>
     <part Name="Projectile" PassByVerb="spew"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -2965,7 +2965,7 @@
   <object Name="Chrome Pyramid" Load="Merge">
     <part Name="Render" DisplayName="{{c|pyramide de chrome}}"/>
     <part Name="Description" Short="L’espace et le temps sortent de leurs gonds en ferraillant et mettent votre perception en pièces. À travers les hachures nouvelles de la conscience, le son ne passe que par vagues, l’éclat du chrome explose en supernova, et vous percevez peu à peu le volume d’air sillonné qui entoure la forme d’une pyramide monstrueuse."/>
-    <part Name="FabricateFromSelf" NameForStatus="MunitionsFab"/>
+    <part Name="FabricateFromSelf" NameForStatus="Fabrique de munitions"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ChromePyramid_SpacetimeDistortion" Load="Merge">
@@ -2988,7 +2988,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileDecarbonizer" Load="Merge">
-    <part Name="Render" DisplayName="{{C|faisceau de canons moléculaires}}"/>
+    <part Name="Render" DisplayName="{{C|faisceau de canon moléculaire}}"/>
     <part Name="Projectile" PassByVerb="sizzle"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3000,7 +3000,7 @@
   <object Name="ProjectileCrungleGaze" Load="Merge">
     <part Name="Render" DisplayName="{{B|regard fripant}}"/>
     <part Name="Projectile" PassByVerb="flutter"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sated Dreamcrungle" Load="Merge">
@@ -3014,13 +3014,13 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Naser Cannon" Load="Merge">
-    <part Name="Render" DisplayName="canon de Naser"/>
+    <part Name="Render" DisplayName="canon naser"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileNaserCannon" Load="Merge">
-    <part Name="Render" DisplayName="{{K|rayons de naser}}"/>
+    <part Name="Render" DisplayName="{{K|faisceau naser}}"/>
     <part Name="Projectile" PassByVerb="thrum"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gamma Moth" Load="Merge">
@@ -3029,14 +3029,14 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gamma Moth Gaze" Load="Merge">
-    <part Name="Render" DisplayName="regard mutant"/>
-    <part Name="EnergyAmmoLoader" NameForStatus="Lentilles gamma"/>
+    <part Name="Render" DisplayName="regard mutagène"/>
+    <part Name="EnergyAmmoLoader" NameForStatus="Focalisation gamma"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileGammaMothGaze" Load="Merge">
-    <part Name="Render" DisplayName="{{M|éclairage}}"/>
+    <part Name="Render" DisplayName="{{M|éclair de lumière}}"/>
     <part Name="Projectile" PassByVerb="flicker"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Grand Newfather" Load="Merge">
@@ -3063,7 +3063,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Great Magma Crab Claw" Load="Merge">
-    <part Name="Render" DisplayName="{{R|griffe chauffée à blanc}}"/>
+    <part Name="Render" DisplayName="{{R|pince chauffée au rouge}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Leering Stalker" Load="Merge">
@@ -3091,7 +3091,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starshell_Bite" Load="Merge">
-    <part Name="Render" DisplayName="démangeaisons {{K|abdominales}}"/>
+    <part Name="Render" DisplayName="morsure {{K|ombreuse}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Phase Cannon Tinker" Load="Merge">
@@ -3104,8 +3104,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Saltwurm_Crush" Load="Merge">
-    <part Name="Render" DisplayName="bandes de broyage"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="anneaux broyeurs"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Saltwurm Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre de kraken de sel"/>
@@ -3119,14 +3119,14 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="StarKraken_Arm" Load="Merge">
-    <part Name="Render" DisplayName="bras cyclopé"/>
+    <part Name="Render" DisplayName="bras cyclopéen"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Unimax" Load="Merge">
     <part Name="Render" DisplayName="unimax"/>
     <part Name="Description" Short="Un crin de cheval tapisse =pronouns.possessive:f= belle musculature comme une pluie blanche sur la Mer Pâle, puis le voilà battu par les banderoles d’une crinière magenta. Cette crinière et =pronouns.possessive:f= queue sont les oriflammes d’un royaume de Perdu et de Jamais. Par-dessus la tête, un rêve est promis : l’os fait la course avec lui-même jusqu’à un point de rien, et le souffle du Temps le gaine dans la kératine de paillettes."/>
     <tag Name="IndefiniteArticle" Value="un"/>
-    <tag Name="SimpleConversation" Value="{{emote|*soft nickering*}}"/>
+    <tag Name="SimpleConversation" Value="{{emote|*doux hennissement*}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Unimax_Kick" Load="Merge">
@@ -3149,11 +3149,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Entropic Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|pseudopode entropie}}"/>
+    <part Name="Render" DisplayName="{{Y|pseudopode entropique}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="VehicleTemplarMech" Load="Merge">
-    <part Name="RulesDescription" Text="Cette créature ne guérit pas naturellement et doit être réparée."/>
+    <part Name="RulesDescription" Text="Cette créature ne guérit pas naturellement ; il faut la réparer."/>
   </object>
   <object Name="Mech_Kick" Load="Merge">
     <part Name="Render" DisplayName="coup de pied"/>
@@ -3181,7 +3181,7 @@
   <object Name="ProjectileShoulderMountedLightCannon" Load="Merge">
     <part Name="Render" DisplayName="{{Y|faisceau de protons}}"/>
     <part Name="Projectile" PassByVerb="crackle"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="VehicleTemplarMech3" Load="Merge">
@@ -3204,9 +3204,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProjectileVerticalLauncher" Load="Merge">
-    <part Name="Render" DisplayName="{{b|faisceau de cible}}"/>
+    <part Name="Render" DisplayName="{{b|faisceau de visée}}"/>
     <part Name="Projectile" PassByVerb="streak"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="VLImpactTarget" Load="Merge">
@@ -3234,20 +3234,20 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SecurityTurret" Load="Merge">
-    <part Name="Render" DisplayName="{{c|tourelle à mousquets}}"/>
+    <part Name="Render" DisplayName="{{c|tourelle à mousquet}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="RifleTurret" Load="Merge">
-    <part Name="Render" DisplayName="{{c|tourelle de fusil}}"/>
+    <part Name="Render" DisplayName="{{c|tourelle à fusil}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Microturret" Load="Merge">
     <part Name="Render" DisplayName="{{c|microtourelle}}"/>
-    <part Name="FabricateFromSelf" NameForStatus="MunitionsFab"/>
+    <part Name="FabricateFromSelf" NameForStatus="Fabrique de munitions"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ChaingunTurret" Load="Merge">
-    <part Name="Render" DisplayName="{{c|tourelle de chaingun}}"/>
+    <part Name="Render" DisplayName="{{c|tourelle à mitrailleuse}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="LaserTurret" Load="Merge">
@@ -3260,11 +3260,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="RocketTurret" Load="Merge">
-    <part Name="Render" DisplayName="{{G|tourelle de fusée}}"/>
+    <part Name="Render" DisplayName="{{G|tourelle à fusées}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Plant Turret" Load="Merge">
-    <part Name="Render" DisplayName="{{g|plante de crachage}}"/>
+    <part Name="Render" DisplayName="{{g|plante cracheuse}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Urshiib" Load="Merge">
@@ -3455,11 +3455,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Tarry Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{K|pseudopode taré}}"/>
+    <part Name="Render" DisplayName="{{K|pseudopode goudronneux}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Watery Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{B|pseudopode aquatique}}"/>
+    <part Name="Render" DisplayName="{{B|pseudopode aqueux}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Salty Pseudopod" Load="Merge">
@@ -3471,11 +3471,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Unctuous Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|pseudopode non éthique}}"/>
+    <part Name="Render" DisplayName="{{Y|pseudopode onctueux}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Inky Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{K|pseudopode en acier}}"/>
+    <part Name="Render" DisplayName="{{K|pseudopode d’encre}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Oily Pseudopod" Load="Merge">
@@ -3487,7 +3487,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Lush Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{m|pseudopode luxuriant}}"/>
+    <part Name="Render" DisplayName="{{m|pseudopode aviné}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Spiced Pseudopod" Load="Merge">
@@ -3495,7 +3495,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sludgy Pseudopod2" Load="Merge">
-    <part Name="Render" DisplayName="{{w|pseudopode en boue}}"/>
+    <part Name="Render" DisplayName="{{w|pseudopode boueux}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gooey Pseudopod2" Load="Merge">
@@ -3503,11 +3503,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Putrid Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{K|pseudopode putreux}}"/>
+    <part Name="Render" DisplayName="{{K|pseudopode putride}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Oozing Pseudopod2" Load="Merge">
-    <part Name="Render" DisplayName="{{K|pseudopode qui bouge}}"/>
+    <part Name="Render" DisplayName="{{K|pseudopode suintant}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Luminous Pseudopod2" Load="Merge">
@@ -3717,13 +3717,13 @@
   <object Name="Baetyls Cherub" Load="Merge">
     <part Name="Render" DisplayName="chérubin bétyle"/>
     <part Name="Description" Short=""/>
-    <part Name="PartsGas" NameForStatus="Particulaire Répulsion"/>
+    <part Name="PartsGas" NameForStatus="Répulsion de particules"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanical Baetyls Cherub" Load="Merge">
     <part Name="Render" DisplayName="chérubin bétyle mécanique"/>
     <part Name="Description" Short=""/>
-    <part Name="PartsGas" NameForStatus="Particulaire Répulsion"/>
+    <part Name="PartsGas" NameForStatus="Répulsion de particules"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Antelopes Cherub" Load="Merge">
@@ -3901,7 +3901,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Cherubic Hand Claw" Load="Merge">
-    <part Name="Render" DisplayName="griffe de main chérubine"/>
+    <part Name="Render" DisplayName="griffe chérubine"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mechanical Cherubic Claw" Load="Merge">
@@ -3921,35 +3921,35 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cherubic Nodule" Load="Merge">
-    <part Name="Render" DisplayName="nodule chérubine"/>
+    <part Name="Render" DisplayName="nodule chérubin"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanical Cherubic Nodule" Load="Merge">
-    <part Name="Render" DisplayName="{{c|nodule chérubine mécanique}}"/>
+    <part Name="Render" DisplayName="{{c|nodule chérubin mécanique}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cherubic Handle" Load="Merge">
-    <part Name="Render" DisplayName="manche chérubin"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="anse chérubine"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Mechanical Cherubic Handle" Load="Merge">
-    <part Name="Render" DisplayName="{{c|manche chérubin mécanique}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="{{c|anse chérubine mécanique}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Cherubic Strangle" Load="Merge">
-    <part Name="Render" DisplayName="main de chérubin"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="étranglement chérubin"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanical Cherubic Strangle" Load="Merge">
-    <part Name="Render" DisplayName="{{c|tenue de strangulation chérubine mécanique}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="{{c|étranglement chérubin mécanique}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Cherubic Spines" Load="Merge">
-    <part Name="Render" DisplayName="épines chérubines"/>
+    <part Name="Render" DisplayName="épine chérubine"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mechanical Cherubic Spines" Load="Merge">
-    <part Name="Render" DisplayName="{{c|épines chérubines mécaniques}}"/>
+    <part Name="Render" DisplayName="{{c|épine chérubine mécanique}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Cherubic Bark" Load="Merge">
@@ -3961,20 +3961,20 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Cherubic Spade" Load="Merge">
-    <part Name="Render" DisplayName="épingle chérubine"/>
+    <part Name="Render" DisplayName="bêche chérubine"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mechanical Cherubic Spade" Load="Merge">
-    <part Name="Render" DisplayName="{{c|épingle chérubin mécanique}}"/>
+    <part Name="Render" DisplayName="{{c|bêche chérubine mécanique}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Cherubic Bands" Load="Merge">
-    <part Name="Render" DisplayName="bandes chérubines"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="anneau chérubin"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanical Cherubic Bands" Load="Merge">
-    <part Name="Render" DisplayName="{{c|bande de chérubins mécaniques}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="{{c|anneau chérubin mécanique}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Cherubic Pseudopod" Load="Merge">
     <part Name="Render" DisplayName="pseudopode chérubin"/>
@@ -3993,7 +3993,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cherubic Kick" Load="Merge">
-    <part Name="Render" DisplayName="coup de chérubin"/>
+    <part Name="Render" DisplayName="coup de pied chérubin"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanical Cherubic Kick" Load="Merge">
@@ -4001,12 +4001,12 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cherubic Talons" Load="Merge">
-    <part Name="Render" DisplayName="talons chérubins"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="serre chérubine"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Mechanical Cherubic Talons" Load="Merge">
-    <part Name="Render" DisplayName="{{c|talons chérubins mécaniques}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="{{c|serre chérubine mécanique}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephal" Load="Merge">
     <part Name="Render" DisplayName="néphal"/>
@@ -4022,7 +4022,7 @@
   <object Name="ProjectileIrisdualBeam" Load="Merge">
     <part Name="Render" DisplayName="{{rainbow|éclair de néon}}"/>
     <part Name="Projectile" PassByVerb="flicker"/>
-    <part Name="TreatAsSolid" Message="L’obscurité consomme =subject.t= !"/>
+    <part Name="TreatAsSolid" Message="L’obscurité engloutit =subject.t= !"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Agolgot" Load="Merge">
@@ -4040,8 +4040,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Nephal_Talon" Load="Merge">
-    <part Name="Render" DisplayName="talon fractal"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="serre fractale"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Rermadon" Load="Merge">
     <part Name="Render" DisplayName="Rermadon"/>
@@ -4049,7 +4049,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nephal_Tail" Load="Merge">
-    <part Name="Render" DisplayName="queue à plumes"/>
+    <part Name="Render" DisplayName="queue à nageoires"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Qas" Load="Merge">
@@ -4058,7 +4058,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nephal_Kick" Load="Merge">
-    <part Name="Render" DisplayName="coup de pied"/>
+    <part Name="Render" DisplayName="coup de pied propulseur"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Qon" Load="Merge">
@@ -4067,7 +4067,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nephal_Flap" Load="Merge">
-    <part Name="Render" DisplayName="flacons de rasage"/>
+    <part Name="Render" DisplayName="volet-rasoir"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Shugruith" Load="Merge">
@@ -4077,13 +4077,13 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Nephal_CordedTail" Load="Merge">
-    <part Name="Render" DisplayName="queue à câbles"/>
+    <part Name="Render" DisplayName="queue cordée"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseGirshCresh" Load="Merge">
-    <part Name="Render" DisplayName="girshlin cresh"/>
+    <part Name="Render" DisplayName="crèche de girshlins"/>
     <part Name="Description" Short=""/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseVehicleGolem" Load="Merge">
     <part Name="Render" DisplayName="golem"/>
@@ -4091,11 +4091,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Antelope Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de l’antilope"/>
+    <part Name="Render" DisplayName="golem d’antilope"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ape Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem du singe"/>
+    <part Name="Render" DisplayName="golem de singe"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Baboon Golem" Load="Merge">
@@ -4107,15 +4107,15 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bat Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem chauve-souris"/>
+    <part Name="Render" DisplayName="golem de chauve-souris"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bear Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de l’ours"/>
+    <part Name="Render" DisplayName="golem d’ours"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bed Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem du lit"/>
+    <part Name="Render" DisplayName="golem de lit"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bipedal Robot Golem" Load="Merge">
@@ -4127,19 +4127,19 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bush Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem du buisson"/>
+    <part Name="Render" DisplayName="golem de buisson"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cat Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem du chat"/>
+    <part Name="Render" DisplayName="golem de chat"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chair Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de chair"/>
+    <part Name="Render" DisplayName="golem de chaise"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Clam Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem palourde"/>
+    <part Name="Render" DisplayName="golem de palourde"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Crab Golem" Load="Merge">
@@ -4147,7 +4147,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cragmensch Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de la roche"/>
+    <part Name="Render" DisplayName="golem cragmensch"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Crystal Golem" Load="Merge">
@@ -4155,19 +4155,19 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dawnglider Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem aubevoile"/>
+    <part Name="Render" DisplayName="golem d’aubevoile"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dog Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem du chien"/>
+    <part Name="Render" DisplayName="golem de chien"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Door Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de la porte"/>
+    <part Name="Render" DisplayName="golem de porte"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dromad Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de dromade"/>
+    <part Name="Render" DisplayName="golem dromade"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Equine Golem" Load="Merge">
@@ -4191,7 +4191,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Fungus Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem du champignon"/>
+    <part Name="Render" DisplayName="golem de champignon"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Goat Golem" Load="Merge">
@@ -4203,7 +4203,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Hexapodal Robot Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem robot hexapodal"/>
+    <part Name="Render" DisplayName="golem de robot hexapode"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Hindren Golem" Load="Merge">
@@ -4211,7 +4211,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Hover Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem à voile"/>
+    <part Name="Render" DisplayName="golem flottant"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Human Golem" Load="Merge">
@@ -4219,11 +4219,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Humanoid Robot Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem robot humanoïde"/>
+    <part Name="Render" DisplayName="golem de robot humanoïde"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Infrastructure Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de l’infrastructure"/>
+    <part Name="Render" DisplayName="golem d’infrastructure"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Insect Golem" Load="Merge">
@@ -4231,7 +4231,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Iron Maiden Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de la vierge de fer"/>
+    <part Name="Render" DisplayName="golem de vierge de fer"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Jelly Golem" Load="Merge">
@@ -4243,7 +4243,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mopango Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de mopango"/>
+    <part Name="Render" DisplayName="golem mopango"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mopango Charioteer Golem" Load="Merge">
@@ -4259,11 +4259,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ooze Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de goutte"/>
+    <part Name="Render" DisplayName="golem de suintant"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Quadrupedal Robot Golem" Load="Merge">
-    <part Name="Render" DisplayName="robot quadrupède"/>
+    <part Name="Render" DisplayName="golem de robot quadrupède"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Reptile Golem" Load="Merge">
@@ -4275,7 +4275,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Slug Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de boue"/>
+    <part Name="Render" DisplayName="golem de limace"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Slynth Golem" Load="Merge">
@@ -4295,7 +4295,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Succulent Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem sucré"/>
+    <part Name="Render" DisplayName="golem de plante grasse"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Svardym Golem" Load="Merge">
@@ -4315,7 +4315,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Tripedal Robot Golem" Load="Merge">
-    <part Name="Render" DisplayName="robot à trois pieds"/>
+    <part Name="Render" DisplayName="golem de robot tripode"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Tree Golem" Load="Merge">
@@ -4323,11 +4323,11 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Troll Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem du troll"/>
+    <part Name="Render" DisplayName="golem troll"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Turret Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de la tourette"/>
+    <part Name="Render" DisplayName="golem de tourelle"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Urchin Golem" Load="Merge">
@@ -4335,19 +4335,19 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Urshiib Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem d’urshiib"/>
+    <part Name="Render" DisplayName="golem urshiib"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Vine Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de la vigne"/>
+    <part Name="Render" DisplayName="golem de vigne"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Wall Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem du mur"/>
+    <part Name="Render" DisplayName="golem de mur"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Wheeled Robot Golem" Load="Merge">
-    <part Name="Render" DisplayName="robot à roues métachrome"/>
+    <part Name="Render" DisplayName="golem de robot à roues"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Worm Golem" Load="Merge">
@@ -4375,31 +4375,31 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Metachrome Hand Cudgel" Load="Merge">
-    <part Name="Render" DisplayName="main en {{metachrome|métachrome}}"/>
+    <part Name="Render" DisplayName="moufle en {{metachrome|métachrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Hand Axe" Load="Merge">
-    <part Name="Render" DisplayName="éclaboussure en {{metachrome|métachrome}}"/>
+    <part Name="Render" DisplayName="bêche en {{metachrome|métachrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Hand LongBlades" Load="Merge">
-    <part Name="Render" DisplayName="couteau en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="lame en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Hand ShortBlades" Load="Merge">
-    <part Name="Render" DisplayName="point en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="pointe en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Face Cudgel" Load="Merge">
     <part Name="Render" DisplayName="molaires en {{metachrome|métachrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Face Axe" Load="Merge">
-    <part Name="Render" DisplayName="tranchants en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="dents trines en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Face LongBlades" Load="Merge">
-    <part Name="Render" DisplayName="dents en {{metachrome|métachrome}}"/>
+    <part Name="Render" DisplayName="défenses en {{metachrome|métachrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Face ShortBlades" Load="Merge">
@@ -4407,8 +4407,8 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Metachrome Head Cudgel" Load="Merge">
-    <part Name="Render" DisplayName="lampe à gaz en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="bulbe en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Metachrome Head Axe" Load="Merge">
     <part Name="Render" DisplayName="crête en {{metachrome|métachrome}}"/>
@@ -4423,20 +4423,20 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Foot Cudgel" Load="Merge">
-    <part Name="Render" DisplayName="corne en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="corme en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Metachrome Foot Axe" Load="Merge">
-    <part Name="Render" DisplayName="éclaboussure en {{metachrome|métachrome}}"/>
+    <part Name="Render" DisplayName="bêche en {{metachrome|métachrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Foot LongBlades" Load="Merge">
-    <part Name="Render" DisplayName="couteau en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="lame en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Foot ShortBlades" Load="Merge">
-    <part Name="Render" DisplayName="point en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="m"/>
+    <part Name="Render" DisplayName="pointe en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Arm Cudgel" Load="Merge">
     <part Name="Render" DisplayName="disques en {{metachrome|métachrome}}"/>
@@ -4455,35 +4455,35 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Body Cudgel" Load="Merge">
-    <part Name="Render" DisplayName="bande en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="anneaux en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Metachrome Body Axe" Load="Merge">
-    <part Name="Render" DisplayName="bande arrondie en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="anneaux à crêtes en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Metachrome Body LongBlades" Load="Merge">
-    <part Name="Render" DisplayName="bande à feuilles en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="anneaux à lames en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Metachrome Body ShortBlades" Load="Merge">
-    <part Name="Render" DisplayName="bande pointue en {{metachrome|métachrome}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="anneaux à pointes en {{metachrome|métachrome}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Metachrome Tail Cudgel" Load="Merge">
     <part Name="Render" DisplayName="queue en {{metachrome|métachrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Tail Axe" Load="Merge">
-    <part Name="Render" DisplayName="queue à la ronde {{metachrome|métachrome}}"/>
+    <part Name="Render" DisplayName="queue à crêtes en {{metachrome|métachrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Tail LongBlades" Load="Merge">
-    <part Name="Render" DisplayName="queue à feuilles {{metachrome|métachrome}}"/>
+    <part Name="Render" DisplayName="queue à lames en {{metachrome|métachrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metachrome Tail ShortBlades" Load="Merge">
-    <part Name="Render" DisplayName="queue pointée {{metachrome|métachrome}}"/>
+    <part Name="Render" DisplayName="queue à pointes en {{metachrome|métachrome}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Dromad" Load="Merge">
@@ -4536,7 +4536,7 @@
     <tag Name="StaticHateReason" Value="avoir refusé d’enluminer leurs manuscrits"/>
     <tag Name="LairName" Value="scriptorium"/>
     <tag Name="LairNameContext" Value="le scriptorium =subject.refname:long:withTitles:LairName|strip|de="/>
-    <tag Name="LairPulldownMessage" Value="Vous découvrez un scriptorium isolé. Voulez-vous investiguer ?"/>
+    <tag Name="LairPulldownMessage" Value="Vous découvrez un scriptorium isolé. Voulez-vous l’explorer ?"/>
     <tag Name="LairDiscoveredMessage" Value="Vous découvrez le scriptorium =subject.refname:long:withTitles:LairName|strip|de=."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -4588,7 +4588,7 @@
     <tag Name="StaticHateReason" Value="avoir refusé de leur faire la cuisine"/>
     <tag Name="LairName" Value="cuisine"/>
     <tag Name="LairNameContext" Value="la cuisine =subject.refname:long:withTitles:LairName|strip|de="/>
-    <tag Name="LairPulldownMessage" Value="Vous découvrez un domicile isolé. Des odeurs douces et savoureuses s’échappent de l’intérieur. Voulez-vous investiguer ?"/>
+    <tag Name="LairPulldownMessage" Value="Vous découvrez un logis isolé. Des bouffées d’air, sucrées et salées, en jaillissent. Voulez-vous l’explorer ?"/>
     <tag Name="LairDiscoveredMessage" Value="Vous découvrez la cuisine =subject.refname:long:withTitles:LairName|strip|de=."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -4623,7 +4623,7 @@
     <part Name="Description" Short="=pronouns.Possessive:m= tablier est humide de la sève de mille arbres. =pronouns.Possessive:pl= lèvres sont peintes à l’aquarelle. =pronouns.Subjective= =verb:tordre:afterpronoun= =pronouns.possessive:pl= cheveux pour en exprimer l’ichor."/>
     <tag Name="LairName" Value="distillerie"/>
     <tag Name="LairNameContext" Value="la distillerie =subject.refname:long:withTitles:LairName|strip|de="/>
-    <tag Name="LairPulldownMessage" Value="Vous découvrez une distillerie isolée. Voulez-vous investiguer ?"/>
+    <tag Name="LairPulldownMessage" Value="Vous découvrez une distillerie isolée. Voulez-vous l’explorer ?"/>
     <tag Name="LairDiscoveredMessage" Value="Vous découvrez la distillerie =subject.refname:long:withTitles:LairName|strip|de=."/>
     <tag Name="StaticLikeReason" Value="avoir distillé un liquide rare"/>
     <tag Name="StaticHateReason" Value="avoir refusé de distiller un liquide rare"/>
@@ -4649,10 +4649,10 @@
   <object Name="Gutsmonger" Load="Merge">
     <part Name="Render" DisplayName="marchand de viscères"/>
     <part Name="Description" Short="De grosses lunettes en orbe, barbouillées de sang, donnent un aspect insectoïde à =pronouns.possessive:m= visage. =pronouns.Possessive:m= tablier est taché d’un arc-en-ciel de roses, de fauves et de nickel -- la palette des entrailles de machine et de gens -- et du fil de fer en trop jaillit de =pronouns.possessive:pl= manches comme des manchettes."/>
-    <tag Name="LairName" Value="marché des organes"/>
-    <tag Name="LairNameContext" Value="le marché des organes =subject.refname:long:withTitles:LairName|strip|de="/>
-    <tag Name="LairPulldownMessage" Value="Vous découvrez un marché d’organes isolé. Voulez-vous l’explorer ?"/>
-    <tag Name="LairDiscoveredMessage" Value="Vous découvrez le marché des organes =subject.refname:long:withTitles:LairName|strip|de=."/>
+    <tag Name="LairName" Value="marché aux organes"/>
+    <tag Name="LairNameContext" Value="le marché aux organes =subject.refname:long:withTitles:LairName|strip|de="/>
+    <tag Name="LairPulldownMessage" Value="Vous découvrez un marché aux organes isolé. Voulez-vous l’explorer ?"/>
+    <tag Name="LairDiscoveredMessage" Value="Vous découvrez le marché aux organes =subject.refname:long:withTitles:LairName|strip|de=."/>
     <tag Name="StaticLikeReason" Value="avoir eu en stock un implant rare"/>
     <tag Name="StaticHateReason" Value="avoir refusé de vendre un implant rare"/>
     <xtagGrammar gender="m"/>
@@ -4710,7 +4710,7 @@
   </object>
   <object Name="Ctesiphus" Load="Merge">
     <part Name="Render" DisplayName="Ctesiphus"/>
-    <part Name="Description" Short="Par une nuit zébrée d’étoiles, un chat rayonnant traversa le terreau marécageux et s’aventura dans Joppa. Réveillés par les cris de joie d’une fillette, les cultivateurs de vigne d’eau se rassemblèrent pour célébrer cet heureux présage et louer la générosité de la Lune du Scarabée. Depuis, Ctesiphus passe ses journées blotti à l’ombre des huttes de tige de saumure ou flânant sur les chemins de terre. Pourvu qu’on l’approche avec douceur, il accueille volontiers les caresses de ses amis comme celles des inconnus.&#10;&#10;{{m|phosphorescent}}"/>
+    <part Name="Description" Short="Par une nuit zébrée d’étoiles, un chat rayonnant traversa le terreau marécageux et s’aventura dans Joppa. Réveillés par les cris de joie d’une fillette, les cultivateurs de vigne d’eau se rassemblèrent pour célébrer cet heureux présage et louer la générosité de la lune des scarabées. Depuis, Ctesiphus passe ses journées blotti à l’ombre des huttes de tige de saumure ou flânant sur les chemins de terre. Pourvu qu’on l’approche avec douceur, il accueille volontiers les caresses de ses amis comme celles des inconnus.&#10;&#10;{{m|phosphorescent}}"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Tam" Load="Merge">
@@ -4720,7 +4720,7 @@
   </object>
   <object Name="Mehmet" Load="Merge">
     <part Name="Render" DisplayName="Mehmet"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:avoir:afterpronoun=, en homme que le vent a sculpté, le port d’une serpe à vigne ; =pronouns.possessive:m= échine se courbe pour braquer le turquoise vif de =pronouns.possessive:pl= yeux selon l’angle du labour, et =pronouns.possessive:pl= hanches sont poussées bizarrement en avant, avec l’aisance avachie d’une pose bien plus détendue que =pronouns.possessive:f= propre pose. N’étaient le sel sur =pronouns.possessive:m= front et les jointures couturées, =pronouns.subjective= semblerait un Saad de marbre juché sous une tombe qui s’effrite."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:être:afterpronoun= un homme que le vent a sculpté, voûté comme une serpe à vigne : =pronouns.possessive:m= échine se courbe pour porter le turquoise vif de =pronouns.possessive:pl= yeux à hauteur de labour, et =pronouns.possessive:pl= hanches partent curieusement vers l’avant, avec la nonchalance affaissée d’une pose bien plus détendue que =pronouns.possessive:f= nature. Sans le sel sur =pronouns.possessive:m= front et les jointures couturées, =pronouns.subjective= passerait pour un Saad de marbre perché sous une tombe qui s’effrite."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="VillageZeroConvert" Load="Merge">
@@ -4728,7 +4728,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="WatervineFarmerConvert" Load="Merge">
-    <part Name="Description" Short="=pronouns.Possessive:f= kufiya a été coupée et recousue en capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé un sac à vinewafers pour imiter l’habit ardoise du peuple chromaïque. Une gerbe de vigne d’eau liée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= d’un pouce à l’ongle salé un talisman fait d’un circuit imprimé fêlé."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= kufiya a été coupée et recousue en capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé un sac à galettes de vigne pour imiter l’habit ardoise du peuple chromaïque. Une gerbe de vigne d’eau liée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= d’un pouce à l’ongle salé un talisman fait d’un circuit imprimé fêlé."/>
   </object>
   <object Name="PigFarmerConvert" Load="Merge">
     <part Name="Render" DisplayName="éleveur de porcs et mécanimiste converti"/>
@@ -4755,7 +4755,7 @@
   <object Name="OasisGlowpad" Load="Merge">
     <part Name="Render" DisplayName="nénuphar-lueur aux teintes étranges"/>
     <part Name="Description" Short="Une feuille en disque luit par ses veines lumineuses et clignote en néon, comme une réclame. Un trésor de marchandises est étalé sur =pronouns.possessive:f= feuille humide."/>
-    <part Name="SecretObjectTalk" text="Un nénuphar-lueur {{C|aux teintes étranges}}" message="Vous connaissez maintenant l’emplacement d’un nénuphar-lueur {{C|aux teintes étranges}}."/>
+    <part Name="SecretObjectTalk" text="Un nénuphar-lueur {{C|aux teintes étranges}}" message="Vous connaissez maintenant l’emplacement d’un nénuphar-lueur marchand {{C|aux teintes étranges}}."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="High Priest Eschelstadt" Load="Merge">
@@ -4770,7 +4770,7 @@
     <part Name="Honorifics" Primary="Gardiennes"/>
     <part Name="Description" Short="Il est un dicton chez les marchands de vin qui hissent leurs voiles vers le Stilt : « Une rose est belle ; cinq, c’est la mort. » De fait, quand un seul châle emmaillote son visage et que les Esther ne font qu’une, il y a la paix sous le Stilt. Mais quand ses sœurs la rejoignent, et que des rubans écarlates fouettent l’air du désert, il n’y a que sang et justice."/>
     <xtagGrammar Proper="true" gender="f"/>
-    <tag Name="SharesRecipeText" Value="Quelle odeur savoureuse ! Apprends-moi à cuisiner le plat préféré des pèlerins du Stilt."/>
+    <tag Name="SharesRecipeText" Value="Quel fumet appétissant ! Apprenez-moi à cuisiner le plat préféré des pèlerins du Stilt."/>
   </object>
   <object Name="SixDayZealot" Load="Merge">
     <part Name="Render" DisplayName="zélote du Six Day Stilt"/>
@@ -4792,7 +4792,7 @@
   <object Name="Shem -1" Load="Merge">
     <part Name="Render" DisplayName="{{c|Shem -1}}"/>
     <part Name="Description" Short="Shem a augmenté =pronouns.possessive:m= corps au-delà de la forme de base du chromelin en y soudant un manteau à ruches, dissymétrique, en métal de rebut. L’habit est trop grand et trop grandiose pour =pronouns.possessive:f= petite silhouette, mais Shem va et vient avec assurance, en traînant les pieds, comme si =pronouns.subjective= comptait grandir assez pour le remplir."/>
-    <part Name="Memorial" Eulogies="Barathrumites::Tu étais parfait dans chaque itération."/>
+    <part Name="Memorial" Eulogies="Barathrumites::Chacune de tes itérations était parfaite."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Otho" Load="Merge">
@@ -4831,59 +4831,59 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Tungsten Carbide Axe-Fist" Load="Merge">
-    <part Name="Render" DisplayName="poing à hache au carbure de tungstène"/>
+    <part Name="Render" DisplayName="poing-hache en carbure de tungstène"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sparafucile" Load="Merge">
     <part Name="Render" DisplayName="Sparafucile"/>
     <part Name="Description" Short="Des doigts longs et fins à l’extrême poussent les quelques micromètres qu’il faut pour ajuster une lentille de visée ou régler l’oscillateur d’une poignée vibro. À votre approche, =pronouns.subjective= =verb:tourner:afterpronoun= =pronouns.possessive:m= attention vers vous, pour regarder et lire vos paroles."/>
-    <part Name="Memorial" Eulogies="Barathrumites::Tu as vu le destin devant toi et tu l’as tenu près. Nous n’avions pas ton regard ; pardonnez-nous. Nous t’aimons tant."/>
+    <part Name="Memorial" Eulogies="Barathrumites::Tu as vu le destin devant toi et tu l’as serré contre toi. Nous n’avions pas ton regard ; pardonne-nous, nous t’en prions. Nous t’aimons tant."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Jacobo" Load="Merge">
     <part Name="Render" DisplayName="Jacobo"/>
     <part Name="Description" Short="=pronouns.Possessive:m= visage est petit et tondu de tout poil, et une rondure d’argent luisante orne =pronouns.possessive:m= oreille droite. Tous =pronouns.possessive:pl= piquants sont taillés avec une précision impeccable."/>
-    <part Name="Memorial" Eulogies="Barathrumites::Alors que vous vous baignez dans sa lumière et posez vos nombreuses questions, cher ami, remettez à votre mémoire les réponses que vous recevez, afin que vous puissiez me les dire quand je vous rejoindrai."/>
+    <part Name="Memorial" Eulogies="Barathrumites::Tandis que tu baignes dans Sa lumière et que tu poses tes nombreuses questions, ami très cher, grave dans ta mémoire les réponses que tu reçois, afin de me les dire quand je te rejoindrai."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Dardi" Load="Merge">
     <part Name="Render" DisplayName="Dardi"/>
     <part Name="Description" Short="Le gros urshiib est poudré d’épices et mouillé de graisse miellée, et =pronouns.subjective= =verb:sentir:afterpronoun= tout un mélange : champignon chaud, encre écœurante, safran et langue cuite."/>
-    <part Name="Memorial" Eulogies="Barathrumites::Aujourd’hui, nous sommes privés d’un artisan passionné et d’un scientifique dévoué. Nous vous louons, de chez vous jusqu’au heptagone."/>
+    <part Name="Memorial" Eulogies="Barathrumites::Aujourd’hui, nous perdons un artisan passionné et un savant dévoué. Nous te louons, du foyer à l’heptagone."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Hortensa" Load="Merge">
     <part Name="Render" DisplayName="Hortensa"/>
     <part Name="Description" Short="Des mèches grises et la peau plissée autour de =pronouns.possessive:pl= yeux signalent la place d’Hortensa, loin vers la droite sur la ligne du temps d’une vie, mais =pronouns.possessive:f= charpente reste droite, =pronouns.possessive:pl= mains restent adroites, et =pronouns.possessive:pl= muscles sont pleins de galbe et prompts à répondre. =pronouns.Possessive:m= maintien est net et l’âge ne l’a pas amolli ; =pronouns.possessive:pl= lèvres se pincent dans la tension de la pensée rationnelle. Mais =pronouns.subjective= =verb:être:afterpronoun= à l’aise ; =pronouns.possessive:pl= mouvements sont sans hâte. Il y a des traces de joie et de chaleur sur =pronouns.possessive:m= visage ; elles transparaissent à travers les couches denses de tissu nées d’une routine soigneuse."/>
-    <part Name="Memorial" Eulogies="Barathrumites::Mère de la vie, la source des solutions, ton bonheur va nous manquer tant."/>
+    <part Name="Memorial" Eulogies="Barathrumites::Mère des fioles, source des solutions, ton joyeux bouillonnement va tant nous manquer."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Iseppa" Load="Merge">
     <part Name="Render" DisplayName="Iseppa"/>
     <part Name="Description" Short="Les yeux Mer Pâle de la douce urshiib parviennent à une sorte de paradoxe focal. Ils semblent se fixer à la fois sur l’impossiblement proche, les vis et les attaches qu’=pronouns.subjective= =verb:trier:afterpronoun= devant =pronouns.objective=, et sur l’impossiblement lointain, l’horizon de la pensée accessible. =pronouns.Possessive:pl= paupières reposent bas, lasses de ces deux tâches."/>
-    <part Name="Memorial" Eulogies="Barathrumites::Notre philosophe de l’époque, vous êtes en deuil et célébré. Que ce soit le repos sans rêve dont vous avez parlé avec tant de longing."/>
+    <part Name="Memorial" Eulogies="Barathrumites::Philosophe de nos heures de corvée, nous te pleurons et nous te célébrons. Puisse ce repos être celui, sans rêves, dont tu parlais avec tant de désir."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Neek" Load="Merge">
     <part Name="Render" DisplayName="Neek"/>
     <part Name="Description" Short="=pronouns.Possessive:m= visage est tendre, propre et piqueté de poils minuscules. =pronouns.Possessive:pl= cheveux sont gélatinés et moulés en un rectangle tranchant. =pronouns.Possessive:pl= yeux sont clairs et grands ouverts. Des vêtements bizarres pendent autour de =pronouns.possessive:f= charpente étroite, et =pronouns.possessive:pl= doigts s’agitent en une asynchronie à motifs. De temps à autre, =pronouns.subjective= =verb:décocher:afterpronoun= un sourire radieux et =verb:figer:afterpronoun= =pronouns.possessive:m= mouvement, avant de reprendre comme si de rien n’était."/>
-    <part Name="Memorial" Eulogies="Barathrumites::Ce que nous avons appris de votre génie sera gardé pour les générations à venir."/>
+    <part Name="Memorial" Eulogies="Barathrumites::Tu avais toujours un message, et on t’écoutait trop rarement. Ce que nous avons glané de ton génie sera chéri de génération en génération."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Mafeo" Load="Merge">
     <part Name="Render" DisplayName="Mafeo"/>
     <part Name="Description" Short="Une fière crinière de soies, partagée par une raie, encadre un large sourire. À plusieurs de ces soies sont nouées, par du fil, des clochettes grosses comme le pouce, censées attirer l’attention des clients."/>
-    <part Name="Memorial" Eulogies="Barathrumites::Nous vous avons manqué, brillants parents, où que l’on raconte des histoires, nous saurons que vous êtes là avec les cloches allumées."/>
+    <part Name="Memorial" Eulogies="Barathrumites::Tu nous manques, lumineux parent. Partout où l’on racontera des histoires, nous saurons que tu es là, toutes clochettes dehors."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Aloysius" Load="Merge">
     <part Name="Render" DisplayName="Aloysius"/>
     <part Name="Description" Short="Du poil blanc et des plis de peau éclosent aux coins de =pronouns.possessive:pl= yeux timides. =pronouns.Subjective= =verb:faire courir:afterpronoun= un boulon de rechange sur =pronouns.possessive:pl= jointures, prêt à réparer pour la mille et unième fois un chromelin dans le besoin plutôt que de causer avec quelqu’un d’autre."/>
-    <part Name="Memorial" Eulogies="Barathrumites::Aloysius, si tu persistes dans le bleu pâle à parcourir le monde mince, dis-moi. J’attends impatiemment ton retour."/>
+    <part Name="Memorial" Eulogies="Barathrumites::Je pleure mon ami si cher. Aloysius, si tu persistes, en bleu pâle, à vaciller à travers le monde mince... dis-le-moi. Je t’attends avec impatience."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="OthoCopy" Load="Merge">
-    <part Name="Render" DisplayName="bibliothécaire Urshiib"/>
+    <part Name="Render" DisplayName="bibliothécaire urshiib"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MafeoCopy" Load="Merge">
@@ -4998,11 +4998,11 @@
     <part Name="Epithets" Primary="du Cloaque"/>
     <part Name="Description" Short="Une limace est devenue trop grande pour que =pronouns.possessive:m= anatomie sache que faire. Des bulles de bouillon puant crèvent sur des pores respiratoires larges comme des coudes, et une cinquième phase de la matière, pareille à de l’ordure, suinte de =pronouns.possessive:m= manteau encroûté et descend la carène tranchante de =pronouns.possessive:m= dos. Là où la nature a eu la décence de finir le corps de la limace commune en un pied musculeux, la queue de Slog est un tuyau de cale étranglé d’un sphincter, dont =pronouns.subjective= =verb:se servir:afterpronoun= pour vomir une infecte puanteur d’eau sur =pronouns.possessive:pl= alentours."/>
     <xtagGrammar Proper="true" gender="m"/>
-    <tag Name="SharesRecipeText" Value="Tu sais pourquoi je suis ici, Slog."/>
+    <tag Name="SharesRecipeText" Value="Vous savez pourquoi je suis ici, Slog."/>
   </object>
   <object Name="Slog Bands" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|bandes de broyage}}"/>
-    <xtagGrammar gender="f"/>
+    <part Name="Render" DisplayName="{{Y|anneaux broyeurs}}"/>
+    <xtagGrammar gender="m"/>
   </object>
   <object Name="Bilge Sphincter" Load="Merge">
     <part Name="Render" DisplayName="{{w|sphincter de cale}}"/>
@@ -5022,7 +5022,7 @@
   </object>
   <object Name="Skybear" Load="Merge">
     <part Name="Render" DisplayName="Saad Amus"/>
-    <part Name="Titles" Primary="l’ours du ciel"/>
+    <part Name="Titles" Primary="l’Ours du ciel"/>
     <part Name="Description" Short="Un homme entier est formé d’une étoffe de peau où se retrouvent la diffusion sous la surface et les imperfections en ruisselets du marbre sculpté. =pronouns.Subjective= =verb:être:afterpronoun= blanc et rose, empourpré de la sanguinité d’un clair de lune filtré par un tamis de chrome monofilament. Les yeux attirés vers un point qui dure, =pronouns.subjective= =verb:jeter:afterpronoun= un regard furieux sur un monde devenu méconnaissable."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
@@ -5087,7 +5087,7 @@
   <object Name="Hamilcrab" Load="Merge">
     <part Name="Render" DisplayName="Hamilcrab"/>
     <part Name="Titles" Ordinary="marchand cyclopéen"/>
-    <part Name="SecretObjectTalk" text="la boutique de Hamilcrab" message="Vous connaissez maintenant l’emplacement de {{M|la boutique de Hamilcrab}}."/>
+    <part Name="SecretObjectTalk" text="La boutique de Hamilcrab" message="Vous connaissez maintenant l’emplacement de {{M|la boutique de Hamilcrab}}."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="k-Goninon" Load="Merge">
@@ -5101,11 +5101,11 @@
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Writhing Spike" Load="Merge">
-    <part Name="Render" DisplayName="{{K|épingle de torsion}}"/>
+    <part Name="Render" DisplayName="{{K|pique qui se tord}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Writhing Cable" Load="Merge">
-    <part Name="Render" DisplayName="{{K|câble de torsion}}"/>
+    <part Name="Render" DisplayName="{{K|câble qui se tord}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Glossy Hull" Load="Merge">
