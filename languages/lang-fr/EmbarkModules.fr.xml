@@ -3,7 +3,7 @@
   <module Class="XRL.CharacterBuilds.Qud.QudGamemodeModule">
     <window ID="Chargen/Modes">
       <title>: choisir le mode de jeu :</title>
-      <name>Mode de jeu</name>
+      <name>Modes de jeu</name>
     </window>
     <modes>
       <mode ID="Tutorial" Title="Tutoriel">
@@ -13,12 +13,12 @@
       </mode>
       <mode ID="Classic" Title="Classique">
         <description>
-          Permadeath : si vous mourez, vous perdez votre personnage.
+          Mort permanente : quand vous mourez, vous perdez votre personnage.
               </description>
       </mode>
       <mode ID="Roleplay" Title="Jeu de rôle">
         <description>
-          Points de sauvegarde dans les colonies.
+          Points de contrôle dans les colonies.
               </description>
       </mode>
       <mode ID="Wander" Title="Randonnée">
@@ -26,7 +26,7 @@
           {{c|∙}} La plupart des créatures sont neutres envers vous au départ.
           {{c|∙}} Tuer ne rapporte pas d’XP.
           {{c|∙}} Les découvertes et le rituel de l’eau rapportent plus d’XP.
-          {{c|∙}} Points de sauvegarde dans les colonies.
+          {{c|∙}} Points de contrôle dans les colonies.
               </description>
       </mode>
       <mode ID="Daily" Title="Partie du jour">
@@ -43,9 +43,9 @@
       <title>: choisir le type de personnage :</title>
     </window>
     <types>
-      <type ID="Pregen" Title="Préparations">
+      <type ID="Pregen" Title="Prédéfinis">
         <description>
-          Choisissez parmi plusieurs personnages prédéfinis. Une fois que vous vous sentez à l’aise, vous pourrez les personnaliser.
+          Choisissez parmi plusieurs personnages prédéfinis. Une fois à l’aise, vous pourrez les personnaliser.
                </description>
       </type>
       <type ID="New" Title="Nouveau">
@@ -53,17 +53,17 @@
           Créez un nouveau personnage.
               </description>
       </type>
-      <type ID="Random" Title="Le hasard">
+      <type ID="Random" Title="Aléatoire">
         <description>
-          Jouez un personnage aléatoire.
+          Tirez un personnage au hasard.
               </description>
       </type>
       <type ID="Library" Title="Bibliothèque">
         <description>
-          Choisissez un personnage de votre bibliothèque de construction.
+          Choisissez un personnage dans votre bibliothèque de configurations.
               </description>
       </type>
-      <type ID="Last" Title="La dernière">
+      <type ID="Last" Title="Dernier">
         <description>
           Rejouez le dernier personnage que vous avez joué.
               </description>
@@ -72,8 +72,8 @@
   </module>
   <module Class="XRL.CharacterBuilds.Qud.QudBuildLibraryModule">
     <window ID="Chargen/BuildLibrary">
-      <name>Construire une bibliothèque</name>
-      <title>: construire une bibliothèque :</title>
+      <name>Bibliothèque de configurations</name>
+      <title>: bibliothèque de configurations :</title>
     </window>
   </module>
   <module Class="XRL.CharacterBuilds.Qud.QudGenotypeModule">
@@ -84,83 +84,83 @@
   </module>
   <module Class="XRL.CharacterBuilds.Qud.QudPregenModule">
     <window ID="Chargen/Pregens">
-      <name>Archétype</name>
-      <title>: choisir le pré-défini :</title>
+      <name>Personnages prédéfinis</name>
+      <title>: choisir un personnage prédéfini :</title>
     </window>
     <pregens>
-      <pregen ID="Praetorian Prime" Name="Première prétorienne">
+      <pregen ID="Praetorian Prime" Name="Prétorien Prime">
         <description>
-{{c|∙}} Combat basé sur les charges
+{{c|∙}} Combattant de corps à corps, par la charge
 {{c|∙}} Commence avec la vision nocturne
 {{c|∙}} {{W|Le plus robuste}} pour débuter
               </description>
       </pregen>
-      <pregen ID="First Gardener" Name="Le premier jardinier">
+      <pregen ID="First Gardener" Name="Premier Jardinier">
         <description>
-{{c|∙}} Combattant hybride mélée et à distance
-{{c|∙}} Commence avec Cuisiner et Rassembler
+{{c|∙}} Combattant hybride, au corps à corps et à distance
+{{c|∙}} Commence avec Cuisine et collecte
 {{c|∙}} {{W|Très robuste}} pour débuter
               </description>
       </pregen>
-      <pregen ID="First Child of the Hearth" Name="Le premier enfant de l’Âtre">
+      <pregen ID="First Child of the Hearth" Name="Premier Enfant de l’Âtre">
         <description>
-{{c|∙}} Combattant de mélée et combattant lourd
-{{c|∙}} Commence avec Os de la main en carbure
+{{c|∙}} Combattant de corps à corps et cogneur extrême
+{{c|∙}} Commence avec des os de la main en carbure
 {{c|∙}} {{W|Très robuste}} pour débuter
               </description>
       </pregen>
-      <pregen ID="Marsh Taur" Name="Taur des Marais">
+      <pregen ID="Marsh Taur" Name="Taur des marais">
         <description>
-{{c|∙}} Combattant à charge
+{{c|∙}} Combattant de corps à corps, par la charge
 {{c|∙}} Peut geler les ennemis
-{{c|∙}} Très maniable
+{{c|∙}} Très mobile
 {{c|∙}} {{W|Le plus robuste}} pour débuter
               </description>
       </pregen>
-      <pregen ID="Dream Tortoise" Name="Tortue Onirique">
+      <pregen ID="Dream Tortoise" Name="Tortue onirique">
         <description>
-{{c|∙}} Combattant de méle
-{{c|∙}} Très bien armé.
-{{c|∙}} Émet du gaz soporifique pour affaiblir les ennemis
+{{c|∙}} Combattant de corps à corps
+{{c|∙}} Très cuirassé
+{{c|∙}} Émet du gaz soporifique pour neutraliser les ennemis
 {{c|∙}} {{W|Très robuste}} pour débuter
               </description>
       </pregen>
       <pregen ID="Gunwing" Name="Pistociel">
         <description>
-{{c|∙}} Combattant à distance
-{{c|∙}} Rapide et maniable
+{{c|∙}} Combattant surtout à distance
+{{c|∙}} Rapide et mobile
 {{c|∙}} Vole
 {{c|∙}} {{W|Très robuste}} pour débuter
               </description>
       </pregen>
-      <pregen ID="Star-Eye Esper" Name="Esper à l’oeil étoilé">
+      <pregen ID="Star-Eye Esper" Name="Esper à l’œil étoilé">
         <description>
-{{c|∙}} Combattant à distance basé sur l’esprit
-{{c|∙}} Contrôle efficace de la foule et vision de la carte
-{{c|∙}} Difficulté {{W|moyenne}}
+{{c|∙}} Combattant mental, à distance
+{{c|∙}} Contrôle de foule efficace et vision de la carte
+{{c|∙}} {{W|Moyennement robuste}} pour débuter
               </description>
       </pregen>
       <pregen ID="Firefrond" Name="Brûlefeuille">
         <description>
-{{c|∙}} Combattant hybride et lanceur mental
+{{c|∙}} Combattant hybride : corps à corps et pouvoirs mentaux
 {{c|∙}} Peut mettre le feu aux ennemis
-{{c|∙}} Fait pousser des plantes récoltables à proximité.
-{{c|∙}} Un vrai {{W|défi}}
+{{c|∙}} Fait pousser des plantes récoltables à proximité
+{{c|∙}} {{W|Un défi}} pour débuter
               </description>
       </pregen>
       <pregen ID="bzzzt" Name="bzzzt">
         <description>
-{{c|∙}} Combattant hybride et attaquant électrique
-{{c|∙}} Pose des pièges
-{{c|∙}} Commence avec la Vision nocturne
-{{c|∙}} Un vrai {{W|défi}}
+{{c|∙}} Combattant hybride : corps à corps et attaques électriques
+{{c|∙}} Creuse sous terre et pose des pièges
+{{c|∙}} Commence avec la vision nocturne
+{{c|∙}} {{W|Un défi}} pour débuter
               </description>
       </pregen>
     </pregens>
   </module>
   <module Class="XRL.CharacterBuilds.Qud.QudSubtypeModule">
     <window ID="Chargen/ChooseSubtypes">
-      <name>Les sous-types</name>
+      <name>Sous-types</name>
       <title>: choisir le sous-type :</title>
     </window>
     <window ID="Chargen/ChooseSubtypesCategory">
@@ -177,19 +177,19 @@
   <module Class="XRL.CharacterBuilds.Qud.QudAttributesModule">
     <window ID="Chargen/PickAttributes">
       <title>: choisir les attributs :</title>
-      <name>Les attributs</name>
+      <name>Attributs</name>
     </window>
   </module>
   <module Class="XRL.CharacterBuilds.Qud.QudCyberneticsModule">
     <window ID="Chargen/Cybernetic">
-      <name>La cybernétique</name>
+      <name>Implants cybernétiques</name>
       <title>: choisir un implant cybernétique :</title>
     </window>
   </module>
   <module Class="XRL.CharacterBuilds.Qud.QudBuildSummaryModule">
     <window ID="Chargen/BuildSummary">
       <name>Résumé</name>
-      <title>: construire un résumé :</title>
+      <title>: résumé de la configuration :</title>
     </window>
   </module>
   <module Class="XRL.CharacterBuilds.Qud.QudCustomizeCharacterModule">
@@ -242,7 +242,7 @@
       </location>
       <location ID="JoppaTutorial" Name="un caravansérail englouti">
         <description>
-          Vous arrivez à la périphérie de Qud.
+          Vous arrivez aux confins de Qud.
               </description>
       </location>
     </locations>

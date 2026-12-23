@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <genotypes Lang="fr" Encoding="utf-8">
   <genotype Name="Mutated Human" DisplayName="Humain mutant">
-    <stat Name="Strength" ChargenDescription="Votre {{W|Force}} détermine à quel point vous pénétrerez efficacement l’armure de vos adversaires avec des attaques de combat, combien de dégâts vos attaques de combat causent, votre capacité à résister aux mouvements forcés et votre capacité de transport."/>
-    <stat Name="Agility" ChargenDescription="Votre {{W|Agilité}} détermine votre précision avec les armes de combat et de rang et votre capacité à esquiver les attaques."/>
-    <stat Name="Toughness" ChargenDescription="Votre {{W|Endurance}} détermine le nombre de points de vie, votre taux de guérison naturel et votre capacité à résister aux maladies et aux poisons."/>
-    <stat Name="Intelligence" ChargenDescription="Votre {{W|Intelligence}} détermine le nombre de points de compétence et votre capacité à examiner les artefacts."/>
-    <stat Name="Willpower" ChargenDescription="Votre {{W|Volonté}} modifie le temps de recharge de vos capacités activées, détermine votre capacité à résister aux attaques mentales et modifie votre taux de guérison naturel."/>
-    <stat Name="Ego" ChargenDescription="Votre {{W|Égo}} détermine la puissance de vos mutations mentales, votre capacité à négocier avec les marchands et votre capacité à dominer la volonté des autres êtres vivants."/>
+    <stat Name="Strength" ChargenDescription="Votre {{W|Force}} détermine l’efficacité avec laquelle vous pénétrez l’armure de vos adversaires au corps à corps, les dégâts que vous infligez au corps à corps, votre capacité à résister aux déplacements forcés et votre capacité de charge."/>
+    <stat Name="Agility" ChargenDescription="Votre {{W|Agilité}} détermine votre précision avec les armes de corps à corps et à distance, et votre capacité à esquiver les attaques."/>
+    <stat Name="Toughness" ChargenDescription="Votre {{W|Endurance}} détermine votre nombre de points de vie, votre vitesse de guérison naturelle et votre capacité à résister au poison et aux maladies."/>
+    <stat Name="Intelligence" ChargenDescription="Votre {{W|Intelligence}} détermine votre nombre de points de compétence et votre capacité à examiner les artefacts."/>
+    <stat Name="Willpower" ChargenDescription="Votre {{W|Volonté}} modifie le temps de recharge de vos capacités activées, détermine votre capacité à résister aux attaques mentales et modifie votre vitesse de guérison naturelle."/>
+    <stat Name="Ego" ChargenDescription="Votre {{W|Ego}} détermine la puissance de vos mutations mentales, votre capacité à marchander avec les commerçants et votre capacité à dominer la volonté des autres êtres vivants."/>
   </genotype>
   <genotype Name="True Kin" DisplayName="Pur-souche">
-    <stat Name="Strength" ChargenDescription="Votre {{W|Force}} détermine à quel point vous pénétrerez efficacement l’armure de vos adversaires avec des attaques de combat, combien de dégâts vos attaques de combat causent, votre capacité à résister aux mouvements forcés et votre capacité de transport."/>
-    <stat Name="Agility" ChargenDescription="Votre {{W|Agilité}} détermine votre précision avec les armes de combat et de rang et votre capacité à esquiver les attaques."/>
-    <stat Name="Toughness" ChargenDescription="Votre {{W|Endurance}} détermine le nombre de points de vie, votre taux de guérison naturel et votre capacité à résister aux maladies et aux poisons."/>
-    <stat Name="Intelligence" ChargenDescription="Votre {{W|Intelligence}} détermine le nombre de points de compétence et votre capacité à examiner les artefacts."/>
-    <stat Name="Willpower" ChargenDescription="Votre {{W|Volonté}} modifie le temps de recharge de vos capacités activées, détermine votre capacité à résister aux attaques mentales et modifie votre taux de guérison naturel."/>
-    <stat Name="Ego" ChargenDescription="Votre {{W|Égo}} détermine la puissance de votre capacité à négocier avec les marchands et votre capacité à dominer les volontés des autres êtres vivants."/>
+    <stat Name="Strength" ChargenDescription="Votre {{W|Force}} détermine l’efficacité avec laquelle vous pénétrez l’armure de vos adversaires au corps à corps, les dégâts que vous infligez au corps à corps, votre capacité à résister aux déplacements forcés et votre capacité de charge."/>
+    <stat Name="Agility" ChargenDescription="Votre {{W|Agilité}} détermine votre précision avec les armes de corps à corps et à distance, et votre capacité à esquiver les attaques."/>
+    <stat Name="Toughness" ChargenDescription="Votre {{W|Endurance}} détermine votre nombre de points de vie, votre vitesse de guérison naturelle et votre capacité à résister au poison et aux maladies."/>
+    <stat Name="Intelligence" ChargenDescription="Votre {{W|Intelligence}} détermine votre nombre de points de compétence et votre capacité à examiner les artefacts."/>
+    <stat Name="Willpower" ChargenDescription="Votre {{W|Volonté}} modifie le temps de recharge de vos capacités activées, détermine votre capacité à résister aux attaques mentales et modifie votre vitesse de guérison naturelle."/>
+    <stat Name="Ego" ChargenDescription="Votre {{W|Ego}} détermine votre capacité à marchander avec les commerçants et votre capacité à dominer la volonté des autres êtres vivants."/>
   </genotype>
 </genotypes>

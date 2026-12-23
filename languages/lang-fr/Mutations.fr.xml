@@ -24,7 +24,7 @@
     </mutation>
   </category>
   <category Name="Physical" DisplayName="{{G|Mutations physiques}}">
-    <mutation Name="Adrenal Control" DisplayName="Contrôle surrénalien" BearerDescription="ceux qui contrôlent leurs glandes surrénales">
+    <mutation Name="Adrenal Control" DisplayName="Contrôle surrénalien" BearerDescription="ceux qui maîtrisent leurs glandes surrénales">
       <description>
         <p>Vous régulez la libération d’adrénaline de votre corps.</p>
       </description>
@@ -34,7 +34,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Beak" DisplayName="Bec" BearerDescription="ceux qui ont des becs">
+    <mutation Name="Beak" DisplayName="Bec" BearerDescription="ceux qui ont un bec">
       <description>
         <p>Votre visage porte un aspect un peu étrange (<stat Name="BeakName"/>).</p>
         <br/>
@@ -46,7 +46,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Burrowing Claws" DisplayName="Griffes de creusement" BearerDescription="les excavateurs">
+    <mutation Name="Burrowing Claws" DisplayName="Griffes de creusement" BearerDescription="les fouisseurs">
       <description>
         <p>Vous avez des griffes de pelle qui peuvent creuser la terre.</p>
       </description>
@@ -62,11 +62,11 @@
           </case>
         </switch>
         <p>
-          <gametext>=weapon.Name|pluralize= sont également un =weaponClass.name= arme naturelle de classe qui inflige <stat Name="Damage"/> dommages à la base sur les non-murs</gametext>
+          <gametext>=weapon.Name|pluralize= comptent aussi comme des armes naturelles de type =weaponClass.name= et infligent <stat Name="Damage"/> dégâts de base à tout ce qui n’est pas un mur</gametext>
         </p>
       </leveltext>
     </mutation>
-    <mutation Name="Carapace" DisplayName="Carapace" BearerDescription="le carapacé">
+    <mutation Name="Carapace" DisplayName="Carapace" BearerDescription="les porteurs de carapace">
       <description>
         <p>Vous êtes protégé par une carapace durable.</p>
       </description>
@@ -91,16 +91,16 @@
         <p>Vous ne pouvez pas porter d’armure.</p>
       </leveltext>
     </mutation>
-    <mutation Name="Corrosive Gas Generation" DisplayName="Génération de gaz corrosif" BearerDescription="qui éjectent des gaz corrosifs">
+    <mutation Name="Corrosive Gas Generation" DisplayName="Génération de gaz corrosif" BearerDescription="ceux qui exhalent un gaz corrosif">
       <description>
         <p>Vous libérez une explosion de <stat Name="GasName"/> autour de vous.</p>
       </description>
       <leveltext>
-        <p>Dégage du gaz pour <stat Name="Duration"/>
+        <p>Libère du gaz pendant <stat Name="Duration"/>
         </p>
         <switch Name="LevelMatch">
           <case Value="raise">
-            <p>{{rules|Augmenté <stat Name="LevelEffectDescription"/>}}</p>
+            <p>{{rules|Augmente <stat Name="LevelEffectDescription"/>}}</p>
           </case>
           <case Value="lower">
             <p>{{rules|Réduit <stat Name="LevelEffectDescription"/>}}</p>
@@ -109,7 +109,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Double-muscled" DisplayName="Double-muscled" BearerDescription="le double musclé">
+    <mutation Name="Double-muscled" DisplayName="Doublement musclé" BearerDescription="les doublement musclés">
       <description>
         <p>Vous êtes doté d’une force énorme.</p>
       </description>
@@ -152,7 +152,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Flaming Ray" DisplayName="Rayon de flamme" BearerDescription="Les mains enflammées">
+    <mutation Name="Flaming Ray" DisplayName="Rayon de flamme" BearerDescription="ceux dont les mains s’enflamment">
       <description>
         <p>Vous émettez un rayon de flamme<switch Name="BodyPartName">
             <case Value=""/>
@@ -168,7 +168,7 @@
         </p>
       </leveltext>
     </mutation>
-    <mutation Name="Freezing Ray" DisplayName="Rayon de gel" BearerDescription="Les mains gelées">
+    <mutation Name="Freezing Ray" DisplayName="Rayon de gel" BearerDescription="ceux dont les mains sont gelées">
       <description>
         <p>Vous émettez un rayon de gel<switch Name="BodyPartName">
             <case Value=""/>
@@ -184,7 +184,7 @@
         </p>
       </leveltext>
     </mutation>
-    <mutation Name="Heightened Hearing" DisplayName="Audition améliorée" BearerDescription="ceux qui possèdent une audition accrue,">
+    <mutation Name="Heightened Hearing" DisplayName="Audition améliorée" BearerDescription="ceux qui ont l’ouïe fine">
       <description>
         <p>Vous possédez une audition anormalement aiguë.</p>
       </description>
@@ -200,7 +200,7 @@
         </switch>
       </leveltext>
     </mutation>
-    <mutation Name="Heightened Quickness" DisplayName="Rapidité accrue" BearerDescription="La rapidité accrue">
+    <mutation Name="Heightened Quickness" DisplayName="Rapidité accrue" BearerDescription="les vifs">
       <description>
         <p>Vous êtes doué d’une vitesse extraordinaire.</p>
       </description>
@@ -220,10 +220,10 @@
         <statline Name="ToHitBonus" DisplayName="Bonus au toucher"/>
         <switch Name="LevelMode">
           <case Value="BleedBonus">
-            <p>{{rules|Difficulté et intensité des sauvetés contre le saignement accrues}}</p>
+            <p>{{rules|Difficulté des jets de sauvegarde contre le saignement et intensité de celui-ci accrues}}</p>
           </case>
           <case Value="LevelUp">
-            <p>{{rules|Difficulté des sauvetés contre le saignement accrue}}</p>
+            <p>{{rules|Difficulté des jets de sauvegarde contre le saignement accrue}}</p>
           </case>
           <default>
             <p>Les attaques de déchirure peuvent provoquer des saignements</p>
@@ -239,7 +239,7 @@
         </p>
       </leveltext>
     </mutation>
-    <mutation Name="Metamorphosis" DisplayName="Métamorphose" BearerDescription="transformateurs">
+    <mutation Name="Metamorphosis" DisplayName="Métamorphose" BearerDescription="les métamorphes">
       <description>
         <p>Vous prenez la forme de n’importe quelle créature que vous touchez.</p>
       </description>
@@ -248,7 +248,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Multiple Arms" DisplayName="Bras multiples" BearerDescription="les nombreux bras">
+    <mutation Name="Multiple Arms" DisplayName="Bras multiples" BearerDescription="ceux qui ont de nombreux bras">
       <description>
         <p>Vous avez un ensemble de bras supplémentaires.</p>
       </description>
@@ -257,7 +257,7 @@
           <stat Name="AttackChance"/>% de chance pour chaque bras supplémentaire de réaliser une attaque de mêlée supplémentaire chaque fois que vous réalisez une attaque de mêlée</p>
       </leveltext>
     </mutation>
-    <mutation Name="Multiple Legs" DisplayName="Jambes multiples" BearerDescription="les multiples pattes">
+    <mutation Name="Multiple Legs" DisplayName="Jambes multiples" BearerDescription="ceux qui ont de nombreuses jambes">
       <description>
         <p>Vous avez une paire de jambes supplémentaires.</p>
       </description>
@@ -266,7 +266,7 @@
         <p>+<stat Name="CarryCapacity"/>% de capacité de transport</p>
       </leveltext>
     </mutation>
-    <mutation Name="Night Vision" DisplayName="Vision nocturne" BearerDescription="les nocturnes,">
+    <mutation Name="Night Vision" DisplayName="Vision nocturne" BearerDescription="ceux qui voient dans le noir">
       <description>
         <p>Vous voyez dans le noir.</p>
       </description>
@@ -281,7 +281,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Photosynthetic Skin" DisplayName="Peau photosynthétique" BearerDescription="la peau verte,">
+    <mutation Name="Photosynthetic Skin" DisplayName="Peau photosynthétique" BearerDescription="ceux qui ont la peau verte">
       <description>
         <p>Vous vous réapprovisionnez en absorbant la lumière du soleil à travers votre peau verte.</p>
       </description>
@@ -292,7 +292,7 @@
         <p>+200 réputation avec {{w|racines}}, {{w|arbres}}, {{w|vignes}}, et {{w|le consortium de Phyta}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Quills" DisplayName="Piquants" BearerDescription="le piqueté">
+    <mutation Name="Quills" DisplayName="Piquants" BearerDescription="les porteurs de piquants">
       <description>
         <p>Des centaines de piquants pointus comme des aiguilles couvrent votre corps.</p>
       </description>
@@ -319,7 +319,7 @@
         </p>
       </leveltext>
     </mutation>
-    <mutation Name="Regeneration" DisplayName="Régénération" BearerDescription="ceux qui régénèrent,">
+    <mutation Name="Regeneration" DisplayName="Régénération" BearerDescription="ceux qui se régénèrent">
       <description>
         <p>Vos blessures guérissent très vite.</p>
       </description>
@@ -331,7 +331,7 @@
         <switch Name="NoDecapitate">
           <case Value="false"/>
           <default>
-            <p>{{rules|Vous ne pouvez pas être décapité·e.}}</p>
+            <p>{{rules|On ne peut pas vous décapiter.}}</p>
           </default>
         </switch>
         <switch Name="LevelBelow5">
@@ -346,16 +346,16 @@
         </switch>
       </leveltext>
     </mutation>
-    <mutation Name="Sleep Gas Generation" DisplayName="Génération de gaz dormant" BearerDescription="ceux qui éjectent le gaz du sommeil">
+    <mutation Name="Sleep Gas Generation" DisplayName="Génération de gaz soporifique" BearerDescription="ceux qui exhalent un gaz soporifique">
       <description>
         <p>Vous libérez une explosion de <stat Name="GasName"/> autour de vous.</p>
       </description>
       <leveltext>
-        <p>Dégage du gaz pour <stat Name="Duration"/>
+        <p>Libère du gaz pendant <stat Name="Duration"/>
         </p>
         <switch Name="LevelMatch">
           <case Value="raise">
-            <p>{{rules|Augmenté <stat Name="LevelEffectDescription"/>}}</p>
+            <p>{{rules|Augmente <stat Name="LevelEffectDescription"/>}}</p>
           </case>
           <case Value="lower">
             <p>{{rules|Réduit <stat Name="LevelEffectDescription"/>}}</p>
@@ -365,7 +365,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Slime Glands" DisplayName="Glandes de mucus" BearerDescription="Émetteurs de mucus">
+    <mutation Name="Slime Glands" DisplayName="Glandes à vase" BearerDescription="les cracheurs de vase">
       <description>
         <p>Vous produisez une vase visqueuse que vous pouvez cracher sur les choses.</p>
         <br/>
@@ -377,7 +377,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Spinnerets" DisplayName="Spinnettes" BearerDescription="Tisseurs de toiles">
+    <mutation Name="Spinnerets" DisplayName="Filières" BearerDescription="les tisseurs de toiles">
       <description>
         <p>Vous pouvez tisser des toiles de soie collantes.</p>
       </description>
@@ -430,7 +430,7 @@
         <p>+200 de réputation auprès des {{w|arachnides}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Stinger (Poisoning Venom)" DisplayName="Dard (venin empoisonné)" BearerDescription="ceux dont le dard porte un venin empoisonné">
+    <mutation Name="Stinger (Poisoning Venom)" DisplayName="Dard (venin toxique)" BearerDescription="ceux dont le dard porte un venin toxique">
       <description>
         <p>Vous avez une queue terminée par un dard qui injecte à vos ennemis un venin <stat Name="VenomType"/>.</p>
       </description>
@@ -446,7 +446,7 @@
         <p>+200 de réputation auprès des {{w|arachnides}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Thick Fur" DisplayName="Fourrure épaisse" BearerDescription="le fourré épais">
+    <mutation Name="Thick Fur" DisplayName="Fourrure épaisse" BearerDescription="ceux qui ont une épaisse fourrure">
       <description>
         <p>Vous êtes couvert d’une épaisse couche de fourrure, qui vous protège des éléments.</p>
         <p/>
@@ -456,7 +456,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Triple-jointed" DisplayName="Triple-jointed" BearerDescription="le triple-joint">
+    <mutation Name="Triple-jointed" DisplayName="Articulations triples" BearerDescription="ceux qui ont des articulations triples">
       <description>
         <p>Vos articulations s’étirent beaucoup plus que d’habitude.</p>
       </description>
@@ -466,7 +466,7 @@
           <stat Name="Chance"/> % de chances que Sprint et les compétences exigeant de l’Agilité ne passent pas en recharge après utilisation</p>
       </leveltext>
     </mutation>
-    <mutation Name="Two-headed" DisplayName="Bichépée" BearerDescription="le bi-tête">
+    <mutation Name="Two-headed" DisplayName="Bicéphale" BearerDescription="les bicéphales">
       <description>
         <p>Vous avez deux têtes.</p>
       </description>
@@ -476,7 +476,7 @@
           <stat Name="ShakeOff"/>% de chance au début et à chaque tour de se débarrasser d’un effet négatif sur l’état mental</p>
       </leveltext>
     </mutation>
-    <mutation Name="Two-hearted" DisplayName="Deux cœurs" BearerDescription="et les deux cœurs,">
+    <mutation Name="Two-hearted" DisplayName="Deux cœurs" BearerDescription="ceux qui ont deux cœurs">
       <description>
         <p>Vous avez deux cœurs.</p>
       </description>
@@ -485,7 +485,7 @@
         <p>Vous pouvez courir pendant <stat Name="SprintBonus"/>% plus longtemps.</p>
       </leveltext>
     </mutation>
-    <mutation Name="Wings" DisplayName="Ailes" BearerDescription="le volant">
+    <mutation Name="Wings" DisplayName="Ailes" BearerDescription="les ailés">
       <description>
         <p>Vous volez.</p>
       </description>
@@ -505,7 +505,7 @@
     </mutation>
   </category>
   <category Name="PhysicalDefects" DisplayName="{{R|Défauts physiques}}">
-    <mutation Name="Albino" DisplayName="Albinos" BearerDescription="Albinos et autres">
+    <mutation Name="Albino" DisplayName="Albinos" BearerDescription="les albinos">
       <description>
         <p>Votre peau, vos cheveux et vos yeux sont dépourvus de pigment.</p>
         <br/>
@@ -513,7 +513,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Amphibious" DisplayName="Amphibien" BearerDescription="l’amphibien">
+    <mutation Name="Amphibious" DisplayName="Amphibie" BearerDescription="les amphibies">
       <description>
         <p>Votre peau doit être maintenue humide avec de l’eau fraîche.</p>
         <br/>
@@ -523,7 +523,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Brittle Bones" DisplayName="Os fragiles" BearerDescription="Les os fragiles">
+    <mutation Name="Brittle Bones" DisplayName="Os fragiles" BearerDescription="ceux qui ont les os fragiles">
       <description>
         <p>Vos os sont fragiles.</p>
         <br/>
@@ -531,7 +531,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Nerve Poppy" DisplayName="Papillon nerveux" BearerDescription="ceux qui ne peuvent pas ressentir la douleur">
+    <mutation Name="Nerve Poppy" DisplayName="Pavot nerveux" BearerDescription="ceux qui ne peuvent pas ressentir la douleur">
       <description>
         <p>Vous manquez d’un sens développé de la douleur</p>
         <br/>
@@ -539,7 +539,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Carnivorous" DisplayName="Carnivore" BearerDescription="le carnivore">
+    <mutation Name="Carnivorous" DisplayName="Carnivore" BearerDescription="les carnivores">
       <description>
         <p>Vous mangez exclusivement de la viande.</p>
         <br/>
@@ -551,7 +551,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Cold-Blooded" DisplayName="À sang froid." BearerDescription="Le sang-froid">
+    <mutation Name="Cold-Blooded" DisplayName="À sang froid" BearerDescription="ceux dont le sang est froid">
       <description>
         <p>Votre vitalité dépend de votre température ; à des températures plus élevées, vous êtes plus vif. À des températures plus basses, vous êtes plus torpe.</p>
         <br/>
@@ -561,7 +561,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Electromagnetic Impulse" DisplayName="Impulsion électromagnétique" BearerDescription="ceux qui ne peuvent pas contrôler leurs impulsions électromagnétiques">
+    <mutation Name="Electromagnetic Impulse" DisplayName="Impulsion électromagnétique" BearerDescription="ceux qui ne peuvent pas contrôler leurs pulsations électromagnétiques">
       <description>
         <p>Vous dégagez involontairement des impulsions électromagnétiques, désactivant les robots et les objets autour de vous.</p>
         <br/>
@@ -569,7 +569,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Hooks for Feet" DisplayName="Crochets pour les pieds" BearerDescription="ceux qui ont des crochets aux pieds">
+    <mutation Name="Hooks for Feet" DisplayName="Crochets en guise de pieds" BearerDescription="ceux qui ont des crochets en guise de pieds">
       <description>
         <p>Vous avez <stat Name="BlueprintName"/> Pour les pieds.</p>
         <br/>
@@ -577,7 +577,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Irritable Genome" DisplayName="Génome irritable" BearerDescription="ceux qui ont des génomes irritables">
+    <mutation Name="Irritable Genome" DisplayName="Génome irritable" BearerDescription="ceux qui ont un génome irritable">
       <description>
         <p>Votre génome est irritable et imprévisible.</p>
         <br/>
@@ -586,7 +586,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Myopic" DisplayName="Myope" BearerDescription="le myope">
+    <mutation Name="Myopic" DisplayName="Myope" BearerDescription="les myopes">
       <description>
         <p>Vous êtes myope.</p>
         <br/>
@@ -594,7 +594,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Spontaneous Combustion" DisplayName="Combustion spontanée" BearerDescription="qui se comburent spontanément">
+    <mutation Name="Spontaneous Combustion" DisplayName="Combustion spontanée" BearerDescription="ceux qui s’enflamment spontanément">
       <description>
         <p>Vous éclatez spontanément en flammes.</p>
         <br/>
@@ -602,7 +602,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Tonic Allergy" DisplayName="Allergie aux toniques" BearerDescription="le sujet allergique">
+    <mutation Name="Tonic Allergy" DisplayName="Allergie aux toniques" BearerDescription="les allergiques">
       <description>
         <p>Vous êtes allergique aux toniques.</p>
         <br/>
@@ -613,7 +613,7 @@
     </mutation>
   </category>
   <category Name="Mental" DisplayName="{{G|Mutations mentales}}">
-    <mutation Name="Beguiling" DisplayName="Séduction" BearerDescription="Les séducteurs" BiomeEpithet="le sucre">
+    <mutation Name="Beguiling" DisplayName="Séduction" BearerDescription="les séducteurs" BiomeEpithet="panégyrique">
       <description>
         <p>Vous trompez une créature à proximité pour qu’elle vous serve fidèlement.</p>
       </description>
@@ -625,7 +625,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Burgeoning" DisplayName="Développement" BearerDescription="jardiniers psychiques" BiomeAdjective="épanouissement">
+    <mutation Name="Burgeoning" DisplayName="Foisonnement" BearerDescription="les jardiniers psychiques" BiomeAdjective="foisonnant">
       <description>
         <p>Vous faites pousser des plantes dans une zone voisine, ce qui gêne vos ennemis.</p>
       </description>
@@ -642,7 +642,7 @@
         <p>+200 réputation avec {{w|le consortium de Phyta}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Clairvoyance" DisplayName="Clairvoyance" BearerDescription="le clairvoyant" BiomeEpithet="le panopticon">
+    <mutation Name="Clairvoyance" DisplayName="Clairvoyance" BearerDescription="les clairvoyants" BiomeEpithet="panopticon">
       <description>Vous obtenez brièvement la vision d’une zone voisine.</description>
       <leveltext>
         <statline Name="VisionRadius" DisplayName="Rayon de vision"/>
@@ -650,7 +650,7 @@
         <statline Name="Cooldown" Unit="tour" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Confusion" DisplayName="Confusion" BearerDescription="les énigmes" BiomeEpithet="labyrinthe psychique">
+    <mutation Name="Confusion" DisplayName="Confusion" BearerDescription="les poseurs d’énigmes" BiomeEpithet="labyrinthe psychique">
       <description>Vous confondez les ennemis à proximité.</description>
       <leveltext>
         <p>Les créatures affectées agissent de façon semi-aléatoire et reçoivent un -<stat Name="Penalty"/> Une pénalité pour leurs capacités mentales.</p>
@@ -660,7 +660,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Cryokinesis" DisplayName="Cryokinésie" BearerDescription="les cryomanciens" BiomeEpithet="plaine de gelée">
+    <mutation Name="Cryokinesis" DisplayName="Cryokinésie" BearerDescription="les cryomanciens" BiomeEpithet="prairie de givre">
       <description>Vous faites frissonner une zone voisine avec votre esprit.</description>
       <leveltext>
         <switch Name="LevelMatch">
@@ -682,7 +682,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Disintegration" DisplayName="Désintégration" BearerDescription="décomposants" BiomeAdjective="résonance rapide">
+    <mutation Name="Disintegration" DisplayName="Désintégration" BearerDescription="les désintégrateurs" BiomeAdjective="à résonance rapide">
       <description>Vous désintégrez la matière voisine.</description>
       <leveltext>
         <statline Name="Area" DisplayName="Surface de la région"/>
@@ -704,15 +704,15 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Ego Projection" DisplayName="Projection de l’ego" BearerDescription="Ceux qui projettent leur ego sur le monde physique" BiomeAdjective="réfractive psychique">
+    <mutation Name="Ego Projection" DisplayName="Projection de l’ego" BearerDescription="ceux qui projettent leur ego sur le monde physique" BiomeAdjective="à réfraction psychique">
       <description>Par la seule force de volonté, vous accomplissez des exploits physiques surprenants.</description>
       <leveltext>
-        <p>Augmente un attribut physique d’un montant égal au double de votre bonus d’Égo</p>
+        <p>Augmente un attribut physique d’un montant égal au double de votre bonus d’Ego</p>
         <statline Name="Duration" DisplayName="Durée"/>
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Force Bubble" DisplayName="Bulle de force" BearerDescription="Les gens de la bulle" BiomeAdjective="à bulles">
+    <mutation Name="Force Bubble" DisplayName="Bulle de force" BearerDescription="les gens des bulles" BiomeAdjective="à bulles">
       <description>Vous générez un champ de force autour de vous.</description>
       <leveltext>
         <p>Crée un champ de force 3x3 centré sur vous</p>
@@ -721,7 +721,7 @@
         <p>Vous pouvez tirer des missiles à travers le champ de force.</p>
       </leveltext>
     </mutation>
-    <mutation Name="Force Wall" DisplayName="Paroi de force" BearerDescription="architectes des murs de force" BiomeEpithet="bastion de la force">
+    <mutation Name="Force Wall" DisplayName="Paroi de force" BearerDescription="les architectes de parois de force" BiomeEpithet="bastion de la force">
       <description>Vous générez un mur de force qui protège vous contre vos ennemis.</description>
       <leveltext>
         <p>Il crée 9 carrés contigus de champ de force immobile.</p>
@@ -730,7 +730,7 @@
         <p>Vous pouvez tirer des missiles à travers le champ de force.</p>
       </leveltext>
     </mutation>
-    <mutation Name="Kindle" DisplayName="Kindle" BearerDescription="des kindlers" BiomeAdjective="petit bois">
+    <mutation Name="Kindle" DisplayName="Embrasement" BearerDescription="les allumeurs de feux" BiomeAdjective="embrasé">
       <description>
         <p>Vous allumez un petit feu avec votre esprit.</p>
         <br/>
@@ -739,7 +739,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Light Manipulation" DisplayName="Manipulation de la lumière" BearerDescription="manipulateurs de lumière" BiomeAdjective="éclairée">
+    <mutation Name="Light Manipulation" DisplayName="Manipulation de la lumière" BearerDescription="les manipulateurs de lumière" BiomeAdjective="éclairé">
       <description>
         <p>Vous manipulez la lumière à votre avantage.</p>
       </description>
@@ -753,7 +753,7 @@
           <stat Name="ReflectChance"/>% de chance de refléter les dommages causés par la lumière</p>
       </leveltext>
     </mutation>
-    <mutation Name="Mass Mind" DisplayName="Cerveau de masse" BearerDescription="Ceux qui tapent sur le Cerveau de masse" BiomeEpithet="Mass Mind">
+    <mutation Name="Mass Mind" DisplayName="Esprit collectif" BearerDescription="ceux qui puisent dans l’Esprit collectif" BiomeEpithet="assemblée d’esprits">
       <description>
         <p>Vous vous connectez à l’esprit collectif et vous volez le pouvoir des autres espers.</p>
       </description>
@@ -770,10 +770,10 @@
             <p>{{rules|Risque réduit qu’un autre esper vous vole vos pouvoirs}}</p>
           </default>
         </switch>
-        <p>- 200 réputation avec {{w|les chercheurs du Voie sans regard}}</p>
+        <p>- 200 réputation avec {{w|les Chercheurs de la Voie sans regard}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Mental Mirror" DisplayName="Miroir mental" BearerDescription="le réflexe mental" BiomeEpithet="steppe-miroir">
+    <mutation Name="Mental Mirror" DisplayName="Miroir mental" BearerDescription="ceux dont l’esprit réfléchit" BiomeEpithet="steppe-miroir">
       <description>
         <p>Vous reflétez les attaques mentales de vos agresseurs.</p>
       </description>
@@ -783,7 +783,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Precognition" DisplayName="Précognition" BearerDescription="le voyant" BiomeEpithet="site à venir">
+    <mutation Name="Precognition" DisplayName="Précognition" BearerDescription="ceux qui connaissent l’avenir" BiomeEpithet="site à venir">
       <description>
         <p>Vous jetez un coup d’œil dans votre proche avenir.</p>
       </description>
@@ -794,7 +794,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Psychometry" DisplayName="Psychométrie" BearerDescription="les personnes psychométriquement sensibles" BiomeAdjective="rétrocognate">
+    <mutation Name="Psychometry" DisplayName="Psychométrie" BearerDescription="ceux qui ont une sensibilité psychométrique" BiomeAdjective="rétrocognitif">
       <description>
         <p>Vous lisez l’histoire des objets en les touchant, en apprenant ce qu’ils font et comment ils ont été faits.</p>
       </description>
@@ -804,7 +804,7 @@
         <p>Vous pouvez ouvrir les portes de sécurité et utiliser certains dispositifs de sécurité en les touchant.</p>
       </leveltext>
     </mutation>
-    <mutation Name="Pyrokinesis" DisplayName="Pyrokinésie" BearerDescription="les pyromants" BiomeEpithet="plaine de flamme">
+    <mutation Name="Pyrokinesis" DisplayName="Pyrokinésie" BearerDescription="les pyromanciens" BiomeEpithet="prairie de flammes">
       <description>
         <p>Vous chauffez une zone à proximité avec votre esprit.</p>
       </description>
@@ -828,7 +828,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Sense Psychic" DisplayName="Perception psychique" BearerDescription="les sensibles psychiques" BiomeAdjective="nu">
+    <mutation Name="Sense Psychic" DisplayName="Perception psychique" BearerDescription="ceux qui ont une sensibilité psychique" BiomeAdjective="nu">
       <description>
         <p>Vous pouvez détecter les autres mutants mentaux à travers l’éther psychique.</p>
         <br/>
@@ -837,7 +837,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Spacetime Vortex" DisplayName="Vortex spatio-temporel" BearerDescription="Les dossiers" BiomeAdjective="déformé">
+    <mutation Name="Spacetime Vortex" DisplayName="Vortex spatio-temporel" BearerDescription="les plieurs d’espace" BiomeAdjective="déformé">
       <description>
         <p>Vous divisez l’espace-temps, envoyant des objets proches à travers une fissure dans le tissu cosmique.</p>
       </description>
@@ -849,7 +849,7 @@
         <p>+200 réputation avec {{w|des êtres très entropes}}</p>
       </leveltext>
     </mutation>
-    <mutation Name="Stunning Force" DisplayName="Force stupéfiante" BearerDescription="Le télékinétique" BiomeAdjective="télécinétique">
+    <mutation Name="Stunning Force" DisplayName="Force étourdissante" BearerDescription="les télékinésistes" BiomeAdjective="télécinétique">
       <description>
         <p>Vous invoquez une force de commotion dans une zone voisine, repoussant les ennemis et les étourdissant.</p>
       </description>
@@ -861,7 +861,7 @@
             <p>Les créatures sont poussées loin du centre de l’explosion, étourdies et subissent des dégâts écrasants en jusqu’à trois tours.</p>
           </case>
           <default>
-            <p>{{rules|Difficulté augmentée pour le jet d’Étourdissement}}</p>
+            <p>{{rules|Difficulté accrue des jets contre l’étourdissement}}</p>
           </default>
         </switch>
         <statline Name="DamageIncrement" DisplayName="Augmentation des dégâts"/>
@@ -882,7 +882,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Syphon Vim" DisplayName="Siphon de vitalité" BearerDescription="sangsues de vie" BiomeEpithet="champ d’abattage">
+    <mutation Name="Syphon Vim" DisplayName="Siphon de vitalité" BearerDescription="les sangsues de vie" BiomeEpithet="champ de carnage">
       <description>
         <p>Vous vous liez à une créature organique voisine et vous absorbez sa force vitale.</p>
       </description>
@@ -894,7 +894,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Telepathy" DisplayName="Télépathie" BearerDescription="Le télépathique" BiomeAdjective="télépathique">
+    <mutation Name="Telepathy" DisplayName="Télépathie" BearerDescription="les télépathes" BiomeAdjective="télépathique">
       <description>
         <p>Vous pouvez communiquer avec les autres par l’intermédiaire de l’éther psychique.</p>
         <br/>
@@ -903,7 +903,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Teleportation" DisplayName="Téléportation" BearerDescription="téléporteurs" BiomeEpithet="Karst spatio-temporel">
+    <mutation Name="Teleportation" DisplayName="Téléportation" BearerDescription="les téléporteurs" BiomeEpithet="karst spatio-temporel">
       <description>
         <p>Vous vous téléportez vers un endroit proche.</p>
       </description>
@@ -913,7 +913,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Teleport Other" DisplayName="Téléportation d’autrui" BearerDescription="Ceux qui téléportent d’autres" BiomeEpithet="ermitage">
+    <mutation Name="Teleport Other" DisplayName="Téléportation d’autrui" BearerDescription="ceux qui téléportent les autres" BiomeEpithet="ermitage">
       <description>
         <p>Vous téléportez une créature adjacente vers un endroit aléatoire proche.</p>
       </description>
@@ -921,7 +921,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Time Dilation" DisplayName="Dilatation du temps" BearerDescription="Dilatateurs" BiomeEpithet="Prisme temporel">
+    <mutation Name="Time Dilation" DisplayName="Dilatation du temps" BearerDescription="les dilatateurs de temps" BiomeEpithet="prisme temporel">
       <description>
         <p>Vous déformez le temps autour de vous pour ralentir vos ennemis.</p>
       </description>
@@ -934,7 +934,7 @@
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       </leveltext>
     </mutation>
-    <mutation Name="Temporal Fugue" DisplayName="Fugue temporelle" BearerDescription="fugitifs temporels" BiomeEpithet="centre de l’espace-temps">
+    <mutation Name="Temporal Fugue" DisplayName="Fugue temporelle" BearerDescription="les fugitifs temporels" BiomeEpithet="carrefour de l’espace-temps">
       <description>
         <p>Vous traversez rapidement le temps en créant plusieurs copies de vous-même.</p>
       </description>
@@ -946,7 +946,7 @@
     </mutation>
   </category>
   <category Name="MentalDefects" DisplayName="{{R|Défauts mentaux}}">
-    <mutation Name="Amnesia" DisplayName="Amnésie" BearerDescription="Ceux qui ne se souviennent pas," BiomeAdjective="sans passé">
+    <mutation Name="Amnesia" DisplayName="Amnésie" BearerDescription="ceux qui ne peuvent pas se souvenir" BiomeAdjective="sans passé">
       <description>
         <p>Vous oubliez les choses et les lieux.</p>
         <br/>
@@ -955,7 +955,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Blinking Tic" DisplayName="Tic qui cligne" BearerDescription="téléporteurs compulsifs" BiomeAdjective="clignotant">
+    <mutation Name="Blinking Tic" DisplayName="Tic de téléportation" BearerDescription="les téléporteurs compulsifs" BiomeAdjective="clignotant">
       <description>
         <p>Vous vous téléportez de façon incontrôlée.</p>
         <br/>
@@ -963,7 +963,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Dystechnia" DisplayName="Dystechnia" BearerDescription="ceux qui sont déconcertés par la complexité technologique" BiomeAdjective="régressive">
+    <mutation Name="Dystechnia" DisplayName="Dystechnie" BearerDescription="ceux que la complexité technologique déconcerte" BiomeAdjective="régressif">
       <description>
         <p>Vous êtes déconcerté par la complexité technologique.</p>
         <br/>
@@ -973,7 +973,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Evil Twin" DisplayName="Jumeau maléfique" BearerDescription="ceux qui ont des doubles" BiomeEpithet="conseil de soi">
+    <mutation Name="Evil Twin" DisplayName="Jumeau maléfique" BearerDescription="ceux qui ont des doubles" BiomeEpithet="assemblée de soi">
       <description>
         <p>Agissant sur une impulsion insondable, une version parallèle de vous voyage à travers l’espace et le temps pour vous détruire.</p>
         <br/>
@@ -981,7 +981,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Narcolepsy" DisplayName="Narcolepsie" BearerDescription="le narcoleptique" BiomeAdjective="drowsy">
+    <mutation Name="Narcolepsy" DisplayName="Narcolepsie" BearerDescription="les narcoleptiques" BiomeAdjective="somnolent">
       <description>
         <p>Vous vous endormez involontairement de temps en temps.</p>
         <br/>
@@ -997,7 +997,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Quantum Jitters" DisplayName="Jitters quantiques" BearerDescription="ceux qui sont incertains quantiquement" BiomeAdjective="tremblant">
+    <mutation Name="Quantum Jitters" DisplayName="Tremblote quantique" BearerDescription="ceux qui sont quantiquement incertains" BiomeAdjective="tremblant">
       <description>
         <p>Vos actes volontaires peuvent parfois perturber l’espace-temps.</p>
         <br/>
@@ -1005,7 +1005,7 @@
       </description>
       <leveltext/>
     </mutation>
-    <mutation Name="Socially Repugnant" DisplayName="Répugnant socialement" BearerDescription="le répugnant socialement" BiomeEpithet="assemblée de misérables">
+    <mutation Name="Socially Repugnant" DisplayName="Socialement répugnant" BearerDescription="ceux dont la compagnie répugne" BiomeEpithet="assemblée de misérables">
       <description>
         <p>D’autres ont du mal à vous tolérer dans des milieux sociaux.</p>
         <br/>

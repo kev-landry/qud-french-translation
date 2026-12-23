@@ -128,7 +128,7 @@
     <shortName>RAc</shortName>
     <shortTitle>RAc</shortTitle>
     <narrationName>résistance à l’acide</narrationName>
-    <helpText>Votre {{W|Résistance à l’acide}} détermine la quantité de dégâts d’acide que vous absorbez. À 100, vous êtes immunisé·e aux dégâts d’acide.</helpText>
+    <helpText>Votre {{W|Résistance à l’acide}} détermine la quantité de dégâts d’acide que vous absorbez. À 100, vous ne subissez aucun dégât d’acide.</helpText>
   </statistic>
   <statistic Name="ColdResistance">
     <displayName>résistance au froid</displayName>
@@ -138,7 +138,7 @@
     <shortName>RFr</shortName>
     <shortTitle>RFr</shortTitle>
     <narrationName>résistance au froid</narrationName>
-    <helpText>Votre {{W|Résistance au froid}} détermine la quantité de dégâts de froid que vous absorbez et votre isolation contre les effets qui réduisent votre température. À 100, vous êtes immunisé·e aux dégâts de froid et votre température ne peut plus diminuer.</helpText>
+    <helpText>Votre {{W|Résistance au froid}} détermine la quantité de dégâts de froid que vous absorbez et votre isolation contre les effets qui réduisent votre température. À 100, vous ne subissez aucun dégât de froid et votre température ne peut plus diminuer.</helpText>
   </statistic>
   <statistic Name="ElectricResistance">
     <displayName>résistance électrique</displayName>
@@ -148,7 +148,7 @@
     <shortName>RÉl</shortName>
     <shortTitle>RÉl</shortTitle>
     <narrationName>résistance électrique</narrationName>
-    <helpText>Votre {{W|Résistance électrique}} détermine la quantité de dégâts électriques que vous absorbez et votre résistance au courant électrique. À 100, vous êtes immunisé·e aux dégâts électriques et ne conduisez pas l’électricité.</helpText>
+    <helpText>Votre {{W|Résistance électrique}} détermine la quantité de dégâts électriques que vous absorbez et votre résistance au courant électrique. À 100, vous ne subissez aucun dégât électrique et ne conduisez pas l’électricité.</helpText>
   </statistic>
   <statistic Name="HeatResistance">
     <displayName>résistance à la chaleur</displayName>
@@ -158,7 +158,7 @@
     <shortName>RCh</shortName>
     <shortTitle>RCh</shortTitle>
     <narrationName>résistance à la chaleur</narrationName>
-    <helpText>Votre {{W|Résistance à la chaleur}} détermine la quantité de dégâts de chaleur que vous absorbez et votre isolation contre les effets qui augmentent votre température. À 100, vous êtes immunisé·e aux dégâts de chaleur et votre température ne peut plus augmenter.</helpText>
+    <helpText>Votre {{W|Résistance à la chaleur}} détermine la quantité de dégâts de chaleur que vous absorbez et votre isolation contre les effets qui augmentent votre température. À 100, vous ne subissez aucun dégât de chaleur et votre température ne peut plus augmenter.</helpText>
   </statistic>
   <statistic Name="Hitpoints">
     <displayName>points de vie</displayName>

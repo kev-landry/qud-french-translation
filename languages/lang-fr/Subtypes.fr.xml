@@ -1,42 +1,42 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <subtypes Lang="fr" Encoding="utf-8">
   <class ID="Castes" ChargenTitle="choisir une caste" SingularTitle="caste">
-    <category Name="Ekuemekiyye" DisplayName="{{G|Arboréto toxique d’Ekuemekiyye, la ville sainte}}">
+    <category Name="Ekuemekiyye" DisplayName="{{G|Arboretums toxiques d’Ekuemekiyye, la Ville sainte}}">
       <subtype Name="Horticulturist" DisplayName="Horticulteur"/>
-      <subtype Name="Priest of All Suns" DisplayName="Prêtre de tous les cieux"/>
+      <subtype Name="Priest of All Suns" DisplayName="Prêtre de tous les soleils"/>
       <subtype Name="Priest of All Moons" DisplayName="Prêtre de toutes les lunes"/>
-      <subtype Name="Syzygyrior" DisplayName="Syndic"/>
+      <subtype Name="Syzygyrior" DisplayName="Syzygyrior"/>
     </category>
-    <category Name="Ibul" DisplayName="{{C|Arcologie glacée d’Ibul}}">
-      <subtype Name="Artifex" DisplayName="Artificier"/>
-      <subtype Name="Consul" DisplayName="Consulat"/>
-      <subtype Name="Praetorian" DisplayName="Prétoire"/>
-      <subtype Name="Eunuch" DisplayName="Éunuque"/>
+    <category Name="Ibul" DisplayName="{{C|Arcologie gainée de glace d’Ibul}}">
+      <subtype Name="Artifex" DisplayName="Artifex"/>
+      <subtype Name="Consul" DisplayName="Consul"/>
+      <subtype Name="Praetorian" DisplayName="Prétorien"/>
+      <subtype Name="Eunuch" DisplayName="Eunuque"/>
     </category>
-    <category Name="Yawningmoon" DisplayName="{{R|Mortiers Crustaux de Yawningmoon}}">
+    <category Name="Yawningmoon" DisplayName="{{R|Mortiers crustaux de Yawningmoon}}">
       <subtype Name="Child of the Hearth" DisplayName="Enfant de l’Âtre"/>
-      <subtype Name="Child of the Wheel" DisplayName="Enfant de la roue"/>
-      <subtype Name="Child of the Deep" DisplayName="Enfant de l’abîme"/>
-      <subtype Name="Fuming God-Child" DisplayName="Enfant-Dieu fumant"/>
+      <subtype Name="Child of the Wheel" DisplayName="Enfant de la Roue"/>
+      <subtype Name="Child of the Deep" DisplayName="Enfant des Profondeurs"/>
+      <subtype Name="Fuming God-Child" DisplayName="Enfant du Dieu Fumant"/>
     </category>
   </class>
-  <class ID="Callings" ChargenTitle="choisir d’appeler" SingularTitle="appel">
+  <class ID="Callings" ChargenTitle="choisir une vocation" SingularTitle="vocation">
     <subtype Name="Apostle" DisplayName="Apôtre"/>
     <subtype Name="Arconaut" DisplayName="Arconaute">
       </subtype>
-    <subtype Name="Greybeard" DisplayName="barbe grisée"/>
+    <subtype Name="Greybeard" DisplayName="Barbe grise"/>
     <subtype Name="Gunslinger" DisplayName="Tireur"/>
-    <subtype Name="Marauder" DisplayName="Pillageur"/>
+    <subtype Name="Marauder" DisplayName="Maraudeur"/>
     <subtype Name="Pilgrim" DisplayName="Pèlerin"/>
     <subtype Name="Nomad" DisplayName="Nomade">
       </subtype>
-    <subtype Name="Scholar" DisplayName="Étudiant"/>
+    <subtype Name="Scholar" DisplayName="Érudit"/>
     <subtype Name="Tinker" DisplayName="Bricoleur">
       </subtype>
     <subtype Name="Warden" DisplayName="Gardien"/>
-    <subtype Name="Water Merchant" DisplayName="Commerçant de l’eau">
+    <subtype Name="Water Merchant" DisplayName="Marchand d’eau">
       </subtype>
-    <subtype Name="Watervine Farmer" DisplayName="Cultivateur de vignes d’eau">
+    <subtype Name="Watervine Farmer" DisplayName="Cultivateur de vigne d’eau">
       </subtype>
   </class>
 </subtypes>

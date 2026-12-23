@@ -49,22 +49,6 @@
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=Turbow]#1/part[Name=RulesDescription]#1/@Text"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=UbernostrumTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=UbernostrumTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Axe]#1/power[Name=Berserk!]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Cooking and Gathering]#1/power[Name=Meal Preparation]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Cudgel]#1/power[Name=Conk]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Cudgel]#1/power[Name=Demolish]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Long Blade]#1/power[Name=Long Blade Proficiency]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Self-discipline]#1/power[Name=Fasting Way]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Self-discipline]#1/power[Name=Mind over Body]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Mind's Compass]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Canyons]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Flower Fields]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Hills and Mountains]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Jungles]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Marshes]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Rivers and Lakes]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Ruins]#1/@Description"}
-{"code": "N1", "file": "Skills.fr.xml", "key": "skills/skill[Name=Wayfaring]#1/power[Name=Wilderness Lore: Salt Dunes]#1/@Description"}
 {"code": "T2", "context": "", "file": "Strings.fr.xml", "id": "You cannot close =object.t==reason=.", "value": "Vous ne pouvez pas fermer =object.t= =reason=."}
 {"code": "T2", "context": "AmputateLimb Popup Limb Description", "file": "Strings.fr.xml", "id": "=limb.ordinalName==limb.equipped.name|wrap: (:)=", "value": "=limb.ordinalName= =limb.equipped.name|wrap: (:)="}
 {"code": "T2", "context": "Core Move To Edge Command DirectionPicker Label", "file": "Strings.fr.xml", "id": "Move to which edge? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)", "value": "Vers quel bord ? =glyph:Up= =glyph:Down= =glyph:Right= =glyph:Left="}

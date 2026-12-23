@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <templates Lang="fr" Encoding="utf-8">
-  <statDefaultUnit Name="Cooldown" Unit="Tour"/>
-  <statDefaultUnit Name="Duration" Unit="Tour"/>
+  <statDefaultUnit Name="Cooldown" Unit="tour"/>
+  <statDefaultUnit Name="Duration" Unit="tour"/>
 </templates>
