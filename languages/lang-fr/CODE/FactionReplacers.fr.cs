@@ -64,6 +64,21 @@ namespace LanguagesOfQudFrench
             return faction == null ? "la faction" : faction.GetFormattedName();
         }
 
+        /// <summary>
+        /// =SEEKERENEMY=: the faction that the Seekers of the Sightless Way hate in this
+        /// world. The game keeps only its display name, drawn when the world is made,
+        /// and shows it bare; a sentence needs the article ("les antilopes"), as for
+        /// any other faction. A name that matches no faction is shown as it is.
+        /// </summary>
+        [VariableReplacer(new string[] { "SEEKERENEMY" }, Default = "*SEEKER ENEMY FACTION MISSING*", Override = true)]
+        public static string SeekerEnemy(VariableContext Context)
+        {
+            string name = XRL.The.Game == null ? null : XRL.The.Game.GetStringGameState("SeekerEnemyFaction");
+            if (string.IsNullOrEmpty(name)) return Context.Default;
+            Faction faction = Factions.GetByDisplayName(name);
+            return faction == null ? name : FormattedName(faction);
+        }
+
         /// <summary>=faction.agree:hostile=: an adjective agreed with the name of the faction.</summary>
         [VariableReplacer(new string[] { "agree" })]
         public static string Agree(VariableContext Context, Faction Faction)

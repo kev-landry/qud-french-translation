@@ -299,7 +299,7 @@
   <string Context="CharacterStatusScreen MutationType Mental" ID="{{c|[Mental =subject.MutationTerm=]}}">{{c|[=subject.MutationTerm= mentale]}}</string>
   <string Context="CharacterStatusScreen MutationDetailsShort" ID="=mutation.details:short=">=mutation.details:short=</string>
   <string Context="CharacterStatusScreen MutationDetails" ID="=mutation.details=">=mutation.details=</string>
-  <string Context="CharacterStatusScreen highlight cp" ID="Your {{W|Compute Power (CP)}} scales the bonuses of certain compute-enabled items and cybernetic implants. Your base compute power is 0.">Votre {{W|puissance de calcul}} augmente les bonus de certains objets informatisés et implants cybernétiques. Votre puissance de calcul de base est de 0.</string>
+  <string Context="CharacterStatusScreen highlight cp" ID="Your {{W|Compute Power (CP)}} scales the bonuses of certain compute-enabled items and cybernetic implants. Your base compute power is 0.">Votre {{W|puissance de calcul (CALC)}} augmente les bonus de certains objets informatisés et implants cybernétiques. Votre puissance de calcul de base est de 0.</string>
   <string Context="CharacterStatusScreen Statistic HelpText BaseValue" ID="Your base =statName= is =statValue=.">Votre valeur de base en =statName= est de =statValue=.</string>
   <string Context="CharacterStatusScreen Show Effects description" ID="Show Effects">Afficher les effets</string>
   <string Context="CharacterStatusScreen Buy Mutation description" ID="Buy =subject.MutationTerm=">Achat de =subject.MutationTerm=</string>

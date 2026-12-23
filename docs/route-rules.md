@@ -57,7 +57,7 @@ the same line without being routes: `Faction`, `Title`,
 `AdjunctNoun` drops the « set » that the game gives a plural object without an adjunct noun
 (« des escaliers descendants », not « un ensemble d’escaliers descendants »), `CharacterSheet`
 gives the texts of the character sheet that no table holds their French from
-`Strings.appendix.fr.xml` (context « CharacterStatusScreen static text »), `Hotkey` lets an
+`Strings.appendix.fr.xml` (context « CharacterStatusScreen static text »: the two titles, and « CALC » for the key `CP` of compute power, which the game writes itself), `Hotkey` lets an
 accented first letter carry the key of an action (« Equiper » for the key E, not « équipEr »),
 `StartingLocation` gives the breadcrumb of character creation the whole name of the starting
 location on one line (« village des marais salés »: the game shows the first line only, and

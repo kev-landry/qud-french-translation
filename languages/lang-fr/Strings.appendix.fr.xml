@@ -140,4 +140,5 @@
   <string Context="CharacterStatusScreen MutationRankText format" ID="{{{{G|RANK {0}/10}}}}">{{{{G|RANG {0}/10}}}}</string>
   <string Context="CharacterStatusScreen static text" ID="SECONDARY ATTRIBUTES">ATTRIBUTS SECONDAIRES</string>
   <string Context="CharacterStatusScreen static text" ID="RESISTANCES">RÉSISTANCES</string>
+  <string Context="CharacterStatusScreen static text" ID="CP">CALC</string>
 </strings>

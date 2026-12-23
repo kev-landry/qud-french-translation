@@ -401,12 +401,15 @@ singular. A sentence then adds the article, which English leaves out before most
 
 | Table | antilopes | tribu des Naphtaali | Chavvah |
 |---|---|---|---|
-| `=faction.formattedName=`, `=faction.the.name=`, `=factionId.factionName=`, `=faction:Antelopes=` | les antilopes | la tribu des Naphtaali | Chavvah, l’Arbre de la Vie |
+| `=faction.formattedName=`, `=faction.the.name=`, `=factionId.factionName=`, `=faction:Antelopes=`, `=SEEKERENEMY=` | les antilopes | la tribu des Naphtaali | Chavvah, l’Arbre de la Vie |
 | `=faction.the.name\|de=` | des antilopes | de la tribu des Naphtaali | de Chavvah, l’Arbre de la Vie |
 | `=faction.name=` | antilopes | tribu des Naphtaali | Chavvah, l’Arbre de la Vie |
 | `=faction.ifPlural:sont:est= =faction.agree:hostile=` | sont hostiles | est hostile | est hostile |
 
-Never write an article or a bare « de » before a token of the first row. The gender comes
+Never write an article or a bare « de » before a token of the first row. `=SEEKERENEMY=`
+(the faction the Seekers hate, in Catu's journal) is only a name: it has no `ifPlural` and
+no `agree`, so write its sentence without a verb or an adjective that agrees with it
+(« Je dois la vie =SEEKERENEMY|au=. »). The gender comes
 from the first word of the name (`GRAMMAR/genders.tsv`). A village that took the name of
 its cult (« Culte du Sel ») is in the singular, with an article.
 
