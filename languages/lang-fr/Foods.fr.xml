@@ -120,7 +120,7 @@
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="Voider Gland" Load="Merge">
-    <part Name="Render" DisplayName="{{B|glande d’anéantisseur}}"/>
+    <part Name="Render" DisplayName="{{B|glande de faiseur de vide}}"/>
     <part Name="Food" Message="Ça vous fond dans la bouche."/>
     <part Name="Description" Short="L’espace est cloisonné en trois chambres de déplacement, pour créer une pression négative autour de l’organe de dérivation."/>
     <xtagGrammar gender="f" massNoun="false"/>
@@ -437,7 +437,7 @@
     <xtagGrammar gender="f" adjunctNoun="" massNoun="false"/>
   </object>
   <object Name="Voider Gland Paste" Load="Merge">
-    <part Name="Render" DisplayName="{{B|pâte de glande d’anéantisseur}}"/>
+    <part Name="Render" DisplayName="{{B|pâte de glande de faiseur de vide}}"/>
     <part Name="Description" Short="Des arciformes dérivateurs d’air furent broyés dans un mortier, mijotés dans la saumure et figés."/>
     <xtagGrammar gender="f" massNoun="true"/>
   </object>

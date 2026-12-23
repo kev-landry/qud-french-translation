@@ -1585,7 +1585,7 @@
   </object>
   <object Name="Leather Apron" Load="Merge">
     <part Name="Render" DisplayName="tablier en cuir"/>
-    <part Name="Description" Short="De la peau de sanglier fut saumurée, chaulée et mise au foulon. Elle fut coupée et ajustée en tablier, et c’est à présent une toile brune pour les balafres de couteau et les brûlures de pinces."/>
+    <part Name="Description" Short="On passa une peau de sanglier à la saumure, puis à la chaux, avant de la tanner au tonneau. On y tailla un tablier sur mesure : c’est à présent une toile brune où les couteaux peignent leurs balafres, et les pinces leurs brûlures."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cloth Overalls" Load="Merge">

@@ -4111,7 +4111,7 @@ Vous cherchez un tonique, =player.formalAddressTerm= ? Dépensez de l’eau main
 Dons-piquants et yuckwheat à échanger.
   </string>
   <string Context="Conversation apothecary.Start.Text.Text5" ID="Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.">
-Cuisinez au yuckwheat si vous vous sentez mal. Une maladie prise assez tôt, ça se tue.
+Mettez du yuckwheat dans vos plats si vous vous sentez malade. Prise assez tôt, une maladie se tue dans l’œuf.
   </string>
   <string Context="Conversation apothecary.Start.Text.Text6" ID="If you came for the humble pie, you had best not have led any mind-hunters here.">
 Si vous venez pour la tarte d’humilité, j’espère pour vous que vous n’avez pas mené de chasseurs d’esprits jusqu’ici.
@@ -4138,7 +4138,7 @@ J’ai le remède à ce qui vous fait souffrir.
 Vous n’avez pas bonne mine. Il vous faut plus de yuckwheat et de miel dans vos repas.
   </string>
   <string Context="Conversation herbalist.Start.Text.Text3" ID="Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.">
-Cuisinez au yuckwheat si vous vous sentez mal. Une maladie prise assez tôt, ça se tue.
+Mettez du yuckwheat dans vos plats si vous vous sentez malade. Prise assez tôt, une maladie se tue dans l’œuf.
   </string>
   <string Context="Conversation herbalist.Start.Text.Text4" ID="&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.">
 « Apaise la douleur, embrouille la cervelle. » Allez-y doucement quand vous mâchez de l’écorce de bois de sorcière.

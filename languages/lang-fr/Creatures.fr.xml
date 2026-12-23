@@ -1461,8 +1461,8 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Voider" Load="Merge">
-    <part Name="Render" DisplayName="anéantisseur"/>
-    <part Name="Description" Short="Des pattes anxieuses, allongées dans l’espace évacué autour =pronouns.objective|de=, travaillent la terre minérale. Une goutte de flux gastrique clapote dans =pronouns.possessive:m= orbe-estomac et alimente =pronouns.possessive:f= rotation instinctive du ley local."/>
+    <part Name="Render" DisplayName="faiseur de vide"/>
+    <part Name="Description" Short="L’espace s’est vidé autour =pronouns.objective|de=, et des pattes anxieuses s’y sont allongées, qui arpentent la terre minérale. Dans =pronouns.possessive:m= orbe-estomac clapote une goutte de flux gastrique, où =pronouns.possessive:m= instinct puise la force de faire tourner les courants telluriques du lieu."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Voider_Bite" Load="Merge">
@@ -1470,7 +1470,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Voider Corpse" Load="Merge">
-    <part Name="Render" DisplayName="cadavre d’anéantisseur"/>
+    <part Name="Render" DisplayName="cadavre de faiseur de vide"/>
     <part Name="Food" Message="Votre bouche se met à pétiller."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -2451,12 +2451,12 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Greater Voider" Load="Merge">
-    <part Name="Render" DisplayName="grand anéantisseur"/>
-    <part Name="Description" Short="Les pressions de l’évolution ont remodelé l’anatomie de l’anéantisseur : des crocs sont descendus de =pronouns.possessive:m= segment basal, les chambres arciformes de =pronouns.possessive:f= glande de dérivation se sont fractalisées, et =pronouns.possessive:f= charpente a grandi d’un ordre de grandeur, à la mesure de la puissance prédatrice de =pronouns.possessive:pl= autres avantages."/>
+    <part Name="Render" DisplayName="grand faiseur de vide"/>
+    <part Name="Description" Short="Les pressions de l’évolution ont remodelé l’anatomie du faiseur de vide : des crocs sont descendus de =pronouns.possessive:m= segment basal, les chambres arciformes de =pronouns.possessive:f= glande de dérivation se sont fractalisées, et =pronouns.possessive:f= charpente a grandi d’un ordre de grandeur, à la mesure de la puissance prédatrice de =pronouns.possessive:pl= autres avantages."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Greater Voider Corpse" Load="Merge">
-    <part Name="Render" DisplayName="cadavre de grand anéantisseur"/>
+    <part Name="Render" DisplayName="cadavre de grand faiseur de vide"/>
     <part Name="Food" Message="Votre bouche se met à pétiller."/>
     <xtagGrammar gender="m"/>
   </object>

@@ -6300,13 +6300,13 @@
               "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random|de="
             ],
             "nounPlural=": [
-              "pâte de glande d’anéantisseur",
-              "glande d’anéantisseur",
-              "anéantisseur",
+              "pâte de glande de faiseur de vide",
+              "glande de faiseur de vide",
+              "faiseur de vide",
               "air"
             ],
             "noun=": [
-              "anéantisseur",
+              "faiseur de vide",
               "pâte",
               "air"
             ]
