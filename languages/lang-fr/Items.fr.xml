@@ -1595,7 +1595,7 @@
   </object>
   <object Name="Bark Armor" Load="Merge">
     <part Name="Render" DisplayName="armure d’écorce"/>
-    <part Name="Description" Short="Des billettes de cornouiller raboté épousent la poitrine, la taille et la cuisse. L’écorce est rongée par les scarabées."/>
+    <part Name="Description" Short="Des lattes de cornouiller raboté épousent la poitrine, la taille et la cuisse. Les scarabées en ont rongé l’écorce."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Leather Armor" Load="Merge">
@@ -1913,7 +1913,7 @@
   </object>
   <object Name="Leather Cap" Load="Merge">
     <part Name="Render" DisplayName="calotte en cuir"/>
-    <part Name="Description" Short="Une enveloppe de cuir pour le crâne est cousue à la mode sans bord, pour qui aime mieux se glisser dans les fissures qu’ombrager l’œil de joyau."/>
+    <part Name="Description" Short="Un cuir qui enveloppe le crâne, cousu sans bord pour qui aime mieux se glisser dans les fissures que tenir à l’ombre le joyau de l’œil."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Crimson Hood" Load="Merge">

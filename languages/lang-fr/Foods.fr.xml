@@ -228,7 +228,7 @@
   </object>
   <object Name="Vinewafer" Load="Merge">
     <part Name="Render" DisplayName="galette de vigne"/>
-    <part Name="Description" Short="Un petit bout de liège gonflé d’humidité. Drapée dans une patience inhumaine, une fronde étalée l’a abreuvé des semaines de chaleur durant, tétant un seul grain de pluie à un vent long de cent milles."/>
+    <part Name="Description" Short="Un petit bout de liège gonflé d’humidité. Des semaines de chaleur durant, une fronde étalée l’a abreuvé avec une patience inhumaine, tétant un seul grain de pluie à un vent long de cent milles."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Dreadroot Tuber" Load="Merge">

@@ -551,7 +551,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Jilted Lover" Load="Merge">
-    <part Name="Render" DisplayName="{{g|amant abandonné}}"/>
+    <part Name="Render" DisplayName="{{g|amant éconduit}}"/>
     <part Name="Description" Short="Des cirres verdoyants, mouchetés d’épines, se tendent vers la chaleur d’un corps. De désespoir, ils étreignent l’air."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -682,7 +682,7 @@
   </object>
   <object Name="Beetlebum" Load="Merge">
     <part Name="Render" DisplayName="beetlebum"/>
-    <part Name="Description" Short="Des ailes bleu lupin épousent =pronouns.possessive:m= ballon abdominal, gonflé au volume d’un dirigeable par les ordures dont =pronouns.subjective= =verb:avoir:afterpronoun= fait son repas."/>
+    <part Name="Description" Short="Des ailes bleu lupin épousent =pronouns.possessive:m= ballon abdominal, enflé aux proportions d’un dirigeable par les ordures dont =pronouns.subjective= =verb:avoir:afterpronoun= fait son repas."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Beetlebum_Mandibles" Load="Merge">
@@ -968,7 +968,7 @@
   </object>
   <object Name="Girshling" Load="Merge">
     <part Name="Render" DisplayName="girshlin"/>
-    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule au bout de =pronouns.possessive:pl= crocs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise de quelque extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
+    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule au bout de =pronouns.possessive:pl= crocs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise d’on ne sait quelle extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Girshling_Claw" Load="Merge">
@@ -982,7 +982,7 @@
   </object>
   <object Name="Defanged Girshling" Load="Merge">
     <part Name="Render" DisplayName="girshlin édenté"/>
-    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule dans les cavités où se logeaient naguère =pronouns.possessive:pl= crocs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise de quelque extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
+    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule dans les cavités où se logeaient naguère =pronouns.possessive:pl= crocs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise d’on ne sait quelle extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Girshling_Bite" Load="Merge">
@@ -991,7 +991,7 @@
   </object>
   <object Name="Rank Girshling" Load="Merge">
     <part Name="Render" DisplayName="girshlin fétide"/>
-    <part Name="Description" Short="Une boue de mort bouillonnante s’accumule au bout de =pronouns.possessive:pl= crocs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise de quelque extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
+    <part Name="Description" Short="Une boue de mort bouillonnante s’accumule au bout de =pronouns.possessive:pl= crocs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise d’on ne sait quelle extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="RankGirshling_Bite" Load="Merge">
@@ -1003,7 +1003,7 @@
   </object>
   <object Name="Conjoined Girshling" Load="Merge">
     <part Name="Render" DisplayName="girshlins conjoints"/>
-    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule au bout de =pronouns.possessive:pl= crocs conjoints et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise de quelque extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
+    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule au bout de =pronouns.possessive:pl= crocs conjoints et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise d’on ne sait quelle extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Conjoined Girshling Cresh" Load="Merge">
@@ -1011,7 +1011,7 @@
   </object>
   <object Name="Plasmatic Girshling" Load="Merge">
     <part Name="Render" DisplayName="girshlin plasmique"/>
-    <part Name="Description" Short="Du gaz d’étoile condensé s’accumule au bout de =pronouns.possessive:pl= crocs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise de quelque extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
+    <part Name="Description" Short="Du gaz d’étoile condensé s’accumule au bout de =pronouns.possessive:pl= crocs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise d’on ne sait quelle extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PlasmaticGirshling_Bite" Load="Merge">
@@ -1023,7 +1023,7 @@
   </object>
   <object Name="Polarized Girshling" Load="Merge">
     <part Name="Render" DisplayName="girshlin polarisé"/>
-    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule à angle droit au bout de =pronouns.possessive:pl= crocs en treillis et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise de quelque extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
+    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule à angle droit au bout de =pronouns.possessive:pl= crocs en treillis et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise d’on ne sait quelle extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Polarized Girshling Cresh" Load="Merge">
@@ -1031,7 +1031,7 @@
   </object>
   <object Name="Cryptic Girshling" Load="Merge">
     <part Name="Render" DisplayName="girshlin mystérieux"/>
-    <part Name="Description" Short="Du gaz de rêve condensé s’accumule au bout de =pronouns.possessive:pl= crocs en zigzag et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise de quelque extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
+    <part Name="Description" Short="Du gaz de rêve condensé s’accumule au bout de =pronouns.possessive:pl= crocs en zigzag et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise d’on ne sait quelle extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CrypticGirshling_Bite" Load="Merge">
@@ -1043,7 +1043,7 @@
   </object>
   <object Name="Burrowing Girshling" Load="Merge">
     <part Name="Render" DisplayName="girshlin fouisseur"/>
-    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule au bout de =pronouns.possessive:pl= crocs fouisseurs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise de quelque extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
+    <part Name="Description" Short="La salive d’orchidée stellaire s’accumule au bout de =pronouns.possessive:pl= crocs fouisseurs et goutte sur de pâles semblants de pattes. =pronouns.Subjective= =verb:frémir:afterpronoun= sous l’emprise d’on ne sait quelle extase immaculée, perdue pour l’espace et le temps, et =pronouns.subjective= =verb:laisser:afterpronoun= échapper un gémissement fier et perçant."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Burrowing Girshling Cresh" Load="Merge">
