@@ -2,13 +2,13 @@
 <objects Lang="fr" Encoding="utf-8">
   <object Name="GritGateCommPanel" Load="Merge">
     <part Name="Render" DisplayName="panneau de communication"/>
-    <part Name="Description" Short="Des lamelles de métal diffusent le volume d’un haut-parleur bidirectionnel. Un petit bouton saille du coin inférieur."/>
+    <part Name="Description" Short="Des lamelles de métal diffusent le son d’un haut-parleur bidirectionnel. Un petit bouton pointe au coin inférieur."/>
     <part Name="ChargeSink" NameForStatus="Interphone"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GritGateMainframeRoomCommPanel" Load="Merge">
     <part Name="Render" DisplayName="panneau de communication"/>
-    <part Name="Description" Short="Des lamelles de métal diffusent le volume d’un haut-parleur bidirectionnel. Un petit bouton saille du coin inférieur."/>
+    <part Name="Description" Short="Des lamelles de métal diffusent le son d’un haut-parleur bidirectionnel. Un petit bouton pointe au coin inférieur."/>
     <part Name="ChargeSink" NameForStatus="Interphone"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -41,13 +41,13 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="StiltWell" Load="Merge">
-    <part Name="Description" Short="Des scènes de sphinx, aux fastes d’après l’Édification, se déploient en or et en relief en creux autour de la margelle de la fontaine de marbre noir. L’entrelacs de ses veines claires pique l’œil mais, vers le fond du puits, se retire dans une profondeur sans étoiles."/>
+    <part Name="Description" Short="Or et relief en creux, des scènes de sphinx se déploient tout autour de la margelle de marbre noir, dans les fastes qui suivirent l’Édification. L’entrelacs de ses veines claires pique l’œil mais, vers le fond du puits, se retire dans une profondeur sans étoiles."/>
     <part Name="Render" DisplayName="puits sacré"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Marble Dais" Load="Merge">
     <part Name="Render" DisplayName="estrade de marbre"/>
-    <part Name="Description" Short="Du marbre céruléen, lisse, semble de la lumière holographique recuite en roche massive. Il est bordé et cantonné d’or."/>
+    <part Name="Description" Short="Ce marbre lisse et céruléen semble une lumière holographique recuite en roche massive. L’or en ourle les bords et les coins."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="NW Marble Dais" Load="Merge">
@@ -117,7 +117,7 @@
   </object>
   <object Name="Door" Load="Merge">
     <part Name="Render" DisplayName="porte"/>
-    <part Name="Description" Short="Le panneau est marqué par des années d’empreintes de mains, et un anneau de rouille s’écaille au sommet des gonds. La porte, pourtant, poursuit son affirmation têtue du « dedans » et du « dehors »."/>
+    <part Name="Description" Short="Des années d’empreintes de mains marquent le panneau, et un anneau de rouille s’écaille au sommet des gonds. La porte n’en continue pas moins d’affirmer, têtue, le « dedans » et le « dehors »."/>
     <tag Name="HeroNameTitleDescriptor" Value="Entrouvert,Fermé,Verrouillé,Frappé une fois,Ouvert,Trois fois frappé,Deux fois frappé,Infrappable,Jamais frappé,Déverrouillé"/>
     <xtagTextFragments Skin="panneau" PoeticFeatures="moulures charmantes,gonds huilés,poignée engageante"/>
     <tag Name="QuestableVerb" Value="ouvrir,fermer"/>
@@ -125,7 +125,7 @@
   </object>
   <object Name="Windowed Door" Load="Merge">
     <part Name="Render" DisplayName="porte"/>
-    <part Name="Description" Short="À quelque moment du passé de la porte, un habitant du dedans débobina sa volonté de curiosité et perça dans la frontière une ouverture pour la vue."/>
+    <part Name="Description" Short="Il y eut, dans le passé de cette porte, un habitant du dedans qui dévida sa volonté de curiosité et perça dans la frontière une ouverture pour le regard."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Striped Door" Load="Merge">
@@ -135,16 +135,16 @@
   </object>
   <object Name="Wavy Door" Load="Merge">
     <part Name="Render" DisplayName="porte"/>
-    <part Name="Description" Short="Des métaux découpés à la scie cosinus furent ajustés par soudage et montés sur un cadre d’acier. Le montant de serrure est garni de chrome."/>
+    <part Name="Description" Short="Des métaux découpés à la scie cosinus, soudés au plus juste, garnissent un cadre d’acier. Du chrome matelasse le montant de serrure."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Metal Door" Load="Merge">
     <part Name="Render" DisplayName="porte"/>
-    <part Name="Description" Short="Une plaque de métal striée est ajustée à l’arc de l’embrasure, et un panneau coulissant est découpé en son centre."/>
+    <part Name="Description" Short="Une plaque de métal striée épouse l’arc de l’embrasure ; un panneau coulissant se découpe en son centre."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Double Door" Load="Merge">
-    <part Name="Description" Short="Les deux panneaux sont marqués par des années d’empreintes de mains, et un anneau de rouille s’écaille au sommet de tous leurs gonds. Les portes, pourtant, poursuivent leur affirmation têtue du « dedans » et du « dehors »."/>
+    <part Name="Description" Short="Des années d’empreintes de mains marquent les deux panneaux, et un anneau de rouille s’écaille au sommet de tous leurs gonds. Les portes n’en continuent pas moins d’affirmer, têtues, le « dedans » et le « dehors »."/>
   </object>
   <object Name="Double Windowed Door" Load="Merge">
     <part Name="Description" Short="À quelque moment du passé de la double porte, un habitant du dedans débobina sa volonté de curiosité et perça dans la frontière une ouverture pour la vue."/>
@@ -162,24 +162,24 @@
     <part Name="Description" Short="De traverse à traverse, des panneaux ont pour rempart une barre qui renforce la marge du dedans et du dehors."/>
   </object>
   <object Name="BaseDoubleWavyDoor" Load="Merge">
-    <part Name="Description" Short="Des métaux découpés à la scie cosinus furent ajustés par soudage et montés sur un cadre d’acier de double largeur. Les montants de serrure sont garnis de chrome."/>
+    <part Name="Description" Short="Des métaux découpés à la scie cosinus, soudés au plus juste, garnissent un cadre d’acier de double largeur. Du chrome matelasse les montants de serrure."/>
   </object>
   <object Name="BaseDoubleMetalDoor" Load="Merge">
     <part Name="Description" Short="Deux plaques de métal striées sont ajustées à l’arc de la double embrasure, et un panneau coulissant est découpé en leur centre."/>
   </object>
   <object Name="Glass Door" Load="Merge">
     <part Name="Render" DisplayName="porte en verre"/>
-    <part Name="Description" Short="Des vitres de verre poli et transparent sont montées sur un rail coulissant."/>
+    <part Name="Description" Short="Des panneaux de verre poli et transparent coulissent sur un rail."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Tinted Glass Door W" Load="Merge">
     <part Name="Render" DisplayName="porte en verre teinté"/>
-    <part Name="Description" Short="Une vitre de verre transparent."/>
+    <part Name="Description" Short="Un panneau de verre transparent."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Tinted Glass Door E" Load="Merge">
     <part Name="Render" DisplayName="porte en verre teinté"/>
-    <part Name="Description" Short="Des vitres de verre poli furent givrées de sombre et montées sur un rail coulissant."/>
+    <part Name="Description" Short="Des panneaux de verre poli, au givre sombre, coulissent sur un rail."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Security Door" Load="Merge">
@@ -235,17 +235,17 @@
   </object>
   <object Name="Crypt Door" Load="Merge">
     <part Name="Render" DisplayName="porte en marbre richement gravée avec plaque"/>
-    <part Name="Description" Short="De clairs entrelacs tracent le sens de toute une vie à travers le vide de marbre noir qu’est la surface de la porte. Un nom de famille est inscrit sur une plaque commémorative."/>
+    <part Name="Description" Short="À la surface de la porte, de clairs entrelacs tracent le sens de toute une vie à travers un vide de marbre noir. Une plaque commémorative porte un nom de famille."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Crypt Double Door N" Load="Merge">
     <part Name="Render" DisplayName="porte"/>
-    <part Name="Description" Short="De clairs entrelacs tracent le sens de toute une vie à travers le vide de marbre noir qu’est la surface de la porte. Un nom de famille est inscrit sur une plaque commémorative."/>
+    <part Name="Description" Short="À la surface de la porte, de clairs entrelacs tracent le sens de toute une vie à travers un vide de marbre noir. Une plaque commémorative porte un nom de famille."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Crypt Double Door S" Load="Merge">
     <part Name="Render" DisplayName="porte"/>
-    <part Name="Description" Short="De clairs entrelacs tracent le sens de toute une vie à travers le vide de marbre noir qu’est la surface de la porte. Un nom de famille est inscrit sur une plaque commémorative."/>
+    <part Name="Description" Short="À la surface de la porte, de clairs entrelacs tracent le sens de toute une vie à travers un vide de marbre noir. Une plaque commémorative porte un nom de famille."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Brightsheol Gate W" Load="Merge">
@@ -258,40 +258,40 @@
   </object>
   <object Name="Recoming Nook Door" Load="Merge">
     <part Name="Render" DisplayName="porte en marbre richement gravée avec plaque"/>
-    <part Name="Description" Short="De clairs entrelacs tracent le sens de toute une vie à travers le vide de marbre noir qu’est la surface de la porte. Un nom de famille est inscrit sur une plaque commémorative."/>
+    <part Name="Description" Short="À la surface de la porte, de clairs entrelacs tracent le sens de toute une vie à travers un vide de marbre noir. Une plaque commémorative porte un nom de famille."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Brinestalk Gate" Load="Merge">
     <part Name="Render" DisplayName="portail en tige de saumure"/>
-    <part Name="Description" Short="De la tige de saumure est taillée en piquets et posée en travers d’un rail à loquet de fer."/>
+    <part Name="Description" Short="Des piquets taillés dans la tige de saumure s’alignent sur une traverse à loquet de fer."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Iron Gate" Load="Merge">
     <part Name="Render" DisplayName="portail en fer"/>
-    <part Name="Description" Short="Des piquets de fer sont posés en travers d’un rail à loquet."/>
+    <part Name="Description" Short="Des piquets de fer s’alignent sur une traverse à loquet."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="PowerLine" Load="Merge">
     <part Name="Render" DisplayName="ligne électrique"/>
-    <part Name="Description" Short="Du cuivre, de l’aluminium et de la fibre de verre furent arrondis en un conduit électrique."/>
+    <part Name="Description" Short="Cuivre, aluminium et fibre de verre s’arrondissent en un conduit électrique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="HeavyPowerLine" Load="Merge">
     <part Name="Render" DisplayName="ligne électrique haute tension"/>
-    <part Name="Description" Short="Du cuivre, du carbone et de la fibre de verre furent arrondis en un robuste conduit électrique."/>
+    <part Name="Description" Short="Cuivre, carbone et fibre de verre s’arrondissent en un robuste conduit électrique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="GlassHydraulicPipe" Load="Merge">
     <part Name="Render" DisplayName="tuyau hydraulique en verre"/>
-    <part Name="Description" Short="Du verre fut soufflé en artère de machine."/>
+    <part Name="Description" Short="Une artère de machine, en verre soufflé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdFreeholdGlassHydraulicPipe1" Load="Merge">
-    <part Name="Description" Short="Du verre fut soufflé en artère de machine, puis teint par les ions de l’uranium d’un vert-jaune fluorescent."/>
+    <part Name="Description" Short="Une artère de machine, en verre soufflé, que les ions de l’uranium teignent d’un vert-jaune fluorescent."/>
   </object>
   <object Name="WoodenMechanicalTransmission" Load="Merge">
     <part Name="Render" DisplayName="machinerie en bois"/>
-    <part Name="Description" Short="Du bois fut raboté, débité en axes aux volumes lisses et logé dans des boîtes à engrenages, pour transmettre le mouvement en continuité."/>
+    <part Name="Description" Short="Raboté, débité en axes aux volumes lisses et logé dans des boîtes à engrenages, le bois transmet le mouvement sans discontinuer."/>
     <xtagGrammar massNoun="false" gender="f"/>
   </object>
   <object Name="HighTechInstallation" Load="Merge">
@@ -307,14 +307,14 @@
   </object>
   <object Name="Millstone" Load="Merge">
     <part Name="Render" DisplayName="meule"/>
-    <part Name="Description" Short="Des cercles de calcaire, poreux et gris d’huître à force de coquilles de vieilles choses, sont dressés en dalles verticales et tournés l’un contre l’autre pour moudre en farines des grains fibreux."/>
+    <part Name="Description" Short="Des cercles de calcaire, que les coquilles de choses anciennes ont rendus poreux et gris d’huître, se dressent en dalles verticales et tournent l’un contre l’autre pour moudre en farines les grains fibreux."/>
     <tag Name="HeroNameTitleDescriptor" Value="Meunier,Broyeur,Pourvoyeur"/>
     <tag Name="HeroNameTitleClientele" Value="les chefs,les cuisiniers,les grains,les affamés"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wooden Water Wheel" Load="Merge">
     <part Name="Render" DisplayName="roue à eau en {{w|bois}}"/>
-    <part Name="Description" Short="Des pales de bois, noires de pourriture humide, saisissent la force du ruisseau babillard et mettent la roue au lent mouvement des siècles."/>
+    <part Name="Description" Short="Des aubes de bois, noires de pourriture humide, saisissent la force du ruisseau babillard et impriment à la roue le lent mouvement des siècles."/>
     <part Name="Circuitry" NameForStatus="Boîte de vitesses"/>
     <tag Name="HeroNameTitleDescriptor" Value="Cyclique,Généreux,Hydrologique,Prodigue,Dispendieux,Ravitailleur,Rotateur"/>
     <tag Name="HeroNameTitleClientele" Value="les rouages,les ingénieurs,les meuniers"/>
@@ -348,7 +348,7 @@
   </object>
   <object Name="Hydraulic Irrigator" Load="Merge">
     <part Name="Render" DisplayName="irrigateur {{B|hydraulique}}"/>
-    <part Name="Description" Short="De l’acier aimanté pousse un diaphragme vers le haut, et l’eau vitale est propulsée par des tuyaux de chrome jusqu’aux plantes assoiffées."/>
+    <part Name="Description" Short="Un acier aimanté chasse une membrane vers le haut et propulse l’eau vitale, par des tuyaux de chrome, jusqu’aux plantes assoiffées."/>
     <part Name="RadiusEventSender" NameForStatus="Système d’irrigation"/>
     <part Name="ChargeSink" NameForStatus="Servomoteurs"/>
     <tag Name="HeroNameTitleDescriptor" Value="Aqueux,Généreux,Prodigue,Nourricier,Abondant,Porteur d’eau"/>
@@ -357,19 +357,19 @@
   </object>
   <object Name="Clockthing_QGirl" Load="Merge">
     <part Name="Render" DisplayName="horloge de Barathrum avec {{Y|pendule}} de {{M|Q Girl}}"/>
-    <part Name="Description" Short="Q Girl remplaça le vieil oscillateur de cette horloge de Barathrum par un pendule qui se balance. Désormais, les quelques heures par jour que le Temps escroque à ses observateurs sont réduites à de simples minutes."/>
+    <part Name="Description" Short="Q Girl a remplacé le vieil oscillateur de cette horloge de Barathrum par le balancement d’un pendule. Des quelques heures que le Temps escroquait chaque jour à ses observateurs, il ne reste plus que des minutes."/>
     <part Name="ChargeSink" NameForStatus="Servomoteurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Hydraulic Bubblething" Load="Merge">
     <part Name="Render" DisplayName="mousseur hydraulique en laiton"/>
-    <part Name="Description" Short="Dans l’entreprise de l’invention, il vous faut parfois recourir à une mousse grise et informe. Ou, à tout le moins, il pourrait vous en falloir un jour ; aussi un bricoleur prudent prit-il les devants et inventa-t-il le mousseur en laiton. Sur le socle est inscrit : « Toute la mousse, et rien de la tristesse d’avoir peut-être un jour besoin de mousse sans en avoir »."/>
+    <part Name="Description" Short="Au fil de vos inventions, il vous faut parfois une mousse grise et informe. Ou, à tout le moins, il pourrait vous en falloir un jour : un bricoleur prudent prit donc les devants et inventa le mousseur en laiton. Sur le socle, cette inscription : « Toute la mousse, et rien de la tristesse d’en avoir peut-être besoin un jour et de ne pas en avoir »."/>
     <part Name="ChargeSink" NameForStatus="Systèmes de mousse"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gas Burner" Load="Merge">
     <part Name="Render" DisplayName="brûleur à gaz"/>
-    <part Name="Description" Short="Du gaz est poussé dans un tuyau et s’enflamme. La rosée donne du grain aux cannelures des embouts."/>
+    <part Name="Description" Short="Le gaz, poussé dans un tuyau, s’enflamme. La rosée donne du grain aux cannelures des embouts."/>
     <part Name="ChargeSink" NameForStatus="Veilleuse"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -386,7 +386,7 @@
   </object>
   <object Name="Lathe" Load="Merge">
     <part Name="Render" DisplayName="tour"/>
-    <part Name="Description" Short="Le volant et la broche tournent pour poncer la matière et faire don au monde d’hélices et de choses rondes. De la poussière de métal s’amasse au sol, dessous."/>
+    <part Name="Description" Short="Volant et broche tournent, poncent la matière et font don au monde d’hélices et de choses rondes. Sous le tour, la poussière de métal s’amasse au sol."/>
     <part Name="ChargeSink" NameForStatus="Rotation"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -438,24 +438,24 @@
   </object>
   <object Name="Force Projector" Load="Merge">
     <part Name="Render" DisplayName="projecteur de force"/>
-    <part Name="Description" Short="Dans le châssis de verre et d’acier, une mer de fluide de force se baratte en turbulences. La dynamo la pulvérise ensuite en matière solide et la projette dans l’espace sous forme de champ."/>
+    <part Name="Description" Short="Dans le châssis de verre et d’acier se baratte une mer de fluide de force, tout en turbulences. La dynamo la pulvérise ensuite en matière solide et la projette dans l’espace sous forme de champ."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Fluxthing" Load="Merge">
     <part Name="Render" DisplayName="jauge de flux"/>
-    <part Name="Description" Short="Quatre raccords à bride forment une croix, avec un afficheur d’ondes au centre. À mesure que liquides et gaz y circulent, les mesures de flux apparaissent en filaments de néon."/>
+    <part Name="Description" Short="Quatre raccords à bride forment une croix, dont un afficheur d’ondes occupe le centre. Quand liquides et gaz y circulent, les mesures de flux apparaissent en filaments de néon."/>
     <part Name="ChargeSink" NameForStatus="Condensateur de flux"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Electrothing" Load="Merge">
     <part Name="Render" DisplayName="électrodicus"/>
-    <part Name="Description" Short="Deux bulbes de cuivre forment un éclateur, qui facilite le courant le long d’un chemin de gaz ionisé. La chose claque et vous crache des étincelles."/>
+    <part Name="Description" Short="Deux bulbes de cuivre forment un éclateur et ouvrent au courant un chemin de gaz ionisé. La chose claque et vous crache des étincelles."/>
     <part Name="ChargeSink" NameForStatus="Générateur d’arc"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Unicomputer" Load="Merge">
     <part Name="Render" DisplayName="uniordinateur"/>
-    <part Name="Description" Short="Dans un châssis de métal, des glyphes d’ambre chevauchent les lignes de balayage que peint un rayon cathodique. Des touches en tronc de pyramide sont rangées en files silencieuses."/>
+    <part Name="Description" Short="Dans un châssis de métal, des glyphes d’ambre chevauchent les lignes de balayage que peint un rayon cathodique. Des touches en tronc de pyramide s’alignent en rangs silencieux."/>
     <part Name="ChargeSink" NameForStatus="Processeur"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -471,40 +471,40 @@
   </object>
   <object Name="Glass Furnace" Load="Merge">
     <part Name="Render" DisplayName="four de verrier"/>
-    <part Name="Description" Short="De la cendre de soude et du calcaire coulent par une suite de creusets et de canaux brûlants jusqu’au tapis de composition, où le verre est ensuite recueilli et affiné."/>
+    <part Name="Description" Short="De la cendre de soude et du calcaire coulent par une suite de creusets et de canaux brûlants jusqu’au tapis de composition, où l’on recueille ensuite le verre pour l’affiner."/>
     <part Name="ChargeSink" NameForStatus="Fusion"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Wire Extruder" Load="Merge">
     <part Name="Render" DisplayName="extrudeuse à fil"/>
-    <part Name="Description" Short="Une broche d’acier luisante est creusée en spirale de rainures, qui arrachent le fil aux pépites et aux lingots bruts."/>
+    <part Name="Description" Short="Sur une broche d’acier luisante s’enroulent en spirale des rainures qui arrachent le fil aux pépites et aux lingots bruts."/>
     <part Name="ItemConvertor" NameForStatus="Extrusion"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Broadcast Power Station" Load="Merge">
     <part Name="Render" DisplayName="centrale d’énergie radiodiffusée"/>
-    <part Name="Description" Short="Du métal fut tressé en un échafaudage électromagnétique ; au travers, le modulateur pétrit l’argile de la bande de base et divulgue la forme du nouveau signal."/>
+    <part Name="Description" Short="À travers un échafaudage électromagnétique de métal tressé, le modulateur pétrit l’argile de la bande de base et divulgue la forme du nouveau signal."/>
     <tag Name="HeroNameTitleDescriptor" Value="Tout-secourable,Généreux,Prodigue,Abondant,Puissant,Dispendieux,Radiofréquent,Ravitailleur,Transmissif,Sans-fil"/>
     <tag Name="HeroNameTitleClientele" Value="les appareils,les bobinés,les épuisés,les assoiffés de puissance,les réceptifs,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fusion Power Station" Load="Merge">
     <part Name="Render" DisplayName="centrale électrique à {{C|fusion}}"/>
-    <part Name="Description" Short="De menus morceaux de matière sont fracassés l’un contre l’autre derrière la lunule d’un cylindre de chrome, et la chaleur sert à pomper l’électricité vers l’aval du réseau."/>
+    <part Name="Description" Short="Derrière la lunule d’un cylindre de chrome, de menus morceaux de matière se fracassent les uns contre les autres, et leur chaleur sert à pomper l’électricité vers l’aval du réseau."/>
     <tag Name="HeroNameTitleDescriptor" Value="Tout-secourable,Cœur-de-feu,Généreux,Prodigue,Micro-astre,Abondant,Puissant,Dispendieux,Ravitailleur"/>
     <tag Name="HeroNameTitleClientele" Value="les appareils,les cellules d’énergie,les réseaux électriques,les épuisés,les branchés,les assoiffés de puissance,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fusion Pumping Station" Load="Merge">
     <part Name="Render" DisplayName="station de pompage à {{C|fusion}}"/>
-    <part Name="Description" Short="De menus morceaux de matière sont fracassés l’un contre l’autre derrière la lunule d’un cylindre de verre, et la chaleur sert à pomper de l’eau dans des tuyaux, d’où elle se disperse."/>
+    <part Name="Description" Short="Derrière la lunule d’un cylindre de verre, de menus morceaux de matière se fracassent les uns contre les autres, et leur chaleur sert à pomper l’eau dans des tuyaux qui la dispersent."/>
     <tag Name="HeroNameTitleDescriptor" Value="Lymphatique,Ruisselant,Ravitailleur,Micro-astre,Fusionneur"/>
     <tag Name="HeroNameTitleClientele" Value="l’hydraulique,l’écoulement,les fluides,les bricoleurs"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Industrial Fan" Load="Merge">
     <part Name="Render" DisplayName="ventilateur industriel"/>
-    <part Name="Description" Short="Des pales cyclopéennes, profilées en aile, sont logées dans un anneau de métal entaillé des cicatrices du temps. Dans un passé lointain, quelqu’un dirigea la course de l’air à de grandioses échelles."/>
+    <part Name="Description" Short="Des pales cyclopéennes, profilées en aile, occupent un anneau de métal que le temps a entaillé de ses cicatrices. Dans un passé lointain, quelqu’un dirigea la course de l’air à une échelle grandiose."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Glass Printer" Load="Merge">
@@ -515,7 +515,7 @@
   </object>
   <object Name="Regen Tank" Load="Merge">
     <part Name="Render" DisplayName="réservoir de régénération"/>
-    <part Name="Description" Short="Des parois de tétraxénonoverre et un gel de convalescence recréent les conditions de l’amnios, où les embryons de reptile, d’oiseau et de mammifère sont nourris jusqu’à la vie entière."/>
+    <part Name="Description" Short="Des parois de tétraxénonoverre et un gel de convalescence recréent les conditions de l’amnios, où les embryons de reptile, d’oiseau et de mammifère se nourrissent jusqu’à la vie entière."/>
     <part Name="Enclosing" NameForStatus="Circulation du liquide"/>
     <part Name="RegenTank" NameForStatus="Systèmes de régénération"/>
     <part Name="TemperatureAdjuster" NameForStatus="Contrôle de température"/>
@@ -585,7 +585,7 @@
   </object>
   <object Name="Solar Condenser" Load="Merge">
     <part Name="Render" DisplayName="condenseur solaire"/>
-    <part Name="Description" Short="Des collerettes de chrome portent à son maximum la surface où l’air évaporé se dépose de nouveau, en rosée distillée."/>
+    <part Name="Description" Short="Des collerettes de chrome étendent au maximum la surface où l’air évaporé se redépose, en rosée distillée."/>
     <part Name="TemperatureAdjuster" NameForStatus="Système de refroidissement"/>
     <part Name="LiquidProducer" NameForStatus="Système de collecte"/>
     <tag Name="HeroNameTitleDescriptor" Value="Aqueux,Condensatoire,Perlé de rosée,Hydrateur,Irrigateur,Mouillé"/>
@@ -650,7 +650,7 @@
   </object>
   <object Name="Melted Pad" Load="Merge">
     <part Name="Render" DisplayName="plaque de mousse envahie"/>
-    <part Name="Description" Short="Les entrelacs de l’ourlet de fullerite ont fondu en blanc éclatant et gouttent sur la plaque de mousse craquelée. Des pousses de lis s’avivent dans les craquelures et percent ; la vie rampe au-dehors."/>
+    <part Name="Description" Short="Fondus, d’un blanc éclatant, les entrelacs de l’ourlet de fullerite gouttent sur la plaque de mousse craquelée. Des pousses de nénuphar s’éveillent dans les craquelures et percent ; la vie rampe au-dehors."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Reshaping Nook" Load="Merge">
@@ -666,7 +666,7 @@
   </object>
   <object Name="BaseBookshelf" Load="Merge">
     <part Name="Render" DisplayName="étagère à livres en bois"/>
-    <part Name="Description" Short="Des planches de bois sont clouées à l’orthogonale, et la poussière dort sur les jaquettes de papier."/>
+    <part Name="Description" Short="Des planches de bois clouées à l’orthogonale, et la poussière qui dort sur les jaquettes de papier."/>
     <part Name="Container" Preposition="sur"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -710,17 +710,17 @@
   </object>
   <object Name="Bed" Load="Merge">
     <part Name="Render" DisplayName="lit"/>
-    <part Name="Description" Short="Des étoffes furent bourrées de paille de vigne d’eau et posées sur des lattes de bois, à la manière du peuple des collines."/>
+    <part Name="Description" Short="On étendit sur des lattes de bois des étoffes bourrées de paille de vigne d’eau, à la manière du peuple des collines."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bedroll" Load="Merge">
     <part Name="Render" DisplayName="sac de couchage"/>
-    <part Name="Description" Short="Un lit en laine de chèvre, attaché par des liens de toile."/>
+    <part Name="Description" Short="Un lit en laine de chèvre, fermé par des liens de toile."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Crib" Load="Merge">
     <part Name="Render" DisplayName="lit d’enfant"/>
-    <part Name="Description" Short="Pour un enfant, des lattes de bois sont des mégalithes. Des oreillers de plumes sont de froides prairies. Voici les bornes de son monde-crépuscule."/>
+    <part Name="Description" Short="Pour un enfant, les lattes de bois sont des mégalithes ; les oreillers de plumes, de froides prairies. Voici les bornes de son monde-crépuscule."/>
     <tag Name="HeroNameTitleDescriptor" Value="Nourricier,Reposant,Confortable,Protecteur,Douillet"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -732,38 +732,38 @@
   </object>
   <object Name="Hammock" Load="Merge">
     <part Name="Render" DisplayName="hamac"/>
-    <part Name="Description" Short="De la paille de tige de saumure fut tressée en un treillis de corde, selle à suspendre entre deux vieux chênes pour la sieste. Au creux du milieu, les fibres sont plus effilochées qu’ailleurs, sous l’effort que concentre un cul allongé."/>
+    <part Name="Description" Short="Une selle en treillis de corde, tressée de paille de saumure, que l’on suspend entre deux vieux chênes pour la sieste. Au creux du milieu, les fibres sont plus effilochées qu’ailleurs, fatiguées par le centre de masse d’un cul qui se prélasse."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Four-Poster Bed" Load="Merge">
     <part Name="Render" DisplayName="lit à quatre colonnes"/>
-    <part Name="Description" Short="Du bois fut méticuleusement tourné en colonnes et taillé d’ornements au couteau. Des duvets matelassés furent troqués auprès des couturières des berges de la rivière Svy, étagés en gâteau et glacés d’oreillers. Ici, le dormeur fortuné trouve une entrée de choix dans le val des rêves."/>
+    <part Name="Description" Short="Le bois, minutieusement tourné en colonnes, porte des ornements taillés au couteau. Les duvets matelassés, troqués auprès des couturières sur les berges de la rivière Svy, s’étagent en gâteau, glacés d’oreillers. Le dormeur fortuné trouve ici une entrée de choix dans le val des rêves."/>
     <tag Name="HeroNameTitleDescriptor" Value="Reposant,Moelleux,Bosselé,Dur,Luxueux,Splendide,Rêveur"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Medical Bed" Load="Merge">
     <part Name="Render" DisplayName="lit peptique"/>
-    <part Name="Description" Short="Du plastique, blanc comme un sel à blanchir, fut galbé pour le sommeil paisible, la convalescence et le réalignement des humeurs."/>
+    <part Name="Description" Short="Un plastique blanc comme le sel de blanchiment, galbé pour le sommeil paisible, la convalescence et le réalignement des humeurs."/>
     <tag Name="HeroNameTitleDescriptor" Value="Dur,Soignant,Réglable,Samaritain,Peptique,Thérapeutique,Réparateur"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Waterbed" Load="Merge">
     <part Name="Render" DisplayName="lit d’eau"/>
-    <part Name="Description" Short="Des lattes de bois sont posées à angle droit, à la manière du peuple des collines. Au lieu d’un coussin de paille, toutefois, y repose un matelas de plastique gonflé d’eau onctueuse, solution que préfèrent les gens des radeaux, qui se languissent des vagues du lac."/>
+    <part Name="Description" Short="Des lattes de bois posées à angle droit, à la manière du peuple des collines, portent non pas un coussin de paille, mais un matelas de plastique gonflé d’eau onctueuse, comme l’aiment les gens des radeaux qui se languissent des vagues du lac."/>
     <tag Name="HeroNameTitleDescriptor" Value="Hydraulique,Mouillé,Ondoyant,Fluant et refluant"/>
     <tag Name="HeroNameTitleClientele" Value="les las,les fatigués,le flux et reflux,les marins"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bedger" Load="Merge">
     <part Name="Render" DisplayName="lit-blaireau"/>
-    <part Name="Description" Short="Les historiens du loisir divisent toutes les époques en trois âges : l’intervalle qui précède l’évolution des créatures ursines ou l’essor de civilisations pour les admirer, l’intervalle entre la prééminence ursine et l’aptitude d’une civilisation à façonner des divans à leur image, et, de là, l’intervalle jusqu’à la chute de la civilisation."/>
+    <part Name="Description" Short="Les historiens du loisir divisent toutes les époques en trois âges : celui qui précède l’apparition des créatures ursines, ou l’essor de civilisations pour les admirer ; celui qui sépare la prééminence ursine du jour où une civilisation sait façonner des divans à l’image de l’ours ; celui, enfin, qui court de là jusqu’à la chute de ladite civilisation."/>
     <part Name="Bed" NameForStatus="Adaptations orthopédiques"/>
     <tag Name="HeroNameTitleDescriptor" Value="Moelleux,Douillet,Duveteux,Chaud,Adorable"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Hyperbiotic Bed" Load="Merge">
     <part Name="Render" DisplayName="lit hyperbiotique"/>
-    <part Name="Description" Short="Des microréacteurs cachés fracassent des particules l’une contre l’autre, dégagent de la chaleur et alimentent l’appareil de machine biotique qui rajeunit le dormeur las."/>
+    <part Name="Description" Short="Des microréacteurs cachés fracassent des particules les unes contre les autres, dégagent de la chaleur et alimentent la machinerie biotique qui rajeunit le dormeur las."/>
     <part Name="Bed" NameForStatus="Systèmes hyperbiotiques"/>
     <tag Name="HeroNameTitleDescriptor" Value="Thérapeutique,Guérisseur,Réparateur,Miraculeux"/>
     <tag Name="HeroNameTitleClientele" Value="les las,les fatigués,les blessés"/>
@@ -776,24 +776,24 @@
   </object>
   <object Name="Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise"/>
-    <part Name="Description" Short="Des planches de bois sont clouées ensemble à angle droit, à la manière des habitants des marais."/>
+    <part Name="Description" Short="Des planches de bois clouées à angle droit, à la manière des habitants des marais."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Floor Cushion" Load="Merge">
     <part Name="Render" DisplayName="coussin de sol"/>
-    <part Name="Description" Short="Bourré de paille de vigne d’eau et de plumes de corbeau-lueur, cet oreiller capitonné permet aux gens de se reposer jambes croisées."/>
+    <part Name="Description" Short="Un oreiller capitonné, bourré de paille de vigne d’eau et de plumes de corbeau-lueur, où l’on se repose jambes croisées."/>
     <tag Name="HeroNameTitleDescriptor" Value="Confortable,Incliné,Sybarite,Moelleux,Voluptueux,Épicurien"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Kline" Load="Merge">
     <part Name="Render" DisplayName="kline"/>
-    <part Name="Description" Short="Les convivia du limen, cette frontière entre Moghra’yi que le soleil cuit et l’ombre du Spindle, veulent que l’on chauffe du cidre aux épices, que l’on pratique l’holographie et que l’on dispose des klinai à angle droit."/>
+    <part Name="Description" Short="Les convivia du limen, cette frontière entre l’ombre du Spindle et Moghra’yi que le soleil cuit, veulent que l’on chauffe du cidre aux épices, que l’on s’adonne à l’holographie et que l’on dispose les klinai à angle droit."/>
     <tag Name="QuestableVerb" Value="prendre place sur,dormir dans"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bench" Load="Merge">
     <part Name="Render" DisplayName="banc"/>
-    <part Name="Description" Short="Des planches de bois sont clouées ensemble, sans apprêt, pour former l’austère siège."/>
+    <part Name="Description" Short="Des planches de bois, clouées ensemble sans apprêt, forment ce siège austère."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Stool" Load="Merge">
@@ -803,7 +803,7 @@
   </object>
   <object Name="Canvas Folding Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise pliante en toile"/>
-    <part Name="Description" Short="Du bois articulé et de la vigne d’eau tricotée font un quai mobile pour le cul."/>
+    <part Name="Description" Short="Bois articulé et vigne d’eau tricotée font un quai mobile pour le cul."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Throne" Load="Merge">
@@ -820,7 +820,7 @@
   </object>
   <object Name="Medical Chair" Load="Merge">
     <part Name="Render" DisplayName="fauteuil peptique"/>
-    <part Name="Description" Short="Du plastique, blanc comme un sel à blanchir, fut galbé pour la digestion idéale et l’harmonie des humeurs."/>
+    <part Name="Description" Short="Un plastique blanc comme le sel de blanchiment, galbé pour la digestion idéale et l’harmonie des humeurs."/>
     <tag Name="HeroNameTitleDescriptor" Value="Soignant,Réglable,Sauveteur,Samaritain,Orthopédique,Hygiénique,Antiseptique,Thérapeutique"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -832,20 +832,20 @@
   </object>
   <object Name="Work Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise à roulettes"/>
-    <part Name="Description" Short="Une résille noire, bien tendue, redresse l’échine. Des roues descendent de leurs chapes et font locomotion."/>
+    <part Name="Description" Short="Une résille noire, bien tendue, redresse l’échine. Des roues descendent de leurs chapes et assurent la locomotion."/>
     <tag Name="HeroNameTitleDescriptor" Value="Diligent,Ergonomique,Productif,Doux-roulant,Dos-droit,Confortable"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ergomax Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise ergo"/>
-    <part Name="Description" Short="Du plastique, blanc comme un sel à blanchir, fut galbé selon la posture pour la rumination idéale."/>
+    <part Name="Description" Short="Un plastique blanc comme le sel de blanchiment, galbé selon la posture pour la rumination idéale."/>
     <part Name="Chair" NameForStatus="Systèmes ergonomiques"/>
     <tag Name="HeroNameTitleDescriptor" Value="Diligent,Ergonomique,Productif,Doux-roulant,Dos-droit,Confortable,Souple,Réactif"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chairbear" Load="Merge">
     <part Name="Render" DisplayName="ours-fauteuil"/>
-    <part Name="Description" Short="Les historiens du loisir divisent toutes les époques en trois âges : l’intervalle qui précède l’évolution des créatures ursines ou l’essor de civilisations pour les admirer, l’intervalle entre la prééminence ursine et l’aptitude d’une civilisation à façonner des divans à leur image, et, de là, l’intervalle jusqu’à la chute de la civilisation."/>
+    <part Name="Description" Short="Les historiens du loisir divisent toutes les époques en trois âges : celui qui précède l’apparition des créatures ursines, ou l’essor de civilisations pour les admirer ; celui qui sépare la prééminence ursine du jour où une civilisation sait façonner des divans à l’image de l’ours ; celui, enfin, qui court de là jusqu’à la chute de ladite civilisation."/>
     <part Name="Chair" NameForStatus="Adaptations ergonomiques"/>
     <tag Name="HeroNameTitleDescriptor" Value="Luxueux,Décadent,Confortable,Incliné,Paresseux,Sybarite,Moelleux,Voluptueux,Épicurien"/>
     <xtagGrammar gender="m"/>
@@ -860,14 +860,14 @@
   </object>
   <object Name="Hyperbiotic Chair" Load="Merge">
     <part Name="Render" DisplayName="chaise hyperbiotique"/>
-    <part Name="Description" Short="Des microréacteurs cachés fracassent des particules l’une contre l’autre, dégagent de la chaleur et alimentent l’appareil de machine biotique qui rend la vie au blessé allongé."/>
+    <part Name="Description" Short="Des microréacteurs cachés fracassent des particules les unes contre les autres, dégagent de la chaleur et alimentent la machinerie biotique qui rend la vie au blessé allongé."/>
     <part Name="Chair" NameForStatus="Systèmes hyperbiotiques"/>
     <tag Name="HeroNameTitleDescriptor" Value="Soignant,Réglable,Orthopédique,Thérapeutique,Guérisseur,Réparateur"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Gravchair" Load="Merge">
     <part Name="Render" DisplayName="chaise {{K|gravitationnelle}}"/>
-    <part Name="Description" Short="Du plastique lissé au tour à chaleur fut pétri en une forme qui évoque l’intuition qu’avait un Dévoreur de la façon dont une boule parfaite courbe l’espace-temps autour d’elle."/>
+    <part Name="Description" Short="Lissé au tour à chaleur, puis pétri, le plastique évoque par sa forme l’intuition d’un Dévoreur : celle d’une boule parfaite qui courbe l’espace-temps autour d’elle."/>
     <part Name="Chair" NameForStatus="Systèmes contragravitationnels"/>
     <tag Name="HeroNameTitleDescriptor" Value="Luxueux,Décadent,Confortable,Paresseux,Sybarite,Moelleux,Voluptueux,Épicurien,Cinétique"/>
     <xtagGrammar gender="f"/>
@@ -880,7 +880,7 @@
   </object>
   <object Name="Ornate Bench" Load="Merge">
     <part Name="Render" DisplayName="banc orné"/>
-    <part Name="Description" Short="Des ébénistes de guilde, conspirant dans un atelier clair sous le soleil des Dévoreurs, tendirent un coussin à la taille exacte de deux amants ardents et posèrent à son angle droit un plaisant losange de mailles. Les pieds à griffe et boule laissent deviner le mouvement."/>
+    <part Name="Description" Short="Dans un atelier clair, sous le soleil des Dévoreurs, des ébénistes de guilde conspirèrent : ils tendirent un coussin à la taille exacte de deux amants ardents et posèrent à son angle droit un plaisant losange de mailles. Les pieds à griffe et boule laissent deviner le mouvement."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Scrapasan" Load="Merge">
@@ -891,14 +891,14 @@
   </object>
   <object Name="Starmchair" Load="Merge">
     <part Name="Render" DisplayName="étoile-fauteuil"/>
-    <part Name="Description" Short="Des bras d’étoile de mer sont bourrés de matière végétale, raidis et fixés autour d’un disque concave, à la forme parfaite d’un coussin de sol pour bipèdes. Le bras axial tient la nuque droite et haute, et une prairie de piquants, au-dessous, administre une subtile ponction thérapeutique."/>
+    <part Name="Description" Short="Bourrés de matière végétale et raidis, des bras d’étoile de mer rayonnent autour d’un disque concave et composent la forme parfaite d’un coussin de sol pour bipèdes. Le bras axial tient la nuque droite et haute, et une prairie de piquants, au-dessous, administre de subtiles piqûres thérapeutiques."/>
     <part Name="Chair" NameForStatus="Adaptations ergonomiques"/>
     <tag Name="HeroNameTitleDescriptor" Value="Luxueux,Décadent,Confortable,Incliné,Paresseux,Sybarite,Moelleux,Voluptueux,Épicurien"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Sofa" Load="Merge">
     <part Name="Render" DisplayName="canapé"/>
-    <part Name="Description" Short="De riches touffes vertes sont tissées en un treillis dense et moelleux, bourrées de paille de vigne d’eau et de plumes de corbeau-lueur, puis fixées à un cadre de bois incliné."/>
+    <part Name="Description" Short="De riches touffes vertes se tissent en un treillis dense et moelleux ; bourré de paille de vigne d’eau et de plumes de corbeau-lueur, il pend à un cadre de bois incliné."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sofa L" Load="Merge">
@@ -915,11 +915,11 @@
   </object>
   <object Name="Chest" Load="Merge">
     <part Name="Render" DisplayName="coffre"/>
-    <part Name="Description" Short="Une boîte de rangement en bois, à couvercle articulé et à loquet. Des encoches éraflées à la surface laissent deviner la matrice complète des probabilités du langage, et aussi son absence."/>
+    <part Name="Description" Short="Un coffre de rangement en bois, muni d’un loquet et d’un couvercle à charnières. Des encoches griffées à la surface laissent deviner la matrice complète des probabilités du langage, et aussi son absence."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ChestIsner" Load="Merge">
-    <part Name="Description" Short="Une boîte de rangement en bois, à couvercle articulé et à loquet. Des encoches éraflées à la surface laissent deviner la matrice complète des probabilités du langage, et aussi son absence. Une goutte d’eau versée est gravée sur une serrure ouverte."/>
+    <part Name="Description" Short="Un coffre de rangement en bois, muni d’un loquet et d’un couvercle à charnières. Des encoches griffées à la surface laissent deviner la matrice complète des probabilités du langage, et aussi son absence. Une goutte d’eau versée est gravée sur une serrure ouverte."/>
     <part Name="Render" DisplayName="coffre"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -959,7 +959,7 @@
   </object>
   <object Name="MedLocker" Load="Merge">
     <part Name="Render" DisplayName="casier médical"/>
-    <part Name="Description" Short="Des surfaces d’acier terne sont maculées par l’âge des doigts. Le couvercle est peint d’une croix rouge et fermé au loquet."/>
+    <part Name="Description" Short="Tout un âge de doigts a maculé l’acier terne des parois. Le couvercle, peint d’une croix rouge, ferme au loquet."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Locker" Load="Merge">
@@ -1032,33 +1032,33 @@
   </object>
   <object Name="Woven Basket" Load="Merge">
     <part Name="Render" DisplayName="panier tissé"/>
-    <part Name="Description" Short="Du roseau des marais fut croisé à la main, en chaîne et en trame, pour faire un récipient à gerbes et autres denrées sèches."/>
+    <part Name="Description" Short="On croisa à la main le roseau des marais, en chaîne et en trame, pour en faire un récipient à gerbes et autres denrées sèches."/>
     <tag Name="QuestableVerb" Value="mettre quelque chose dans"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Multicabinet" Load="Merge">
     <part Name="Render" DisplayName="armoire à tiroirs coulissants"/>
-    <part Name="Description" Short="Des tiroirs coulissants en métal galvanisé sont rangés dans une armoire, en rectangles de dimensions variées. Le rangement est fractal."/>
+    <part Name="Description" Short="Des tiroirs coulissants en métal galvanisé se partagent l’armoire en rectangles de dimensions variées. Le rangement est fractal."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Brazier" Load="Merge">
     <part Name="Render" DisplayName="brasier en bronze"/>
-    <part Name="Description" Short="Du bronze poli est brûlé par le charbon ardent jusqu’à la lumière-en-cérémonie."/>
+    <part Name="Description" Short="Le charbon ardent brûle le bronze poli jusqu’à la lumière-en-cérémonie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Tall Brazier" Load="Merge">
     <part Name="Render" DisplayName="brasier en bronze"/>
-    <part Name="Description" Short="Du bronze poli est brûlé par le charbon ardent jusqu’à la lumière-en-cérémonie."/>
+    <part Name="Description" Short="Le charbon ardent brûle le bronze poli jusqu’à la lumière-en-cérémonie."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sconce" Load="Merge">
     <part Name="Render" DisplayName="applique à torche"/>
-    <part Name="Description" Short="Un feu de main, qui brûle d’un vif éclat, pend en travers du bois et du fer."/>
+    <part Name="Description" Short="Un feu de main brûle d’un vif éclat, suspendu en travers du bois et du fer."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Torchpost" Load="Merge">
     <part Name="Render" DisplayName="applique à torche"/>
-    <part Name="Description" Short="Un feu de main, qui brûle d’un vif éclat, pend en travers du bois et du fer."/>
+    <part Name="Description" Short="Un feu de main brûle d’un vif éclat, suspendu en travers du bois et du fer."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Unlit Torchpost" Load="Merge">
@@ -1068,22 +1068,22 @@
   </object>
   <object Name="Techlight1" Load="Merge">
     <part Name="Render" DisplayName="applique à arc"/>
-    <part Name="Description" Short="Des pointes de chrome acérées sont les sommets de ce luminaire utilitaire. La clarté jaillit de ses arêtes et éclaire le monde."/>
+    <part Name="Description" Short="Ce luminaire utilitaire a pour sommets des pointes de chrome acérées. La clarté jaillit de ses arêtes et éclaire le monde."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Techlight2" Load="Merge">
     <part Name="Render" DisplayName="applique à arc"/>
-    <part Name="Description" Short="Des pointes de chrome acérées sont les sommets de ce luminaire utilitaire. La clarté jaillit de ses arêtes et éclaire le monde."/>
+    <part Name="Description" Short="Ce luminaire utilitaire a pour sommets des pointes de chrome acérées. La clarté jaillit de ses arêtes et éclaire le monde."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Techlight3" Load="Merge">
     <part Name="Render" DisplayName="applique à arc"/>
-    <part Name="Description" Short="Des pointes de chrome acérées sont les sommets de ce luminaire utilitaire. La clarté jaillit de ses arêtes et éclaire le monde."/>
+    <part Name="Description" Short="Ce luminaire utilitaire a pour sommets des pointes de chrome acérées. La clarté jaillit de ses arêtes et éclaire le monde."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Full-Spectrum Techlight" Load="Merge">
     <part Name="Render" DisplayName="applique à spectre complet"/>
-    <part Name="Description" Short="Des pointes de chrome acérées sont les sommets de ce luminaire utilitaire. La clarté à spectre complet jaillit de ses arêtes et éclaire le monde."/>
+    <part Name="Description" Short="Ce luminaire utilitaire a pour sommets des pointes de chrome acérées. La clarté à spectre complet jaillit de ses arêtes et éclaire le monde."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Half Candelabra" Load="Merge">
@@ -1098,7 +1098,7 @@
   </object>
   <object Name="Tomb Techlight1" Load="Merge">
     <part Name="Render" DisplayName="applique à arc"/>
-    <part Name="Description" Short="Des pointes de chrome acérées sont les sommets de ce luminaire ornemental. La clarté jaillit de ses arêtes et embrase le monde."/>
+    <part Name="Description" Short="Ce luminaire ornemental a pour sommets des pointes de chrome acérées. La clarté jaillit de ses arêtes et embrase le monde."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Vessel" Load="Merge">
@@ -1106,7 +1106,7 @@
   </object>
   <object Name="Vase" Load="Merge">
     <part Name="Render" DisplayName="vase"/>
-    <part Name="Description" Short="Un grand vase de rangement orné d’un engobe décoratif. Son style suggère qu’il a été cuit dans le four domestique d’un habitant des canyons."/>
+    <part Name="Description" Short="Un grand vase à provisions, orné d’un engobe. Son style suggère qu’il fut cuit au four domestique d’un habitant des canyons."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Vase Unhandled" Load="Merge">
@@ -1131,12 +1131,12 @@
   </object>
   <object Name="Bottle" Load="Merge">
     <part Name="Render" DisplayName="bouteille en verre"/>
-    <part Name="Description" Short="Un récipient de verre soufflé à la volée s’incurve selon l’arc de la lune. Son style suggère qu’il provient de la côte de la Mer du Dieu Fumant, de l’autre côté de Moghra’yi, et qu’il fut sans doute exporté par les dromades."/>
+    <part Name="Description" Short="Un récipient de verre soufflé à la volée s’incurve selon l’arc de la lune. Son style suggère qu’il vient des côtes de la Mer du Dieu Fumant, au-delà de Moghra’yi, et que les dromades l’ont sans doute exporté."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Wide Bottle" Load="Merge">
     <part Name="Render" DisplayName="bouteille large en verre"/>
-    <part Name="Description" Short="Du verre fut soufflé en une large panse et une tige mince, dans la tradition du lagynos des montagnes tapissées de bosquets. Les premiers artisans de ce style travaillaient-ils dans l’air épais et mûr du bois de musas ? Les paillettes du Spindle saupoudraient-elles leurs marbres et leurs cannes ?"/>
+    <part Name="Description" Short="Le verre soufflé s’enfle en une large panse et s’amincit en col, dans la tradition du lagynos des montagnes tapissées de bosquets. Les premiers artisans de ce style travaillaient-ils dans l’air épais et mûr du bois de musas ? Les paillettes du Spindle saupoudraient-elles leurs marbres et leurs cannes ?"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Pitcher" Load="Merge">
@@ -1151,32 +1151,32 @@
   </object>
   <object Name="Jug" Load="Merge">
     <part Name="Render" DisplayName="cruche en argile"/>
-    <part Name="Description" Short="De l’argile fut arrondie et cuite au four pour garder des huiles et du vin."/>
+    <part Name="Description" Short="Arrondie, cuite au four, l’argile garde huiles et vin."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Jug Eastern Style" Load="Merge">
     <part Name="Render" DisplayName="cruche en argile"/>
-    <part Name="Description" Short="De l’argile fut arrondie et cuite au four pour garder des huiles et du vin."/>
+    <part Name="Description" Short="Arrondie, cuite au four, l’argile garde huiles et vin."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Jug Wide Eastern Style" Load="Merge">
     <part Name="Render" DisplayName="cruche en argile"/>
-    <part Name="Description" Short="De l’argile fut arrondie et cuite au four pour garder des huiles et du vin."/>
+    <part Name="Description" Short="Arrondie, cuite au four, l’argile garde huiles et vin."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Long Jug" Load="Merge">
     <part Name="Render" DisplayName="récipient"/>
-    <part Name="Description" Short="De l’argile fut tournée au tour du potier et façonnée en vagues, cuite, puis émaillée en un récipient traditionnel."/>
+    <part Name="Description" Short="L’argile a pris sa forme de vagues au tour du potier, puis le feu et l’émail en ont fait un récipient traditionnel."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Recoming Water Jug" Load="Merge">
     <part Name="Render" DisplayName="vase de la Première Gorgée"/>
-    <part Name="Description" Short="De l’argile fut tournée au tour du potier et façonnée en vagues, cuite, puis émaillée en un récipient de cérémonie. Deux pictogrammes y sont mis en panneaux, côte à côte : « vie » et « boire »."/>
+    <part Name="Description" Short="L’argile a pris sa forme de vagues au tour du potier, puis le feu et l’émail en ont fait un récipient de cérémonie. Deux pictogrammes y figurent côte à côte, chacun dans son panneau : « vie » et « boire »."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Melted Jug" Load="Merge">
     <part Name="Render" DisplayName="récipient décoratif fissuré"/>
-    <part Name="Description" Short="De l’argile émaillée et surchauffée gît, fendue et béante. Deux pictogrammes ont été rendus illisibles."/>
+    <part Name="Description" Short="L’argile émaillée, surchauffée, gît fendue, béante. Deux pictogrammes y sont devenus illisibles."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cider Pitcher" Load="Merge">
@@ -1197,12 +1197,12 @@
   </object>
   <object Name="Grit Gate Honey Vase" Load="Merge">
     <part Name="Render" DisplayName="vase"/>
-    <part Name="Description" Short="Des crénelures peintes font le tour de l’équateur de ce vase en métal."/>
+    <part Name="Description" Short="Des crénelures peintes ceignent l’équateur de ce vase en métal."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Campfire" Load="Merge">
     <part Name="Render" DisplayName="feu de camp"/>
-    <part Name="Description" Short="Le phosphore réchauffant de la terre première est proprement treillissé de briques de bois et fait maintenant office d’étoile microscopique."/>
+    <part Name="Description" Short="Le chaud phosphore de la terre première, soigneusement treillissé de briques de bois, fait désormais office d’étoile microscopique."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Campfire Remains" Load="Merge">
@@ -1224,25 +1224,25 @@
   <object Name="JoppaOven" Load="Merge">
     <part Name="Render" DisplayName="four en argile"/>
     <tag Name="PresetMealMessage" Value="Manger du matz à la pomme, tout frais."/>
-    <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans l’épais four d’argile, et avec elle vient une odeur de confiture de pommes-étoiles chaude et de matz grillé."/>
+    <part Name="Description" Short="Un feu crépite dans l’épais four d’argile ; la chaleur en rayonne, et avec elle une odeur de confiture de pommes-étoiles toute chaude et de matz grillé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="KyakukyaOven" Load="Merge">
     <part Name="Render" DisplayName="four en boue"/>
     <tag Name="PresetMealMessage" Value="Boire du cidre chaud aux champignons."/>
-    <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le four de boue rond, et avec elle vient une odeur de cidre chaud aux épices et de champignons en saumure."/>
+    <part Name="Description" Short="Un feu crépite dans la rondeur du four de boue ; la chaleur en rayonne, et avec elle une odeur de cidre chaud aux épices et de champignons en saumure."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="EzraOven" Load="Merge">
     <part Name="Render" DisplayName="four en argile"/>
     <tag Name="PresetMealMessage" Value="Manger de la chèvre en feuille douce."/>
-    <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le four d’argile rond, et avec elle vient une odeur de chèvre à la vapeur et de bananes douces."/>
+    <part Name="Description" Short="Un feu crépite dans la rondeur du four d’argile ; la chaleur en rayonne, et avec elle une odeur de chèvre à la vapeur et de bananes douces."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="YdFreeholdOven" Load="Merge">
     <part Name="Render" DisplayName="four en argile"/>
     <tag Name="PresetMealMessage" Value="Manger un peu de Langue et Joue."/>
-    <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le four d’argile rond, et avec elle vient une odeur de langue fermentée et d’amour figé."/>
+    <part Name="Description" Short="Un feu crépite dans la rondeur du four d’argile ; la chaleur en rayonne, et avec elle une odeur de langue fermentée et d’amour figé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="MopangoOven" Load="Merge">
@@ -1260,13 +1260,13 @@
   <object Name="BeyLahOven" Load="Merge">
     <part Name="Render" DisplayName="four en argile"/>
     <tag Name="PresetMealMessage" Value="Manger de la soupe de mah lah."/>
-    <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans l’épais four d’argile, et avec elle vient une odeur de bouillon de lah et de matz à la vapeur."/>
+    <part Name="Description" Short="Un feu crépite dans l’épais four d’argile ; la chaleur en rayonne, et avec elle une odeur de bouillon de lah et de matz à la vapeur."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="GritGateOven" Load="Merge">
     <part Name="Render" DisplayName="four électrique"/>
     <tag Name="PresetMealMessage" Value="Manger le Porridge."/>
-    <part Name="Description" Short="La chaleur rayonne du feu qui crépite dans le sombre four électrique, et avec elle vient une odeur de yuckwheat amer et de plasma bouilli."/>
+    <part Name="Description" Short="Un feu crépite dans le sombre four électrique ; la chaleur en rayonne, et avec elle une odeur de yuckwheat amer et de plasma bouilli."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ChavvahOven" Load="Merge">
@@ -1276,7 +1276,7 @@
   </object>
   <object Name="Table" Load="Merge">
     <part Name="Render" DisplayName="table"/>
-    <part Name="Description" Short="Les branches de l’arbre vivant se sont résorbées puis reformées en nœuds dans le tronc. Des siècles plus tard, la scie huilée d’un menuisier des gorges a bouleversé cette géométrie végétale et l’a aplanie pour un usage civil. Cette histoire demeure figée en deux dimensions, poudrée de poussière et rayée au crayon."/>
+    <part Name="Description" Short="Les branches de l’arbre vivant se sont résorbées puis reformées en nœuds dans le tronc. Des siècles plus tard, la scie huilée d’un menuisier des gorges a bouleversé cette géométrie végétale et l’a aplanie pour un usage civil. Cette histoire demeure figée en deux dimensions, poudrée de poussière et griffonnée au crayon."/>
     <part Name="Container" Preposition="sur"/>
     <tag Name="HeroNameTitleDescriptor" Value="Plat,Noueux,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
     <tag Name="HeroNameTitleClientele" Value="les décorateurs,les détendus"/>
@@ -1287,7 +1287,7 @@
   <object Name="Metal Table" Load="Merge">
     <part Name="Render" DisplayName="table en métal"/>
     <tag Name="HeroNameTitleDescriptor" Value="Plat,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
-    <part Name="Description" Short="De l’acier fut oint de chrome liquide, refroidi, puis battu en une surface plane et propre au travail."/>
+    <part Name="Description" Short="Un acier oint de chrome liquide, refroidi, puis battu en une surface plane où l’on peut travailler."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Workbench" Load="Merge">
@@ -1301,17 +1301,17 @@
   </object>
   <object Name="Desk" Load="Merge">
     <part Name="Render" DisplayName="bureau"/>
-    <part Name="Description" Short="Du bois fut récupéré dans des bosquets humides, raboté en planches et porté jusqu’aux domaines libres du Pont de Schiste. Là, il fut reçu par des charpentiers qui, faits à l’air sans eau, prirent avidement ce bois gras pour leurs propres ouvrages."/>
+    <part Name="Description" Short="Récupéré dans des bosquets humides, raboté en planches, le bois gagna les domaines libres du Pont de Schiste. Là, des charpentiers faits à l’air sans eau l’accueillirent et prirent avidement ce bois gras pour leurs propres ouvrages."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sleek Table" Load="Merge">
     <part Name="Render" DisplayName="table"/>
-    <part Name="Description" Short="Un rectangle aux arêtes vives semble avoir été posé en équilibre sur un mât de métal, au-dessus d’un rectangle plus petit, et forme un plan de travail stable. Aucune cicatrice de soudure n’est visible."/>
+    <part Name="Description" Short="Un rectangle aux arêtes vives, que l’on dirait posé en équilibre sur un mât de métal au-dessus d’un rectangle plus petit, forme un plan de travail stable. Aucune cicatrice de soudure ne se voit."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Low Table" Load="Merge">
     <part Name="Render" DisplayName="mensa basse"/>
-    <part Name="Description" Short="Le dessus en est éraflé, là où un pilon fit éclater le bois."/>
+    <part Name="Description" Short="Des éraflures courent sur le plateau, là où un pilon fit éclater le bois."/>
     <part Name="Container" Preposition="sur"/>
     <tag Name="HeroNameTitleDescriptor" Value="Plat,Noueux,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
     <tag Name="QuestableVerb" Value="poser quelque chose sur"/>
@@ -1319,7 +1319,7 @@
   </object>
   <object Name="Octagonal Table" Load="Merge">
     <part Name="Render" DisplayName="table octagonale"/>
-    <part Name="Description" Short="Ornée de mandalas peints et façonnée par la main géomètre, la table honore la symétrie et la numérologie."/>
+    <part Name="Description" Short="Ornée de mandalas peints et façonnée d’une main de géomètre, la table honore la symétrie et la numérologie."/>
     <part Name="Container" Preposition="sur"/>
     <tag Name="HeroNameTitleDescriptor" Value="Octuple,Plat,Noueux,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
     <tag Name="HeroNameTitleClientele" Value="les décorateurs,les détendus"/>
@@ -1328,7 +1328,7 @@
   </object>
   <object Name="Dresser" Load="Merge">
     <part Name="Render" DisplayName="commode"/>
-    <part Name="Description" Short="Du bois fut découpé avec précision en tiroirs et monté sur des rails de laiton, pour loger des vêtements."/>
+    <part Name="Description" Short="Des tiroirs de bois à la coupe précise, montés sur des rails de laiton, logent les vêtements."/>
     <tag Name="HeroNameTitleDescriptor" Value="Plat,Noueux,Nivelé,Coudé,Robuste,Tripode,Branlant"/>
     <tag Name="HeroNameTitleClientele" Value="les vêtements,les dandys,les élégants"/>
     <tag Name="QuestableVerb" Value="mettre quelque chose dans"/>
@@ -1345,12 +1345,12 @@
   </object>
   <object Name="Ornate Table" Load="Merge">
     <part Name="Render" DisplayName="table ornée"/>
-    <part Name="Description" Short="Sur les jambes fastueuses, le chrome gravé s’effile en pieds à griffe et boule ; sur le plateau de marbre, les imperfections géométriques furent râpées et jetées dans un seau de fer qui existe peut-être encore quelque part. Des Dévoreurs parlèrent ici, et tirèrent des plans."/>
+    <part Name="Description" Short="Le chrome gravé du piètement fastueux s’effile en pieds à griffe et boule ; du plateau de marbre, on ôta à la râpe les imperfections géométriques, jetées dans un seau de fer qui existe peut-être encore quelque part. Des Dévoreurs parlèrent ici, et dressèrent des plans."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Alchemist Table" Load="Merge">
     <part Name="Render" DisplayName="table de l’alchimiste"/>
-    <part Name="Description" Short="Une table roussie par les motifs rayonnants de la chimie à chaud porte un râtelier à fioles et un alambic."/>
+    <part Name="Description" Short="Une table que la chimie à chaud a roussie de motifs rayonnants porte un râtelier à fioles et un alambic."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Grit Gate Table" Load="Merge">
@@ -1375,22 +1375,22 @@
   </object>
   <object Name="Globe" Load="Merge">
     <part Name="Render" DisplayName="globe"/>
-    <part Name="Description" Short="En haut relief, des plis et des nœuds de formes couleur de sable couronnent la surface de saphir du modèle sphérique. La juxtaposition des échelles, la proportion de la mer à la terre et la sagesse collective qu’il fallut atteler à l’invention d’une telle chose vous donnent le vertige."/>
+    <part Name="Description" Short="En haut relief, des formes couleur de sable, tout en plis et en nœuds, couronnent la surface de saphir du modèle sphérique. La juxtaposition des échelles, la proportion de la mer à la terre et la sagesse collective qu’il fallut atteler à l’invention d’une telle chose vous donnent le vertige."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Orrery" Load="Merge">
     <part Name="Render" DisplayName="sphère armillaire"/>
-    <part Name="Description" Short="Des engrenages, des boules et des anneaux de laiton tournent, mimant avec précision les mondes et les étoiles."/>
+    <part Name="Description" Short="Engrenages, boules et anneaux de laiton tournent et miment avec précision les mondes et les étoiles."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Clockthing" Load="Merge">
     <part Name="Render" DisplayName="horloge de Barathrum"/>
-    <part Name="Description" Short="L’invention de Barathrum consigne le temps au tic près, en réglant son avance par une roue de rencontre. En apprenant son utilité, les barons de l’eau commandèrent l’assemblage de dizaines d’autres, afin de prendre la mesure exacte de leurs réservoirs à des moments fixés du jour."/>
+    <part Name="Description" Short="L’invention de Barathrum consigne le temps au tic près : une roue de rencontre en règle l’avance. Dès qu’ils en apprirent l’utilité, les barons de l’eau en firent assembler des dizaines d’autres, afin de prendre la mesure exacte de leurs réservoirs à des moments fixés du jour."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Bubblething" Load="Merge">
     <part Name="Render" DisplayName="mousseur en laiton"/>
-    <part Name="Description" Short="Dans l’entreprise de l’invention, il vous faut parfois recourir à une mousse grise et informe. Ou, à tout le moins, il pourrait vous en falloir un jour ; aussi un bricoleur prudent prit-il les devants et inventa-t-il le mousseur en laiton. Sur le socle est inscrit : « Toute la mousse, et rien de la tristesse d’avoir peut-être un jour besoin de mousse sans en avoir »."/>
+    <part Name="Description" Short="Au fil de vos inventions, il vous faut parfois une mousse grise et informe. Ou, à tout le moins, il pourrait vous en falloir un jour : un bricoleur prudent prit donc les devants et inventa le mousseur en laiton. Sur le socle, cette inscription : « Toute la mousse, et rien de la tristesse d’en avoir peut-être besoin un jour et de ne pas en avoir »."/>
     <part Name="ChargeSink" NameForStatus="Systèmes de mousse"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1401,44 +1401,44 @@
   </object>
   <object Name="Bust of K4K5" Load="Merge">
     <part Name="Render" DisplayName="buste en chrome de K4K5"/>
-    <part Name="Description" Short="La physionomie delphique du Roi de Tungstène est figée dans le chrome, coulée à des cotes parfaites."/>
+    <part Name="Description" Short="La physionomie delphique du Roi de Tungstène s’est figée dans un chrome coulé à la cote parfaite."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bust of Mehmet I" Load="Merge">
     <part Name="Render" DisplayName="buste en chrome de Mehmet I"/>
-    <part Name="Description" Short="Du chrome dur fut coulé au moule de joues douces et d’un front arrondi ; le roi patron de l’étude est canonisé."/>
+    <part Name="Description" Short="Un chrome dur, coulé au moule de joues douces et d’un front arrondi, canonise le roi patron de l’étude."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ornate Potted Plant 1" Load="Merge">
     <part Name="Render" DisplayName="plante dans un pot orné"/>
-    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’évasent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées furent épissées à la graine amarante. Ils ne meurent pas, quand bien même les Dévoreurs se décomposent autour d’eux."/>
+    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’étalent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées portent l’épissure de la graine amarante. Ils ne meurent pas, quand bien même les Dévoreurs se décomposent autour d’eux."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ornate Potted Plant 2" Load="Merge">
     <part Name="Render" DisplayName="plante dans un pot orné"/>
-    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’évasent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées furent épissées à la graine amarante. Ils ne meurent pas, quand bien même les Dévoreurs se décomposent autour d’eux."/>
+    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’étalent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées portent l’épissure de la graine amarante. Ils ne meurent pas, quand bien même les Dévoreurs se décomposent autour d’eux."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ornate Potted Plant 3" Load="Merge">
     <part Name="Render" DisplayName="plante dans un pot orné"/>
-    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’évasent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées furent épissées à la graine amarante. Ils ne meurent pas, quand bien même les Dévoreurs se décomposent autour d’eux."/>
+    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’étalent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées portent l’épissure de la graine amarante. Ils ne meurent pas, quand bien même les Dévoreurs se décomposent autour d’eux."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ornate Potted Plant 4" Load="Merge">
     <part Name="Render" DisplayName="plante dans un pot orné"/>
-    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’évasent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées furent épissées à la graine amarante. Ils ne meurent pas, quand bien même les Dévoreurs se décomposent autour d’eux."/>
+    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’étalent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées portent l’épissure de la graine amarante. Ils ne meurent pas, quand bien même les Dévoreurs se décomposent autour d’eux."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Chalkboard" Load="Merge">
     <part Name="Render" DisplayName="tableau noir"/>
-    <part Name="Description" Short="Une plaque d’ardoise, poudrée des restes nébuleux de pensées mises au-dehors, est tenue en l’air par le monstre."/>
+    <part Name="Description" Short="Une ardoise cisaillée, poudrée des restes nébuleux de la pensée mise au-dehors, que tient en l’air le monstre."/>
     <tag Name="HeroNameTitleDescriptor" Value="Sage,Sophiste,Effaçable,Poussiéreux"/>
     <tag Name="HeroNameTitleClientele" Value="les sophistes,les bricoleurs,les érudits,les élèves"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Display Breadboard" Load="Merge">
     <part Name="Render" DisplayName="platine d’essai de démonstration"/>
-    <part Name="Description" Short="Du plastique, logé dans du bois veiné, est perforé d’une grille de points de contact. Des condensateurs et des inductances sont pris dans les pinces à ressort et mis en réseau par un bouquet de fils."/>
+    <part Name="Description" Short="Une grille de points de contact perfore le plastique, logé dans du bois veiné. Les pinces à ressort tiennent des condensateurs et des inductances, qu’un bouquet de fils met en réseau."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Sewing Machine" Load="Merge">
@@ -1460,12 +1460,12 @@
   </object>
   <object Name="Light Sculpture" Load="Merge">
     <part Name="Render" DisplayName="sculpture de lumière"/>
-    <part Name="Description" Short="Une lumière laser bleue jaillit du faisceau de référence et réimagine un front d’onde sculpté au tour à lumière. L’air y ajoute une couche de grain."/>
+    <part Name="Description" Short="Une lumière laser bleue jaillit du faisceau de référence et réinvente un front d’onde sculpté au tour à lumière. L’air y ajoute une couche de grain."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Brain Sculpture" Load="Merge">
     <part Name="Render" DisplayName="sculpture de cerveau"/>
-    <part Name="Description" Short="De la peluche de mousse est disposée en gyri et en sulci, pour mimer le dédale du cerveau."/>
+    <part Name="Description" Short="La peluche de mousse, disposée en gyri et en sulci, mime le dédale du cerveau."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Unfinished Sculpture" Load="Merge">
@@ -1475,22 +1475,22 @@
   </object>
   <object Name="Painted Column L" Load="Merge">
     <part Name="Render" DisplayName="colonne peinte"/>
-    <part Name="Description" Short="Au sommet, le marbre éclot en une volute qui tourne en spirale. La colonne est éclaboussée de peinture."/>
+    <part Name="Description" Short="Au sommet, le marbre éclot en volute spiralée. La peinture a éclaboussé la colonne."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Painting" Load="Merge">
     <part Name="Render" DisplayName="peinture"/>
-    <part Name="Description" Short="Une huile nacrée mouille le lin écru et a goutté sur le chevalet. Du plan de la toile, une image cherche à sortir."/>
+    <part Name="Description" Short="Une huile nacrée mouille le lin écru ; des gouttes en ont coulé sur le chevalet. Une image se presse hors du plan de la toile."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mushroom Case" Load="Merge">
     <part Name="Render" DisplayName="vitrine à champignons"/>
-    <part Name="Description" Short="Une demi-lune de verre coiffe le subterrarium et protège les dévoreurs de cadavres, qui y ont prospéré. C’est une arcologie de lamelles."/>
+    <part Name="Description" Short="Une demi-lune de verre coiffe le subterrarium et protège les dévoreurs de cadavres, qui ont prospéré à l’intérieur. Ils forment une arcologie de lamelles."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Harp" Load="Merge">
     <part Name="Render" DisplayName="harpe"/>
-    <part Name="Description" Short="Des cordes en boyau de gnou courent en strates par-dessus la table d’harmonie, et de l’or rose coiffe le genou et la tête de bois précieux.&#10;Le cadre forme une moitié de cœur ; la favorite des Dévoreurs demeure."/>
+    <part Name="Description" Short="Des cordes en boyau de gnou courent en strates sur la table d’harmonie, et de l’or rose coiffe le genou et la tête de bois précieux.&#10;Le cadre dessine la moitié d’un cœur ; la favorite des Dévoreurs demeure."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Rectangular Bells" Load="Merge">
@@ -1500,7 +1500,7 @@
   </object>
   <object Name="Hammered Dulcimer" Load="Merge">
     <part Name="Render" DisplayName="tympanon"/>
-    <part Name="Description" Short="Des cordes en boyau de gnou sont tendues en travers du trapèze. La cuiller à notes pend dans un étui de bois."/>
+    <part Name="Description" Short="Des cordes en boyau de gnou traversent le trapèze. La cuiller à notes pend dans un étui de bois."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Iron Maiden" Load="Merge">
@@ -1547,53 +1547,53 @@
   </object>
   <object Name="ImplantedEaterStatue" Load="Merge">
     <part Name="Render" DisplayName="statue de Dévoreur implanté"/>
-    <part Name="Description" Short="L’érosion en a lissé les traits jusqu’à l’abstraction, mais la statue se dressa jadis en monument au couplage de la machine et des gens."/>
+    <part Name="Description" Short="L’érosion en a lissé les traits jusqu’à l’abstraction, mais la statue se dressait jadis à la gloire du couplage de la machine et des gens."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="EaterStatue" Load="Merge">
     <part Name="Render" DisplayName="statue de Dévoreur"/>
-    <part Name="Description" Short="Des traits jaillissent d’une toile de pierre et se fracassent en une figure du passé profond. Chevelure, peau, front, cuisse : les détails font éclore en vous une émotion neuve, le sentiment de l’étrange-familier. En tournant autour de l’effigie pétrifiée, vous vous demandez avec émerveillement comment ce Dévoreur a réussi à s’inciser dans votre tresse d’espace-temps."/>
+    <part Name="Description" Short="Des traits jaillissent d’une toile de pierre et se fracassent en une figure du passé profond. Chevelure, peau, front, cuisse : les détails font éclore en vous une émotion neuve, le sentiment de l’étrange-familier. En tournant autour de l’effigie pétrifiée, vous vous émerveillez que ce Dévoreur ait réussi à s’inciser dans votre tresse d’espace-temps."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Oboroqoru Statue" Load="Merge">
     <part Name="Render" DisplayName="statue d’Oboroqoru"/>
-    <part Name="Description" Short="Cette idole de pierre d’Oboroqoru se dresse à vingt empans de haut. Son sculpteur sans nom choisit de représenter le dieu singe assis en tailleur, chacune de ses trois paires de bras gargantuesques s’étreignant elle-même. L’idole est emmaillotée de lianes : ses gardiens cédèrent à la nature, sauf là où l’herbage menaçait d’obscurcir la douce physionomie d’Oboroqoru. Des couronnes de fleurs de toutes les teintes qu’engendre la forêt -- azur, chartreuse, indigo, cornaline -- jonchent le pied du sanctuaire, offrandes insignifiantes à ce qui paraît être un dieu insensible."/>
+    <part Name="Description" Short="Cette idole de pierre d’Oboroqoru se dresse, haute de vingt empans. Son sculpteur sans nom choisit de représenter le dieu singe assis en tailleur, chacune de ses trois paires de bras gargantuesques refermée sur elle-même. Des lianes emmaillotent l’idole : ses gardiens ont cédé à la nature, sauf là où la verdure menaçait de voiler la douce physionomie d’Oboroqoru. Des couronnes de fleurs de toutes les teintes qu’engendre la forêt -- azur, chartreuse, indigo, cornaline -- jonchent le pied du sanctuaire, offrandes insignifiantes à ce qui paraît être un dieu insensible."/>
     <tag Name="WorshippedAs" Value="Oboroqoru"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Keresh Statue" Load="Merge">
     <part Name="Render" DisplayName="statue de cerf"/>
-    <part Name="Description" Short="Abandonnée dans une hutte à l’écart, aux confins de Bey Lah, cette énorme statue de cornéenne languit sous une couche de végétation flétrie. Elle représente un cerf majestueux, un sabot levé du sol, dont les yeux comme humains jugent les alentours et les trouvent insuffisants. La plaque de métal, au socle de la statue, a mal traversé les siècles, et les seuls glyphes que vous puissiez distinguer sont « K », « R », « S » et « H »."/>
+    <part Name="Description" Short="Abandonnée dans une hutte à l’écart, aux confins de Bey Lah, cette énorme statue de cornéenne languit sous une couche de végétation flétrie. Elle représente un cerf majestueux, un sabot levé au-dessus du sol ; ses yeux presque humains jugent les alentours et les trouvent indignes. La plaque de métal du socle a mal traversé les siècles, et vous n’y distinguez plus que les glyphes « K », « R », « S » et « H »."/>
     <tag Name="WorshippedAs" Value="Keresh"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="statue of mason" Load="Merge">
     <part Name="Render" DisplayName="statue de Nisroch"/>
-    <part Name="Description" Short="Nisroch, le maçon des étoiles, est représenté ici enjambant la terre de ses jambes puissantes. Il porte son écharpe favorite, dont les plis sont exquisément ouvrés d’or."/>
+    <part Name="Description" Short="On voit ici Nisroch, le maçon des étoiles, chevaucher la terre de ses jambes puissantes. Il porte son écharpe favorite, aux plis exquisément ouvrés d’or."/>
     <tag Name="WorshippedAs" Value="Nisroch"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="statue of knight" Load="Merge">
     <part Name="Render" DisplayName="statue de Bel"/>
-    <part Name="Description" Short="La statue de Bel porte son poids formidable en marbre poli. Il brandit son égide, qui fit époque et que les récits célèbrent pour avoir barré la route à un nuage de gaz tournoyant, dans l’aube étoilée."/>
+    <part Name="Description" Short="La statue de Bel porte son poids formidable de marbre poli. Il brandit l’égide qui fit époque, célébrée dans les récits pour avoir barré la route à un nuage de gaz tournoyant, dans l’aube étoilée."/>
     <tag Name="WorshippedAs" Value="Bel"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="statue of Shekhinah" Load="Merge">
     <part Name="Render" DisplayName="statue de Shekhinah"/>
-    <part Name="Description" Short="Ici, Shekhinah fut sculpté dans la permanence, en un magnifique marbre céruléen. Son corps est ciselé jusqu’à la perfection bénie. Son diadème d’or le couronne Père parmi les Pères."/>
+    <part Name="Description" Short="Shekhinah, sculpté ici dans un magnifique marbre céruléen, accède à la permanence. Le ciseau a porté son corps à la perfection bénie. Son diadème d’or le couronne Père parmi les Pères."/>
     <tag Name="WorshippedAs" Value="Shekhinah"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="statue of wizard" Load="Merge">
     <part Name="Render" DisplayName="statue de Dagon"/>
-    <part Name="Description" Short="Dagon l’orateur domine l’abside ouest de sa pose d’airain. Sa couronne d’or luit splendidement à la lueur du feu."/>
+    <part Name="Description" Short="Dagon l’orateur domine l’abside ouest de sa pose d’airain. Sa couronne d’or luit, splendide, à la lueur du feu."/>
     <tag Name="WorshippedAs" Value="Dagon"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="statue of athlete" Load="Merge">
     <part Name="Render" DisplayName="statue de Carthax"/>
-    <part Name="Description" Short="Carthax l’athlète est représenté ici en pleine foulée. Sa chevelure d’argent luisante est nouée derrière sa tête, selon la tradition astrale, tandis qu’il bondit à travers le firmament."/>
+    <part Name="Description" Short="Voici Carthax l’athlète, en pleine foulée. Sa chevelure d’argent luisante nouée derrière la tête, selon la tradition astrale, il bondit à travers le firmament."/>
     <tag Name="WorshippedAs" Value="Carthax"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1691,12 +1691,12 @@
   </object>
   <object Name="Eater Hologram" Load="Merge">
     <part Name="Render" DisplayName="hologramme de Dévoreur"/>
-    <part Name="Description" Short="De la lumière brûlée jaillit sur la plaque de chrome et se fracasse en une figure du passé profond. Chevelure, peau, front, cuisse : les traits font éclore en vous une émotion neuve, le sentiment de l’étrange-familier. Tandis que vous vous déplacez, la figure bouge en parallaxe ; vous vous demandez avec émerveillement comment ce Dévoreur a réussi à s’inciser dans votre tresse d’espace-temps."/>
+    <part Name="Description" Short="De la lumière brûlée jaillit sur la plaque de chrome et se fracasse en une figure du passé profond. Chevelure, peau, front, cuisse : les traits font éclore en vous une émotion neuve, le sentiment de l’étrange-familier. Tandis que vous vous déplacez, la figure bouge en parallaxe ; vous vous émerveillez que ce Dévoreur ait réussi à s’inciser dans votre tresse d’espace-temps."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="hologram of Shekhinah" Load="Merge">
     <part Name="Render" DisplayName="hologramme de Shekhinah"/>
-    <part Name="Description" Short="Le glorieux Shekhinah, Adonis d’Argent et Premier Père, pose en une lumineuse pantomime. De la stature des étoiles sans âge, fixe et permanent, Il jauge le temple érigé en Son honneur et penche la tête en signe d’approbation. Comme il sied au souvenir de Son union avec la Kasaphescence, Il vêt Sa manifestation de teintes céruléennes, délaissant les viridiens et les roux des humbles plantes et de la terre d’argile."/>
+    <part Name="Description" Short="Le glorieux Shekhinah, Adonis d’Argent et Premier Père, prend la pose en une lumineuse pantomime. Fixe et permanent, de la stature des étoiles sans âge, Il jauge le temple érigé en Son honneur et penche la tête en signe d’approbation. Comme il sied au souvenir de Son union avec la Kasaphescence, Il vêt Sa manifestation de teintes céruléennes et laisse aux humbles plantes et à la terre d’argile leurs viridiens et leurs roux."/>
     <part Name="Chat" Says="[Shekhinah se tourne vers vous, les bras grands ouverts.]"/>
     <tag Name="WorshippedAs" Value="Shekhinah"/>
     <xtagGrammar gender="m"/>
@@ -1711,17 +1711,17 @@
   </object>
   <object Name="Village Monument Amphora" Load="Merge">
     <part Name="Render" DisplayName="amphore en céramique"/>
-    <part Name="Description" Short="Les ventres des récipients sont sacrés, car tout à la fois ils portent les eaux de la vie et projettent le passé fluide sur le présent convexe."/>
+    <part Name="Description" Short="Le ventre des récipients est sacré, car il porte les eaux de la vie et, tout ensemble, projette le passé fluide sur le présent convexe."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Village Monument Birdhouse" Load="Merge">
     <part Name="Render" DisplayName="colombier de pierre"/>
-    <part Name="Description" Short="Dans cette salle à hydromel pour petits amis ailés sont gravées des histoires qu’ils ne peuvent comprendre."/>
+    <part Name="Description" Short="On a gravé, dans cette salle à hydromel pour menus amis ailés, des histoires qu’ils ne peuvent comprendre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Village Monument Diptych" Load="Merge">
     <part Name="Render" DisplayName="diptyque sculpté"/>
-    <part Name="Description" Short="Un récit est confiné aux bornes gravées de cette pierre, à la dualité réductrice de sa forme."/>
+    <part Name="Description" Short="Les bornes gravées de cette pierre enferment un récit dans la dualité réductrice de sa forme."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Village Monument Stele" Load="Merge">
@@ -1767,7 +1767,7 @@
     <part Name="RulesDescription" Text="Cet objet commémore une scène de l’histoire du {{M|Domaine libre d’Yd}}.&#10;&#10;En 901, les villageois du Domaine libre d’Yd et ses fondateurs abolirent toute forme de hiérarchie dans leur communauté. L’anarchie et l’authenticité devinrent ainsi les deux piliers de la vie civique du Domaine libre.&#10;"/>
   </object>
   <object Name="Sign" Load="Merge">
-    <part Name="Description" Short="Un panneau de terre cuite fut peint à l’ocre et au fer moulu."/>
+    <part Name="Description" Short="Un panneau de terre cuite, peint à l’ocre et au fer moulu."/>
     <part Name="Chat" Says="[griffonnage illisible.]"/>
   </object>
   <object Name="AppleSign1" Load="Merge">

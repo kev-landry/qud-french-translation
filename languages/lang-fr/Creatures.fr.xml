@@ -392,12 +392,12 @@
   </object>
   <object Name="Cannibal" Load="Merge">
     <part Name="Render" DisplayName="cannibale"/>
-    <part Name="Description" Short="À fuir le soleil, =pronouns.possessive:f= peau est devenue molle et blanche comme une araignée, et =pronouns.possessive:pl= capillaires charrient un sang deux tons trop sombre."/>
+    <part Name="Description" Short="Par honte du soleil, =pronouns.possessive:f= peau a tourné à la pulpe et viré au blanc d’araignée, et =pronouns.possessive:pl= capillaires charrient un sang trop sombre de deux tons."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cave Spider" Load="Merge">
     <part Name="Render" DisplayName="araignée de grotte"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:être:afterpronoun= farouche, avec des membres effilés comme le Spindle. Des lambeaux de =pronouns.possessive:f= maison de soie collent à =pronouns.possessive:pl= poils du dessous."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:avoir:afterpronoun= les membres effilés comme le Spindle et l’humeur farouche. Des lambeaux de =pronouns.possessive:f= maison de soie collent à =pronouns.possessive:m= sous-poil."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="CaveSpider_Bite" Load="Merge">
@@ -410,7 +410,7 @@
   </object>
   <object Name="Ray Cat" Load="Merge">
     <part Name="Render" DisplayName="chat rayonnant"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:être:afterpronoun= un petit minou, et les fibres vitreuses de =pronouns.possessive:m= pelage plient la lumière d’étoiles lointaines en boucles étranges.&#10;&#10;{{m|phosphorescent}}"/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:avoir:afterpronoun= tout d’un petit minou, et les fibres vitreuses de =pronouns.possessive:m= pelage courbent la lumière d’étoiles lointaines en boucles étranges.&#10;&#10;{{m|phosphorescent}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Cat Claw" Load="Merge">
@@ -447,7 +447,7 @@
   </object>
   <object Name="Chromeling" Load="Merge">
     <part Name="Render" DisplayName="{{c|chromelin}}"/>
-    <part Name="Description" Short="C’est de la ferraille assemblée comme du chaume, et =pronouns.subjective= =verb:vaciller:afterpronoun=. À quoi pensait l’artiste et artisan en cognant le métal pour en tirer une ressemblance ? =pronouns.Subjective= =verb:occuper:afterpronoun= un point entre les pôles de plusieurs axes : à mi-chemin du chimpanzé et de l’humain, à mi-chemin de l’enfant et de l’adulte. =pronouns.Subjective= =verb:être:afterpronoun= =pronouns.agree:petit=, et il y a des ombres sous =pronouns.possessive:f= joue de chrome."/>
+    <part Name="Description" Short="Ferraille assemblée comme du chaume, =pronouns.subjective= =verb:vaciller:afterpronoun=. À quoi pensait l’artiste et artisan en cognant le métal pour en tirer une ressemblance ? =pronouns.Subjective= =verb:occuper:afterpronoun= un point entre les pôles de plusieurs axes : à mi-chemin du chimpanzé et de l’humain, à mi-chemin de l’enfant et de l’adulte. =pronouns.Subjective= =verb:être:afterpronoun= =pronouns.agree:petit=, avec des ombres sous =pronouns.possessive:f= joue de chrome."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Electrofuge" Load="Merge">
@@ -518,12 +518,12 @@
   </object>
   <object Name="Glowpad" Load="Merge">
     <part Name="Render" DisplayName="nénuphar-lueur"/>
-    <part Name="Description" Short="Une feuille en disque luit par ses veines lumineuses."/>
+    <part Name="Description" Short="Une feuille en disque luit de toutes ses nervures lumineuses."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Goat" Load="Merge">
     <part Name="Render" DisplayName="chèvre"/>
-    <part Name="Description" Short="=pronouns.Possessive:pl= cornes en volute sont gravées de l’écriture du temps qui use, et =pronouns.subjective= =verb:ruminer:afterpronoun= sans se soucier du fouillis de =pronouns.possessive:f= barbe tout en nœuds."/>
+    <part Name="Description" Short="=pronouns.Possessive:pl= cornes en volute portent en creux l’écriture du temps qui use, et =pronouns.subjective= =verb:ruminer:afterpronoun= sans se soucier du fouillis de =pronouns.possessive:f= barbe tout en nœuds."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Goat_Horns" Load="Merge">
@@ -571,7 +571,7 @@
   </object>
   <object Name="Qudzu" Load="Merge">
     <part Name="Render" DisplayName="{{r|qudzu}}"/>
-    <part Name="Description" Short="Des frondes emmêlées se balancent dans les courants d’air et mouchettent le sol de flocons de rouille desséchée."/>
+    <part Name="Description" Short="Des frondes emmêlées se balancent dans les courants d’air et mouchettent le sol de flocons de rouille sucée à sec."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Qudzu_Frond" Load="Merge">
@@ -602,11 +602,11 @@
   </object>
   <object Name="Scrap-clad Hermit" Load="Merge">
     <part Name="Render" DisplayName="ermite vêtu de ferraille"/>
-    <part Name="Description" Short="Un patchwork de métal brûlé et de rivets écaillés de rouille compose un dégradé de chair nouvelle sur le corps de l’ermite. =pronouns.Possessive:pl= cheveux sont noués en nid de rat et relevés bien haut par une barrette de verre brisé. =pronouns.Subjective= =verb:hurler:afterpronoun= dans une langue de =pronouns.possessive:f= propre invention."/>
+    <part Name="Description" Short="Un patchwork de métal brûlé et de rivets écaillés de rouille compose un dégradé de chair nouvelle sur le corps de l’ermite. =pronouns.Possessive:pl= cheveux se nouent en un nid de rat que maintient bien haut une barrette de verre brisé. =pronouns.Subjective= =verb:hurler:afterpronoun= dans une langue de =pronouns.possessive:f= propre invention."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Seed-Spitting Vine" Load="Merge">
-    <part Name="Description" Short="Des vrilles vert jade se recourbent vers l’intérieur et étreignent =pronouns.possessive:m= centre, tendues. =pronouns.Possessive:pl= feuilles vibrent de craquements sourds quand =pronouns.subjective= =verb:compacter:afterpronoun= de la matière à graines pour la cracher."/>
+    <part Name="Description" Short="Des vrilles vert jade se recourbent vers l’intérieur et, tendues, étreignent =pronouns.possessive:m= centre. =pronouns.Possessive:pl= feuilles vibrent de craquements sourds quand =pronouns.subjective= =verb:tasser:afterpronoun= de la matière à graines pour la cracher."/>
     <part Name="Render" DisplayName="{{g|vigne crache-graines}}"/>
     <xtagGrammar gender="f"/>
   </object>
@@ -622,7 +622,7 @@
   </object>
   <object Name="BaseWatervineFarmer" Load="Merge">
     <part Name="Render" DisplayName="cultivateur de vigne d’eau"/>
-    <part Name="Description" Short="Les lambeaux d’une kufiya tachée de sueur claquent au vent, là où ils pendent au cou du cultivateur. Dans =pronouns.possessive:f= main brune et noueuse est serrée une serpe à vigne courbe, en fer, avec laquelle =pronouns.subjective= =verb:cueillir:afterpronoun= des galettes gonflées d’humidité sur la plante viridienne nommée vigne d’eau."/>
+    <part Name="Description" Short="Les lambeaux d’une kufiya tachée de sueur pendent au cou du cultivateur et claquent au vent. De =pronouns.possessive:f= main brune et noueuse, refermée sur une serpe à vigne au fer courbe, =pronouns.subjective= =verb:cueillir:afterpronoun= des galettes gonflées d’humidité sur la plante viridienne que l’on nomme vigne d’eau."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Young Ivory" Load="Merge">
@@ -633,7 +633,7 @@
   </object>
   <object Name="Snapjaw" Load="Merge">
     <part Name="Render" DisplayName="claquemâchoire"/>
-    <part Name="Description" Short="Des touffes de fourrure couvrent une peau tendue sur des muscles fermes. Debout, =pronouns.subjective= =verb:se tenir:afterpronoun=, mais =pronouns.subjective= =verb:sembler:afterpronoun= =pronouns.agree:prêt= à retomber à quatre pattes. =pronouns.Possessive:m= museau gronde et =pronouns.possessive:pl= oreilles frémissent. =pronouns.Subjective= =verb:aboyer:afterpronoun=, et les hyènes de =pronouns.possessive:f= tribu répondent."/>
+    <part Name="Description" Short="Des touffes de fourrure habillent une peau tirée sur des muscles tendus. =pronouns.Subjective= =verb:se tenir:afterpronoun= debout, mais =pronouns.subjective= =verb:sembler:afterpronoun= =pronouns.agree:prêt= à retomber à quatre pattes. =pronouns.Possessive:m= museau gronde, =pronouns.possessive:pl= oreilles frémissent ; =pronouns.subjective= =verb:aboyer:afterpronoun=, et les hyènes, =pronouns.possessive:pl= sœurs de tribu, répondent."/>
     <xtagTextFragments YounglingNoise="*heh*,*heheh*,*heheheh*" Activity="chasser et cueillir,piller des villages,hurler à la lune des scarabées,ronger la viande sur les os" VillageActivity="dormir dans nos sacs de couchage et prendre place sur nos chaises,paresser çà et là,lire des livres,peler et manger des musas,hurler à la lune,ronger la viande sur les os de rebut" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc,pour inspirer mon art,pour inspirer ma poésie,pour gronder devant sans raison,pour avoir devant quoi hurler,pour en faire ma muse,pour aider aux travaux de la ferme,pour nos jeux sous la lune des scarabées" SacredThing="l’acte de procréation,la philosophie,la terre labourée des autres,le hurlement à la lune des scarabées,le grondement,la viande rongée sur les os,l’alcool,les grains de la terre,les fruits à noyau,l’art,la poésie,les repas chauds,le repas de pain et de vin,la poterie,la peinture" ArableLand="les villages sans défense,les fermiers infortunés,les demeures des créatures sédentaires" ValuedOre="viande et os,viande fraîche,traces"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -729,7 +729,7 @@
   </object>
   <object Name="Eyeless Crab" Load="Merge">
     <part Name="Render" DisplayName="crabe sans yeux"/>
-    <part Name="Description" Short="Une ombre avance pouce par pouce sur la carapace d’un blanc terne d’un crustacé géant, né des cavernes. =pronouns.Possessive:pl= tiges oculaires se sont réduites à rien dans les grottes au soleil éteint de la sous-terre."/>
+    <part Name="Description" Short="Une ombre avance pouce par pouce sur la carapace blafarde d’un crustacé géant, né des cavernes. =pronouns.Possessive:pl= tiges oculaires se sont réduites à rien dans les grottes au soleil éteint de la sous-terre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Eyeless Crab_Claw" Load="Merge">
@@ -1101,7 +1101,7 @@
   </object>
   <object Name="HindrenVillager" Load="Merge">
     <part Name="Render" DisplayName="villageois hindren"/>
-    <part Name="Description" Short="Des pattes de cerf grattent nerveusement le sol tandis que des mains humaines se crispent, moites de sueur. =pronouns.Possessive:m= visage expressif et la musculature du torse révèlent une nette filiation humaine, mais l’épaisse fourrure des flancs tachetés, les oreilles pointues et frémissantes, et =pronouns.possessive:pl= bois majestueux parlent d’un autre brin génétique."/>
+    <part Name="Description" Short="Des pattes de cerf grattent nerveusement le sol tandis que des mains humaines se crispent, moites de sueur. =pronouns.Possessive:m= visage expressif et la musculature du torse révèlent une nette filiation humaine, mais l’épaisse fourrure des flancs tachetés, les oreilles pointues et frémissantes, et =pronouns.possessive:pl= bois majestueux tiennent d’un autre brin génétique."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ProsperousHindrenTrader" Load="Merge">
@@ -1119,7 +1119,7 @@
   </object>
   <object Name="HindrenScout" Load="Merge">
     <part Name="Render" DisplayName="éclaireur hindren"/>
-    <part Name="Description" Short="L’anxiété faite chair, =pronouns.subjective= =verb:se tenir:afterpronoun= aux aguets, =pronouns.possessive:pl= jarrets tendus et =pronouns.possessive:pl= longues oreilles frémissantes. Des yeux plissés courent de-ci de-là, en quête d’intrus. Ici, dans le corps de l’éclaireur, les nerfs à vif des fermiers hindren sont portés à leur comble."/>
+    <part Name="Description" Short="L’anxiété faite chair, =pronouns.subjective= =verb:se tenir:afterpronoun= aux aguets : =pronouns.possessive:pl= jarrets se tendent, =pronouns.possessive:pl= longues oreilles frémissent. Des yeux plissés courent de-ci de-là, en quête d’intrus. Ici, dans le corps de l’éclaireur, la nervosité à fleur de peau des fermiers hindren atteint son comble."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="HindrenPariah" Load="Merge">
@@ -1132,7 +1132,7 @@
   </object>
   <object Name="BaseWoodsprog" Load="Merge">
     <part Name="Render" DisplayName="woodsprog"/>
-    <part Name="Description" Short="Un corps que le temps a façonné pour vivre au creux des racines en spirale est tenu au chaud par une couche de fourrure-mousse symbiotique. Des yeux brillants scrutent les pointes de la forêt, puis s’adoucissent en se levant vers les étoiles."/>
+    <part Name="Description" Short="Une couche de fourrure-mousse symbiotique tient au chaud un corps que le temps a façonné pour vivre au creux des racines en spirale. Des yeux brillants scrutent les pointes de la forêt, puis s’adoucissent en se levant vers les étoiles."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Woodsprog Corpse" Load="Merge">
@@ -1142,7 +1142,7 @@
   </object>
   <object Name="BaseNaphtaali" Load="Merge">
     <part Name="Render" DisplayName="naphtaali"/>
-    <part Name="Description" Short="Un corps que le temps a façonné pour vivre au creux des racines en spirale est tenu au chaud par une couche de fourrure-mousse symbiotique. Des yeux brillants, aux aguets, regardent par le même masque que tout =pronouns.possessive:m= minyan et font de =pronouns.possessive:m= visage un portrait ardent de l’être-ensemble -- lacé, brûlé et peint à point."/>
+    <part Name="Description" Short="Une couche de fourrure-mousse symbiotique tient au chaud un corps que le temps a façonné pour vivre au creux des racines en spirale. Des yeux brillants, aux aguets, regardent par le même masque que tout =pronouns.possessive:m= minyan et font de =pronouns.possessive:m= visage un portrait ardent de l’être-ensemble -- lacé, brûlé et peint à point."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Naphtaali Forager" Load="Merge">
@@ -1382,12 +1382,12 @@
   </object>
   <object Name="Plated Chromeling" Load="Merge">
     <part Name="Render" DisplayName="{{C|chromelin cuirassé}}"/>
-    <part Name="Description" Short="C’est de la ferraille assemblée comme du chaume, et =pronouns.subjective= =verb:vaciller:afterpronoun=. À quoi pensait l’artiste et artisan en cognant le métal pour en tirer une ressemblance ? =pronouns.Subjective= =verb:occuper:afterpronoun= un point entre les pôles de plusieurs axes : à mi-chemin du chimpanzé et de l’humain, à mi-chemin de l’enfant et de l’adulte. =pronouns.Subjective= =verb:être:afterpronoun= =pronouns.agree:petit=, et il y a des ombres sous =pronouns.possessive:f= joue de chrome."/>
+    <part Name="Description" Short="Ferraille assemblée comme du chaume, =pronouns.subjective= =verb:vaciller:afterpronoun=. À quoi pensait l’artiste et artisan en cognant le métal pour en tirer une ressemblance ? =pronouns.Subjective= =verb:occuper:afterpronoun= un point entre les pôles de plusieurs axes : à mi-chemin du chimpanzé et de l’humain, à mi-chemin de l’enfant et de l’adulte. =pronouns.Subjective= =verb:être:afterpronoun= =pronouns.agree:petit=, avec des ombres sous =pronouns.possessive:f= joue de chrome."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Prism Perch" Load="Merge">
     <part Name="Render" DisplayName="perches prisme"/>
-    <part Name="Description" Short="Des yeux sans paupières regardent fixement, du cœur d’un banc tourbillonnant d’écailles opalescentes."/>
+    <part Name="Description" Short="Du cœur d’un banc tourbillonnant d’écailles opalescentes, des yeux sans paupières vous fixent."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Quillipede" Load="Merge">
@@ -1993,7 +1993,7 @@
   </object>
   <object Name="BananaRancher" Load="Merge">
     <part Name="Render" DisplayName="berger de bananiers"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:manœuvrer:afterpronoun= sous une tunique de toile à sac et de poil de chèvre tressé. =pronouns.Possessive:f= peau olivâtre et la paille des cheveux luisent de poussière de Spindle."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:évoluer:afterpronoun= sous une tunique de toile à sac et de poil de chèvre tressé. =pronouns.Possessive:f= peau couleur d’olive et la paille des cheveux luisent de poussière de Spindle."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Bloated Pearlfrog" Load="Merge">
@@ -2295,7 +2295,7 @@
   </object>
   <object Name="Mechanimist Temple Paladin" Load="Merge">
     <part Name="Render" DisplayName="paladin mécanimiste"/>
-    <part Name="Description" Short="Une dyade de tresses en échelle encadre =pronouns.possessive:m= visage, comme les marginalia de circuits des Cantiques chromaïques. =pronouns.Possessive:pl= larges épaules et trapèzes portent en empreinte la signature de qui manie le faisceau à souder et l’égide, outils d’artisan qui font aussi office d’armements sacrés."/>
+    <part Name="Description" Short="Une dyade de tresses en échelle encadre =pronouns.possessive:m= visage, comme des marginalia de circuits dans les Cantiques chromaïques. Épaules et trapèzes, =pronouns.possessive:f= large carrure porte en empreinte la signature de qui manie le faisceau à souder et l’égide, outils d’artisan qui font aussi office d’armements sacrés."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Warden" Load="Merge">
@@ -2545,7 +2545,7 @@
   </object>
   <object Name="BaseSlynth" Load="Merge">
     <part Name="Render" DisplayName="slynth"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:regarder:afterpronoun= par-dessous le large bord de la feuille qui se drape sur =pronouns.possessive:f= tête comme un chapeau, et la fleur qui couronne cette coiffe verdoyante répand sur =pronouns.objective= une lueur empourprée. Jamais encore les nénuphars n’avaient marché, mais =pronouns.possessive:pl= racines se resserrent à chaque pas levé, et s’étalent de nouveau une fois posées."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:regarder:afterpronoun= par-dessous le large bord de la feuille qui se drape sur =pronouns.possessive:f= tête comme un chapeau, et la fleur qui couronne cette coiffe verdoyante répand sur =pronouns.objective= une lueur empourprée. Jamais encore les nénuphars n’avaient marché, mais =pronouns.possessive:pl= racines se ramassent à chaque pas qui se lève, et s’étalent de nouveau dès qu’il se pose."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Slynth Wanderer" Load="Merge">
@@ -2776,7 +2776,7 @@
   </object>
   <object Name="Kaleidoslug" Load="Merge">
     <part Name="Render" DisplayName="{{kaleidoslug|caléidoslug}}"/>
-    <part Name="Description" Short="Sous une lumière assez vive, =pronouns.subjective= =verb:luire:afterpronoun= presque. Comme la peau de =pronouns.possessive:m= tronc rayé brille, rubans de verre peint suspendus dans une coquille de cristal -- et pourtant =pronouns.subjective= =verb:bouger:afterpronoun=. =pronouns.Possessive:pl= branchies fractales ondoient dans un courant invisible et, de temps à autre, =pronouns.subjective= =verb:fredonner:afterpronoun= une mélodie douce et hurlante."/>
+    <part Name="Description" Short="Sous une lumière assez vive, =pronouns.subjective= =verb:luire:afterpronoun= presque. Comme elle brille, la peau de =pronouns.possessive:m= corps rayé, rubans de verre peint suspendus dans une coquille de cristal -- et pourtant =pronouns.subjective= =verb:bouger:afterpronoun=. =pronouns.Possessive:pl= branchies fractales ondoient dans un courant invisible et, de temps à autre, =pronouns.subjective= =verb:fredonner:afterpronoun= une mélodie douce et hurlante."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Kaleidoslug Corpse" Load="Merge">
@@ -3010,7 +3010,7 @@
   </object>
   <object Name="Galgal" Load="Merge">
     <part Name="Render" DisplayName="galgal"/>
-    <part Name="Description" Short="Une troïka de roues monstrueuses et luisantes orbite autour d’une sphère centrale de nuages de xénon et d’éclairs de gallium. Les rayons sont en cristacier laminé, saignés de leurs imperfections d’émeraude, et les jantes sont un épithélium laiteux -- un seul iris étiré à la topologie d’un tore -- dont l’envers est un damier de pupilles. =pronouns.Possessive:m= mouvement trace la charpente des mondes."/>
+    <part Name="Description" Short="Une troïka de roues monstrueuses et luisantes orbite autour d’une sphère centrale de nuages de xénon et d’éclairs de gallium. Les rayons, en cristacier laminé, sont saignés de leurs imperfections d’émeraude ; les jantes, épithélium laiteux -- un seul iris étiré à la topologie d’un tore --, ont pour envers un damier de pupilles. =pronouns.Possessive:m= mouvement trace la charpente des mondes."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Naser Cannon" Load="Merge">
@@ -3220,7 +3220,7 @@
   </object>
   <object Name="Giant Clam" Load="Merge">
     <part Name="Render" DisplayName="palourde géante"/>
-    <part Name="Description" Short="Deux gigantesques demi-coquilles de calcium, ondulées comme un signal, sont poudrées de mousse et d’algues. Elles bâillent selon un angle accueillant, et le muscle-portail en leur centre palpite avec une régularité spatiotemporelle."/>
+    <part Name="Description" Short="Mousse et algues poudrent deux gigantesques demi-coquilles de calcium, ondulées comme un signal. Elles bâillent selon un angle accueillant, et le muscle-portail palpite en leur centre avec une régularité spatiotemporelle."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PsychicSeekerHunter" Load="Merge">
@@ -3256,7 +3256,7 @@
   </object>
   <object Name="ChainLaserEmplacement" Load="Merge">
     <part Name="Render" DisplayName="{{B|affût de laser à chaîne}}"/>
-    <part Name="Description" Short="Trois canons d’acier s’ajustent en un triangle aux bords en arc, d’un ritualisme lumineux. Ils reposent sur un affût à servo-articulations."/>
+    <part Name="Description" Short="Trois canons d’acier s’ajustent en un triangle aux bords arqués, d’un ritualisme lumineux. Ils reposent sur un affût à servo-articulations."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="RocketTurret" Load="Merge">
@@ -4488,7 +4488,7 @@
   </object>
   <object Name="Dromad" Load="Merge">
     <part Name="Render" DisplayName="dromade"/>
-    <part Name="Description" Short="De l’encre injectée décore la dulla, à =pronouns.possessive:m= long cou, de l’un des mille motifs du peuple-chameau. =pronouns.Possessive:pl= oreilles portent rangée sur rangée d’anneaux dorés, et des cils ruissellent sur =pronouns.possessive:m= visage comme des frondes de vigne d’eau. En travers de =pronouns.possessive:m= dos, une bosse de graisse saine et gorgée d’eau pousse =pronouns.possessive:m= centre de masse vers le ciel."/>
+    <part Name="Description" Short="Sur =pronouns.possessive:m= long cou, de l’encre injectée orne la dulla de l’un des mille motifs du peuple-chameau. =pronouns.Possessive:pl= oreilles portent des rangs d’anneaux dorés, et des cils ruissellent sur =pronouns.possessive:m= visage comme des frondes de vigne d’eau. En travers de =pronouns.possessive:m= dos, une bosse de graisse saine et gorgée d’eau pousse =pronouns.possessive:m= centre de masse vers le ciel."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dromad Corpse" Load="Merge">
@@ -4694,18 +4694,18 @@
   </object>
   <object Name="ElderBob" Load="Merge">
     <part Name="Render" DisplayName="Irudad"/>
-    <part Name="Description" Short="Un sourire chaleureux s’étend sur un vieux visage que le temps et un million de miettes de sel ont semé de taches de son. =pronouns.Subjective= =verb:se ratatiner:afterpronoun= sous un dos voûté et =verb:tambouriner:afterpronoun= sur le sol, au-dessous =pronouns.objective|de=, d’une queue courte et couronnée de barbelures. Une seconde paire de bras se dresse par-dessus l’affaissement de =pronouns.possessive:pl= épaules ; là, des mains se joignent et des doigts s’entrelacent pour former un autre visage, celui-ci vide et préhistorique, sans bouche, aux yeux d’un blanc de désert."/>
+    <part Name="Description" Short="Un sourire chaleureux s’épanouit sur un vieux visage que le temps et un million de miettes de sel ont semé de taches de son. =pronouns.Subjective= =verb:se ratatiner:afterpronoun= sous la voûte du dos et, d’une courte queue couronnée de barbelures, =verb:tambouriner:afterpronoun= sur le sol au-dessous =pronouns.objective|de=. Une seconde paire de bras se dresse au-dessus de =pronouns.possessive:pl= épaules affaissées ; là, les mains se joignent et les doigts s’entrelacent en un autre visage, vide et préhistorique celui-là, sans bouche, aux yeux d’un blanc de désert."/>
     <part Name="Honorifics" Primary="l’Ancien"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Nima Ruda" Load="Merge">
     <part Name="Render" DisplayName="Nima Ruda"/>
-    <part Name="Description" Short="Des yeux de jade perçants, qu’usent les pattes-d’oie, disent la fin de l’âge mûr, et des brûlures de gaz ont couturé ses lèvres. Par-dessus son dos et son cou grimpent les segments sertis de joyaux d’une grande queue en spirale et de son dard ; à la pointe luit une perle de suc d’entrailles fumant."/>
+    <part Name="Description" Short="Ses yeux de jade perçants portent l’usure des pattes-d’oie et d’un âge mûr finissant ; ses lèvres sont couturées de brûlures de gaz. Sur son dos et son cou grimpent les anneaux sertis de joyaux d’une grande queue en spirale, jusqu’au dard ; à la pointe luit une perle fumante de suc d’entrailles."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Argyve" Load="Merge">
     <part Name="Render" DisplayName="Argyve"/>
-    <part Name="Description" Short="=pronouns.Possessive:m= champignon atomique de barbe est poudré de toutes les abrasions de la mer de déchets : chaux blanche, fer rouge, filament d’or, copeaux opalescents du plastiglomérat. Des joints de chrome et des morceaux de cristal de rebut sont accrochés aux poches qui tapissent =pronouns.possessive:m= torse, et l’un de =pronouns.possessive:pl= sourcils broussailleux est perpétuellement haussé, sans que l’on sache s’il faut y voir le symptôme d’une curiosité insatiable ou d’une mutation du front."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= barbe se déploie en champignon atomique, poudrée de toutes les abrasions de la mer de déchets : chaux blanche, fer rouge, filament d’or, copeaux opalescents du plastiglomérat. Aux poches qui tapissent =pronouns.possessive:m= torse s’accrochent des joints de chrome et des morceaux de cristal de rebut, et l’un de =pronouns.possessive:pl= sourcils broussailleux reste perpétuellement haussé : symptôme d’une curiosité insatiable ou d’une mutation du front, nul ne le sait."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Ctesiphus" Load="Merge">
@@ -4720,7 +4720,7 @@
   </object>
   <object Name="Mehmet" Load="Merge">
     <part Name="Render" DisplayName="Mehmet"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:être:afterpronoun= un homme que le vent a sculpté, voûté comme une serpe à vigne : =pronouns.possessive:m= échine se courbe pour porter le turquoise vif de =pronouns.possessive:pl= yeux à hauteur de labour, et =pronouns.possessive:pl= hanches partent curieusement vers l’avant, avec la nonchalance affaissée d’une pose bien plus détendue que =pronouns.possessive:f= nature. Sans le sel sur =pronouns.possessive:m= front et les jointures couturées, =pronouns.subjective= passerait pour un Saad de marbre perché sous une tombe qui s’effrite."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:avoir:afterpronoun= le port d’une serpe à vigne, cet homme que le vent a sculpté : =pronouns.possessive:m= échine ploie pour braquer le turquoise vif de =pronouns.possessive:pl= yeux selon l’angle du labour, et =pronouns.possessive:pl= hanches partent curieusement vers l’avant, avec la nonchalance affaissée d’une pose bien plus détendue que =pronouns.possessive:m= maintien. Sans les jointures couturées et le sel sur =pronouns.possessive:m= front, =pronouns.subjective= passerait pour un Saad de marbre perché sous une tombe qui s’effrite."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="VillageZeroConvert" Load="Merge">
@@ -4728,40 +4728,40 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="WatervineFarmerConvert" Load="Merge">
-    <part Name="Description" Short="=pronouns.Possessive:f= kufiya a été coupée et recousue en capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé un sac à galettes de vigne pour imiter l’habit ardoise du peuple chromaïque. Une gerbe de vigne d’eau liée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= d’un pouce à l’ongle salé un talisman fait d’un circuit imprimé fêlé."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= kufiya, coupée et recousue, fait capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé dans un sac à galettes de vigne de quoi imiter l’habit ardoise du peuple chromaïque. Une gerbe de vigne d’eau liée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= un pouce à l’ongle salé sur un talisman de circuit imprimé fêlé."/>
   </object>
   <object Name="PigFarmerConvert" Load="Merge">
     <part Name="Render" DisplayName="éleveur de porcs et mécanimiste converti"/>
-    <part Name="Description" Short="=pronouns.Possessive:f= kufiya a été coupée et recousue en capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé un sac à pommes pour imiter l’habit ardoise du peuple chromaïque. Une houlette gainée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= d’un pouce à l’ongle salé un talisman fait d’un circuit imprimé fêlé."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= kufiya, coupée et recousue, fait capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé dans un sac à pommes de quoi imiter l’habit ardoise du peuple chromaïque. Une houlette gainée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= un pouce à l’ongle salé sur un talisman de circuit imprimé fêlé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CannibalConvert" Load="Merge">
     <part Name="Render" DisplayName="cannibale et mécanimiste converti"/>
-    <part Name="Description" Short="Une kufiya déchirée a été coupée et recousue en capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé un havresac pour imiter l’habit ardoise du peuple chromaïque. Un os humain gainé de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= d’un pouce à l’ongle salé un talisman fait d’un circuit imprimé fêlé."/>
+    <part Name="Description" Short="Une kufiya déchirée, coupée et recousue, fait capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé dans un havresac de quoi imiter l’habit ardoise du peuple chromaïque. Un os humain gainé de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= un pouce à l’ongle salé sur un talisman de circuit imprimé fêlé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="IssachariConvert" Load="Merge">
     <part Name="Render" DisplayName="pillard issachari et mécanimiste converti"/>
-    <part Name="Description" Short="=pronouns.Possessive:f= kufiya a été coupée et recousue en capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé une bannière en lambeaux pour imiter l’habit ardoise du peuple chromaïque. Une dague de bronze gainée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= d’un pouce à l’ongle salé un talisman fait d’un circuit imprimé fêlé."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= kufiya, coupée et recousue, fait capuchon, et =pronouns.subjective= =verb:avoir:afterpronoun= taillé dans une bannière en lambeaux de quoi imiter l’habit ardoise du peuple chromaïque. Une dague de bronze gainée de fil de cuivre pend à =pronouns.possessive:f= hanche, et =pronouns.subjective= =verb:frotter:afterpronoun= un pouce à l’ongle salé sur un talisman de circuit imprimé fêlé."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Warden Yrame" Load="Merge">
     <part Name="Render" DisplayName="Yrame"/>
     <part Name="Honorifics" Primary="Gardienne"/>
-    <part Name="Description" Short="La grande Yrame fait passer =pronouns.possessive:m= poids de ses pattes de derrière à ses pattes de devant. =pronouns.Subjective= =verb:secouer:afterpronoun= des pointes de =pronouns.possessive:pl= grandes cornes une tempête de pellicules de rouille, et =pronouns.subjective= =verb:souffler:afterpronoun= de =pronouns.possessive:pl= mains veinées de givre un halo d’air glacial."/>
+    <part Name="Description" Short="La grande Yrame porte =pronouns.possessive:m= poids tantôt sur les pattes de derrière, tantôt sur celles de devant. =pronouns.Subjective= =verb:secouer:afterpronoun= =pronouns.possessive:pl= grandes cornes, et de leurs pointes se lève une tempête de pellicules de rouille ; de =pronouns.possessive:pl= mains veinées de givre, =pronouns.subjective= =verb:souffler:afterpronoun= un halo d’air glacial."/>
     <tag Name="staticFaction1" Value="Joppa,friend,avoir défendu leur village"/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="OasisGlowpad" Load="Merge">
     <part Name="Render" DisplayName="nénuphar-lueur aux teintes étranges"/>
-    <part Name="Description" Short="Une feuille en disque luit par ses veines lumineuses et clignote en néon, comme une réclame. Un trésor de marchandises est étalé sur =pronouns.possessive:f= feuille humide."/>
+    <part Name="Description" Short="Une feuille en disque luit de toutes ses nervures lumineuses et clignote en néon, comme une réclame. Un trésor de marchandises est étalé sur =pronouns.possessive:f= feuille humide."/>
     <part Name="SecretObjectTalk" text="Un nénuphar-lueur {{C|aux teintes étranges}}" message="Vous connaissez maintenant l’emplacement d’un nénuphar-lueur marchand {{C|aux teintes étranges}}."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="High Priest Eschelstadt" Load="Merge">
     <part Name="Render" DisplayName="Eschelstadt II"/>
     <part Name="Titles" Primary="Grand Prêtre du Stilt"/>
-    <part Name="Description" Short="L’Onias est vêtu d’ornements machiniques aux plis flottants. Il est la voix de Shekhinah ; aussi manie-t-il le charme des mots pour donner des indices de profondeur sur la forme de la Kasaphescence, et répète-t-il l’histoire des Pères qui La firent passer de l’idéal au matériel. Tête couronnée du siège de la dune blanche, il guide les grands prêtres dans le tracé des schémas de circuits des seconds Cantiques, et arbitre leurs divisions herméneutiques."/>
+    <part Name="Description" Short="L’Onias est vêtu d’ornements machiniques aux plis flottants. Il est la voix de Shekhinah ; aussi manie-t-il le charme des mots pour semer les indices de profondeur où se devine la forme de la Kasaphescence, et répète-t-il l’histoire des Pères qui La firent passer de l’idéal au matériel. Tête couronnée du diocèse de la dune blanche, il guide les grands prêtres qui tracent les schémas de circuits des seconds Cantiques, et arbitre leurs divisions herméneutiques."/>
     <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Eschelstadt II, grand prêtre du Stilt, marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
@@ -4791,13 +4791,13 @@
   </object>
   <object Name="Shem -1" Load="Merge">
     <part Name="Render" DisplayName="{{c|Shem -1}}"/>
-    <part Name="Description" Short="Shem a augmenté =pronouns.possessive:m= corps au-delà de la forme de base du chromelin en y soudant un manteau à ruches, dissymétrique, en métal de rebut. L’habit est trop grand et trop grandiose pour =pronouns.possessive:f= petite silhouette, mais Shem va et vient avec assurance, en traînant les pieds, comme si =pronouns.subjective= comptait grandir assez pour le remplir."/>
+    <part Name="Description" Short="Shem a augmenté =pronouns.possessive:m= corps d’un manteau à ruches dissymétrique, en métal de rebut, soudé par-dessus la forme de base du chromelin. L’habit est trop grand, trop grandiose pour =pronouns.possessive:f= petite silhouette, mais Shem va et vient d’un pas traînant et plein d’assurance, comme si =pronouns.subjective= comptait grandir assez pour le remplir."/>
     <part Name="Memorial" Eulogies="Barathrumites::Chacune de tes itérations était parfaite."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Otho" Load="Merge">
     <part Name="Render" DisplayName="Otho"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:se tenir:afterpronoun= là avec une gravité et une immobilité immenses, comme sur quelque sommet caché mais vital de l’enclave.&#10;&#10;Au nom de Barathrum, =pronouns.subjective= =verb:s’être conféré:afterpronoun= la tonsure de l’intendance et a rasé le poil de =pronouns.possessive:m= crâne. =pronouns.Possessive:m= museau s’étrécit à proportion des couloirs exigus, tout autour =pronouns.objective|de=. =pronouns.Possessive:f= robe est d’une propreté impeccable. Des waydroids émettent pour =pronouns.objective= des bips et des ronrons obéissants, puis passent leur chemin d’un pas traînant."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:se tenir:afterpronoun= là, d’une gravité et d’une immobilité immenses, comme en quelque nœud caché mais vital de l’enclave.&#10;&#10;Au nom de Barathrum, =pronouns.subjective= =verb:s’être conféré:afterpronoun= la tonsure de l’intendance et a rasé le poil de =pronouns.possessive:m= crâne. =pronouns.Possessive:m= museau s’étrécit à proportion des couloirs exigus tout autour =pronouns.objective|de=. =pronouns.Possessive:f= robe est d’une propreté impeccable. Des waydroids passent en se traînant et ont pour =pronouns.objective= des bips et des ronrons obéissants."/>
     <tag Name="staticFaction3" Value=",dislike,leur avoir refusé l’entrée de Grit Gate"/>
     <tag Name="staticFaction2" Value=",dislike,leur avoir refusé l’entrée de Grit Gate"/>
     <tag Name="staticFaction1" Value=",dislike,leur avoir refusé l’entrée de Grit Gate"/>
@@ -4805,7 +4805,7 @@
   </object>
   <object Name="Q Girl" Load="Merge">
     <part Name="Render" DisplayName="Q Girl"/>
-    <part Name="Description" Short="=pronouns.Subjective= =verb:être:afterpronoun= une opale dans le monochrome.&#10;&#10;=pronouns.Possessive:f= chevelure est un quasar d’ocre rouge et d’indigo dans la lumière blanchie de l’atelier. =pronouns.Possessive:pl= cartilages sont percés d’anneaux polyédriques qui tournoient en antinomie avec la géométrie simple de la caverne. Sous les piquants, =pronouns.possessive:f= peau est ornée de lignes fourchues, élaborations fantastiques sur les motifs de circuits imprimés mis au rebut. =pronouns.Subjective= =verb:s’entourer:afterpronoun= d’appareils de =pronouns.possessive:f= propre création. Par l’harmonie de ces machines, =pronouns.subjective= =verb:tailler= une trouée dans la saumure entropique qui grésille autour =pronouns.objective|de= en un chœur toujours plus sonore."/>
+    <part Name="Description" Short="=pronouns.Subjective= =verb:chatoyer:afterpronoun=, opale dans le monochrome.&#10;&#10;=pronouns.Possessive:f= chevelure est un quasar d’ocre rouge et d’indigo dans la lumière blanchie de l’atelier. =pronouns.Possessive:pl= cartilages percés portent des anneaux polyédriques qui tournoient en antinomie avec la géométrie simple de la caverne. Sous les piquants courent, à même =pronouns.possessive:f= peau, des lignes fourchues, variations fantastiques sur les motifs de circuits imprimés mis au rebut. =pronouns.Subjective= =verb:s’entourer:afterpronoun= d’appareils de =pronouns.possessive:f= propre création. Par l’harmonie de ces machines, =pronouns.subjective= =verb:tailler= une trouée dans la saumure entropique qui grésille autour =pronouns.objective|de= en un chœur toujours plus sonore."/>
     <tag Name="staticFaction3" Value=",friend,avoir élaboré un modèle de mécanique quantique"/>
     <tag Name="staticFaction2" Value=",dislike,=pronouns.possessive:m= apparence singulière"/>
     <tag Name="staticFaction1" Value=",hate,avoir remis en question la légitimité de leurs hiérarchies"/>
@@ -4823,7 +4823,7 @@
   </object>
   <object Name="Rodanis Y" Load="Merge">
     <part Name="Render" DisplayName="Rodanis Y"/>
-    <part Name="Description" Short="Un géant a été charpenté dans d’immenses pièces de récupération remorquées de la mer de déchets. Des jambes de contre-poupée rejoignent, par des hanches calées, un vaste torse à bride ; des bras à piston se cassent à des épaules en raccords en Y ; une plaque de presse tordue, hérissée d’antennes radio soudées, fixe le vide."/>
+    <part Name="Description" Short="Un géant charpenté dans d’immenses pièces de récupération, remorquées de la mer de déchets. Ses jambes de contre-poupée rejoignent un vaste torse à bride sur des hanches calées ; ses bras à piston se cassent à l’épaule, dans un raccord en Y ; une plaque de presse tordue, hérissée d’antennes radio soudées, jette un regard vide."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Tungsten Carbide Hammer-Fist" Load="Merge">
@@ -4836,13 +4836,13 @@
   </object>
   <object Name="Sparafucile" Load="Merge">
     <part Name="Render" DisplayName="Sparafucile"/>
-    <part Name="Description" Short="Des doigts longs et fins à l’extrême poussent les quelques micromètres qu’il faut pour ajuster une lentille de visée ou régler l’oscillateur d’une poignée vibro. À votre approche, =pronouns.subjective= =verb:tourner:afterpronoun= =pronouns.possessive:m= attention vers vous, pour regarder et lire vos paroles."/>
+    <part Name="Description" Short="Des doigts longs et fins à l’extrême donnent les quelques micromètres de poussée qu’il faut pour ajuster une lentille de visée ou régler l’oscillateur d’une poignée vibro. À votre approche, =pronouns.subjective= =verb:reporter:afterpronoun= sur vous =pronouns.possessive:m= attention, pour regarder vos paroles et les lire."/>
     <part Name="Memorial" Eulogies="Barathrumites::Tu as vu le destin devant toi et tu l’as serré contre toi. Nous n’avions pas ton regard ; pardonne-nous, nous t’en prions. Nous t’aimons tant."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Jacobo" Load="Merge">
     <part Name="Render" DisplayName="Jacobo"/>
-    <part Name="Description" Short="=pronouns.Possessive:m= visage est petit et tondu de tout poil, et une rondure d’argent luisante orne =pronouns.possessive:m= oreille droite. Tous =pronouns.possessive:pl= piquants sont taillés avec une précision impeccable."/>
+    <part Name="Description" Short="=pronouns.Possessive:m= petit visage est tondu de tout poil, et une rondure d’argent luisante orne =pronouns.possessive:m= oreille droite. Pas un de =pronouns.possessive:pl= piquants qui ne soit taillé avec une précision impeccable."/>
     <part Name="Memorial" Eulogies="Barathrumites::Tandis que tu baignes dans Sa lumière et que tu poses tes nombreuses questions, ami très cher, grave dans ta mémoire les réponses que tu reçois, afin de me les dire quand je te rejoindrai."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
@@ -4854,25 +4854,25 @@
   </object>
   <object Name="Hortensa" Load="Merge">
     <part Name="Render" DisplayName="Hortensa"/>
-    <part Name="Description" Short="Des mèches grises et la peau plissée autour de =pronouns.possessive:pl= yeux signalent la place d’Hortensa, loin vers la droite sur la ligne du temps d’une vie, mais =pronouns.possessive:f= charpente reste droite, =pronouns.possessive:pl= mains restent adroites, et =pronouns.possessive:pl= muscles sont pleins de galbe et prompts à répondre. =pronouns.Possessive:m= maintien est net et l’âge ne l’a pas amolli ; =pronouns.possessive:pl= lèvres se pincent dans la tension de la pensée rationnelle. Mais =pronouns.subjective= =verb:être:afterpronoun= à l’aise ; =pronouns.possessive:pl= mouvements sont sans hâte. Il y a des traces de joie et de chaleur sur =pronouns.possessive:m= visage ; elles transparaissent à travers les couches denses de tissu nées d’une routine soigneuse."/>
+    <part Name="Description" Short="Des mèches grises et la peau plissée autour de =pronouns.possessive:pl= yeux situent Hortensa bien à droite sur la ligne du temps d’une vie, mais =pronouns.possessive:f= charpente ne ploie pas, =pronouns.possessive:pl= mains restent adroites, et =pronouns.possessive:pl= muscles gardent leur galbe et leur promptitude. =pronouns.Possessive:m= maintien, net, n’a pas molli avec l’âge ; =pronouns.possessive:pl= lèvres se pincent dans la tension de la pensée rationnelle. Mais =pronouns.subjective= =verb:être:afterpronoun= à l’aise, et =pronouns.possessive:pl= mouvements sont sans hâte. Sur =pronouns.possessive:m= visage, des traces de joie et de chaleur transparaissent à travers les couches denses de tissu qu’une routine soigneuse a fait pousser."/>
     <part Name="Memorial" Eulogies="Barathrumites::Mère des fioles, source des solutions, ton joyeux bouillonnement va tant nous manquer."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Iseppa" Load="Merge">
     <part Name="Render" DisplayName="Iseppa"/>
-    <part Name="Description" Short="Les yeux Mer Pâle de la douce urshiib parviennent à une sorte de paradoxe focal. Ils semblent se fixer à la fois sur l’impossiblement proche, les vis et les attaches qu’=pronouns.subjective= =verb:trier:afterpronoun= devant =pronouns.objective=, et sur l’impossiblement lointain, l’horizon de la pensée accessible. =pronouns.Possessive:pl= paupières reposent bas, lasses de ces deux tâches."/>
+    <part Name="Description" Short="Les yeux couleur de Mer Pâle de la douce urshiib parviennent à une sorte de paradoxe focal. Ils semblent faire le point, au mépris du possible, à la fois tout près, sur les vis et les attaches qu’=pronouns.subjective= =verb:trier:afterpronoun= devant =pronouns.objective=, et très loin, sur l’horizon de la pensée accessible. =pronouns.Possessive:pl= paupières restent mi-closes, lasses de ces deux tâches."/>
     <part Name="Memorial" Eulogies="Barathrumites::Philosophe de nos heures de corvée, nous te pleurons et nous te célébrons. Puisse ce repos être celui, sans rêves, dont tu parlais avec tant de désir."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Neek" Load="Merge">
     <part Name="Render" DisplayName="Neek"/>
-    <part Name="Description" Short="=pronouns.Possessive:m= visage est tendre, propre et piqueté de poils minuscules. =pronouns.Possessive:pl= cheveux sont gélatinés et moulés en un rectangle tranchant. =pronouns.Possessive:pl= yeux sont clairs et grands ouverts. Des vêtements bizarres pendent autour de =pronouns.possessive:f= charpente étroite, et =pronouns.possessive:pl= doigts s’agitent en une asynchronie à motifs. De temps à autre, =pronouns.subjective= =verb:décocher:afterpronoun= un sourire radieux et =verb:figer:afterpronoun= =pronouns.possessive:m= mouvement, avant de reprendre comme si de rien n’était."/>
+    <part Name="Description" Short="=pronouns.Possessive:m= visage est tendre, propre et piqueté de poils minuscules. =pronouns.Possessive:pl= cheveux gélatinés prennent la forme d’un rectangle aux arêtes vives. =pronouns.Possessive:pl= yeux sont clairs et grands ouverts. Des vêtements bizarres pendent autour de =pronouns.possessive:f= charpente étroite, et =pronouns.possessive:pl= doigts s’agitent dans une asynchronie réglée. De temps à autre, =pronouns.subjective= =verb:décocher:afterpronoun= un sourire radieux et =verb:suspendre:afterpronoun= =pronouns.possessive:m= geste, avant de reprendre comme si de rien n’était."/>
     <part Name="Memorial" Eulogies="Barathrumites::Tu avais toujours un message, et on t’écoutait trop rarement. Ce que nous avons glané de ton génie sera chéri de génération en génération."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Mafeo" Load="Merge">
     <part Name="Render" DisplayName="Mafeo"/>
-    <part Name="Description" Short="Une fière crinière de soies, partagée par une raie, encadre un large sourire. À plusieurs de ces soies sont nouées, par du fil, des clochettes grosses comme le pouce, censées attirer l’attention des clients."/>
+    <part Name="Description" Short="Une fière crinière de soies, partagée par une raie, encadre un large sourire. À plusieurs de ces soies, un fil noue des clochettes grosses comme le pouce, faites pour attirer l’attention des clients."/>
     <part Name="Memorial" Eulogies="Barathrumites::Tu nous manques, lumineux parent. Partout où l’on racontera des histoires, nous saurons que tu es là, toutes clochettes dehors."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
@@ -4913,13 +4913,13 @@
   <object Name="Isahind" Load="Merge">
     <part Name="Render" DisplayName="Isahind"/>
     <xtagGrammar Proper="true" gender="f"/>
-    <part Name="Description" Short="Une vapeur glacée s’échappe de =pronouns.possessive:pl= mains, remonte le long de =pronouns.possessive:f= tunique de facture étrangère et embrume =pronouns.possessive:pl= cheveux sombres, qui tombent jusqu’aux épaules. Mais ce qui frappe le plus chez =pronouns.objective=, au milieu de =pronouns.possessive:f= parenté hindren, c’est le sourire chaleureux qu’=pronouns.subjective= =verb:adresser:afterpronoun= à tous, même aux intrus de la sylve."/>
+    <part Name="Description" Short="Une vapeur glacée s’échappe de =pronouns.possessive:pl= mains, remonte le long de =pronouns.possessive:f= tunique de facture étrangère et embrume =pronouns.possessive:pl= cheveux sombres, qui tombent jusqu’aux épaules. Mais ce qui frappe le plus chez =pronouns.objective=, au milieu de =pronouns.possessive:f= parenté hindren, c’est le sourire chaleureux qu’=pronouns.subjective= =verb:adresser:afterpronoun= à tous, même aux intrus qui s’aventurent dans la sylve."/>
   </object>
   <object Name="Neelahind" Load="Merge">
     <part Name="Render" DisplayName="Neelahind"/>
     <part Name="Honorifics" Primary="Gardienne"/>
     <xtagGrammar Proper="true" gender="f"/>
-    <part Name="Description" Short="Tout en muscles souples et en vigilance farouche, Neelahind =verb:incarner= =pronouns.possessive:f= charge de gardienne de Bey Lah. =pronouns.Subjective= =verb:s’épanouir:afterpronoun= jusqu’à emplir les tassettes de =pronouns.possessive:m= armure, mais l’œil attentif qui croise le sien entrevoit une vérité secrète : dans le corps massif et robuste de la guerrière se cache une faundren effrayée et troublée."/>
+    <part Name="Description" Short="Toute en muscles souples et en vigilance farouche, Neelahind =verb:incarner= =pronouns.possessive:f= charge de gardienne de Bey Lah. =pronouns.Subjective= =verb:s’épanouir:afterpronoun= jusqu’à emplir les tassettes de =pronouns.possessive:m= armure, mais l’œil attentif qui croise le sien entrevoit une vérité secrète : dans le corps massif et robuste de la guerrière se cache une faundren effrayée et troublée."/>
   </object>
   <object Name="Keh" Load="Merge">
     <part Name="Render" DisplayName="Hindriarche Keh"/>
@@ -4934,12 +4934,12 @@
   <object Name="Kesehind" Load="Merge">
     <part Name="Render" DisplayName="Kesehind"/>
     <xtagGrammar Proper="true" gender="m"/>
-    <part Name="Description" Short="Les tresses des muscles épais du cou suivent les lignes telluriques de la fourrure sur =pronouns.possessive:m= visage renfrogné. =pronouns.Subjective= =verb:étreindre:afterpronoun= durement =pronouns.possessive:m= arme, et =pronouns.subjective= =verb:peindre:afterpronoun= de =pronouns.possessive:f= lèvre un rictus qui dit assez combien =pronouns.subjective= =verb:être:afterpronoun= =pronouns.agree:épris= de =pronouns.possessive:m= rôle de brute attitrée."/>
+    <part Name="Description" Short="Au cou, d’épais muscles tressés suivent les lignes telluriques que la fourrure trace sur =pronouns.possessive:m= visage renfrogné. =pronouns.Subjective= =verb:étreindre:afterpronoun= durement =pronouns.possessive:m= arme, et =pronouns.subjective= =verb:peindre:afterpronoun= sur =pronouns.possessive:f= lèvre un rictus qui dit assez combien =pronouns.subjective= =verb:être:afterpronoun= =pronouns.agree:épris= de =pronouns.possessive:m= rôle de brute attitrée."/>
   </object>
   <object Name="Angohind" Load="Merge">
     <part Name="Render" DisplayName="Angohind"/>
     <xtagGrammar Proper="true" gender="m"/>
-    <part Name="Description" Short="Ce faundren menu et svelte plisse =pronouns.possessive:pl= yeux d’un bleu de Spindle. Comme celui des autres jeunes, =pronouns.possessive:m= visage brille d’une curiosité ardente. Mais, à la différence de la leur, =pronouns.possessive:f= curiosité est tempérée par l’aplomb et affûtée comme la pointe d’une dague par une discipline d’une précocité saisissante."/>
+    <part Name="Description" Short="Ce faundren menu et svelte plisse =pronouns.possessive:pl= yeux d’un bleu de Spindle. Comme celui des autres jeunes, =pronouns.possessive:m= visage brille d’une curiosité ardente. Mais =pronouns.possessive:f= curiosité n’est pas la leur : l’aplomb la tempère, et une discipline d’une précocité saisissante l’affûte en pointe de dague."/>
   </object>
   <object Name="Mayor Nuntu" Load="Merge">
     <part Name="Description" Short="Une toge enveloppe =pronouns.possessive:f= carcasse massive au poil éclatant, et un chapeau à large bord ombrage =pronouns.possessive:pl= yeux sages, largement écartés. Une vie sédentaire a sapé un peu de =pronouns.possessive:f= force de singe : des épaules de colosse s’affaissent de tout leur poids sur une canne, un ventre gonfle le lin autour de =pronouns.possessive:f= taille, et des joues rebondies et tombantes bordent un sourire chaleureux, accueillant."/>
@@ -4958,18 +4958,18 @@
   </object>
   <object Name="Crowsong" Load="Merge">
     <part Name="Render" DisplayName="Crowsong"/>
-    <part Name="Description" Short="Quelqu’un est emmailloté dans la toison de la vie et de la mort : herbe, fougère et mousse poussent sur les vêtements de cette silhouette svelte, ou sont ces vêtements, et des chapeaux de champignon en sont les boutons et les agrafes. Une cornette de lierre aux pointes d’aiguille voile =pronouns.possessive:m= visage, des prises de corne ceignent =pronouns.possessive:f= taille, et de l’épaule en canopée dépassent les poignées sculptées de deux épées jumelles."/>
+    <part Name="Description" Short="Quelqu’un s’emmaillote dans la toison de la vie et de la mort : herbe, fougère et mousse poussent sur les vêtements de cette silhouette svelte, à moins qu’elles ne soient ces vêtements mêmes, et des chapeaux de champignon en font les boutons et les agrafes. Une cornette de lierre aux pointes d’aiguille voile =pronouns.possessive:m= visage, des prises de corne ceignent =pronouns.possessive:f= taille, et de l’épaule en canopée dépassent les poignées sculptées de deux épées jumelles."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Yurl" Load="Merge">
-    <part Name="Description" Short="Yurl, un plant de concombre doué de raison, plonge =pronouns.possessive:pl= racines dans un pot d’argile trapu, posé sur le sol de =pronouns.possessive:f= hutte. D’innombrables marchandises reposent sur des étagères de chêne dans toute la pièce et, de =pronouns.possessive:pl= vrilles, Yurl les =verb:présenter= aux clients intéressés en grimpant le long d’un treillage de fer. Vous remarquez que Yurl =verb:ramper= vers les produits presque avant que vous n’y pensiez ; le don de télépathie donne à cette plante pleine d’entrain un net avantage de fournisseur."/>
+    <part Name="Description" Short="Yurl, un plant de concombre doué de raison, plonge =pronouns.possessive:pl= racines dans un pot d’argile trapu, posé sur le sol de =pronouns.possessive:f= hutte. Dans toute la pièce, d’innombrables marchandises reposent sur des étagères de chêne ; de =pronouns.possessive:pl= vrilles, Yurl les =verb:présenter= aux clients intéressés en grimpant le long d’un treillage de fer. Vous remarquez que Yurl =verb:ramper= vers les produits presque avant que vous n’y pensiez ; le don de télépathie donne à cette plante pleine d’entrain un net avantage dans le négoce."/>
     <part Name="Render" DisplayName="Yurl"/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Erah" Load="Merge">
     <part Name="Render" DisplayName="Erah"/>
     <part Name="Honorifics" Primary="Cidrière"/>
-    <part Name="Description" Short="=pronouns.Subjective= a toute l’agilité des autres woodsprogs, mais =pronouns.subjective= =verb:porter:afterpronoun= aux bords les marques révélatrices de l’âge et de la douleur. Autour de =pronouns.possessive:pl= yeux vastes comme la mer, la fourrure est blanche à présent, et elle court dans les pattes-d’oie de =pronouns.possessive:m= visage. Un pan d’épaule se soulève, nu et grenu du souvenir du feu et de la vapeur. Enfin, =pronouns.possessive:m= tablier, croûté de viscères d’ingrédients, cliquette de louches et de chopes en chitine sculptée."/>
+    <part Name="Description" Short="=pronouns.Subjective= a manifestement toute l’agilité des autres woodsprogs, mais, aux confins du corps, =pronouns.subjective= =verb:porter:afterpronoun= les marques révélatrices de l’âge et de la douleur. Autour de =pronouns.possessive:pl= yeux vastes comme la mer, la fourrure est blanche à présent, et elle court dans les pattes-d’oie de =pronouns.possessive:m= visage. Un pan d’épaule se soulève, nu et grenu du souvenir du feu et de la vapeur. Enfin, =pronouns.possessive:m= tablier, croûté de viscères d’ingrédients, cliquette de louches et de chopes en chitine sculptée."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Wild Water Merchant" Load="Merge">
@@ -5050,7 +5050,7 @@
   <object Name="Haddas" Load="Merge">
     <part Name="Render" DisplayName="Haddas"/>
     <part Name="Honorifics" Primary="Maire"/>
-    <part Name="Description" Short="Des boutons de fleurs se groupent par six sur =pronouns.possessive:m= écorce de topaze, mutilée par le temps, et des feuilles vertes et lustrées les cernent. =pronouns.Subjective= =verb:s’élancer:afterpronoun= haut, au défi de millénaires passés à l’ombre d’un mur, mais =pronouns.possessive:f= cime s’affaisse avec une douceur lasse, et =pronouns.possessive:pl= racines à nu tracent le contour d’un salon d’herbe. Le plus vieil arbre du bosquet, que l’on nomme le Haddas, vous accueille dans =pronouns.possessive:m= ombre."/>
+    <part Name="Description" Short="Cernés de feuilles vertes et lustrées, des boutons de fleurs se groupent par six sur =pronouns.possessive:m= écorce de topaze que le temps a mutilée. =pronouns.Subjective= =verb:s’élancer:afterpronoun= haut, au défi de millénaires passés à l’ombre d’un mur, mais =pronouns.possessive:f= cime s’affaisse avec une douceur lasse, et =pronouns.possessive:pl= racines à nu tracent le contour d’un salon d’herbe. Le plus vieil arbre du bosquet, que l’on nomme le Haddas, vous accueille dans =pronouns.possessive:m= ombre."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Warden 1-FF" Load="Merge">
@@ -5070,12 +5070,12 @@
   <object Name="Zothom" Load="Merge">
     <part Name="Render" DisplayName="Zothom"/>
     <part Name="Epithets" Primary="le Pénitent"/>
-    <part Name="Description" Short="Un homme, dans les habits élimés d’un chevalier en haillons, se tient comme taillé dans le tronc d’un arbre. Des mains noueuses serrent avec plus de force qu’il n’en faut pour monter, debout, une veille que nul n’a demandée."/>
+    <part Name="Description" Short="Un homme se tient là, dans les habits élimés d’un chevalier en haillons, comme taillé dans le tronc d’un arbre. Des mains noueuses se crispent avec plus de force qu’il n’en faut pour tenir, debout, une veille que nul n’a demandée."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Yla Haj" Load="Merge">
     <part Name="Render" DisplayName="Yla Haj"/>
-    <part Name="Description" Short="Des bobines de cheveux sont ramassées sous le tronc de cône de =pronouns.possessive:m= habit, =pronouns.possessive:pl= joues rondes sont barbouillées de polyuréthane et de poussière de Spindle, et =pronouns.possessive:m= visage est tiré vers le bas par la violence de =pronouns.possessive:f= mâchoire carrée. De longs avant-bras musculeux sont tendus par le mouvement de pince, sans cesse répété, du maniement des outils. =pronouns.Possessive:pl= yeux sont d’une acuité extrême et brillent d’un cyan vif, et =pronouns.possessive:m= regard glisse sans heurt de =pronouns.possessive:m= travail à =pronouns.possessive:pl= alentours."/>
+    <part Name="Description" Short="Des bobines de cheveux se ramassent sous le tronc de cône de =pronouns.possessive:m= habit, polyuréthane et poussière de Spindle barbouillent =pronouns.possessive:pl= joues rondes, et la violence de =pronouns.possessive:f= mâchoire carrée tire =pronouns.possessive:m= visage vers le bas. Le geste de pince que répète sans fin le maniement des outils tend de longs avant-bras musculeux. =pronouns.Possessive:pl= yeux, d’une acuité extrême, brillent d’un cyan vif, et =pronouns.possessive:m= regard glisse sans heurt de =pronouns.possessive:m= travail à =pronouns.possessive:pl= alentours."/>
     <tag Name="PronounSet" Value="elle/elle/sa/la sienne/elle-même/femme/fille/amie/fille/sœur/mère"/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
@@ -5154,7 +5154,7 @@
   </object>
   <object Name="Vivira" Load="Merge">
     <part Name="Render" DisplayName="Vivira"/>
-    <part Name="Description" Short="Trois canons d’acier s’ajustent en un triangle aux bords en arc, d’un ritualisme lumineux. Ils reposent sur un affût à servo-articulations. Au-dessus, deux caméras, articulées séparément, pivotent avec un peu plus de vie que l’on n’en attendrait d’ordinaire d’une arme automatisée."/>
+    <part Name="Description" Short="Trois canons d’acier s’ajustent en un triangle aux bords arqués, d’un ritualisme lumineux. Ils reposent sur un affût à servo-articulations. Au-dessus, deux caméras, articulées séparément, pivotent avec un peu plus de vie que l’on n’en attendrait d’ordinaire d’une arme automatisée."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Agyra" Load="Merge">
@@ -5175,22 +5175,22 @@
   </object>
   <object Name="Mak" Load="Merge">
     <part Name="Render" DisplayName="Mak"/>
-    <part Name="Description" Short="Une peau moite et ouvragée se desquame autour de mille verrues bulleuses, et une couronne de corne ceint =pronouns.possessive:f= tête énorme, haute de treize empans. Sur =pronouns.possessive:f= face de malachine, deux paupières pareilles à des toisons s’affaissent et couchent des yeux d’ambre courroucés. Un grondement guttural, dans le spectre de la contrebasse, tambourine hors de =pronouns.possessive:m= sac vocal et fait vibrer la palmure verruqueuse de =pronouns.possessive:pl= orteils démesurés. =pronouns.Subjective= =verb:être:afterpronoun= une chique de rancune montagneuse, mâchée par un millénaire."/>
+    <part Name="Description" Short="Une peau moite et ouvragée se desquame autour de mille verrues bulleuses, et une couronne de corne ceint =pronouns.possessive:f= tête énorme, qui culmine à treize empans. Sur =pronouns.possessive:f= face de malachine, deux paupières pareilles à des toisons s’affaissent, et des yeux d’ambre courroucés s’y couchent. Un grondement guttural, dans le spectre de la contrebasse, monte en roulement de tambour de =pronouns.possessive:m= sac vocal et fait vibrer la palmure verruqueuse de =pronouns.possessive:pl= orteils démesurés. =pronouns.Subjective= =verb:être:afterpronoun= tout rancune, chique montagneuse qu’une chiliade a mâchée."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Goek" Load="Merge">
     <part Name="Render" DisplayName="Goek"/>
-    <part Name="Description" Short="Peau verruqueuse et os tortus ont été étirés par une improbable enfilade de siècles. La grenouille est désormais un être qui surplombe tout, l’échine de guingois. Mais =pronouns.possessive:m= visage se fend d’un sourire affable et dissout la menace de =pronouns.possessive:f= carcasse. Une langue gigantesque se déroule de temps à autre hors de =pronouns.possessive:f= bouche pour chasser quelque chose de =pronouns.possessive:m= dos de steppe ou froisser le sol derrière vous."/>
+    <part Name="Description" Short="Une improbable enfilade de siècles a étiré la peau verruqueuse et les os tortus. La grenouille est désormais un être qui surplombe tout, l’échine de guingois. Mais =pronouns.possessive:m= visage se fend d’un sourire affable, qui dissout la menace de =pronouns.possessive:f= carcasse. De temps à autre, une langue gigantesque se déroule hors de =pronouns.possessive:f= bouche pour chasser quelque chose de =pronouns.possessive:m= dos de steppe ou ébouriffer le sol derrière vous."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Geeub" Load="Merge">
     <part Name="Render" DisplayName="Geeub"/>
-    <part Name="Description" Short="Le corps imposant de la grande grenouille demeure paisible, paré comme un temple de chair. =pronouns.Possessive:pl= épaules ruissellent d’étoffes souples et d’ornements de toute valeur ; =pronouns.subjective= =verb:ne pas se soucier:afterpronoun= de les ranger ni de les séparer."/>
+    <part Name="Description" Short="Le corps imposant de la grande grenouille demeure paisible, paré comme un temple de peau. =pronouns.Possessive:pl= épaules ruissellent d’étoffes souples et d’ornements, du plus vil au plus précieux ; =pronouns.subjective= =verb:ne pas se soucier:afterpronoun= de les ranger ni de les séparer."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Bep" Load="Merge">
     <part Name="Render" DisplayName="Bep"/>
-    <part Name="Description" Short="Des bras et des jambes maigres et tachetés battent l’air, tout dépliés. =pronouns.Possessive:pl= yeux saillent, plus écartés encore que chez les autres svardym, et au centre de sa tête en orbe une crête verruqueuse a surgi. Les pupilles de =pronouns.possessive:pl= yeux s’étrécissent d’un intérêt plein d’entrain."/>
+    <part Name="Description" Short="Des bras et des jambes maigres et tachetés battent l’air, tout dépliés. =pronouns.Possessive:pl= yeux saillent, plus écartés encore que chez les autres svardym, et au centre de sa tête en orbe a surgi une crête verruqueuse. Un intérêt plein d’entrain étrécit les pupilles de =pronouns.possessive:pl= yeux."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Krka" Load="Merge">
@@ -5200,18 +5200,18 @@
   </object>
   <object Name="Tillifergaewicz" Load="Merge">
     <part Name="Render" DisplayName="Tillifergaewicz"/>
-    <part Name="Description" Short="D’un bac de culture hydroponique saupoudré de gravier décoratif, une colonne de raisins de mer s’élève, se tord et se noue en grappes jusqu’à prendre la forme approximative d’une femme. Bien que =pronouns.possessive:pl= filaments verts et bulleux ne soient qu’une lâche imitation de la chair des membres et des doigts, =pronouns.subjective= =verb:se tenir:afterpronoun= avec une aisance tout humaine et =verb:parvenir:afterpronoun= à vocaliser d’un timbre de roseau, mais audible."/>
+    <part Name="Description" Short="D’un bac de culture hydroponique saupoudré de gravier décoratif, une colonne de raisins de mer s’élève, se tord et se noue en grappes jusqu’à prendre la forme approximative d’une femme. Bien que =pronouns.possessive:pl= filaments verts et bulleux ne soient qu’une vague imitation de la chair des membres et des doigts, =pronouns.subjective= =verb:se tenir:afterpronoun= avec une aisance tout humaine et =verb:parvenir:afterpronoun= à vocaliser d’un timbre de roseau, mais audible."/>
     <xtagGrammar Proper="true" gender="f"/>
   </object>
   <object Name="Rokhas" Load="Merge">
     <part Name="Render" DisplayName="Rokhas"/>
-    <part Name="Description" Short="=pronouns.Subjective= est une pierre de boue dans le kaléidoscope. =pronouns.Possessive:f= peau grêlée par le sel, son échine voûtée et sa mine revêche sont importées des confins fermiers de l’ouest de Qud, mais =pronouns.subjective= =verb:se dresser:afterpronoun= =pronouns.agree:drapé= dans les couleurs vives de =pronouns.possessive:m= éclatant troupeau né à l’est."/>
+    <part Name="Description" Short="Dans le kaléidoscope, =pronouns.subjective= =verb:faire:afterpronoun= figure de pierre de boue. =pronouns.Possessive:f= peau grêlée par le sel, son échine voûtée et sa mine revêche sont d’importation, venues des confins fermiers de l’ouest de Qud, mais =pronouns.subjective= =verb:se tenir:afterpronoun= là, =pronouns.agree:drapé= dans les couleurs vives de =pronouns.possessive:m= éclatant troupeau né à l’est."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Une" Load="Merge">
     <part Name="Render" DisplayName="Une"/>
     <part Name="Honorifics" Primary="Gardienne"/>
-    <part Name="Description" Short="Sous un lourd manteau de ferraille, un masque de bête au visage et une vielle à manivelle entre les mains, =pronouns.subjective= =verb:tenir:afterpronoun= davantage du baladin de parade que du défenseur de village. De près, toutefois, vous entrevoyez la garde de =pronouns.possessive:f= lame, la crosse de =pronouns.possessive:m= arme à feu, et l’égide noire et polie, en fullerite sans marque, qu’=pronouns.subjective= =verb:employer:afterpronoun=. Des yeux d’azzurum bruni guettent par les orbites de =pronouns.possessive:m= masque à bec, et laissent deviner la menace même que =pronouns.possessive:m= costume devait annuler."/>
+    <part Name="Description" Short="Sous un lourd manteau de ferraille, un masque de bête au visage et une vielle à manivelle entre les mains, =pronouns.subjective= =verb:tenir:afterpronoun= davantage du baladin de parade que du défenseur de village. De près, toutefois, vous entrevoyez la garde de =pronouns.possessive:f= lame, la crosse de =pronouns.possessive:m= arme à feu, et l’égide noire et polie, en fullerite sans marque, dont =pronouns.subjective= =verb:se servir:afterpronoun=. Des yeux d’azzurum bruni guettent par les orbites de =pronouns.possessive:m= masque à bec, et laissent deviner la menace même que =pronouns.possessive:m= costume devait annuler."/>
     <tag Name="staticFaction2" Value="Templar,hate,meurtre des siens et trahison"/>
     <tag Name="staticFaction1" Value="YdFreehold,friend,avoir défendu le Domaine libre"/>
     <xtagGrammar Proper="true" gender="f"/>
@@ -5222,7 +5222,7 @@
   </object>
   <object Name="Thah" Load="Merge">
     <part Name="Render" DisplayName="Thah"/>
-    <part Name="Description" Short="De loin, on pourrait prendre le slynth pour un humain coiffé d’un chapeau à large bord muni d’une lanterne, mais =pronouns.subjective= =verb:ne rien avoir:afterpronoun= d’humain et =pronouns.possessive:m= chapeau n’est pas un vêtement. Celui-ci se voûte d’une petite bosse, gagnée à force d’heures de lecture au fil de bien des années. =pronouns.Subjective= =verb:chanceler:afterpronoun= avec l’air anxieux d’un être qui attend quelque chose d’inconnu."/>
+    <part Name="Description" Short="De loin, on pourrait prendre le slynth pour un humain coiffé d’un chapeau à large bord muni d’une lanterne, mais =pronouns.subjective= =verb:ne rien avoir:afterpronoun= d’humain et =pronouns.possessive:m= chapeau n’est pas un vêtement. Ce slynth-ci a le dos voûté d’une petite bosse, gagnée à force d’heures de lecture, au fil de bien des années. =pronouns.Subjective= =verb:chanceler:afterpronoun= avec l’air anxieux d’un être qui attend on ne sait quoi."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Dyvvrach" Load="Merge">

@@ -39,7 +39,7 @@
   </object>
   <object Name="Walking Stick" Load="Merge">
     <part Name="Render" DisplayName="canne"/>
-    <part Name="Description" Short="De la tige de saumure fut fauchée dans son marais natal et séchée sous le haut soleil de sel. Son sommet s’enroule en crosse."/>
+    <part Name="Description" Short="Une tige de saumure, fauchée dans son marais natal et séchée sous le haut soleil de sel. Son sommet s’enroule en crosse."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mace2" Load="Merge">
@@ -175,7 +175,7 @@
   </object>
   <object Name="Dagger" Load="Merge">
     <part Name="Render" DisplayName="poignard en {{w|bronze}}"/>
-    <part Name="Description" Short="Du bronze de cloche est façonné en pointe, et sa poignée est gainée de cuir."/>
+    <part Name="Description" Short="Le bronze de cloche s’effile en pointe ; du cuir en gaine la poignée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Desert Kris" Load="Merge">
@@ -290,7 +290,7 @@
   </object>
   <object Name="Iron Vinereaper" Load="Merge">
     <part Name="Render" DisplayName="serpe à vigne en fer"/>
-    <part Name="Description" Short="Du fer forgé fut moulé en croissant pour faucher les rudes peaux de la vigne d’eau."/>
+    <part Name="Description" Short="Le fer forgé se courbe en croissant pour faucher les peaux rudes de la vigne d’eau."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Battle Axe2" Load="Merge">
@@ -320,7 +320,7 @@
   </object>
   <object Name="Steel Vinereaper" Load="Merge">
     <part Name="Render" DisplayName="serpe à vigne en {{Y|acier}}"/>
-    <part Name="Description" Short="De l’acier brillant fut moulé en croissant pour faucher les rudes peaux de la vigne d’eau."/>
+    <part Name="Description" Short="L’acier brillant se courbe en croissant pour faucher les peaux rudes de la vigne d’eau."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Battle Axe3" Load="Merge">
@@ -656,7 +656,7 @@
   </object>
   <object Name="Short Bow" Load="Merge">
     <part Name="Render" DisplayName="arc court"/>
-    <part Name="Description" Short="L’os postérieur d’une sauterelle des sels a été nettoyé au feu et courbé en arc à double courbure. Du tendon est tendu d’une encoche à l’autre."/>
+    <part Name="Description" Short="L’os postérieur d’une sauterelle des sels, nettoyé au feu, puis ployé en arc à double courbure. Une corde de tendon se tend d’une encoche à l’autre."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Compound Bow" Load="Merge">
@@ -692,7 +692,7 @@
   </object>
   <object Name="Wooden Arrow" Load="Merge">
     <part Name="Render" DisplayName="flèche en bois"/>
-    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe de bois."/>
+    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau et coiffé d’une pointe de bois."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileWoodenArrow" Load="Merge">
@@ -701,7 +701,7 @@
   </object>
   <object Name="Steel Arrow" Load="Merge">
     <part Name="Render" DisplayName="flèche en {{Y|acier}}"/>
-    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe d’acier."/>
+    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau et coiffé d’une pointe d’acier."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileSteelArrow" Load="Merge">
@@ -719,7 +719,7 @@
   </object>
   <object Name="Carbide Arrow" Load="Merge">
     <part Name="Render" DisplayName="flèche en {{b|carbure}}"/>
-    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe de carbure."/>
+    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau et coiffé d’une pointe de carbure."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileCarbideArrow" Load="Merge">
@@ -728,7 +728,7 @@
   </object>
   <object Name="Folded Carbide Arrow" Load="Merge">
     <part Name="Render" DisplayName="flèche en {{B|carbure feuilleté}}"/>
-    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe de carbure feuilleté."/>
+    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau et coiffé d’une pointe de carbure feuilleté."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileFoldedCarbideArrow" Load="Merge">
@@ -737,7 +737,7 @@
   </object>
   <object Name="Fullerite Arrow" Load="Merge">
     <part Name="Render" DisplayName="{{K|flèche en fullerite}}"/>
-    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe de fullerite."/>
+    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau et coiffé d’une pointe de fullerite."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileFulleriteArrow" Load="Merge">
@@ -746,7 +746,7 @@
   </object>
   <object Name="Crysteel Arrow" Load="Merge">
     <part Name="Render" DisplayName="{{K|flèche en {{crysteel|cristacier}}}}"/>
-    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe de cristacier."/>
+    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau et coiffé d’une pointe de cristacier."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileCrysteelArrow" Load="Merge">
@@ -755,7 +755,7 @@
   </object>
   <object Name="Flawless Crysteel Arrow" Load="Merge">
     <part Name="Render" DisplayName="{{K|flèche en {{crysteel|cristacier}} sans défaut}}"/>
-    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe de cristacier sans défaut."/>
+    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau et coiffé d’une pointe de cristacier sans défaut."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileFlawlessCrysteelArrow" Load="Merge">
@@ -764,7 +764,7 @@
   </object>
   <object Name="Zetachrome Arrow" Load="Merge">
     <part Name="Render" DisplayName="flèche en {{zetachrome|zêtachrome}}"/>
-    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau, est coiffé d’une pointe de zêtachrome."/>
+    <part Name="Description" Short="Un fût étroit, empenné de plumes d’oiseau et coiffé d’une pointe de zêtachrome."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ProjectileZetachromeArrow" Load="Merge">
@@ -1437,7 +1437,7 @@
   </object>
   <object Name="Stinger" Load="Merge">
     <part Name="Render" DisplayName="dard"/>
-    <part Name="Description" Short="Une sorte d’aiguillon au bout de la queue, où perle un joyau de rosée venimeuse."/>
+    <part Name="Description" Short="Une sorte d’aiguillon caudal, où perle un joyau de rosée venimeuse."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Stinger Poison" Load="Merge">
@@ -1545,7 +1545,7 @@
   </object>
   <object Name="Black Robes" Load="Merge">
     <part Name="Render" DisplayName="robes noires"/>
-    <part Name="Description" Short="De la laine, teinte dans un bain de dreadroot et de sel de fer, fut tissée pour réchauffer de larges épaules."/>
+    <part Name="Description" Short="On teignit la laine dans un bain de dreadroot et de sel de fer, puis on la tissa pour tenir chaud à de larges épaules."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Ash-Stained Robes" Load="Merge">
@@ -1560,7 +1560,7 @@
   </object>
   <object Name="Woven Tunic" Load="Merge">
     <part Name="Render" DisplayName="tunique tissée"/>
-    <part Name="Description" Short="Une taille de lin grossier est sanglée d’une corde en chanvre de vigne d’eau."/>
+    <part Name="Description" Short="Une corde en chanvre de vigne d’eau sangle à la taille un lin grossier."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Cloth Robe" Load="Merge">
@@ -1600,7 +1600,7 @@
   </object>
   <object Name="Leather Armor" Load="Merge">
     <part Name="Render" DisplayName="armure en cuir"/>
-    <part Name="Description" Short="Du cuir de chèvre bouilli fut taillé en cuirasse et garni de sangles et de boucles de fer. Il sent la cire d’abeille."/>
+    <part Name="Description" Short="Le cuir de chèvre bouilli, taillé en cuirasse, se ferme par des sangles et des boucles de fer. Il sent la cire d’abeille."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Vine-Weave Tunic" Load="Merge">
@@ -2357,12 +2357,12 @@
   </object>
   <object Name="Leather Moccasins" Load="Merge">
     <part Name="Render" DisplayName="mocassins en cuir"/>
-    <part Name="Description" Short="Les empeignes en cuir de sanglier sont éraflées de petites fissures où étincelle du quartz râpé par le vent."/>
+    <part Name="Description" Short="Des empeignes en cuir de sanglier, éraflées de petites fissures où étincelle un quartz râpé par le vent."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Sandals" Load="Merge">
     <part Name="Render" DisplayName="sandales"/>
-    <part Name="Description" Short="Les semelles d’une paire de souliers à lanières sont craquelées selon les motifs sinusoïdaux de la marche sur gravier."/>
+    <part Name="Description" Short="La marche sur le gravier a craquelé de sinusoïdes les semelles d’une paire de souliers à lanières."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Croccasins" Load="Merge">
@@ -3119,14 +3119,14 @@
     <part Name="Food" Message="La viande est dure."/>
   </object>
   <object Name="Arthropod Corpse" Load="Merge">
-    <part Name="Description" Short="Son torse est sens dessus dessous et fait germer un bouquet de pattes chiffonnées."/>
+    <part Name="Description" Short="Son torse est sens dessus dessous, et il en jaillit un bouquet de pattes chiffonnées."/>
     <part Name="Food" Message="L’exosquelette croque sous la dent, puis laisse place à une chair tendre qui fond sur votre langue."/>
   </object>
   <object Name="Crab Corpse" Load="Merge">
-    <part Name="Description" Short="Son torse à carapace est sens dessus dessous et fait germer un bouquet de pattes chiffonnées."/>
+    <part Name="Description" Short="Son torse à carapace est sens dessus dessous, et il en jaillit un bouquet de pattes chiffonnées."/>
   </object>
   <object Name="Winged Arthropod Corpse" Load="Merge">
-    <part Name="Description" Short="Son torse est sens dessus dessous et fait germer un bouquet de pattes chiffonnées. Le tout est enveloppé d’un linceul d’ailes vaporeuses."/>
+    <part Name="Description" Short="Son torse est sens dessus dessous, et il en jaillit un bouquet de pattes chiffonnées. Un linceul d’ailes vaporeuses enveloppe le tout."/>
   </object>
   <object Name="Scaled Reptile Corpse" Load="Merge">
     <part Name="Description" Short="Des écailles brisées gisent en tessellation plate."/>
@@ -3165,7 +3165,7 @@
   </object>
   <object Name="Human Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre humain"/>
-    <part Name="Description" Short="Les forces du carnage ont réagencé les parties du corps. Vous méditez sur ce que réagencer veut dire, qui n’est pas la même chose dans chacun de ses contextes : des pièces sur un plateau de jeu, des courtisans en faveur dans la salle d’un roi, et des parties sur un corps."/>
+    <part Name="Description" Short="Les forces du carnage ont réagencé les parties du corps. Vous méditez sur le réagencement, qui change de sens d’un contexte à l’autre : pièces sur un plateau de jeu, courtisans en faveur dans la grand-salle d’un roi, parties sur un corps."/>
     <part Name="Food" Message="Un répugnant repas de tendons."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -3178,7 +3178,7 @@
   <object Name="Mangled Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavre mutilé"/>
     <part Name="Food" Message="C’est putride."/>
-    <part Name="Description" Short="Les forces du carnage ont réagencé les parties du corps. Vous méditez sur ce que réagencer veut dire, qui n’est pas la même chose dans chacun de ses contextes : des pièces sur un plateau de jeu, des courtisans en faveur dans la salle d’un roi, et des parties sur un corps."/>
+    <part Name="Description" Short="Les forces du carnage ont réagencé les parties du corps. Vous méditez sur le réagencement, qui change de sens d’un contexte à l’autre : pièces sur un plateau de jeu, courtisans en faveur dans la grand-salle d’un roi, parties sur un corps."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ancient Corpse" Load="Merge">
@@ -3952,7 +3952,7 @@
   </object>
   <object Name="Torch" Load="Merge">
     <part Name="Render" DisplayName="torche"/>
-    <part Name="Description" Short="Une longueur de tige de saumure est enveloppée d’un linge gorgé d’huile."/>
+    <part Name="Description" Short="Un tronçon de tige de saumure, enveloppé d’un linge gorgé d’huile."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Glowsphere" Load="Merge">
@@ -4462,7 +4462,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PlasticTree" Load="Merge">
-    <part Name="Description" Short="Des frondes s’étalent en une imitation cireuse de la vie. De près, il paraît dur et gras, mais à mesure que vous reculez, ses bords se consument en douceur et il remplit la fonction d’arbre."/>
+    <part Name="Description" Short="Des frondes s’étalent, imitation cireuse de la vie. De près, la chose paraît dure et grasse, mais à mesure que vous reculez, ses contours se consument jusqu’à s’adoucir, et elle remplit la fonction d’arbre."/>
     <part Name="Render" DisplayName="arbre en plastique"/>
     <xtagGrammar gender="m"/>
   </object>
@@ -4478,12 +4478,12 @@
   </object>
   <object Name="Waterskin" Load="Merge">
     <part Name="Render" DisplayName="outre"/>
-    <part Name="Description" Short="Une vessie de chèvre est nouée à la base et suspendue à une lanière d’intestin."/>
+    <part Name="Description" Short="Une vessie de chèvre, nouée à la base, pend à une lanière d’intestin."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Oilskin" Load="Merge">
     <part Name="Render" DisplayName="outre à huile"/>
-    <part Name="Description" Short="Une vessie de chèvre est nouée à la base et suspendue à une lanière d’intestin."/>
+    <part Name="Description" Short="Une vessie de chèvre, nouée à la base, pend à une lanière d’intestin."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Camel Bladder" Load="Merge">
@@ -4494,7 +4494,7 @@
   </object>
   <object Name="Canteen" Load="Merge">
     <part Name="Render" DisplayName="bidon"/>
-    <part Name="Description" Short="Une cruche d’aluminium a été gainée d’un drap vert olive, pour garder l’eau."/>
+    <part Name="Description" Short="Une cruche d’aluminium, gainée de toile vert olive pour la garde de l’eau."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Phial" Load="Merge">
@@ -4652,7 +4652,7 @@
   </object>
   <object Name="Garbage" Load="Merge">
     <part Name="Render" DisplayName="déchets"/>
-    <part Name="Description" Short="Des morceaux du vieux monde endolori ont été rabotés de leur point du temps et broyés aux abords du présent. Il reste quelques bribes à reconnaître : lentille de verre, empattement d’encre, cosse rongée d’acide et ruban de fil."/>
+    <part Name="Description" Short="Des morceaux du vieux monde endolori, rabotés hors de leur point du temps, sont venus se broyer aux abords du présent. Quelques bribes se laissent encore reconnaître : lentille de verre, empattement d’encre, écrou rongé d’acide et ruban de fil métallique."/>
     <xtagGrammar adjunctNoun="pile" massNoun="true" gender="m"/>
   </object>
   <object Name="Wax Nodule" Load="Merge">
@@ -4668,7 +4668,7 @@
   </object>
   <object Name="Flowers" Load="Merge">
     <part Name="Render" DisplayName="fleurs"/>
-    <part Name="Description" Short="Ce sont des arches de secrets de nectar, à l’ombre de leurs pétales."/>
+    <part Name="Description" Short="Ce sont des arches de secrets nectaréens, à l’ombre de leurs pétales."/>
     <part Name="Food" Message="C’est salé, mais pas particulièrement satisfaisant."/>
     <xtagGrammar adjunctNoun="bouquet" massNoun="true" gender="f"/>
   </object>
@@ -4725,7 +4725,7 @@
   </object>
   <object Name="Clue_BloodyWatervine" Load="Merge">
     <part Name="Render" DisplayName="carré de vigne d’eau"/>
-    <part Name="Description" Short="Il y a du sang séché dans les sillons salés de ce carré de vigne d’eau."/>
+    <part Name="Description" Short="Du sang a séché dans les sillons salés de ce carré de vigne d’eau."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_SplinteredWeaponHaft" Load="Merge">
@@ -4797,7 +4797,7 @@
   </object>
   <object Name="Clue_WornBracer" Load="Merge">
     <part Name="Render" DisplayName="brassard en cuir usé"/>
-    <part Name="Description" Short="Ce brassard en cuir est strié de traînées de sel corporel séché, marques d’un usage intensif."/>
+    <part Name="Description" Short="Des traînées de sel corporel séché, marques d’un usage intense, strient ce brassard en cuir."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Clue_ForeignLeatherworkingTools" Load="Merge">

@@ -17,17 +17,17 @@
   </object>
   <object Name="Banana Tree" Load="Merge">
     <part Name="Render" DisplayName="bananier"/>
-    <part Name="Description" Short="Des mains chargées de fruits grimpent aux tiges de l’arbre imposteur. Quand la lumière accroche la surface du corme à nu, un scintillement de Spindle la renvoie vers le bosquet élargi."/>
+    <part Name="Description" Short="Des mains chargées de fruits grimpent aux tiges de l’arbre imposteur. Quand la lumière accroche la surface du corme à nu, des paillettes du Spindle la renvoient au bosquet élargi."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dogthorn Tree" Load="Merge">
     <part Name="Render" DisplayName="épine-de-chien"/>
-    <part Name="Description" Short="Un nid de racines emmêlées se répand à travers la terre. L’écorce est éclatée en épines pointues. Les feuilles sont grasses et puantes."/>
+    <part Name="Description" Short="Un nid de racines emmêlées se répand à travers la terre. L’écorce éclate en épines pointues. Les feuilles sont grasses et puantes."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Leafless Dogthorn Tree" Load="Merge">
     <part Name="Render" DisplayName="épine-de-chien"/>
-    <part Name="Description" Short="Un nid de racines emmêlées se répand à travers la terre. L’écorce est éclatée en épines pointues."/>
+    <part Name="Description" Short="Un nid de racines emmêlées se répand à travers la terre. L’écorce éclate en épines pointues."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Fracti" Load="Merge">
@@ -40,17 +40,17 @@
   </object>
   <object Name="Starapple Tree" Load="Merge">
     <part Name="Render" DisplayName="arbre à pomme-étoile"/>
-    <part Name="Description" Short="Des pommes-étoiles pendent à des branches couleur de cendre, grains d’une lumière rouge et pulpeuse dans un tableau décoloré."/>
+    <part Name="Description" Short="À des branches couleur de cendre pendent des pommes-étoiles, grains d’une lumière rouge et pulpeuse dans un tableau décoloré."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Starapple Tree Ripe" Load="Merge">
     <part Name="Render" DisplayName="arbre à pomme-étoile"/>
-    <part Name="Description" Short="Des pommes-étoiles pendent à des branches couleur de cendre, grains d’une lumière rouge et pulpeuse dans un tableau décoloré."/>
+    <part Name="Description" Short="À des branches couleur de cendre pendent des pommes-étoiles, grains d’une lumière rouge et pulpeuse dans un tableau décoloré."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Witchwood Tree" Load="Merge">
     <part Name="Render" DisplayName="arbre à bois de sorcière"/>
-    <part Name="Description" Short="Des frondes dorées se déroulent quand le vent du désert s’humidifie. Des morceaux d’écorce, assemblés en minuscules anneaux entrecroisés, ont été arrachés à coups de dents par des brouteurs de bois."/>
+    <part Name="Description" Short="Des frondes dorées se déroulent quand le vent du désert se fait humide. L’écorce, assemblée en minuscules anneaux entrecroisés, a perdu des morceaux sous la dent des brouteurs de bois."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Dreadroot" Load="Merge">
@@ -66,24 +66,24 @@
   </object>
   <object Name="Dicalyptus Tree" Load="Merge">
     <part Name="Render" DisplayName="dicalyptus"/>
-    <part Name="Description" Short="Une écorce rongée par les insectes, du tour d’une hutte, s’élance dans le ciel éthéré et s’évase en une couronne de feuillage."/>
+    <part Name="Description" Short="Gros comme une hutte, le fût à l’écorce rongée par les insectes s’élance dans le ciel éthéré et s’évase en une couronne de feuillage."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Lahbloom" Load="Merge">
     <part Name="Render" DisplayName="fleur de lah"/>
-    <part Name="Description" Short="Des insectes tournent et bourdonnent autour d’un quatuor de pétales brun doré qui retombent sur leur tige grassouillette. Quand quelque chose la touche, la fleurette se dresse et fouette, dans une rage pleine de rêves."/>
+    <part Name="Description" Short="Des insectes tournent et bourdonnent autour d’un quatuor de pétales brun doré qui retombent sur leur tige grassouillette. Au moindre contact, la fleurette se dresse d’un coup de fouet, dans une rage pleine de rêves."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Yuckwheat" Load="Merge">
     <part Name="Render" DisplayName="yuckwheat"/>
-    <part Name="Description" Short="Des pétales corail poussent au sommet d’une tige fragile. Un sabot de métal ou d’os a écrasé sa fratrie et en a répandu les fibres acides sur le sol."/>
+    <part Name="Description" Short="Des pétales corail poussent au sommet d’une tige grêle. Ses sœurs, un sabot de métal ou d’os les a écrasées et a répandu leurs fibres acides sur le sol."/>
     <stag Name="Fiber" Value="corde"/>
     <stag Name="FiberMaterial" Value="chaume"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Watervine" Load="Merge">
     <part Name="Render" DisplayName="vigne d’eau"/>
-    <part Name="Description" Short="Le sel s’amasse dans ses sillons. Elle est nouée de gaufrettes gonflées d’humidité en guise de feuilles."/>
+    <part Name="Description" Short="Le sel s’amasse dans ses sillons. En guise de feuilles, elle noue des galettes gonflées d’humidité."/>
     <stag Name="Plank" Value="chaume"/>
     <stag Name="Fiber" Value="corde"/>
     <stag Name="FiberMaterial" Value="liane"/>
@@ -91,7 +91,7 @@
   </object>
   <object Name="Gnawed Watervine" Load="Merge">
     <part Name="Render" DisplayName="vigne d’eau rongée"/>
-    <part Name="Description" Short="Le sel s’amasse dans ses sillons. Elle est nouée de gaufrettes gonflées d’humidité en guise de feuilles, et elle semble à moitié mangée."/>
+    <part Name="Description" Short="Le sel s’amasse dans ses sillons. En guise de feuilles, elle noue des galettes gonflées d’humidité, et elle semble à moitié mangée."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Brinestalk" Load="Merge">
@@ -114,12 +114,12 @@
   </object>
   <object Name="Ziv Bough_blue" Load="Merge">
     <part Name="Render" DisplayName="rameau de ziv"/>
-    <part Name="Description" Short="La colonne du tronc se vrille sur le chemin radial de la lumière et fleurit en une couronne de lauriers de la victoire."/>
+    <part Name="Description" Short="La colonne du tronc suit en vrille le chemin radial de la lumière et fleurit, couronnée des lauriers de la victoire."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Ziv Bough" Load="Merge">
     <part Name="Render" DisplayName="rameau de ziv"/>
-    <part Name="Description" Short="La colonne du tronc se vrille sur le chemin radial de la lumière et fleurit en une couronne de lauriers de la victoire."/>
+    <part Name="Description" Short="La colonne du tronc suit en vrille le chemin radial de la lumière et fleurit, couronnée des lauriers de la victoire."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Palm" Load="Merge">
@@ -230,7 +230,7 @@
   </object>
   <object Name="Coral Polyp" Load="Merge">
     <part Name="Render" DisplayName="polype de corail"/>
-    <part Name="Description" Short="Des palpes ondulent en couronne sur une colonne-vase squelettique. La face aborale est attelée à d’autres polypes et forme une arcologie fossilisée."/>
+    <part Name="Description" Short="Des palpes ondulent en couronne sur une colonne-vase squelettique. La face aborale, attelée à d’autres polypes, forme avec eux une arcologie fossilisée."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Coral and Palladium Strut" Load="Merge">
@@ -248,7 +248,7 @@
   </object>
   <object Name="Palladium Strut" Load="Merge">
     <part Name="Render" DisplayName="entretoise de palladium"/>
-    <part Name="Description" Short="Une gaine tassée à froid se piquette sur des cylindres joints à angle droit. L’éclat du métal plus tendre perce au travers : du palladium blanc argenté, qui assurait jadis l’hydroconduction et l’électroconduction dans un vaste treillis arcologique."/>
+    <part Name="Description" Short="Une gaine tassée à froid mouchette des cylindres joints à angle droit. L’éclat du métal plus tendre perce au travers : du palladium blanc argenté, qui assurait jadis l’hydroconduction et l’électroconduction dans un vaste treillis arcologique."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Sponge" Load="Merge">
@@ -258,7 +258,7 @@
   </object>
   <object Name="Tunnel Sponge" Load="Merge">
     <part Name="Render" DisplayName="éponge de tunnel"/>
-    <part Name="Description" Short="Des squelettes poreux de spongine font saillir en angles, comme de la pierre, les buttes inversées des tunnels."/>
+    <part Name="Description" Short="Des squelettes poreux de spongine, pareils à de la pierre, font saillir en angles les buttes inversées des tunnels."/>
     <stag Name="Plank" Value="tunnel"/>
     <stag Name="Fiber" Value="anneau"/>
     <stag Name="FiberMaterial" Value="éponge"/>
@@ -475,12 +475,12 @@
   </object>
   <object Name="StairsUp" Load="Merge">
     <part Name="Render" DisplayName="escaliers montants"/>
-    <part Name="Description" Short="De la poussière fleurit sur l’escalier qui monte."/>
+    <part Name="Description" Short="La poussière fleurit sur l’escalier qui monte."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="StairsDown" Load="Merge">
     <part Name="Render" DisplayName="escaliers descendants"/>
-    <part Name="Description" Short="La lumière décline le long de l’escalier qui descend."/>
+    <part Name="Description" Short="La lumière se retire de l’escalier qui descend."/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>
   <object Name="SlimyShaft" Load="Merge">
@@ -515,7 +515,7 @@
   <object Name="ReefOpenShaft" Load="Merge">
     <part Name="Render" DisplayName="fosse de corail"/>
     <part Name="StairsDown" PullMessage=""/>
-    <part Name="Description" Short="L’obscurité monte à flots le long des bords, semés de polypes, d’une fosse béante."/>
+    <part Name="Description" Short="D’une fosse béante, l’obscurité monte à flots le long des bords semés de polypes."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="PondDown" Load="Merge">

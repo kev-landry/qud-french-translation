@@ -228,7 +228,7 @@
   </object>
   <object Name="Vinewafer" Load="Merge">
     <part Name="Render" DisplayName="galette de vigne"/>
-    <part Name="Description" Short="Un petit bouchon de liège gorgé d’humidité. Des semaines de chaleur durant, une fronde étalée l’a abreuvé avec une patience inhumaine, n’arrachant qu’un grain de pluie à un vent long de cent milles."/>
+    <part Name="Description" Short="Un petit bout de liège gonflé d’humidité. Drapée dans une patience inhumaine, une fronde étalée l’a abreuvé des semaines de chaleur durant, tétant un seul grain de pluie à un vent long de cent milles."/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Dreadroot Tuber" Load="Merge">
@@ -388,7 +388,7 @@
   </object>
   <object Name="Vinewafer Sheaf" Load="Merge">
     <part Name="Render" DisplayName="{{g|gerbe de galettes de vigne}}"/>
-    <part Name="Description" Short="Des galettes en bottes, moissonnées sur la vigne d’eau suceuse d’humidité et liées de ficelle."/>
+    <part Name="Description" Short="Des galettes en gerbe, moissonnées sur la vigne d’eau suceuse d’humidité et liées de ficelle."/>
     <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Pickled Mushrooms" Load="Merge">
@@ -448,7 +448,7 @@
   </object>
   <object Name="Dried Lah Petals" Load="Merge">
     <part Name="Render" DisplayName="{{lah|pétales de lah séchés}}"/>
-    <part Name="Description" Short="Séchés, ces épais pétales jaune-brun ressemblent plus à de la viande séchée que la plupart des autres fleurs."/>
+    <part Name="Description" Short="Une fois secs, ces épais pétales jaune-brun rappellent davantage la viande séchée que la plupart des autres fleurs."/>
     <xtagGrammar massNoun="true" gender="m"/>
   </object>
   <object Name="Dried Vanta Petals" Load="Merge">

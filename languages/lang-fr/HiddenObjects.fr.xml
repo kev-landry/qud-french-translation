@@ -33,7 +33,7 @@
   </object>
   <object Name="Eater Globe" Load="Merge">
     <part Name="Render" DisplayName="globe en suspension"/>
-    <part Name="Description" Short="En haut relief, des plis et des nœuds de formes couleur de sable couronnent la surface de saphir du modèle sphérique. La juxtaposition des échelles, la proportion de la mer à la terre et la sagesse collective qu’il fallut atteler à l’invention d’une telle chose vous donnent le vertige."/>
+    <part Name="Description" Short="En haut relief, des formes couleur de sable, tout en plis et en nœuds, couronnent la surface de saphir du modèle sphérique. La juxtaposition des échelles, la proportion de la mer à la terre et la sagesse collective qu’il fallut atteler à l’invention d’une telle chose vous donnent le vertige."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BaseSpindleSupport" Load="Merge">
@@ -685,10 +685,10 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Starship Ornate Potted Plant 2" Load="Merge">
-    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’évasent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées furent épissées à la graine amarante."/>
+    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’étalent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées portent l’épissure de la graine amarante."/>
   </object>
   <object Name="Starship Ornate Potted Plant 3" Load="Merge">
-    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’évasent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées furent épissées à la graine amarante."/>
+    <part Name="Description" Short="Des lobes de plante d’un vert furtif s’étalent hors de l’antique chaudron à incisions de chrome. Ils vivent et respirent comme leurs cousins liés au terreau, mais leurs biodonnées portent l’épissure de la graine amarante."/>
   </object>
   <object Name="Starship1 Power Core" Load="Merge">
     <part Name="Render" DisplayName="hédron de puissance"/>
