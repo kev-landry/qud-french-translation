@@ -7,7 +7,7 @@
     <stag Name="HardMaterial" Value="os"/>
   </object>
   <object Name="BaseAnimal" Load="Merge">
-    <xtagTextFragments Skin="peau" PoeticFeatures="dents luisantes,peau hispide,sabots sphériques" YounglingNoise="*hiiin*" Activity="flâner çà et là,grappiller de quoi manger,faire la sieste sous le haut soleil de sel" VillageActivity="dormir dans nos maisons,manger notre nourriture" GuestActivity="rompre le pain" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc" SacredThing="l’acte de procréation,l’ombre qui garde du soleil de sel,la sieste,l’abondance de nourriture" ArableLand="les pâturages" ValuedOre="ombre et pitance"/>
+    <xtagTextFragments Skin="peau" PoeticFeatures="dents luisantes,peau hispide,sabots sphériques" YounglingNoise="*hiiin*" Activity="flâner çà et là,grappiller de quoi manger,faire la sieste sous le soleil de sel au zénith" VillageActivity="dormir dans nos maisons,manger notre nourriture" GuestActivity="rompre le pain" NeedsItemFor="pour ma propre collection,pour assouvir ma cupidité,pour ce que cela vaut au troc" SacredThing="l’acte de procréation,l’ombre qui garde du soleil de sel,la sieste,l’abondance de nourriture" ArableLand="les pâturages" ValuedOre="ombre et pitance"/>
     <tag Name="SimpleConversation" Value="{{emote|*doux grognement*}}"/>
     <tag Name="PetResponse" Value="=subject.T= =verb:grogner= doucement."/>
   </object>
@@ -1576,27 +1576,27 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Black Jel" Load="Merge">
-    <part Name="Render" DisplayName="{{K|gel noir}}"/>
+    <part Name="Render" DisplayName="{{K|gelée noire}}"/>
     <part Name="Description" Short="Un sac graisseux de fange tournoie sur le sol en pas de spirale. Sous =pronouns.possessive:f= membrane, un banc d’anguilles brillantes comme un crachat se tortille vers la liberté."/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Oozing Pseudopod" Load="Merge">
     <part Name="Render" DisplayName="{{K|pseudopode suintant}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Blue Jel" Load="Merge">
-    <part Name="Render" DisplayName="{{C|gel bleu}}"/>
+    <part Name="Render" DisplayName="{{C|gelée bleue}}"/>
     <part Name="Description" Short="Un sac graisseux de bouillon lumineux tournoie sur le sol en pas de spirale et éclaire un chemin hélicoïdal."/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Luminous Pseudopod" Load="Merge">
     <part Name="Render" DisplayName="{{C|pseudopode lumineux}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Brown Sludge" Load="Merge">
-    <part Name="Render" DisplayName="{{w|gel brun}}"/>
+    <part Name="Render" DisplayName="{{w|gelée brune}}"/>
     <part Name="Description" Short="Un sac graisseux de fange tournoie sur le sol en pas de spirale. Sous =pronouns.possessive:f= membrane, un banc d’anguilles brillantes comme un crachat se tortille vers la liberté."/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Sludgy Pseudopod" Load="Merge">
     <part Name="Render" DisplayName="{{w|pseudopode boueux}}"/>
@@ -1686,16 +1686,16 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Green Goo" Load="Merge">
-    <part Name="Render" DisplayName="{{G|gel vert}}"/>
+    <part Name="Render" DisplayName="{{G|gelée verte}}"/>
     <part Name="Description" Short="Un sac graisseux de glu tournoie sur le sol en pas de spirale. Sous =pronouns.possessive:f= membrane, un banc d’anguilles brillantes comme un crachat se tortille vers la liberté."/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Gooey Pseudopod" Load="Merge">
     <part Name="Render" DisplayName="{{G|pseudopode collant}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Gyre Wight of Bethsaida" Load="Merge">
-    <part Name="Render" DisplayName="revenant du Gyre de Bethsaida"/>
+    <part Name="Render" DisplayName="revenant du Gyre de Bethsaïda"/>
     <part Name="Description" Short="À ses robes d’orchidée stellaire, une silhouette se reconnaît pour dévote du Gyre et bacchante du numen métamorphique. Des ongles noirs de crasse fulgurent hors de =pronouns.possessive:f= manche en un poème de gestes qui dit que la peste n’est que transmutation, que la mort est l’échelle vers la vie, et que l’existence des enfants prouve la prélature de la croissance brute. Une moiteur fraîche et lumineuse s’attache à =pronouns.objective=."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1821,6 +1821,7 @@
   </object>
   <object Name="Breather_Bite" Load="Merge">
     <part Name="Render" DisplayName="dents tricuspides"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Breather_Claw" Load="Merge">
@@ -2557,7 +2558,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="StripFly_Pincer" Load="Merge">
-    <part Name="Render" DisplayName="{{c|pinces mécaniques}}"/>
+    <part Name="Render" DisplayName="{{c|pince mécanique}}"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Trash Abbot" Load="Merge">
@@ -2699,7 +2700,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="EnigmaSnail_Bite" Load="Merge">
-    <part Name="Render" DisplayName="{{B|déconcert}}"/>
+    <part Name="Render" DisplayName="{{B|perplexcis}}"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Enigma Snail Corpse" Load="Merge">
@@ -2835,9 +2836,9 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Red Jell" Load="Merge">
-    <part Name="Render" DisplayName="{{R|gel rouge}}"/>
+    <part Name="Render" DisplayName="{{R|gelée rouge}}"/>
     <part Name="Description" Short="Derrière la membrane de verre, à l’intérieur d’un globe microcosmique, la chaleur donne naissance à des lobes de roche fondue qui coulent vers leur propre disparition pyroclastique."/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Reef Hermit" Load="Merge">
     <part Name="Render" DisplayName="ermite du récif"/>
@@ -3144,9 +3145,9 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Zero Jell" Load="Merge">
-    <part Name="Render" DisplayName="{{y|gel zéro}}"/>
+    <part Name="Render" DisplayName="{{y|gelée zéro}}"/>
     <part Name="Description" Short="Des particules éclatent sur un placenta vitreux qui sépare le monde désordonné d’un grand dôme intérieur au désordre plus vaste encore. =pronouns.Subjective= se déplace en un fox-trot quantifié, frémit à travers la frontière de l’espace-temps local et ne se pose quelque part que lorsque l’intrication l’exige."/>
-    <xtagGrammar gender="m"/>
+    <xtagGrammar gender="f"/>
   </object>
   <object Name="Entropic Pseudopod" Load="Merge">
     <part Name="Render" DisplayName="{{Y|pseudopode entropique}}"/>

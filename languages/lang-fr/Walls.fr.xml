@@ -648,7 +648,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BaseNephilimWall_Bethsaida" Load="Merge">
-    <part Name="Render" DisplayName="couche de résine extrudée par Bethsaida"/>
+    <part Name="Render" DisplayName="couche de résine extrudée par Bethsaïda"/>
     <part Name="Description" Short="Des banderoles montagneuses de gomme-laque huileuse sont moulées aux contours du sol et tracent un chemin d’orchidée stellaire. Toute la section est glacée de nerfs fourchus."/>
     <xtagGrammar gender="f"/>
   </object>

@@ -88,6 +88,7 @@
   <object Name="TerrainExtrasolarFungi" Load="Merge">
     <part Name="Render" DisplayName="champignons extrasolaires"/>
     <part Name="Description" Short="De gigantesques sporophores, aux teintes riches et étrangères à la terre, collent à des fourches d’éponge et rotent des spores. Elles voltigent en courbe vers l’électrostatique de l’amarre du Spindle et retombent en pluie de paillettes."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="TerrainSolarRibbon" Load="Merge">
@@ -536,6 +537,7 @@
   <object Name="Mover Wall" Load="Merge">
     <part Name="Render" DisplayName="écailles de bronze stellaire"/>
     <part Name="Description" Short="Du bronze d’étoile ardente, posé par cybernétique sur une couche de mésoderme vivant, prend la forme d’un pavage plaisant qui remplit l’espace."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mover Chair" Load="Merge">
@@ -582,6 +584,7 @@
   <object Name="HangarWall" Load="Merge">
     <part Name="Render" DisplayName="plaques de hangar en cristacier"/>
     <part Name="Description" Short="De larges panneaux de métal, teints aux étoiles, enferment le hangar des vaisseaux stellaires et servent de palimpsestes à dix centaines d’alphabets."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar iArticle="" gender="f"/>
   </object>
   <object Name="Eel Grass" Load="Merge">
@@ -659,6 +662,7 @@
   <object Name="Starship1 ExitHatch" Load="Merge">
     <part Name="Render" DisplayName="trappe de sortie"/>
     <part Name="Description" Short="Un panneau hexagonal rétractable est monté sur des rails huilés."/>
+    <tag Name="Gender" Value="neuter"/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Starship1 Pilot Seat" Load="Merge">
@@ -715,15 +719,17 @@
     <part Name="Render" DisplayName="rubans de communication"/>
     <part Name="Description" Short="Une triade de fils torsadés pend d’un pivot, chacun coiffé d’un haut-parleur à six voies. Un grésillement, à différentes octaves, se déverse dans le paysage sonore."/>
     <part Name="ChargeSink" NameForStatus="Projection vocale"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Star Carousel Wall" Load="Merge">
-    <part Name="Render" DisplayName="branchies de crysfoil"/>
+    <part Name="Render" DisplayName="branchies de cristafeuille"/>
     <part Name="Description" Short="Un tissu papyracé de cristacier ondule en vagues douces et aère l’intérieur du carrousel. L’enclos donne l’impression d’être au-dedans d’un poisson-île."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar massNoun="true" gender="f"/>
   </object>
   <object Name="Star Carousel Infested Wall" Load="Merge">
-    <part Name="Render" DisplayName="branchies de crysfoil infestées"/>
+    <part Name="Render" DisplayName="branchies de cristafeuille infestées"/>
     <part Name="Description" Short="Des ventouses, jaillies de la roue de Qv comme des mains moites, s’agrippent aux branchies de papier du carrousel, et une eau épaisse et visqueuse s’amasse dessous. Sous le fardeau parasite, les murs halètent et sifflent."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -754,6 +760,7 @@
   <object Name="Star Carousel ExitHatch" Load="Merge">
     <part Name="Render" DisplayName="trappe de sortie"/>
     <part Name="Description" Short="Un cercle parfait de lit de mousse s’écarte en une onde sinusoïdale et donne accès, dedans/dehors, à des ténèbres opposées."/>
+    <tag Name="Gender" Value="neuter"/>
     <xtagGrammar gender="f" massNoun="false"/>
   </object>
   <object Name="Star Carousel Pilot Seat" Load="Merge">
@@ -902,7 +909,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Resheph Hologram" Load="Merge">
-    <part Name="Render" DisplayName="hologramme de Resheph, le Haut"/>
+    <part Name="Render" DisplayName="hologramme de Resheph, le Très-Haut"/>
     <part Name="Description" Short="Un drapé coule de son épaule avec une inéluctabilité mythoprosaïque, et la dyade digitale évoque à la fois une paix curative sur la terre et l’accord avec la voûte du ciel."/>
     <xtagGrammar gender="m"/>
   </object>
@@ -1065,7 +1072,7 @@
   </object>
   <object Name="Chiliad Slynth Joppa" Load="Merge">
     <part Name="Render" DisplayName="irrigateur slynth"/>
-    <part Name="Description" Short="=pronouns.Possessive:f= feuille de bordure retombe comme un chapeau battu et protège du soleil de sel, au zénith, =pronouns.possessive:pl= yeux luisants. =pronouns.Subjective= =verb:manier:afterpronoun= une serpe à vigne avec un soin exercé autour de =pronouns.possessive:pl= racines tendres et fauchables."/>
+    <part Name="Description" Short="=pronouns.Possessive:f= feuille de bordure retombe comme un chapeau battu et protège du soleil de sel au zénith =pronouns.possessive:pl= yeux luisants. =pronouns.Subjective= =verb:manier:afterpronoun= une serpe à vigne avec un soin exercé autour de =pronouns.possessive:pl= racines tendres et fauchables."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Chiliad Slynth Grit Gate" Load="Merge">

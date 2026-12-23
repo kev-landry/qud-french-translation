@@ -104,7 +104,7 @@
     "Swimming": "Natation",
     "Poison Tolerance": "Tolérance au poison",
     "Weathered": "Aguerri",
-    "Juicer": "Extracteur",
+    "Juicer": "Dopage",
     "Calloused": "Endurci",
     "Longstrider": "Grandes foulées",
     "Physic": "Médecine",
@@ -481,7 +481,9 @@
     "drams": "drams",
     "Barathrumite": "Barathrumite",
     "Barathrumites": "Barathrumites",
-    "mopango": "mopango"
+    "mopango": "mopango",
+    "settlement": "communauté",
+    "settlements": "communautés"
   },
   "terminology_variants": {
     "snapjaw": ["claquemâchoire", "claquemâchoires"],
@@ -574,7 +576,9 @@
     "drams": ["dram", "drams"],
     "Barathrumite": ["Barathrumite", "Barathrumites"],
     "Barathrumites": ["Barathrumite", "Barathrumites"],
-    "mopango": ["mopango"]
+    "mopango": ["mopango"],
+    "settlement": ["communauté", "communautés"],
+    "settlements": ["communauté", "communautés"]
   },
   "terminology_notes": {
     "snapjaw": "Peuple ; accorder seulement le nombre.",
@@ -628,9 +632,32 @@
     "Godhed": "Ce n’est pas Godhead, « la Divinité ».",
     "dram": "Unité d’eau ; jamais « drame » ni « drôme ».",
     "Barathrumite": "Majuscule pour le nom, minuscule pour l’adjectif.",
-    "mopango": "Peuple ; minuscule, invariable."
+    "mopango": "Peuple ; minuscule, invariable.",
+    "settlement": "Tout lieu habité que l’anglais appelle settlement ; « village » reste pour village. Exception voulue par Kevin : la « colonie » des mopango de la Tombe."
   },
   "terminology_ignores": {
+    "settlement": [
+      {
+        "source_contains": "Isn't this settlement a bit cramped?",
+        "reason": "Exception voulue par Kevin : la colonie des mopango de la Tombe."
+      },
+      {
+        "source_contains": "This settlement is... cozy.",
+        "reason": "Exception voulue par Kevin : la colonie des mopango de la Tombe."
+      },
+      {
+        "source_contains": "a settlement occupied by the watchers of the tomb",
+        "reason": "Exception voulue par Kevin : la colonie des mopango de la Tombe."
+      },
+      {
+        "source_contains": "the mopango settlement is nestled",
+        "reason": "Exception voulue par Kevin : la colonie des mopango de la Tombe."
+      },
+      {
+        "source_contains": "Visit the Mopango Settlement in the Tomb of the Eaters",
+        "reason": "Exception voulue par Kevin : la colonie des mopango de la Tombe."
+      }
+    ],
     "Live and drink": [
       {
         "context_contains": "Strings.Conversations",

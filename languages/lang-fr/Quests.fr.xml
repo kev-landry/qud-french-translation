@@ -101,7 +101,7 @@
       <text>Traversez le Grand Désert de Sel pour visiter le bazar des marchands et la cathédrale mécanimiste, où un prosélyte vous a demandé de faire offrande d’une babiole.</text>
     </step>
   </quest>
-  <quest ID="The Earl of Omonporch" Name="Le Comte d’Omonporch" Accomplishment="Vous avez réglé le cas d’Asphodel et pris le contrôle des terres au pied du Spindle." Hagiograph="Au mois =month|de= de l’an =year=, =name= nomma Asphodel le Magnifique comte d’Omonporch et Protecteur du Spindle Gjaus." Gospel="En =year=, =name= nomma Asphodel, administrateur corrompu, comte et ministre d’Omonporch. Là, iel imposa la pratique =spice:elements.entity@elements[random].practices.!random|de= au nom =player.t's|de=.">
+  <quest ID="The Earl of Omonporch" Name="Le Comte d’Omonporch" Accomplishment="Vous avez réglé le cas d’Asphodel et pris le contrôle des terres au pied du Spindle." Hagiograph="Au mois =month|de= de l’an =year=, =name= nomma Asphodel le Magnifique Comte d’Omonporch et Protecteur du Spindle Gjaus." Gospel="En =year=, =name= nomma Asphodel, administrateur corrompu, comte et ministre d’Omonporch. Là, iel imposa la pratique =spice:elements.entity@elements[random].practices.!random|de= au nom =player.t's|de=.">
     <step ID="Travel to Omonporch" Name="Se rendre à Omonporch">
       <text>Rendez-vous au nord, au Spindle d’Omonporch.</text>
     </step>

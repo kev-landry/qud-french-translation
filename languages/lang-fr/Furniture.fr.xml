@@ -214,22 +214,22 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Death Gate W" Load="Merge">
-    <part Name="Render" DisplayName="porte de la mort"/>
+    <part Name="Render" DisplayName="Porte de la Mort"/>
     <part Name="Description" Short="Les patines ont changé les cyclopéennes portes de bronze en grands plateaux d’écume de mer et de corail. La mort lyrique est dépeinte en haut relief sur les panneaux : des câbles enchaînés soulèvent des pyramides inversées à travers un village calcifié, un feu gazeux et des voûtes de saumure. Des harpistes squelettes traînent le pas sur la frise, et des chèvres mâchonnent des os de cuivre sur les corniches."/>
     <xtagGrammar iArticle="la" gender="f"/>
   </object>
   <object Name="Death Gate E" Load="Merge">
-    <part Name="Render" DisplayName="porte de la mort"/>
+    <part Name="Render" DisplayName="Porte de la Mort"/>
     <part Name="Description" Short="Les patines ont changé les cyclopéennes portes de bronze en grands plateaux d’écume de mer et de corail. La mort lyrique est dépeinte en haut relief sur les panneaux : des câbles enchaînés soulèvent des pyramides inversées à travers un village calcifié, un feu gazeux et des voûtes de saumure. Des harpistes squelettes traînent le pas sur la frise, et des chèvres mâchonnent des os de cuivre sur les corniches."/>
     <xtagGrammar iArticle="la" gender="f"/>
   </object>
   <object Name="Life Gate W" Load="Merge">
-    <part Name="Render" DisplayName="porte de la vie"/>
+    <part Name="Render" DisplayName="Porte de la Vie"/>
     <part Name="Description" Short="Les patines ont changé les cyclopéennes portes de bronze en grands plateaux d’écume de mer et de corail. Le théâtre de la vie est dépeint en haut relief sur les panneaux : des palmes soulèvent des pyramides dans le ciel zébré d’étoiles, et l’eau se déverse par-dessus la lèvre d’une œnochoé. Des amants s’accouplent sur la frise, et des chèvres ruminent du cuivre sur les corniches."/>
     <xtagGrammar iArticle="la" gender="f"/>
   </object>
   <object Name="Life Gate E" Load="Merge">
-    <part Name="Render" DisplayName="porte de la vie"/>
+    <part Name="Render" DisplayName="Porte de la Vie"/>
     <part Name="Description" Short="Les patines ont changé les cyclopéennes portes de bronze en grands plateaux d’écume de mer et de corail. Le théâtre de la vie est dépeint en haut relief sur les panneaux : des palmes soulèvent des pyramides dans le ciel zébré d’étoiles, et l’eau se déverse par-dessus la lèvre d’une œnochoé. Des amants s’accouplent sur la frise, et des chèvres ruminent du cuivre sur les corniches."/>
     <xtagGrammar iArticle="la" gender="f"/>
   </object>
@@ -1599,7 +1599,7 @@
   </object>
   <object Name="statue of scholar" Load="Merge">
     <part Name="Render" DisplayName="statue de Resheph"/>
-    <part Name="Description" Short="Resheph, qu’on appelle « le Haut », lève un doigt énigmatique pour guérir les plaies des malades."/>
+    <part Name="Description" Short="Resheph, qu’on appelle « le Très-Haut », lève un doigt énigmatique pour guérir les plaies des malades."/>
     <tag Name="WorshippedAs" Value="Resheph"/>
     <xtagGrammar gender="f"/>
   </object>

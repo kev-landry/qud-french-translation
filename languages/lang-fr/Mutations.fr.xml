@@ -113,7 +113,7 @@
         <p>Accumulation de base : <stat Name="BaseChargePerTurn"/> de charge par tour</p>
         <p>Peut décharger toute la charge accumulée : 1d4 dégâts par tranche de <stat Name="DischargeChunk"/> de charge</p>
         <p>La décharge peut se propager en arc aux cibles adjacentes, avec des dégâts réduits, à raison d’une cible au plus par tranche de <stat Name="DischargeChunk"/> de charge</p>
-        <p>Une impulsion électromagnétique provoque une décharge involontaire (jet de Volonté, difficulté 18)</p>
+        <p>Une IEM provoque une décharge involontaire (jet de Volonté, difficulté 18)</p>
         <switch Name="CanDrinkTransient">
           <case Value="true">
             <p>Vous pouvez boire la charge des sources d’énergie électrique.</p>
@@ -147,12 +147,12 @@
         <p>Les attaques de corps à corps échauffent les adversaires de <stat Name="HeatOnHit" Unit="degré"/></p>
       </leveltext>
     </mutation>
-    <mutation Name="Freezing Ray" DisplayName="Rayon de gel" BearerDescription="ceux dont les mains sont gelées">
+    <mutation Name="Freezing Ray" DisplayName="Rayon de givre" BearerDescription="ceux dont les mains sont gelées">
       <description>
-        <p>Vous émettez un rayon de gel<switch Name="BodyPartName"><case Value=""/><default> depuis une partie de votre corps (<stat Name="BodyPartName"/>)</default></switch>.</p>
+        <p>Vous émettez un rayon de givre<switch Name="BodyPartName"><case Value=""/><default> depuis une partie de votre corps (<stat Name="BodyPartName"/>)</default></switch>.</p>
       </description>
       <leveltext>
-        <p>Émet un rayon de gel de <stat Name="Range"/> cases dans la direction de votre choix.</p>
+        <p>Émet un rayon de givre de <stat Name="Range"/> cases dans la direction de votre choix.</p>
         <statline Name="Damage" DisplayName="Dégâts"/>
         <statline Name="Cooldown" DisplayName="Temps de recharge"/>
         <p>Les attaques de corps à corps refroidissent les adversaires de <stat Name="CoolOnHit" Unit="degré"/></p>

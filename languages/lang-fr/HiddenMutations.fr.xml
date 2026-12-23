@@ -237,12 +237,12 @@
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                 </description>
     </mutation>
-    <mutation Name="Freezing Ultraray" DisplayName="Ultrarayon de gel" BearerDescription="ceux dont les mains sont gelées">
+    <mutation Name="Freezing Ultraray" DisplayName="Ultrarayon de givre" BearerDescription="ceux dont les mains sont gelées">
       <description>
                     <p>Vous émettez des jets de givre par la bouche.</p>
                 </description>
       <leveltext>
-                    <p>Émet un rayon de gel de <stat Name="Range"/> cases dans la direction de votre choix.</p>
+                    <p>Émet un rayon de givre de <stat Name="Range"/> cases dans la direction de votre choix.</p>
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                     <statline Name="Damage" DisplayName="Dégâts"/>
                     <p>Ne peut porter d’accessoire de visage</p>

@@ -39,7 +39,7 @@
   </object>
   <object Name="Walking Stick" Load="Merge">
     <part Name="Render" DisplayName="canne"/>
-    <part Name="Description" Short="Une tige de saumure, fauchée dans son marais natal et séchée sous le haut soleil de sel. Son sommet s’enroule en crosse."/>
+    <part Name="Description" Short="Une tige de saumure, fauchée dans son marais natal et séchée sous le soleil de sel au zénith. Son sommet s’enroule en crosse."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Mace2" Load="Merge">
@@ -507,7 +507,7 @@
   </object>
   <object Name="Ari" Load="Merge">
     <part Name="Render" DisplayName="{{R-W-Y sequence|Ari}}"/>
-    <part Name="Description" Short="L’air ondoie autour de la tête triangulaire de la hache comme la chaleur du haut soleil de sel. Une telle arme de guerre semble mal aller à un peuple agraire comme les hindren, mais elle sert à illustrer comment une proie acculée peut réagir à l’échelle des temps longs."/>
+    <part Name="Description" Short="L’air ondoie autour de la tête triangulaire de la hache comme sous la chaleur du soleil de sel au zénith. Une telle arme de guerre semble mal aller à un peuple agraire comme les hindren, mais elle sert à illustrer comment une proie acculée peut réagir à l’échelle des temps longs."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Yal" Load="Merge">
@@ -1238,17 +1238,17 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="EMPGrenade1" Load="Merge">
-    <part Name="Render" DisplayName="grenade {{B|EMP}} mk I"/>
+    <part Name="Render" DisplayName="grenade {{B|IEM}} mk I"/>
     <part Name="Description" Short="Un bulbe de fonte est bridé par un levier à anneau de tirage. Il est gravé d’un zigzag."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="EMPGrenade2" Load="Merge">
-    <part Name="Render" DisplayName="grenade {{B|EMP}} mk II"/>
+    <part Name="Render" DisplayName="grenade {{B|IEM}} mk II"/>
     <part Name="Description" Short="Un banc d’hexagones de métal gaufré est bridé par un levier de chrome. Il est gravé d’un zigzag."/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="EMPGrenade3" Load="Merge">
-    <part Name="Render" DisplayName="grenade {{B|EMP}} mk III"/>
+    <part Name="Render" DisplayName="grenade {{B|IEM}} mk III"/>
     <part Name="Description" Short="Bridé à un levier à déclenchement rapide, un épais chemisage de métal gaine l’explosif. Il est gravé d’un zigzag."/>
     <xtagGrammar gender="f"/>
   </object>
@@ -1715,7 +1715,7 @@
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
   <object Name="Crysteel Shardmail" Load="Merge">
-    <part Name="Render" DisplayName="{{K|cotte de mailles en {{crysteel|cristacier}}}}"/>
+    <part Name="Render" DisplayName="{{K|cotte d’éclats en {{crysteel|cristacier}}}}"/>
     <part Name="Description" Short="Des hauts fourneaux sucèrent l’énergie des marées de la planète, chauffèrent du carbone à des températures solaires et le coulèrent dans des moules hexagonaux. Les pinces d’émeraude qui servaient à en retirer les pièces s’atomisèrent et exhalèrent du vanadium -- l’éclat vert -- dans le collecteur, rendant le métal imparfait et lui conférant sa teinte caractéristique."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
@@ -1736,7 +1736,7 @@
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Flawless Crysteel Shardmail" Load="Merge">
-    <part Name="Render" DisplayName="{{K|cotte de mailles en {{crysteel|cristacier}} sans défaut}}"/>
+    <part Name="Render" DisplayName="{{K|cotte d’éclats en {{crysteel|cristacier}} sans défaut}}"/>
     <part Name="Description" Short="Des hauts fourneaux sucèrent l’énergie des marées de la planète, chauffèrent du carbone à des températures solaires et le coulèrent dans des moules hexagonaux. Les pinces d’émeraude qui servaient à en retirer les pièces s’atomisèrent et exhalèrent du vanadium -- l’éclat vert -- dans le collecteur, rendant le métal imparfait et lui conférant sa teinte caractéristique. Les pièces mouchetées de grains de poussière furent écartées et jetées en pâture aux lithovores ; ne restèrent que les prismes hexagonaux parfaits."/>
     <xtagGrammar adjunctNoun="" massNoun="false" gender="f"/>
   </object>
@@ -3239,7 +3239,7 @@
   </object>
   <object Name="BaseCyberneticsEquipment" Load="Merge">
     <part Name="Render" DisplayName="{{Y|implant cybernétique}}"/>
-    <xtagGrammar adjunctNoun="implant" adjunctNounPost="true" gender="m"/>
+    <xtagGrammar adjunctNoun="implant" adjunctNounPost="false" gender="m"/>
   </object>
   <object Name="BiologicalIndexer" Load="Merge">
     <part Name="Description" Short="Un minuscule réseau de graphène, qui confronte les données optiques à un répertoire de formes de vie organiques."/>
@@ -3282,6 +3282,7 @@
     <part Name="Render" DisplayName="{{Y|hydrojets tibiaux}}"/>
     <part Name="Description" Short="Des goulottes aplanies conduisent la force myoélectrique et poussent le corps à travers l’eau."/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="+200 en vitesse de déplacement à la nage"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SkinGlitter1" Load="Merge">
@@ -3312,6 +3313,7 @@
     <part Name="Description" Short="Des cordes d’hydrogel, cerclées, sont liées en une seule."/>
     <part Name="Render" DisplayName="{{Y|tendons hyper-élastiques de la cheville}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="+6 en vitesse de déplacement"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ParabolicMuscularSubroutine" Load="Merge">
@@ -3330,18 +3332,21 @@
     <part Name="Description" Short="Des fermoirs de chrome verrouillent les articulations du bras, pour imiter l’immobilité de la non-vie."/>
     <part Name="Render" DisplayName="{{Y|verrous de bras stabilisateurs}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Pour le calcul de votre précision lors des attaques à distance, votre Agilité compte comme si elle était supérieure de 6 points."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="RapidReleaseFingerFlexors" Load="Merge">
     <part Name="Description" Short="Des gaines de tissu à charge neuronique transmettent la volonté plus vite que n’y était parvenue la biologie cellulaire."/>
     <part Name="Render" DisplayName="{{Y|fléchisseurs de doigts à détente rapide}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Vous tirez au pistolet 25% plus vite."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CarbideHandBones" Load="Merge">
     <part Name="Description" Short="Le carbure bleu ne fait que se bosseler là où le faible collagène volerait en éclats."/>
     <part Name="Render" DisplayName="{{Y|os de la main en carbure}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Vos poings infligent 2d3 points de dégâts."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CarbideFist" Load="Merge">
@@ -3365,6 +3370,7 @@
     <part Name="Description" Short="Des stents nanoscopiques gonflent les fils arachnéens du cerveau qui entravent la conduction de la volonté."/>
     <part Name="Render" DisplayName="{{Y|axons gonflables}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Activé. Temps de recharge : 100.&#10;Vous gagnez +40 de rapidité pendant 10 tours, puis vous tournez au ralenti pendant 10 tours (-10 de rapidité)."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="NocturnalApex" Load="Merge">
@@ -3383,6 +3389,7 @@
     <part Name="Description" Short="Du gaz comprimé enfonce des tiges de piston dans une musculature poudrée de graphite et projette haut dans les airs la personne qui saute."/>
     <part Name="Render" DisplayName="{{Y|pistons pneumatiques}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="La portée de votre Saut augmente de 4 cases."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="ReactiveCranialPlating" Load="Merge">
@@ -3407,6 +3414,7 @@
     <part Name="Description" Short="Des pointes coiffées de cristacier sont suturées au squelette et, quand on les tend, jaillissent à travers la peau et le sol."/>
     <part Name="Render" DisplayName="{{Y|pointes d’ancrage}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Aucun moyen physique ne peut vous forcer à vous déplacer."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="SkinGlitter2" Load="Merge">
@@ -3431,6 +3439,7 @@
     <part Name="Description" Short="De la fibre de carbone jaillit de deux plots de contact électrodermiques."/>
     <part Name="Render" DisplayName="{{Y|shunts de mise à la terre}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="+50 de résistance électrique"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="DermalPlating" Load="Merge">
@@ -3449,6 +3458,7 @@
     <part Name="Description" Short="Une paire de mains toute neuve, fabriquée en graphène et en neutramousse. Leurs pylônes attendent l’enclenchement."/>
     <part Name="Render" DisplayName="{{Y|mains bioniques}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="+2 en Agilité"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="BionicArm" Load="Merge">
@@ -3461,6 +3471,7 @@
     <part Name="Description" Short="Des cordes de neutramousse sont cerclées et liées en une colonne cannelée."/>
     <part Name="Render" DisplayName="{{Y|tendons ultra-élastiques de la cheville}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="+10 en vitesse de déplacement"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="BeautifulVisage" Load="Merge">
@@ -3485,6 +3496,7 @@
     <part Name="Description" Short="Des âges durant, ils rêvèrent : « les mains doivent grandir ». Dans le doux lustre d’un laboratoire, le rêve fut réalisé."/>
     <part Name="Render" DisplayName="{{Y|mains géantes}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Vous pouvez manier d’une seule main les armes à deux mains."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="MedassistModule" Load="Merge">
@@ -3498,6 +3510,7 @@
     <part Name="Description" Short="De la poussière ionique, dissoute du palladium, facilite le transfert du courant de calcul."/>
     <part Name="Render" DisplayName="{{Y|électrodépôts de palladium}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Fournit 20 unités de puissance de calcul au réseau local.&#10;+2 en Intelligence en cas d’implantation dans une tête."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="SecurityInterlock" Load="Merge">
@@ -3564,6 +3577,7 @@
     <part Name="Description" Short="La fullerite noire ne fait que se bosseler là où le faible collagène volerait en éclats."/>
     <part Name="Render" DisplayName="{{Y|os de la main en fullerite}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Vos poings infligent 2d4+1 points de dégâts."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="FulleriteFist" Load="Merge">
@@ -3576,6 +3590,7 @@
     <part Name="Render" DisplayName="{{Y|chenilles motorisées}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="+150 en vitesse de déplacement&#10;+4 aux jets de sauvegarde contre le mouvement forcé, le renversement et l’immobilisation&#10;Vous ne pouvez pas porter de chaussures.&#10;Cet implant ne peut pas être désinstallé."/>
     <part Name="SaveModifier" NameForStatus="Transmission"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="ReactiveTraumaPlate" Load="Merge">
@@ -3686,6 +3701,7 @@
     <part Name="Description" Short="Le cristacier moucheté ne fait que se bosseler là où le faible collagène volerait en éclats."/>
     <part Name="Render" DisplayName="{{Y|os de la main en cristacier}}"/>
     <part Name="CyberneticsBaseItem" BehaviorDescription="Vos poings infligent 3d4 points de dégâts."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="CrysteelFist" Load="Merge">
@@ -4653,6 +4669,7 @@
   <object Name="Garbage" Load="Merge">
     <part Name="Render" DisplayName="déchets"/>
     <part Name="Description" Short="Des morceaux du vieux monde endolori, rabotés hors de leur point du temps, sont venus se broyer aux abords du présent. Quelques bribes se laissent encore reconnaître : lentille de verre, empattement d’encre, écrou rongé d’acide et ruban de fil métallique."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar adjunctNoun="pile" massNoun="true" gender="m"/>
   </object>
   <object Name="Wax Nodule" Load="Merge">
@@ -4698,6 +4715,7 @@
   </object>
   <object Name="ClimberBlueprints" Load="Merge">
     <part Name="Render" DisplayName="{{Y|plans du grimpeur conçu par {{m|Q Girl}}}}"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Decrypted Signal Data Disk" Load="Merge">
@@ -4793,6 +4811,7 @@
     <part Name="Description" Short="Des bâtons de compte, tracés sous le couvercle du coffre, en dénombrent le contenu : pétales de lah séchés, galettes de vigne et outres."/>
     <tag Name="IndefiniteArticle" Value="les"/>
     <tag Name="DefiniteArticle" Value="les"/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Clue_WornBracer" Load="Merge">

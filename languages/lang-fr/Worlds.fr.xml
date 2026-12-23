@@ -197,12 +197,12 @@
       <zone Level="15" x="0-2" y="0-2" Load="Merge" Name="puits intermédiaires" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
       <zone Level="16-18" x="0-2" y="0-2" Load="Merge" Name="puits intermédiaires" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
       <zone Level="19-22" x="0-2" y="0-2" Load="Merge" Name="puits profonds" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
-      <zone Level="23-27" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Darkunder" NameContext="les mines d’asphalte" IndefiniteArticle="" DefiniteArticle=""/>
+      <zone Level="23-27" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Sombre-Dessous" NameContext="les mines d’asphalte" IndefiniteArticle="le" DefiniteArticle="le"/>
       <zone Level="28" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Ville des os" NameContext="les mines d’asphalte" IndefiniteArticle="la" DefiniteArticle="la"/>
       <zone Level="29" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Grande Mer" NameContext="les mines d’asphalte" IndefiniteArticle="la" DefiniteArticle="la"/>
       <zone Level="30-35" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="tunnels d’Ur" NameContext="les mines d’asphalte" IndefiniteArticle="les" DefiniteArticle="les"/>
-      <zone Level="36-40" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Étendue de Swilling" NameContext="les mines d’asphalte" IndefiniteArticle="l’" DefiniteArticle="l’"/>
-      <zone Level="40" x="1" y="1" Load="Merge" ProperName="true" Name="Étendue de Swilling" NameContext="les mines d’asphalte" IndefiniteArticle="l’" DefiniteArticle="l’"/>
+      <zone Level="36-40" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Vaste Lampée" NameContext="les mines d’asphalte" IndefiniteArticle="la" DefiniteArticle="la"/>
+      <zone Level="40" x="1" y="1" Load="Merge" ProperName="true" Name="Vaste Lampée" NameContext="les mines d’asphalte" IndefiniteArticle="la" DefiniteArticle="la"/>
     </cell>
     <cell Name="Bethesda Susa" Load="Merge">
       <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="ciel au-dessus de Bethesda Susa" IndefiniteArticle="le" DefiniteArticle="le"/>

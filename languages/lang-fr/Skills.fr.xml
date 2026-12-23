@@ -63,7 +63,7 @@
     <power Name="Swimming" DisplayName="Natation" Description="Réduit de 25 points la pénalité de vitesse de déplacement subie à la nage (50 points en temps normal)." Snippet="la natation"/>
     <power Name="Poison Tolerance" DisplayName="Tolérance au poison" Description="Vous subissez 25% de dégâts de poison en moins." Snippet="la tolérance au poison"/>
     <power Name="Weathered" DisplayName="Aguerri" Description="Vous subissez 15% de dégâts en moins des effets de chaleur et de froid. De plus, la gravité des effets qui changent votre température est réduite de 15%." Snippet="l’aguerrissement"/>
-    <power Name="Juicer" DisplayName="Extracteur" Description="Vous pouvez absorber un tonique de plus sans qu’il réagisse mal avec celui que vous avez déjà absorbé." Snippet="le dopage"/>
+    <power Name="Juicer" DisplayName="Dopage" Description="Vous pouvez absorber un tonique de plus sans qu’il réagisse mal avec celui que vous avez déjà absorbé." Snippet="le dopage"/>
     <power Name="Calloused" DisplayName="Endurci" Description="Votre VA naturelle passe à 1." Snippet="les callosités"/>
     <power Name="Longstrider" DisplayName="Grandes foulées" Description="Vous pouvez sprinter 10 tours de plus." Snippet="les grandes foulées"/>
   </skill>

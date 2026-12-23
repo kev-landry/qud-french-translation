@@ -1,4 +1,5 @@
 # Rule	Blueprint	DisplayName	Reason
+# A1: the second column is the table key reported by the check, not a blueprint.
 A3	Across1	{{W|À travers Moghra’yi, Vol. I : Les Sunderlies}}	Book title.
 A3	Across2	{{W|À travers Moghra’yi, Vol. II : Athenreach}}	Book title.
 A3	Across3	{{W|À travers Moghra’yi, Vol. III : Oth, la ville libre}}	Book title.
@@ -78,10 +79,13 @@ A3	TerrainStarfarersQuay	Quai de l’Astronaute	Named location or landmark.
 A3	TerrainTzimtzlum	Tzimtzlum	Named location or landmark.
 A2	Thermoelectric Cell	{{c|cellule}} {{R|thermoélectrique}}	Head noun cellule precedes the separately styled complement.
 A2	Vaam's Lens	{{C-c-K-K sequence|lentille}} de {{K-K-K-K-c-C-Y sequence|Va’am}}	Head noun lentille precedes the separately styled complement.
-# A1: the second column is the table key reported by the check, not a blueprint.
 A1	objects/object[Name=FromEntropytoHierarchy]#1/part[Name=Render]#1/@DisplayName	{{W|De l’entropie à la hiérarchie}}	Book title: "De" is the preposition of the title (From Entropy to Hierarchy), not an article.
 A1	objects/object[Name=FromEntropytoHierarchy2]#1/part[Name=Render]#1/@DisplayName	{{W|De l’entropie à la hiérarchie, 2e édition}}	Book title: "De" is the preposition of the title (From Entropy to Hierarchy), not an article.
 A1	objects/object[Name=La Jeunesse]#1/part[Name=Render]#1/@DisplayName	{{r|La}} {{r-R-R-W-W-w-w sequence|Jeunesse}}	The article is part of the proper name, as in English.
 A1	skills/skill[Name=Self-discipline]#1/power[Name=Mind over Body]#1/@DisplayName	L’esprit domine le corps	Power title written as a sentence; the article belongs to it.
 A3	VISAGE	{{visage|VISAGE}}	Acronym, spelled out in the description.
 A1	worlds/world[Name=NorthSheva]#1/@DisplayName	La Sheva du Nord	World name keeps its article, as in English (The North Sheva).
+A3	Death Gate E	Porte de la Mort	Named location or landmark.
+A3	Death Gate W	Porte de la Mort	Named location or landmark.
+A3	Life Gate E	Porte de la Vie	Named location or landmark.
+A3	Life Gate W	Porte de la Vie	Named location or landmark.

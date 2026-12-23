@@ -216,6 +216,7 @@
   <object Name="Arsplice Hyphae" Load="Merge">
     <part Name="Render" DisplayName="hyphes de l’arsplice"/>
     <part Name="Description" Short="Des ronds de sorcière, hybrides tressés d’herbe, de corail et de champignon, pointent le long de leur réseau d’ombre et excrètent, en guise de gaine, des entretoises répliquées."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Coral" Load="Merge">
@@ -239,7 +240,7 @@
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Finger Coral" Load="Merge">
-    <part Name="Render" DisplayName="corail digité"/>
+    <part Name="Render" DisplayName="coraux digités"/>
     <part Name="Description" Short="Des êtres au corps mou excrètent les murs calcifiés de leurs arcologies en flèches qui escaladent l’air. Elles ont la texture de la pierre et logent une microvie dans leurs cavités."/>
     <stag Name="Plank" Value="doigt"/>
     <stag Name="Fiber" Value="polype"/>
@@ -437,6 +438,7 @@
   <object Name="Sunken Room Stairs" Load="Merge">
     <part Name="Render" DisplayName="marches en marbre"/>
     <part Name="Description" Short="Des rectangles de marbre moucheté servent de pierres de gué pour descendre dans la fosse et en remonter."/>
+    <tag Name="Gender" Value="plural"/>
     <xtagGrammar gender="f"/>
   </object>
   <object Name="Primal Grass" Load="Merge">

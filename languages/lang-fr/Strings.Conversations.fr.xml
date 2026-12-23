@@ -240,7 +240,7 @@ Et il l’était, en un sens. Le remède d’un fléau en est souvent aussi la c
   <string Context="Conversation Barathrum.Z-Agreement.Text" ID="We allied on the notion that the sultanate must be abolished for the future to flower. I was to execute the earthly plan, while Resheph continued preparations at the astronomical tier. To achieve a sort of bicameralism of action, Resheph insisted on reformatting their personality as a triumvirate, seeded from thin scans of the original archon, Rebekah, and myself.&#10;&#10;The art of mythmaking was employed to enshrine the Resheph persona. Thus- the healer, the Coiled Lamb, and perhaps unexpectedly, the Above.">
 Nous nous sommes alliés sur l’idée que le sultanat devait être aboli pour que l’avenir fleurisse. Il me revenait d’exécuter le plan terrestre, tandis que Resheph poursuivait les préparatifs à l’échelon astronomique. Pour atteindre une sorte de bicamérisme de l’action, Resheph a tenu à reformater sa personnalité en triumvirat, ensemencé de numérisations minces de l’archonte d’origine, de Rebekah et de moi-même.
 
-L’art de forger les mythes a servi à consacrer le personnage de Resheph. D’où- le guérisseur, l’Agneau enroulé et, chose peut-être inattendue, le Haut.
+L’art de forger les mythes a servi à consacrer le personnage de Resheph. D’où- le guérisseur, l’Agneau enroulé et, chose peut-être inattendue, le Très-Haut.
   </string>
   <string Context="Conversation Barathrum.Z-Agreement.Z-RebekahChoice.Text" ID="What happened to Rebekah?">
 Qu’est-il arrivé à Rebekah ?
@@ -667,7 +667,7 @@ La balise a confirmé mon hypothèse. Le Spindle est un ascenseur, construit par
 
 Depuis lors, les étoiles sont restées muettes pour nous, et notre monde a été laissé à la moisissure et au déclin. Mais quelque chose a changé. Le signal affirme qu’une entité niche au sommet du Spindle, et nous invite à la rejoindre.
 
-Oserai-je le dire, l’injonction touche-t-elle à sa fin ? Il est trop tôt pour le savoir, mais las, il y a peut-être de l’espoir pour notre monde.
+Oserai-je le dire, l’injonction touche-t-elle à sa fin ? Il est trop tôt pour le savoir, mais qui sait, il y a peut-être de l’espoir pour notre monde.
   </string>
   <string Context="Conversation Barathrum.Spindle.WhatNowChoice.Text" ID="And what now?">
 Et maintenant ?
@@ -2743,7 +2743,7 @@ Je ferai le voyage.
 Je ne peux pas m’y engager. Que l’eau vous garde.
   </string>
   <string Context="Conversation JoppaFarmerConvert.Bauble.FindTrinket" ID="Yes! My neighbor-kin tire of the tale. I was scything the vine when the flat of my blade turned something loose from the soil. My heart has stirred before at the sight of chrome, but to free a small splinter myself, to slide a bead on the abacus of Beauty...&#10;&#10;Will you go, then? And offer my bauble at the Well?">
-Oui ! Mes voisins et parents sont las de l’histoire. Je fauchais la vigne quand le plat de ma lame a délogé quelque chose du sol. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle sur le boulier de la Beauté...
+Oui ! Mes parents-voisins sont las de l’histoire. Je fauchais la vigne quand le plat de ma lame a délogé quelque chose du sol. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle sur le boulier de la Beauté...
 
 Irez-vous, alors ? Offrirez-vous mon colifichet au Puits ?
   </string>
@@ -2805,12 +2805,12 @@ Lune et soleil, =player.formalAddressTerm|le= ! Recevez ma gratitude, profonde e
 Que l’eau vous garde !
   </string>
   <string Context="Conversation WatervineFarmerConvert.Bauble.FindTrinket" ID="Yes! My neighbor-kin tire of the tale. I was scything the vine when the flat of my blade turned it loose from the soil. My heart has stirred before at the sight of chrome, but to free a small splinter myself, to slide a bead toward the beam on the abacus of Beauty...&#10;&#10;Will you go, then? And offer my bauble at the Well?">
-Oui ! Mes voisins et parents sont las de l’histoire. Je fauchais la vigne quand le plat de ma lame l’a délogé du sol. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle vers la barre du boulier de la Beauté...
+Oui ! Mes parents-voisins sont las de l’histoire. Je fauchais la vigne quand le plat de ma lame l’a délogé du sol. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle vers la barre du boulier de la Beauté...
 
 Irez-vous, alors ? Offrirez-vous mon colifichet au Puits ?
   </string>
   <string Context="Conversation CannibalConvert.Bauble.FindTrinket" ID="Yes! My neighbor-kin tire of the tale. I was supping on summer offal when I noticed something glinting in the guts. My heart has stirred before at the sight of chrome, but to free a small splinter myself, to slide a bead on the abacus of Beauty...&#10;&#10;Will you go, then? And offer my bauble at the Well?">
-Oui ! Mes voisins et parents sont las de l’histoire. Je soupais d’abats d’été quand j’ai remarqué quelque chose qui luisait dans les tripes. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle sur le boulier de la Beauté...
+Oui ! Mes parents-voisins sont las de l’histoire. Je soupais d’abats d’été quand j’ai remarqué quelque chose qui luisait dans les tripes. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle sur le boulier de la Beauté...
 
 Irez-vous, alors ? Offrirez-vous mon colifichet au Puits ?
   </string>
@@ -2820,7 +2820,7 @@ Irez-vous, alors ? Offrirez-vous mon colifichet au Puits ?
 Il n’y a nulle bonté dans le Grand Désert. Je ne peux pas y aller et rester en vie.
   </string>
   <string Context="Conversation IssachariConvert.Bauble.FindTrinket" ID="Yes! My neighbor-kin tire of the tale. I was wrenching moisture from a banner when I kicked something 'neath the salt. My heart has stirred before at the sight of chrome, but to free a small splinter myself, to slide a bead on the abacus of Beauty...&#10;&#10;Will you go, then? And offer my bauble at the Well?">
-Oui ! Mes voisins et parents sont las de l’histoire. J’essorais une bannière pour en tirer l’eau quand mon pied a heurté quelque chose sous le sel. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle sur le boulier de la Beauté...
+Oui ! Mes parents-voisins sont las de l’histoire. J’essorais une bannière pour en tirer l’eau quand mon pied a heurté quelque chose sous le sel. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle sur le boulier de la Beauté...
 
 Irez-vous, alors ? Offrirez-vous mon colifichet au Puits ?
   </string>
@@ -2830,7 +2830,7 @@ Irez-vous, alors ? Offrirez-vous mon colifichet au Puits ?
 Il n’y a nulle bonté au fond du Grand Désert. Je ne peux pas y aller et rester en vie.
   </string>
   <string Context="Conversation PigFarmerConvert.Bauble.FindTrinket" ID="Yes! My neighbor-kin tire of the tale. I fished it out a mound of pig stool. My heart has stirred before at the sight of chrome, but to free a small splinter myself, to slide a bead on the abacus of Beauty...&#10;&#10;Will you go, then? And offer my bauble at the Well?">
-Oui ! Mes voisins et parents sont las de l’histoire. Je l’ai pêché dans un tas de crottin de cochon. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle sur le boulier de la Beauté...
+Oui ! Mes parents-voisins sont las de l’histoire. Je l’ai pêché dans un tas de crottin de cochon. Mon cœur avait déjà frémi à la vue du chrome, mais en libérer moi-même un petit éclat, faire glisser une perle sur le boulier de la Beauté...
 
 Irez-vous, alors ? Offrirez-vous mon colifichet au Puits ?
   </string>
@@ -3078,7 +3078,7 @@ Une ferme de vigne d’eau au creux du marais. Vous avez déjà aspiré l’eau 
   <string Context="Conversation Mehmet.VillageMore.Text" ID="Wind off the Great Desert cools a touch and gives up moisture. Just enough. A tongue can taste a hundred kinds of wind, y'know?&#10;&#10;Anywhile, that's where my wandering mind goes. More's about Joppa I say speak to our Elderfriend. Irudad. Up northwise the path.">
 Le vent du Grand Désert fraîchit un brin et lâche son humidité. Juste ce qu’il faut. Une langue peut goûter cent sortes de vent, vous savez ?
 
-Enfin, c’est là que mon esprit vagabonde. Pour en savoir plus sur Joppa, moi je dis, parlez à notre ami l’Ancien. Irudad. Au nord, en remontant le chemin.
+Enfin, c’est là que mon esprit vagabonde. Pour en savoir plus sur Joppa, moi je dis, parlez à notre Ami-Ancien. Irudad. Au nord, en remontant le chemin.
   </string>
   <string Context="Conversation Mehmet.Work.Text" ID="Aye? I have it, then.&#10;&#10;Somethin' is eating our watervine, 'round Beetle Moon. Q-ruun says he saw a creature, spider-like, slinking in the brine. But no cave spider would dare get so near Warden's stomps.&#10;&#10;I tasted a bit of red fleck in the pool. Shale, like we find in the soil by Red Rock...">
 Oui-da ? Dans ce cas, j’en ai pour vous.
@@ -3174,7 +3174,7 @@ Bienvenue à Joppa, =player.formalAddressTerm|le=. Restez paisible, et on reste 
 L’Ancien est derrière mon épaule droite, l’apothicaire à gauche. Choisissez, ou faites demi-tour. J’suis pas là pour causer.
   </string>
   <string Context="Conversation WardenYrame.Start.Text.Text3" ID="Live and drink, yonderling.">
-Que l’eau vous garde, vous qui venez de loin.
+Que l’eau vous garde, =player.agree:venu= d’ailleurs.
   </string>
   <string Context="Conversation WardenYrame.Start.Text.Text4" ID="{{emote|*Yrame grunts.*}}">
 {{emote|*Yrame grogne.*}}
@@ -3213,7 +3213,7 @@ Qu’est-ce qu’une Gardienne ?
 On m’appelle Yrame, Gardienne de Joppa. Les problèmes, je les tue. Soyez pas un problème.
   </string>
   <string Context="Conversation WardenYrame.Warden.Text" ID="Nigh every settlement a-Qud keeps a Warden. We snuff threats to the peace.">
-Presque chaque village de Qud a son Gardien. Ce qui menace la paix, on l’éteint.
+Presque chaque communauté de Qud a son Gardien. Ce qui menace la paix, on l’éteint.
   </string>
   <string Context="Conversation WardenYrame.Rustwells.Text" ID="Out East? Uegh. Wouldn't go, I. Git ta Qudzu. Like as rust the pauldrons right off a-shoulders.">
 Là-bas, à l’est ? Beuh. Moi, j’irais pas. On tombe sur du qudzu. Ça vous rouille les spallières à vous les faire tomber des épaules.
@@ -4824,7 +4824,7 @@ Gardez pour vous le butin des mécanimistes. Souvenez-vous, =factionaddress:Bara
 Je reviendrai avec les données, intendant.
   </string>
   <string Context="Conversation Otho.Start6.Text" ID="Luck be with you in the lair of Bethsaida, =factionaddress:Barathrumites=.">
-Que la chance vous accompagne dans le repaire de Bethsaida, =factionaddress:Barathrumites=.
+Que la chance vous accompagne dans le repaire de Bethsaïda, =factionaddress:Barathrumites=.
   </string>
   <string Context="Conversation Otho.Start6.EndChoice.Text" ID="I will return with the data, Steward.">
 Je reviendrai avec les données, intendant.
@@ -5158,7 +5158,7 @@ Oui, oui, oui. Elles sont tellement quetzal !
 Que l’eau vous garde, bricoleuse.
   </string>
   <string Context="Conversation Q Girl.Tinker.Text" ID="Oh, oh! Quetzal! A wave shortener for the short wave detector, a frustum pully for the ion lathe, a thrice-retrothreaded M-band, a...&#10;&#10;{{emote|*She continues.*}}&#10;&#10;...and a dissertation on the illegitimacy of power. Quetzal!">
-Oh, oh ! Quetzal ! Un raccourcisseur d’ondes pour le détecteur à ondes courtes, une poulie à tronc de cône pour le tour à ions, une bande M trois fois refiletée, un...
+Oh, oh ! Quetzal ! Un raccourcisseur d’ondes pour le détecteur à ondes courtes, une poulie à tronc de cône pour le tour à ions, une bande M trois fois rétrofiletée, un...
 
 {{emote|*Elle continue.*}}
 
@@ -5305,7 +5305,7 @@ Et pourtant vous êtes un expert dans votre domaine ? C’est si inspirant !
 Vous êtes ainsi depuis toujours ?
   </string>
   <string Context="Conversation Sparafucile.Miscongenitality.ThankSpara.Text" ID="Thank you for your clarity and patience, tinkerfriend.">
-Merci de votre clarté et de votre patience, ami bricoleur.
+Merci de votre clarté et de votre patience, ami-bricoleur.
   </string>
   <string Context="Conversation Sparafucile.SparaNod.Text" ID="{{emote|*Sparafucile nods.*}}">
 {{emote|*Sparafucile hoche la tête.*}}
@@ -6659,7 +6659,7 @@ Je voulais seulement savoir si vous étiez capable de communiquer. Il semble que
 Quelles gentilles paroles. Il semble que vous aussi.
   </string>
   <string Context="Conversation Shem.-1.Text" ID="Would you like to hear? When I was first put together by Father and friends, I was Shem 2, the second iteration of the make-me project.&#10;&#10;As I came along, scampered through the halls, listened to the stories Neek read me, climbed onto Sparafucile's workbench to have my screws replaced, I realized I was not what I could be. And so I downgraded myself to Shem 1.&#10;&#10;That has happened three times.">
-Voudriez-vous entendre pourquoi ? Quand Père et les amis m’ont assemblé pour la première fois, j’étais Shem 2, la deuxième itération du projet de me fabriquer.
+Voudriez-vous entendre pourquoi ? Quand Père et les amis m’ont assemblé pour la première fois, j’étais Shem 2, la deuxième itération du projet Fabrique-moi.
 
 À mesure que je grandissais, que je trottinais dans les couloirs, que j’écoutais les histoires que me lisait Neek, que je grimpais sur l’établi de Sparafucile pour qu’on me change les vis, j’ai compris que je n’étais pas ce que je pouvais être. Alors je me suis rétrogradé en Shem 1.
 
@@ -6816,7 +6816,7 @@ Vous avez tant de disques de données.
 Que pouvez-vous me dire de Grit Gate ?
   </string>
   <string Context="Conversation Jacobo.Kasaphescence.Text" ID="Beauty manifest, whose chromium shoals are Awe itself. In my belief system, She's the being from whom all metal was birthed, out in the ever-void. There are pieces of Her in every chrome belfry and every machine. Even bits of Her in our own blood.&#10;&#10;For me, Her essence extends beyond mere metal. Anything that's ordered, She infuses: a poem, a mathematical proof, a clean workspace... so definitely not Q Girl's.">
-La Beauté manifestée, dont les hauts-fonds de chrome sont l’Émerveillement même. Dans mon système de croyances, Elle est l’être dont tout métal est né, là-bas dans le vide éternel. Il y a des fragments d’Elle dans chaque clocher de chrome et dans chaque machine. Il y a même des parcelles d’Elle dans notre propre sang.
+La Beauté manifestée, dont les hauts-fonds de chrome sont l’Émerveillement même. Dans mon système de croyances, Elle est l’être dont tout métal est né, là-bas dans le toujours-vide. Il y a des fragments d’Elle dans chaque clocher de chrome et dans chaque machine. Il y a même des parcelles d’Elle dans notre propre sang.
 
 Pour moi, Son essence s’étend au-delà du simple métal. Tout ce qui est ordonné, Elle l’imprègne : un poème, une démonstration mathématique, un plan de travail bien rangé... donc certainement pas celui de Q Girl.
   </string>
@@ -12287,7 +12287,7 @@ Je ne tiens plus en place.
 Mille mercis d’avoir libéré Nacham, =factionaddress:Mopango=. Je crois que sa présence ici sera un grand bienfait pour tous.
   </string>
   <string Context="Conversation Doyoba.Start.EndChoice.Text" ID="You're welcome. Live and drink.">
-Je vous en prie. Que l’eau vous garde.
+Il n’y a pas de quoi. Que l’eau vous garde.
   </string>
   <string Context="Conversation Doyoba.Start2.Text" ID="=factionaddress:Mopango|capitalize=, I hear that =ifplayerplural:ye have:thou hast= freed one of the children! I cannot wait to speak to it, but for now I must observe Nacham to see if this event hath affected it. =ifplayerplural:Ye are:Thou art= welcome to watch too.">
 =factionaddress:Mopango|capitalize=, j’apprends que =ifplayerplural:vous avez:tu as= libéré l’un des enfants ! Il me tarde de lui parler, mais pour l’heure je dois observer Nacham, pour voir si cet événement l’a affecté. =ifplayerplural:Vous êtes:Tu es= =player.agree:bienvenu= pour veiller aussi.
@@ -12384,7 +12384,7 @@ Va’am est libre. =ifplayerplural:Vous avez:Tu as= accompli quelque chose de gr
 Je =ifplayerplural:vous:te= remercie pour ce nouvel avenir.
   </string>
   <string Context="Conversation Dadogom.Start.EndChoice.Text" ID="You're welcome. Live and drink.">
-Je vous en prie. Que l’eau vous garde.
+Il n’y a pas de quoi. Que l’eau vous garde.
   </string>
   <string Context="Conversation Dadogom.Start2.Text" ID="=factionaddress:Mopango|capitalize=. =ifplayerplural:Ye did:Thou didst= rouse a child. Well done.">
 =factionaddress:Mopango|capitalize=. =ifplayerplural:Vous avez:Tu as= éveillé un enfant. Bien joué.
@@ -12478,7 +12478,7 @@ J’espère que =ifplayerplural:vous êtes:tu es= =player.agree:sûr= de =ifplay
 Kah est libre. Le voir en repos me guérit le cœur. =ifplayerplural:Vous avez:Tu as= mes remerciements.
   </string>
   <string Context="Conversation Gyamyo.Start.EndChoice.Text" ID="You're welcome, Gyamyo. Live and drink.">
-Je vous en prie, Gyamyo. Que l’eau vous garde.
+Il n’y a pas de quoi, Gyamyo. Que l’eau vous garde.
   </string>
   <string Context="Conversation Gyamyo.Start2.Text" ID="=ifplayerplural:Did ye:Didst thou= truly free one of the children? I see =ifplayerplural:ye did:thou didst=. Congratulations.&#10;&#10;Wouldst fain see Kah free, one day. I shall have to live a while and find a way.">
 =ifplayerplural:Avez-vous:As-tu= vraiment libéré l’un des enfants ? Je vois que =ifplayerplural:vous l’avez fait:tu l’as fait=. Félicitations.
@@ -13728,7 +13728,7 @@ Et la vielle à roue n’aime pas non plus votre façon de sonner, soit dit en p
 Est-ce toujours ainsi que vous accueillez les visiteurs ?
   </string>
   <string Context="Conversation Une.Dying3.Text" ID="Is this how you always visit settlements?&#10;&#10;No. Do not answer. Is there aught you need?">
-Est-ce toujours ainsi que vous visitez les villages ?
+Est-ce toujours ainsi que vous visitez les communautés ?
 
 Non. Ne répondez pas. Est-il chose qu’il vous faille ?
   </string>
@@ -13945,7 +13945,7 @@ En toute honnêteté, =name=, la frustration me gagne.
 
 Nous sommes une jeune espèce, poussée brin à brin dans ce berceau que touche le soleil. Au fil des ans, nous avons augmenté, mais pas, ah, pas. Pas grandi.
 
-Regardez autour de vous. Vous le voyez, oui ? Cet hydropon n’est pas un village.
+Regardez autour de vous. Vous le voyez, oui ? Cet hydropon n’est pas une communauté.
   </string>
   <string Context="Conversation Thah.Resentment.HelpingChoice.Text" ID="How can I help?">
 Comment puis-je vous aider ?
@@ -14037,7 +14037,7 @@ Il y a quelque tristesse à, ah... choisir les parias. Certains des miens rêvai
 Mais enfin, si des errants veillent les uns sur les autres, c’est là aussi une appartenance. Même seuls, nous ne serions pas seuls. Je proposerai ce choix aux autres et nous en discuterons.
   </string>
   <string Context="Conversation Thah.LandingPadsCommentary.9" ID="The nearby settlement? The one, ah, founded by three svardym and a galgal? I've always been mortally afraid to go there, knowing even the barest facts.&#10;&#10;But you say they will accept us? Perhaps I was wrong.">
-Le village voisin ? Celui, ah, qu’ont fondé trois svardym et un galgal ? J’ai toujours eu une peur mortelle d’y aller, rien qu’à en connaître les faits les plus nus.
+La communauté voisine ? Celle, ah, qu’ont fondée trois svardym et un galgal ? J’ai toujours eu une peur mortelle d’y aller, rien qu’à en connaître les faits les plus nus.
 
 Mais vous dites qu’ils nous accepteront ? Peut-être avais-je tort.
   </string>
