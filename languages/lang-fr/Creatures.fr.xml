@@ -2276,22 +2276,22 @@
   </object>
   <object Name="Mechanimist Preacher 1" Load="Merge">
     <part Name="Render" DisplayName="prédicateur mécanimiste"/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|« " Postfix=" »}}" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Preacher 2" Load="Merge">
     <part Name="Render" DisplayName="prédicateur mécanimiste"/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|« " Postfix=" »}}" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Preacher 3" Load="Merge">
     <part Name="Render" DisplayName="prédicateur mécanimiste"/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|« " Postfix=" »}}" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Preacher 4" Load="Merge">
     <part Name="Render" DisplayName="prédicateur mécanimiste"/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|« " Postfix=" »}}" Frozen="Le prédicateur marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar gender="m"/>
   </object>
   <object Name="Mechanimist Temple Paladin" Load="Merge">
@@ -4763,7 +4763,7 @@
     <part Name="Render" DisplayName="Eschelstadt II"/>
     <part Name="Titles" Primary="Grand Prêtre du Stilt"/>
     <part Name="Description" Short="L’Onias est vêtu d’ornements machiniques aux plis flottants. Il est la voix de Shekhinah ; aussi manie-t-il le charme des mots pour semer les indices de profondeur où se devine la forme de la Kasaphescence, et répète-t-il l’histoire des Pères qui La firent passer de l’idéal au matériel. Tête couronnée du diocèse de la dune blanche, il guide les grands prêtres qui tracent les schémas de circuits des seconds Cantiques, et arbitre leurs divisions herméneutiques."/>
-    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|'" Frozen="Eschelstadt II, grand prêtre du Stilt, marmonne sans qu’on l’entende, pris dans la glace."/>
+    <part Name="Preacher" Prefix="Le prédicateur dit : {{W|« " Postfix=" »}}" Frozen="Eschelstadt II, grand prêtre du Stilt, marmonne sans qu’on l’entende, pris dans la glace."/>
     <xtagGrammar Proper="true" gender="m"/>
   </object>
   <object Name="Warden Esthers" Load="Merge">

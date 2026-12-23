@@ -155,7 +155,7 @@
     <part Name="AccomplishmentOnDrink">
       <accomplishment>Inexplicablement, vous avez bu de la lave.</accomplishment>
       <muralText>Pour des raisons tenues secrètes par le sphinx de l’expérience subjective, =name= a bu le thé interdit.</muralText>
-      <gospelText>En voyageant à travers =player.zone.name=, =name= a fait halte dans une taverne de =landmark.nearest=. Là, =player.subjective= a perdu un pari et a bu d’un air penaud un dram de lave. Miraculeusement, =player.subjective= a quitté la taverne indemne.</gospelText>
+      <gospelText>En voyageant à travers =player.zone.name=, =name= a fait halte dans une taverne =landmark.nearest|de=. Là, =player.subjective= a perdu un pari et a bu d’un air penaud un dram de lave. Miraculeusement, =player.subjective= a quitté la taverne indemne.</gospelText>
     </part>
     <freezeObject Name="SmallBoulder">
       <verb>se solidifier</verb>
@@ -299,7 +299,7 @@
       </boostedMessage>
       <accomplishmentText>Vous avez bu la crème éclatante du Récif de Palladium et y avez gagné en rapidité.</accomplishmentText>
       <muralText>Voyez =player.name= briser les os des poleis et en boire la moelle ! Que le sang de la cité te vivifie, notre Saad !</muralText>
-      <gospelText>En traversant =terrain.t=, =player.name= fit halte dans une taverne de =landmark.nearest=. Là, =player.subjective= remporta un pari et but triomphalement un dram de scorie solaire. =player.Subjective= =player.verb:were= revigoré et quitta la taverne à une vitesse impossible à suivre.</gospelText>
+      <gospelText>En traversant =terrain.t=, =player.name= fit halte dans une taverne =landmark.nearest|de=. Là, =player.subjective= remporta un pari et but triomphalement un dram de scorie solaire. =player.Subjective= =player.verb:were= revigoré et quitta la taverne à une vitesse impossible à suivre.</gospelText>
     </part>
   </liquid>
   <liquid Name="Water">

@@ -7128,7 +7128,7 @@ Je suis =player.agree:marchand=, habitant des cavernes. Je ne souhaite que comme
 Attendez ! Je m’appelle =name=. J’apporte un message d’Argyve, de Joppa.
   </string>
   <string Context="Conversation Gritgate Intercom.Start.GiveDiskChoice4.Text" ID="Wait! My name is =name=. The people of =villageZeroName= recently came into possession of a data disk, onto which a strange signal was recorded. At their behest I carry the disk with me. They say your tutelage is to be my reward.">
-Attendez ! Je m’appelle =name=. Les gens de =villageZeroName= sont récemment entrés en possession d’un disque de données sur lequel un étrange signal a été enregistré. À leur demande, j’ai ce disque sur moi. Ils disent que votre enseignement sera ma récompense.
+Attendez ! Je m’appelle =name=. Les gens =villageZeroName|de= sont récemment entrés en possession d’un disque de données sur lequel un étrange signal a été enregistré. À leur demande, j’ai ce disque sur moi. Ils disent que votre enseignement sera ma récompense.
   </string>
   <string Context="Conversation Gritgate Intercom.GiveDisk.Text" ID="[A slot opens from the center of the door and a metal tray slides out]">
 [Une fente s’ouvre au centre de la porte et un plateau de métal en sort]
