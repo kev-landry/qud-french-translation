@@ -6,7 +6,7 @@
 
   The layer "UI" is part of every navigation category of the game: the commands answer on
   the map, in a popup, in a conversation and on the status screens. They have no "Auto"
-  attribute: the mod reads them itself (TranslationReport.fr.cs).
+  attribute: the mod reads them itself (TranslationReport.fr.cs, TranslationCompare.fr.cs).
 
   Ctrl+F8 is read by the game (it hides the tutorial): do not bind it here.
 -->
@@ -16,5 +16,8 @@
   </command>
   <command ID="CmdQudFRReportQuick" DisplayText="Signaler une traduction, sans remarque" Category="Qud en français" Layer="UI">
     <keyboardBind Modifier="shift" Key="F8"/>
+  </command>
+  <command ID="CmdQudFRCompare" DisplayText="Comparer avec l’anglais" Category="Qud en français" Layer="UI">
+    <keyboardBind Key="F7"/>
   </command>
 </commands>

@@ -16,6 +16,7 @@
 #   tools/dev.sh gender-misses  list the nouns whose grammatical gender was guessed in game
 #   tools/dev.sh verb-misses    list the verbs that the French verb tokens could not conjugate
 #   tools/dev.sh routes [--all]  list the code-built sentences seen in game, as test cases (needs debug on)
+#   tools/dev.sh reports [-n N] [--brief] [--unknown] [LOG ...]  read the translation reports written in game (F8)
 #   tools/dev.sh body-parts  list the body part names that have no French
 #   tools/dev.sh debug on|off  switch the translation debug options (game must be closed)
 #   tools/dev.sh uninstall   remove the development copy from the Mods folder
@@ -393,6 +394,7 @@ case "${1:-status}" in
   gender-misses) cmd_gender_misses ;;
   verb-misses) cmd_verb_misses ;;
   routes)    shift; cmd_routes "$@" ;;
+  reports)   shift; cmd_export >/dev/null; python3 -I "$ROOT/tools/list_reports.py" "$EXPORT_DIR" "$@" ;;
   body-parts) cmd_body_parts ;;
   debug)     shift; cmd_debug "$@" ;;
   uninstall) cmd_uninstall ;;

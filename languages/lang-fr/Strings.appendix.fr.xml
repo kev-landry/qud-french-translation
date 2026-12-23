@@ -143,4 +143,19 @@
   <string Context="CharacterStatusScreen static text" ID="CP">CALC</string>
   <string Context="QudFR Translation Report" ID="Translation report saved:">Signalement de traduction noté :</string>
   <string Context="QudFR Translation Report" ID="What is wrong with this text? (Enter to skip)">Qu’est-ce qui ne va pas dans ce texte ? (Entrée pour passer)</string>
+  <string Context="QudFR Translation Report" ID="Compare with the English">Comparer avec l’anglais</string>
+  <string Context="QudFR Translation Report" ID="Texts on screen, the front window first:">Textes à l’écran, la fenêtre de devant d’abord :</string>
+  <string Context="QudFR Translation Report" ID="Enter shows a text in full, Escape closes.">Entrée affiche un texte en entier, Échap ferme.</string>
+  <string Context="QudFR Translation Report" ID="No text on screen.">Aucun texte à l’écran.</string>
+  <string Context="QudFR Translation Report" ID="no English found">anglais introuvable</string>
+  <string Context="QudFR Translation Report" ID="The code assembled this text, or the world generated it.">Le code a assemblé ce texte, ou le monde l’a généré.</string>
+  <string Context="QudFR Translation Report" ID="French">Français</string>
+  <string Context="QudFR Translation Report" ID="English">Anglais</string>
+  <string Context="QudFR Translation Report" ID="In the table:">Dans la table :</string>
+  <string Context="QudFR Translation Report" ID="whole text">texte entier</string>
+  <string Context="QudFR Translation Report" ID="part of the text">partie du texte</string>
+  <string Context="QudFR Translation Report" ID="text with tokens">texte à tokens</string>
+  <string Context="QudFR Translation Report" ID="a label of the line">un libellé de la ligne</string>
+  <string Context="QudFR Translation Report" ID="The French tables of the mod were not found.">Les tables françaises du mod sont introuvables.</string>
+  <string Context="QudFR Translation Report" ID="The English tables of the game were not found:">Les tables anglaises du jeu sont introuvables :</string>
 </strings>

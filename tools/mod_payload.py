@@ -23,9 +23,9 @@ Strings.Conversations Strings.Extend Strings.appendix Strings Subtypes Templates
 TutorialStaging Walls Widgets WorldTerrain Worlds ZoneTerrain'''.split()
 SOURCES = '''ArticleReplacers.fr BodyPartReplacers.fr DemonstrativeReplacers.fr
 FactionReplacers.fr FrenchBodyParts FrenchGrammar FrenchInflection FrenchLexicon FrenchNames FrenchNumbers
-FrenchRoutes FrenchTitles FrenchVerbs GrammarSelfTest.fr InventoryCategories.fr LiquidReplacers.fr NameBuilder.fr
+FrenchRoutes FrenchSources FrenchTitles FrenchVerbs GrammarSelfTest.fr InventoryCategories.fr LiquidReplacers.fr NameBuilder.fr
 PersonTermReplacers.fr PlaceReplacers.fr PluralReplacers.fr PossessiveReplacers.fr
-RoutePatches.fr TranslationReport.fr Translator.fr VariableReplacers.fr VerbReplacers.fr'''.split()
+RoutePatches.fr TranslationCompare.fr TranslationReport.fr Translator.fr VariableReplacers.fr VerbReplacers.fr'''.split()
 LEXICONS = '''adjectives adjectives-before-noun body-part-modifiers body-parts elision
 english-adverbs english-name-parts english-verbs genders plurals verbs'''.split()
 FILES = {

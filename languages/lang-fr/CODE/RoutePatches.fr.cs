@@ -101,6 +101,14 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>
+        /// Set while the mod opens a window of its own that quotes texts of the game, in
+        /// English or already in French: no rule may rewrite a quotation. One value per
+        /// thread: the game goes on writing its messages on its own thread meanwhile.
+        /// </summary>
+        [ThreadStatic]
+        public static bool Verbatim;
+
+        /// <summary>
         /// <paramref name="text"/> rewritten by the rules of <paramref name="route"/>,
         /// or unchanged. Never throws: a text is displayed whatever happens here.
         /// </summary>
@@ -109,7 +117,7 @@ namespace LanguagesOfQudFrench
             if (string.IsNullOrEmpty(text)) return text;
             try
             {
-                if (!Active) return text;
+                if (!Active || Verbatim) return text;
                 string result, ruleId;
                 bool applied = Current.Rules.TryApply(route, text, out result, out ruleId);
                 if (applied) FrenchTranslationReport.Remember(route, ruleId, text, result);

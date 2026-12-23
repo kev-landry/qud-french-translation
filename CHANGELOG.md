@@ -5,6 +5,13 @@
 - Add a key that reports a translation from inside the game: `F8` writes every text
   on screen to `Player.log`, with its place in the scene, the zone and a picture, and
   asks what is wrong; `Shift+F8` asks nothing. See `docs/translation-report.md`.
+- Add a key that shows the English of the texts on screen: `F7` lists them, the front
+  window first, each with the English of its table. The mod pairs its French tables
+  with the English tables that the game ships; nothing English is added to the mod.
+- Add `tools/dev.sh reports`, which reads the translation reports of `Player.log` and
+  gives each text its table, its key and its English.
+- Leave out of a translation report the sample texts of a window that the game has
+  emptied (« Cold resist is a measurement… » under the attributes).
 - Translate the windows that raise an attribute on the character sheet (« Votre Force
   est de 15. », « Votre Agilité passe à 21 ! »), first reported with that key.
 - Rename the project to Qud en français. Use `QudFR` for manual installs,

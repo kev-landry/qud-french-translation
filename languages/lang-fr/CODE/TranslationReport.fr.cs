@@ -25,6 +25,8 @@ namespace LanguagesOfQudFrench
     /// at the top of the screen: the text in question is most often in the middle, where
     /// the game centres its popups.
     /// "CmdQudFRReportQuick" (Shift+F8) writes the same report and asks nothing.
+    /// "CmdQudFRCompare" (F7) reads the same texts and shows each with its English
+    /// (TranslationCompare.fr.cs).
     ///
     /// Nothing is written to the game or to the save: the screen is read, the log is written.
     /// The scene is only read when a key is pressed. The first error stops the feature for
@@ -46,6 +48,9 @@ namespace LanguagesOfQudFrench
     ///
     /// The game hides a window by disabling its canvas and leaves its objects active
     /// (Qud.UI.WindowBase.Hide), so a text is kept only when no canvas above it is disabled.
+    /// The game empties a text by giving its UITextSkin an empty text, and TextMeshPro
+    /// then still answers with the text it held before (the sample text of the window):
+    /// such a text is kept only when TextMeshPro has drawn at least one character.
     /// TextMeshPro and the canvas are reached by reflection: the mod then compiles against
     /// the game assemblies alone.
     /// </summary>
@@ -53,6 +58,7 @@ namespace LanguagesOfQudFrench
     {
         public const string Command = "CmdQudFRReport";
         public const string QuickCommand = "CmdQudFRReportQuick";
+        public const string CompareCommand = "CmdQudFRCompare";
         public const string LogPrefix = FrenchGrammarData.LogPrefix + "Report ";
         public const string StringContext = "QudFR Translation Report";
         private const string WindowsRoot = "UI Manager/";
@@ -64,18 +70,26 @@ namespace LanguagesOfQudFrench
         private const float MinSecondsBetweenReports = 0.5f;
         private const int MillisecondsBeforeNote = 150;
 
-        /// <summary>Share of the height of the screen that is left free above the prompt.</summary>
-        private const float NoteTopMargin = 0.04f;
+        /// <summary>
+        /// Share of the height of the screen that is left free above the text of the prompt.
+        /// The frame of the popup and its ornament are drawn above that text: with 0.04 they
+        /// were cut by the top of the screen (seen in game on 2026-12-23).
+        /// </summary>
+        private const float NoteTopMargin = 0.12f;
 
         private sealed class RouteEntry
         {
             public string Route, Rule, Text, Result;
         }
 
-        private sealed class ScreenText
+        /// <summary>A text that is on screen, and where.</summary>
+        internal sealed class ScreenText
         {
             public string Kind, Path, Text;
             public float X, Y;
+
+            /// <summary>How far in front the window of the text is drawn: the highest is on top.</summary>
+            public int Front;
         }
 
         private static readonly object Sync = new object();
@@ -88,7 +102,10 @@ namespace LanguagesOfQudFrench
         private static bool typesResolved;
         private static Type textType;
         private static PropertyInfo textProperty;
+        private static PropertyInfo textInfoProperty;
+        private static FieldInfo characterCountField;
         private static Type canvasType;
+        private static PropertyInfo sortingOrderProperty;
 
         /// <summary>
         /// Keeps a sentence that a route rule rewrote, for the next report. Called for every
@@ -111,10 +128,16 @@ namespace LanguagesOfQudFrench
             {
                 // 1 is a key that went down in this frame, 2 a key held down that repeats.
                 bool quick = ControlManager.isCommandDownValue(QuickCommand) == 1;
-                if (!quick && ControlManager.isCommandDownValue(Command) != 1) return;
+                bool compare = !quick && ControlManager.isCommandDownValue(CompareCommand) == 1;
+                if (!quick && !compare && ControlManager.isCommandDownValue(Command) != 1) return;
                 float now = Time.unscaledTime;
                 if (now - lastTime < MinSecondsBetweenReports) return;
                 lastTime = now;
+                if (compare)
+                {
+                    FrenchTranslationCompare.Open(ScreenTexts(), RememberedRoutes());
+                    return;
+                }
                 int number = Write(quick ? QuickCommand : Command);
                 if (!quick) AskNote(number);
             }
@@ -124,11 +147,33 @@ namespace LanguagesOfQudFrench
             }
         }
 
-        private static void Stop(Exception error)
+        internal static void Stop(Exception error)
         {
             broken = true;
             busy = false;
             Debug.LogError(LogPrefix + "failed, no further report in this session: " + error);
+        }
+
+        /// <summary>
+        /// Whether a window of the mod is open: the keys are not read meanwhile, so that a
+        /// report or a comparison never reads the window of another.
+        /// </summary>
+        internal static bool Busy
+        {
+            get { return busy; }
+            set { busy = value; }
+        }
+
+        /// <summary>The last sentences that a route rule rewrote: route and rule, the text of the game, the French.</summary>
+        internal static List<string[]> RememberedRoutes()
+        {
+            List<string[]> routes = new List<string[]>();
+            lock (Sync)
+            {
+                foreach (RouteEntry entry in Routes)
+                    routes.Add(new[] { "[" + entry.Route + "] " + entry.Rule, entry.Text, entry.Result });
+            }
+            return routes;
         }
 
         private static int Write(string command)
@@ -192,12 +237,13 @@ namespace LanguagesOfQudFrench
         }
 
         /// <summary>The texts that are on screen, each window apart, top to bottom and left to right.</summary>
-        private static List<ScreenText> ScreenTexts()
+        internal static List<ScreenText> ScreenTexts()
         {
             ResolveTypes();
             List<ScreenText> texts = new List<ScreenText>();
             HashSet<string> seen = new HashSet<string>();
             Dictionary<Transform, bool> shown = new Dictionary<Transform, bool>();
+            Dictionary<Transform, int> fronts = new Dictionary<Transform, int>();
 
             UnityEngine.Object[] found = UnityEngine.Object.FindObjectsByType(
                 textType ?? typeof(UITextSkin), FindObjectsSortMode.None);
@@ -208,7 +254,8 @@ namespace LanguagesOfQudFrench
 
                 UITextSkin skin = component as UITextSkin ?? component.GetComponent<UITextSkin>();
                 string kind = "text", text = skin == null ? null : skin.text;
-                if (string.IsNullOrWhiteSpace(text) && textProperty != null && textType != null && textType.IsInstanceOfType(component))
+                if (string.IsNullOrWhiteSpace(text) && textProperty != null && textType != null && textType.IsInstanceOfType(component)
+                    && (skin == null || Drawn(component)))
                 {
                     kind = "tmp";
                     text = textProperty.GetValue(component, null) as string;
@@ -218,7 +265,11 @@ namespace LanguagesOfQudFrench
                 string path = PathOf(component.transform);
                 if (!seen.Add(path + "\t" + text)) continue;
                 Vector3 position = component.transform.position;
-                texts.Add(new ScreenText { Kind = kind, Path = path, Text = text, X = position.x, Y = position.y });
+                texts.Add(new ScreenText
+                {
+                    Kind = kind, Path = path, Text = text, X = position.x, Y = position.y,
+                    Front = Front(component.transform, fronts),
+                });
                 if (texts.Count >= MaxTexts) break;
             }
 
@@ -253,7 +304,10 @@ namespace LanguagesOfQudFrench
             typesResolved = true;
             textType = Type.GetType("TMPro.TMP_Text, Unity.TextMeshPro");
             textProperty = textType == null ? null : textType.GetProperty("text", BindingFlags.Instance | BindingFlags.Public);
+            textInfoProperty = textType == null ? null : textType.GetProperty("textInfo", BindingFlags.Instance | BindingFlags.Public);
+            characterCountField = textInfoProperty == null ? null : textInfoProperty.PropertyType.GetField("characterCount");
             canvasType = Type.GetType("UnityEngine.Canvas, UnityEngine.UIModule");
+            sortingOrderProperty = canvasType == null ? null : canvasType.GetProperty("sortingOrder", BindingFlags.Instance | BindingFlags.Public);
             if (textType == null || textProperty == null || canvasType == null)
                 Debug.Log(LogPrefix + "types: TMP_Text " + (textType != null) + ", its text " + (textProperty != null)
                     + ", Canvas " + (canvasType != null) + ". A report may hold hidden texts, or miss some.");
@@ -269,6 +323,48 @@ namespace LanguagesOfQudFrench
             result = (canvas == null || canvas.enabled) && Shown(transform.parent, known);
             known[transform] = result;
             return result;
+        }
+
+        /// <summary>
+        /// Whether TextMeshPro has drawn a character for this text. False when it cannot
+        /// be told: the caller then trusts the UITextSkin, which says the text is empty.
+        /// </summary>
+        private static bool Drawn(Behaviour component)
+        {
+            try
+            {
+                object info = textInfoProperty == null || characterCountField == null ? null : textInfoProperty.GetValue(component, null);
+                return info != null && (int)characterCountField.GetValue(info) > 0;
+            }
+            catch (Exception)
+            {
+                return false;
+            }
+        }
+
+        /// <summary>
+        /// How far in front the window of a text is drawn. A window is a child of
+        /// "UI Manager" with a canvas of its own: the sorting order of that canvas decides,
+        /// then the place of the window among its siblings.
+        /// </summary>
+        private static int Front(Transform transform, Dictionary<Transform, int> known)
+        {
+            Transform window = transform;
+            while (window.parent != null && window.parent.parent != null) window = window.parent;
+            int front;
+            if (known.TryGetValue(window, out front)) return front;
+            front = window.GetSiblingIndex();
+            try
+            {
+                Component canvas = canvasType == null ? null : window.GetComponent(canvasType);
+                if (canvas != null && sortingOrderProperty != null) front += 1000 * (int)sortingOrderProperty.GetValue(canvas, null);
+            }
+            catch (Exception)
+            {
+                // The place among the siblings is then the whole answer.
+            }
+            known[window] = front;
+            return front;
         }
 
         private static string PathOf(Transform transform)
