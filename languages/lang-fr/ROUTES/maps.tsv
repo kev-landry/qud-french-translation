@@ -800,6 +800,12 @@ stat-the	Toughness	l’Endurance
 stat-the	Intelligence	l’Intelligence
 stat-the	Willpower	la Volonté
 stat-the	Ego	l’Ego
+attribute	Strength	Force
+attribute	Agility	Agilité
+attribute	Toughness	Endurance
+attribute	Intelligence	Intelligence
+attribute	Willpower	Volonté
+attribute	Ego	Ego
 
 # --- The window of a mutation (StatusScreen.ShowMutationPopup): one reason per line
 this-term	mutation	cette mutation

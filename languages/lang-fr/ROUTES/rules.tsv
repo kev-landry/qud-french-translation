@@ -516,6 +516,14 @@ mutation-rank-low	Popup	^- This (?<term>\S+?)'s? rank is decreased by (?<n>\d+) 
 mutation-all-ranks	Popup	^(?<sign>[+-]) All your (?<terms>\S+?)' ranks are (?<way>increased|decreased) by (?<n>\d+)\.$	{sign} Les rangs de {terms:all-your} {way:ranks-way} de {n}.
 mutation-category-ranks	Popup	^(?<sign>[+-]) All your (?<cat>.+) (?<terms>\S+?)'s? ranks are (?<way>increased|decreased) by (?<n>\d+)\.$	{sign} Les rangs de {terms:all-your} de la catégorie {cat} {way:ranks-way} de {n}.
 mutation-rank-rapid	Popup	^\+ This (?<term>\S+?)'s? rank is increased by (?<n>\d+) due to being rapidly advanced (?<k>\d+) times?\.$	+ Le rang de {term:this-term} augmente de {n} grâce à {k:avancement rapide|avancements rapides}.
+# --- Buying an attribute point on the character sheet (StatusScreen.BuyStat): one sentence per line
+attribute-value	Popup	^Your (?<stat>Strength|Agility|Toughness|Intelligence|Willpower|Ego) is (?<n>\d+)\.$	Votre {stat:attribute} est de {n}.
+attribute-value-modified	Popup	^Your base (?<stat>Strength|Agility|Toughness|Intelligence|Willpower|Ego) is (?<base>\d+), modified to (?<n>\d+)\.$	Votre {stat:attribute} de base est de {base} ; avec ses modificateurs, {n}.
+attribute-cost	Popup	^It will cost (?<cost>\d+) attribute point to increase (?<stat>Strength|Agility|Toughness|Intelligence|Willpower|Ego) by 1\.$	Il vous faudra {cost:point d’attribut|points d’attribut} pour augmenter votre {stat:attribute} de 1.
+attribute-ask	Popup	^Do you wish to increase this attribute\?$	Voulez-vous augmenter cet attribut ?
+attribute-max	Popup	^You may not raise an attribute above 100\.$	Vous ne pouvez pas porter un attribut au-delà de 100.
+attribute-no-points	Popup	^You have no attribute points to raise this attribute\.$	Vous n’avez aucun point d’attribut pour augmenter cet attribut.
+attribute-raised	Popup,MessageLog	^You have increased your (?<stat>Strength|Agility|Toughness|Intelligence|Willpower|Ego) to (?<n>\d+)!$	Votre {stat:attribute} passe à {n} !
 mutation-rank-metabolizing	Popup	^\+ This (?<term>\S+?)'s? rank is increased by (?<n>\d+) due to a metabolizing effect\.$	+ Le rang de {term:this-term} augmente de {n} grâce à un effet de métabolisation.
 mutation-rank-tonic	Popup	^\+ This (?<term>\S+?)'s? rank is increased by (?<n>\d+) due to a tonic effect\.$	+ Le rang de {term:this-term} augmente de {n} grâce à l’effet d’un tonique.
 mutation-rank-item	Popup	^\+ This (?<term>\S+?)'s? rank is increased by (?<n>\d+) due to your equipped item, (?<item>.+)\.$	+ Le rang de {term:this-term} augmente de {n} grâce à un objet équipé : {item}.

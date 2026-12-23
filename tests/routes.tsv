@@ -783,3 +783,14 @@ MessageLog	La flaque de {{Y|sel}} {{Y|dilué}} is destroyed!	La flaque de {{Y|se
 Popup	Your genome enters an excited state! Would you like to spend {{rules|4}} mutation points to buy a mutation before rapidly mutating?	Votre génome entre dans un état d’excitation ! Voulez-vous dépenser {{rules|4}} points de mutation pour acheter une mutation avant de muter rapidement ?	genome-excited-buy	log:2026-12-24
 Popup	Your genome enters an excited state!	Votre génome entre dans un état d’excitation !	genome-excited	code:Leveler.cs:343
 Popup	You gain Deux cœurs!	Vous obtenez Deux cœurs !	mutation-gained	log:2026-12-24
+Popup	Your Strength is {{C|15}}.\n\nIt will cost {{C|1}} attribute point to increase Strength by 1.\nDo you wish to increase this attribute?	Votre Force est de {{C|15}}.\n\nIl vous faudra {{C|1}} point d’attribut pour augmenter votre Force de 1.\nVoulez-vous augmenter cet attribut ?	attribute-value+attribute-cost+attribute-ask	log:2026-12-23
+Popup	&yYour Agility is &C20&y.\n\nIt will cost &C1&y attribute point to increase Agility by 1.\nDo you wish to increase this attribute?	&yVotre Agilité est de &C20&y.\n\nIl vous faudra &C1&y point d’attribut pour augmenter votre Agilité de 1.\nVoulez-vous augmenter cet attribut ?	attribute-value+attribute-cost+attribute-ask	log:2026-12-23
+Popup	&yYou have increased your Agility to &C21&y!	&yVotre Agilité passe à &C21&y !	attribute-raised	log:2026-12-23
+MessageLog	You have increased your Agility to {{C|21}}!	Votre Agilité passe à {{C|21}} !	attribute-raised	code:StatusScreen.cs:87
+Popup	Your base Ego is {{C|21}}, modified to {{G|23}}.\n\nYou may not raise an attribute above 100.	Votre Ego de base est de {{C|21}} ; avec ses modificateurs, {{G|23}}.\n\nVous ne pouvez pas porter un attribut au-delà de 100.	attribute-value-modified+attribute-max	code:StatusScreen.cs:74
+Popup	It will cost {{C|1}} attribute point to increase Toughness by 1.	Il vous faudra {{C|1}} point d’attribut pour augmenter votre Endurance de 1.	attribute-cost	code:StatusScreen.cs:83
+Popup	Do you wish to increase this attribute?	Voulez-vous augmenter cet attribut ?	attribute-ask	code:StatusScreen.cs:83
+Popup	You may not raise an attribute above 100.	Vous ne pouvez pas porter un attribut au-delà de 100.	attribute-max	code:StatusScreen.cs:79
+Popup	You have no attribute points to raise this attribute.	Vous n’avez aucun point d’attribut pour augmenter cet attribut.	attribute-no-points	code:StatusScreen.cs:92
+Popup	Your Strength is {{C|15}}.	Votre Force est de {{C|15}}.	attribute-value	log:2026-12-23
+Popup	Your base Willpower is {{C|16}}, modified to {{R|14}}.	Votre Volonté de base est de {{C|16}} ; avec ses modificateurs, {{R|14}}.	attribute-value-modified	code:StatusScreen.cs:74
