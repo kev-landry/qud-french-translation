@@ -19,7 +19,7 @@ Figures of 2026-12-23, from the tools named in each line:
 | Chronicle fragments (`HistorySpice.jsonc`) | 5,773 texts, 794 of them unchanged since the first machine translation (read and kept, for most of them) | `tools/typography.py` (`spice_values`) |
 | Books (`Books.fr.xml`) | all 53 gone through and rewritten from the English, except seven that were read and kept as they were or retouched by a word (`Sonnet`, `FearinBeyLah`, `LoveinBeyLah`, `BloodandFear`, `TemplarDomesticant`, `FaunsoftheMeadow`, `Klanq`) | comparison with the English, book by book |
 | Interface strings (`Strings.fr.xml`) | 6,100 entries, all compared with the English by context family; 1,510 are unchanged since the first machine translation: they were read and kept, most are short labels | comparison with `b4497cc` |
-| Sentences built by the game's code | 467 rules, 440 of them not yet captured in game | `tools/dev.sh check` |
+| Sentences built by the game's code | 475 rules, 442 of them not yet captured in game | `tools/dev.sh check` |
 | Known defects kept for later | 0 | `tools/check-baseline.jsonl` (empty) |
 
 ## What was rewritten from the English
@@ -90,8 +90,8 @@ was not run in it:
 
 ## What remains
 
-1. **Read the mod in game.** It is the first thing to do, and nothing replaces it: 440 of
-   the 467 rules have never met a sentence captured in game. `tools/dev.sh todo` lists the
+1. **Read the mod in game.** It is the first thing to do, and nothing replaces it: 442 of
+   the 475 rules have never met a sentence captured in game. `tools/dev.sh todo` lists the
    strings that a player has seen in English, to translate first.
 2. **Sentences that the game builds in its code.** Several hundred still reach the screen
    half English (« Le fouilleur is stunned! »): each needs a rule, written when the

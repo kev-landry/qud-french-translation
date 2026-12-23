@@ -51,14 +51,14 @@ le plus.
 
 | | Contenu | État |
 |---|---|---|
-| 💬 **Dialogues** | 208 conversations, plus de 4 500 répliques | ✅ Réécrits, une voix par personnage |
+| 💬 **Dialogues** | 208 conversations, plus de 4 500 répliques | ✅ Réécrits, une voix par personnage ; un tiers relu une seconde fois pour le naturel du français |
 | 🐾 **Créatures** | Noms et descriptions, chérubins compris | ✅ Descriptions réécrites ; noms des créatures et de leurs armes naturelles comparés à l’anglais un par un |
 | 📜 **Chroniques** | 5 773 fragments : sultans, villages, quêtes, cuisine (`HistorySpice`) | ✅ Sultans, villages, quêtes de village, noms de plats et listes de mots réécrits |
-| ⚔️ **Phrases écrites dans le code** | 467 règles : combat, morts, commerce, rituel de l’eau, capacités, journal, mutations, descriptions d’objets, fresques des exploits du joueur… | 🟡 Une partie ; d’autres mêlent encore français et anglais, et 440 règles n’ont pas encore été vues en jeu |
+| ⚔️ **Phrases écrites dans le code** | 475 règles : combat, morts, commerce, rituel de l’eau, capacités, journal, mutations, descriptions d’objets, fresques des exploits du joueur… | 🟡 Une partie ; d’autres mêlent encore français et anglais, et 442 règles n’ont pas encore été vues en jeu |
 | 🩸 **Dégâts et propriétés** | Dégâts et causes de mort, propriétés des objets et des repas | ✅ Traduits, avec les accords |
 | 🖥️ **Interface, compétences, mutations, manuel** | Menus, options, messages, effets, descriptions | ✅ Chaînes d’interface, options, compétences, capacités et mutations comparées à l’anglais et réécrites ; noms des effets en français |
 | 📖 **Livres et quêtes** | 53 livres du jeu, journal de quêtes | ✅ Livres et quêtes réécrits |
-| 🎒 **Objets, meubles, murs, plats, terrains** | Noms et descriptions, avec quelques créatures cachées | ✅ Descriptions réécrites, environ 550 noms corrigés ; une trentaine de noms au pluriel prennent encore un article faux (« un mains bioniques ») |
+| 🎒 **Objets, meubles, murs, plats, terrains** | Noms et descriptions, avec quelques créatures cachées | ✅ Descriptions réécrites, environ 550 noms corrigés ; un nom au pluriel dit son nombre (« des mains bioniques ») |
 
 Deux choses servent à tous ces textes :
 
