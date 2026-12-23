@@ -141,4 +141,6 @@
   <string Context="CharacterStatusScreen static text" ID="SECONDARY ATTRIBUTES">ATTRIBUTS SECONDAIRES</string>
   <string Context="CharacterStatusScreen static text" ID="RESISTANCES">RÉSISTANCES</string>
   <string Context="CharacterStatusScreen static text" ID="CP">CALC</string>
+  <string Context="QudFR Translation Report" ID="Translation report saved:">Signalement de traduction noté :</string>
+  <string Context="QudFR Translation Report" ID="What is wrong with this text? (Enter to skip)">Qu’est-ce qui ne va pas dans ce texte ? (Entrée pour passer)</string>
 </strings>

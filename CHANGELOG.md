@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add a key that reports a translation from inside the game: `F8` writes every text
+  on screen to `Player.log`, with its place in the scene, the zone and a picture, and
+  asks what is wrong; `Shift+F8` asks nothing. See `docs/translation-report.md`.
 - Rename the project to Qud en français. Use `QudFR` for manual installs,
   `QudFR-dev` for development and `QudFR-<version>` for local packages.
 - Resync French tables with `lang-experimental` 2.0.212.33. Every table

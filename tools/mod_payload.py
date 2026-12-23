@@ -15,7 +15,7 @@ NOTICES = (Path('LICENSE'), Path('CREDITS.md'))
 
 # Keep this list explicit: a stray .cs would be compiled by the game and a
 # missing lexicon can silently change the text. Review additions here too.
-TABLES = '''ActivatedAbilities Biomes Books ChiliadFactions Creatures DamageTypes Data EffectsDetails
+TABLES = '''ActivatedAbilities Biomes Books ChiliadFactions Commands Creatures DamageTypes Data EffectsDetails
 EmbarkModules Factions Foods Furniture Genders Genotypes HiddenMutations HiddenObjects
 InventoryActions Items Liquids Manual Mods Mutations Naming Options PhysicalPhenomena
 PronounSets PropertyDescriptions Quests Relics Skills SparkingBaetyls Statistics
@@ -25,7 +25,7 @@ SOURCES = '''ArticleReplacers.fr BodyPartReplacers.fr DemonstrativeReplacers.fr
 FactionReplacers.fr FrenchBodyParts FrenchGrammar FrenchInflection FrenchLexicon FrenchNames FrenchNumbers
 FrenchRoutes FrenchTitles FrenchVerbs GrammarSelfTest.fr InventoryCategories.fr LiquidReplacers.fr NameBuilder.fr
 PersonTermReplacers.fr PlaceReplacers.fr PluralReplacers.fr PossessiveReplacers.fr
-RoutePatches.fr Translator.fr VariableReplacers.fr VerbReplacers.fr'''.split()
+RoutePatches.fr TranslationReport.fr Translator.fr VariableReplacers.fr VerbReplacers.fr'''.split()
 LEXICONS = '''adjectives adjectives-before-noun body-part-modifiers body-parts elision
 english-adverbs english-name-parts english-verbs genders plurals verbs'''.split()
 FILES = {

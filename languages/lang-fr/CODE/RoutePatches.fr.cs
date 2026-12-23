@@ -112,6 +112,7 @@ namespace LanguagesOfQudFrench
                 if (!Active) return text;
                 string result, ruleId;
                 bool applied = Current.Rules.TryApply(route, text, out result, out ruleId);
+                if (applied) FrenchTranslationReport.Remember(route, ruleId, text, result);
                 if (XRL.Language.Strings.DebugMisses)
                 {
                     if (applied) LogOnce(AppliedLogPrefix + "[" + route + "] " + ruleId + ": " + Escape(text) + "\t=> " + Escape(result));

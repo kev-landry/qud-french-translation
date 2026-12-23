@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Commands of the mod. The game reads every file whose root is "commands", in a mod as in
+  its own data (CommandBindingManager.LoadCommands), and lists them in its key bindings
+  screen, where the player can change the keys.
+
+  The layer "UI" is part of every navigation category of the game: the commands answer on
+  the map, in a popup, in a conversation and on the status screens. They have no "Auto"
+  attribute: the mod reads them itself (TranslationReport.fr.cs).
+
+  Ctrl+F8 is read by the game (it hides the tutorial): do not bind it here.
+-->
+<commands Lang="fr" Encoding="utf-8">
+  <command ID="CmdQudFRReport" DisplayText="Signaler une traduction" Category="Qud en français" Layer="UI">
+    <keyboardBind Key="F8"/>
+  </command>
+  <command ID="CmdQudFRReportQuick" DisplayText="Signaler une traduction, sans remarque" Category="Qud en français" Layer="UI">
+    <keyboardBind Modifier="shift" Key="F8"/>
+  </command>
+</commands>
