@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <mutations Lang="fr" Encoding="utf-8" Hidden="true" ExcludeFromPool="true">
   <category Name="Physical">
-    <mutation Name="Dark Vision" DisplayName="Vision dans le noir" BearerDescription="les voyants de l’obscurité">
+    <mutation Name="Dark Vision" DisplayName="Vision dans le noir" BearerDescription="ceux qui voient dans le noir">
       <description>
                     <p>Vous voyez dans le noir.</p>
                 </description>
@@ -25,7 +25,7 @@
                     <p>Vous vous téléportez en emportant des créatures avec vous.</p>
                 </description>
       <leveltext>
-                    <p>Vous vous téléportez à un endroit proche en emportant avec vous tout ce qui vit dans un rayon de <stat Name="TeleportRadius"/>.</p>
+                    <p>Vous vous téléportez à un endroit proche en emportant avec vous tout le monde dans un rayon de <stat Name="TeleportRadius"/>.</p>
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                 </leveltext>
     </mutation>
@@ -56,7 +56,7 @@
                     <p>Vous emplissez une zone proche de toiles givrées.</p>
                     <br/>
                     <statline Name="Range" DisplayName="Portée"/>
-                    <statline Name="Area" DisplayName="Surface de la région"/>
+                    <statline Name="Area" DisplayName="Zone"/>
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                 </description>
     </mutation>
@@ -65,7 +65,7 @@
                     <p>Vous crachez une flaque d’acide corrosif.</p>
                     <br/>
                     <p>Couvre la zone avec de la vase acide.</p>
-                    <statline Name="Area" DisplayName="Surface de la région"/>
+                    <statline Name="Area" DisplayName="Zone"/>
                     <statline Name="Range" DisplayName="Portée"/>
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                 </description>
@@ -122,8 +122,8 @@
                     <p>Plusieurs cornes sortent de votre tête.</p>
                 </description>
       <leveltext>
-                    <p>20% de chances d’éperonner votre adversaire lors d’une attaque de mêlée</p>
-                    <statline Name="Damage" DisplayName="Augmentation des dégâts"/>
+                    <p>20% de chances d’éperonner votre adversaire lors d’une attaque de corps à corps</p>
+                    <statline Name="Damage" DisplayName="Incrément de dégâts"/>
                     <switch Name="LevelMatch">
                         <case Value="true"><p>Les attaques qui éperonnent peuvent provoquer des saignements</p></case>
                         <default><p>{{rules|Difficulté des jets de sauvegarde contre le saignement et intensité de celui-ci accrues}}</p></default>
@@ -131,7 +131,7 @@
                     <p>+<stat Name="AV"/> VA</p>
                     <p>Ne peut porter de casque</p>
                     <p>Peut se lancer dans une charge destructrice après un tour d’échauffement.</p>
-                    <statline Name="Distance" DisplayName="Distance de charge"/>
+                    <statline Name="Distance" DisplayName="Distance de la charge"/>
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                 </leveltext>
     </mutation>
@@ -146,7 +146,7 @@
                 </description>
       <leveltext>
                     <p>Tire, après 3 tours d’échauffement, un faisceau qui tranche les membres de ses cibles.</p>
-                    <statline Name="BeamDistance" DisplayName="Distance du faisceau" Unit="case"/>
+                    <statline Name="BeamDistance" DisplayName="Portée du faisceau" Unit="case"/>
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                 </leveltext>
     </mutation>
@@ -184,18 +184,18 @@
     </mutation>
     <mutation Name="Bilge Sphincter" DisplayName="Sphincter de cale" BearerDescription="ceux qui ont un sphincter de cale">
       <description>
-                    <p>Vous portez un tuyau de cale étranglé par un sphincter, avec lequel vous aspirez les liquides proches et les crachez sur vos ennemis, les faisant parfois tomber.</p>
+                    <p>Vous portez un tuyau de cale étranglé par un sphincter, avec lequel vous aspirez les liquides proches pour les cracher sur vos ennemis, que le jet fait parfois tomber.</p>
                 </description>
       <leveltext>
                     <p>+6 Force</p>
                     <p>+1 VA</p>
                     <p>+100 Résistance à l’acide</p>
-                    <p>+300 réputation auprès des mollusques</p>
-                    <p>Le sphincter de cale agit comme une arme de mêlée.</p>
+                    <p>+300 de réputation auprès des mollusques</p>
+                    <p>Le sphincter de cale sert d’arme de corps à corps.</p>
                     <p>+50 en vitesse de déplacement quand vous traversez des cases contenant au moins 200 drams de liquide</p>
                     <p>Vous pouvez cracher le liquide de votre case sur une zone proche.</p>
                     <statline Name="Range" DisplayName="Portée du crachat"/>
-                    <statline Name="Area" DisplayName="Surface du crachat"/>
+                    <statline Name="Area" DisplayName="Zone du crachat"/>
                     <p>Chance de faire tomber les cibles en crachant : jet de Force ou d’Agilité contre le niveau du personnage</p>
                     <statline Name="Cooldown" DisplayName="Temps de recharge du crachat"/>
                 </leveltext>
@@ -232,7 +232,7 @@
       <description>
                     <p>Vous crachez une flaque de liquide (<stat Name="Liquid"/>).</p>
                     <br/>
-                    <statline Name="Area" DisplayName="Surface de la région"/>
+                    <statline Name="Area" DisplayName="Zone"/>
                     <statline Name="Range" DisplayName="Portée"/>
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                 </description>
@@ -242,7 +242,7 @@
                     <p>Vous émettez des jets de givre par la bouche.</p>
                 </description>
       <leveltext>
-                    <p>Émet un rayon de givre de <stat Name="Range"/> cases dans la direction de votre choix.</p>
+                    <p>Émet un rayon de gel de <stat Name="Range"/> cases dans la direction de votre choix.</p>
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                     <statline Name="Damage" DisplayName="Dégâts"/>
                     <p>Ne peut porter d’accessoire de visage</p>
@@ -313,7 +313,7 @@
                     <statline Name="Cooldown" DisplayName="Temps de recharge"/>
                 </leveltext>
     </mutation>
-    <mutation Name="Confusing Breath" DisplayName="Souffle de confusion" BearerDescription="ceux au souffle déroutant">
+    <mutation Name="Confusing Breath" DisplayName="Souffle de confusion" BearerDescription="ceux au souffle de confusion">
       <description>
                     <p>Vous soufflez du gaz de confusion.</p>
                 </description>
@@ -466,7 +466,7 @@
     <mutation Name="Quantum Fugue" DisplayName="Fugue quantique" BearerDescription="les fugitifs quantiques"/>
     <mutation Name="Reflect Shame" DisplayName="Reflet de la honte" BearerDescription="ceux qui reflètent la honte">
       <description>
-                    <p>Vous reflétez le visage honteux des créatures à proximité.</p>
+                    <p>Vous reflétez le visage honteux des créatures proches.</p>
                 </description>
       <leveltext/>
     </mutation>

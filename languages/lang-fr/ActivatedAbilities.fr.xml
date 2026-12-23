@@ -214,11 +214,11 @@
   </ability>
   <ability Command="CommandActivateTetheredRecoilerTeleporter">
     <description>
-      <p>Vous vous téléportez au lieu auquel vous relie l’attache.</p>
+      <p>Vous vous téléportez au lieu auquel vous relie la longe.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
       <statline Name="Destination" DisplayName="Destination"/>
-      <statline Name="TetherStatus" DisplayName="État de l’attache"/>
+      <statline Name="TetherStatus" DisplayName="État de la longe"/>
     </description>
   </ability>
   <ability Command="ActivateAjiConch">
@@ -731,7 +731,7 @@
   </ability>
   <ability Command="CommandInfiltrate">
     <description>
-      <p>Vous vous téléportez à un endroit proche en emportant avec vous tout ce qui vit dans un rayon de <stat Name="TeleportRadius"/>.</p>
+      <p>Vous vous téléportez à un endroit proche en emportant avec vous tout le monde dans un rayon de <stat Name="TeleportRadius"/>.</p>
       <br/>
       <statline Name="Cooldown" DisplayName="Temps de recharge"/>
     </description>
@@ -1051,14 +1051,8 @@
       <p>Vos <stat Name="Quills"/> repoussent au rythme d’environ <stat Name="RegenRate"/> par tour.</p>
       <p>S’il vous reste moins de la moitié de vos <stat Name="Quills"/>, vous perdez <stat Name="AVPenalty"/> VA.</p>
       <br/>
-      <p>
-        <gametext>=quill|capitalize=, pénétration :</gametext>
-        <stat Name="QuillPen"/>
-      </p>
-      <p>
-        <gametext>=quill|capitalize=, dégâts :</gametext>
-        <stat Name="QuillDamage"/>
-      </p>
+      <p><gametext>=quill|capitalize=, pénétration :</gametext> <stat Name="QuillPen"/></p>
+      <p><gametext>=quill|capitalize=, dégâts :</gametext> <stat Name="QuillDamage"/></p>
     </description>
   </ability>
   <ability Command="CommandSpitSlime">
@@ -1084,7 +1078,7 @@
         <case Value="de confusion">
           <p>Le venin plonge les adversaires dans la confusion pendant <stat Name="Duration"/>.</p>
         </case>
-        <case Value="empoisonné">
+        <case Value="toxique">
           <p>Le venin empoisonne les adversaires pendant <stat Name="Duration"/>.</p>
         </case>
       </switch>
