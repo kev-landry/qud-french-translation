@@ -99,6 +99,35 @@
   natural weapons and items (« sabot » for *hoof*, « coup de bec » for *peck*, one form for
   golems) and 77 names of furniture, walls, hidden objects and terrain. Stairs are plural,
   as the game counts them. Translate the last English labels of the interface.
+- Read again, in French alone and then against the English, what a player meets first:
+  the descriptions of what stands in Joppa, Grit Gate, Kyakukya, Bey Lah, Ezra, the Six
+  Day Stilt, the Hydropon and the Yd Freehold, and the lines of 40 characters of Joppa,
+  Grit Gate, Kyakukya and Bey Lah, Barathrum included. Rebuild as French sentences about
+  330 descriptions that kept the English syntax (« Une vessie de chèvre, nouée à la base,
+  pend à une lanière d’intestin. » for « est nouée à la base et suspendue »), and correct
+  about 230 lines: agreements with a woman player, idioms kept word for word, voices that
+  had been smoothed. *The high salt sun* is « le soleil de sel au zénith » everywhere, as
+  the calendar says, and *You’re welcome* « Il n’y a pas de quoi. ».
+- Settle the terms that had two French forms: a *settlement* is a « communauté » (the
+  mopango of the Tomb keep their « colonie »), a *jell* a « gelée », *EMP* « IEM »,
+  *shardmail* « cotte d’éclats », a *journeyfriend* a « compagnon », *Juicer* « Dopage »,
+  *Freezing Ray* « Rayon de givre », Resheph « le Très-Haut »; Bethsaïda takes its
+  diaeresis and the Death Gate and the Life Gate their capitals. Name what the game
+  invents: the *Darkunder* is « le Sombre-Dessous », the *Swilling Vast* « la Vaste
+  Lampée », *crysfoil* « cristafeuille », and the *perplexcis* keeps its name.
+- Give its number to a name that is plural on one object (« des mains bioniques », « des
+  écailles »), so that article and verb agree, and write « un implant de mains
+  bioniques » where the English order left « implant » last.
+- Translate the thirteen strings that kept an English word inside a token (« 10 à 20 »,
+  « tombe dans le puits »).
+- Check the tokens of every table against the English, descriptions and names included:
+  a pronoun written in full where the game expects a token no longer passes unseen. Nine
+  descriptions had lost theirs. The checks also compare the balance of colour marks with
+  the English, which empties the list of known defects, and accept a translated range
+  word, `ifAny` word, tag default and `|wrap:` words.
+- Label compute power « CALC » on the character sheet, where the game wrote « CP ».
+- Give the enemy faction of the Seekers of the Sightless Way its article in Catu's
+  journal, contracted where French contracts it (« Je dois la vie aux… »).
 
 ## 0.8.0
 

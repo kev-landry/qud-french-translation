@@ -186,6 +186,7 @@ lui-même ne s’exécute qu’en jeu.
 |  | `=subject.Ithas=` | Mehmet → Il a ; joueur → Vous avez |
 | Adjectif ou participe accordé avec le sujet | `=subject.agree:étourdi=` | fouilleur → étourdi ; hache → étourdie ; fouilleurs → étourdis |
 |  | `=subject.agree:couvert de sang=` | Iseppa → couverte de sang |
+|  | `=subject.Agree:étourdi=` | hache → Étourdie |
 | Mot au pluriel selon un nombre | `=n.pluralize:point=` | 0 → point ; 1 → point ; 3 → points |
 |  | `=n.pluralize:œil:yeux=` | 2 → yeux |
 | Nombre suivi du mot accordé | `=n.things:tour=` | 0 → 0 tour ; 1 → 1 tour ; 3 → 3 tours |
@@ -206,6 +207,7 @@ lui-même ne s’exécute qu’en jeu.
 | Possesseur après un nom, dans un texte toujours à la troisième personne | `=subject.t's\|de=` | Mehmet → de Mehmet ; fouilleur → du fouilleur |
 | Possessif accordé avec un objet du token | `=subject.its.item#item=` | fouilleur + dague → sa dague ; fouilleur + épée → son épée ; fouilleur + gants → ses gants ; fouilleurs + dague → leur dague ; joueur + gants → vos gants |
 | Possessif devant un nom masculin, ou féminin commençant par une voyelle | `=subject.its:m=` | fouilleur → son ; fouilleurs → leur ; joueur → votre |
+|  | `=subject.Its:m=` | fouilleur → Son |
 | Possessif devant un nom féminin | `=subject.its:f=` | fouilleur → sa ; fouilleurs → leur |
 | Possessif devant un nom pluriel | `=subject.its:pl=` | fouilleur → ses ; fouilleurs → leurs ; joueur → vos |
 | « Ce, cet, cette, ces » accordé avec le nom qui suit | `=object.this:arme=` | hache → cette ; gants → ces |
@@ -219,9 +221,11 @@ lui-même ne s’exécute qu’en jeu.
 
 - Le mot avant le point (`subject`, `object`, `n`…) désigne ce dont on parle ; il
   vient du texte anglais et ne change pas.
-- Pour un nom, un sujet suivi de son verbe ou un possessif, une majuscule au nom
-  du token en met une au résultat : `=subject.The.name=`, `=subject.Does:glisser=`.
-  Les autres tokens n’ont pas de forme à majuscule.
+- Une majuscule au nom du token en met une au résultat, pour un nom, un sujet
+  suivi de son verbe, un possessif ou un mot accordé : `=subject.The.name=`,
+  `=subject.Does:glisser=`, `=subject.Its:m=`, `=subject.Agree:étourdi=`. L’accord
+  avec une faction n’a pas cette forme : tournez alors la phrase pour que le mot
+  ne soit pas en tête.
 - Le verbe d’un token s’écrit à l’infinitif, en français. Les verbes réguliers
   (en -er, en -ir comme « finir », en -dre comme « attendre ») sont conjugués sans
   rien ajouter ; un verbe irrégulier s’ajoute dans

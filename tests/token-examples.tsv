@@ -67,6 +67,7 @@ Adjectif ou participe accordé avec le sujet	=subject.agree:étourdi=	fouilleur	
 Adjectif ou participe accordé avec le sujet	=subject.agree:étourdi=	hache		étourdie
 Adjectif ou participe accordé avec le sujet	=subject.agree:étourdi=	fouilleurs		étourdis
 Adjectif ou participe accordé avec le sujet	=subject.agree:couvert de sang=	Iseppa		couverte de sang
+Adjectif ou participe accordé avec le sujet	=subject.Agree:étourdi=	hache		Étourdie
 Mot au pluriel selon un nombre	=n.pluralize:point=		0	point
 Mot au pluriel selon un nombre	=n.pluralize:point=		1	point
 Mot au pluriel selon un nombre	=n.pluralize:point=		3	points
@@ -109,6 +110,7 @@ Possessif accordé avec un objet du token	=subject.its.item#item=	joueur	gants	v
 Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.its:m=	fouilleur		son
 Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.its:m=	fouilleurs		leur
 Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.its:m=	joueur		votre
+Possessif devant un nom masculin, ou féminin commençant par une voyelle	=subject.Its:m=	fouilleur		Son
 Possessif devant un nom féminin	=subject.its:f=	fouilleur		sa
 Possessif devant un nom féminin	=subject.its:f=	fouilleurs		leur
 Possessif devant un nom pluriel	=subject.its:pl=	fouilleur		ses

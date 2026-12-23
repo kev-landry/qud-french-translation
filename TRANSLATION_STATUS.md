@@ -20,7 +20,7 @@ Figures of 2026-12-23, from the tools named in each line:
 | Books (`Books.fr.xml`) | all 53 gone through and rewritten from the English, except seven that were read and kept as they were or retouched by a word (`Sonnet`, `FearinBeyLah`, `LoveinBeyLah`, `BloodandFear`, `TemplarDomesticant`, `FaunsoftheMeadow`, `Klanq`) | comparison with the English, book by book |
 | Interface strings (`Strings.fr.xml`) | 6,100 entries, all compared with the English by context family; 1,510 are unchanged since the first machine translation: they were read and kept, most are short labels | comparison with `b4497cc` |
 | Sentences built by the game's code | 467 rules, 440 of them not yet captured in game | `tools/dev.sh check` |
-| Known defects kept for later | 5 (M1 5: the game itself leaves these colour marks open) | `tools/check-baseline.jsonl` |
+| Known defects kept for later | 0 | `tools/check-baseline.jsonl` (empty) |
 
 ## What was rewritten from the English
 
@@ -47,10 +47,30 @@ The characters whose lines hold both « tu » and « vous » were checked one by
 to one person and « vous » to several) or are quotations that the count cannot tell from
 the character's own voice.
 
+## What was read again for the French itself
+
+Rewritten from the English is not yet French that reads well: a first reading in game, on
+2026-12-24, found descriptions that were right and built like their English sentence. Since
+then a text is read in French alone before it is compared with the English. Done this way,
+in the order a player meets them:
+
+- the descriptions of what stands in Joppa and around it, in Grit Gate, Kyakukya, Bey Lah,
+  Ezra, the Six Day Stilt, the Hydropon and the Yd Freehold: 317 read, 246 rebuilt, 71
+  kept as they were; with the objects that share a sentence, about 330 descriptions
+  changed;
+- the lines of 40 characters of Joppa, Grit Gate, Kyakukya and Bey Lah, Barathrum
+  included: 1,593 of the 4,567 lines read, about 230 corrected.
+
+The other 1,950 descriptions and 3,000 lines have not been read this way. A count of
+patterns gives the order of magnitude, not a list of faults: about 750 descriptions held a
+construction that often comes from the English before this reading began, most of them a
+passive with an indefinite subject (« Des étoffes furent bourrées… »).
+
 ## What nobody has read in game
 
 Little of the rewritten text has been read in game, and nothing of the villages, of the
-dishes, of the items of tier 3 and above, nor of what was rewritten on 2026-12-23. The same
+dishes, of the items of tier 3 and above, nor of what was rewritten on 2026-12-23 and
+2026-12-24. The same
 holds for the code written that day. It compiles against the game and passes the tests, but
 was not run in it:
 
@@ -78,25 +98,24 @@ was not run in it:
    sentence is seen. What no rule can reach is listed under « Limits » in
    [docs/route-rules.md](docs/route-rules.md); the walls and tents of the final village are
    the largest piece.
-3. **Names whose number is wrong.** Some thirty names are plural on an object that the game
-   counts as one, in English as in French (*bionic hands*): the article reads wrong
-   (« un mains bioniques »). The tables cannot declare a number yet.
-4. **Terms with two French forms.** A dozen terms are written in two ways in the tables
-   until the maintainer chooses one (*jell*, *settlement*, *Bethsaida*, *Freezing Ray*,
-   *rubbergum*…), and four plants keep their English name (*dreadroot*, *urberry*,
-   *noisegrass*, *yuckwheat*).
+3. **Names whose number was wrong.** Twenty-nine names that are plural on an object that
+   the game counts as one (*bionic hands*, « un mains bioniques »), or the reverse, now
+   state their number in the French table, as [docs/object-names.md](docs/object-names.md)
+   says. Not read in game: a game in progress keeps the old number for objects that exist.
+4. **Terms with two French forms.** Done for the dozen that the maintainer chose
+   (*jell*, *settlement*, *Bethsaida*, *Freezing Ray*…). Four plants and a tonic keep
+   their English name (*dreadroot*, *urberry*, *noisegrass*, *yuckwheat*, *rubbergum*).
 5. **Grammar that the tokens do not handle.** An adjective drawn at random does not agree
    with its noun, and 21 values hold a possessive that follows the English pronoun
    (`translations/todo/possessives.jsonl`). The other gaps are under « Known gaps » in
    [docs/french-tokens.md](docs/french-tokens.md).
-6. **Entries held back by a check.** About ten strings wait for a rule of the checker to
-   change (a token that French has to move or drop); they keep their previous French until
-   then.
+6. **Entries that a check held back.** Done: the thirteen strings that kept an English
+   word inside a token (« 10 to 20 », « tombe down le puits ») are translated.
 7. **Lists not counted again.** The lists of `translations/todo/` were written by the last
    merge with the game (`tools/merge3.py`) and lose no line as the work advances: the 839
    lines of `new-strings.jsonl` and the 284 of `new-fields.jsonl` are done. The 190 lines of
    `review.jsonl` (English changed) and the 130 of `tokens.jsonl` have not been counted
    again since the conversations and the interface were rewritten.
 
-Not measured here: the quality of the French. [CONTRIBUTING.md](CONTRIBUTING.md) explains
-how to translate a string.
+Not measured here: the quality of the French, beyond what « What was read again for the
+French itself » says. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to translate a string.
