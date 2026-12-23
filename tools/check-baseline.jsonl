@@ -3,18 +3,6 @@
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 2]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 3]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
 {"code": "M1", "export": "▶The preacher says, {{W|'", "file": "Creatures.fr.xml", "key": "objects/object[Name=Mechanimist Preacher 4]#1/part[Name=Preacher]#1/@Prefix", "value": "Le prédicateur dit : {{W|'"}
-{"code": "N1", "context": "CodaSystem - Prompt to leave village", "file": "Strings.fr.xml", "id": "Leaving the village will end the game.\n\nType =prompt= to confirm."}
-{"code": "N1", "context": "Tutorial ExamineChemcell instruction", "file": "Strings.fr.xml", "id": "Select the Inventory && Equipment tab.\n\nYou can use =commandKey:Page Left= and =commandKey:Page Right= to navigate between tabs."}
-{"code": "N1", "context": "Tutorial ExploreJoppa instruction (gamepad)", "file": "Strings.fr.xml", "id": "You can see a list of points of interest by pressing =commandKey:CmdMoveToPointOfInterest=.\n\nThe list will grow as you explore more of the map."}
-{"code": "N1", "context": "Tutorial ExploreJoppa instruction (kbm)", "file": "Strings.fr.xml", "id": "You can see a list of points of interest by clicking this button or pressing =commandKey:CmdMoveToPointOfInterest=.\n\nThe list will grow as you explore more of the map."}
-{"code": "N1", "context": "Tutorial ExploreWorldMap info", "file": "Strings.fr.xml", "id": "You'll be able to explore the world freely after the tutorial.\n\nFor now, let's visit Joppa."}
-{"code": "N1", "context": "Tutorial ExploreWorldMap instruction (gamepad)", "file": "Strings.fr.xml", "id": "Descend.\n\nPress =commandKey:CmdMoveD=."}
-{"code": "N1", "context": "Tutorial ExploreWorldMap instruction (gamepad)", "file": "Strings.fr.xml", "id": "There's a village to the north called Joppa. Let's go there.\n\nHold =commandKey:IndicateDirection= towards the north and press =commandKey:Take A Step=."}
-{"code": "N1", "context": "Tutorial ExploreWorldMap instruction (gamepad)", "file": "Strings.fr.xml", "id": "You can look around here just like on a local map.\n\nUse =commandKey:LookDirection="}
-{"code": "N1", "context": "Tutorial ExploreWorldMap instruction (kbm)", "file": "Strings.fr.xml", "id": "Descend.\n\nYou can click this button or press =commandKey:CmdMoveD=."}
-{"code": "N1", "context": "Tutorial ExploreWorldMap instruction (kbm)", "file": "Strings.fr.xml", "id": "There's a village to the north called Joppa. Let's go there.\n\nPress =commandKey:CmdMoveN= or =commandKey:AdventureMouseContextAction=."}
-{"code": "N1", "context": "Tutorial ExploreWorldMap instruction (kbm)", "file": "Strings.fr.xml", "id": "You can look around here just like on a local map.\n\nPress =commandKey:CmdLook="}
-{"code": "N1", "context": "Tutorial FightBear info", "file": "Strings.fr.xml", "id": "Oh! Another creature. Let's look at it more closely.\n\nWhen you come across something new, it's always a good idea to inspect it."}
 {"code": "N1", "file": "Furniture.fr.xml", "key": "objects/object[Name=Harp]#1/part[Name=Description]#1/@Short"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BaseNephilimLightCircle]#1/part[Name=RulesDescription]#1/@Text"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=BlazeTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
@@ -49,6 +37,5 @@
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=Turbow]#1/part[Name=RulesDescription]#1/@Text"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=UbernostrumTonic]#1/part[Name=RulesDescription]#1/@GenotypeAlt"}
 {"code": "N1", "file": "Items.fr.xml", "key": "objects/object[Name=UbernostrumTonic]#1/part[Name=RulesDescription]#1/@Text"}
-{"code": "T2", "context": "", "file": "Strings.fr.xml", "id": "You cannot close =object.t==reason=.", "value": "Vous ne pouvez pas fermer =object.t= =reason=."}
 {"code": "T2", "context": "AmputateLimb Popup Limb Description", "file": "Strings.fr.xml", "id": "=limb.ordinalName==limb.equipped.name|wrap: (:)=", "value": "=limb.ordinalName= =limb.equipped.name|wrap: (:)="}
 {"code": "T2", "context": "Core Move To Edge Command DirectionPicker Label", "file": "Strings.fr.xml", "id": "Move to which edge? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)", "value": "Vers quel bord ? =glyph:Up= =glyph:Down= =glyph:Right= =glyph:Left="}

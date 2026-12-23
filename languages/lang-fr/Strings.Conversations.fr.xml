@@ -432,7 +432,7 @@ Cela nous attriste, mais il est un autre espoir. Klanq nous a proposé un nouvea
 Une nouvelle créature lutte pour naître, =name=, et vous aiderez à la mettre au monde. Ensuite, elle nous portera, vous et moi, au sommet du Spindle.
   </string>
   <string Context="Conversation Barathrum.Golem4.Text" ID="Pax Klanq will mold the creature from raw bioelectrical materials. You must gather these entrails: the body as a model, the catalyst to charge the sanguine fluid, the atzmus as deistic direction, the armament for protection, and the hamsa for personality. You will bond with the creature, too, and act as its pilot. So you must speak an incantation to inscribe the connection.&#10;&#10;You'll also need to procure the sanguine fluid itself. And, too, a power source shielded from electromagnetic attacks.">
-Pax Klanq modèlera la créature dans des matériaux bioélectriques bruts. Vous devrez réunir ces entrailles : le corps, comme modèle ; le catalyseur, pour charger le fluide sanguin ; l’atzmus, comme direction déiste ; l’armement, pour la protection ; et le hamsa, pour la personnalité. Vous vous lierez aussi à la créature et lui servirez de pilote. Il vous faudra donc prononcer une incantation pour graver le lien.
+Pax Klanq modèlera la créature dans des matériaux bioélectriques bruts. Vous devrez réunir ces entrailles : le corps, comme modèle ; le catalyseur, pour charger le fluide sanguin ; l’atzmus, comme direction déiste ; l’armement, pour la protection ; et la hamsa, pour la personnalité. Vous vous lierez aussi à la créature et lui servirez de pilote. Il vous faudra donc prononcer une incantation pour graver le lien.
 
 Vous devrez également vous procurer le fluide sanguin lui-même. Et aussi une source d’énergie protégée contre les attaques électromagnétiques.
   </string>
@@ -2899,7 +2899,7 @@ Que pouvez-vous me dire de Qud ?
   <string Context="Conversation Irudad.Qud.Text" ID="-mm, there? Land slopes up and is toothed in chrome steeples, ageless things. Looming over the old-earth tunnels, pillowed in rotting jungle and fungus groves. And broken against the mounts of the north, they are, in the shadow of the Spindle...&#10;&#10;There are people, friends, communities. And friends-to-noone, too. History is thick as the high salt sun, =player.formalAddressTerm=, and where the past is ground up like matz meal, a mix of life sets in.&#10;&#10;-mm, adventurous ones set off for their own splinter of artifact. To both Fates, life and death...">
 Humm, là-bas ? La terre s’élève, hérissée de clochers de chrome, choses sans âge. Ils dominent les tunnels de l’ancienne terre, au creux de la jungle pourrissante et des bosquets fongiques. Et ils se brisent contre les monts du nord, dans l’ombre du Spindle...
 
-Il y a des gens, des amis, des communautés. Et des amis-de-personne, aussi. L’histoire y est épaisse comme le haut soleil de sel, =player.formalAddressTerm=, et là où le passé est moulu comme farine de matza, un mélange de vies prend.
+Il y a des gens, des amis, des communautés. Et des amis-de-personne, aussi. L’histoire y est épaisse comme le haut soleil de sel, =player.formalAddressTerm=, et là où le passé est moulu comme farine de matz, un mélange de vies prend.
 
 Humm, les plus aventureux s’en vont chercher leur éclat d’artefact. Vers les deux Destins, la vie et la mort...
   </string>
@@ -4030,7 +4030,7 @@ Sans les abeilles, toute vie finirait par mourir en Qud.
 Les abeilles sont plus malignes que vous ne croyez. C’est qu’elles ont l’esprit de ruche, voyez.
   </string>
   <string Context="Conversation beekeeper.Start.Text.Text8" ID="I eat honey matz every morning and I ain't been sick in decades.">
-Je mange de la matza au miel tous les matins, et j’ai pas été malade depuis des décennies.
+Je mange du matz au miel tous les matins, et j’ai pas été malade depuis des décennies.
   </string>
   <string Context="Conversation beekeeper.Start.Text.Text9" ID="We'd all be dead without bees, you know.">
 Sans les abeilles, on serait tous morts, vous savez.
@@ -4573,7 +4573,7 @@ Les Barons de l’eau ne se parent pas d’eau, après tout.
 Oh, je ne t’avais pas =player.agree:remarqué= là. C’est parce que je faisais exprès de t’ignorer.
   </string>
   <string Context="Conversation Argyve.MumblingWelcome3.Text" ID="{{emote|*mumbling*}} ...waste heat from the thermo cask? Or centrifugal extraction to the p-density of sunslag...">
-{{emote|*marmonne*}} ...la chaleur perdue du fût thermique ? Ou une extraction centrifuge jusqu’à la densité p du laitier solaire...
+{{emote|*marmonne*}} ...la chaleur perdue du fût thermique ? Ou une extraction centrifuge jusqu’à la densité p de la scorie solaire...
   </string>
   <string Context="Conversation Argyve.Knickknack.Text" ID="{{emote|*mumbling*}} ...unexpected deviation from the Klanq constant.&#10;&#10;{{emote|*Argyve coughs.*}}&#10;&#10;Must you bother me? What are you, some sort of waterfreak? Faundren-eyed pilgrim? Arconaut? Make =player.reflexive= useful and fetch me a knickknack from one of the caves, then. I may &quot;reward&quot; you.">
 {{emote|*marmonne*}} ...écart inattendu par rapport à la constante de Klanq.
@@ -6816,7 +6816,7 @@ Vous avez tant de disques de données.
 Que pouvez-vous me dire de Grit Gate ?
   </string>
   <string Context="Conversation Jacobo.Kasaphescence.Text" ID="Beauty manifest, whose chromium shoals are Awe itself. In my belief system, She's the being from whom all metal was birthed, out in the ever-void. There are pieces of Her in every chrome belfry and every machine. Even bits of Her in our own blood.&#10;&#10;For me, Her essence extends beyond mere metal. Anything that's ordered, She infuses: a poem, a mathematical proof, a clean workspace... so definitely not Q Girl's.">
-La beauté manifeste, dont les bancs de chrome sont l’Émerveillement même. Dans mon système de croyance, Elle est l’être dont tout métal est né, là-bas dans le vide éternel. Il y a des fragments d’Elle dans chaque clocher de chrome et dans chaque machine. Il y a même des parcelles d’Elle dans notre propre sang.
+La beauté manifeste, dont les hauts-fonds de chrome sont l’Émerveillement même. Dans mon système de croyance, Elle est l’être dont tout métal est né, là-bas dans le vide éternel. Il y a des fragments d’Elle dans chaque clocher de chrome et dans chaque machine. Il y a même des parcelles d’Elle dans notre propre sang.
 
 Pour moi, Son essence s’étend au-delà du simple métal. Tout ce qui est ordonné, Elle l’imprègne : un poème, une démonstration mathématique, un plan de travail bien rangé... donc certainement pas celui de Q Girl.
   </string>
@@ -7911,7 +7911,7 @@ Créature te suit comme ami. Aussi, peux entrer dans Créature et prendre contr�
 Créature est grande créature, peut porter seulement équipement gigantesque. Comme kraken ou dos-salé.
   </string>
   <string Context="Conversation PaxKlanq2.Damage.Text" ID="Prickles install reshaping nook in Court of Sultans at Omonporch. There, respackle Creature with one dram of sunslag. Or recall creature if lost.">
-Piquants installent coin de remodelage dans Cour des sultans à Omonporch. Là, recolmate Créature avec un dram de laitier solaire. Ou rappelle créature si perdue.
+Piquants installent coin de remodelage dans Cour des sultans à Omonporch. Là, recolmate Créature avec un dram de scorie solaire. Ou rappelle créature si perdue.
   </string>
   <string Context="Conversation PaxKlanq2.Spindle.Text" ID="Yes! But before then, can walk around with creature. Talk, fight, sleep... the normal. Friend.">
 Oui ! Mais avant, peux te promener avec créature. Parler, se battre, dormir... le normal. Ami.
@@ -13928,7 +13928,7 @@ Heureuse rencontre, =name=. Veuillez pardonner, ah, l’austérité de notre ber
 Vous n’avez pas l’air d’aimer votre logis.
   </string>
   <string Context="Conversation Thah.SlynthWhat.Text" ID="We are called slynth, a people grown one by one from a hydroponic cradle containing a cutting of water lily and empowered by sunslag. We are but a handful of generations old, and kept no written history until I was grown, ah, some number of decades ago.">
-On nous appelle slynth, un peuple poussé brin à brin dans un berceau hydroponique qui contient une bouture de nénuphar et qu’anime le laitier solaire. Nous n’avons derrière nous qu’une poignée de générations, et n’avons tenu aucune histoire écrite avant que je ne pousse, ah, voilà un certain nombre de décennies.
+On nous appelle slynth, un peuple poussé brin à brin dans un berceau hydroponique qui contient une bouture de nénuphar et qu’anime la scorie solaire. Nous n’avons derrière nous qu’une poignée de générations, et n’avons tenu aucune histoire écrite avant que je ne pousse, ah, voilà un certain nombre de décennies.
   </string>
   <string Context="Conversation Thah.HowAreThings.Text" ID="Well enough. We drink the sun's rays, eat what we scavenge, rest under the shell, and it is. Enough.&#10;&#10;I read and tinker. Some hunt. Others tend the cradle. Each day is like the next. Every so often, someone leaves.&#10;&#10;We, ah, rarely hear from them thereafter. I hope they are all well.">
 Assez bien. Nous buvons les rayons du soleil, mangeons ce que nous glanons, nous reposons sous la coquille, et c’est. Assez.
@@ -14421,7 +14421,7 @@ La fratrie là-bas. Quelqu’un y parle très bien : Thah.
 J’irai peut-être y faire une visite. Que l’eau vous garde.
   </string>
   <string Context="Conversation DynamicVillageMayor.Welcome.Text" ID="Welcome to the village of =village.name=, =spice.commonPhrases.adventurer.!random=">
-Bienvenue au village =village.name|de=, =spice.commonPhrases.adventurer.!random=
+Bienvenue au village =village.name|de=, =spice.commonPhrases.greetingFriend.!random=
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthRequest.Text" ID="Is that so? I imagine you are wondering whether =village.name= will host these slynth, to partake in =village.activity= alongside us.">
 Vraiment ? J’imagine que vous vous demandez si ces slynth trouveront place =village.name|au=, pour =village.activity= à nos côtés.
