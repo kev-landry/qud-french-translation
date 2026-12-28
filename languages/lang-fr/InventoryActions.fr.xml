@@ -569,11 +569,11 @@
     <key>D</key>
   </inventoryAction>
   <inventoryAction Name="CommandAutoEquipObject">
-    <display>équiper (auto)</display>
+    <display>equiper (auto)</display>
     <key>e</key>
   </inventoryAction>
   <inventoryAction Name="CommandEquipObject">
-    <display>équiper (manuel)</display>
+    <display>equiper (manuel)</display>
     <key>E</key>
   </inventoryAction>
   <inventoryAction Name="FightFire">
