@@ -1122,10 +1122,10 @@
   <string Context="direction.short (N)" ID="N">N</string>
   <string Context="direction.short (S)" ID="S">S</string>
   <string Context="direction.short (E)" ID="E">E</string>
-  <string Context="direction.short (W)" ID="W">W</string>
-  <string Context="direction.short (NW)" ID="NW">N.W.</string>
-  <string Context="direction.short (NE)" ID="NE">NÉ</string>
-  <string Context="direction.short (SW)" ID="SW">SW</string>
+  <string Context="direction.short (W)" ID="W">O</string>
+  <string Context="direction.short (NW)" ID="NW">NO</string>
+  <string Context="direction.short (NE)" ID="NE">NE</string>
+  <string Context="direction.short (SW)" ID="SW">SO</string>
   <string Context="direction.short (SE)" ID="SE">SE</string>
   <string Context="direction.short (U)" ID="U">U</string>
   <string Context="direction.short (D)" ID="D">D</string>
