@@ -259,6 +259,7 @@
   <object Name="Hoarshroom" Load="Merge">
     <part Name="Render" DisplayName="champigivre {{C|lumineux}}"/>
     <part Name="Description" Short="Le givre scintille sur le chapeau en abat-jour qui luit d’une douce biolumine."/>
+    <part Name="Tonic" BehaviorDescription="Cet objet est un tonique. Utiliser un tonique alors qu’un autre agit déjà peut produire des effets indésirables."/>
     <part Name="RulesDescription" Text="Durée : 180-220 tours&#xA;Vous projetez de la lumière dans un rayon de 2&#xA;Pendant les 5 premiers tours après avoir été absorbé, vous gagnez 0,6 point de vie par niveau (minimum 3) chaque tour&#xA;+20 résistance au froid&#xA;Vous ne pouvez pas être empoisonné"/>
     <xtagGrammar gender="m" massNoun="false"/>
   </object>

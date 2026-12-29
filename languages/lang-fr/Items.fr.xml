@@ -4102,6 +4102,7 @@
   </object>
   <object Name="Tonic" Load="Merge">
     <part Name="Description" Short="Un tube de verre et une aiguille hypodermique portent un tonique droit dans le sang."/>
+    <part Name="Tonic" BehaviorDescription="Cet objet est un tonique. Utiliser un tonique alors qu’un autre agit déjà peut produire des effets indésirables."/>
   </object>
   <object Name="LoveTonic" Load="Merge">
     <part Name="Render" DisplayName="injecteur d’{{love|amour}}"/>
